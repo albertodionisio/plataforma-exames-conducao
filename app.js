@@ -371,8 +371,8 @@
     });
   }
 
-  document.getElementById("nome").textContent = A.nome || "ESTRADA";
-  document.title = (A.nome || "ESTRADA") + " — " + (A.slogan || "Exames de condução");
+  document.getElementById("nome").textContent = A.nome || "ESTRADA-JB";
+  document.title = (A.nome || "ESTRADA-JB") + " — " + (A.slogan || "Exames de condução");
 
   var botaoMenu = document.getElementById("menu-toggle");
   var navegacao = document.getElementById("navegacao");
