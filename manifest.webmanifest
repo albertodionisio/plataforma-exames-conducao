@@ -1,12 +1,20 @@
 {
-  "name": "ESTRADA — Exames de condução",
-  "short_name": "ESTRADA",
+  "name": "ESTRADA-JB — Exames de condução",
+  "short_name": "ESTRADA-JB",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#faf6ec",
   "theme_color": "#14284b",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
