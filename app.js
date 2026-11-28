@@ -573,6 +573,27 @@
     else app.innerHTML = "<h1>Planos</h1><div class='aviso'>Não foi possível carregar os planos.</div>";
   }
 
+  var pdfJsCarregamento = null;
+  function carregarPdfJs() {
+    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+    if (pdfJsCarregamento) return pdfJsCarregamento;
+    pdfJsCarregamento = new Promise(function (resolve, reject) {
+      var script = document.createElement("script");
+      script.src = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+      script.async = true;
+      script.onload = function () {
+        if (window.pdfjsLib) resolve(window.pdfjsLib);
+        else reject(new Error("PDF.js não ficou disponível."));
+      };
+      script.onerror = function () {
+        pdfJsCarregamento = null;
+        reject(new Error("Não foi possível carregar o leitor PDF."));
+      };
+      document.head.appendChild(script);
+    });
+    return pdfJsCarregamento;
+  }
+
   function documento(titulo, descricao, ficheiro) {
     var caminho = "/original/referencia/" + ficheiro;
     app.innerHTML =
@@ -598,6 +619,7 @@
     var estadoPdf = app.querySelector(".pdf-estado");
     var paginas = app.querySelector(".pdf-paginas");
     if (!paginas) return;
+
     function fallbackNativo(mensagem) {
       if (estadoPdf) estadoPdf.textContent = mensagem || "A abrir o visualizador PDF do navegador...";
       paginas.innerHTML = "<object class='pdf-nativo' data='" + caminho +
@@ -614,51 +636,74 @@
         estadoPdf.appendChild(link);
       }
     }
-    if (!window.pdfjsLib) {
-      fallbackNativo("O leitor avançado não ficou disponível; a usar o visualizador PDF do navegador.");
-      return;
-    }
-    window.pdfjsLib.GlobalWorkerOptions.workerSrc =
-      "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
-    window.pdfjsLib.getDocument({ url: caminho }).promise.then(function (pdf) {
-      if (!paginas.isConnected) return;
-      if (estadoPdf) estadoPdf.textContent = pdf.numPages + " página(s) carregada(s).";
-      var largura = Math.min((paginas.clientWidth || window.innerWidth || 360) - 20, 900);
+
+    // O leitor só é descarregado quando o utilizador abre um dos documentos.
+    carregarPdfJs().then(function () {
+      if (!paginas.isConnected) return null;
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc =
+        "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+      return window.pdfjsLib.getDocument({ url: caminho, rangeChunkSize: 65536 }).promise;
+    }).then(function (pdf) {
+      if (!pdf || !paginas.isConnected) return;
+      var largura = Math.max(240, Math.min((paginas.clientWidth || window.innerWidth || 360) - 20, 900));
       var escalaDispositivo = Math.min(window.devicePixelRatio || 1, 1.5);
-      var tarefas = [];
-      for (var numero = 1; numero <= pdf.numPages; numero++) tarefas.push(numero);
-      return tarefas.reduce(function (fila, numero) {
-        return fila.then(function () {
+
+      function renderPagina(numero) {
+        if (!paginas.isConnected) return Promise.resolve();
+        return pdf.getPage(numero).then(function (pagina) {
           if (!paginas.isConnected) return;
-          return pdf.getPage(numero).then(function (pagina) {
-            var base = pagina.getViewport({ scale: 1 });
-            var escala = Math.max(.5, largura / base.width);
-            var viewport = pagina.getViewport({ scale: escala });
-            var canvas = document.createElement("canvas");
-            canvas.className = "pdf-pagina";
-            canvas.setAttribute("role", "img");
-            canvas.setAttribute("aria-label", "Página " + numero + " de " + pdf.numPages);
-            canvas.width = Math.floor(viewport.width * escalaDispositivo);
-            canvas.height = Math.floor(viewport.height * escalaDispositivo);
-            canvas.style.width = Math.floor(viewport.width) + "px";
-            canvas.style.height = Math.floor(viewport.height) + "px";
-            paginas.appendChild(canvas);
-            var contexto = canvas.getContext("2d", { alpha: false });
-            return pagina.render({
-              canvasContext: contexto,
-              viewport: viewport,
-              transform: escalaDispositivo === 1 ? null : [escalaDispositivo, 0, 0, escalaDispositivo, 0, 0]
-            }).promise;
-          });
+          var base = pagina.getViewport({ scale: 1 });
+          var escala = Math.max(.5, largura / base.width);
+          var viewport = pagina.getViewport({ scale: escala });
+          var canvas = document.createElement("canvas");
+          canvas.className = "pdf-pagina";
+          canvas.setAttribute("role", "img");
+          canvas.setAttribute("aria-label", "Página " + numero + " de " + pdf.numPages);
+          canvas.width = Math.floor(viewport.width * escalaDispositivo);
+          canvas.height = Math.floor(viewport.height * escalaDispositivo);
+          canvas.style.width = Math.floor(viewport.width) + "px";
+          canvas.style.height = Math.floor(viewport.height) + "px";
+          paginas.appendChild(canvas);
+          var contexto = canvas.getContext("2d", { alpha: false });
+          return pagina.render({
+            canvasContext: contexto,
+            viewport: viewport,
+            transform: escalaDispositivo === 1 ? null : [escalaDispositivo, 0, 0, escalaDispositivo, 0, 0]
+          }).promise;
         });
-      }, Promise.resolve()).then(function () {
-        if (estadoPdf && estadoPdf.isConnected) estadoPdf.textContent = "Documento pronto · " + pdf.numPages + " página(s).";
+      }
+
+      // Primeiro mostra a página inicial; as restantes são processadas em segundo plano,
+      // uma de cada vez, sem bloquear a leitura nem criar todos os canvases de imediato.
+      if (estadoPdf) estadoPdf.textContent = "A preparar a primeira página...";
+      return renderPagina(1).then(function () {
+        if (!paginas.isConnected) return;
+        if (estadoPdf) estadoPdf.textContent = "Página 1 de " + pdf.numPages + " · a carregar restantes páginas…";
+        function carregarSeguinte(numero) {
+          if (!paginas.isConnected || numero > pdf.numPages) {
+            if (estadoPdf && estadoPdf.isConnected) estadoPdf.textContent = "Documento pronto · " + pdf.numPages + " página(s).";
+            return;
+          }
+          window.setTimeout(function () {
+            renderPagina(numero).then(function () {
+              if (estadoPdf && estadoPdf.isConnected) {
+                estadoPdf.textContent = "Página " + numero + " de " + pdf.numPages + " · a carregar restantes páginas…";
+              }
+              carregarSeguinte(numero + 1);
+            }).catch(function (erro) {
+              console.error("Falha ao renderizar página PDF " + numero + ":", erro);
+              if (estadoPdf && estadoPdf.isConnected) estadoPdf.textContent =
+                "A página " + numero + " não pôde ser processada. Podes continuar a consultar as páginas já carregadas ou abrir o PDF no navegador.";
+            });
+          }, 0);
+        }
+        carregarSeguinte(2);
       });
     }).catch(function (erro) {
       console.error("Falha ao abrir PDF:", erro);
       if (paginas && paginas.isConnected) {
         paginas.innerHTML = "";
-        fallbackNativo("O leitor avançado não conseguiu processar o ficheiro; a usar o visualizador PDF do navegador.");
+        fallbackNativo("O leitor avançado não ficou disponível; a usar o visualizador PDF do navegador.");
       }
     });
   }
