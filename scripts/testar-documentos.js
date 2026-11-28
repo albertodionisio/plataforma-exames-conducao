@@ -91,6 +91,8 @@ assert.match(vercel.headers.find(h => h.source === "/downloads/(.*)").headers.fi
 assert.ok(vercel.rewrites.find(r => r.source === "/downloads/codigo-da-estrada.pdf" && r.destination === "/original/referencia/codigodeestrada.pdf"));
 assert.ok(vercel.rewrites.find(r => r.source === "/downloads/sinais-de-transito.pdf" && r.destination === "/original/referencia/sinais.pdf"));
 assert.match(vercel.headers[0].headers.find(h => h.key === "Content-Disposition").value, /^inline$/);
+assert.match(vercel.headers[0].headers.find(h => h.key === "Cache-Control").value, /public, max-age=86400, s-maxage=604800/);
+assert.match(headers, /\/original\/referencia\/\*\.pdf[\\s\\S]*Cache-Control: public, max-age=86400, s-maxage=604800/);
 
 verificarPdf("original/referencia/codigodeestrada.pdf");
 verificarPdf("original/referencia/sinais.pdf");
