@@ -1,4 +1,4 @@
-// Configuração central. O nome é provisório: mudar só aqui.
+// Configuração central. Nome oficial da plataforma: ESTRADA-JB.
 window.APP = {
   nome: "ESTRADA-JB",
   slogan: "Exames de condução em Moçambique",
