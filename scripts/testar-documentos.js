@@ -9,6 +9,11 @@ const root = path.join(__dirname, "..");
 const ler = file => fs.readFileSync(path.join(root, file), "utf8");
 const index = ler("index.html");
 const app = ler("app.js");
+const config = ler("config.js");
+const ajuda = ler("public/ajuda/index.html");
+const definicoes = ler("public/definicoes/index.html");
+const planos = ler("public/assinaturas/planos.js");
+const manifest = JSON.parse(ler("manifest.webmanifest"));
 const build = ler("scripts/build-netlify.js");
 const styles = ler("styles.css");
 const vercel = JSON.parse(ler("vercel.json"));
@@ -51,7 +56,26 @@ assert.ok(!app.includes("<iframe class='visualizador-pdf'"), "O leitor não deve
 assert.match(app, /documento-toolbar/);
 assert.match(app, /documento-voltar/);
 assert.match(app, /documento-download/);
-assert.ok(index.includes("pdf.min.js"), "PDF.js deve estar carregado antes da aplicação.");
+assert.ok(!index.includes("pdf.min.js"), "PDF.js não deve bloquear o carregamento inicial do site.");
+assert.ok(app.includes('script.src = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"'), "PDF.js deve ser carregado apenas quando o documento é aberto.");
+assert.ok(app.includes("carregarPdfJs().then"), "O leitor deve aguardar o carregamento sob procura.");
+assert.ok(app.includes("renderPagina(1)"), "A primeira página deve ser renderizada primeiro.");
+assert.ok(app.includes("carregarSeguinte(2)"), "As restantes páginas devem ser processadas progressivamente.");
+assert.ok(app.includes("window.setTimeout(function ()"), "O processamento das páginas seguintes deve ceder tempo ao navegador.");
+
+assert.match(config, /nome:\s*"ESTRADA-JB"/, "A configuração central deve usar a marca oficial.");
+assert.match(app, /A\.nome \|\| "ESTRADA-JB"/, "O fallback da marca deve ser ESTRADA-JB.");
+assert.match(index, /<title>ESTRADA-JB — Exames de condução<\/title>/);
+assert.match(index, /ESTRADA-JB · Plataforma de preparação/);
+assert.match(index, /ESTRADA-JB/);
+assert.equal(manifest.name, "ESTRADA-JB — Exames de condução");
+assert.equal(manifest.short_name, "ESTRADA-JB");
+for (const [label, html] of [["Ajuda", ajuda], ["Definições", definicoes]]) {
+  assert.ok(html.includes("ESTRADA-JB"), label + " deve apresentar a marca oficial.");
+  assert.doesNotMatch(html, /ESTRADA(?!-JB)/, label + " ainda contém a marca antiga.");
+}
+assert.ok(planos.includes("na ESTRADA-JB"), "Os cartões de planos devem usar a marca oficial.");
+assert.doesNotMatch(planos, /no ESTRADA\./, "Os cartões de planos ainda contêm a marca antiga.");
 assert.match(app, /document\.body && document\.body\.classList/);
 assert.doesNotMatch(app, /Abrir em separador/, "Não deve existir um botão de abertura que provoque saída do leitor.");
 assert.match(app, /codigodeestrada\.pdf/);
