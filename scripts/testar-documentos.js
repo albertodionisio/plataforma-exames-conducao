@@ -12,6 +12,7 @@ const app = ler("app.js");
 const config = ler("config.js");
 const ajuda = ler("public/ajuda/index.html");
 const definicoes = ler("public/definicoes/index.html");
+const definicoesJs = ler("public/definicoes/definicoes.js");
 const planos = ler("public/assinaturas/planos.js");
 const manifest = JSON.parse(ler("manifest.webmanifest"));
 const build = ler("scripts/build-netlify.js");
@@ -75,6 +76,8 @@ for (const [label, html] of [["Ajuda", ajuda], ["Definições", definicoes]]) {
   assert.doesNotMatch(html, /ESTRADA(?!-JB)/, label + " ainda contém a marca antiga.");
 }
 assert.ok(planos.includes("na ESTRADA-JB"), "Os cartões de planos devem usar a marca oficial.");
+assert.ok(definicoesJs.includes("da ESTRADA-JB"), "As notificações devem usar a marca oficial.");
+assert.ok(definicoesJs.includes('new Notification("ESTRADA-JB"'), "O título das notificações deve usar a marca oficial.");
 assert.doesNotMatch(planos, /no ESTRADA\./, "Os cartões de planos ainda contêm a marca antiga.");
 assert.match(app, /document\.body && document\.body\.classList/);
 assert.doesNotMatch(app, /Abrir em separador/, "Não deve existir um botão de abertura que provoque saída do leitor.");
