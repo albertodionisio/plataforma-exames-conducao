@@ -54,7 +54,7 @@ Em qualquer novo projecto, substituir apenas `X`. Não alterar a assinatura BORJ
 
 1. Reutilizar esta referência em todas as futuras plataformas de BORJA.
 2. Alterar somente o campo `X`, preenchendo-o com o nome da plataforma em desenvolvimento.
-3. Manter a linha `X | © Todos Direitos Reservados) numa única linha sempre que o espaço do ecrã o permitir; em ecrãs estreitos, adaptar responsivamente sem alterar a ordem ou o texto.
+3. Manter a linha `X | © Todos Direitos Reservados` numa única linha sempre que o espaço do ecrã o permitir; em ecrãs estreitos, adaptar responsivamente sem alterar a ordem ou o texto.
 4. Preservar a assinatura no ecrã de abertura, sem a repetir desnecessariamente nas páginas internas.
 5. Antes de implementar num novo projecto, consultar este documento como referência oficial.
 
