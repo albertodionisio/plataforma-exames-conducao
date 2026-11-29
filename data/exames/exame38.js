@@ -68,7 +68,7 @@ window.EXAMES[38] = [
     "numero": 5,
     "tema": "Cortejo organizado",
     "dificuldade": "média",
-    "enunciado": "Uma escola organiza um cortejo a pé e um monitor acompanha o grupo. Como devem deslocar-se?",
+    "enunciado": "Uma escola organiza, com a autorização necessária, um cortejo a pé numa rua. Um monitor acompanha o grupo. Como devem deslocar-se?",
     "imagem": null,
     "opcoes": [
       "Em grupo organizado, sob orientação do monitor.",
@@ -77,7 +77,7 @@ window.EXAMES[38] = [
       "Nunca pode utilizar a faixa."
     ],
     "correta": 0,
-    "explicacao": "Um grupo organizado pode deslocar-se sob orientação do monitor. A organização e a disciplina ajudam a proteger os participantes e os restantes utentes."
+    "explicacao": "O cortejo deve ter a autorização exigida para utilizar a via pública. Durante a marcha, o monitor orienta o grupo e os participantes mantêm uma formação organizada e segura."
   },
   {
     "numero": 6,
@@ -368,7 +368,7 @@ window.EXAMES[38] = [
     "numero": 25,
     "tema": "Formação organizada à noite",
     "dificuldade": "difícil",
-    "enunciado": "Uma associação organiza um cortejo que vai caminhar pela faixa à noite. Que luzes devem assinalar o grupo?",
+    "enunciado": "Um cortejo autorizado vai caminhar pela faixa durante a noite. Que luzes devem assinalar o grupo?",
     "imagem": null,
     "opcoes": [
       "Uma luz vermelha à frente e uma luz branca atrás, ambas no lado esquerdo.",
@@ -377,6 +377,6 @@ window.EXAMES[38] = [
       "Apenas os telemóveis dos participantes."
     ],
     "correta": 2,
-    "explicacao": "Durante a noite, o cortejo deve estar visível à frente e atrás: usa uma luz branca para a frente e uma vermelha para a retaguarda, ambas do lado direito do grupo."
+    "explicacao": "Durante a noite, o cortejo deve estar visível à frente e atrás: usa uma luz branca dirigida para a frente e uma vermelha para a retaguarda, ambas do lado direito do grupo."
   }
 ];

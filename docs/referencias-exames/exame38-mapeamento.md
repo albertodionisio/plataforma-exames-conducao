@@ -6,7 +6,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 
 - **Fonte primária:** Código da Estrada da República de Moçambique, republicação disponibilizada no portal oficial do INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf
 - **Diploma de aprovação:** Decreto-Lei n.º 1/2011, de 23 de Março; o portal do INATRO continua a listar este Código na página de legislação: https://www.inatro.gov.mz/?page_id=701
-- **Artigos usados:** 22.º, n.º 3; 32.º, n.º 1, alíneas e) e i); 102.º a 107.º.
+- **Artigos usados:** 5.º, n.º 1; 22.º, n.º 3; 32.º, n.º 1, alíneas e) e i); 102.º a 107.º.
 - **Páginas impressas do PDF:** art. 22.º — p. 7; art. 32.º — p. 10; arts. 102.º a 107.º — pp. 41–42.
 - **Imagens:** todas as perguntas usam `imagem: null`. As regras são procedimentais e não dependem de um sinal gráfico específico; não foram associadas imagens sem correspondência comprovada.
 
@@ -18,7 +18,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 2 | Falta de passeio | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. b) |
 | 3 | Atravessamento da faixa | Aplicar a regra legal ao cenário descrito. | Arts. 102.º, n.º 2, al. a), e 104.º |
 | 4 | Objectos volumosos | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. c) |
-| 5 | Cortejo organizado | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. e), e art. 105.º |
+| 5 | Cortejo organizado e autorizado | Utilizar a via pública em formação organizada, sob orientação do monitor. | Art. 5.º, n.º 1; art. 102.º, n.º 2, al. e), e art. 105.º |
 | 6 | Peões na faixa à noite | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 7 | Fila única e visibilidade | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 8 | Peão junto ao limite da faixa | Aplicar a regra legal ao cenário descrito. | Art. 103.º, n.º 2 |
@@ -38,7 +38,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 22 | Cadeira de rodas | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. e) |
 | 23 | Bicicleta conduzida à mão | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. c) |
 | 24 | Patins | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. d) |
-| 25 | Formação organizada à noite | Aplicar a regra legal ao cenário descrito. | Art. 105.º, n.º 1 |
+| 25 | Formação organizada e autorizada à noite | Assinalar a presença do cortejo com iluminação dianteira e traseira. | Art. 5.º, n.º 1; art. 105.º, n.º 1 |
 
 ## Distribuição das respostas correctas
 
