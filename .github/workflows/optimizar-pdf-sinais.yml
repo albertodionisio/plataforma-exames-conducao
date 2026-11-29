@@ -46,6 +46,17 @@ jobs:
             -dDetectDuplicateImages=true \
             -dCompressFonts=true \
             -dSubsetFonts=true \
+            -dDownsampleColorImages=true \
+            -dColorImageDownsampleType=/Bicubic \
+            -dColorImageResolution=120 \
+            -dColorImageDownsampleThreshold=1.0 \
+            -dDownsampleGrayImages=true \
+            -dGrayImageDownsampleType=/Bicubic \
+            -dGrayImageResolution=120 \
+            -dGrayImageDownsampleThreshold=1.0 \
+            -dDownsampleMonoImages=true \
+            -dMonoImageResolution=300 \
+            -dJPEGQ=75 \
             -dNOPAUSE -dBATCH -dQUIET \
             -sOutputFile=public/documentos/sinais-de-transito-otimizado.pdf \
             original/referencia/sinais.pdf
