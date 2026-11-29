@@ -343,7 +343,7 @@ window.EXAMES[39] = [
     "opcoes": [
       "Devem ceder passagem em todas as circunstâncias, sem excepção.",
       "Têm sempre prioridade absoluta.",
-      "Devem ceder, excepto perante quem sai de local privado.",
+      "Devem ceder aos veículos a motor, excepto aos que saem de local privado.",
       "Não são abrangidos pelas regras de cedência."
     ],
     "correta": 2,
