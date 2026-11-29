@@ -101,16 +101,16 @@ window.EXAMES[51] = [
     "numero": 7,
     "tema": "Iluminação obrigatória nos motociclos",
     "dificuldade": "difícil",
-    "enunciado": "Um motociclo sofre uma avaria nas luzes quando circula numa auto-estrada. O que deve fazer o condutor?",
+    "enunciado": "Um velocípede com atrelado pretende utilizar uma pista destinada a velocípedes. Pode circular nessa pista?",
     "imagem": null,
     "opcoes": [
-      "Pode continuar até à próxima saída se ligar os máximos.",
-      "Deve seguir pela berma até encontrar uma oficina.",
-      "Pode continuar se usar os indicadores de mudança de direcção.",
-      "Deve imobilizar imediatamente o veículo fora da faixa de rodagem."
+      "Sim, desde que o reboque seja leve.",
+      "Sim, se o condutor circular devagar.",
+      "Sim, desde que não transporte passageiros.",
+      "Não. É proibido utilizar a pista com um velocípede que atrele reboque."
     ],
     "correta": 3,
-    "explicacao": "Quando as luzes avariam numa auto-estrada ou via reservada a automóveis e motociclos, o veículo deve ser imediatamente imobilizado fora da faixa de rodagem."
+    "explicacao": "Nas pistas destinadas a velocípedes, é proibida a circulação de velocípedes com mais de duas rodas não dispostas em linha ou que atrelam reboque."
   },
   {
     "numero": 8,
@@ -206,19 +206,15 @@ window.EXAMES[51] = [
     "numero": 14,
     "tema": "Sinal de cedência e peões",
     "dificuldade": "difícil",
-    "enunciado": "O condutor aproxima-se de uma intersecção com o sinal da imagem e vê um peão a atravessar a via em que vai entrar. O que deve fazer?",
-    "imagem": {
-      "descricao": "Sinal de cedência de passagem: triângulo invertido com borda vermelha",
-      "src": "public/sinais/M1-cedencia-de-passagem-pdf.png"
-    },
+    "enunciado": "Um condutor encontra um corredor de circulação reservado a certas espécies de veículos e precisa de aceder a uma garagem. Pode utilizar esse corredor?",
     "opcoes": [
-      "Ceder passagem ao peão e aos veículos com prioridade, avançando apenas em segurança.",
-      "Avançar porque o sinal só se refere a veículos.",
-      "Buzinar e atravessar rapidamente.",
-      "Parar apenas se o peão estiver numa passagem pintada."
+      "Pode utilizá-lo para aceder a uma garagem, propriedade ou local de estacionamento.",
+      "Pode utilizá-lo livremente para ultrapassar.",
+      "Pode utilizá-lo sempre que haja trânsito intenso.",
+      "Pode utilizá-lo apenas para parar e deixar passageiros."
     ],
     "correta": 0,
-    "explicacao": "O condutor deve ceder passagem nos casos previstos e, ao mudar de direcção, deixar passar os peões que atravessam a via em que vai entrar. (Arts. 39.º e 106.º, n.º 4)."
+    "explicacao": "Os corredores de circulação reservados podem ser utilizados para acesso a garagens, propriedades e locais de estacionamento; a mudança de direcção só é permitida no cruzamento ou entroncamento mais próximo quando a sinalização o permita."
   },
   {
     "numero": 15,
@@ -242,19 +238,19 @@ window.EXAMES[51] = [
     "numero": 16,
     "tema": "Amarelo e distância de paragem",
     "dificuldade": "difícil",
-    "enunciado": "Uma passagem de nível não tem protecção nem sinalização. Quando pode o condutor iniciar a travessia?",
+    "enunciado": "Durante o atravessamento de uma passagem de nível, o condutor pode engrenar outra velocidade?",
     "imagem": {
       "descricao": "Semáforo de três luzes: vermelha em cima, amarela ao meio e verde em baixo",
       "src": "public/sinais/temp-semaforo-tres-luzes.png"
     },
     "opcoes": [
-      "Pode atravessar se não vir barreiras.",
-      "Pode atravessar se ouvir o sinal sonoro cessar.",
-      "Pode atravessar depois de olhar apenas para a esquerda.",
-      "Só pode iniciar a travessia depois de confirmar que não se aproxima qualquer veículo ferroviário."
+      "Pode mudar de velocidade se o comboio estiver longe.",
+      "Pode mudar de velocidade apenas na primeira metade.",
+      "Pode mudar de velocidade quando a cancela estiver levantada.",
+      "Não. Durante o atravessamento não deve engrenar outra velocidade."
     ],
     "correta": 3,
-    "explicacao": "Numa passagem de nível sem protecção ou sinalização, o condutor só pode iniciar a travessia depois de se certificar de que não se aproxima qualquer veículo ferroviário."
+    "explicacao": "Durante o atravessamento de uma passagem de nível, o condutor não deve engrenar outra velocidade."
   },
   {
     "numero": 17,
@@ -368,19 +364,19 @@ window.EXAMES[51] = [
     "numero": 24,
     "tema": "Paragem em todas as direcções",
     "dificuldade": "difícil",
-    "enunciado": "Um veículo fica imobilizado dentro de um cruzamento regulado por semáforos e o sinal muda para vermelho. Como pode sair?",
+    "enunciado": "Numa intersecção com uma via de acesso para conversão à esquerda, como deve o condutor entrar na via adjacente?",
     "imagem": {
       "descricao": "Sinal de paragem obrigatória: octógono vermelho com a palavra STOP",
       "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
     },
     "opcoes": [
-      "Deve permanecer parado até o sinal voltar a verde.",
-      "Deve fazer marcha atrás imediatamente.",
-      "Pode sair sem qualquer precaução.",
-      "Pode sair do cruzamento, desde que não embarace o trânsito que circula no sentido autorizado."
+      "Deve entrar na via adjacente sem reduzir a velocidade.",
+      "Pode entrar mesmo que obrigue os outros veículos a travar.",
+      "Deve parar na via principal até surgir uma abertura.",
+      "Deve regular a velocidade para entrar na via adjacente sem perigo ou embaraço para os veículos que nela circulam."
     ],
     "correta": 3,
-    "explicacao": "O condutor que ficou imobilizado num cruzamento ou entroncamento regulado por sinalização luminosa pode sair, mesmo que o sinal já não autorize a entrada, desde que não embarace os utentes que circulam no sentido em que o trânsito está aberto."
+    "explicacao": "Nas intersecções com vias de acesso para conversão, o condutor deve ajustar a velocidade para entrar na via adjacente sem perigo ou embaraço para os veículos que nela circulam."
   },
   {
     "numero": 25,

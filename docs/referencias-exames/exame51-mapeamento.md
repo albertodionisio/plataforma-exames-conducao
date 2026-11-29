@@ -16,16 +16,16 @@ Conteúdo original do ESTRADA, não extraído do APK. Exame integrador avançado
 | 4 | Posicionamento dos velocípedes | Aplicar o dever de circular próximo das bermas ou passeios, mesmo quando existam várias filas no mesmo sentido. | Art. 93.º, n.º 2 |
 | 5 | Controlo do motociclo | Reconhecer a proibição de conduzir com as mãos fora do guiador, salvo para sinalizar manobra. | Art. 93.º, n.º 1, al. a) |
 | 6 | Transporte de carga em veículos de duas rodas | Reconhecer que a carga só pode ser transportada em atrelado ou caixa de carga. | Art. 95.º, n.º 1 |
-| 7 | Avaria das luzes em auto-estrada | Aplicar a regra de imobilização imediata fora da faixa de rodagem quando as luzes avariam numa auto-estrada ou via reservada. | Art. 97.º, n.º 1, conjugado com art. 62.º, n.º 3 |
+| 7 | Reboque em pista de velocípedes | Identificar a proibição de usar pistas destinadas a velocípedes quando o velocípede atrela reboque. | Art. 77.º, n.º 3 |
 | 8 | Criança em motociclo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 94.º, n.º 1 |
 | 9 | Objectos transportados em motociclo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 95.º, n.º 2 |
 | 10 | Carta de condutor profissional | Identificar a habilitação exigida para a prestação de serviços remunerados de transporte. | Art. 88.º, n.º 1 |
 | 11 | Direito à contraprova de álcool | Reconhecer o dever de notificar o resultado positivo e o direito de requerer contraprova imediata. | Art. 82.º, n.º 2 |
 | 12 | Visibilidade do condutor e carga | Reconhecer que a disposição da carga não pode reduzir a visibilidade do condutor. | Art. 56.º, n.º 3, al. c) |
 | 13 | Carga e estabilidade | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
-| 14 | Sinal de cedência e peões | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
+| 14 | Acesso a garagem por corredor reservado | Reconhecer a excepção que permite utilizar um corredor reservado para aceder a garagens, propriedades ou locais de estacionamento. | Art. 76.º, n.º 2 |
 | 15 | Ordem do agente e semáforo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 14.º, n.º 3 |
-| 16 | Passagem de nível sem protecção | Aplicar a regra de segurança para iniciar a travessia quando a passagem de nível não tem protecção nem sinalização. | Art. 67.º, n.º 3 |
+| 16 | Mudança de velocidade na passagem de nível | Identificar a proibição de engrenar outra velocidade durante o atravessamento de uma passagem de nível. | Art. 67.º, n.º 4 |
 | 17 | Impedimento temporário de conduzir | Aplicar o período de impedimento após resultado positivo e a excepção de prova requerida pelo condutor. | Art. 83.º, n.º 1 |
 | 18 | Suspeita de alteração do teste | Reconhecer que o agente pode determinar exame médico quando suspeite de meios que alterem momentaneamente o resultado. | Art. 82.º, n.º 7 |
 | 19 | Imobilização ou queda de carga em passagem de nível | Aplicar o dever de remover o obstáculo ou alertar os condutores ferroviários que se aproximem. | Art. 68.º, n.º 1 |
@@ -33,7 +33,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Exame integrador avançado
 | 21 | Pés fora dos pedais | Identificar a proibição de circular com os pés fora dos pedais ou apoios. | Art. 93.º, n.º 1, al. b) |
 | 22 | Reboque de veículos de duas rodas | Reconhecer a proibição de os condutores de motociclos, ciclomotores e velocípedes se fazerem rebocar. | Art. 93.º, n.º 1, al. c) |
 | 23 | Proibição de lançar objectos para fora do veículo | Reconhecer a proibição de lançar objectos para o exterior durante a circulação. | Art. 78.º, n.º 3 |
-| 24 | Saída de cruzamento após mudança do sinal | Aplicar a regra que permite sair de um cruzamento regulado por semáforos, sem embaraçar o sentido autorizado. | Art. 69.º, n.º 2 |
+| 24 | Entrada na via adjacente em intersecção | Ajustar a velocidade para entrar na via adjacente sem perigo ou embaraço para os veículos que nela circulam. | Art. 69.º, n.º 3 |
 | 25 | Transporte de materiais pulverulentos | Reconhecer a obrigação de cobrir materiais pulverulentos e inertes para evitar que se espalhem pelo ar ou solo. | Art. 64.º, n.º 2 |
 
 ## Distribuição das respostas correctas
@@ -50,7 +50,7 @@ Todas as perguntas usam `imagem: null`. Os cenários são apresentados por texto
 ## Revisão normativa e limitações
 As perguntas foram confrontadas com a republicação do Código da Estrada disponibilizada pelo INATRO, incluindo regras sobre urgência, sinalização, carga, motociclos e velocípedes, fiscalização de álcool, impedimento de conduzir, habilitação profissional e poluição do veículo. As questões que mencionam sinais do Regulamento de Sinais de Trânsito usam apenas referências já documentadas nos mapas dos exames anteriores; a confirmação do regulamento em fonte oficial continua necessária.
 
-A revisão cruzada dos Exames 31–51 confirmou repetições directas no Exame 51: as antigas perguntas 1 e 2 repetiam situações de prioridade de veículos de urgência; a 7 repetia a obrigação de luzes dos motociclos; a 12 repetia o limite de altura da carga; a 16 repetia o sinal amarelo; a 18 repetia o procedimento de teste de álcool em caso de impossibilidade; a 19 repetia a passagem de nível; a 21 repetia a avaria das luzes de velocípedes e ainda indicava uma resposta incompatível com a regra legal; a 24 repetia a paragem obrigatória em todas as direcções; e a 25 repetia emissões/derrames. Foram substituídas por regras distintas dos arts. 64.º, n.º 2; 67.º, n.º 3; 68.º, n.º 1; 69.º, n.º 2; 82.º, n.º 7; 91.º, n.º 6; 93.º, n.º 1, als. b) e d); 97.º, n.º 1, conjugado com art. 62.º, n.º 3; e 56.º, n.º 3, al. c). Mantêm-se 25 perguntas e a distribuição A=7/B=6/C=6/D=6. A comparação com os Exames 1–30 prossegue através dos ficheiros estruturados em `original/extraido/`; a validação semântica pergunta a pergunta permanece distinta da comparação textual. Não foram incluídas coimas nem sanções.
+A revisão cruzada dos Exames 31–51 confirmou repetições directas no Exame 51. Foram substituídas as perguntas 1 e 2 (prioridade de veículos de urgência), 7 (luzes obrigatórias), 12 (altura da carga), 14 (prioridade a peões), 16 (sinal amarelo), 18 (impossibilidade de teste), 19 (passagem de nível), 21 (avaria das luzes de velocípedes, com resposta anterior incompatível com a regra), 24 (paragem obrigatória em todas as direcções) e 25 (emissões/derrames). Na segunda revisão, as perguntas 7, 14, 16 e 24 foram novamente ajustadas por proximidade com os Exames 43, 38, 32 e 33, respectivamente. As perguntas substituídas avaliam agora competências distintas dos arts. 56.º, n.º 3, al. c); 64.º, n.º 2; 67.º, n.ºs 3 e 4; 68.º, n.º 1; 69.º, n.ºs 2 e 3; 76.º, n.º 2; 77.º, n.º 3; 82.º, n.º 7; 91.º, n.º 6; e 93.º, n.º 1, als. b) e d). Mantêm-se 25 perguntas e a distribuição A=7/B=6/C=6/D=6. A comparação com os Exames 1–30 prossegue através dos ficheiros estruturados em `original/extraido/`; a validação semântica pergunta a pergunta permanece distinta da comparação textual. Não foram incluídas coimas nem sanções.
 
 ## Originalidade e validação
 Perguntas redigidas de forma original, com ênfase em cenários que combinam mais de uma regra.
@@ -67,7 +67,7 @@ Extraídas de `original/referencia/sinais.pdf`, a 600 ppp e sem a legenda (a leg
 | Pergunta | Sinal (designação no PDF) | Página | Imagem |
 |---|---|---|---|
 | 2, 15, 16 | Semáforo de três luzes (Quadro III, sinais luminosos) | 20 | `public/sinais/temp-semaforo-tres-luzes.png` |
-| 14 | M1 Aproximação de estrada com prioridade (Quadro XII, sinais de cedência de passagem) | 52 | `public/sinais/M1-cedencia-de-passagem-pdf.png` |
+
 | 19 | D67 Cancela (Quadro IV, sinais de perigo) | 24 | `public/sinais/D67-cancela-pdf.png` |
 | 24 | M2 Paragem obrigatória (Quadro XII) | 52 | `public/sinais/M2-paragem-obrigatoria-pdf.png` |
 
