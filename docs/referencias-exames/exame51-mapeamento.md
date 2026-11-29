@@ -10,31 +10,31 @@ Conteúdo original do ESTRADA, não extraído do APK. Exame integrador avançado
 ## Mapa das perguntas
 | Nº | Tema | Competência avaliada | Base legal |
 |---:|---|---|---|
-| 1 | Prioridade e emergência | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 66.º, n.ºs 1–3 |
-| 2 | Ambulância perante sinal vermelho | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
+| 1 | Marcas reflectivas em velocípedes | Reconhecer a obrigação de equipar os velocípedes com marcas reflectivas quando circulam na via pública. | Art. 91.º, n.º 6 |
+| 2 | Levantar a roda no arranque | Identificar a proibição de levantar a roda dianteira ou traseira no arranque ou em circulação. | Art. 93.º, n.º 1, al. d) |
 | 3 | Circulação de motociclos e velocípedes lado a lado | Aplicar a proibição geral de circular a par, com a excepção regulamentar da pista especial sem perigo ou embaraço. | Art. 93.º, n.º 1, al. e) |
 | 4 | Posicionamento dos velocípedes | Aplicar o dever de circular próximo das bermas ou passeios, mesmo quando existam várias filas no mesmo sentido. | Art. 93.º, n.º 2 |
 | 5 | Controlo do motociclo | Reconhecer a proibição de conduzir com as mãos fora do guiador, salvo para sinalizar manobra. | Art. 93.º, n.º 1, al. a) |
 | 6 | Transporte de carga em veículos de duas rodas | Reconhecer que a carga só pode ser transportada em atrelado ou caixa de carga. | Art. 95.º, n.º 1 |
-| 7 | Iluminação obrigatória nos motociclos | Reconhecer a obrigação permanente de iluminação e o uso da luz de cruzamento. | Art. 96.º, n.ºs 1 e 2 |
+| 7 | Avaria das luzes em auto-estrada | Aplicar a regra de imobilização imediata fora da faixa de rodagem quando as luzes avariam numa auto-estrada ou via reservada. | Art. 97.º, n.º 1, conjugado com art. 62.º, n.º 3 |
 | 8 | Criança em motociclo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 94.º, n.º 1 |
 | 9 | Objectos transportados em motociclo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 95.º, n.º 2 |
 | 10 | Carta de condutor profissional | Identificar a habilitação exigida para a prestação de serviços remunerados de transporte. | Art. 88.º, n.º 1 |
 | 11 | Direito à contraprova de álcool | Reconhecer o dever de notificar o resultado positivo e o direito de requerer contraprova imediata. | Art. 82.º, n.º 2 |
-| 12 | Carga acima do limite | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
+| 12 | Visibilidade do condutor e carga | Reconhecer que a disposição da carga não pode reduzir a visibilidade do condutor. | Art. 56.º, n.º 3, al. c) |
 | 13 | Carga e estabilidade | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
 | 14 | Sinal de cedência e peões | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
 | 15 | Ordem do agente e semáforo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 14.º, n.º 3 |
-| 16 | Amarelo e distância de paragem | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
+| 16 | Passagem de nível sem protecção | Aplicar a regra de segurança para iniciar a travessia quando a passagem de nível não tem protecção nem sinalização. | Art. 67.º, n.º 3 |
 | 17 | Impedimento temporário de conduzir | Aplicar o período de impedimento após resultado positivo e a excepção de prova requerida pelo condutor. | Art. 83.º, n.º 1 |
-| 18 | Impossibilidade de teste no ar expirado | Identificar as alternativas legais de colheita de sangue ou exame médico. | Art. 82.º, n.º 8 |
-| 19 | Passagem de nível | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 67.º, n.º 2 |
+| 18 | Suspeita de alteração do teste | Reconhecer que o agente pode determinar exame médico quando suspeite de meios que alterem momentaneamente o resultado. | Art. 82.º, n.º 7 |
+| 19 | Imobilização ou queda de carga em passagem de nível | Aplicar o dever de remover o obstáculo ou alertar os condutores ferroviários que se aproximem. | Art. 68.º, n.º 1 |
 | 20 | Condutor substituto após impedimento | Aplicar a excepção à imobilização/remoção quando um substituto consentido apresenta teste negativo. | Art. 84.º, n.º 3 |
-| 21 | Avaria das luzes num velocípede | Aplicar o dever de conduzir à mão o velocípede quando as luzes avariam. | Art. 97.º, n.º 2 |
+| 21 | Pés fora dos pedais | Identificar a proibição de circular com os pés fora dos pedais ou apoios. | Art. 93.º, n.º 1, al. b) |
 | 22 | Reboque de veículos de duas rodas | Reconhecer a proibição de os condutores de motociclos, ciclomotores e velocípedes se fazerem rebocar. | Art. 93.º, n.º 1, al. c) |
 | 23 | Proibição de lançar objectos para fora do veículo | Reconhecer a proibição de lançar objectos para o exterior durante a circulação. | Art. 78.º, n.º 3 |
-| 24 | Paragem em todas as direcções | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Código da Estrada, art. 39.º, n.º 3 |
-| 25 | Emissões e derrames do veículo | Aplicar a proibição de circulação com emissões excessivas ou derrame de óleo/substâncias. | Art. 78.º, n.º 1 |
+| 24 | Saída de cruzamento após mudança do sinal | Aplicar a regra que permite sair de um cruzamento regulado por semáforos, sem embaraçar o sentido autorizado. | Art. 69.º, n.º 2 |
+| 25 | Transporte de materiais pulverulentos | Reconhecer a obrigação de cobrir materiais pulverulentos e inertes para evitar que se espalhem pelo ar ou solo. | Art. 64.º, n.º 2 |
 
 ## Distribuição das respostas correctas
 - A: 7
@@ -50,7 +50,7 @@ Todas as perguntas usam `imagem: null`. Os cenários são apresentados por texto
 ## Revisão normativa e limitações
 As perguntas foram confrontadas com a republicação do Código da Estrada disponibilizada pelo INATRO, incluindo regras sobre urgência, sinalização, carga, motociclos e velocípedes, fiscalização de álcool, impedimento de conduzir, habilitação profissional e poluição do veículo. As questões que mencionam sinais do Regulamento de Sinais de Trânsito usam apenas referências já documentadas nos mapas dos exames anteriores; a confirmação do regulamento em fonte oficial continua necessária.
 
-A auditoria de duplicações identificou sobreposições com os Exames 34–36, 45 e 48–50. Para reduzir repetições directas, as perguntas 3–7 e 21–22 foram substituídas por regras especiais de circulação, carga e iluminação de motociclos e velocípedes (arts. 93.º, 95.º–97.º). As perguntas 10, 11, 17, 18, 20, 23 e 25 também foram substituídas por competências dos arts. 78.º, 82.º–84.º e 88.º. Mantêm-se 25 perguntas e distribuição A=7/B=6/C=6/D=6. A comparação com os restantes exames 1–30 continua dependente da sua futura incorporação. O mapa regista esta limitação para a auditoria global. Não foram incluídas coimas nem sanções.
+A revisão cruzada dos Exames 31–51 confirmou repetições directas no Exame 51: as antigas perguntas 1 e 2 repetiam situações de prioridade de veículos de urgência; a 7 repetia a obrigação de luzes dos motociclos; a 12 repetia o limite de altura da carga; a 16 repetia o sinal amarelo; a 18 repetia o procedimento de teste de álcool em caso de impossibilidade; a 19 repetia a passagem de nível; a 21 repetia a avaria das luzes de velocípedes e ainda indicava uma resposta incompatível com a regra legal; a 24 repetia a paragem obrigatória em todas as direcções; e a 25 repetia emissões/derrames. Foram substituídas por regras distintas dos arts. 64.º, n.º 2; 67.º, n.º 3; 68.º, n.º 1; 69.º, n.º 2; 82.º, n.º 7; 91.º, n.º 6; 93.º, n.º 1, als. b) e d); 97.º, n.º 1, conjugado com art. 62.º, n.º 3; e 56.º, n.º 3, al. c). Mantêm-se 25 perguntas e a distribuição A=7/B=6/C=6/D=6. A comparação com os Exames 1–30 prossegue através dos ficheiros estruturados em `original/extraido/`; a validação semântica pergunta a pergunta permanece distinta da comparação textual. Não foram incluídas coimas nem sanções.
 
 ## Originalidade e validação
 Perguntas redigidas de forma original, com ênfase em cenários que combinam mais de uma regra.

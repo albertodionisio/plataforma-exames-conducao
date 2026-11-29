@@ -8,34 +8,34 @@ window.EXAMES[51] = [
     "numero": 1,
     "tema": "Prioridade e emergência",
     "dificuldade": "difícil",
-    "enunciado": "Uma ambulância devidamente identificada aproxima-se numa via congestionada. O que devem fazer os restantes condutores?",
+    "enunciado": "Um velocípede circula numa via pública. Que equipamento reflector deve ter?",
     "imagem": null,
     "opcoes": [
-      "Aumentar a velocidade para a acompanhar.",
-      "Manter a posição porque a ambulância deve esperar.",
-      "Facilitar a passagem, encostando o mais possível à esquerda e ocupando a berma se necessário, salvo as excepções legais.",
-      "Seguir atrás da ambulância para aproveitar a passagem."
+      "É suficiente usar roupa clara durante o dia.",
+      "Só precisa de reflector na roda traseira.",
+      "Deve estar equipado com marcas reflectivas sempre que circule na via pública.",
+      "A obrigação aplica-se apenas aos motociclos."
     ],
     "correta": 2,
-    "explicacao": "Os condutores devem ceder passagem aos veículos em serviço de urgência; em vias congestionadas devem encostar o mais possível à esquerda, podendo ocupar a berma, salvo auto-estradas e vias com corredores próprios. (Art. 66.º, n.ºs 1–3)."
+    "explicacao": "Os velocípedes devem estar equipados com marcas reflectivas sempre que circulem na via pública."
   },
   {
     "numero": 2,
     "tema": "Ambulância perante sinal vermelho",
     "dificuldade": "difícil",
-    "enunciado": "Uma ambulância em missão urgente, com sinais regulamentares activos, aproxima-se de um semáforo vermelho. Pode atravessar sem parar?",
+    "enunciado": "Um motociclista levanta a roda dianteira durante o arranque. Como é avaliada esta manobra?",
     "imagem": {
       "descricao": "Semáforo de três luzes: vermelha em cima, amarela ao meio e verde em baixo",
       "src": "public/sinais/temp-semaforo-tres-luzes.png"
     },
     "opcoes": [
-      "Deve suspender a marcha perante o vermelho e só pode prosseguir depois de tomar as devidas precauções.",
-      "Pode atravessar à velocidade máxima.",
-      "Tem prioridade absoluta e não precisa de observar o cruzamento.",
-      "Deve desligar os sinais de emergência."
+      "É proibido levantar a roda dianteira ou traseira no arranque ou em circulação.",
+      "É permitido quando a via está livre.",
+      "É permitido apenas a baixa velocidade.",
+      "É permitido se o condutor usar capacete."
     ],
     "correta": 0,
-    "explicacao": "Mesmo em missão urgente, o condutor deve suspender a marcha perante o vermelho e só pode prosseguir depois de tomar as devidas precauções. (Art. 65.º, n.º 2, al. a))."
+    "explicacao": "Os condutores de motociclos, ciclomotores e velocípedes não podem levantar a roda dianteira ou traseira no arranque ou durante a circulação."
   },
   {
     "numero": 3,
@@ -101,16 +101,16 @@ window.EXAMES[51] = [
     "numero": 7,
     "tema": "Iluminação obrigatória nos motociclos",
     "dificuldade": "difícil",
-    "enunciado": "Um motociclo circula durante o dia, com boa visibilidade. Que regra especial deve cumprir quanto às luzes?",
+    "enunciado": "Um motociclo sofre uma avaria nas luzes quando circula numa auto-estrada. O que deve fazer o condutor?",
     "imagem": null,
     "opcoes": [
-      "Pode circular sem luzes se usar roupa reflectora.",
-      "Só precisa de ligar as luzes fora das localidades.",
-      "Deve utilizar apenas as luzes de presença quando houver trânsito.",
-      "Deve manter os dispositivos de iluminação e sinalização luminosa em uso, circulando com a luz de cruzamento acesa."
+      "Pode continuar até à próxima saída se ligar os máximos.",
+      "Deve seguir pela berma até encontrar uma oficina.",
+      "Pode continuar se usar os indicadores de mudança de direcção.",
+      "Deve imobilizar imediatamente o veículo fora da faixa de rodagem."
     ],
     "correta": 3,
-    "explicacao": "Nos motociclos, triciclos, quadriciclos e ciclomotores, o uso dos dispositivos de sinalização luminosa e iluminação é obrigatório em qualquer circunstância; motociclos e ciclomotores devem transitar com a luz de cruzamento acesa. (Art. 96.º, n.ºs 1 e 2)."
+    "explicacao": "Quando as luzes avariam numa auto-estrada ou via reservada a automóveis e motociclos, o veículo deve ser imediatamente imobilizado fora da faixa de rodagem."
   },
   {
     "numero": 8,
@@ -176,16 +176,16 @@ window.EXAMES[51] = [
     "numero": 12,
     "tema": "Carga acima do limite",
     "dificuldade": "difícil",
-    "enunciado": "Um camião transporta carga a 4,5 m de altura, medida a partir do solo, sem autorização especial. Qual é a conclusão geral?",
+    "enunciado": "A carga de um camião está disposta de modo a reduzir a visibilidade do condutor. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "É permitido se a estrada for larga.",
-      "A carga excede a altura máxima geral de 4,3 m prevista no Código e não deve circular assim.",
-      "É permitido se o condutor circular devagar.",
-      "A altura só importa em auto-estradas."
+      "Pode prosseguir se reduzir a velocidade.",
+      "Não deve iniciar a marcha enquanto a carga reduzir a visibilidade do condutor.",
+      "Basta fixar a carga com cordas.",
+      "Pode prosseguir se ligar as luzes de perigo."
     ],
     "correta": 1,
-    "explicacao": "A disposição da carga não deve exceder a altura de 4,3 m a contar do solo. (Art. 56.º, n.º 3, al. f))."
+    "explicacao": "A disposição da carga deve assegurar que a visibilidade do condutor não seja reduzida."
   },
   {
     "numero": 13,
@@ -242,19 +242,19 @@ window.EXAMES[51] = [
     "numero": 16,
     "tema": "Amarelo e distância de paragem",
     "dificuldade": "difícil",
-    "enunciado": "A luz amarela acende quando o veículo está tão próximo que não consegue parar sem perigo. O que pode fazer?",
+    "enunciado": "Uma passagem de nível não tem protecção nem sinalização. Quando pode o condutor iniciar a travessia?",
     "imagem": {
       "descricao": "Semáforo de três luzes: vermelha em cima, amarela ao meio e verde em baixo",
       "src": "public/sinais/temp-semaforo-tres-luzes.png"
     },
     "opcoes": [
-      "Parar bruscamente dentro do cruzamento.",
-      "Fazer marcha atrás.",
-      "Acelerar sem observar os outros utentes.",
-      "Prosseguir, se não puder parar em condições de segurança."
+      "Pode atravessar se não vir barreiras.",
+      "Pode atravessar se ouvir o sinal sonoro cessar.",
+      "Pode atravessar depois de olhar apenas para a esquerda.",
+      "Só pode iniciar a travessia depois de confirmar que não se aproxima qualquer veículo ferroviário."
     ],
     "correta": 3,
-    "explicacao": "A luz amarela proíbe a entrada, excepto quando o veículo já está muito perto e não pode parar em condições de segurança. (Regulamento, art. 17.º, n.º 1, al. b))."
+    "explicacao": "Numa passagem de nível sem protecção ou sinalização, o condutor só pode iniciar a travessia depois de se certificar de que não se aproxima qualquer veículo ferroviário."
   },
   {
     "numero": 17,
@@ -275,34 +275,34 @@ window.EXAMES[51] = [
     "numero": 18,
     "tema": "Impossibilidade de teste no ar expirado",
     "dificuldade": "difícil",
-    "enunciado": "Durante uma fiscalização, não é possível realizar a prova de álcool no ar expirado. Qual procedimento alternativo prevê o Código?",
+    "enunciado": "Durante uma fiscalização, o agente suspeita que foram usados meios capazes de alterar momentaneamente o resultado do teste de álcool. Que medida pode determinar?",
     "imagem": null,
     "opcoes": [
-      "O examinando deve ser submetido a colheita de sangue para análise ou, se a isso se recusar, a exame médico em estabelecimento oficial de saúde.",
-      "O condutor fica automaticamente dispensado de qualquer exame.",
-      "O agente deve estimar a taxa de álcool apenas pela aparência do condutor.",
-      "A prova é substituída obrigatoriamente por declaração de duas testemunhas."
+      "Submeter o examinando a exame médico.",
+      "Dispensar o condutor por falta de aparelho.",
+      "Considerar automaticamente negativo o resultado.",
+      "Aplicar apenas uma multa, sem qualquer exame."
     ],
     "correta": 0,
-    "explicacao": "Quando não for possível realizar a prova no ar expirado, o examinando deve ser submetido a colheita de sangue para análise ou, se se recusar, a exame médico em estabelecimento oficial de saúde. (Art. 82.º, n.º 8)."
+    "explicacao": "Quando existam suspeitas de utilização de meios que possam alterar momentaneamente o resultado do teste, o agente pode determinar um exame médico."
   },
   {
     "numero": 19,
     "tema": "Passagem de nível",
     "dificuldade": "difícil",
-    "enunciado": "As barreiras de uma passagem de nível estão em movimento para fechar a via. O condutor deve:",
+    "enunciado": "Um veículo fica imobilizado numa passagem de nível ou a sua carga cai sobre a via. O que deve o condutor fazer?",
     "imagem": {
       "descricao": "Sinal de perigo de cancela: triângulo com borda vermelha e o desenho de uma barreira de passagem de nível",
       "src": "public/sinais/D67-cancela-pdf.png"
     },
     "opcoes": [
-      "Acelerar para passar antes de fecharem.",
-      "Parar e não entrar na passagem enquanto os meios de protecção estiverem atravessados ou em movimento.",
-      "Parar sobre os carris e esperar.",
-      "Contornar a barreira pela berma."
+      "Abandonar o veículo e afastar-se sem sinalizar.",
+      "Promover a remoção imediata ou, se isso não for possível, alertar os condutores ferroviários que se aproximem.",
+      "Aguardar dentro do veículo pela abertura da passagem.",
+      "Ligar apenas as luzes de cruzamento."
     ],
     "correta": 1,
-    "explicacao": "O condutor não deve entrar na passagem de nível enquanto os meios de protecção estejam atravessados na via ou em movimento. (Art. 67.º, n.º 2)."
+    "explicacao": "O condutor deve promover a remoção imediata do veículo ou da carga; se não for possível, deve tomar medidas para que os condutores ferroviários que se aproximem percebam o obstáculo."
   },
   {
     "numero": 20,
@@ -323,16 +323,16 @@ window.EXAMES[51] = [
     "numero": 21,
     "tema": "Avaria das luzes num velocípede",
     "dificuldade": "difícil",
-    "enunciado": "Um ciclista detecta que as luzes do velocípede deixaram de funcionar durante a noite. Como deve proceder?",
+    "enunciado": "Um ciclista circula com os pés fora dos pedais enquanto mantém a marcha. Qual é a regra?",
     "imagem": null,
     "opcoes": [
-      "Continuar a pedalar devagar, sem qualquer alteração.",
-      "Ligar a lanterna do telemóvel e continuar a circular normalmente.",
-      "Deve conduzir o velocípede à mão enquanto as luzes estiverem avariadas.",
-      "Circular apenas pela faixa central da estrada."
+      "É proibido seguir com os pés fora dos pedais.",
+      "É permitido se o velocípede circular devagar.",
+      "É permitido nas descidas.",
+      "É permitido quando não existirem outros veículos."
     ],
     "correta": 0,
-    "explicacao": "Em caso de avaria nas luzes, os velocípedes devem ser conduzidos à mão. (Art. 97.º, n.º 2)."
+    "explicacao": "Os condutores de velocípedes não podem seguir com os pés fora dos pedais."
   },
   {
     "numero": 22,
@@ -368,33 +368,33 @@ window.EXAMES[51] = [
     "numero": 24,
     "tema": "Paragem em todas as direcções",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento, todas as vias têm o sinal da imagem. Dois veículos chegam em momentos diferentes. Como se determina a prioridade?",
+    "enunciado": "Um veículo fica imobilizado dentro de um cruzamento regulado por semáforos e o sinal muda para vermelho. Como pode sair?",
     "imagem": {
       "descricao": "Sinal de paragem obrigatória: octógono vermelho com a palavra STOP",
       "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
     },
     "opcoes": [
-      "Pelo tamanho dos veículos.",
-      "Pela velocidade máxima de cada veículo.",
-      "Pelo veículo que vem da esquerda.",
-      "Pela ordem sucessiva de chegada."
+      "Deve permanecer parado até o sinal voltar a verde.",
+      "Deve fazer marcha atrás imediatamente.",
+      "Pode sair sem qualquer precaução.",
+      "Pode sair do cruzamento, desde que não embarace o trânsito que circula no sentido autorizado."
     ],
     "correta": 3,
-    "explicacao": "Quando existe sinal de paragem obrigatória em todas as direcções, a prioridade é determinada pela ordem sucessiva de chegada. (Código da Estrada, art. 39.º, n.º 3)."
+    "explicacao": "O condutor que ficou imobilizado num cruzamento ou entroncamento regulado por sinalização luminosa pode sair, mesmo que o sinal já não autorize a entrada, desde que não embarace os utentes que circulam no sentido em que o trânsito está aberto."
   },
   {
     "numero": 25,
     "tema": "Emissões e derrames do veículo",
     "dificuldade": "difícil",
-    "enunciado": "Um veículo circula a emitir fumos ou gases acima dos limites regulamentares e apresenta um derrame de óleo na via. Qual é a regra aplicável?",
+    "enunciado": "Um veículo transporta materiais pulverulentos ou inertes. Como deve ser acondicionada a carga?",
     "imagem": null,
     "opcoes": [
-      "A circulação é proibida quando o veículo emite fumos ou gases acima dos limites regulamentares ou derrama óleo ou outras substâncias.",
-      "A circulação é permitida se o veículo tiver inspecção periódica válida.",
-      "O condutor só deve actuar quando o derrame atingir uma localidade.",
-      "A situação é permitida desde que o veículo mantenha a velocidade reduzida."
+      "Deve ser coberta com lona ou oleado de dimensões adequadas para evitar que se espalhe pelo ar ou pelo solo.",
+      "Pode ser transportada sem cobertura se o veículo circular devagar.",
+      "Basta reduzir a quantidade transportada.",
+      "A cobertura só é necessária quando chove."
     ],
     "correta": 0,
-    "explicacao": "É proibido o trânsito de veículos com motor que emitam fumos ou gases em quantidade superior à fixada em regulamento ou que derramem óleo ou quaisquer outras substâncias. (Art. 78.º, n.º 1)."
+    "explicacao": "Os materiais pulverulentos e inertes devem ser cobertos com oleados ou lonas de dimensões adequadas para evitar que se espalhem pelo ar ou pelo solo."
   }
 ];
