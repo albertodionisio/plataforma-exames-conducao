@@ -60,6 +60,8 @@ assert.match(app, /documento-download/);
 assert.ok(!index.includes("pdf.min.js"), "PDF.js não deve bloquear o carregamento inicial do site.");
 assert.ok(app.includes('script.src = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"'), "PDF.js deve ser carregado apenas quando o documento é aberto.");
 assert.ok(app.includes("carregarPdfJs().then"), "O leitor deve aguardar o carregamento sob procura.");
+assert.ok(app.includes("var limite = window.setTimeout(function ()") && app.includes("}, 15000);"), "O carregamento de PDFs pesados deve ter limite de espera e fallback.");
+assert.ok(app.includes("tarefaPdf.destroy()"), "O processamento PDF deve ser cancelado quando exceder o limite.");
 assert.ok(app.includes("renderPagina(1)"), "A primeira página deve ser renderizada primeiro.");
 assert.ok(app.includes("carregarSeguinte(2)"), "As restantes páginas devem ser processadas progressivamente.");
 assert.ok(app.includes("window.setTimeout(function ()"), "O processamento das páginas seguintes deve ceder tempo ao navegador.");
