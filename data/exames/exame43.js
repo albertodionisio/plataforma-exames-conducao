@@ -327,7 +327,7 @@ window.EXAMES[43] = [
     "imagem": null,
     "opcoes": [
       "Ter apenas um máximo dianteiro, sem mínimos à frente nem luz de travagem traseira, e manter os indicadores ligados.",
-      "Dois médios; ou um médio direito, dois mínimos dianteiros, presença direita e luz de travagem traseira, se obrigatória.",
+      "Dois médios; ou médio direito, dois mínimos dianteiros, luz de presença direita e travagem traseira, se obrigatória.",
       "Ter apenas as luzes interiores e os indicadores de mudança de direcção, sem médios, mínimos ou luzes de presença exteriores.",
       "Ter duas luzes brancas dirigidas para a retaguarda e manter os máximos dianteiros acesos."
     ],
@@ -371,7 +371,7 @@ window.EXAMES[43] = [
     "enunciado": "Durante o dia, um motociclista circula numa estrada com boa visibilidade. Que regra especial deve cumprir quanto à utilização dos dispositivos de iluminação?",
     "imagem": null,
     "opcoes": [
-      "Manter os médios acesos; os dispositivos luminosos são obrigatórios em qualquer circunstância.",
+      "Manter os médios acesos; a iluminação é obrigatória em qualquer circunstância.",
       "Só deve utilizar luzes depois do anoitecer, excepto se a visibilidade diminuir durante o dia.",
       "Pode circular sem qualquer dispositivo luminoso se a estrada estiver seca.",
       "Deve utilizar apenas as luzes de perigo."
