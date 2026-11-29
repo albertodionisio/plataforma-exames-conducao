@@ -6,8 +6,8 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: iluminação, visibi
 
 - **Fonte primária:** Código da Estrada da República de Moçambique, republicação disponibilizada no portal oficial do INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf
 - **Diploma de aprovação:** Decreto-Lei n.º 1/2011, publicado no Boletim da República n.º 12, I Série, de 23 de Março de 2011; registo bibliográfico oficial da Imprensa Nacional: https://www.inm.gov.mz/pt-br/content/br-n%C2%BA-12-de-230311-boletim-da-rep%C3%BAblica-i-serie
-- **Artigos usados:** 28.º, 59.º, 60.º, 61.º, 62.º, 63.º e 96.º.
-- **Páginas impressas do PDF:** artigo 28.º — p. 9; artigos 59.º e 60.º — p. 23; artigos 61.º a 63.º — pp. 24–25; artigo 96.º — p. 39.
+- **Artigos usados:** 28.º, 59.º, 60.º, 61.º, 62.º, 63.º, 96.º e 97.º.
+- **Páginas impressas do PDF:** artigo 28.º — p. 9; artigos 59.º e 60.º — p. 23; artigos 61.º a 63.º — pp. 24–25; artigos 96.º e 97.º — p. 39.
 - **Imagens:** as 25 perguntas usam `imagem: null`. Não foram identificadas imagens indispensáveis para avaliar estas regras; não foram associadas imagens decorativas ou sem correspondência legal.
 
 ## Mapa das perguntas
@@ -30,8 +30,8 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: iluminação, visibi
 | 14 | Luzes de presença em imobilização | Identificar o uso enquanto se aguarda a abertura de passagem de nível e em paragem/estacionamento em local escuro. | Art. 61.º, n.º 1, al. a) |
 | 15 | Utilização dos médios | Reconhecer situações de cruzamento com veículos, pessoas ou animais e seguimento a menos de 100 m. | Art. 61.º, n.º 1, al. b) |
 | 16 | Luzes de estrada | Identificar a regra para os restantes casos, sem afastar as limitações contra encandeamento. | Art. 61.º, n.º 1, al. c), e n.º 5 |
-| 17 | Luz de nevoeiro traseira | Reconhecer que a utilização depende das condições que a imponham e dos veículos equipados. | Art. 61.º, n.º 1, al. d) |
-| 18 | Uso injustificado das luzes de nevoeiro | Identificar a proibição de utilização quando as condições não o justificam. | Art. 61.º, n.º 2 |
+| 17 | Luz de nevoeiro traseira | Reconhecer que a utilização depende das condições que a imponham e dos veículos equipados, não devendo ser usada sem justificação. | Art. 61.º, n.º 1, al. d), e n.º 2 |
+| 18 | Avaria na iluminação de velocípede | Saber que, quando as luzes avariam, o velocípede deve ser conduzido à mão. | Art. 97.º, n.º 2 |
 | 19 | Transporte de mercadorias perigosas | Aplicar a obrigação especial de circular com médios acesos. | Art. 61.º, n.º 3 |
 | 20 | Proibição de máximos | Reconhecer as situações de proibição: cruzamento, distância inferior a 100 m do veículo precedente e imobilização. | Art. 61.º, n.º 5 |
 | 21 | Avaria dos dispositivos luminosos | Aplicar a proibição geral de circulação com avaria, ressalvadas as excepções legais. | Art. 62.º, n.ºs 1 e 2 |
@@ -51,7 +51,7 @@ A distribuição não segue uma sequência cíclica simples. As alternativas for
 
 ## Revisão normativa e pedagógica
 
-As perguntas foram construídas a partir dos dispositivos indicados no PDF oficial do INATRO. As explicações identificam o artigo e o número aplicável, distinguindo as funções das luzes, as condições de utilização, as proibições e as excepções em caso de avaria.
+As perguntas foram construídas a partir dos dispositivos indicados no PDF oficial do INATRO. Os enunciados apresentam situações concretas e as explicações ensinam a conduta adequada sem citar artigos; a correspondência normativa permanece neste mapa de rastreabilidade.
 
 A consulta confirma a correspondência com a republicação do Código da Estrada disponibilizada pelo INATRO e com o registo do Decreto-Lei n.º 1/2011 na Imprensa Nacional. **Não foi feita uma pesquisa exaustiva de todos os Boletins da República posteriores para determinar se houve alterações legislativas posteriores**; por isso, este trabalho não equivale a parecer jurídico nem certifica, por si só, a vigência integral de cada disposição na data de lançamento. Recomenda-se revisão por profissional competente antes da publicação comercial.
 
