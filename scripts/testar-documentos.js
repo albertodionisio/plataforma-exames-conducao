@@ -52,6 +52,8 @@ assert.ok(app.includes("link.download = ficheiro"));
 assert.ok(app.includes("link.click()"));
 assert.ok(app.includes("fallbackNativo"));
 assert.ok(app.includes("pdf-nativo"));
+assert.ok(app.includes("leitor alternativo permanece incorporado"), "O fallback deve permanecer dentro do espaço do documento.");
+assert.ok(!app.includes("Abrir o PDF no navegador"), "A consulta não deve encaminhar para um separador externo.");
 assert.ok(app.includes("download-accionado"));
 assert.ok(!app.includes("<iframe class='visualizador-pdf'"), "O leitor não deve depender do suporte PDF nativo do iframe.");
 assert.match(app, /documento-toolbar/);
