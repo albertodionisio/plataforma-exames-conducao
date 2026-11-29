@@ -98,7 +98,7 @@ window.EXAMES[39] = [
     "numero": 7,
     "tema": "Excepções à forma triangular",
     "dificuldade": "difícil",
-    "enunciado": "Ao estudar os sinais de perigo, encontra alguns que não têm a forma triangular habitual. Que excepções deve reconhecer?",
+    "enunciado": "Um condutor encontra sinais de perigo rectangulares e em forma de cruz. Quais são as excepções à forma triangular habitual?",
     "imagem": null,
     "opcoes": [
       "D75–D77 são rectangulares; D78 e D79 têm forma de cruz.",
