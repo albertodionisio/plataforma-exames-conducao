@@ -579,15 +579,28 @@
     if (pdfJsCarregamento) return pdfJsCarregamento;
     pdfJsCarregamento = new Promise(function (resolve, reject) {
       var script = document.createElement("script");
-      script.src = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+      // O leitor e o worker são servidos pelo mesmo domínio da ESTRADA-JB.
+      // O rewrite do Vercel encaminha estes ficheiros para a distribuição oficial
+      // do PDF.js, evitando bloqueios de CORS e dependência directa do navegador
+      // em relação ao domínio cdnjs.
+      script.src = "/vendor/pdfjs/pdf.min.js";
       script.async = true;
+      var limiteCarga = window.setTimeout(function () {
+        pdfJsCarregamento = null;
+        reject(new Error("O leitor PDF excedeu o tempo de carregamento."));
+      }, 12000);
       script.onload = function () {
+        window.clearTimeout(limiteCarga);
         if (window.pdfjsLib) resolve(window.pdfjsLib);
-        else reject(new Error("PDF.js não ficou disponível."));
+        else {
+          pdfJsCarregamento = null;
+          reject(new Error("PDF.js não ficou disponível."));
+        }
       };
       script.onerror = function () {
+        window.clearTimeout(limiteCarga);
         pdfJsCarregamento = null;
-        reject(new Error("Não foi possível carregar o leitor PDF."));
+        reject(new Error("Não foi possível carregar o leitor PDF da ESTRADA-JB."));
       };
       document.head.appendChild(script);
     });
@@ -634,7 +647,7 @@
     carregarPdfJs().then(function () {
       if (!paginas.isConnected) return null;
       window.pdfjsLib.GlobalWorkerOptions.workerSrc =
-        "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+        "/vendor/pdfjs/pdf.worker.min.js";
       var tarefaPdf = window.pdfjsLib.getDocument({
         url: caminho,
         rangeChunkSize: 65536
