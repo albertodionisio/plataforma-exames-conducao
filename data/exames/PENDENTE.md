@@ -359,7 +359,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-058 — Auditoria de duplicações nos Exames 40–50
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 09:44:13 UTC — ficheiros: data/exames/exame40.js a exame51.js, docs/referencias-exames/exame40-mapeamento.md a exame51-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 09:44:13 UTC — retoma autorizada pelo dono.
 - Parcial: execução interrompida temporariamente por prioridade expressa do dono para ajustar apenas a extensão textual das alternativas do Exame 1, sem alterar enunciados, respostas correctas, índices, explicações, imagens, temas, dificuldade ou sentido/contexto. A auditoria de duplicações dos Exames 40–51 fica por retomar exactamente do ponto registado abaixo.
 - Pedido: comparar os Exames 40–50 entre si e com os Exames 31–39, corrigindo repetições de perguntas ou competências demasiado semelhantes.
 - Pronto quando: as sobreposições relevantes forem corrigidas sem reduzir as 25 perguntas por exame; mapas pergunta-a-pergunta actualizados; distribuições de respostas preservadas; validador oficial/CI aprovado.

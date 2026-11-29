@@ -24,3 +24,10 @@
 ## Melhorias futuras — fora das tarefas activas
 
 - **APK — selector de orientação:** disponibilizar no cabeçalho as opções Automático, Vertical e Horizontal, guardando a preferência do utilizador. Não implementar na versão Web nesta fase.
+### FE-015 — Planos completos até ao Exame 51 e ordem aleatória por tentativa
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 09:44:13 UTC — ficheiros: app.js, config.js, lib/epay.js, public/assinaturas/planos.js, scripts/testar-fluxo.js, scripts/testar-assinaturas.js, REGRAS.md, docs/ESTRADA_Especificacao_Tecnica.md, docs/ESTADO-ATUAL.md, PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 09:44:13 UTC
+- Pedido: os planos Semanal Completo e Mensal Completo desbloqueiam os Exames 1–51, inclusive; os planos Básicos mantêm o limite 1–25 e o Free mantém 1–3. Em cada nova tentativa, embaralhar a ordem das 25 perguntas de forma independente por exame, mantendo a associação entre enunciado, imagem, alternativas, índice correcto e resposta do candidato.
+- Persistência: ao recarregar ou retomar uma tentativa activa, recuperar exactamente a mesma ordem, pergunta actual, respostas e prazo; após submissão, uma nova tentativa deve gerar uma nova ordem. A revisão pós-submissão deve respeitar a ordem efectivamente apresentada.
+- Compatibilidade: aceitar assinaturas completas existentes com `exams: 50` como legado, sem retirar acesso; novos checkouts completos passam a registar 51. Não alterar preços, duração, carência, credenciais, pagamentos Live nem serviços externos.
+- Pronto quando: catálogo, rota directa, cartões, backend de checkout e assinaturas existentes respeitam os limites; testes cobrem Básico, Completo 50/51, Free, nova tentativa, retoma/reload e revisão; CI aprovado; documentação e histórico actualizados.
+- Cuidados: preservar os 3 exames gratuitos; não alterar a pontuação, tempo ou conteúdo das perguntas; não publicar em produção nem activar ePay Live.
