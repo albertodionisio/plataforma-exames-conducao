@@ -41,12 +41,12 @@ window.EXAMES[43] = [
     "enunciado": "Ao anoitecer, um automóvel fica parado junto à berma e outro condutor aproxima-se pelo lado oposto. Que função cumprem as luzes de presença, também chamadas mínimos na parte dianteira?",
     "imagem": null,
     "opcoes": [
-      "Indicar que o condutor pretende mudar de direcção.",
+      "Indicar aos outros utentes que o condutor pretende mudar de direcção.",
       "Avisar que o veículo está a travar.",
-      "Assinalar a presença e a largura do veículo, visto de frente e da retaguarda.",
-      "Iluminar a estrada durante a marcha atrás."
+      "Iluminar a estrada para a retaguarda durante a marcha atrás.",
+      "Assinalar a presença e a largura do veículo, de frente e de trás."
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "As luzes de presença tornam visíveis a presença e a largura do veículo quando observado de frente e de trás. Na parte dianteira, estas luzes também são conhecidas como mínimos."
   },
   {
@@ -57,11 +57,11 @@ window.EXAMES[43] = [
     "imagem": null,
     "opcoes": [
       "Iluminar a via a pelo menos 100 metros.",
-      "Assinalar a presença do veículo quando está estacionado.",
+      "Indicar aos outros utentes a intenção de mudar de direcção.",
       "Avisar os outros utentes de que o veículo está a travar.",
-      "Indicar aos outros utentes a intenção de mudar de direcção."
+      "Avisar os outros utentes de que o condutor pretende travar durante a marcha."
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Os indicadores de mudança de direcção avisam os outros utentes de que o condutor pretende virar ou mudar de direcção. O sinal informa a intenção, mas não dá prioridade nem dispensa a verificação de segurança."
   },
   {
@@ -71,8 +71,8 @@ window.EXAMES[43] = [
     "enunciado": "Depois de uma avaria, um automóvel fica imobilizado num local onde representa perigo para os restantes utentes. Como funcionam as luzes de perigo que o condutor deve accionar?",
     "imagem": null,
     "opcoes": [
-      "O funcionamento simultâneo de todos os indicadores de mudança de direcção.",
-      "O acendimento apenas dos faróis máximos.",
+      "Accionamento simultâneo de todos os indicadores de mudança de direcção.",
+      "Acender apenas os faróis máximos e manter os indicadores desligados durante a marcha.",
       "O funcionamento exclusivo das luzes de travagem.",
       "O acendimento alternado das luzes de presença dianteiras."
     ],
@@ -101,9 +101,9 @@ window.EXAMES[43] = [
     "enunciado": "Um condutor selecciona a marcha atrás para sair de um lugar de estacionamento. Para que serve a luz que se acende na retaguarda do veículo?",
     "imagem": null,
     "opcoes": [
-      "Assinalar que o veículo está a mudar de direcção.",
+      "Assinalar que o veículo vai mudar de direcção ou deslocar-se para outra faixa.",
       "Indicar que o condutor está a travar.",
-      "Iluminar a estrada para a retaguarda e avisar que o veículo faz ou vai fazer marcha atrás.",
+      "Iluminar a estrada atrás e avisar que o veículo vai fazer marcha atrás.",
       "Substituir as luzes de presença durante a noite."
     ],
     "correta": 2,
@@ -131,8 +131,8 @@ window.EXAMES[43] = [
     "enunciado": "Durante uma viagem, surge nevoeiro intenso e os outros condutores têm dificuldade em distinguir o automóvel. Em que condições se destinam a ser utilizadas as luzes de nevoeiro?",
     "imagem": null,
     "opcoes": [
-      "Em caso de nevoeiro intenso ou de outra situação de redução significativa da visibilidade.",
-      "Sempre que o veículo circule numa rua iluminada.",
+      "Com nevoeiro intenso ou outra redução significativa da visibilidade.",
+      "Sempre que o veículo circule numa rua iluminada, mesmo quando a visibilidade é boa.",
       "Apenas para indicar uma mudança de direcção.",
       "Sempre que o condutor pretenda estacionar."
     ],
@@ -147,7 +147,7 @@ window.EXAMES[43] = [
     "imagem": null,
     "opcoes": [
       "As duas luzes são permitidas em qualquer veículo, desde que sejam pouco intensas.",
-      "As duas utilizações são proibidas, com as excepções expressamente previstas para certos dispositivos, como a marcha atrás e a iluminação da matrícula traseira.",
+      "Ambas são proibidas, salvo excepções como a marcha atrás e a iluminação da matrícula.",
       "A luz vermelha à frente é permitida, mas a branca atrás é sempre proibida.",
       "A luz branca atrás é permitida em qualquer circunstância, mas a vermelha à frente não."
     ],
@@ -179,7 +179,7 @@ window.EXAMES[43] = [
       "Continuar sem luzes, porque ainda é dia.",
       "Ligar apenas a iluminação interior do veículo.",
       "Usar exclusivamente os máximos em todas as situações.",
-      "Utilizar as luzes adequadas, porque a obrigação também se aplica quando as condições meteorológicas tornam a visibilidade insuficiente."
+      "Ligar as luzes adequadas à visibilidade reduzida."
     ],
     "correta": 3,
     "explicacao": "A utilização das luzes também é obrigatória durante o dia quando chuva intensa, nevoeiro, fumo, pó ou outras condições tornam a visibilidade insuficiente. O condutor deve escolher as luzes adequadas à situação."
@@ -221,7 +221,7 @@ window.EXAMES[43] = [
     "enunciado": "À noite, um condutor aproxima-se de veículos em sentido contrário e de peões que circulam junto à estrada. Que luz deve utilizar para evitar incomodar ou encandear os outros utentes?",
     "imagem": null,
     "opcoes": [
-      "Luzes de estrada em qualquer circunstância.",
+      "Luzes de estrada, mesmo quando podem encandear quem vem em sentido contrário.",
       "Apenas luzes de presença.",
       "Luzes de cruzamento, também conhecidas como médios.",
       "Luzes de marcha atrás."
@@ -251,7 +251,7 @@ window.EXAMES[43] = [
     "enunciado": "Um automóvel equipado com luz de nevoeiro traseira atravessa uma zona de nevoeiro ou de outra condição ambiental que reduz muito a visibilidade. Quando pode utilizar essa luz?",
     "imagem": null,
     "opcoes": [
-      "Quando as condições meteorológicas ou ambientais o imponham, nos veículos que devam estar equipados com ela.",
+      "Quando as condições ambientais o exigirem.",
       "Sempre que circule atrás de outro automóvel, mesmo com boa visibilidade.",
       "Apenas durante o estacionamento em parques iluminados.",
       "Sempre que o condutor pretenda indicar uma ultrapassagem."
@@ -299,7 +299,7 @@ window.EXAMES[43] = [
       "É permitido, desde que a estrada esteja seca.",
       "É permitido apenas se o veículo da frente for pesado.",
       "É obrigatório para garantir maior alcance de iluminação.",
-      "É proibido utilizar os máximos nessas situações e também durante a paragem ou detenção da marcha."
+      "É proibido usar máximos nessas situações."
     ],
     "correta": 3,
     "explicacao": "Os máximos não devem ser usados durante o cruzamento com outros veículos, quando se segue a menos de 100 metros do veículo precedente nem durante a paragem ou detenção da marcha. Nessas situações, podem encandear os outros condutores."
@@ -311,7 +311,7 @@ window.EXAMES[43] = [
     "enunciado": "Antes de iniciar uma viagem, um condutor verifica que um dos dispositivos obrigatórios de iluminação ou sinalização do automóvel está avariado. Qual é a regra geral para a circulação nessa situação?",
     "imagem": null,
     "opcoes": [
-      "É proibido circular com a avaria, sem prejuízo das situações excepcionais expressamente previstas na lei.",
+      "Em regra, é proibido circular com essa avaria.",
       "Pode circular normalmente, desde que seja durante o dia.",
       "Pode circular sem qualquer restrição se o condutor ligar os máximos.",
       "A circulação é sempre permitida quando a avaria afecta apenas uma luz."
@@ -326,10 +326,10 @@ window.EXAMES[43] = [
     "enunciado": "Um automóvel apresenta uma avaria nas luzes e o condutor pretende deslocá-lo apenas nas condições excepcionais permitidas. Qual das seguintes combinações de dispositivos permite essa circulação?",
     "imagem": null,
     "opcoes": [
-      "Ter apenas um máximo dianteiro e nenhuma luz de presença.",
-      "Dispor de dois médios; ou de um médio do lado direito, dois mínimos à frente, um indicador de presença do lado direito e uma luz de travagem à retaguarda, quando obrigatória.",
-      "Ter apenas as luzes interiores e os indicadores de mudança de direcção.",
-      "Ter duas luzes brancas dirigidas para a retaguarda."
+      "Ter apenas um máximo dianteiro, sem mínimos à frente nem luz de travagem traseira, e manter os indicadores ligados.",
+      "Dois médios; ou um médio direito, dois mínimos dianteiros, presença direita e luz de travagem traseira, se obrigatória.",
+      "Ter apenas as luzes interiores e os indicadores de mudança de direcção, sem médios, mínimos ou luzes de presença exteriores.",
+      "Ter duas luzes brancas dirigidas para a retaguarda e manter os máximos dianteiros acesos."
     ],
     "correta": 1,
     "explicacao": "A circulação excepcional exige que o veículo mantenha os dispositivos mínimos indicados na alternativa correcta. A excepção não elimina a obrigação de reparar a avaria e não permite circular sem as condições de segurança previstas."
@@ -371,8 +371,8 @@ window.EXAMES[43] = [
     "enunciado": "Durante o dia, um motociclista circula numa estrada com boa visibilidade. Que regra especial deve cumprir quanto à utilização dos dispositivos de iluminação?",
     "imagem": null,
     "opcoes": [
-      "Deve circular com a luz de cruzamento acesa; os dispositivos de iluminação e sinalização luminosa são obrigatórios em qualquer circunstância.",
-      "Só deve utilizar luzes depois do anoitecer.",
+      "Manter os médios acesos; os dispositivos luminosos são obrigatórios em qualquer circunstância.",
+      "Só deve utilizar luzes depois do anoitecer, excepto se a visibilidade diminuir durante o dia.",
       "Pode circular sem qualquer dispositivo luminoso se a estrada estiver seca.",
       "Deve utilizar apenas as luzes de perigo."
     ],
