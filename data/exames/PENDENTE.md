@@ -360,7 +360,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-065 — Reformular o Exame 38 (situações, sem artigos)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 14:12 UTC+02 — ficheiros: data/exames/exame38.js, docs/referencias-exames/exame38-mapeamento.md, scripts/auditar-estilo.js, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 14:12 UTC+02
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 14:12 UTC+02 — ficheiros: data/exames/exame38.js, docs/referencias-exames/exame38-mapeamento.md, scripts/auditar-estilo.js, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 14:15 UTC+02
 - Pedido: reescrever as 25 perguntas e explicações do Exame 38 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame38.js` e `docs/referencias-exames/exame38-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 38`.
@@ -369,7 +369,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-066 — Reformular o Exame 39 (situações, sem artigos)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 14:12 UTC+02 — ficheiros: data/exames/exame39.js, docs/referencias-exames/exame39-mapeamento.md, scripts/auditar-estilo.js, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 14:12 UTC+02
+- Estado: LIVRE
 - Pedido: reescrever as 25 perguntas e explicações do Exame 39 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame39.js` e `docs/referencias-exames/exame39-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 39`.
