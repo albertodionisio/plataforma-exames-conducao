@@ -1,8 +1,8 @@
 # Estado actual do projecto ESTRADA-JB
 
-**Actualizado:** 27 de Novembro de 2026  
+**Actualizado:** 29 de Novembro de 2026  
 **Branch de referência:** `feat/firebase-full-migration`  
-**Commit funcional validado:** `b3e72828c9e74c0b1102f671bac62b8b881224a7`  
+**Commit funcional validado:** `c252c9106f8cdef9b10a64f5e8f5c35ef4a2cc27`  
 **Produção:** não publicada; `main` não foi alterada nesta fase.
 
 Este documento é a fonte central do estado operacional. Registos históricos e anexos datados continuam preservados; quando divergirem, prevalece este documento e o código da branch indicada.
@@ -24,10 +24,11 @@ Este documento é a fonte central do estado operacional. Registos históricos e 
 | Idempotência do checkout | Reforçada e testada automaticamente | Chave por tentativa/conta, referência determinística UUIDv8, reutilização da mesma chave na ePay e recuperação de pedidos falhados ou presos em criação há mais de 2 minutos. |
 | Assinaturas | Activação transaccional | Subscrição associada ao UID que iniciou o checkout; callbacks repetidos não prolongam duas vezes a validade. |
 | Catálogo de exames | 51 exames | 25 perguntas por exame; 3 gratuitos; Básicos 1–25; Completos 1–51. Assinaturas completas legadas com `exams: 50` mantêm acesso; novos checkouts registam 51. |
-| Experiência de exame | Validada pelo proprietário no Preview | Imagens, navegação, cronómetro, avaliação e resultado foram confirmados; a ordem aleatória por tentativa e a persistência da ordem estão em validação automatizada nesta branch. |
-| CI — exames | SUCCESS | Run `45949323808`, commit `38083921`; incluiu o teste de fluxo com a asserção de imagem corrigida. |
-| CI — Firebase | SUCCESS | Run `45949604987`, commit `b3e72828`; inclui testes ePay/idempotência, email, configuração, telefone e Auth/Firestore Emulator. |
-| Preview Vercel | READY | Deployment `dpl_AH9K5qUVJf5bCQpSm4gLLQZwmVzy`, commit `b3e72828`. |
+| Auditoria de conteúdo — Etapa 5 | Parcial; não concluída | Estrutura dos 51 exames confirmada. 20 exames (9–14 e 17–30) coincidem textualmente e na resposta correcta com o APK; os exames 1–8 e 15–16 exigem revisão semântica adicional. A auditoria cruzada detectou duplicações nos Exames 31–39 fora do âmbito DADOS-058; o Exame 51 foi revisto e as repetições detectadas foram substituídas. |
+| Experiência de exame | Parcialmente validada | Imagens, navegação, cronómetro, avaliação e resultado foram confirmados pelo proprietário; embaralhamento por tentativa, persistência após reload e revisão foram aprovados em CI. Falta a confirmação visual do proprietário no Preview actualizado. |
+| CI — exames | SUCCESS | Run `46250486204`, commit `c252c910`; inclui acesso 1–51, compatibilidade de assinaturas antigas, ordem aleatória, retoma, revisão e Exame 5. |
+| CI — Firebase | SUCCESS | Run `46250486231`, commit `c252c910`; integração e testes Firebase/ePay aprovados. |
+| Preview Vercel | READY | Deployment `dpl_Gsg1CWgy1cfKw1JhJieTEPTnR4TX`, commit `c252c910`; URL estável da branch `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`. |
 | Produção Web/Android | Não lançada | Não houve merge para `main`, publicação de regras Firestore ou activação de ePay live. |
 
 ## Autenticação e dados

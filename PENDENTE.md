@@ -1,6 +1,6 @@
 # PENDENTE — geral e interface
 
-> **Estado actualizado em 2026-11-28:** o Vercel é a plataforma de hospedagem e Preview da ESTRADA-JB. O Netlify foi abandonado e não constitui uma tarefa pendente. A FE-014 está concluída e registada em `HISTORICO.md`. A FE-001 está em validação final: adaptação Web por dimensões e orientação automática implementada em CSS; falta confirmar CI e validação visual/interactiva no Preview. Não alterar ficheiros reservados por outras tarefas.
+> **Estado actualizado em 2026-11-29:** o Vercel é a plataforma de hospedagem e Preview da ESTRADA-JB. O Netlify foi abandonado e não constitui uma tarefa pendente. A FE-014 está concluída e registada em `HISTORICO.md`. A FE-001 está em validação final: adaptação Web por dimensões e orientação automática implementada em CSS; falta confirmar CI e validação visual/interactiva no Preview. Não alterar ficheiros reservados por outras tarefas.
 
 ## Geral (GER-)
 
@@ -29,6 +29,6 @@
 - Pedido: os planos Semanal Completo e Mensal Completo desbloqueiam os Exames 1–51, inclusive; os planos Básicos mantêm o limite 1–25 e o Free mantém 1–3. Em cada nova tentativa, embaralhar a ordem das 25 perguntas de forma independente por exame, mantendo a associação entre enunciado, imagem, alternativas, índice correcto e resposta do candidato.
 - Persistência: ao recarregar ou retomar uma tentativa activa, recuperar exactamente a mesma ordem, pergunta actual, respostas e prazo; após submissão, uma nova tentativa deve gerar uma nova ordem. A revisão pós-submissão deve respeitar a ordem efectivamente apresentada.
 - Compatibilidade: aceitar assinaturas completas existentes com `exams: 50` como legado, sem retirar acesso; novos checkouts completos passam a registar 51. Não alterar preços, duração, carência, credenciais, pagamentos Live nem serviços externos.
-- Parcial (2026-11-29): código de acesso, compatibilidade `exams: 50`/`51`, aleatoriedade persistente e testes publicados nos commits `c039a905`, `eb26d8f8`, `00a2e8c7` e `32d28102`. `Validar exames` run `46249638759` SUCCESS; cobre Semanal/Mensal Completo 1–51, Básico 1–25, Free 1–3, Exame 5, ordem aleatória, retoma e revisão. `Validar integração Firebase` ainda em execução na última consulta.
+- Parcial (2026-11-29): código de acesso, compatibilidade `exams: 50`/`51`, aleatoriedade persistente e testes publicados; última revisão de conteúdo no commit `c252c910`. Validar exames run `46250486204` SUCCESS e Validar integração Firebase run `46250486231` SUCCESS. Preview Vercel READY no deployment `dpl_Gsg1CWgy1cfKw1JhJieTEPTnR4TX`; falta confirmação visual do dono no Preview actualizado.
 - Pronto quando: catálogo, rota directa, cartões, backend de checkout e assinaturas existentes respeitam os limites; testes cobrem Básico, Completo 50/51, Free, nova tentativa, retoma/reload e revisão; CI aprovado; documentação e histórico actualizados.
 - Cuidados: preservar os 3 exames gratuitos; não alterar a pontuação, tempo ou conteúdo das perguntas; não publicar em produção nem activar ePay Live.
