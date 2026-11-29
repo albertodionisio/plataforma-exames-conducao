@@ -223,3 +223,9 @@
 - Verificação final: a comparação textual não encontrou duplicações fortes entre o Exame 51 e os Exames 31–50. CI Validar exames run 46250486204 — SUCCESS; CI Validar integração Firebase run 46250486231 — SUCCESS. Preview Vercel READY no deployment dpl_BzXBz91PnyZwT5byjbGnQELJKSmS. Implementação na branch feat/firebase-full-migration; sem alterações a main, produção ou pagamentos Live.
 - Fora do âmbito desta tarefa, a auditoria 31–39 entre si identificou pares duplicados/fortemente semelhantes: E32Q17/E33Q9, E33Q4/E39Q18, E33Q13/E39Q20, E35Q13/E35Q23 e E38Q8/E38Q9. Não foram alterados aqui; devem ser tratados separadamente e coordenados com DADOS-034 (Exame 33) e as tarefas LIVRE DADOS-065/066 (Exames 38/39).
 - A Etapa 5 global permanece PARCIAL: a revisão semântica de exames 1–8 e 15–16 e a resolução das duplicações 31–39 continuam pendentes.
+
+## DADOS-065 — Reformular o Exame 38 (situações, sem artigos) — CONCLUÍDA (2026-11-29)
+- As 25 perguntas passaram a apresentar situações do quotidiano; as explicações ensinam a conduta sem citar artigos ou diplomas. A base normativa permanece no mapa de rastreabilidade, incluindo a autorização exigida para cortejos na via pública.
+- Mantidos os temas e a ordem das 25 perguntas; clarificada a excepção de segurança quanto ao lado da faixa. Distribuição das respostas: A=6, B=6, C=7, D=6, sem padrão cíclico.
+- Auditoria scripts/auditar-estilo.js 38: artigos=0, «Segundo o Código»/expressões equivalentes=0, resposta correcta como única mais longa=3 (limite 6). Validador estrutural e workflow Validar exames run 46261527081 SUCCESS no commit 530a1e16.
+- Fontes oficiais do Código da Estrada (INATRO), arts. 5.º, 22.º, 32.º e 102.º–107.º, registadas no mapa. Sem alterações a imagens, regras de pontuação, tempo, pagamentos ou main.

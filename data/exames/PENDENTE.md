@@ -359,14 +359,6 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Parcial: ficheiro do exame e mapa publicados no commit `bf8f8b29db2b1e103a2476debea6a83ccedfbac5`. GitHub Actions aprovado no run 43449364995 (sintaxe JS, teste de assinaturas e validador oficial). A comparação com os Exames 31–51 identificou sobreposição de seis competências com o bloco de peões do Exame 44 (perguntas 1, 2, 6, 8, 9 e 25); o Exame 38 mantém-se como exame dedicado a peões e a substituição será feita no Exame 44, tarefa DADOS-045. A tarefa fica LIVRE para retomar depois dessa harmonização; teste funcional no navegador pelo dono continua pendente.
 
 
-## DADOS-065 — Reformular o Exame 38 (situações, sem artigos)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 14:12 UTC+02 — ficheiros: data/exames/exame38.js, docs/referencias-exames/exame38-mapeamento.md, scripts/auditar-estilo.js, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 14:15 UTC+02
-- Pedido: reescrever as 25 perguntas e explicações do Exame 38 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
-- Onde mexer: `data/exames/exame38.js` e `docs/referencias-exames/exame38-mapeamento.md`.
-- Medir antes e depois: `node scripts/auditar-estilo.js 38`.
-- Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
-- Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
-
 
 ## DADOS-066 — Reformular o Exame 39 (situações, sem artigos)
 - Estado: LIVRE
