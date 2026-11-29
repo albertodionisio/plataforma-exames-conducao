@@ -364,19 +364,19 @@ window.EXAMES[51] = [
     "numero": 24,
     "tema": "Paragem em todas as direcções",
     "dificuldade": "difícil",
-    "enunciado": "Numa intersecção com uma via de acesso para conversão à esquerda, como deve o condutor entrar na via adjacente?",
+    "enunciado": "Um veículo utilizado para vender artigos está estacionado num parque de estacionamento público devidamente assinalado. Esta utilização é permitida?",
     "imagem": {
       "descricao": "Sinal de paragem obrigatória: octógono vermelho com a palavra STOP",
       "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
     },
     "opcoes": [
-      "Deve entrar na via adjacente sem reduzir a velocidade.",
-      "Pode entrar mesmo que obrigue os outros veículos a travar.",
-      "Deve parar na via principal até surgir uma abertura.",
-      "Deve regular a velocidade para entrar na via adjacente sem perigo ou embaraço para os veículos que nela circulam."
+      "Sim, se o condutor permanecer dentro do veículo.",
+      "Sim, se estacionar por menos de quinze minutos.",
+      "Sim, se ligar as luzes de perigo.",
+      "Não. É proibido estacionar nesses parques veículos destinados à venda de artigos ou à publicidade."
     ],
     "correta": 3,
-    "explicacao": "Nas intersecções com vias de acesso para conversão, o condutor deve ajustar a velocidade para entrar na via adjacente sem perigo ou embaraço para os veículos que nela circulam."
+    "explicacao": "Nos parques e zonas de estacionamento é proibido estacionar veículos destinados à venda de quaisquer artigos ou à publicidade."
   },
   {
     "numero": 25,
