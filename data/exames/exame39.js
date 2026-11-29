@@ -8,22 +8,22 @@ window.EXAMES[39] = [
     "numero": 1,
     "tema": "Finalidade dos sinais de perigo",
     "dificuldade": "fácil",
-    "enunciado": "Ao aproximar-se de um sinal vertical de perigo, qual deve ser a atitude fundamental do condutor?",
+    "enunciado": "Ao conduzir numa estrada, encontra um sinal triangular que anuncia uma situação perigosa mais à frente. Como deve adaptar a sua condução?",
     "imagem": null,
     "opcoes": [
       "Aumentar a velocidade para sair rapidamente da zona.",
-      "Redobrar a atenção e adoptar prudência perante o perigo indicado.",
+      "Redobrar a atenção e conduzir com prudência.",
       "Parar sempre, mesmo que a via esteja livre.",
       "Ignorar o sinal quando não houver outros veículos."
     ],
     "correta": 1,
-    "explicacao": "Os sinais de perigo anunciam condições particularmente perigosas ou a possibilidade do seu aparecimento e impõem especial atenção e prudência. (Regulamento de Sinais de Trânsito, art. 24.º, n.º 1)."
+    "explicacao": "Os sinais de perigo avisam que existe ou pode surgir uma situação especialmente arriscada. Reduza a velocidade quando necessário e mantenha atenção redobrada."
   },
   {
     "numero": 2,
     "tema": "Forma dos sinais de perigo",
     "dificuldade": "fácil",
-    "enunciado": "Qual é a forma geral dos sinais verticais de perigo previstos no regulamento moçambicano?",
+    "enunciado": "Enquanto conduz numa estrada, aproxima-se de um sinal de perigo antes de uma curva. Qual é a forma que, em regra, deve reconhecer?",
     "imagem": null,
     "opcoes": [
       "Circular.",
@@ -32,13 +32,13 @@ window.EXAMES[39] = [
       "Rectangular em todos os casos."
     ],
     "correta": 2,
-    "explicacao": "A regra geral é a forma de triângulo equilátero, sem prejuízo das excepções expressamente previstas para alguns sinais. (Regulamento de Sinais de Trânsito, art. 24.º, n.º 2)."
+    "explicacao": "Os sinais de perigo têm, em regra, a forma de um triângulo equilátero. Há alguns sinais específicos com formas diferentes."
   },
   {
     "numero": 3,
     "tema": "Cores dos sinais de perigo",
     "dificuldade": "fácil",
-    "enunciado": "Na configuração geral dos sinais de perigo, que combinação de cores é prevista?",
+    "enunciado": "Ao aproximar-se de um sinal triangular de perigo durante a condução, observa a sua orla e os símbolos. Que combinação de cores identifica a configuração geral?",
     "imagem": null,
     "opcoes": [
       "Orla vermelha, fundo branco e símbolos ou inscrições a preto.",
@@ -47,13 +47,13 @@ window.EXAMES[39] = [
       "Fundo preto com orla amarela."
     ],
     "correta": 0,
-    "explicacao": "O regulamento estabelece, em regra, triângulo com orla vermelha, fundo branco e símbolos ou inscrições a preto. (Art. 24.º, n.º 2)."
+    "explicacao": "A configuração geral apresenta orla vermelha, fundo branco e símbolos ou inscrições a preto. Reconhecer estas cores ajuda a identificar rapidamente a categoria do sinal."
   },
   {
     "numero": 4,
     "tema": "Distância de colocação",
     "dificuldade": "média",
-    "enunciado": "Em regra, a que distância do perigo devem ser colocados os sinais verticais de perigo?",
+    "enunciado": "Durante uma viagem, encontra um sinal de perigo que avisa sobre uma situação arriscada mais à frente. A que distância costuma estar colocado do ponto indicado?",
     "imagem": null,
     "opcoes": [
       "Entre 10 e 30 metros.",
@@ -62,13 +62,13 @@ window.EXAMES[39] = [
       "Entre 120 e 400 metros."
     ],
     "correta": 3,
-    "explicacao": "Os sinais de perigo devem, em regra, ser colocados entre 120 e 400 metros do ponto a que se referem, sem prejuízo das excepções previstas no regulamento. (Regulamento de Sinais de Trânsito, art. 23.º, n.º 1)."
+    "explicacao": "Em regra, os sinais de perigo são colocados entre 120 e 400 metros do ponto a que se referem. A distância pode variar nas excepções previstas para determinados sinais e conforme as condições locais."
   },
   {
     "numero": 5,
     "tema": "D3 — estrada com prioridade",
     "dificuldade": "difícil",
-    "enunciado": "Para o sinal de perigo D3, «Estrada com prioridade», qual é a distância máxima de colocação indicada fora das localidades em relação ao cruzamento?",
+    "enunciado": "Fora de uma localidade, aproxima-se de um cruzamento e encontra o sinal D3, que anuncia uma estrada com prioridade. Qual é a distância máxima a que pode estar colocado?",
     "imagem": null,
     "opcoes": [
       "400 metros.",
@@ -77,73 +77,73 @@ window.EXAMES[39] = [
       "220 metros."
     ],
     "correta": 1,
-    "explicacao": "O sinal D3, que indica uma estrada com prioridade, deve ser colocado a uma distância máxima de 50 m fora das localidades e 25 m dentro delas, em relação ao cruzamento a que respeita. (Regulamento de Sinais de Trânsito, art. 23.º, n.º 1)."
+    "explicacao": "O sinal D3 deve ser colocado a uma distância máxima de 50 metros fora das localidades e de 25 metros dentro delas, em relação ao cruzamento. Esta colocação permite avisar o condutor perto do ponto onde deve ceder passagem."
   },
   {
     "numero": 6,
     "tema": "Leitura do sinal de perigo",
     "dificuldade": "média",
-    "enunciado": "Um sinal triangular anuncia uma curva perigosa. O que deve o condutor fazer ao aproximar-se?",
+    "enunciado": "Durante a condução, encontra um sinal triangular que anuncia uma curva perigosa. Como deve adaptar a velocidade antes de entrar nessa curva?",
     "imagem": null,
     "opcoes": [
       "Manter a velocidade e travar apenas dentro da curva.",
       "Ultrapassar antes de chegar à curva.",
-      "Adequar a velocidade e a condução às condições anunciadas, com especial prudência.",
+      "Reduzir a velocidade e conduzir com prudência.",
       "Circular junto ao eixo da via para melhorar a visibilidade."
     ],
     "correta": 2,
-    "explicacao": "O sinal de perigo exige atenção e prudência; o condutor deve adaptar a condução ao risco indicado. (Regulamento, art. 24.º, n.º 1; Código da Estrada, art. 32.º)."
+    "explicacao": "O sinal anuncia uma curva perigosa, por isso deve reduzir a velocidade antes de entrar nela. Evite travagens bruscas ou manobras que possam provocar perda de controlo."
   },
   {
     "numero": 7,
     "tema": "Excepções à forma triangular",
     "dificuldade": "difícil",
-    "enunciado": "A regra triangular dos sinais de perigo admite excepções expressas. Qual das afirmações corresponde ao regulamento?",
+    "enunciado": "Durante a condução, encontra um sinal de perigo que não tem a forma triangular habitual. Que formas especiais deve reconhecer nos sinais D75 a D79?",
     "imagem": null,
     "opcoes": [
-      "Os sinais D75, D76 e D77 têm forma rectangular; D78 e D79 têm forma de cruz de Santo André.",
+      "D75–D77 são rectangulares; D78 e D79 têm forma de cruz.",
       "Todos os sinais de perigo de obras são circulares.",
       "Os sinais de perigo de passagem de nível são sempre quadrados.",
       "A forma depende apenas da dimensão do veículo."
     ],
     "correta": 0,
-    "explicacao": "O art. 24.º, n.º 2, identifica expressamente D75, D76 e D77 como rectangulares e D78 e D79 como cruz de Santo André."
+    "explicacao": "Os sinais D75, D76 e D77 são rectangulares. Os sinais D78 e D79 têm a forma de cruz de Santo André."
   },
   {
     "numero": 8,
     "tema": "M1 — aproximação de estrada com prioridade",
     "dificuldade": "média",
-    "enunciado": "O sinal M1, de aproximação de estrada com prioridade, indica ao condutor que:",
+    "enunciado": "Ao aproximar-se de um cruzamento, encontra o sinal M1 antes de entrar na intersecção. Como deve proceder perante os veículos da via que vai atravessar?",
     "imagem": null,
     "opcoes": [
       "Tem sempre prioridade sobre todos os veículos, incluindo os que circulam sobre carris.",
       "Deve parar obrigatoriamente em qualquer circunstância.",
       "A via termina imediatamente após o cruzamento.",
-      "Deve ceder passagem aos veículos da via com que se cruza, nos termos indicados pelo sinal."
+      "Deve ceder passagem aos veículos da via que vai atravessar."
     ],
     "correta": 3,
-    "explicacao": "O M1 indica a obrigação de ceder passagem aos veículos da via intersectada ou dar prioridade aos veículos sobre carris, conforme a situação. (Regulamento, art. 37.º, n.º 1)."
+    "explicacao": "O M1 avisa que deve ceder passagem aos veículos da via intersectada e respeitar a prioridade dos veículos sobre carris. Observe os dois sentidos antes de avançar."
   },
   {
     "numero": 9,
     "tema": "M2 — paragem obrigatória",
     "dificuldade": "fácil",
-    "enunciado": "Ao encontrar o sinal M2 de paragem obrigatória, o condutor deve:",
+    "enunciado": "Durante a aproximação a um cruzamento, encontra o sinal M2 colocado antes da entrada. O que deve fazer antes de prosseguir?",
     "imagem": null,
     "opcoes": [
       "Abranda apenas se observar outro veículo.",
-      "Parar antes de entrar no cruzamento e só avançar quando for seguro.",
+      "Parar antes do cruzamento e avançar só em segurança.",
       "Parar depois de atravessar o cruzamento.",
       "Prosseguir se estiver a circular devagar."
     ],
     "correta": 1,
-    "explicacao": "O M2 impõe paragem antes de entrar no cruzamento e a marcha só deve ser retomada quando o condutor se certificar de que é seguro. (Regulamento, art. 37.º, n.º 1)."
+    "explicacao": "O M2 obriga a parar antes de entrar no cruzamento. Só retome a marcha depois de confirmar que a entrada é segura."
   },
   {
     "numero": 10,
     "tema": "M3 — passagem estreita",
     "dificuldade": "média",
-    "enunciado": "O sinal M3, «Dar prioridade nas passagens estreitas», determina que o condutor:",
+    "enunciado": "Numa passagem estreita em que apenas um veículo consegue passar de cada vez, encontra o sinal M3 do seu lado. A quem deve ceder passagem?",
     "imagem": null,
     "opcoes": [
       "Tem prioridade sobre os veículos que vêm em sentido contrário.",
@@ -152,231 +152,231 @@ window.EXAMES[39] = [
       "Deve parar sempre durante um minuto."
     ],
     "correta": 2,
-    "explicacao": "O M3 indica a obrigação de ceder passagem aos veículos que transitam em sentido contrário na passagem estreita. (Regulamento, art. 37.º, n.º 1)."
+    "explicacao": "O M3 obriga a ceder passagem aos veículos que circulam em sentido contrário na passagem estreita. Aguarde num local seguro até poder passar sem conflito."
   },
   {
     "numero": 11,
     "tema": "M4 — prioridade na passagem estreita",
     "dificuldade": "média",
-    "enunciado": "Qual é a indicação transmitida pelo sinal M4, «Prioridade nas passagens estreitas»?",
+    "enunciado": "Ao aproximar-se de uma passagem estreita, vê o sinal M4 colocado antes da entrada. Que indicação recebe sobre a prioridade de passagem?",
     "imagem": null,
     "opcoes": [
-      "O condutor tem prioridade na passagem estreita, sem deixar de actuar com prudência.",
+      "Indica que tem prioridade na passagem estreita.",
       "O condutor deve inverter o sentido de marcha.",
       "A passagem está reservada a peões.",
       "É obrigatório ceder passagem a todos os veículos em sentido contrário."
     ],
     "correta": 0,
-    "explicacao": "O M4 indica que o condutor tem prioridade na passagem estreita. A prioridade não elimina o dever geral de prudência. (Regulamento, art. 37.º, n.º 1)."
+    "explicacao": "O M4 indica que tem prioridade na passagem estreita. Mesmo assim, avance com prudência e confirme que o outro veículo compreendeu a situação."
   },
   {
     "numero": 12,
     "tema": "M5 — estrada com prioridade",
     "dificuldade": "média",
-    "enunciado": "O sinal M5, «Estrada com prioridade», informa que:",
+    "enunciado": "Ao circular numa estrada identificada pelo sinal M5, aproxima-se de um cruzamento com outra via. Que informação recebe sobre a prioridade?",
     "imagem": null,
     "opcoes": [
       "A estrada está encerrada ao trânsito.",
       "A velocidade máxima deixa de se aplicar.",
       "Todos os veículos devem parar em cada entroncamento.",
-      "Os veículos que circulam na via sinalizada têm prioridade nos termos do regime aplicável."
+      "A via sinalizada tem prioridade sobre as outras."
     ],
     "correta": 3,
-    "explicacao": "O M5 indica prioridade para os condutores que circulam na via onde o sinal está colocado. (Regulamento, art. 37.º, n.º 1)."
+    "explicacao": "O M5 indica que os veículos que circulam naquela estrada têm prioridade. Continue atento à sinalização e aos restantes utentes."
   },
   {
     "numero": 13,
     "tema": "M6 — prioridade na rotunda",
     "dificuldade": "fácil",
-    "enunciado": "Ao aproximar-se de uma rotunda sinalizada com M6, o condutor deve:",
+    "enunciado": "Ao aproximar-se de uma rotunda, encontra o sinal M6 antes da entrada. A quem deve dar passagem antes de entrar?",
     "imagem": null,
     "opcoes": [
       "Entrar sem observar o trânsito porque a rotunda dá prioridade a quem chega.",
-      "Dar prioridade aos veículos que já circulam na rotunda.",
+      "Aos veículos que já circulam na rotunda.",
       "Parar no centro da rotunda.",
       "Dar prioridade apenas aos veículos pesados."
     ],
     "correta": 1,
-    "explicacao": "O M6 determina que os condutores que se aproximam da rotunda cedam passagem aos veículos que já nela circulam. (Regulamento, art. 37.º, n.º 1; Código da Estrada, art. 39.º, n.º 1, al. d))."
+    "explicacao": "O M6 obriga quem se aproxima da rotunda a ceder passagem aos veículos que já circulam no seu interior. Entre apenas quando houver espaço seguro."
   },
   {
     "numero": 14,
     "tema": "Entrada numa rotunda",
     "dificuldade": "fácil",
-    "enunciado": "Sem prejuízo da sinalização existente, quem deve ceder passagem ao entrar numa rotunda?",
+    "enunciado": "Ao aproximar-se de uma rotunda, vê veículos a circular no seu interior e pretende entrar. Como deve proceder?",
     "imagem": null,
     "opcoes": [
-      "Os veículos que já circulam na rotunda.",
-      "O veículo que circula mais lentamente.",
-      "O condutor que pretende entrar na rotunda.",
-      "Apenas os motociclos que entram."
+      "Deve ceder passagem aos veículos que já circulam na rotunda.",
+      "Entrar sem ceder passagem, porque quem chega tem prioridade.",
+      "Dar prioridade apenas ao veículo que circula mais lentamente.",
+      "Ceder passagem apenas aos motociclos que já circulam na rotunda."
     ],
-    "correta": 2,
-    "explicacao": "O Código da Estrada determina que os condutores que entram numa rotunda devem ceder passagem. (Art. 39.º, n.º 1, al. d))."
+    "correta": 0,
+    "explicacao": "Quem pretende entrar numa rotunda deve ceder passagem aos veículos que já circulam nela. Aproxime-se com velocidade moderada e aguarde uma abertura segura."
   },
   {
     "numero": 15,
     "tema": "Sinal de paragem e segurança",
     "dificuldade": "média",
-    "enunciado": "Depois de parar perante um sinal de paragem obrigatória, o condutor verifica que a via transversal está livre. O que deve fazer?",
+    "enunciado": "Depois de parar perante o sinal M2, observa os dois sentidos da via transversal e confirma que estão livres. Em que momento pode avançar?",
     "imagem": null,
     "opcoes": [
-      "Retomar a marcha apenas depois de confirmar que a entrada é segura.",
+      "Avançar só depois de confirmar que é seguro.",
       "Aguardar obrigatoriamente cinco minutos.",
       "Avançar sem observar os outros sentidos.",
       "Desligar o motor e sair do veículo."
     ],
     "correta": 0,
-    "explicacao": "O sinal M2 exige paragem e proíbe retomar a marcha até o condutor se certificar de que é seguro fazê-lo. (Regulamento, art. 37.º, n.º 1)."
+    "explicacao": "Depois de parar, pode avançar quando confirmar que não cria perigo nem obriga outros utentes a travar. A paragem obrigatória não dispensa observar novamente a via."
   },
   {
     "numero": 16,
     "tema": "Prevalência dos sinais verticais",
     "dificuldade": "média",
-    "enunciado": "Uma regra geral de trânsito parece permitir uma manobra, mas um sinal vertical válido no local proíbe-a. Qual deve ser respeitado?",
+    "enunciado": "Ao chegar a um local, percebe que um sinal vertical apresenta uma indicação diferente da regra geral de trânsito. Que indicação deve cumprir?",
     "imagem": null,
     "opcoes": [
       "A regra geral, porque é sempre superior à sinalização.",
       "A indicação de outro condutor.",
       "A preferência do veículo mais rápido.",
-      "O sinal vertical, que prevalece sobre as regras gerais de trânsito."
+      "Deve obedecer ao sinal vertical."
     ],
     "correta": 3,
-    "explicacao": "As prescrições resultantes dos sinais prevalecem sobre as regras gerais; na hierarquia da sinalização, os sinais verticais prevalecem sobre as marcas rodoviárias. (Código da Estrada, art. 14.º, n.ºs 1 e 2)."
+    "explicacao": "As prescrições dos sinais prevalecem sobre as regras gerais de trânsito. Entre os sinais, os verticais prevalecem sobre as marcas rodoviárias, sem prejuízo da hierarquia aplicável aos restantes tipos de sinalização."
   },
   {
     "numero": 17,
     "tema": "Ordem de agente de trânsito",
     "dificuldade": "fácil",
-    "enunciado": "Um agente regulador de trânsito dá uma ordem que contraria um sinal vertical existente. O condutor deve:",
+    "enunciado": "Enquanto se aproxima de um cruzamento, um agente de trânsito dá-lhe uma ordem diferente da indicada pelo sinal vertical. A quem deve obedecer?",
     "imagem": null,
     "opcoes": [
       "Obedecer ao sinal vertical e ignorar o agente.",
-      "Obedecer à ordem do agente regulador de trânsito.",
+      "Deve obedecer ao agente de trânsito.",
       "Escolher a indicação que lhe pareça mais conveniente.",
       "Esperar que outro veículo decida primeiro."
     ],
     "correta": 1,
-    "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições dos sinais e sobre as regras de trânsito. (Código da Estrada, art. 14.º, n.º 3)."
+    "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre os sinais e as regras gerais. Cumpra a indicação do agente, mantendo sempre a atenção à segurança."
   },
   {
     "numero": 18,
     "tema": "Paragem obrigatória em todas as vias",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento, todas as vias têm sinais de paragem obrigatória. Como se determina a prioridade entre os veículos?",
+    "enunciado": "Vários condutores chegam quase ao mesmo tempo a um cruzamento onde todas as entradas têm sinal de paragem obrigatória. Como se determina a ordem de passagem?",
     "imagem": null,
     "opcoes": [
       "Pela dimensão dos veículos.",
       "Pela velocidade com que chegaram.",
-      "Pela ordem sucessiva de chegada dos veículos.",
+      "Pela ordem sucessiva de chegada.",
       "Pela preferência do veículo que vem da esquerda."
     ],
     "correta": 2,
-    "explicacao": "Quando há sinais de paragem obrigatória em todas as direcções, a prioridade procede-se pela ordem sucessiva de chegada. (Código da Estrada, art. 39.º, n.º 3)."
+    "explicacao": "Quando todas as vias têm sinal de paragem obrigatória, a passagem é feita pela ordem sucessiva de chegada dos veículos. Não avance apenas por considerar que chegou primeiro; confirme a sequência e a segurança."
   },
   {
     "numero": 19,
     "tema": "Saída de propriedade privada",
     "dificuldade": "média",
-    "enunciado": "Um condutor sai de um caminho particular para entrar numa estrada pública. Perante os veículos que nela circulam, deve:",
+    "enunciado": "Está a sair de um parque de estacionamento ou caminho particular para entrar numa estrada com trânsito. Que cuidado deve ter antes de entrar?",
     "imagem": null,
     "opcoes": [
-      "Ceder passagem antes de entrar na via.",
+      "Ceder passagem antes de entrar na estrada.",
       "Avançar porque se apresenta pela direita.",
       "Exigir que os veículos da estrada parem.",
       "Entrar primeiro se ligar o indicador de mudança de direcção."
     ],
     "correta": 0,
-    "explicacao": "Devem ceder passagem os condutores que saem de um prédio ou caminho particular. (Código da Estrada, art. 39.º, n.º 1, al. a))."
+    "explicacao": "Quem sai de um prédio, parque, zona de abastecimento ou caminho particular deve ceder passagem ao trânsito da estrada. Entre apenas quando a via estiver livre."
   },
   {
     "numero": 20,
     "tema": "Mudança de direcção à direita",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento, um condutor pretende virar à direita e encontra, em sentido contrário, um veículo que segue em frente. Quem deve ceder passagem?",
+    "enunciado": "Num cruzamento, pretende virar à direita enquanto um veículo que vem em sentido contrário segue em frente. Qual dos condutores deve ceder passagem?",
     "imagem": null,
     "opcoes": [
       "O veículo que segue em frente.",
-      "O veículo que pretende virar à direita.",
+      "O condutor que pretende virar à direita.",
       "O veículo que circula mais devagar.",
       "O veículo que chegou primeiro, em qualquer situação."
     ],
     "correta": 1,
-    "explicacao": "Na situação descrita, quem pretende mudar de direcção para a direita deve ceder passagem aos veículos em sentido contrário que seguem em frente ou viram à esquerda. (Art. 39.º, n.º 1, al. c))."
+    "explicacao": "Quem pretende virar à direita deve ceder passagem ao veículo que vem em sentido contrário e segue em frente ou vira à esquerda. Aguarde até poder completar a manobra sem cortar a trajectória desse veículo."
   },
   {
     "numero": 21,
     "tema": "M11 — paragem obrigatória com particularidade para virar à esquerda",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento com o sinal M11, o condutor pretende mudar de direcção para a esquerda. Qual é a particularidade prevista no regulamento?",
+    "enunciado": "Numa intersecção, encontra o sinal M11 e pretende virar à esquerda. Em que condições pode efectuar a manobra sem parar?",
     "imagem": null,
     "opcoes": [
       "Pode seguir em frente sem parar, desde que buzine.",
       "Deve parar sempre e ceder passagem apenas aos veículos que vêm da esquerda.",
       "Pode virar à esquerda sem parar, mesmo que atravesse a trajectória de peões.",
-      "Pode virar à esquerda sem efectuar a paragem imposta pelo sinal, mas deve ceder passagem aos peões e aos veículos que se apresentem à sua direita."
+      "Pode virar sem parar, mas deve ceder aos peões e a quem vem da direita."
     ],
     "correta": 3,
-    "explicacao": "O sinal M11 impõe paragem antes de entrar no cruzamento, mas prevê a possibilidade de mudar de direcção para a esquerda sem parar, devendo o condutor ceder passagem aos peões e aos veículos que se apresentem à sua direita. (Regulamento de Sinais de Trânsito, art. 37.º, n.º 1)."
+    "explicacao": "O M11 obriga a parar antes de entrar no cruzamento, mas permite virar à esquerda sem efectuar essa paragem. Nessa situação, deve ceder passagem aos peões e aos veículos que se apresentem à sua direita."
   },
   {
     "numero": 22,
     "tema": "M7/M8 — paragem obrigatória e avance em obras",
     "dificuldade": "média",
-    "enunciado": "Numa zona de obras, o condutor encontra o sinal M7/M8 de «Paragem obrigatória e avance». Como deve proceder?",
+    "enunciado": "Ao passar por uma zona de obras, encontra o sinal M7 ou M8 e um operador a controlar a circulação alternada. Como deve proceder?",
     "imagem": null,
     "opcoes": [
       "Passar imediatamente, porque o sinal é apenas informativo.",
-      "Parar antes de entrar na zona protegida e avançar apenas quando o operador autorizar o seu sentido.",
+      "Parar e avançar só quando o operador autorizar.",
       "Ceder passagem apenas aos peões e prosseguir.",
       "Inverter o sentido de marcha sem aguardar instruções."
     ],
     "correta": 1,
-    "explicacao": "Os sinais M7 e M8 impõem a paragem antes da zona protegida; o avanço é regulado por operadores da empresa de obras, que coordenam os sentidos opostos. (Regulamento de Sinais de Trânsito, art. 37.º, n.º 1)."
+    "explicacao": "Pare antes de entrar na zona protegida pelo sinal. Só avance quando o operador autorizar a passagem no seu sentido."
   },
   {
     "numero": 23,
     "tema": "Veículos de tracção animal",
     "dificuldade": "difícil",
-    "enunciado": "Num cenário de cedência de passagem previsto no Código, como são tratados os condutores de velocípedes sem motor, veículos de tracção animal e animais?",
+    "enunciado": "Ao aproximar-se de um cruzamento, vê um velocípede sem motor, um veículo de tracção animal ou animais. Que regra de cedência se aplica a esses utentes?",
     "imagem": null,
     "opcoes": [
-      "Devem ceder passagem em todas as circunstâncias, sem excepção.",
-      "Têm sempre prioridade absoluta.",
-      "Devem ceder passagem nos termos da alínea e), ressalvada a situação legal de quem sai de parque, abastecimento, prédio ou caminho particular.",
-      "Não são abrangidos pelas regras de cedência."
+      "Devem ceder passagem sempre, sem qualquer excepção.",
+      "Têm prioridade sobre os veículos a motor em todos os cruzamentos.",
+      "Devem ceder aos veículos a motor, excepto quando estes saem de um local privado.",
+      "Não estão sujeitos a regras de cedência de passagem."
     ],
     "correta": 2,
-    "explicacao": "O art. 39.º, n.º 1, al. e), estabelece a cedência por estes utentes, com a ressalva expressa relativa aos condutores que saem dos locais indicados na alínea a)."
+    "explicacao": "Os condutores de velocípedes sem motor, veículos de tracção animal e animais devem ceder passagem aos veículos a motor, excepto quando estes saem de parque, zona de abastecimento, prédio ou caminho particular. Nessa situação, aplica-se a obrigação de cedência de quem sai desses locais."
   },
   {
     "numero": 24,
     "tema": "Veículo prioritário perante sinal vermelho ou STOP",
     "dificuldade": "difícil",
-    "enunciado": "Uma ambulância em missão urgente, devidamente assinalada, aproxima-se de um semáforo vermelho ou de um sinal de paragem obrigatória. Qual é o procedimento legal?",
+    "enunciado": "Uma ambulância em missão urgente, com a marcha devidamente assinalada, aproxima-se de um semáforo vermelho ou de um sinal STOP. Como deve proceder?",
     "imagem": null,
     "opcoes": [
-      "Deve suspender a marcha perante o sinal vermelho ou STOP e, depois de tomar as devidas precauções, pode prosseguir sem esperar que a sinalização mude.",
+      "Parar e só avançar após tomar as devidas precauções.",
       "Pode ignorar o sinal sem reduzir a velocidade.",
       "Tem de aguardar obrigatoriamente até o semáforo ficar verde, sem qualquer excepção.",
       "Deve buzinar e entrar imediatamente no cruzamento."
     ],
     "correta": 0,
-    "explicacao": "Mesmo os veículos prioritários em serviço urgente devem suspender a marcha perante o sinal luminoso vermelho ou o sinal de paragem obrigatória; depois de tomadas as devidas precauções, podem prosseguir sem esperar pela mudança da sinalização. (Código da Estrada, art. 15.º, n.º 2)."
+    "explicacao": "Mesmo em missão urgente, a ambulância deve parar perante o vermelho ou o sinal de paragem obrigatória. Depois de tomar as devidas precauções, pode prosseguir sem esperar pela mudança do sinal."
   },
   {
     "numero": 25,
     "tema": "Cruzamento congestionado",
     "dificuldade": "média",
-    "enunciado": "O condutor tem prioridade ou recebe autorização da sinalização para avançar, mas percebe que ficará parado no meio do cruzamento, bloqueando a circulação. O que deve fazer?",
+    "enunciado": "O trânsito está congestionado e, apesar de ter prioridade, percebe que ficará imobilizado dentro do cruzamento. O que deve fazer antes de entrar?",
     "imagem": null,
     "opcoes": [
       "Entrar, porque a prioridade elimina qualquer outra obrigação.",
       "Avançar até ao centro e esperar.",
       "Entrar apenas se os veículos atrás buzinarem.",
-      "Não entrar enquanto for previsível que ficará imobilizado no cruzamento e dificultará ou impedirá a passagem."
+      "Não entrar se puder ficar parado e bloquear o cruzamento."
     ],
     "correta": 3,
-    "explicacao": "O condutor não deve entrar num cruzamento ou entroncamento se for previsível que a intensidade do trânsito o obrigue a imobilizar-se no seu interior, dificultando ou impedindo a passagem. (Código da Estrada, art. 38.º, n.º 5)."
+    "explicacao": "Não entre no cruzamento se for previsível que ficará imobilizado no seu interior e bloqueará a passagem. Espere até existir espaço para atravessar completamente."
   }
 ];
