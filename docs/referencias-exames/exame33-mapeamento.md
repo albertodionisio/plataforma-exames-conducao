@@ -67,6 +67,6 @@ Extraídas de `original/referencia/sinais.pdf`, a 600 ppp e sem a legenda (a leg
 
 Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que depende a resposta, como no Exame 51 (DADOS-079). Enunciados, alternativas, respostas e explicações não foram alterados. Na P4, o mesmo quadro tem o sinal M10 «Paragem obrigatória em 4 vias»; usou-se o M2 para manter a coerência com a DADOS-079.
 
-**Perguntas opcionais (não tocadas; a decidir pelo dono):** P11 (peão junto à zona de travessia; existe o sinal G79); P18 (inversão de marcha e «sinal a proibir a inversão», sem sinal concreto); P24 (semáforo encoberto por veículo alto, a pergunta é sobre a distância e não sobre a indicação do semáforo); P25 (anúncio que se pode confundir com um sinal, sem sinal concreto). As restantes perguntas não precisam de sinal.
+**Perguntas opcionais (decididas na DADOS-084, 2026-11-29):** P11, P18, P24 e P25 ficam sem imagem (regras gerais; a P24 depende da distância ao semáforo e não da sua indicação; a P25 não nomeia um sinal concreto). Motivo pergunta a pergunta em `docs/auditorias/sinais-exames-31-39.md`.
 
 **Nota de enunciado:** a P4 continua a dizer «sinal de paragem obrigatória». Na DADOS-079 (Exame 51, P14 e P24) a expressão passou a «o sinal da imagem». Cabe ao dono decidir se se faz o mesmo aqui.

@@ -80,6 +80,6 @@ Extraídas de `original/referencia/sinais.pdf`, a 600 ppp e sem a legenda (a leg
 
 Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que depende a resposta, como no Exame 51 (DADOS-079). Enunciados, alternativas, respostas e explicações não foram alterados.
 
-**Perguntas opcionais (não tocadas; a decidir pelo dono):** P4 (sinalização especial, sem sinal concreto); P5 e P16 (auto-estrada; existe o sinal G74); P8 (entrada em rotunda; existe o sinal M6 «Dar prioridade na rotunda»); P18 (sinalização de passagem de nível, sem sinal concreto); P22 (passagem de peões; existe o sinal G79); P25 (sinalização temporária contra sinal permanente, sem sinal concreto). As restantes perguntas não precisam de sinal.
+**Perguntas opcionais (decididas na DADOS-084, 2026-11-29):** P4, P5, P8, P16, P18, P22 e P25 ficam sem imagem (regras gerais, sinalização sem sinal concreto, ou sinal que revelaria a resposta, como o M6 na P8). Motivo pergunta a pergunta em `docs/auditorias/sinais-exames-31-39.md`.
 
 **Nota de enunciado:** a P9 continua a dizer «sinais de paragem obrigatória». Na DADOS-079 (Exame 51, P14 e P24) a expressão passou a «o sinal da imagem». Cabe ao dono decidir se se faz o mesmo aqui.

@@ -64,4 +64,4 @@ Extraída de `original/referencia/sinais.pdf`, sem a legenda (a legenda dá o no
 
 Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que depende a resposta, como em DADOS-079 e DADOS-081, e só quando a pergunta o pede ou o indica (indicação do dono, 26/11/2026). Enunciado, alternativas, resposta e explicação não foram alterados.
 
-**Perguntas opcionais (não tocadas; a decidir pelo dono):** P10 (rotunda, parte central à direita) e P22 (ponte estreita), sem sinal concreto identificado; P19 (passagem de peões assinalada; o mapa do Exame 32 regista o sinal G79). São regras e não pedem o sinal. As restantes perguntas não precisam de sinal.
+**Perguntas opcionais (decididas na DADOS-084, 2026-11-29):** P10, P19 e P22 ficam sem imagem. São regras de circulação que não pedem um sinal concreto, ou em que o sinal revelaria a resposta. Motivo pergunta a pergunta em `docs/auditorias/sinais-exames-31-39.md`.

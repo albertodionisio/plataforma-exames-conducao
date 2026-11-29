@@ -243,7 +243,10 @@ window.EXAMES[39] = [
     "tema": "Sinal de paragem e segurança",
     "dificuldade": "média",
     "enunciado": "Depois de parar perante um sinal de paragem obrigatória, o condutor verifica que a via transversal está livre. O que deve fazer?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal octogonal vermelho com a palavra STOP.",
+      "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
+    },
     "opcoes": [
       "Retomar a marcha apenas depois de confirmar que a entrada é segura.",
       "Aguardar obrigatoriamente cinco minutos.",
@@ -288,7 +291,10 @@ window.EXAMES[39] = [
     "tema": "Paragem obrigatória em todas as vias",
     "dificuldade": "difícil",
     "enunciado": "Num cruzamento, todas as vias têm sinais de paragem obrigatória. Como se determina a prioridade entre os veículos?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal octogonal vermelho com a palavra STOP.",
+      "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
+    },
     "opcoes": [
       "Pela dimensão dos veículos.",
       "Pela velocidade com que chegaram.",
