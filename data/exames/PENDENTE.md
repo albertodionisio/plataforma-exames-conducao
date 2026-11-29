@@ -466,3 +466,10 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Resultado da análise (150 perguntas lidas): o Exame 39 já está na DADOS-080 (reserva de outra sessão, sem movimento desde 22/11; não é tocado aqui); os Exames 43 (luzes do veículo) e 44 (passageiros, carga e animais) não precisam de sinal; precisam os Exames 40, 41 e 42, que não têm nenhuma imagem.
 - Pronto quando: as perguntas que precisam de sinal têm `imagem` com o sinal do PDF, o validador passa, o mapa de cada exame regista pergunta, sinal (código, designação, página) e ficheiro, e as imagens carregam no navegador.
 - Cuidados: não alterar enunciados, alternativas, respostas nem explicações; reutilizar ficheiros já existentes em `public/sinais/` em vez de criar cópias; quando o número do sinal do PDF não coincidir com o da pergunta, não inventar imagem e assinalar no mapa.
+
+## DADOS-085 — Corrigir as frases sobre imagens nos mapas dos Exames 32 e 39
+- Estado: EM CURSO — Claude-MAPAS-32-39 — 2026-11-29 15:03 UTC — ficheiros: só `docs/referencias-exames/exame32-mapeamento.md` e `docs/referencias-exames/exame39-mapeamento.md` — último sinal: 2026-11-29 15:03 UTC — pedido pelo dono (29/11/2026): actualizar o que estiver desactualizado no contexto dos sinais
+- Pedido: os dois mapas ainda dizem que todas as perguntas usam `imagem: null`, o que deixou de ser verdade depois de DADOS-080 e DADOS-081 (Exame 32 tem 5 imagens: P9, P14, P17, P19, P21; Exame 39 tem 12: P5, P6, P8, P9, P10, P11, P12, P13, P15, P18, P21, P22).
+- Pronto quando: as frases dos dois mapas descrevem o estado real e remetem para a secção de sinais de cada mapa; nenhum dado de exame, enunciado ou imagem muda.
+- Cuidados: não tocar em `exame33-mapeamento.md` (reserva antiga DADOS-034, de 13/11, a aguardar decisão do dono), em `data/exames/*.js` nem nos Exames 40 a 42 (DADOS-082).
+
