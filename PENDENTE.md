@@ -4,7 +4,10 @@
 
 ## Geral (GER-)
 
-Sem tarefas gerais activas registadas neste ficheiro.
+### GER-031 — Correcção definitiva do PDF dos Sinais de Trânsito no leitor interno
+- Estado: EM CURSO — Claude-1 — 2026-11-29 06:55 UTC+02 — ficheiros: public/documentos/sinais-de-transito-otimizado.pdf, scripts/optimizar-pdf-sinais.py, scripts/testar-documentos.js, .github/workflows/optimizar-pdf-sinais.yml, .github/workflows/optimizar-sinais-pdf.yml, PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 06:55 UTC+02
+- Pedido do dono (2026-11-29): reduzir de forma segura o PDF dos Sinais (69 páginas) para abrir no leitor interno. Causa apurada: 99% do ficheiro são desenhos vectoriais; a compressão de imagens do Ghostscript não actua. Solução: reduzir a precisão decimal dos desenhos + linearizar, sem tocar no original (`original/referencia/sinais.pdf`).
+- Cuidados: sem merge para main, sem produção; não alterar pagamentos, Firebase Auth, subscrições nem exames. Outra sessão alterou hoje (06:00–06:18) o leitor e os workflows deste PDF: este trabalho só substitui a cópia optimizada e desactiva a re-geração por Ghostscript.
 
 ## Interface (FE-)
 
