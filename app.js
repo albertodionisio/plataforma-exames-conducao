@@ -674,19 +674,33 @@
         disableStream: false,
         disableRange: false
       });
-      // Alguns PDFs pesados podem deixar o leitor avançado à espera durante muito
-      // tempo sem rejeitar a promessa. Não deixar o ecrã preso indefinidamente:
-      // após 15 segundos, cancelar o processamento e entregar o PDF ao leitor nativo.
+      // GER-031: o limite deixa de ser um tempo total fixo (em ligações móveis lentas o
+      // descarregamento legítimo ultrapassa 15 s). Só se desiste quando NÃO há progresso
+      // durante 30 s; enquanto chegarem bytes, mostra-se a percentagem ao utilizador.
       return new Promise(function (resolve, reject) {
         var terminou = false;
-        var limite = window.setTimeout(function () {
-          if (terminou) return;
-          terminou = true;
-          if (tarefaPdf && typeof tarefaPdf.destroy === "function") {
-            tarefaPdf.destroy().catch(function () {});
+        var limite = null;
+        function armar() {
+          if (limite) window.clearTimeout(limite);
+          limite = window.setTimeout(function () {
+            if (terminou) return;
+            terminou = true;
+            if (tarefaPdf && typeof tarefaPdf.destroy === "function") {
+              tarefaPdf.destroy().catch(function () {});
+            }
+            reject(new Error("Sem progresso no carregamento do PDF durante 30 s (" + ultimoProgresso + "); a usar o visualizador nativo."));
+          }, 30000);
+        }
+        var ultimoProgresso = "nenhum byte recebido";
+        tarefaPdf.onProgress = function (p) {
+          if (terminou || !p) return;
+          ultimoProgresso = (p.loaded || 0) + " de " + (p.total || "?") + " bytes";
+          if (estadoPdf && estadoPdf.isConnected) {
+            estadoPdf.textContent = p.total ? "A descarregar o documento… " + Math.min(100, Math.round(p.loaded * 100 / p.total)) + "%" : "A descarregar o documento…";
           }
-          reject(new Error("O PDF demorou demasiado a preparar; a usar o visualizador nativo."));
-        }, 15000);
+          armar();
+        };
+        armar();
         tarefaPdf.promise.then(function (pdf) {
           if (terminou) return;
           terminou = true;

@@ -64,7 +64,7 @@ assert.ok(app.includes("\"/vendor/pdfjs/pdf.min.js\""), "PDF.js deve ser carrega
 assert.ok(app.includes('"/vendor/pdfjs/pdf.worker.min.js"'), "O worker PDF.js deve ser servido pelo domínio da própria plataforma.");
 assert.ok(vercel.rewrites.some(r => r.source === "/vendor/pdfjs/:path*" && r.destination === "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/:path*"), "O Vercel deve encaminhar os ficheiros oficiais do PDF.js pelo mesmo domínio.");
 assert.ok(app.includes("carregarPdfJs().then"), "O leitor deve aguardar o carregamento sob procura.");
-assert.ok(app.includes("var limite = window.setTimeout(function ()") && app.includes("}, 15000);"), "O carregamento de PDFs pesados deve ter limite de espera e fallback.");
+assert.ok(app.includes("tarefaPdf.onProgress") && app.includes("}, 30000);"), "O limite do PDF deve ser por falta de progresso (30 s) e não um tempo total fixo.");
 assert.ok(app.includes("tarefaPdf.destroy()"), "O processamento PDF deve ser cancelado quando exceder o limite.");
 assert.ok(app.includes("renderPagina(1)"), "A primeira página deve ser renderizada primeiro.");
 assert.ok(app.includes("carregarSeguinte(2)"), "As restantes páginas devem ser processadas progressivamente.");
