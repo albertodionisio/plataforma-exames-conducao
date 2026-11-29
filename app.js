@@ -642,7 +642,35 @@
       if (!paginas.isConnected) return null;
       window.pdfjsLib.GlobalWorkerOptions.workerSrc =
         "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
-      return window.pdfjsLib.getDocument({ url: caminho, rangeChunkSize: 65536 }).promise;
+      var tarefaPdf = window.pdfjsLib.getDocument({
+        url: caminho,
+        rangeChunkSize: 65536
+      });
+      // Alguns PDFs pesados podem deixar o leitor avançado à espera durante muito
+      // tempo sem rejeitar a promessa. Não deixar o ecrã preso indefinidamente:
+      // após 15 segundos, cancelar o processamento e entregar o PDF ao leitor nativo.
+      return new Promise(function (resolve, reject) {
+        var terminou = false;
+        var limite = window.setTimeout(function () {
+          if (terminou) return;
+          terminou = true;
+          if (tarefaPdf && typeof tarefaPdf.destroy === "function") {
+            tarefaPdf.destroy().catch(function () {});
+          }
+          reject(new Error("O PDF demorou demasiado a preparar; a usar o visualizador nativo."));
+        }, 15000);
+        tarefaPdf.promise.then(function (pdf) {
+          if (terminou) return;
+          terminou = true;
+          window.clearTimeout(limite);
+          resolve(pdf);
+        }).catch(function (erro) {
+          if (terminou) return;
+          terminou = true;
+          window.clearTimeout(limite);
+          reject(erro);
+        });
+      });
     }).then(function (pdf) {
       if (!pdf || !paginas.isConnected) return;
       var largura = Math.max(240, Math.min((paginas.clientWidth || window.innerWidth || 360) - 20, 900));
