@@ -216,7 +216,7 @@ async function testarSeloPlanoActivo(exames = 50) {
                           uid: utilizador.uid,
                           status: "active",
                           planCode: "monthly_full",
-                          exams,
+                          exams: exames,
                           startsAt: { toMillis: () => agora - 1000 },
                           endsAt: { toMillis: () => agora + 86400000 },
                           graceUntil: { toMillis: () => agora + 86400000 }
