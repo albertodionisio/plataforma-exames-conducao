@@ -42,8 +42,8 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: sinalização vertic
 ## Distribuição das respostas correctas
 
 - A: 6
-- B: 7
-- C: 6
+- B: 6
+- C: 7
 - D: 6
 
 A posição da resposta correcta não segue sequência cíclica. As alternativas foram redigidas para evitar que a resposta correcta seja sistematicamente a mais longa.
@@ -65,6 +65,6 @@ A comparação com os Exames 31–51 identificou sobreposições nas antigas per
 - 25 perguntas; quatro alternativas não vazias por pergunta; um índice correcto válido; explicação por pergunta.
 - Respostas correctas: A=6, B=7, C=6, D=6.
 - Todas as imagens são `null`.
-- Revisão estrutural e de estilo desta versão: 25 perguntas; quatro alternativas; índice correcto válido; distribuição A=7/B=7/C=5/D=6; artigos nos enunciados/explicações=0; expressões «Segundo o Código»=0; resposta correcta como única mais longa=5; enunciados curtos (até 90 caracteres)=0.
+- Revisão estrutural e de estilo desta versão: 25 perguntas; quatro alternativas; índice correcto válido; distribuição A=6/B=6/C=7/D=6; artigos nos enunciados/explicações=0; expressões «Segundo o Código»=0; resposta correcta como única mais longa=5; enunciados curtos (até 90 caracteres)=0.
 - Validador oficial `node scripts/validar-exames.js` e GitHub Actions desta versão: pendentes de confirmação no commit final.
 - Teste funcional em navegador: adiado por decisão do dono para uma verificação conjunta depois do Exame 51.
