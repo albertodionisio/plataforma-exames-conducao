@@ -193,7 +193,7 @@ const vm = require("node:vm");
     await new Promise(resolve=>setImmediate(resolve));
   }
 
-  assert.equal(name.textContent,"ESTRADA");
+  assert.equal(name.textContent,"ESTRADA-JB");
   assert.equal(typeof listeners.hashchange,"function");
   await definirSubscricao(null);
   await navegar("#/exames");
