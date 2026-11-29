@@ -69,7 +69,10 @@ window.EXAMES[39] = [
     "tema": "D3 — estrada com prioridade",
     "dificuldade": "difícil",
     "enunciado": "Fora de uma localidade, aproxima-se de um cruzamento e encontra o sinal D3, que anuncia uma estrada com prioridade. Qual é a distância máxima a que pode estar colocado?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal triangular de perigo com um triângulo de ponta para baixo e bordo vermelho no centro.",
+      "src": "public/sinais/D3-estrada-com-prioridade.png"
+    },
     "opcoes": [
       "50 metros.",
       "400 metros.",
@@ -84,7 +87,10 @@ window.EXAMES[39] = [
     "tema": "Leitura do sinal de perigo",
     "dificuldade": "média",
     "enunciado": "Durante a condução, encontra um sinal triangular que anuncia uma curva perigosa. Como deve adaptar a velocidade antes de entrar nessa curva?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal triangular de perigo com uma seta preta a curvar para a direita.",
+      "src": "public/sinais/D46-curva-a-direita.png"
+    },
     "opcoes": [
       "Manter a velocidade e travar apenas dentro da curva.",
       "Ultrapassar antes de chegar à curva.",
@@ -114,7 +120,10 @@ window.EXAMES[39] = [
     "tema": "M1 — aproximação de estrada com prioridade",
     "dificuldade": "média",
     "enunciado": "Ao aproximar-se de um cruzamento, encontra o sinal M1 antes de entrar na intersecção. Como deve proceder perante os veículos da via que vai atravessar?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal triangular de ponta para baixo, com bordo vermelho e fundo branco.",
+      "src": "public/sinais/M1-cedencia-de-passagem-pdf.png"
+    },
     "opcoes": [
       "Tem sempre prioridade sobre todos os veículos, incluindo os que circulam sobre carris.",
       "Deve ceder passagem aos veículos da via que vai atravessar.",
@@ -129,7 +138,10 @@ window.EXAMES[39] = [
     "tema": "M2 — paragem obrigatória",
     "dificuldade": "fácil",
     "enunciado": "Durante a aproximação a um cruzamento, encontra o sinal M2 colocado antes da entrada. O que deve fazer antes de prosseguir?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal octogonal vermelho com a palavra STOP.",
+      "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
+    },
     "opcoes": [
       "Abranda apenas se observar outro veículo.",
       "Parar antes do cruzamento e avançar só em segurança.",
@@ -144,7 +156,10 @@ window.EXAMES[39] = [
     "tema": "M3 — passagem estreita",
     "dificuldade": "média",
     "enunciado": "Numa passagem estreita em que apenas um veículo consegue passar de cada vez, encontra o sinal M3 do seu lado. A quem deve ceder passagem?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal redondo com bordo vermelho e duas setas verticais, uma vermelha pequena para cima e uma preta grande para baixo.",
+      "src": "public/sinais/M3-dar-prioridade-passagens-estreitas.png"
+    },
     "opcoes": [
       "Deve ceder passagem aos veículos que transitam em sentido contrário.",
       "Deve acelerar para entrar primeiro na passagem.",
@@ -159,7 +174,10 @@ window.EXAMES[39] = [
     "tema": "M4 — prioridade na passagem estreita",
     "dificuldade": "média",
     "enunciado": "Ao aproximar-se de uma passagem estreita, vê o sinal M4 colocado antes da entrada. Que indicação recebe sobre a prioridade de passagem?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal azul quadrado com duas setas verticais, uma branca para cima e uma vermelha para baixo.",
+      "src": "public/sinais/M4-prioridade-passagens-estreitas.png"
+    },
     "opcoes": [
       "A passagem está reservada a peões.",
       "O condutor deve inverter o sentido de marcha.",
@@ -174,7 +192,10 @@ window.EXAMES[39] = [
     "tema": "M5 — estrada com prioridade",
     "dificuldade": "média",
     "enunciado": "Ao circular numa estrada identificada pelo sinal M5, aproxima-se de um cruzamento com outra via. Que informação recebe sobre a prioridade?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Triângulo de ponta para baixo com bordo vermelho e, por baixo, um pequeno painel vermelho com um peão.",
+      "src": "public/sinais/M5-estrada-com-prioridade.png"
+    },
     "opcoes": [
       "A estrada está encerrada ao trânsito.",
       "A velocidade máxima deixa de se aplicar.",
@@ -189,7 +210,10 @@ window.EXAMES[39] = [
     "tema": "M6 — prioridade na rotunda",
     "dificuldade": "fácil",
     "enunciado": "Ao aproximar-se de uma rotunda, encontra o sinal M6 antes da entrada. A quem deve dar passagem antes de entrar?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal triangular de ponta para baixo com bordo vermelho e três setas pretas em círculo.",
+      "src": "public/sinais/M6-dar-prioridade-na-rotunda.png"
+    },
     "opcoes": [
       "Aos veículos que já circulam na rotunda.",
       "Entrar sem observar o trânsito porque a rotunda dá prioridade a quem chega.",
@@ -309,7 +333,10 @@ window.EXAMES[39] = [
     "tema": "M11 — paragem obrigatória com particularidade para virar à esquerda",
     "dificuldade": "difícil",
     "enunciado": "Numa intersecção, encontra o sinal M11 e pretende virar à esquerda. Em que condições pode efectuar a manobra sem parar?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal octogonal vermelho com STOP e, por baixo, um triângulo de ponta para baixo com uma seta preta a virar à esquerda.",
+      "src": "public/sinais/M11-paragem-obrigatoria-viragem-esquerda.png"
+    },
     "opcoes": [
       "Pode seguir em frente sem parar, desde que buzine.",
       "Pode virar sem parar, mas deve ceder aos peões e a quem vem da direita.",
@@ -324,7 +351,10 @@ window.EXAMES[39] = [
     "tema": "M7/M8 — paragem obrigatória e avance em obras",
     "dificuldade": "média",
     "enunciado": "Ao passar por uma zona de obras, encontra o sinal M7 ou M8 e um operador a controlar a circulação alternada. Como deve proceder?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Dois sinais octogonais lado a lado: um vermelho liso e outro amarelo com a palavra AVANCE.",
+      "src": "public/sinais/M7-M8-paragem-obrigatoria-e-avance.png"
+    },
     "opcoes": [
       "Passar imediatamente, porque o sinal é apenas informativo.",
       "Inverter o sentido de marcha sem aguardar instruções.",

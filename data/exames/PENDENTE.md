@@ -527,11 +527,12 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-080 — Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 21:33 UTC+02 — ficheiros: data/exames/exame36.js, data/exames/exame37.js, data/exames/exame39.js (só o campo `imagem`), docs/referencias-exames/exame36-mapeamento.md, docs/referencias-exames/exame37-mapeamento.md, docs/referencias-exames/exame39-mapeamento.md, public/sinais/ (ficheiros novos), data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 21:33 UTC+02 — assumida com autorização do dono
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 21:40 UTC+02 — ficheiros: data/exames/exame36.js, data/exames/exame37.js, data/exames/exame39.js (só o campo `imagem`), docs/referencias-exames/exame36-mapeamento.md, docs/referencias-exames/exame37-mapeamento.md, docs/referencias-exames/exame39-mapeamento.md, public/sinais/ (ficheiros novos), data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 21:40 UTC+02 — assumida com autorização do dono
 - Pedido: dizer quais perguntas dos Exames 35 a 39 têm ou deviam ter um sinal de trânsito e não têm, e integrar nelas o sinal extraído do PDF oficial (`original/referencia/sinais.pdf`), sem legenda, como em DADOS-079.
 - Resultado da análise: Exame 35 e Exame 38 não precisam de sinal; precisam o Exame 36 (P13), o Exame 37 (P11, P15, P20) e o Exame 39 (P05, P06, P08, P09, P10, P11, P12, P13, P21, P22).
 - Pronto quando: as 14 perguntas têm `imagem` com o sinal do PDF, o validador passa, o mapa de cada exame regista a pergunta, o sinal (código, designação, página) e o ficheiro, e as imagens carregam no navegador.
 - Cuidados: não alterar enunciados, alternativas nem respostas; não mexer nas perguntas opcionais sem autorização do dono.
+- Parcial (2026-11-29 21:40): a análise e a integração DADOS-080 já tinham sido registadas em `main` no commit `89b1eae24b702cdd787100f73dcdac33130aa2e3`, mas não estavam nesta branch. Estou a portar apenas o âmbito DADOS-080: 14 campos `imagem`, três mapas de rastreabilidade e nove imagens novas, reutilizando os blobs exactos publicados em `main`. O CI de `main` no run 45970646542 falhou no teste de fluxo porque o Exame 42 permaneceu bloqueado sem login (`scripts/testar-fluxo.js:276`); a sintaxe JS passou, mas o validador oficial foi ignorado. Falta validar esta branch e obter confirmação do dono para J109 (pictograma castanho de paragem de autocarros) e G66 (área reservada para veículos de deficientes).
 
 
 ## DADOS-082 — Sinais do PDF nos Exames 40, 41 e 42
