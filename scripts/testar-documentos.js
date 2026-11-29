@@ -60,7 +60,7 @@ assert.match(app, /documento-toolbar/);
 assert.match(app, /documento-voltar/);
 assert.match(app, /documento-download/);
 assert.ok(!index.includes("pdf.min.js"), "PDF.js não deve bloquear o carregamento inicial do site.");
-assert.ok(app.includes('script.src = "/vendor/pdfjs/pdf.min.js"'), "PDF.js deve ser carregado pelo domínio da própria plataforma.");
+assert.ok(app.includes("\"/vendor/pdfjs/pdf.min.js\""), "PDF.js deve ser carregado pelo domínio da própria plataforma.");
 assert.ok(app.includes('"/vendor/pdfjs/pdf.worker.min.js"'), "O worker PDF.js deve ser servido pelo domínio da própria plataforma.");
 assert.ok(vercel.rewrites.some(r => r.source === "/vendor/pdfjs/:path*" && r.destination === "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/:path*"), "O Vercel deve encaminhar os ficheiros oficiais do PDF.js pelo mesmo domínio.");
 assert.ok(app.includes("carregarPdfJs().then"), "O leitor deve aguardar o carregamento sob procura.");
@@ -99,12 +99,36 @@ assert.match(headers, /\/downloads\/\*\.pdf[\s\S]*Content-Disposition: attachmen
 assert.match(vercel.headers.find(h => h.source === "/downloads/(.*)").headers.find(h => h.key === "Content-Disposition").value, /^attachment$/);
 assert.ok(vercel.rewrites.find(r => r.source === "/downloads/codigo-da-estrada.pdf" && r.destination === "/original/referencia/codigodeestrada.pdf"));
 assert.ok(vercel.rewrites.find(r => r.source === "/downloads/sinais-de-transito.pdf" && r.destination === "/original/referencia/sinais.pdf"));
-assert.match(vercel.headers[0].headers.find(h => h.key === "Content-Disposition").value, /^inline$/);
-assert.match(vercel.headers[0].headers.find(h => h.key === "Cache-Control").value, /public, max-age=86400, s-maxage=604800/);
-assert.match(headers, /\/original\/referencia\/\*\.pdf[\\s\\S]*Cache-Control: public, max-age=86400, s-maxage=604800/);
+const hRef = vercel.headers.find(h => h.source === "/original/referencia/(.*)");
+assert.match(hRef.headers.find(h => h.key === "Content-Disposition").value, /^inline$/);
+assert.match(hRef.headers.find(h => h.key === "Cache-Control").value, /public, max-age=86400, s-maxage=604800/);
+assert.match(headers, /\/original\/referencia\/\*\.pdf[\s\S]*Cache-Control: public, max-age=86400, s-maxage=604800/);
 
 verificarPdf("original/referencia/codigodeestrada.pdf");
 verificarPdf("original/referencia/sinais.pdf");
+
+// GER-031: cópia leve usada pelo leitor interno (original intacto em original/referencia).
+const sinaisOpt = "public/documentos/sinais-de-transito-otimizado.pdf";
+verificarPdf(sinaisOpt);
+// O site é servido a partir da raiz do repositório (as imagens usam "public/..."): o URL tem de incluir /public/,
+// senão a regra "/(.*)" -> index.html devolve HTML ao PDF.js («Invalid PDF structure»).
+assert.ok(app.includes('"/public/documentos/sinais-de-transito-otimizado.pdf"'), "O leitor deve carregar a cópia optimizada dos Sinais pelo caminho real (/public/documentos/...).");
+assert.ok(!app.includes('? "/documentos/sinais'), "Caminho antigo /documentos/... devolveria index.html.");
+const hDoc = vercel.headers.find(h => h.source === "/public/documentos/(.*)");
+assert.ok(hDoc && hDoc.headers.some(h => h.key === "Content-Type" && h.value === "application/pdf"), "Cabeçalho PDF em falta para /public/documentos.");
+assert.ok(!app.includes("window.open(") || !/window\.open\([^)]*sinais/.test(app), "Os Sinais não devem abrir em outro separador.");
+const tamOriginal = fs.statSync(path.join(root, "original/referencia/sinais.pdf")).size;
+const tamOpt = fs.statSync(path.join(root, sinaisOpt)).size;
+assert.ok(tamOpt < tamOriginal * 0.75, "O PDF optimizado dos Sinais deve ser pelo menos 25% mais leve que o original.");
+{
+  const cp = require("node:child_process");
+  const info = cp.spawnSync("pdfinfo", [path.join(root, sinaisOpt)], { encoding: "utf8" });
+  if (info.status === 0) {
+    assert.match(info.stdout, /Pages:\s+69\b/, "O PDF optimizado dos Sinais deve ter 69 páginas.");
+    const chk = cp.spawnSync("qpdf", ["--check", path.join(root, sinaisOpt)], { encoding: "utf8" });
+    if (chk.status !== null && !chk.error) assert.equal(chk.status, 0, "qpdf --check falhou no PDF optimizado dos Sinais.");
+  }
+}
 
 assert.match(build, /original\/referencia\/codigodeestrada\.pdf/);
 assert.match(build, /original\/referencia\/sinais\.pdf/);

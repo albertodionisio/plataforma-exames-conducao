@@ -1,12 +1,9 @@
 name: Optimizar PDF dos Sinais de Trânsito
 
+# GER-031: execução só manual. O PDF é quase todo vectorial, por isso a compressão de
+# imagens (Ghostscript) não reduz o tamanho; o script reduz a precisão dos desenhos.
+# Nunca altera original/referencia/sinais.pdf.
 on:
-  push:
-    branches:
-      - feat/firebase-full-migration
-    paths:
-      - "original/referencia/sinais.pdf"
-      - ".github/workflows/optimizar-pdf-sinais.yml"
   workflow_dispatch:
 
 permissions:
@@ -29,59 +26,25 @@ jobs:
       - name: Instalar ferramentas PDF
         run: |
           sudo apt-get update
-          sudo apt-get install -y ghostscript qpdf poppler-utils
+          sudo apt-get install -y qpdf poppler-utils
+          python3 -m pip install --disable-pip-version-check pikepdf
 
-      - name: Confirmar PDF original
-        run: |
-          test -s original/referencia/sinais.pdf
-          qpdf --check --warning-exit-0 original/referencia/sinais.pdf
-          pdfinfo original/referencia/sinais.pdf | grep -E '^(Pages|Page size):'
+      - name: Gerar PDF optimizado
+        run: python3 scripts/optimizar-pdf-sinais.py original/referencia/sinais.pdf public/documentos/sinais-de-transito-otimizado.pdf
 
-      - name: Gerar PDF optimizado sem alterar o original
-        run: |
-          mkdir -p public/documentos
-          gs -sDEVICE=pdfwrite \
-            -dCompatibilityLevel=1.5 \
-            -dPDFSETTINGS=/ebook \
-            -dDetectDuplicateImages=true \
-            -dCompressFonts=true \
-            -dSubsetFonts=true \
-            -dDownsampleColorImages=true \
-            -dColorImageDownsampleType=/Bicubic \
-            -dColorImageResolution=120 \
-            -dColorImageDownsampleThreshold=1.0 \
-            -dDownsampleGrayImages=true \
-            -dGrayImageDownsampleType=/Bicubic \
-            -dGrayImageResolution=120 \
-            -dGrayImageDownsampleThreshold=1.0 \
-            -dDownsampleMonoImages=true \
-            -dMonoImageResolution=300 \
-            -dJPEGQ=75 \
-            -dNOPAUSE -dBATCH -dQUIET \
-            -sOutputFile=public/documentos/sinais-de-transito-otimizado.pdf \
-            original/referencia/sinais.pdf
-
-      - name: Validar estrutura, páginas e redução
+      - name: Validar estrutura, 69 páginas e redução
         run: |
           qpdf --check public/documentos/sinais-de-transito-otimizado.pdf
-          ORIGINAL_PAGES="$(pdfinfo original/referencia/sinais.pdf | awk '/^Pages:/ {print $2}')"
-          OPTIMIZED_PAGES="$(pdfinfo public/documentos/sinais-de-transito-otimizado.pdf | awk '/^Pages:/ {print $2}')"
-          test "$ORIGINAL_PAGES" = "$OPTIMIZED_PAGES"
-          ORIGINAL_SIZE="$(stat -c%s original/referencia/sinais.pdf)"
-          OPTIMIZED_SIZE="$(stat -c%s public/documentos/sinais-de-transito-otimizado.pdf)"
-          echo "Páginas: $ORIGINAL_PAGES"
-          echo "Original: $ORIGINAL_SIZE bytes"
-          echo "Optimizado: $OPTIMIZED_SIZE bytes"
-          test "$OPTIMIZED_SIZE" -lt "$ORIGINAL_SIZE"
+          test "$(pdfinfo public/documentos/sinais-de-transito-otimizado.pdf | awk '/^Pages:/ {print $2}')" = "69"
+          O="$(stat -c%s original/referencia/sinais.pdf)"; N="$(stat -c%s public/documentos/sinais-de-transito-otimizado.pdf)"
+          echo "Original: $O bytes; optimizado: $N bytes"
+          test "$N" -lt "$((O * 75 / 100))"
 
       - name: Guardar PDF validado na branch de trabalho
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/documentos/sinais-de-transito-otimizado.pdf
-          if git diff --cached --quiet; then
-            echo "O PDF optimizado já está actualizado."
-            exit 0
-          fi
-          git commit -m "Gera PDF optimizado e validado dos Sinais de Trânsito"
+          git diff --cached --quiet && exit 0
+          git commit -m "GER-031: regenerar PDF optimizado dos Sinais"
           git push origin HEAD:feat/firebase-full-migration

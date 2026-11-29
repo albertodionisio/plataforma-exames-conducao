@@ -626,7 +626,7 @@
 
   function documento(titulo, descricao, ficheiro) {
     var caminho = ficheiro === "sinais.pdf"
-      ? "/documentos/sinais-de-transito-otimizado.pdf"
+      ? "/public/documentos/sinais-de-transito-otimizado.pdf"
       : "/original/referencia/" + ficheiro;
     app.innerHTML =
       "<section class='documento-pagina' aria-label='" + esc(titulo) + "'>" +
