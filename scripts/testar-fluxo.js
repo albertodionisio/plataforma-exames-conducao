@@ -435,6 +435,7 @@ const vm = require("node:vm");
   assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/51'><b>Exame 51</b><small>Desbloqueado pelo plano</small>"),
     "Uma assinatura Completa antiga com exams:50 deve continuar a desbloquear o Exame 51");
   await definirSubscricao(assinatura("weekly_full",51,agora+86400000,agora+86400000));
+  localStorage.removeItem("estrada.exame.em-curso.51");
   await navegar("#/exame/51");
   assert.match(app.innerHTML,/Exame 51 · Pergunta 1 de 25/,
     "O plano Semanal Completo também deve abrir o Exame 51");
