@@ -12,11 +12,11 @@ window.EXAMES[39] = [
     "imagem": null,
     "opcoes": [
       "Aumentar a velocidade para sair rapidamente da zona.",
-      "Redobrar a atenção e conduzir com prudência.",
       "Parar sempre, mesmo que a via esteja livre.",
+      "Redobrar a atenção e conduzir com prudência.",
       "Ignorar o sinal quando não houver outros veículos."
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "Os sinais de perigo avisam que existe ou pode surgir uma situação especialmente arriscada. Reduza a velocidade quando necessário e mantenha atenção redobrada."
   },
   {
@@ -28,10 +28,10 @@ window.EXAMES[39] = [
     "opcoes": [
       "Circular.",
       "Quadrada.",
-      "Triangular equilátera.",
-      "Rectangular em todos os casos."
+      "Rectangular em todos os casos.",
+      "Triangular equilátera."
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "Os sinais de perigo têm, em regra, a forma de um triângulo equilátero. Há alguns sinais específicos com formas diferentes."
   },
   {
@@ -41,12 +41,12 @@ window.EXAMES[39] = [
     "enunciado": "Ao aproximar-se de um sinal triangular de perigo durante a condução, observa a sua orla e os símbolos. Que combinação de cores identifica a configuração geral?",
     "imagem": null,
     "opcoes": [
-      "Orla vermelha, fundo branco e símbolos ou inscrições a preto.",
-      "Fundo azul, orla branca e símbolos amarelos.",
       "Fundo verde e símbolos brancos.",
+      "Fundo azul, orla branca e símbolos amarelos.",
+      "Orla vermelha, fundo branco e símbolos ou inscrições a preto.",
       "Fundo preto com orla amarela."
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "A configuração geral apresenta orla vermelha, fundo branco e símbolos ou inscrições a preto. Reconhecer estas cores ajuda a identificar rapidamente a categoria do sinal."
   },
   {
@@ -57,11 +57,11 @@ window.EXAMES[39] = [
     "imagem": null,
     "opcoes": [
       "Entre 10 e 30 metros.",
-      "Entre 50 e 80 metros.",
+      "Entre 120 e 400 metros.",
       "Entre 500 e 800 metros.",
-      "Entre 120 e 400 metros."
+      "Entre 50 e 80 metros."
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Em regra, os sinais de perigo são colocados entre 120 e 400 metros do ponto a que se referem. A distância pode variar nas excepções previstas para determinados sinais e conforme as condições locais."
   },
   {
@@ -71,12 +71,12 @@ window.EXAMES[39] = [
     "enunciado": "Fora de uma localidade, aproxima-se de um cruzamento e encontra o sinal D3, que anuncia uma estrada com prioridade. Qual é a distância máxima a que pode estar colocado?",
     "imagem": null,
     "opcoes": [
-      "400 metros.",
       "50 metros.",
+      "400 metros.",
       "120 metros.",
       "220 metros."
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "O sinal D3 deve ser colocado a uma distância máxima de 50 metros fora das localidades e de 25 metros dentro delas, em relação ao cruzamento. Esta colocação permite avisar o condutor perto do ponto onde deve ceder passagem."
   },
   {
@@ -88,10 +88,10 @@ window.EXAMES[39] = [
     "opcoes": [
       "Manter a velocidade e travar apenas dentro da curva.",
       "Ultrapassar antes de chegar à curva.",
-      "Reduzir a velocidade e conduzir com prudência.",
-      "Circular junto ao eixo da via para melhorar a visibilidade."
+      "Circular junto ao eixo da via para melhorar a visibilidade.",
+      "Reduzir a velocidade e conduzir com prudência."
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "O sinal anuncia uma curva perigosa, por isso deve reduzir a velocidade antes de entrar nela. Evite travagens bruscas ou manobras que possam provocar perda de controlo."
   },
   {
@@ -101,12 +101,12 @@ window.EXAMES[39] = [
     "enunciado": "Durante a condução, encontra um sinal de perigo que não tem a forma triangular habitual. Que formas especiais deve reconhecer nos sinais D75 a D79?",
     "imagem": null,
     "opcoes": [
-      "D75–D77 são rectangulares; D78 e D79 têm forma de cruz.",
-      "Todos os sinais de perigo de obras são circulares.",
       "Os sinais de perigo de passagem de nível são sempre quadrados.",
+      "Todos os sinais de perigo de obras são circulares.",
+      "D75–D77 são rectangulares; D78 e D79 têm forma de cruz.",
       "A forma depende apenas da dimensão do veículo."
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Os sinais D75, D76 e D77 são rectangulares. Os sinais D78 e D79 têm a forma de cruz de Santo André."
   },
   {
@@ -117,11 +117,11 @@ window.EXAMES[39] = [
     "imagem": null,
     "opcoes": [
       "Tem sempre prioridade sobre todos os veículos, incluindo os que circulam sobre carris.",
-      "Deve parar obrigatoriamente em qualquer circunstância.",
+      "Deve ceder passagem aos veículos da via que vai atravessar.",
       "A via termina imediatamente após o cruzamento.",
-      "Deve ceder passagem aos veículos da via que vai atravessar."
+      "Deve parar obrigatoriamente em qualquer circunstância."
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "O M1 avisa que deve ceder passagem aos veículos da via intersectada e respeitar a prioridade dos veículos sobre carris. Observe os dois sentidos antes de avançar."
   },
   {
@@ -146,12 +146,12 @@ window.EXAMES[39] = [
     "enunciado": "Numa passagem estreita em que apenas um veículo consegue passar de cada vez, encontra o sinal M3 do seu lado. A quem deve ceder passagem?",
     "imagem": null,
     "opcoes": [
-      "Tem prioridade sobre os veículos que vêm em sentido contrário.",
-      "Deve acelerar para entrar primeiro na passagem.",
       "Deve ceder passagem aos veículos que transitam em sentido contrário.",
+      "Deve acelerar para entrar primeiro na passagem.",
+      "Tem prioridade sobre os veículos que vêm em sentido contrário.",
       "Deve parar sempre durante um minuto."
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "O M3 obriga a ceder passagem aos veículos que circulam em sentido contrário na passagem estreita. Aguarde num local seguro até poder passar sem conflito."
   },
   {
@@ -161,12 +161,12 @@ window.EXAMES[39] = [
     "enunciado": "Ao aproximar-se de uma passagem estreita, vê o sinal M4 colocado antes da entrada. Que indicação recebe sobre a prioridade de passagem?",
     "imagem": null,
     "opcoes": [
-      "Indica que tem prioridade na passagem estreita.",
-      "O condutor deve inverter o sentido de marcha.",
       "A passagem está reservada a peões.",
+      "O condutor deve inverter o sentido de marcha.",
+      "Indica que tem prioridade na passagem estreita.",
       "É obrigatório ceder passagem a todos os veículos em sentido contrário."
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "O M4 indica que tem prioridade na passagem estreita. Mesmo assim, avance com prudência e confirme que o outro veículo compreendeu a situação."
   },
   {
@@ -191,12 +191,12 @@ window.EXAMES[39] = [
     "enunciado": "Ao aproximar-se de uma rotunda, encontra o sinal M6 antes da entrada. A quem deve dar passagem antes de entrar?",
     "imagem": null,
     "opcoes": [
-      "Entrar sem observar o trânsito porque a rotunda dá prioridade a quem chega.",
       "Aos veículos que já circulam na rotunda.",
+      "Entrar sem observar o trânsito porque a rotunda dá prioridade a quem chega.",
       "Parar no centro da rotunda.",
       "Dar prioridade apenas aos veículos pesados."
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "O M6 obriga quem se aproxima da rotunda a ceder passagem aos veículos que já circulam no seu interior. Entre apenas quando houver espaço seguro."
   },
   {
@@ -206,12 +206,12 @@ window.EXAMES[39] = [
     "enunciado": "Ao aproximar-se de uma rotunda, vê veículos a circular no seu interior e pretende entrar. Como deve proceder?",
     "imagem": null,
     "opcoes": [
-      "Deve ceder passagem aos veículos que já circulam na rotunda.",
+      "Ceder passagem apenas aos motociclos que já circulam na rotunda.",
       "Entrar sem ceder passagem, porque quem chega tem prioridade.",
       "Dar prioridade apenas ao veículo que circula mais lentamente.",
-      "Ceder passagem apenas aos motociclos que já circulam na rotunda."
+      "Deve ceder passagem aos veículos que já circulam na rotunda."
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "Quem pretende entrar numa rotunda deve ceder passagem aos veículos que já circulam nela. Aproxime-se com velocidade moderada e aguarde uma abertura segura."
   },
   {
@@ -221,12 +221,12 @@ window.EXAMES[39] = [
     "enunciado": "Depois de parar perante o sinal M2, observa os dois sentidos da via transversal e confirma que estão livres. Em que momento pode avançar?",
     "imagem": null,
     "opcoes": [
-      "Avançar só depois de confirmar que é seguro.",
-      "Aguardar obrigatoriamente cinco minutos.",
       "Avançar sem observar os outros sentidos.",
+      "Aguardar obrigatoriamente cinco minutos.",
+      "Avançar só depois de confirmar que é seguro.",
       "Desligar o motor e sair do veículo."
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Depois de parar, pode avançar quando confirmar que não cria perigo nem obriga outros utentes a travar. A paragem obrigatória não dispensa observar novamente a via."
   },
   {
@@ -237,11 +237,11 @@ window.EXAMES[39] = [
     "imagem": null,
     "opcoes": [
       "A regra geral, porque é sempre superior à sinalização.",
-      "A indicação de outro condutor.",
+      "Deve obedecer ao sinal vertical.",
       "A preferência do veículo mais rápido.",
-      "Deve obedecer ao sinal vertical."
+      "A indicação de outro condutor."
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "As prescrições dos sinais prevalecem sobre as regras gerais de trânsito. Entre os sinais, os verticais prevalecem sobre as marcas rodoviárias, sem prejuízo da hierarquia aplicável aos restantes tipos de sinalização."
   },
   {
@@ -251,12 +251,12 @@ window.EXAMES[39] = [
     "enunciado": "Enquanto se aproxima de um cruzamento, um agente de trânsito dá-lhe uma ordem diferente da indicada pelo sinal vertical. A quem deve obedecer?",
     "imagem": null,
     "opcoes": [
-      "Obedecer ao sinal vertical e ignorar o agente.",
       "Deve obedecer ao agente de trânsito.",
+      "Obedecer ao sinal vertical e ignorar o agente.",
       "Escolher a indicação que lhe pareça mais conveniente.",
       "Esperar que outro veículo decida primeiro."
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre os sinais e as regras gerais. Cumpra a indicação do agente, mantendo sempre a atenção à segurança."
   },
   {
@@ -268,10 +268,10 @@ window.EXAMES[39] = [
     "opcoes": [
       "Pela dimensão dos veículos.",
       "Pela velocidade com que chegaram.",
-      "Pela ordem sucessiva de chegada.",
-      "Pela preferência do veículo que vem da esquerda."
+      "Pela preferência do veículo que vem da esquerda.",
+      "Pela ordem sucessiva de chegada."
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "Quando todas as vias têm sinal de paragem obrigatória, a passagem é feita pela ordem sucessiva de chegada dos veículos. Não avance apenas por considerar que chegou primeiro; confirme a sequência e a segurança."
   },
   {
@@ -281,12 +281,12 @@ window.EXAMES[39] = [
     "enunciado": "Está a sair de um parque de estacionamento ou caminho particular para entrar numa estrada com trânsito. Que cuidado deve ter antes de entrar?",
     "imagem": null,
     "opcoes": [
-      "Ceder passagem antes de entrar na estrada.",
-      "Avançar porque se apresenta pela direita.",
       "Exigir que os veículos da estrada parem.",
+      "Avançar porque se apresenta pela direita.",
+      "Ceder passagem antes de entrar na estrada.",
       "Entrar primeiro se ligar o indicador de mudança de direcção."
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "Quem sai de um prédio, parque, zona de abastecimento ou caminho particular deve ceder passagem ao trânsito da estrada. Entre apenas quando a via estiver livre."
   },
   {
@@ -296,12 +296,12 @@ window.EXAMES[39] = [
     "enunciado": "Num cruzamento, pretende virar à direita enquanto um veículo que vem em sentido contrário segue em frente. Qual dos condutores deve ceder passagem?",
     "imagem": null,
     "opcoes": [
-      "O veículo que segue em frente.",
       "O condutor que pretende virar à direita.",
+      "O veículo que segue em frente.",
       "O veículo que circula mais devagar.",
       "O veículo que chegou primeiro, em qualquer situação."
     ],
-    "correta": 1,
+    "correta": 0,
     "explicacao": "Quem pretende virar à direita deve ceder passagem ao veículo que vem em sentido contrário e segue em frente ou vira à esquerda. Aguarde até poder completar a manobra sem cortar a trajectória desse veículo."
   },
   {
@@ -312,11 +312,11 @@ window.EXAMES[39] = [
     "imagem": null,
     "opcoes": [
       "Pode seguir em frente sem parar, desde que buzine.",
-      "Deve parar sempre e ceder passagem apenas aos veículos que vêm da esquerda.",
+      "Pode virar sem parar, mas deve ceder aos peões e a quem vem da direita.",
       "Pode virar à esquerda sem parar, mesmo que atravesse a trajectória de peões.",
-      "Pode virar sem parar, mas deve ceder aos peões e a quem vem da direita."
+      "Deve parar sempre e ceder passagem apenas aos veículos que vêm da esquerda."
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "O M11 obriga a parar antes de entrar no cruzamento, mas permite virar à esquerda sem efectuar essa paragem. Nessa situação, deve ceder passagem aos peões e aos veículos que se apresentem à sua direita."
   },
   {
@@ -327,11 +327,11 @@ window.EXAMES[39] = [
     "imagem": null,
     "opcoes": [
       "Passar imediatamente, porque o sinal é apenas informativo.",
-      "Parar e avançar só quando o operador autorizar.",
+      "Inverter o sentido de marcha sem aguardar instruções.",
       "Ceder passagem apenas aos peões e prosseguir.",
-      "Inverter o sentido de marcha sem aguardar instruções."
+      "Parar e avançar só quando o operador autorizar."
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "Pare antes de entrar na zona protegida pelo sinal. Só avance quando o operador autorizar a passagem no seu sentido."
   },
   {
@@ -356,12 +356,12 @@ window.EXAMES[39] = [
     "enunciado": "Uma ambulância em missão urgente, com a marcha devidamente assinalada, aproxima-se de um semáforo vermelho ou de um sinal STOP. Como deve proceder?",
     "imagem": null,
     "opcoes": [
-      "Parar e só avançar após tomar as devidas precauções.",
       "Pode ignorar o sinal sem reduzir a velocidade.",
+      "Parar e só avançar após tomar as devidas precauções.",
       "Tem de aguardar obrigatoriamente até o semáforo ficar verde, sem qualquer excepção.",
       "Deve buzinar e entrar imediatamente no cruzamento."
     ],
-    "correta": 0,
+    "correta": 1,
     "explicacao": "Mesmo em missão urgente, a ambulância deve parar perante o vermelho ou o sinal de paragem obrigatória. Depois de tomar as devidas precauções, pode prosseguir sem esperar pela mudança do sinal."
   },
   {
@@ -371,12 +371,12 @@ window.EXAMES[39] = [
     "enunciado": "O trânsito está congestionado e, apesar de ter prioridade, percebe que ficará imobilizado dentro do cruzamento. O que deve fazer antes de entrar?",
     "imagem": null,
     "opcoes": [
-      "Entrar, porque a prioridade elimina qualquer outra obrigação.",
+      "Não entrar se puder ficar parado e bloquear o cruzamento.",
       "Avançar até ao centro e esperar.",
       "Entrar apenas se os veículos atrás buzinarem.",
-      "Não entrar se puder ficar parado e bloquear o cruzamento."
+      "Entrar, porque a prioridade elimina qualquer outra obrigação."
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "Não entre no cruzamento se for previsível que ficará imobilizado no seu interior e bloqueará a passagem. Espere até existir espaço para atravessar completamente."
   }
 ];
