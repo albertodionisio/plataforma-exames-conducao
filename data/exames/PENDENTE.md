@@ -361,9 +361,10 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-066 — Reformular o Exame 39 (situações, sem artigos)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 18:10 UTC+02 — ficheiros: data/exames/exame39.js, docs/referencias-exames/exame39-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 18:10 UTC+02
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 17:04 UTC+02 — ficheiros: data/exames/exame39.js, docs/referencias-exames/exame39-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 17:04 UTC+02
 - Pedido: reescrever as 25 perguntas e explicações do Exame 39 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame39.js` e `docs/referencias-exames/exame39-mapeamento.md`.
+- Parcial (2026-11-29 17:04): reescritas as 25 perguntas como situações de condução; explicações pedagógicas sem artigos; mapa corrigido com Regulamento art. 24.º, n.º 4 (distância dos sinais D3 e restantes sinais de perigo) e Código da Estrada art. 65.º, n.º 2 (veículos em missão urgente). Respostas distribuídas A=6/B=6/C=7/D=6, sem sequência cíclica; auditoria local por leitura do código: artigos=0, «Segundo o Código»=0, correcta como única mais longa=5, enunciados curtos=0. Falta confirmar o validador oficial/GitHub Actions e Preview READY no commit final.
 - Medir antes e depois: `node scripts/auditar-estilo.js 39`.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
