@@ -13,31 +13,31 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: sinalização vertic
 
 | Nº | Tema | Competência avaliada | Base legal e rastreabilidade |
 |---:|---|---|---|
-| 1 | Finalidade dos sinais de perigo | Reconhecer o aviso de perigo e adoptar condução prudente. | Regulamento de Sinais de Trânsito, art. 24.º, n.º 1 |
-| 2 | Forma dos sinais de perigo | Identificar a forma geral dos sinais de perigo. | Regulamento, art. 24.º, n.º 2 |
-| 3 | Cores dos sinais de perigo | Reconhecer a orla, o fundo e os símbolos da configuração geral. | Regulamento, art. 24.º, n.º 2 |
-| 4 | Distância de colocação | Identificar a distância geral de colocação dos sinais de perigo. | Regulamento, art. 23.º, n.º 4 |
-| 5 | D3 — estrada com prioridade | Identificar a distância máxima de colocação do sinal D3 antes do cruzamento. | Regulamento, art. 23.º, n.º 4 |
-| 6 | Leitura do sinal de perigo | Reduzir a velocidade e adaptar a condução perante uma curva anunciada. | Regulamento, art. 24.º, n.º 1; Código da Estrada, art. 32.º, n.º 1, al. j) |
-| 7 | Excepções à forma triangular | Distinguir os sinais D75–D77 rectangulares e D78–D79 em cruz de Santo André. | Regulamento, art. 24.º, n.º 2 |
-| 8 | M1 — aproximação de estrada com prioridade | Ceder passagem aos veículos da via intersectada e respeitar a prioridade dos veículos sobre carris. | Regulamento, art. 37.º, n.º 2 |
-| 9 | M2 — paragem obrigatória | Parar antes do cruzamento e só retomar a marcha quando for seguro. | Regulamento, art. 37.º, n.º 2 |
-| 10 | M3 — passagem estreita | Ceder passagem aos veículos que circulam em sentido contrário. | Regulamento, art. 37.º, n.º 2 |
-| 11 | M4 — prioridade na passagem estreita | Reconhecer a prioridade na passagem estreita, mantendo prudência. | Regulamento, art. 37.º, n.º 2 |
-| 12 | M5 — estrada com prioridade | Reconhecer a prioridade dos veículos que circulam na via sinalizada. | Regulamento, art. 37.º, n.º 2 |
-| 13 | M6 — prioridade na rotunda | Ceder passagem aos veículos que já circulam na rotunda. | Regulamento, art. 37.º, n.º 2; Código da Estrada, art. 39.º, n.º 1, al. d) |
-| 14 | Entrada numa rotunda | Ceder passagem ao entrar numa rotunda. | Código da Estrada, art. 39.º, n.º 1, al. d) |
-| 15 | Sinal de paragem e segurança | Retomar a marcha apenas depois de confirmar que é seguro. | Regulamento, art. 37.º, n.º 2 |
-| 16 | Prevalência dos sinais verticais | Aplicar a hierarquia entre regras gerais, sinais verticais e marcas rodoviárias. | Código da Estrada, art. 14.º, n.ºs 1 e 2 |
-| 17 | Ordem de agente de trânsito | Obedecer à ordem do agente regulador, mesmo quando difere do sinal. | Código da Estrada, art. 14.º, n.º 3 |
-| 18 | Paragem obrigatória em todas as vias | Determinar a prioridade pela ordem sucessiva de chegada. | Código da Estrada, art. 39.º, n.º 3 |
-| 19 | Saída de propriedade privada | Ceder passagem ao sair de parque, zona de abastecimento, prédio ou caminho particular. | Código da Estrada, art. 39.º, n.º 1, al. a) |
-| 20 | Mudança de direcção à direita | Ceder passagem ao trânsito em sentido contrário que segue em frente ou vira à esquerda. | Código da Estrada, art. 39.º, n.º 1, al. c) |
-| 21 | M11 — paragem obrigatória | Aplicar a excepção de viragem à esquerda e ceder passagem a peões e veículos à direita. | Regulamento, art. 37.º, n.º 2 |
-| 22 | M7/M8 — paragem e avance | Parar antes da zona protegida e avançar sob coordenação do operador da obra. | Regulamento, art. 37.º, n.º 2 |
-| 23 | Velocípedes e tracção animal | Aplicar a obrigação de cedência dos velocípedes sem motor, veículos de tracção animal e animais, incluindo a ressalva relativa a quem sai de local privado. | Código da Estrada, art. 39.º, n.º 1, al. e); art. 40.º, n.º 2 |
-| 24 | Veículo prioritário perante sinal vermelho/STOP | Suspender a marcha perante vermelho ou STOP e prosseguir após precauções. | Código da Estrada, art. 15.º, n.º 2 |
-| 25 | Cruzamento congestionado | Não entrar se for previsível ficar imobilizado e impedir a passagem. | Código da Estrada, art. 38.º, n.º 5 |
+| 1 | Finalidade dos sinais de perigo | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento de Sinais de Trânsito, art. 24.º, n.º 1 |
+| 2 | Forma dos sinais de perigo | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento de Sinais de Trânsito, art. 24.º, n.º 2 |
+| 3 | Cores dos sinais de perigo | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Art. 24.º, n.º 2 |
+| 4 | Distância de colocação | Regra geral de colocação dos sinais de perigo | Regulamento, art. 23.º, n.º 1 |
+| 5 | D3 — estrada com prioridade | Distância máxima de colocação em relação ao cruzamento | Regulamento, art. 23.º, n.º 1 |
+| 6 | Leitura do sinal de perigo | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento, art. 24.º, n.º 1; Código da Estrada, art. 32.º |
+| 7 | Excepções à forma triangular | Identificar os sinais rectangulares e em cruz de Santo André | Regulamento, art. 24.º, n.º 2 |
+| 8 | M1 — aproximação de estrada com prioridade | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento, art. 37.º, n.º 1 |
+| 9 | M2 — paragem obrigatória | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento, art. 37.º, n.º 1 |
+| 10 | M3 — passagem estreita | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento, art. 37.º, n.º 1 |
+| 11 | M4 — prioridade na passagem estreita | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento, art. 37.º, n.º 1 |
+| 12 | M5 — estrada com prioridade | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento, art. 37.º, n.º 1 |
+| 13 | M6 — prioridade na rotunda | Obrigação de ceder passagem aos veículos que já circulam na rotunda | Regulamento, art. 37.º, n.º 1 |
+| 14 | Entrada numa rotunda | Cedência de passagem por quem pretende entrar | Código da Estrada, art. 39.º, n.º 1, al. d) |
+| 15 | Sinal de paragem e segurança | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Regulamento, art. 37.º, n.º 1 |
+| 16 | Prevalência dos sinais verticais | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Código da Estrada, art. 14.º, n.ºs 1 e 2 |
+| 17 | Ordem de agente de trânsito | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Código da Estrada, art. 14.º, n.º 3 |
+| 18 | Paragem obrigatória em todas as vias | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Código da Estrada, art. 39.º, n.º 3 |
+| 19 | Saída de propriedade privada | Cedência de passagem por quem sai de prédio ou caminho particular | Código da Estrada, art. 39.º, n.º 1, al. a) |
+| 20 | Mudança de direcção à direita | Cedência aos veículos em sentido contrário que seguem em frente ou viram à esquerda | Código da Estrada, art. 39.º, n.º 1, al. c) |
+| 21 | M11 — paragem obrigatória | Excepção para mudança à esquerda e cedência a peões/veículos à direita | Regulamento, art. 37.º, n.º 1 |
+| 22 | M7/M8 — paragem e avance | Paragem antes da zona de obras e avanço coordenado por operador | Regulamento, art. 37.º, n.º 1 |
+| 23 | Velocípedes e tracção animal | Dever de ceder passagem, com a ressalva prevista na alínea a) | Código da Estrada, art. 39.º, n.º 1, al. e) |
+| 24 | Veículo prioritário perante sinal vermelho/STOP | Obrigação de suspender a marcha e prosseguir após precauções | Código da Estrada, art. 15.º, n.º 2 |
+| 25 | Cruzamento congestionado | Interpretar o sinal ou aplicar a regra de cedência ao cenário. | Código da Estrada, art. 38.º, n.º 5 |
 
 ## Distribuição das respostas correctas
 
@@ -54,11 +54,11 @@ Todas as perguntas usam `imagem: null`. Não foram incorporadas imagens porque n
 
 ## Revisão normativa e limitações
 
-As perguntas foram confrontadas com o Código da Estrada aprovado pelo Decreto-Lei n.º 1/2011 e com o Regulamento de Sinais de Trânsito aprovado pelo Decreto n.º 51/2009, publicado no Boletim da República de 29-09-2009. A consulta do exemplar oficial permitiu corrigir as referências de colocação dos sinais de perigo (art. 23.º), características dos sinais de perigo (art. 24.º), sinais de cedência (art. 37.º, n.º 2) e regras específicas de prioridade (Código, arts. 15.º, 38.º e 39.º). A pesquisa não substitui uma confirmação exaustiva de alterações posteriores nem parecer jurídico profissional.
+As perguntas foram confrontadas com o Código da Estrada aprovado pelo Decreto-Lei n.º 1/2011 e com o Regulamento de Sinais de Trânsito aprovado pelo Decreto n.º 51/2009, publicado no Boletim da República de 29-09-2009. A consulta do exemplar oficial permitiu corrigir as referências de colocação dos sinais de perigo (art. 23.º), características dos sinais de perigo (art. 24.º), sinais de cedência (art. 37.º, n.º 1) e regras específicas de prioridade (Código, arts. 15.º, 38.º e 39.º). A pesquisa não substitui uma confirmação exaustiva de alterações posteriores nem parecer jurídico profissional.
 
 ## Originalidade
 
-A comparação com os Exames 31–51 identificou sobreposições nas antigas perguntas 21 e 22 com o Exame 38 e na antiga pergunta 24 com perguntas de prioridade de veículos urgentes. As perguntas foram substituídas por cenários específicos dos sinais M11 e M7/M8 e pela obrigação de veículos prioritários perante vermelho/STOP. A pergunta 5 foi corrigida para identificar D3 como «Estrada com prioridade» e a distância máxima de colocação passou a estar atribuída ao art. 23.º, n.º 4. A nova versão conserva o foco em sinais e cedência de passagem. A comparação com os Exames 2–30 será feita quando forem incorporados a partir do aplicativo original.
+A comparação com os Exames 31–51 identificou sobreposições nas antigas perguntas 21 e 22 com o Exame 38 e na antiga pergunta 24 com perguntas de prioridade de veículos urgentes. As perguntas foram substituídas por cenários específicos dos sinais M11 e M7/M8 e pela obrigação de veículos prioritários perante vermelho/STOP. A pergunta 5 foi corrigida para identificar D3 como «Estrada com prioridade» e a distância máxima de colocação passou a estar atribuída ao art. 23.º, n.º 1. A nova versão conserva o foco em sinais e cedência de passagem. A comparação com os Exames 2–30 será feita quando forem incorporados a partir do aplicativo original.
 
 ## Validação técnica e estado
 
