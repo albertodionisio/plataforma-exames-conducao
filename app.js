@@ -625,7 +625,9 @@
   }
 
   function documento(titulo, descricao, ficheiro) {
-    var caminho = "/original/referencia/" + ficheiro;
+    var caminho = ficheiro === "sinais.pdf"
+      ? "/documentos/sinais-de-transito-otimizado.pdf"
+      : "/original/referencia/" + ficheiro;
     app.innerHTML =
       "<section class='documento-pagina' aria-label='" + esc(titulo) + "'>" +
         "<header class='documento-toolbar'>" +
@@ -667,7 +669,10 @@
         window.__estradaPdfWorkerSrc || "/vendor/pdfjs/pdf.worker.min.js";
       var tarefaPdf = window.pdfjsLib.getDocument({
         url: caminho,
-        rangeChunkSize: 65536
+        rangeChunkSize: 262144,
+        disableAutoFetch: true,
+        disableStream: false,
+        disableRange: false
       });
       // Alguns PDFs pesados podem deixar o leitor avançado à espera durante muito
       // tempo sem rejeitar a promessa. Não deixar o ecrã preso indefinidamente:
