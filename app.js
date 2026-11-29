@@ -626,15 +626,8 @@
         "#toolbar=1&navpanes=0' type='application/pdf' aria-label='Documento PDF'>" +
         "<iframe class='pdf-nativo' src='" + caminho +
         "#toolbar=1' title='Documento PDF'></iframe></object>";
-      if (estadoPdf) {
-        var link = document.createElement("a");
-        link.href = caminho;
-        link.target = "_blank";
-        link.rel = "noopener";
-        link.textContent = "Abrir o PDF no navegador";
-        estadoPdf.appendChild(document.createTextNode(" "));
-        estadoPdf.appendChild(link);
-      }
+      // O leitor alternativo permanece incorporado na área do documento.
+      // Não encaminhar o utilizador para um separador externo.
     }
 
     // O leitor só é descarregado quando o utilizador abre um dos documentos.
