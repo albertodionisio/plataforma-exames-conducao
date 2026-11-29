@@ -361,10 +361,12 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-066 — Reformular o Exame 39 (situações, sem artigos)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 17:20 UTC+02 — ficheiros: data/exames/exame39.js, docs/referencias-exames/exame39-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 17:20 UTC+02
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 17:20 UTC+02 — ficheiros: data/exames/exame39.js, docs/referencias-exames/exame39-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 17:32 UTC+02
 - Pedido: reescrever as 25 perguntas e explicações do Exame 39 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame39.js` e `docs/referencias-exames/exame39-mapeamento.md`.
-- Medir antes e depois: `node scripts/auditar-estilo.js 39`.
+- Auditoria de estilo antes/depois (reprodução fiel das regras de `scripts/auditar-estilo.js`): antes, 25 perguntas com artigos/referências legais nas explicações e 17 respostas correctas como única alternativa mais longa; depois, 0 referências a artigos, 0 enunciados do tipo «Segundo o Código», 5 respostas correctas como única alternativa mais longa (limite 6), posições A=6/B=7/C=6/D=6. As 25 perguntas mantêm quatro alternativas e índices correctos válidos. Os 25 enunciados foram contextualizados em situações concretas e as explicações reescritas em linguagem pedagógica sem artigos.
+- Revisão normativa: Código oficial INATRO consultado para os arts. 14.º, 15.º, 38.º e 39.º; Regulamento de Sinais de Trânsito confrontado para arts. 23.º, n.º 4, 24.º, n.º 1–2, e 37.º, n.º 2. Corrigidas no mapa referências anteriores incorrectas: colocação de sinais de perigo (art. 23.º, n.º 4) e identificação dos sinais de cedência (art. 37.º, n.º 2). Pergunta 23 clarificada com a ressalva relativa aos veículos que saem de local privado.
+- Validação estrutural remota: 25 perguntas, numeração e quatro opções por pergunta; todos os índices correctos inteiros e válidos; todas as explicações presentes; imagens `null`. Commit de reformulação: `ab9448b`; ajuste da alternativa 23: `cf39de3`; mapa actualizado: `64bdb0d`. CI ainda não confirmado; Preview do último commit em construção.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
 
