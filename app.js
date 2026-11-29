@@ -601,7 +601,10 @@
         script.async = true;
         script.onload = function () {
           window.clearTimeout(limiteCarga);
-          if (window.pdfjsLib) resolve(window.pdfjsLib);
+          if (window.pdfjsLib) {
+            window.__estradaPdfWorkerSrc = origens[indice].replace("pdf.min.js", "pdf.worker.min.js");
+            resolve(window.pdfjsLib);
+          }
           else {
             script.remove();
             indice += 1;
@@ -661,7 +664,7 @@
     carregarPdfJs().then(function () {
       if (!paginas.isConnected) return null;
       window.pdfjsLib.GlobalWorkerOptions.workerSrc =
-        "/vendor/pdfjs/pdf.worker.min.js";
+        window.__estradaPdfWorkerSrc || "/vendor/pdfjs/pdf.worker.min.js";
       var tarefaPdf = window.pdfjsLib.getDocument({
         url: caminho,
         rangeChunkSize: 65536
