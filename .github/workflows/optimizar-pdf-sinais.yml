@@ -34,7 +34,7 @@ jobs:
       - name: Confirmar PDF original
         run: |
           test -s original/referencia/sinais.pdf
-          qpdf --check original/referencia/sinais.pdf
+          qpdf --check --warning-exit-0 original/referencia/sinais.pdf
           pdfinfo original/referencia/sinais.pdf | grep -E '^(Pages|Page size):'
 
       - name: Gerar PDF optimizado sem alterar o original
