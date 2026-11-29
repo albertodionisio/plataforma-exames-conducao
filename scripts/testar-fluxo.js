@@ -434,6 +434,10 @@ const vm = require("node:vm");
   await navegar("#/exames");
   assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/51'><b>Exame 51</b><small>Desbloqueado pelo plano</small>"),
     "Uma assinatura Completa antiga com exams:50 deve continuar a desbloquear o Exame 51");
+  await definirSubscricao(assinatura("weekly_full",51,agora+86400000,agora+86400000));
+  await navegar("#/exame/51");
+  assert.match(app.innerHTML,/Exame 51 · Pergunta 1 de 25/,
+    "O plano Semanal Completo também deve abrir o Exame 51");
   // DADOS-006: verificar as 25 perguntas e as 11 imagens do Exame 5, incluindo a revisão.
   await definirSubscricao(assinatura("weekly_basic",25,agora+86400000,agora+86400000));
   await navegar("#/exame/5");

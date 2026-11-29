@@ -304,6 +304,8 @@ wrong       = answered_count - correct_count
 - Ao expirar, bloquear novas respostas e finalizar automaticamente.
 - A submissão deve ser transaccional e idempotente; repetir pedido não cria resultado duplicado.
 - Repetir um exame inicia uma nova tentativa, com novas respostas e acesso às explicações associadas.
+- Em cada nova tentativa, a aplicação embaralha independentemente os índices das 25 perguntas; enunciado, imagem, alternativas e resposta correcta permanecem associados ao mesmo registo.
+- A ordem embaralhada é guardada juntamente com a tentativa e as respostas; reload/retoma e revisão usam a mesma sequência. Estados antigos sem ordem guardada mantêm a sequência original para proteger respostas já registadas.
 - Durante uma tentativa activa, o cliente guarda localmente um rascunho de continuidade (identificador do exame, pergunta actual, respostas seleccionadas e prazo absoluto), numa chave independente por número de exame. Ao recarregar ou reabrir a mesma rota no mesmo navegador, recupera apenas a tentativa daquele exame sem reiniciar o prazo.
 - O candidato pode alternar entre exames: cada tentativa fica guardada separadamente e não bloqueia nem substitui a tentativa de outro exame. Ao regressar, recupera pergunta, respostas e prazo original; o tempo continua a decorrer enquanto a página está fechada ou noutro exame.
 - Registos antigos guardados na chave global anterior são migrados para a chave do respectivo exame quando o número pode ser identificado. Um registo legado sem número legível é preservado e ignorado para não bloquear outros exames.
