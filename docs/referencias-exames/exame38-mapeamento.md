@@ -43,9 +43,9 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 ## Distribuição das respostas correctas
 
 - A: 6
-- B: 8
+- B: 6
 - C: 7
-- D: 4
+- D: 6
 
 As posições não seguem sequência cíclica deliberada. As alternativas foram redigidas para evitar que a resposta correcta seja sistematicamente a mais longa.
 
@@ -67,3 +67,8 @@ Não foram introduzidas multas, dimensões, distâncias ou procedimentos não co
 - Distribuição: A=6, B=8, C=7, D=4.
 - O validador oficial `node scripts/validar-exames.js` deve ser confirmado pelo GitHub Actions após publicação.
 - Não foi executado teste interactivo em navegador nesta sessão; a confirmação visual e funcional fica para o dono.
+
+
+## Linguagem pedagógica
+
+Os enunciados foram apresentados como situações do quotidiano e as explicações passaram a orientar a conduta prática, sem referências a artigos ou diplomas. A base normativa de cada pergunta permanece indicada exclusivamente no mapa acima.
