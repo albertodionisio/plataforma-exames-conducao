@@ -578,31 +578,45 @@
     if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
     if (pdfJsCarregamento) return pdfJsCarregamento;
     pdfJsCarregamento = new Promise(function (resolve, reject) {
-      var script = document.createElement("script");
-      // O leitor e o worker são servidos pelo mesmo domínio da ESTRADA-JB.
-      // O rewrite do Vercel encaminha estes ficheiros para a distribuição oficial
-      // do PDF.js, evitando bloqueios de CORS e dependência directa do navegador
-      // em relação ao domínio cdnjs.
-      script.src = "/vendor/pdfjs/pdf.min.js";
-      script.async = true;
-      var limiteCarga = window.setTimeout(function () {
-        pdfJsCarregamento = null;
-        reject(new Error("O leitor PDF excedeu o tempo de carregamento."));
-      }, 12000);
-      script.onload = function () {
-        window.clearTimeout(limiteCarga);
-        if (window.pdfjsLib) resolve(window.pdfjsLib);
-        else {
+      var origens = [
+        "/vendor/pdfjs/pdf.min.js",
+        "/vendor/pdfjs-fallback/pdf.min.js"
+      ];
+      var indice = 0;
+      function tentarProximaOrigem() {
+        if (window.pdfjsLib) return resolve(window.pdfjsLib);
+        if (indice >= origens.length) {
           pdfJsCarregamento = null;
-          reject(new Error("PDF.js não ficou disponível."));
+          return reject(new Error("Não foi possível carregar o leitor PDF.js pelos servidores integrados da ESTRADA-JB."));
         }
-      };
-      script.onerror = function () {
-        window.clearTimeout(limiteCarga);
-        pdfJsCarregamento = null;
-        reject(new Error("Não foi possível carregar o leitor PDF da ESTRADA-JB."));
-      };
-      document.head.appendChild(script);
+        var script = document.createElement("script");
+        var limiteCarga = window.setTimeout(function () {
+          script.onerror = null;
+          script.onload = null;
+          script.remove();
+          indice += 1;
+          tentarProximaOrigem();
+        }, 12000);
+        script.src = origens[indice];
+        script.async = true;
+        script.onload = function () {
+          window.clearTimeout(limiteCarga);
+          if (window.pdfjsLib) resolve(window.pdfjsLib);
+          else {
+            script.remove();
+            indice += 1;
+            tentarProximaOrigem();
+          }
+        };
+        script.onerror = function () {
+          window.clearTimeout(limiteCarga);
+          script.remove();
+          indice += 1;
+          tentarProximaOrigem();
+        };
+        document.head.appendChild(script);
+      }
+      tentarProximaOrigem();
     });
     return pdfJsCarregamento;
   }
@@ -737,7 +751,7 @@
       console.error("Falha ao abrir PDF:", erro);
       if (paginas && paginas.isConnected) {
         paginas.innerHTML = "";
-        fallbackNativo("O leitor avançado não ficou disponível; a usar o visualizador PDF do navegador.");
+        if (estadoPdf) estadoPdf.textContent = "Não foi possível iniciar o leitor PDF integrado: " + (erro && erro.message ? erro.message : "erro desconhecido") + ". Tenta novamente mais tarde.";
       }
     });
   }
