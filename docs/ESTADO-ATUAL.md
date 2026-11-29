@@ -2,7 +2,7 @@
 
 **Actualizado:** 29 de Novembro de 2026  
 **Branch de referência:** `feat/firebase-full-migration`  
-**Commit funcional validado:** `c252c9106f8cdef9b10a64f5e8f5c35ef4a2cc27`  
+**Commit funcional/documental validado:** `d7ab02d4edc2a8c48c91048da53b8d6adef0ad86`  
 **Produção:** não publicada; `main` não foi alterada nesta fase.
 
 Este documento é a fonte central do estado operacional. Registos históricos e anexos datados continuam preservados; quando divergirem, prevalece este documento e o código da branch indicada.
@@ -27,9 +27,9 @@ Este documento é a fonte central do estado operacional. Registos históricos e 
 | Auditoria de conteúdo — Etapa 5 | Parcial; não concluída | Estrutura dos 51 exames confirmada. 20 exames (9–14 e 17–30) coincidem textualmente e na resposta correcta com o APK; os exames 1–8 e 15–16 exigem revisão semântica adicional. A auditoria cruzada detectou duplicações nos Exames 31–39 fora do âmbito DADOS-058; o Exame 51 foi revisto e as repetições detectadas foram substituídas. |
 | DADOS-058 — Duplicações 40–51 | CONCLUÍDA na branch | Exame 51 revisto; 11 perguntas substituídas, mapa actualizado, 25 perguntas preservadas e distribuição A7/B6/C6/D6. CI de exames e Firebase SUCCESS. As duplicações internas dos Exames 31–39 ficaram registadas para tarefa separada. |
 | Experiência de exame | Parcialmente validada | Imagens, navegação, cronómetro, avaliação e resultado foram confirmados pelo proprietário; embaralhamento por tentativa, persistência após reload e revisão foram aprovados em CI. Falta a confirmação visual do proprietário no Preview actualizado. |
-| CI — exames | SUCCESS | Run `46250486204`, commit `c252c910`; inclui acesso 1–51, compatibilidade de assinaturas antigas, ordem aleatória, retoma, revisão e Exame 5. |
-| CI — Firebase | SUCCESS | Run `46250486231`, commit `c252c910`; integração e testes Firebase/ePay aprovados. |
-| Preview Vercel | READY | Deployment `dpl_BzXBz91PnyZwT5byjbGnQELJKSmS`, commit de documentação `1cd038cb`; URL estável da branch `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`. |
+| CI — exames | SUCCESS | Run `46251118957`, commit `d7ab02d4`; inclui acesso 1–51, compatibilidade de assinaturas antigas, ordem aleatória, retoma, revisão e Exame 5. |
+| CI — Firebase | SUCCESS | Run `46251118982`, commit `d7ab02d4`; integração e testes Firebase/ePay aprovados. |
+| Preview Vercel | READY | Deployment `dpl_EMNZ9Ftz2NBF48oMJ5uTxxxbMFgq`, commit `d7ab02d4`; URL estável da branch `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`. |
 | Produção Web/Android | Não lançada | Não houve merge para `main`, publicação de regras Firestore ou activação de ePay live. |
 
 ## Autenticação e dados
