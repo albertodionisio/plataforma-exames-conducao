@@ -445,6 +445,7 @@ const vm = require("node:vm");
   for(const q of imagens5)assert.ok(fs.existsSync(path.join(root,q.imagem.src)),"Imagem do Exame 5 em falta: "+q.imagem.src);
   app.click("responder",{"data-indice":String(perguntas5[0].correta)});
   app.click("proxima");
+  confirmar=true;
   app.click("submeter");
   await new Promise(resolve=>setImmediate(resolve));
   assert.match(app.innerHTML,/Resultado do exame 5/);
