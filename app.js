@@ -644,7 +644,42 @@
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
         "<noscript>É necessário activar JavaScript para visualizar este documento.</noscript>" +
       "</section>";
-    renderizarDocumentoPdf(caminho);
+    // GER-031: os Sinais são mostrados como imagens leves (69 páginas WebP, carregadas à medida
+    // que se desce), sem processar o PDF no telemóvel. Se as imagens falharem, recorre ao PDF.js.
+    if (ficheiro === "sinais.pdf") renderizarPaginasSinais(caminho);
+    else renderizarDocumentoPdf(caminho);
+  }
+
+  function renderizarPaginasSinais(caminhoPdf) {
+    var estadoPdf = app.querySelector(".pdf-estado");
+    var paginas = app.querySelector(".pdf-paginas");
+    if (!paginas) return;
+    var total = 69, carregadas = 0, falhou = false;
+    function actualizarEstado() {
+      if (estadoPdf && estadoPdf.isConnected) estadoPdf.textContent = "Sinais de Trânsito · " + total + " páginas";
+    }
+    for (var n = 1; n <= total; n++) {
+      var img = document.createElement("img");
+      img.className = "pdf-pagina pdf-pagina-img";
+      img.src = "/public/documentos/sinais/pagina-" + (n < 10 ? "0" + n : n) + ".webp";
+      img.width = 1241;
+      img.height = 1754;
+      img.alt = "Sinais de Trânsito, página " + n + " de " + total;
+      img.decoding = "async";
+      if (n > 1) img.loading = "lazy";
+      img.onload = function () {
+        carregadas += 1;
+        if (carregadas === 1) actualizarEstado();
+      };
+      img.onerror = function () {
+        if (falhou || carregadas > 0 || !paginas.isConnected) return;
+        falhou = true;
+        paginas.innerHTML = "";
+        if (estadoPdf) estadoPdf.textContent = "A abrir o documento pelo leitor PDF...";
+        renderizarDocumentoPdf(caminhoPdf);
+      };
+      paginas.appendChild(img);
+    }
   }
 
   function renderizarDocumentoPdf(caminho) {

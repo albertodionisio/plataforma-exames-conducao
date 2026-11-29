@@ -114,6 +114,11 @@ verificarPdf(sinaisOpt);
 // senão a regra "/(.*)" -> index.html devolve HTML ao PDF.js («Invalid PDF structure»).
 assert.ok(app.includes('"/public/documentos/sinais-de-transito-otimizado.pdf"'), "O leitor deve carregar a cópia optimizada dos Sinais pelo caminho real (/public/documentos/...).");
 assert.ok(!app.includes('? "/documentos/sinais'), "Caminho antigo /documentos/... devolveria index.html.");
+assert.ok(app.includes("renderizarPaginasSinais(caminho)") && app.includes("/public/documentos/sinais/pagina-"), "Os Sinais devem abrir como imagens leves, sem PDF.js.");
+for (let n = 1; n <= 69; n++) {
+  const f = "public/documentos/sinais/pagina-" + String(n).padStart(2, "0") + ".webp";
+  assert.ok(fs.existsSync(path.join(root, f)) && fs.statSync(path.join(root, f)).size > 1000, "Página em falta: " + f);
+}
 const hDoc = vercel.headers.find(h => h.source === "/public/documentos/(.*)");
 assert.ok(hDoc && hDoc.headers.some(h => h.key === "Content-Type" && h.value === "application/pdf"), "Cabeçalho PDF em falta para /public/documentos.");
 assert.ok(!app.includes("window.open(") || !/window\.open\([^)]*sinais/.test(app), "Os Sinais não devem abrir em outro separador.");
