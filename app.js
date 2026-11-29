@@ -432,15 +432,18 @@
     var limites = {
       weekly_basic: 25,
       monthly_basic: 25,
-      weekly_full: 50,
-      monthly_full: 50
+      weekly_full: 51,
+      monthly_full: 51
     };
     var limite = limites[assinatura.planCode] || 0;
-    return limite && Number(assinatura.exams) === limite ? limite : 0;
+    var quantidade = Number(assinatura.exams);
+    // Assinaturas completas anteriores ao Exame 51 guardam 50.
+    var quantidadeValida = limite === 51 ? (quantidade === 50 || quantidade === 51) : quantidade === limite;
+    return limite && quantidadeValida ? limite : 0;
   }
   function temAcesso(n) {
-    // Os planos actuais nunca incluem o Exame 51, mesmo que exista uma assinatura.
-    if (!Number.isInteger(n) || n < 1 || n > 50) return false;
+    // O catálogo e os planos completos incluem os 51 exames.
+    if (!Number.isInteger(n) || n < 1 || n > 51) return false;
     if (n <= Number(A.gratuitos || 0)) return true;
     if (!subscriptionReady || !authUser || !subscriptionData ||
         subscriptionData.uid !== authUser.uid || subscriptionData.status !== "active") return false;
@@ -481,7 +484,7 @@
     if (!estado || estado.res) return;
     try {
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
-        versao:1, n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp
+        versao:2, n:estado.n, ordem:estado.ordem.slice(), i:estado.i, fim:estado.fim, resp:estado.resp
       }));
     } catch (e) {
       // A tentativa continua a funcionar mesmo se o navegador bloquear o armazenamento.
@@ -489,6 +492,34 @@
   }
   function limparEstadoExame(n) {
     try { localStorage.removeItem(chaveEstadoExame(n)); } catch (e) {}
+  }
+  function ordemOriginalPerguntas(total) {
+    var ordem = [];
+    for (var i = 0; i < total; i++) ordem.push(i);
+    return ordem;
+  }
+  function ordemPerguntasValida(ordem, total) {
+    if (!Array.isArray(ordem) || ordem.length !== total) return false;
+    var vistos = {};
+    for (var i = 0; i < ordem.length; i++) {
+      var indice = ordem[i];
+      if (!Number.isInteger(indice) || indice < 0 || indice >= total || vistos[indice]) return false;
+      vistos[indice] = true;
+    }
+    return true;
+  }
+  function baralharOrdemPerguntas(total) {
+    var ordem = ordemOriginalPerguntas(total);
+    for (var i = ordem.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var temporario = ordem[i];
+      ordem[i] = ordem[j];
+      ordem[j] = temporario;
+    }
+    return ordem;
+  }
+  function aplicarOrdemPerguntas(perguntas, ordem) {
+    return ordem.map(function (indice) { return perguntas[indice]; });
   }
   function lerEstadoExame(n, Q) {
     var bruto;
@@ -499,10 +530,13 @@
     if (!bruto) return null;
     try {
       var salvo = JSON.parse(bruto);
-      if (!salvo || salvo.versao !== 1 || Number(salvo.n) !== Number(n) ||
+      if (!salvo || (salvo.versao !== 1 && salvo.versao !== 2) || Number(salvo.n) !== Number(n) ||
           !Number.isInteger(salvo.i) || salvo.i < 0 || salvo.i >= Q.length ||
           !Number.isFinite(salvo.fim) || !salvo.resp || typeof salvo.resp !== "object" ||
           Array.isArray(salvo.resp)) return { invalido:true };
+      // Versão 1 é legado: mantém a ordem original para não trocar respostas guardadas.
+      var ordem = salvo.versao === 1 ? ordemOriginalPerguntas(Q.length) : salvo.ordem;
+      if (!ordemPerguntasValida(ordem, Q.length)) return { invalido:true };
       var resp = {};
       Object.keys(salvo.resp).forEach(function (k) {
         var indicePergunta = Number(k), alternativa = salvo.resp[k];
@@ -512,7 +546,8 @@
         }
         resp[indicePergunta] = alternativa;
       });
-      return { n:Number(n), Q:Q, i:salvo.i, fim:salvo.fim, resp:resp, res:null };
+      return { n:Number(n), Q:aplicarOrdemPerguntas(Q, ordem), ordem:ordem.slice(),
+        i:salvo.i, fim:salvo.fim, resp:resp, res:null };
     } catch (e) {
       return { invalido:true };
     }
@@ -523,7 +558,11 @@
       var salvo = JSON.parse(sessionStorage.getItem("ultima") || "null");
       if (!salvo || !salvo.res || !Array.isArray(EX[salvo.n]) ||
           EX[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
-      estado = { n:salvo.n, Q:EX[salvo.n], i:0, fim:Date.now(), resp:{}, res:salvo.res };
+      var base = EX[salvo.n];
+      var ordem = Array.isArray(salvo.ordem) ? salvo.ordem : ordemOriginalPerguntas(base.length);
+      if (!ordemPerguntasValida(ordem, base.length)) return false;
+      estado = { n:salvo.n, Q:aplicarOrdemPerguntas(base, ordem), ordem:ordem.slice(),
+        i:0, fim:Date.now(), resp:{}, res:salvo.res };
       return true;
     } catch (e) { return false; }
   }
@@ -556,11 +595,11 @@
   }
   function catalogo() {
     var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
-      " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–50 exigem um plano Completo. O Exame 51 ainda não está incluído nos planos disponíveis.</p><div class='grelha'>";
+      " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p><div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
       var pronto = Array.isArray(EX[n]), livre = pronto && temAcesso(n);
       var rotulo = !pronto ? "Em preparação" : (n <= Number(A.gratuitos || 0) ? "Grátis" :
-        (livre ? "Desbloqueado pelo plano" : (n > 50 ? "Bloqueado — não incluído" : "Bloqueado — requer plano")));
+        (livre ? "Desbloqueado pelo plano" : (n > 51 ? "Não disponível" : "Bloqueado — requer plano")));
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
@@ -862,10 +901,10 @@
       return;
     }
     if (!temAcesso(n)) {
-      var explicacaoBloqueio = n > 50 ?
-        "Este exame está bloqueado e ainda não está incluído em nenhum dos planos disponíveis." :
-        (n > 25 ? "Este exame está bloqueado e exige um plano Completo, com acesso aos Exames 1–50." :
-          "Este exame está bloqueado e exige um plano Básico ou Completo, com acesso aos Exames 1–25 ou 1–50.");
+      var explicacaoBloqueio = n > 51 ?
+        "Este exame não está disponível." :
+        (n > 25 ? "Este exame está bloqueado e exige um plano Completo, com acesso aos Exames 1–51." :
+          "Este exame está bloqueado e exige um plano Básico ou Completo, com acesso aos Exames 1–25 ou 1–51.");
       app.innerHTML = "<h1>Exame " + n + "</h1><div class='card aviso'><p>" + explicacaoBloqueio + "</p>" +
         "<p><a class='btn' href='#/planos'>Consultar planos</a> <a class='btn sec' href='#/exames'>Voltar aos exames</a></p></div>";
       return;
@@ -886,7 +925,9 @@
     if (recuperado) {
       estado = recuperado;
     } else {
-      estado = { n:n, Q:Q, i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
+      var ordemNova = baralharOrdemPerguntas(Q.length);
+      estado = { n:n, Q:aplicarOrdemPerguntas(Q, ordemNova), ordem:ordemNova,
+        i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
     }
     if (restante() <= 0) {
       terminar("tempo");
@@ -959,7 +1000,7 @@
     guardar({ n:estado.n, certas:certas, total:estado.Q.length, nota:estado.res.nota });
     try {
       sessionStorage.setItem("ultima", JSON.stringify({
-        n:estado.n, respostas:estado.res.respostas, res:estado.res
+        n:estado.n, ordem:estado.ordem.slice(), respostas:estado.res.respostas, res:estado.res
       }));
     } catch (e) {}
     location.hash = "#/resultado";

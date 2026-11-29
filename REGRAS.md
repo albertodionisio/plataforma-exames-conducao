@@ -7,7 +7,7 @@ Não reabrir estas decisões sem o dono pedir.
 - **Nomes oficiais da interface:** seguir integralmente `docs/GUIA-NOMENCLATURA.md` para menus, páginas, acções, resultados, ajuda e documentação. Não criar funcionalidades apenas por constarem da tabela; identificadores técnicos e referências históricas são preservados quando necessário.
 - Nome provisório: **ESTRADA**. Muda-se só em `config.js`.
 - Exames de condução em Moçambique: 25 perguntas, cronómetro de 60 minutos, sem indicação de certo/errado nem explicação durante a realização; 0,8 valores por resposta certa e limiar de aprovação de 18 valores. Depois da submissão, apresentar resultado final e permitir revisão comentada de todas as perguntas.
-- Catálogo de 50 exames; 3 grátis, restantes bloqueados por plano.
+- Catálogo de 51 exames; 3 grátis. Os planos Básicos desbloqueiam os Exames 1–25 e os planos Completos (semanais ou mensais) desbloqueiam os Exames 1–51.
 - Planos e preços: ficam em `config.js` (Free, Semanal Básico, Semanal Completo, Mensal Básico, Mensal Completo). Alterar preços ou planos só com aprovação do dono.
 - As perguntas são reescritas; o site não usa o conteúdo do APK original (esse fica em `original/`, só para consulta).
 - **Documento técnico único:** `docs/ESTRADA_Especificacao_Tecnica.md` (especificação técnica com o modelo de assinaturas e monetização dentro). Não existe um segundo documento; qualquer alteração faz-se nele.

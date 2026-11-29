@@ -32,9 +32,11 @@
 
   function estadoDaAssinatura(assinatura, uid) {
     if (!assinatura || assinatura.status !== "active" || (uid && assinatura.uid !== uid)) return "";
-    var limites = { weekly_basic: 25, monthly_basic: 25, weekly_full: 50, monthly_full: 50 };
+    var limites = { weekly_basic: 25, monthly_basic: 25, weekly_full: 51, monthly_full: 51 };
     var limite = limites[assinatura.planCode] || 0;
-    if (!limite || Number(assinatura.exams) !== limite) return "";
+    var quantidade = Number(assinatura.exams);
+    var quantidadeValida = limite === 51 ? (quantidade === 50 || quantidade === 51) : quantidade === limite;
+    if (!limite || !quantidadeValida) return "";
     var agora = Date.now();
     var inicio = dataEmMilissegundos(assinatura.startsAt);
     var fim = dataEmMilissegundos(assinatura.endsAt);

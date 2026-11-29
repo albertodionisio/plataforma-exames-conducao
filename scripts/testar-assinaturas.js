@@ -110,6 +110,11 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../public/assinaturas/p
 
 const planos = window.APP.planos;
 const cartoes = raiz.querySelectorAll(".plano-cartao");
+assert.equal(planos[2].exames, "51", "o Semanal Completo deve incluir 51 exames");
+assert.equal(planos[4].exames, "51", "o Mensal Completo deve incluir 51 exames");
+const catalogoServidor = fs.readFileSync(path.join(__dirname, "../lib/epay.js"), "utf8");
+assert.match(catalogoServidor, /weekly_full: \{[^\n]*exams: 51/);
+assert.match(catalogoServidor, /monthly_full: \{[^\n]*exams: 51/);
 assert.equal(cartoes.length, 5, "devem ser apresentados os cinco planos definidos em config.js");
 assert.equal(typeof window.renderizarPlanosEstrada, "function", "o componente deve expor a função de renderização");
 const planosSourceForIdempotency = fs.readFileSync(path.join(__dirname, "../public/assinaturas/planos.js"), "utf8");
@@ -124,7 +129,7 @@ for (const plano of planos) {
   assert.ok(texto.includes(plano.nome), "falta o plano " + plano.nome);
   assert.ok(texto.includes(plano.preco), "falta o preço de " + plano.nome);
 }
-for (const beneficio of ["Com publicidade", "Publicidade reduzida", "Sem anúncios", "Atendimento prioritário", "Acesso sem limite de tempo", "Válido por 30 dias", "Acesso aos Exames 1–3", "Acesso aos Exames 1–25", "Acesso aos Exames 1–50"]) {
+for (const beneficio of ["Com publicidade", "Publicidade reduzida", "Sem anúncios", "Atendimento prioritário", "Acesso sem limite de tempo", "Válido por 30 dias", "Acesso aos Exames 1–3", "Acesso aos Exames 1–25", "Acesso aos Exames 1–51"]) {
   assert.ok(texto.includes(beneficio), "falta o benefício " + beneficio);
 }
 for (const cartao of cartoes) {
@@ -180,7 +185,7 @@ for (const recurso of ["../../../config.js", "../../../public/assinaturas/planos
 console.log("BE-002/FE-004 PASSOU: cinco planos, dados de config.js, benefícios, selecção, autenticação obrigatória antes do checkout, endpoints individuais e estado do pagamento, plano Free e recursos da demonstração.");
 
 
-async function testarSeloPlanoActivo() {
+async function testarSeloPlanoActivo(exames = 50) {
   const raizTeste = new Elemento("main");
   const agora = Date.now();
   const utilizador = { uid: "utilizador-teste" };
@@ -211,7 +216,7 @@ async function testarSeloPlanoActivo() {
                           uid: utilizador.uid,
                           status: "active",
                           planCode: "monthly_full",
-                          exams: 50,
+                          exams,
                           startsAt: { toMillis: () => agora - 1000 },
                           endsAt: { toMillis: () => agora + 86400000 },
                           graceUntil: { toMillis: () => agora + 86400000 }
@@ -378,7 +383,7 @@ async function testarConsultaPagamentoAposLogin() {
     "depois do login restaurado, a aplicação deve consultar a transacção e reconhecer o pagamento");
 }
 
-testarSeloPlanoActivo().then(testarSeloEmCarencia).then(testarConsultaPagamentoAposLogin).then(testarPagamentoPagoAguardaActivacao).then(() => {
+testarSeloPlanoActivo(50).then(() => testarSeloPlanoActivo(51)).then(testarSeloEmCarencia).then(testarConsultaPagamentoAposLogin).then(testarPagamentoPagoAguardaActivacao).then(() => {
   console.log("APROVADO: o selo PLANO ACTIVO aparece apenas no pacote associado à subscrição válida.");
   console.log("APROVADO: o selo EM CARÊNCIA aparece no plano correcto durante a carência válida.");
   console.log("APROVADO: o retorno ePay consulta o pagamento depois de a sessão Firebase ser restaurada.");

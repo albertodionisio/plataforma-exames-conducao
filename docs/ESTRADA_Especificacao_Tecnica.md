@@ -23,7 +23,7 @@ Uma especificação reduz ambiguidades, mas não substitui o repositório de có
 
 | Área | Estado | Nota |
 |---|---|---|
-| Catálogo de exames | Objectivo comercial: 50; implementação actual: 51 | 51 exames integrados na branch de validação; ver `docs/ESTADO-ATUAL.md`. |
+| Catálogo de exames | 51 exames | 51 exames integrados; ver `docs/ESTADO-ATUAL.md`. |
 | Realização e revisão | Regra actual | Sem feedback durante a realização; resultado e explicações na revisão após submissão. |
 | Duração/pontuação | Regra do produto | 60 min; 0,8 valores por resposta certa; limiar interno 18/20, exigindo 23 certas. |
 | Modelo de receita | Definido | Cinco opções de acesso (secção 10): Free e quatro planos pagos. Substitui a proposta anterior de um único plano semanal. |
@@ -66,7 +66,7 @@ Construir uma aplicação web responsiva, leve e adaptada a telemóveis, para aj
 
 ### 1.2 Regras do produto
 
-- 50 exames, 25 perguntas cada, quatro alternativas e exactamente uma correcta por pergunta.
+- 51 exames, 25 perguntas cada, quatro alternativas e exactamente uma correcta por pergunta.
 - Modo estudo: após responder, mostrar correcção e explicação pedagógica.
 - Cronómetro de 60 minutos iniciado no começo; continua durante a leitura das explicações.
 - Ao expirar, submeter automaticamente; perguntas sem resposta são identificadas e valem zero.
@@ -91,9 +91,9 @@ O tempo, a pontuação e o limiar são regras internas de treino, não regras of
 |---|---|---|
 | FR-01 | Registo e sessão | Email/password e Google OAuth após configuração. |
 | FR-02 | Verificação de telefone | Código SMS temporário, limite de tentativas e prevenção de abuso. |
-| FR-03 | Catálogo | Mostrar 50 exames, tema, estado de acesso e progresso. |
+| FR-03 | Catálogo | Mostrar 51 exames, tema, estado de acesso e progresso. |
 | FR-04 | Plano gratuito | Permitir os 3 exames gratuitos fixos, com tentativas ilimitadas. |
-| FR-05 | Assinatura | Quatro planos pagos (semanais e mensais) com 25 ou 50 exames; anúncios reduzidos nos semanais e ausentes nos mensais. |
+| FR-05 | Assinatura | Quatro planos pagos (semanais e mensais) com 25 ou 51 exames; anúncios reduzidos nos semanais e ausentes nos mensais. |
 | FR-06 | Modo estudo | Guardar resposta e mostrar explicação imediatamente. |
 | FR-07 | Cronómetro | Prazo calculado no servidor; relógio local não prolonga a tentativa. |
 | FR-08 | Expiração da tentativa | Finalizar automaticamente ao terminar o prazo. |
@@ -323,7 +323,7 @@ Recomendação inicial: no modo estudo, bloquear a resposta após confirmação 
 
 ## 9. Conteúdo pedagógico
 
-Objectivo editorial: pelo menos 1.250 perguntas originais, organizadas em 50 exames. A cobertura final deve ser validada por profissional competente no Código da Estrada moçambicano.
+Objectivo editorial: pelo menos 1.275 perguntas, organizadas em 51 exames. A cobertura final deve ser validada por profissional competente no Código da Estrada moçambicano.
 
 - Sinalização vertical, horizontal e luminosa.
 - Agentes reguladores e hierarquia de indicações.
@@ -366,17 +366,17 @@ O utilizador pode experimentar a plataforma gratuitamente antes de pagar. Os pla
 |---|---|---|---|---|---|
 | Free | 0 MT | Sem limite | 3 fixos | Sim | Normal |
 | Semanal Básico | 50 MT | 7 dias | 25 | Reduzida | Normal |
-| Semanal Completo | 80 MT | 7 dias | 50 | Reduzida | Normal |
+| Semanal Completo | 80 MT | 7 dias | 51 | Reduzida | Normal |
 | Mensal Básico | 80 MT | 30 dias | 25 | Sem anúncios | Prioritário |
-| Mensal Completo | 150 MT | 30 dias | 50 | Sem anúncios | Prioritário |
+| Mensal Completo | 150 MT | 30 dias | 51 | Sem anúncios | Prioritário |
 
 A diferença entre os planos pagos é determinada pela duração, pela quantidade de exames e pelos benefícios de publicidade e atendimento. Preços e validades são apresentados de forma clara antes da confirmação de qualquer pagamento. Os valores em vigor estão em `config.js`.
 
 ### 10.3 Organização e acesso aos exames
 
-- Existem 50 exames diferentes, identificados individualmente, cada um com 25 perguntas.
-- Os três exames gratuitos são sempre os mesmos para todos os utilizadores e fazem parte do conjunto de 50 dos planos pagos.
-- O plano Free dá acesso apenas aos três exames gratuitos. Os planos pagos desbloqueiam 25 ou 50 exames, conforme a assinatura.
+- Existem 51 exames diferentes, identificados individualmente, cada um com 25 perguntas.
+- Os três exames gratuitos são sempre os mesmos para todos os utilizadores e fazem parte do conjunto de 51 dos planos pagos.
+- O plano Free dá acesso apenas aos três exames gratuitos. Os planos Básicos desbloqueiam os Exames 1–25; os planos Completos desbloqueiam os Exames 1–51.
 - O acesso é controlado automaticamente pelo sistema, de acordo com o plano activo. Antes de permitir um exame pago, a plataforma verifica o estado da assinatura.
 - Esta regra de acesso é centralizada num serviço backend, usado tanto no catálogo como no início de um exame.
 
@@ -432,7 +432,7 @@ O atendimento prioritário não é garantia de assistência permanente, salvo se
 
 ### 10.10 Resumo das regras comerciais
 
-O modelo baseia-se em cinco opções: um plano gratuito e quatro pagos. O Free dá três exames fixos, tentativas ilimitadas e publicidade. Os semanais dão 25 ou 50 exames, tentativas ilimitadas e publicidade reduzida. Os mensais dão 25 ou 50 exames, tentativas ilimitadas, ausência de publicidade e atendimento prioritário. Os preços são 50 MT e 80 MT (semanais) e 80 MT e 150 MT (mensais), com validades de 7 e 30 dias. O modelo deve ser implementado de forma transparente: preços, duração, benefícios e condições claros para os utilizadores.
+O modelo baseia-se em cinco opções: um plano gratuito e quatro pagos. O Free dá três exames fixos, tentativas ilimitadas e publicidade. Os semanais dão 25 ou 51 exames, tentativas ilimitadas e publicidade reduzida. Os mensais dão 25 ou 51 exames, tentativas ilimitadas, ausência de publicidade e atendimento prioritário. Os preços são 50 MT e 80 MT (semanais) e 80 MT e 150 MT (mensais), com validades de 7 e 30 dias. O modelo deve ser implementado de forma transparente: preços, duração, benefícios e condições claros para os utilizadores.
 
 ### 10.11 Notificações de expiração das assinaturas
 
@@ -561,7 +561,7 @@ Submissões e pagamentos devem ser transaccionais/idempotentes: uma falha parcia
 | AT-13 | Responsividade | Páginas essenciais funcionam em telemóvel. |
 | AT-14 | Admin | Só papéis autorizados publicam conteúdo. |
 | AT-15 | Webhook repetido | Evento repetido não duplica cobrança/acesso. |
-| AT-16 | Acesso por plano | Plano de 25 exames desbloqueia 25; plano de 50 desbloqueia 50. |
+| AT-16 | Acesso por plano | Plano Básico desbloqueia 1–25; plano Completo desbloqueia 1–51. |
 | AT-17 | Notificações | Avisos a 3 dias, 1 dia, no dia e após a expiração; sem duplicados; cancelados após renovação. |
 
 ### Tipos de teste
@@ -661,7 +661,7 @@ O calendário depende da equipa, revisão do conteúdo e fornecedores. Não é r
 | Renovação e cancelamento | Define o comportamento no fim do período e o tratamento de pagamentos falhados | Decidir renovação automática ou manual, cancelamento e pagamentos pendentes/falhados antes da implementação final. |
 | Atendimento prioritário | Promessa feita aos assinantes mensais | Definir canais, procedimentos e prazos de resposta antes do lançamento. |
 | Canais de notificação | SMS e email têm custo e exigem autorização | Escolher que canais externos usar, além do aviso dentro da plataforma. |
-| Quais exames nos planos Básico | Os planos de 25 exames não dizem quais dos 50 incluem; também não está dito se contam os 3 gratuitos | O dono decide a composição dos 25 antes de implementar o acesso por plano. |
+| Quais exames nos planos Básico | Os planos Básicos desbloqueiam os Exames 1–25; os Completos desbloqueiam os 51 exames, incluindo os três gratuitos | O dono decide a composição dos 25 antes de implementar o acesso por plano. |
 
 ---
 

@@ -79,6 +79,9 @@ const vm = require("node:vm");
   const localStorage={getItem:k=>storage[k]||null,setItem:(k,v)=>{storage[k]=v;},removeItem:k=>{delete storage[k];}};
   const sessionStorage={getItem:k=>session[k]||null,setItem:(k,v)=>{session[k]=v;},removeItem:k=>{delete session[k];}};
   let intervalCallback=null, agora=1700000000000, confirmar=true;
+  let valoresAleatorios=[];
+  const MathTeste=Object.create(Math);
+  MathTeste.random=()=>valoresAleatorios.length?valoresAleatorios.shift():0.999999;
   const confirmacoes=[];
   class FakeDate extends Date { static now(){ return agora; } }
   const authState={user:null,listener:null,calls:[]};
@@ -143,7 +146,7 @@ const vm = require("node:vm");
   const fakeSetInterval=fn=>{intervalCallback=fn;return 1;};
   const fakeClearInterval=()=>{intervalCallback=null;};
   const context={
-    window,document,location,localStorage,sessionStorage,Date:FakeDate,Math,JSON,Object,Array,String,Number,
+    window,document,location,localStorage,sessionStorage,Date:FakeDate,Math:MathTeste,JSON,Object,Array,String,Number,
     setInterval:fakeSetInterval,clearInterval:fakeClearInterval,confirm:msg=>{confirmacoes.push(msg);return confirmar;},
     queueMicrotask,console,
     fetch(url, options){
@@ -169,7 +172,7 @@ const vm = require("node:vm");
     "A configuração não pode abrir exames pagos em modo de testes");
   assert.deepEqual(Array.from(context.window.APP.examesAbertosTeste),[],
     "Não deve existir uma lista de exames pagos abertos por excepção");
-  for(const n of [1,2,3,4,...Array.from({length:5},(_,i)=>i+26),...Array.from({length:21},(_,i)=>i+31)]){
+  for(const n of [1,2,3,4,5,...Array.from({length:5},(_,i)=>i+26),...Array.from({length:21},(_,i)=>i+31)]){
     const file=path.join(root,"data","exames","exame"+n+".js");
     if(fs.existsSync(file))vm.runInContext(fs.readFileSync(file,"utf8"),context);
   }
@@ -198,21 +201,21 @@ const vm = require("node:vm");
     "O Exame "+n+" deve estar sempre gratuito");
   assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/4'><b>Exame 4</b><small>Bloqueado — requer plano</small>"),
     "Sem assinatura, o Exame 4 deve aparecer bloqueado");
-  assert.ok(app.innerHTML.includes("Bloqueado — não incluído"),
-    "O Exame 51 deve aparecer como não incluído nos planos");
+  assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/51'>"),
+    "O Exame 51 deve aparecer bloqueado sem assinatura");
   await navegar("#/exame/4");
   assert.match(app.innerHTML,/bloqueado e requer um plano|exige um plano Básico ou Completo/,
     "A rota directa não deve permitir abrir o Exame 4 sem plano");
 
-  await definirSubscricao(assinatura("monthly_full",50,agora+86400000,agora+86400000));
+  await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
   await navegar("#/exames");
   assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/50'><b>Exame 50</b><small>Desbloqueado pelo plano</small>"),
-    "Um plano Completo deve desbloquear até ao Exame 50");
-  assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/51'>"),
-    "O Exame 51 continua bloqueado mesmo com plano Completo");
+    "Um plano Completo deve desbloquear o Exame 50");
+  assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/51'><b>Exame 51</b><small>Desbloqueado pelo plano</small>"),
+    "Um plano Completo deve desbloquear também o Exame 51");
   await navegar("#/exame/51");
-  assert.match(app.innerHTML,/não está incluído em nenhum dos planos/,
-    "A rota directa do Exame 51 deve permanecer bloqueada");
+  assert.match(app.innerHTML,/Pergunta 1 de 25/,
+    "A rota directa do Exame 51 deve abrir com um plano Completo");
 
   for(let n=26;n<=30;n++){
     await navegar("#/exame/"+n);
@@ -226,7 +229,7 @@ const vm = require("node:vm");
     assert.ok(app.innerHTML.includes("src='"+imagemInicial+"'"),
       "A imagem real da primeira pergunta do Exame "+n+" deve ser apresentada: "+imagemInicial);
   }
-  for(let n=31;n<=50;n++){
+  for(let n=31;n<=51;n++){
     await navegar("#/exame/"+n);
     assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas num plano Completo");
     assert.match(app.innerHTML,/id='tempo'/,"Exame "+n+" deve mostrar o cronómetro");
@@ -399,13 +402,13 @@ const vm = require("node:vm");
   const estado45=JSON.parse(localStorage.getItem("estrada.exame.em-curso.45"));
   assert.equal(estado45.n,45,"O novo estado válido do Exame 45 deve substituir o registo corrompido");
 
-  // GER-027: os planos Básicos dão acesso até 25; os Completos até 50.
+  // GER-027/FE-015: os planos Básicos dão acesso até 25; os Completos até 51.
   await definirSubscricao(assinatura("weekly_basic",25,agora+86400000,agora+86400000));
   await navegar("#/exames");
   assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/4'>"),
     "O plano Básico deve desbloquear os Exames 4–25");
   assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/26'>"),
-    "O plano Básico deve bloquear os Exames 26–50");
+    "O plano Básico deve bloquear os Exames 26–51");
   await navegar("#/exame/26");
   assert.match(app.innerHTML,/exige um plano Completo/);
 
@@ -429,9 +432,65 @@ const vm = require("node:vm");
 
   await definirSubscricao(assinatura("monthly_full",50,agora+86400000,agora+86400000));
   await navegar("#/exames");
-  assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/51'>"),
-    "Nenhum plano actual deve desbloquear o Exame 51");
-  console.log("GER-027/FE-002/FE-013 PASSOU: acesso gratuito 1–3, limites Básico 1–25 e Completo 1–50, carência, expiração, UID, Exame 51, rota directa, cronómetro, persistência, resultados e revisão.");
+  assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/51'><b>Exame 51</b><small>Desbloqueado pelo plano</small>"),
+    "Uma assinatura Completa antiga com exams:50 deve continuar a desbloquear o Exame 51");
+  // DADOS-006: verificar as 25 perguntas e as 11 imagens do Exame 5, incluindo a revisão.
+  await definirSubscricao(assinatura("weekly_basic",25,agora+86400000,agora+86400000));
+  await navegar("#/exame/5");
+  assert.match(app.innerHTML,/Exame 5 · Pergunta 1 de 25/);
+  const perguntas5=context.window.EXAMES[5];
+  const imagens5=perguntas5.filter(q=>q.imagem && q.imagem.src);
+  assert.equal(perguntas5.length,25);
+  assert.equal(imagens5.length,11,"O Exame 5 deve manter as 11 imagens previstas");
+  for(const q of imagens5)assert.ok(fs.existsSync(path.join(root,q.imagem.src)),"Imagem do Exame 5 em falta: "+q.imagem.src);
+  app.click("responder",{"data-indice":String(perguntas5[0].correta)});
+  app.click("proxima");
+  app.click("submeter");
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.match(app.innerHTML,/Resultado do exame 5/);
+  await navegar("#/rever");
+  for(const q of imagens5)assert.ok(app.innerHTML.includes("src='"+q.imagem.src+"'"),"A revisão deve apresentar a imagem "+q.imagem.src);
+
+  // FE-015: ordem aleatória persistente e nova ordem numa nova tentativa.
+  await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
+  localStorage.removeItem("estrada.exame.em-curso.51");
+  valoresAleatorios=Array(24).fill(0);
+  await navegar("#/exame/51");
+  const tentativa51a=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.equal(tentativa51a.versao,2,"A tentativa nova deve guardar o formato com ordem");
+  assert.equal(tentativa51a.ordem[0],1,"O embaralhamento deve alterar a primeira pergunta neste cenário determinístico");
+  assert.ok(app.innerHTML.includes(context.window.EXAMES[51][1].enunciado),
+    "O enunciado apresentado deve corresponder ao índice guardado na ordem aleatória");
+  const ordem51a=tentativa51a.ordem.slice();
+  const correcta51=context.window.EXAMES[51][ordem51a[0]].correta;
+  app.click("responder",{"data-indice":String(correcta51)});
+  app.click("proxima");
+  const estado51guardado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.equal(estado51guardado.i,1);
+  assert.equal(estado51guardado.resp[0],correcta51);
+  vm.runInContext(appSource,context);
+  await new Promise(resolve=>setImmediate(resolve));
+  const estado51recarregado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.deepEqual(estado51recarregado.ordem,ordem51a,"O reload deve preservar exactamente a mesma ordem");
+  assert.equal(estado51recarregado.resp[0],correcta51,"O reload deve preservar a resposta associada à pergunta");
+  assert.ok(app.innerHTML.includes(context.window.EXAMES[51][ordem51a[1]].enunciado),
+    "Após reload deve aparecer a pergunta seguinte da mesma ordem");
+  confirmar=true;
+  app.click("submeter");
+  await new Promise(resolve=>setImmediate(resolve));
+  vm.runInContext(appSource,context);
+  await new Promise(resolve=>setImmediate(resolve));
+  await navegar("#/rever");
+  const posicaoPrimeira=app.innerHTML.indexOf(context.window.EXAMES[51][ordem51a[0]].enunciado);
+  const posicaoSegunda=app.innerHTML.indexOf(context.window.EXAMES[51][ordem51a[1]].enunciado);
+  assert.ok(posicaoPrimeira>=0 && posicaoSegunda>posicaoPrimeira,
+    "A revisão após reload do resultado deve manter a ordem apresentada");
+  valoresAleatorios=Array(24).fill(0.999999);
+  await navegar("#/exame/51");
+  const tentativa51b=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.equal(tentativa51b.ordem[0],0,"Uma nova tentativa deve gerar uma nova ordem");
+  assert.notDeepEqual(tentativa51b.ordem,ordem51a,"A nova tentativa não deve reutilizar a ordem anterior");
+  console.log("GER-027/FE-002/FE-013/FE-015/DADOS-006 PASSOU: acesso completo 1–51, compatibilidade legacy, ordem aleatória, retoma, revisão e Exame 5.");
 
   // BE-002: visitante pode navegar, mas precisa de autenticação Firebase antes de iniciar um exame.
   // Mantém uma subscrição Completa válida para testar a retoma do exame seleccionado após login.

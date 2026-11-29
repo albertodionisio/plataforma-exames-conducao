@@ -23,8 +23,8 @@ Este documento é a fonte central do estado operacional. Registos históricos e 
 | Backend ePay | Implementado e testado em Sandbox | Firebase ID token, catálogo de planos no servidor, UID beneficiário, checkout individual, callback HMAC e consulta de estado. |
 | Idempotência do checkout | Reforçada e testada automaticamente | Chave por tentativa/conta, referência determinística UUIDv8, reutilização da mesma chave na ePay e recuperação de pedidos falhados ou presos em criação há mais de 2 minutos. |
 | Assinaturas | Activação transaccional | Subscrição associada ao UID que iniciou o checkout; callbacks repetidos não prolongam duas vezes a validade. |
-| Catálogo de exames | 51 exames nesta branch | 25 perguntas por exame; 3 gratuitos. Exames 31–51 continuam temporariamente abertos para validação de conteúdo, não como política comercial final. |
-| Experiência de exame | Validada pelo proprietário no Preview | Imagens, navegação, cronómetro, avaliação e resultado foram confirmados; não pedir para repetir os testes já feitos. |
+| Catálogo de exames | 51 exames | 25 perguntas por exame; 3 gratuitos; Básicos 1–25; Completos 1–51. Assinaturas completas legadas com `exams: 50` mantêm acesso; novos checkouts registam 51. |
+| Experiência de exame | Validada pelo proprietário no Preview | Imagens, navegação, cronómetro, avaliação e resultado foram confirmados; a ordem aleatória por tentativa e a persistência da ordem estão em validação automatizada nesta branch. |
 | CI — exames | SUCCESS | Run `45949323808`, commit `38083921`; incluiu o teste de fluxo com a asserção de imagem corrigida. |
 | CI — Firebase | SUCCESS | Run `45949604987`, commit `b3e72828`; inclui testes ePay/idempotência, email, configuração, telefone e Auth/Firestore Emulator. |
 | Preview Vercel | READY | Deployment `dpl_AH9K5qUVJf5bCQpSm4gLLQZwmVzy`, commit `b3e72828`. |

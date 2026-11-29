@@ -104,7 +104,7 @@ async function testarActivacaoDePagamentoJaPago() {
   const paymentPath = "payment_transactions/" + id;
   docs.set(paymentPath, {
     uid: "conta-teste", accountUid: "conta-teste", planCode: "monthly_full",
-    planName: "Mensal Completo", exams: 50, amount: "150.00", currency: "MZN",
+    planName: "Mensal Completo", exams: 51, amount: "150.00", currency: "MZN",
     durationDays: 30, graceDays: 5, status: "paid", providerPaymentId: "provider-123"
   });
   function snapshot(path) {
@@ -163,7 +163,7 @@ async function testarActivacaoDePagamentoJaPago() {
     const subscription = docs.get("subscriptions/conta-teste");
     assert.ok(subscription, "a subscrição tem de ser criada no UID que iniciou o checkout");
     assert.equal(subscription.planCode, "monthly_full");
-    assert.equal(subscription.exams, 50);
+    assert.equal(subscription.exams, 51);
     assert.equal(subscription.status, "active");
     const endBeforeDuplicate = subscription.endsAt.toMillis();
     assert.equal(docs.get(paymentPath).subscriptionActivated, true);
@@ -218,7 +218,7 @@ async function testarCheckoutIdempotente() {
   const fakeLib = {
     PLANS: {
       weekly_basic: { name: "Semanal Básico", description: "Plano teste", amount: 50, days: 7, graceDays: 0, exams: 25 },
-      weekly_full: { name: "Semanal Completo", description: "Plano teste", amount: 80, days: 7, graceDays: 0, exams: 50 }
+      weekly_full: { name: "Semanal Completo", description: "Plano teste", amount: 80, days: 7, graceDays: 0, exams: 51 }
     },
     authenticatedUser: async () => ({ uid: "uid-checkout-teste" }),
     checkoutTransactionId: lib.checkoutTransactionId,
