@@ -60,15 +60,15 @@ Perguntas redigidas de forma original, com ênfase em cenários que combinam mai
 - GitHub Actions run 43488270259 aprovado no commit 55a36d93a838b69556dab5f1c78a568c8fbdfb7e (sintaxe, testes de fluxo/assinaturas e validador oficial). A revisão de sobreposições do bloco 45–51 continua em curso.
 - Teste funcional no navegador reservado à verificação conjunta após a conclusão deste exame, conforme decisão do dono.
 
-## Imagens dos sinais (DADOS-079, 2026-11-22)
+## Registo histórico de recortes de sinais (DADOS-079, 2026-11-22)
 
 Extraídas de `original/referencia/sinais.pdf`, a 600 ppp e sem a legenda (a legenda dá o nome do sinal e a resposta). Páginas físicas do PDF.
 
-| Pergunta | Sinal (designação no PDF) | Página | Imagem |
+| Perguntas na versão anterior | Sinal (designação no PDF) | Página | Ficheiro extraído |
 |---|---|---|---|
 | 2, 15, 16 | Semáforo de três luzes (Quadro III, sinais luminosos) | 20 | `public/sinais/temp-semaforo-tres-luzes.png` |
 
 | 19 | D67 Cancela (Quadro IV, sinais de perigo) | 24 | `public/sinais/D67-cancela-pdf.png` |
 | 24 | M2 Paragem obrigatória (Quadro XII) | 52 | `public/sinais/M2-paragem-obrigatoria-pdf.png` |
 
-Nos enunciados das perguntas 14 e 24 a expressão «sinal de cedência» e «sinal de paragem obrigatória» passou a «o sinal da imagem».
+Os recortes listados são um registo histórico da extracção de sinais; não estão ligados às perguntas da versão actual. Após a revisão de duplicações, as referências visuais antigas das perguntas 2, 14, 16, 19 e 24 foram removidas; todas as perguntas actuais usam `imagem: null`.
