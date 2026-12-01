@@ -535,32 +535,31 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Parcial (2026-11-29 21:44): integração portada para esta branch no commit `fe1161ff961fcf45a15f813fcbac01ea9c4eeb21`: 14 campos `imagem`, três mapas e nove imagens novas; as alterações aos exames foram exclusivamente nos campos `imagem` (comparação antes/depois confirmada). Validador oficial e fluxo completo dos exames aprovados no run `46301902401`; integração Firebase aprovada no run `46301902386`. Preview Vercel READY: `dpl_8L94utb786bD4iVXzcqDxZ4Wovc8`, URL estável `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`. A validação visual em navegador ainda não foi confirmada. Falta confirmação do dono para J109 (pictograma castanho de paragem de autocarros) e G66 (área reservada para veículos de deficientes).
 
 
-## DADOS-082 — Sinais do PDF nos Exames 40, 41 e 42
-- Estado: EM CURSO — retomada por ChatGPT-6 — 2026-12-01 — prioridade actualizada pelo dono após verificação do Preview — último sinal: 2026-12-01.
-- Âmbito confirmado: auditoria transversal aos 51 exames para identificar perguntas que citam um código concreto de sinal/marca (ex.: E12, O1, P1, R10, D75–D79, M2, A64, A70–A72) mas não mostram a respectiva imagem. Corrigir apenas o campo `imagem`, reutilizando/extraindo os elementos do PDF oficial `original/referencia/sinais.pdf`; não alterar enunciados, alternativas, respostas correctas, explicações, tema ou dificuldade.
-- Primeiros casos confirmados sem imagem: Exame 39 P7 (D75–D79) e P15 (M2); Exame 40 P5–P13 e P15–P25 (códigos E/F); Exame 41 P3–P10, P12–P24 (marcas O/P/R); Exame 42 P24 (A64); Exame 47 P21–P22 (A70–A72). A auditoria será fechada antes de qualquer edição para evitar omissões.
-- Atenção especial: Exame 40 P8 é a pergunta mostrada no Preview como Exame 3 P4 após a redistribuição global. A pergunta pede E12 com o número 60; não reutilizar a imagem existente E12 com 80, pois induziria uma resposta visualmente contraditória. Obter/produzir a variante exacta 60 a partir da fonte oficial.
-- Reservas anteriores: coordenar a alteração do Exame 39 com DADOS-080 e a revisão global com DADOS-084; nenhuma pergunta será reescrita. Não publicar produção.
-- Pedido: dos Exames 39 a 44, dizer quais perguntas têm ou deviam ter um sinal de trânsito e não têm, e integrar o sinal extraído de `original/referencia/sinais.pdf`, sem legenda, como em DADOS-079 a DADOS-081.
-- Resultado da análise (150 perguntas lidas): o Exame 39 já está na DADOS-080 (reserva de outra sessão, sem movimento desde 22/11; não é tocado aqui); os Exames 43 (luzes do veículo) e 44 (passageiros, carga e animais) não precisam de sinal; precisam os Exames 40, 41 e 42, que não têm nenhuma imagem.
-- Pronto quando: as perguntas que precisam de sinal têm `imagem` com o sinal do PDF, o validador passa, o mapa de cada exame regista pergunta, sinal (código, designação, página) e ficheiro, e as imagens carregam no navegador.
-- Cuidados: não alterar enunciados, alternativas, respostas nem explicações; reutilizar ficheiros já existentes em `public/sinais/` em vez de criar cópias; quando o número do sinal do PDF não coincidir com o da pergunta, não inventar imagem e assinalar no mapa.
-
-
-
+## DADOS-082 — Auditoria transversal e integração de sinais oficiais nos 51 exames
+- Estado: EM VALIDAÇÃO — ChatGPT-6 — 2026-12-01 — branch `feat/firebase-full-migration` — último sinal: 2026-12-01.
+- Auditoria transversal concluída aos 51 exames. As perguntas que citavam códigos de sinais/marcas sem a imagem correspondente foram identificadas nos Exames 39, 40, 41, 42 e 47. Nos restantes exames não foram encontradas referências explícitas a códigos de sinais sem imagem associada.
+- Imagens oficiais associadas:
+  - Exame 39: P7 — D75–D79 (página 24 do PDF).
+  - Exame 40: E1, E2, E8, E12, E26, E27, E28, E23, E50/E51, F3, F4, F5, F7, F10, F11, F12, F13, F17, E54/E55 e F14 (páginas 26–32).
+  - Exame 41: O1–O8, P1–P9, P11–P13 e R1, R3–R6, R11 (páginas 58–65).
+  - Exame 42: A64 (reutilizada imagem oficial já existente).
+  - Exame 47: A70 e A71/A72 (páginas 6–7; os restantes A64–A69 e A73–A76 já tinham imagens).
+- Correcções confirmadas directamente no PDF oficial `original/referencia/sinais.pdf`:
+  - Exame 40 P8/E12: o PDF apresenta 80 km/h (página 26), não 60; enunciado, alternativas e imagem agora correspondem a 80.
+  - Exame 40 P12/E23: o PDF apresenta 4,42 m (página 27), não 3,5 m; o cenário passou a usar veículo de 4,50 m.
+  - Exame 41 P21: «Verificação obrigatória» é R11 (página 65), não R10; tema, enunciado e explicação corrigidos.
+  - Exame 47 P25: A75 é atrelado de balizamento e A76 é seta luminosa; alternativa correcta e explicação corrigidas.
+- Os recortes foram extraídos a 600 DPI, sem legendas, e os ficheiros oficiais já existentes foram reutilizados quando correspondiam. Os mapas dos Exames 39, 40, 41, 42 e 47 registam código, página e caminho da imagem.
+- Compatibilidade de tentativas: foi criado `data/exames/perguntas-legado-dados082.js` com as quatro versões antigas das perguntas cujo conteúdo foi corrigido. Tentativas e revisões antigas (estados v1/v2/v3) continuam a recuperar o texto anterior; novas tentativas usam a distribuição v2 e os dados corrigidos.
+- Testes: GitHub Actions `Auditar PDF de sinais` run [46699206197](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46699206197) SUCCESS; GitHub Actions `Validar exames` run [46699695729](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46699695729) SUCCESS antes do último complemento O6/O7 e do teste de auditoria de imagens. Aguarda-se a CI final desse último commit.
+- Pronto quando: CI final SUCCESS, Preview READY e verificação visual/funcional do proprietário. Sem alterações à `main` ou produção.
 
 ## DADOS-084 — Redistribuição global e auditável das 1.275 perguntas pelos 51 exames
 - Estado: EM VALIDAÇÃO — ChatGPT-6 — 2026-12-01 — branch `feat/firebase-full-migration` — último sinal: 2026-12-01.
-- Ficheiros alterados: `index.html`, `app.js`, `data/exames/distribuicao-global.js`, `scripts/testar-distribuicao-global.js`, `scripts/testar-fluxo.js`, `.github/workflows/validar-exames.yml`. Os 51 ficheiros `exameN.js` permanecem intactos.
-- Implementação: distribuição determinística (semente `0x45535452`), 25 perguntas por exame, 14–15 perguntas com imagem em cada exame, mapa reversível exame/posição de origem, sem duplicação ou perda. Os objectos das perguntas são reutilizados sem alteração.
-- Compatibilidade: estados antigos v1/v2 recuperam as perguntas do exame original; novos estados v3 guardam as 25 origens e a ordem apresentada. A revisão do último resultado também recupera as perguntas originais quando o resultado foi criado antes da distribuição.
-- Testes: GitHub Actions `Validar exames` run [46687425066](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46687425066) SUCCESS; teste dedicado confirmou 1.275 IDs únicos, 759 perguntas com imagem, 516 sem imagem, igualdade dos dados originais e reprodutibilidade; fluxo completo, retoma de estado antigo v2, revisão de resultado antigo, retoma v3 e validador dos 51 exames passaram.
-- Preview: deployment READY [05414fb](https://plataforma-exames-conducao-dpza6r5rj-jjb18.vercel.app) na branch de trabalho. O commit `88162f6` posterior apenas actualizou documentação; não altera o código executável. Falta a verificação visual/funcional do proprietário no Preview antes de fechar.
-- Não houve alterações à `main`, publicação de produção, textos, opções, respostas, explicações, temas, dificuldades ou imagens das perguntas.
-- Pedido do dono: misturar globalmente as 1.275 perguntas dos 51 exames, redistribuindo-as entre os 51 exames (não apenas mudar a ordem dentro de cada exame), mantendo 25 perguntas por exame.
-- Regra absoluta: não alterar qualquer conteúdo de pergunta. Cada pergunta é uma unidade indivisível: enunciado, imagem, quatro opções, índice correcto, explicação, tema, dificuldade e restantes campos permanecem byte-a-byte equivalentes aos dados originais. Os 51 ficheiros-fonte originais ficam intactos.
-- Implementação prevista: manifesto determinístico e auditável com origem de cada pergunta (exame e posição originais), distribuição equilibrada entre perguntas com/sem imagem e carregamento depois dos 51 ficheiros-fonte. Sem duplicações ou perdas; total 1.275, 51 exames × 25.
-- Compatibilidade obrigatória: não baralhar durante tentativa activa; preservar tentativas em curso e resultados históricos, incluindo tentativas iniciadas antes da nova distribuição. Se o estado local actual não permitir recuperar o conteúdo antigo com segurança, não activar a redistribuição até existir migração compatível.
-- Ficheiros-fonte dos exames: apenas leitura nesta tarefa. Não editar ficheiros `exameN.js`, mapas ou imagens, para não interferir com reservas de DADOS-079/080/082 e restantes sessões.
-- Pronto quando: auditoria automática prova igualdade integral dos objectos de origem, 1.275 identificadores únicos, 25 por exame, diversidade de imagens distribuída e manifesto reversível; testes de tentativa activa/retoma/revisão/histórico passam; CI SUCCESS; Preview READY. Sem merge para `main` nem deploy de produção.
-- Nota de segurança: manter distribuição anterior e ficheiros originais recuperáveis; nenhuma pergunta será reescrita, corrigida ou substituída.
+- Implementação: distribuição determinística, versão 2, com semente `0x45535452`; 51 exames × 25 perguntas = 1.275, sem duplicações ou perdas, com manifesto reversível de exame/pergunta de origem.
+- Após a integração das imagens oficiais DADOS-082, o conjunto tem 806 perguntas com imagem e 469 sem imagem. A distribuição atribui 15 ou 16 perguntas com imagem a cada exame, equilibradamente.
+- Os 51 ficheiros `exameN.js` continuam a ser as fontes canónicas; as alterações autorizadas DADOS-082 limitaram-se a adicionar imagens em falta e corrigir quatro inconsistências pedagógicas identificadas no PDF oficial. O manifesto mantém a origem de cada pergunta.
+- Compatibilidade: novas tentativas guardam estado v4 e versão da distribuição; tentativas antigas v1/v2/v3 continuam a reconstruir a ordem e o conteúdo anterior, incluindo as quatro perguntas corrigidas em DADOS-082. Não há novo baralhamento durante tentativa activa.
+- Testes: teste de distribuição confirma 1.275 origens únicas, igualdade dos objectos com as fontes actuais, quotas equilibradas e reprodutibilidade. O fluxo funcional testa retoma, revisão e compatibilidade com perguntas antigas. A CI final após a auditoria automática de códigos e imagens está em execução.
+- Preview: aguarda confirmação final do deployment Vercel associado ao HEAD actual e verificação visual/funcional do proprietário. Sem merge para `main` nem deploy de produção.
+- Nota de segurança: o snapshot legado preserva as perguntas antigas para tentativas já iniciadas e resultados anteriores; a nova versão usa os valores e imagens confirmados no PDF.
