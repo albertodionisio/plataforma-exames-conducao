@@ -536,7 +536,11 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-082 — Sinais do PDF nos Exames 40, 41 e 42
-- Estado: EM CURSO — Claude-SINAIS-40-42 — 2026-11-25 01:30 UTC — ficheiros: só o campo `imagem` em data/exames/exame40.js, exame41.js e exame42.js, docs/referencias-exames/exame40-mapeamento.md, exame41-mapeamento.md e exame42-mapeamento.md, public/sinais/ (ficheiros novos) — último sinal: 2026-11-25 01:30 UTC — pedido pelo dono (24/11/2026)
+- Estado: EM CURSO — retomada por ChatGPT-6 — 2026-12-01 — prioridade actualizada pelo dono após verificação do Preview — último sinal: 2026-12-01.
+- Âmbito confirmado: auditoria transversal aos 51 exames para identificar perguntas que citam um código concreto de sinal/marca (ex.: E12, O1, P1, R10, D75–D79, M2, A64, A70–A72) mas não mostram a respectiva imagem. Corrigir apenas o campo `imagem`, reutilizando/extraindo os elementos do PDF oficial `original/referencia/sinais.pdf`; não alterar enunciados, alternativas, respostas correctas, explicações, tema ou dificuldade.
+- Primeiros casos confirmados sem imagem: Exame 39 P7 (D75–D79) e P15 (M2); Exame 40 P5–P13 e P15–P25 (códigos E/F); Exame 41 P3–P10, P12–P24 (marcas O/P/R); Exame 42 P24 (A64); Exame 47 P21–P22 (A70–A72). A auditoria será fechada antes de qualquer edição para evitar omissões.
+- Atenção especial: Exame 40 P8 é a pergunta mostrada no Preview como Exame 3 P4 após a redistribuição global. A pergunta pede E12 com o número 60; não reutilizar a imagem existente E12 com 80, pois induziria uma resposta visualmente contraditória. Obter/produzir a variante exacta 60 a partir da fonte oficial.
+- Reservas anteriores: coordenar a alteração do Exame 39 com DADOS-080 e a revisão global com DADOS-084; nenhuma pergunta será reescrita. Não publicar produção.
 - Pedido: dos Exames 39 a 44, dizer quais perguntas têm ou deviam ter um sinal de trânsito e não têm, e integrar o sinal extraído de `original/referencia/sinais.pdf`, sem legenda, como em DADOS-079 a DADOS-081.
 - Resultado da análise (150 perguntas lidas): o Exame 39 já está na DADOS-080 (reserva de outra sessão, sem movimento desde 22/11; não é tocado aqui); os Exames 43 (luzes do veículo) e 44 (passageiros, carga e animais) não precisam de sinal; precisam os Exames 40, 41 e 42, que não têm nenhuma imagem.
 - Pronto quando: as perguntas que precisam de sinal têm `imagem` com o sinal do PDF, o validador passa, o mapa de cada exame regista pergunta, sinal (código, designação, página) e ficheiro, e as imagens carregam no navegador.
