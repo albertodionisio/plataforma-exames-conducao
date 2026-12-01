@@ -266,7 +266,12 @@ def extract_dados082_vectors(doc: fitz.Document, dpi: int, overwrite: bool) -> l
         page = doc[page_number - 1]
         boxes = vector_clusters(page)
         selected = []
-        for index in indexes:
+        if filename == "D62-sinal-pdf-600dpi.png":
+            # D62 é extraído por coordenadas da página: o agrupamento vectorial
+            # anterior juntava o sinal vizinho e a legenda. Este recorte mantém
+            # o triângulo completo e exclui os elementos adjacentes.
+            selected = [render_crop(page, (367, 86, 648, 326), dpi)]
+        for index in ([] if filename == "D62-sinal-pdf-600dpi.png" else indexes):
             if index < 1 or index > len(boxes):
                 raise ValueError(f"Objecto vectorial inexistente: página {page_number}, índice {index}; encontrados {len(boxes)}")
             clip = (boxes[index - 1] + (-3, -3, 3, 3)) & page.rect
