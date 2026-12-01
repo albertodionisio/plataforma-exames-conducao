@@ -206,6 +206,95 @@ def extract_vector_review(doc: fitz.Document, out_dir: Path, dpi: int) -> list[d
     return records
 
 
+
+# Recortes DADOS-082: índices dos objectos vectoriais confirmados visualmente
+# nas folhas de contacto do PDF. Os índices são 1-based e não incluem legendas.
+DADOS082_VECTORS = [
+    ("D75-D79-passagem-nivel-600dpi.png", 24, [15, 16, 17, 19, 22], "D75–D79", "Sinais de aproximação e passagem de nível", 3),
+    ("E2-sentido-proibido-600dpi.png", 26, [4], "E2", "Sentido proibido", 1),
+    ("E8-proibicao-ultrapassar-600dpi.png", 26, [10], "E8", "Proibição de ultrapassar", 1),
+    ("E23-restricao-altura-4-42m-600dpi.png", 27, [8], "E23", "Trânsito proibido a veículos de altura superior a 4,42 m", 1),
+    ("E26-proibicao-voltar-esquerda-600dpi.png", 27, [10], "E26", "Proibição de voltar à esquerda", 1),
+    ("E27-proibicao-voltar-direita-600dpi.png", 27, [11], "E27", "Proibição de voltar à direita", 1),
+    ("E50-E51-estacionamento-paragem-proibidos-600dpi.png", 29, [1, 3], "E50/E51", "Estacionamento proibido / Paragem e estacionamento proibidos", 2),
+    ("E54-E55-estacionamento-condicionado-600dpi.png", 29, [6, 8], "E54/E55", "Estacionamento condicionado", 2),
+    ("F3-contornar-obstaculo-esquerda-600dpi.png", 31, [4], "F3", "Obrigação de contornar obstáculo à esquerda", 1),
+    ("F4-contornar-obstaculo-direita-600dpi.png", 31, [5], "F4", "Obrigação de contornar obstáculo à direita", 1),
+    ("F5-sentido-obrigatorio-esquerda-600dpi.png", 31, [6], "F5", "Sentido obrigatório para a esquerda", 1),
+    ("F7-sentido-obrigatorio-frente-600dpi.png", 31, [7], "F7", "Sentido obrigatório para a frente", 1),
+    ("F10-sentidos-obrigatorios-possiveis-600dpi.png", 31, [10], "F10", "Sentidos obrigatórios possíveis", 1),
+    ("F11-pista-obrigatoria-peoes-600dpi.png", 31, [13], "F11", "Pista obrigatória para peões", 1),
+    ("F12-pista-obrigatoria-velocipedes-600dpi.png", 31, [11], "F12", "Pista obrigatória para velocípedes", 1),
+    ("F14-via-obrigatoria-substancias-perigosas-600dpi.png", 31, [17], "F14", "Via obrigatória para veículos que transportam substâncias perigosas", 1),
+    ("F17-sentido-giratorio-obrigatorio-600dpi.png", 32, [1], "F17", "Sentido obrigatório giratório", 1),
+    ("A70-porticos-600dpi.png", 6, [11, 12], "A70", "Pórticos", 2),
+    ("A71-A72-lanternas-sequenciais-600dpi.png", 7, [1, 2], "A71/A72", "Conjuntos de lanternas sequenciais sem fios e com fios", 2),
+    ("O1-linha-continua-600dpi.png", 58, [1], "O1", "Linha contínua", 1),
+    ("O2-linhas-continuas-adjacentes-600dpi.png", 58, [2], "O2", "Linhas contínuas adjacentes", 1),
+    ("O3-linha-descontinua-600dpi.png", 58, [3], "O3", "Linha descontínua", 1),
+    ("O4-linha-mista-600dpi.png", 58, [4], "O4", "Linha mista", 1),
+    ("O5-linha-descontinua-aviso-600dpi.png", 58, [5], "O5", "Linha descontínua de aviso", 1),
+    ("O6-linha-descontinua-abrandamento-600dpi.png", 59, [1], "O6", "Linha descontínua de abrandamento", 1),
+    ("O7-linha-descontinua-aceleracao-600dpi.png", 59, [2], "O7", "Linha descontínua de aceleração", 1),
+    ("O8-corredor-bus-600dpi.png", 59, [4], "O8", "Linha de identificação de corredor BUS", 1),
+    ("P1-linha-paragem-obrigatoria-600dpi.png", 60, [2], "P1", "Linha de paragem obrigatória", 1),
+    ("P2-linha-paragem-stop-600dpi.png", 60, [1], "P2", "Linha de paragem obrigatória com STOP", 1),
+    ("P3-P4-linhas-cedencia-prioridade-600dpi.png", 60, [3, 4], "P3/P4", "Linhas de cedência de prioridade", 2),
+    ("P5-passagem-ciclistas-600dpi.png", 60, [5], "P5", "Passagem para ciclistas", 1),
+    ("P6-P7-passagem-peoes-600dpi.png", 61, [1, 2], "P6/P7", "Passagens para peões", 2),
+    ("P8-setas-presinalizacao-desvio-600dpi.png", 62, [1, 2, 3, 4, 5], "P8", "Setas de pré-sinalização de desvio", 3),
+    ("P9-aproximacao-local-perigoso-600dpi.png", 62, [6, 7, 8], "P9", "Setas de aproximação de local perigoso", 3),
+    ("P11-seta-informacao-600dpi.png", 62, [9], "P11", "Seta de informação", 1),
+    ("P12-setas-bifurcacao-via-600dpi.png", 62, [12, 13, 14], "P12", "Setas de bifurcação da via", 3),
+    ("P13-setas-obrigacao-600dpi.png", 62, [15, 16, 17, 18, 19, 20], "P13", "Setas de obrigação", 3),
+    ("R1-raias-obliquas-600dpi.png", 64, [3, 4], "R1", "Raias oblíquas delimitadas por linha contínua", 2),
+    ("R3-transito-proibido-motociclos-600dpi.png", 64, [6], "R3", "Trânsito proibido para motociclos", 1),
+    ("R4-aproximacao-passagem-nivel-600dpi.png", 65, [2], "R4", "Aproximação de passagem de nível", 1),
+    ("R5-marca-cedencia-prioridade-600dpi.png", 65, [1], "R5", "Marca de cedência de prioridade", 1),
+    ("R6-listras-obstaculos-600dpi.png", 65, [3], "R6", "Listras alternadas de cores amarela e preta", 1),
+    ("R11-verificacao-obrigatoria-600dpi.png", 65, [9, 10], "R11", "Verificação obrigatória", 2),
+]
+
+
+def extract_dados082_vectors(doc: fitz.Document, dpi: int, overwrite: bool) -> list[dict]:
+    """Extract only the confirmed signal/marking vector objects, without PDF captions."""
+    SIGNAL_DIR.mkdir(parents=True, exist_ok=True)
+    records: list[dict] = []
+    for filename, page_number, indexes, code, designation, columns in DADOS082_VECTORS:
+        page = doc[page_number - 1]
+        boxes = vector_clusters(page)
+        selected = []
+        for index in indexes:
+            if index < 1 or index > len(boxes):
+                raise ValueError(f"Objecto vectorial inexistente: página {page_number}, índice {index}; encontrados {len(boxes)}")
+            clip = (boxes[index - 1] + (-3, -3, 3, 3)) & page.rect
+            pix = page.get_pixmap(matrix=fitz.Matrix(dpi / 72, dpi / 72), clip=clip, alpha=False)
+            selected.append(Image.frombytes("RGB", (pix.width, pix.height), pix.samples))
+        if len(selected) == 1:
+            result = selected[0]
+        else:
+            cell_w = max(im.width for im in selected)
+            cell_h = max(im.height for im in selected)
+            rows = (len(selected) + columns - 1) // columns
+            margin = max(24, dpi // 12)
+            result = Image.new("RGB", (columns * cell_w + (columns + 1) * margin, rows * cell_h + (rows + 1) * margin), "white")
+            for pos, im in enumerate(selected):
+                col, row = pos % columns, pos // columns
+                x = margin + col * (cell_w + margin) + (cell_w - im.width) // 2
+                y = margin + row * (cell_h + margin) + (cell_h - im.height) // 2
+                result.paste(im, (x, y))
+        target = SIGNAL_DIR / filename
+        if target.exists() and not overwrite:
+            raise SystemExit(f"Recusa de sobrescrita: {target}")
+        result.save(target, "PNG", optimize=True)
+        records.append({
+            "file": f"public/sinais/{filename}", "page": page_number,
+            "vector_objects": indexes, "code": code, "designation": designation,
+            "dpi": dpi, "width": result.width, "height": result.height,
+        })
+    return records
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dpi", type=int, default=160, help="DPI for individual page previews")
@@ -217,6 +306,7 @@ def main() -> None:
     parser.add_argument("--extract-dados079-crops", action="store_true", help="Extract only the four confirmed DADOS-079 crops")
     parser.add_argument("--overwrite-crops", action="store_true", help="Overwrite only the explicitly listed DADOS-079 crop files")
     parser.add_argument("--extract-vector-review", action="store_true", help="Render vector-object crops for visual matching")
+    parser.add_argument("--extract-dados082-crops", action="store_true", help="Extract confirmed DADOS-082 signal/marking crops at 600 DPI")
     args = parser.parse_args()
 
     if not PDF.is_file():
@@ -294,6 +384,8 @@ def main() -> None:
     (OUT / "layout.json").write_text(json.dumps(layout, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     if args.extract_vector_review:
         manifest["vector_review"] = extract_vector_review(doc, OUT, args.crop_dpi)
+    if args.extract_dados082_crops:
+        manifest["crops"].extend(extract_dados082_vectors(doc, args.crop_dpi, args.overwrite_crops))
 
     if args.extract_crops:
         SIGNAL_DIR.mkdir(parents=True, exist_ok=True)
