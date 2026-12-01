@@ -1,6 +1,6 @@
 /* Distribuição global determinística ESTRADA-JB.
  * Não altera os objectos das perguntas: apenas cria novas listas e um mapa de origem.
- * Versão 1: 51 exames x 25 perguntas; quota de imagens 14/15 por exame.
+ * Versão 2: 51 exames x 25 perguntas; quota de imagens 15/16 por exame (após DADOS-082).
  */
 (function (global) {
   "use strict";
