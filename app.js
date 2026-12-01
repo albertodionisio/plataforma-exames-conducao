@@ -3,7 +3,7 @@
   // DEF-002: carregar a preferência de aparência antes de desenhar a aplicação.
   try{var temaInicial=localStorage.getItem("estrada.tema")==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",temaInicial);document.documentElement.style.colorScheme=temaInicial;}catch(e){document.documentElement.setAttribute("data-theme","light");}
   window.addEventListener("storage",function(e){if(e.key==="estrada.tema"){var tema=e.newValue==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",tema);document.documentElement.style.colorScheme=tema;}});
-  var A = window.APP || {}, EX = window.EXAMES || {};
+  var A = window.APP || {}, EX = window.EXAMES_DISTRIBUIDOS || window.EXAMES || {}, EX_ORIG = window.EXAMES_ORIGINAIS || window.EXAMES || {}, EX_ORIGENS = window.EXAMES_DISTRIBUIDOS_ORIGENS || {}, EX_POR_ORIGEM = window.EXAMES_POR_ORIGEM || {};
   var app = document.getElementById("app");
   var estado = null, timer = null;
   var firebaseApp = null, firebaseAuth = null, firestoreDb = null;
@@ -484,7 +484,9 @@
     if (!estado || estado.res) return;
     try {
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
-        versao:2, n:estado.n, ordem:estado.ordem.slice(), i:estado.i, fim:estado.fim, resp:estado.resp
+        versao:3, n:estado.n, ordem:estado.ordem.slice(),
+        origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
+        i:estado.i, fim:estado.fim, resp:estado.resp
       }));
     } catch (e) {
       // A tentativa continua a funcionar mesmo se o navegador bloquear o armazenamento.
@@ -521,6 +523,16 @@
   function aplicarOrdemPerguntas(perguntas, ordem) {
     return ordem.map(function (indice) { return perguntas[indice]; });
   }
+  function perguntasPorOrigens(origens) {
+    if (!Array.isArray(origens)) return null;
+    var perguntas = [];
+    for (var i = 0; i < origens.length; i++) {
+      var pergunta = EX_POR_ORIGEM[origens[i]];
+      if (!pergunta) return null;
+      perguntas.push(pergunta);
+    }
+    return perguntas;
+  }
   function lerEstadoExame(n, Q) {
     var bruto;
     try {
@@ -530,24 +542,32 @@
     if (!bruto) return null;
     try {
       var salvo = JSON.parse(bruto);
-      if (!salvo || (salvo.versao !== 1 && salvo.versao !== 2) || Number(salvo.n) !== Number(n) ||
+      if (!salvo || (salvo.versao !== 1 && salvo.versao !== 2 && salvo.versao !== 3) || Number(salvo.n) !== Number(n) ||
           !Number.isInteger(salvo.i) || salvo.i < 0 || salvo.i >= Q.length ||
           !Number.isFinite(salvo.fim) || !salvo.resp || typeof salvo.resp !== "object" ||
           Array.isArray(salvo.resp)) return { invalido:true };
-      // Versão 1 é legado: mantém a ordem original para não trocar respostas guardadas.
-      var ordem = salvo.versao === 1 ? ordemOriginalPerguntas(Q.length) : salvo.ordem;
-      if (!ordemPerguntasValida(ordem, Q.length)) return { invalido:true };
+      // Tentativas anteriores à distribuição usam sempre o banco original do mesmo exame.
+      var base = EX_ORIG[n], origens = null;
+      if (salvo.versao === 3) {
+        if (!Array.isArray(salvo.origens) || salvo.origens.length !== Q.length) return { invalido:true };
+        origens = salvo.origens.slice();
+        base = perguntasPorOrigens(origens);
+        if (!base) return { invalido:true };
+      }
+      if (!Array.isArray(base) || base.length !== Q.length) return { invalido:true };
+      var ordem = salvo.versao === 1 ? ordemOriginalPerguntas(base.length) : salvo.ordem;
+      if (!ordemPerguntasValida(ordem, base.length)) return { invalido:true };
       var resp = {};
       Object.keys(salvo.resp).forEach(function (k) {
         var indicePergunta = Number(k), alternativa = salvo.resp[k];
-        if (!Number.isInteger(indicePergunta) || indicePergunta < 0 || indicePergunta >= Q.length ||
+        if (!Number.isInteger(indicePergunta) || indicePergunta < 0 || indicePergunta >= base.length ||
             !Number.isInteger(alternativa) || alternativa < 0 || alternativa > 3) {
           throw new Error("Estado de exame inválido");
         }
         resp[indicePergunta] = alternativa;
       });
-      return { n:Number(n), Q:aplicarOrdemPerguntas(Q, ordem), ordem:ordem.slice(),
-        i:salvo.i, fim:salvo.fim, resp:resp, res:null };
+      return { n:Number(n), Q:aplicarOrdemPerguntas(base, ordem), ordem:ordem.slice(),
+        origens:origens, i:salvo.i, fim:salvo.fim, resp:resp, res:null };
     } catch (e) {
       return { invalido:true };
     }
@@ -556,12 +576,14 @@
     if (estado !== null) return !!(estado && estado.res);
     try {
       var salvo = JSON.parse(sessionStorage.getItem("ultima") || "null");
-      if (!salvo || !salvo.res || !Array.isArray(EX[salvo.n]) ||
-          EX[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
-      var base = EX[salvo.n];
+      if (!salvo || !salvo.res || !Array.isArray(EX_ORIG[salvo.n]) ||
+          EX_ORIG[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
+      var base = Array.isArray(salvo.origens) ? perguntasPorOrigens(salvo.origens) : EX_ORIG[salvo.n];
+      if (!Array.isArray(base) || base.length !== Number(A.perguntasPorExame || 25)) return false;
       var ordem = Array.isArray(salvo.ordem) ? salvo.ordem : ordemOriginalPerguntas(base.length);
       if (!ordemPerguntasValida(ordem, base.length)) return false;
       estado = { n:salvo.n, Q:aplicarOrdemPerguntas(base, ordem), ordem:ordem.slice(),
+        origens:Array.isArray(salvo.origens) ? salvo.origens.slice() : null,
         i:0, fim:Date.now(), resp:{}, res:salvo.res };
       return true;
     } catch (e) { return false; }
@@ -926,8 +948,9 @@
       estado = recuperado;
     } else {
       var ordemNova = baralharOrdemPerguntas(Q.length);
+      var origensBase = Array.isArray(EX_ORIGENS[n]) ? EX_ORIGENS[n].slice() : null;
       estado = { n:n, Q:aplicarOrdemPerguntas(Q, ordemNova), ordem:ordemNova,
-        i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
+        origens:origensBase, i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
     }
     if (restante() <= 0) {
       terminar("tempo");
@@ -1000,7 +1023,9 @@
     guardar({ n:estado.n, certas:certas, total:estado.Q.length, nota:estado.res.nota });
     try {
       sessionStorage.setItem("ultima", JSON.stringify({
-        n:estado.n, ordem:estado.ordem.slice(), respostas:estado.res.respostas, res:estado.res
+        n:estado.n, ordem:estado.ordem.slice(),
+        origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
+        respostas:estado.res.respostas, res:estado.res
       }));
     } catch (e) {}
     location.hash = "#/resultado";
