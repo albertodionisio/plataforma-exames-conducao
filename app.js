@@ -992,8 +992,8 @@
     if (q.imagem && q.imagem.src) {
       h += "<img class='img' src='" + esc(q.imagem.src) + "' alt='" + esc(q.imagem.descricao || "Imagem da pergunta") + "'>";
     } else if (q.quadro) {
-      var nomeQuadro = String(q.quadro).trim().split("").join(" ");
-      h += "<div class='img quadro-identificador' role='img' aria-label='" + esc(String(q.quadro).split("").join(" ")) + "'><span>" + esc(nomeQuadro) + "</span></div>";
+      var nomeQuadro = String(q.quadro).replace(/\s+/g, "").split("").join(" ");
+      h += "<div class='img quadro-identificador' role='img' aria-label='" + esc(nomeQuadro) + "'><span>" + esc(nomeQuadro) + "</span></div>";
     } else if (q.imagem) {
       h += "<div class='img pend'>Imagem em preparação</div>";
     }
