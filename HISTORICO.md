@@ -245,3 +245,12 @@
 - O PDF-fonte está em `original/referencia/sinais.pdf`; existem 158 imagens em `public/sinais/`, mas a imagem E12 disponível mostra 80 e não serve para a pergunta que apresenta 60. A imagem deve corresponder exactamente ao sinal e ao número referidos.
 - Regra de preservação: alterar apenas `imagem` e documentação de rastreabilidade; manter intocados enunciados, alternativas, resposta correcta, explicação, tema e dificuldade. Não criar desenhos genéricos quando o PDF fornece o sinal oficial.
 - Próximos passos: completar inventário e correspondência código/página, extrair apenas imagens em falta, integrar sem duplicar ficheiros existentes, executar validador/CI e confirmar visualmente no Preview. Sem alterações à `main` ou produção.
+
+
+## DADOS-082 — Integração transversal de sinais oficiais e correcção de inconsistências — IMPLEMENTAÇÃO EM VALIDAÇÃO (2026-12-01)
+- Auditados os 51 exames; as lacunas de imagem por código foram localizadas nos Exames 39, 40, 41, 42 e 47. Os outros exames não apresentaram referências explícitas a códigos sem imagem associada.
+- Extraídos do PDF oficial `original/referencia/sinais.pdf` os recortes em falta, a 600 DPI e sem legendas. Reutilizados os assets oficiais já existentes. Os mapas de rastreabilidade dos cinco exames foram actualizados.
+- Corrigidos os conflitos: E12 passou de 60 para 80 km/h (PDF p.26); E23 passou de 3,5 m para 4,42 m e o veículo do cenário de 3,8 m para 4,50 m (PDF p.27); a pergunta de verificação obrigatória passou de R10 para R11 (PDF p.65); A75/A76 foram corrigidos para atrelado de balizamento/seta luminosa (PDF p.7).
+- Criado snapshot `data/exames/perguntas-legado-dados082.js` e actualizado `app.js` para preservar perguntas antigas em tentativas/resultados anteriores às correcções. Novas tentativas usam dados corrigidos e estado v4.
+- Distribuição global actualizada para versão 2: 806 perguntas com imagem, 469 sem imagem; cada exame recebe 15 ou 16 imagens. Teste funcional run 46699695729 SUCCESS antes do último complemento O6/O7 e do novo teste que verifica todos os códigos e caminhos de imagem; aguarda-se a CI final.
+- Sem alterações à `main` ou produção. Próximo passo: confirmar CI final, Preview e validação visual pelo proprietário.
