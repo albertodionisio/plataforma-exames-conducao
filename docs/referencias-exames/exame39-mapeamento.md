@@ -50,7 +50,18 @@ A posição da resposta correcta não segue sequência cíclica. As alternativas
 
 ## Imagens e sinais
 
-Todas as perguntas usam `imagem: null`. Não foram incorporadas imagens porque não foi obtida uma reprodução gráfica oficial com qualidade e correspondência individual comprovadas para cada sinal. Os códigos M1–M6, M7/M8 e M11 são identificados textualmente conforme o Regulamento publicado no Boletim da República.
+As imagens são recortes sem legendas extraídos do PDF oficial `original/referencia/sinais.pdf`. Foram associadas apenas às perguntas cujo conteúdo depende de um sinal concreto:
+
+| Pergunta | Sinal | Página do PDF | Ficheiro |
+|---:|---|---:|---|
+| 5 | D3 — estrada com prioridade | 22 | `public/sinais/D3-estrada-com-prioridade.png` |
+| 6 | D46 — curva à direita | 23 | `public/sinais/D46-curva-a-direita.png` |
+| 7 | D75–D79 — aproximação/passagem de nível | 24 | `public/sinais/D75-D79-passagem-nivel-600dpi.png` |
+| 8–13 | M1–M6 — cedência, paragem, passagem estreita, prioridade e rotunda | 52 | ficheiros individuais `public/sinais/M*.png` |
+| 21 | M11 — paragem obrigatória e viragem à esquerda | 53 | `public/sinais/M11-paragem-obrigatoria-viragem-esquerda.png` |
+| 22 | M7/M8 — paragem obrigatória e avance | 52 | `public/sinais/M7-M8-paragem-obrigatoria-e-avance.png` |
+
+A imagem conjunta D75–D79 mostra os três sinais rectangulares D75–D77 e os dois sinais em cruz D78–D79, sem códigos nem legendas impressos na imagem.
 
 ## Revisão normativa e limitações
 
