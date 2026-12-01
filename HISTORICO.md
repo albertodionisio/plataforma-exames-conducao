@@ -254,3 +254,9 @@
 - Criado snapshot `data/exames/perguntas-legado-dados082.js` e actualizado `app.js` para preservar perguntas antigas em tentativas/resultados anteriores às correcções. Novas tentativas usam dados corrigidos e estado v4.
 - Distribuição global actualizada para versão 2: 806 perguntas com imagem, 469 sem imagem; cada exame recebe 15 ou 16 imagens. Teste funcional run 46699695729 SUCCESS antes do último complemento O6/O7 e do novo teste que verifica todos os códigos e caminhos de imagem; aguarda-se a CI final.
 - Sem alterações à `main` ou produção. Próximo passo: confirmar CI final, Preview e validação visual pelo proprietário.
+
+
+## DADOS-082 — Recorte O6/O7 e verificação de caminhos de imagem — EM VALIDAÇÃO (2026-12-01)
+- O workflow `Auditar PDF de sinais` run 46699987722 terminou SUCCESS e publicou `public/sinais/O6-O7-linhas-descontinuas-abrandamento-aceleracao-600dpi.png`, recorte conjunto das duas marcas do PDF oficial (página 59). A pergunta 8 do Exame 41 usa agora o comparativo O6/O7.
+- O inventário `public/sinais/` contém 99 ficheiros PNG a 600 DPI; os recortes DADOS-082 foram extraídos do PDF-fonte, sem legendas, e verificados visualmente.
+- `scripts/testar-distribuicao-global.js` foi reforçado para exigir imagem em todas as perguntas com código explícito de sinal/marca e confirmar que todos os caminhos de imagem existem. A CI final foi accionada pela actualização de `data/exames/PENDENTE.md`.
