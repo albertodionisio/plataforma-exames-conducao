@@ -989,9 +989,14 @@
     h += "<div class='progresso' aria-label='Progresso'><span style='width:" +
       Math.round((respondidas / Q.length) * 100) + "%'></span></div>";
     h += "<h2 id='titulo-pergunta' tabindex='-1'>" + esc(q.enunciado) + "</h2>";
-    if (q.imagem) h += q.imagem.src ?
-      "<img class='img' src='" + esc(q.imagem.src) + "' alt='" + esc(q.imagem.descricao || "Imagem da pergunta") + "'>" :
-      "<div class='img pend'>Imagem em preparação</div>";
+    if (q.imagem && q.imagem.src) {
+      h += "<img class='img' src='" + esc(q.imagem.src) + "' alt='" + esc(q.imagem.descricao || "Imagem da pergunta") + "'>";
+    } else if (q.quadro) {
+      var nomeQuadro = String(q.quadro).trim().split("").join(" ");
+      h += "<div class='img quadro-identificador' role='img' aria-label='" + esc(String(q.quadro).split("").join(" ")) + "'><span>" + esc(nomeQuadro) + "</span></div>";
+    } else if (q.imagem) {
+      h += "<div class='img pend'>Imagem em preparação</div>";
+    }
     h += "<div class='opcoes' role='group' aria-label='Alternativas'>";
     q.opcoes.forEach(function (o, k) {
       var escolhido = sel === k;
