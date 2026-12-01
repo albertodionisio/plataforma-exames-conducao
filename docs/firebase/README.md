@@ -38,7 +38,7 @@ Lista comunicada pelo proprietário e confirmada na consola Firebase em 28 de No
 
 **Link preferencial para testes:** https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app
 
-**Regra obrigatória antes/depois de cada deployment:** abrir Firebase Console → Authentication → Settings → Authorized domains; confirmar que o link de Preview utilizado está nesta lista. Se um deployment gerar um hostname novo, não o distribuir nem o usar para validar Google login antes de o autorizar. Preferir o alias estável acima. Não remover os domínios existentes sem autorização do proprietário.
+**Regra obrigatória antes/depois de cada deployment:** abrir Firebase Console → Authentication → Settings → Authorized domains; confirmar que o link de Preview utilizado está nesta lista. A configuração `config.js` usa sempre este alias estável como `authDomain` em qualquer Preview Vercel; o hostname aleatório de cada deployment nunca deve ser usado como `authDomain`. O alias deve ser reatribuído ao deployment READY mais recente da branch após cada actualização. Para validar o Google login, abrir o alias estável acima. Não remover os domínios existentes sem autorização do proprietário.
 
 Link directo para a configuração: https://console.firebase.google.com/project/plataforma-exames-conducao/authentication/settings
 
