@@ -543,3 +543,14 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Cuidados: não alterar enunciados, alternativas, respostas nem explicações; reutilizar ficheiros já existentes em `public/sinais/` em vez de criar cópias; quando o número do sinal do PDF não coincidir com o da pergunta, não inventar imagem e assinalar no mapa.
 
 
+
+
+## DADOS-084 — Redistribuição global e auditável das 1.275 perguntas pelos 51 exames
+- Estado: EM CURSO — ChatGPT-6 — 2026-12-01 — ficheiros: `index.html`, novo `data/exames/distribuicao-global.js`, novo `data/exames/distribuicao-global.json`, testes específicos, `data/exames/PENDENTE.md`, `HISTORICO.md` — último sinal: 2026-12-01.
+- Pedido do dono: misturar globalmente as 1.275 perguntas dos 51 exames, redistribuindo-as entre os 51 exames (não apenas mudar a ordem dentro de cada exame), mantendo 25 perguntas por exame.
+- Regra absoluta: não alterar qualquer conteúdo de pergunta. Cada pergunta é uma unidade indivisível: enunciado, imagem, quatro opções, índice correcto, explicação, tema, dificuldade e restantes campos permanecem byte-a-byte equivalentes aos dados originais. Os 51 ficheiros-fonte originais ficam intactos.
+- Implementação prevista: manifesto determinístico e auditável com origem de cada pergunta (exame e posição originais), distribuição equilibrada entre perguntas com/sem imagem e carregamento depois dos 51 ficheiros-fonte. Sem duplicações ou perdas; total 1.275, 51 exames × 25.
+- Compatibilidade obrigatória: não baralhar durante tentativa activa; preservar tentativas em curso e resultados históricos, incluindo tentativas iniciadas antes da nova distribuição. Se o estado local actual não permitir recuperar o conteúdo antigo com segurança, não activar a redistribuição até existir migração compatível.
+- Ficheiros-fonte dos exames: apenas leitura nesta tarefa. Não editar ficheiros `exameN.js`, mapas ou imagens, para não interferir com reservas de DADOS-079/080/082 e restantes sessões.
+- Pronto quando: auditoria automática prova igualdade integral dos objectos de origem, 1.275 identificadores únicos, 25 por exame, diversidade de imagens distribuída e manifesto reversível; testes de tentativa activa/retoma/revisão/histórico passam; CI SUCCESS; Preview READY. Sem merge para `main` nem deploy de produção.
+- Nota de segurança: manter distribuição anterior e ficheiros originais recuperáveis; nenhuma pergunta será reescrita, corrigida ou substituída.
