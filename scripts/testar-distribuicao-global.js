@@ -22,6 +22,8 @@ assert.equal(meta.totalPerguntas, 1275);
 assert.equal(Object.keys(w.EXAMES_DISTRIBUIDOS).length, 51);
 assert.equal(Object.keys(w.EXAMES_POR_ORIGEM).length, 1275);
 const vistos = new Set();
+const esperadoComImagem = Object.values(originais).reduce((s, qs) => s + qs.filter(q => q.imagem && q.imagem.src).length, 0);
+const quotaMinima = Math.floor(esperadoComImagem / 51), quotaMaxima = Math.ceil(esperadoComImagem / 51);
 let totalImagem = 0, totalSemImagem = 0;
 for (let n = 1; n <= 51; n++) {
   const qs = w.EXAMES_DISTRIBUIDOS[n], ids = w.EXAMES_DISTRIBUIDOS_ORIGENS[n];
@@ -36,13 +38,14 @@ for (let n = 1; n <= 51; n++) {
     if (qs[i].imagem && qs[i].imagem.src) { imagens++; totalImagem++; }
     else totalSemImagem++;
   }
-  assert.ok(imagens === 14 || imagens === 15, "Distribuição de imagens fora da quota no exame " + n);
+  assert.ok(imagens === quotaMinima || imagens === quotaMaxima, "Distribuição de imagens fora da quota no exame " + n);
   assert.deepEqual(JSON.parse(JSON.stringify(originais[n])), JSON.parse(snapshots[n]),
     "O banco original do Exame " + n + " foi alterado");
 }
 assert.equal(vistos.size, 1275);
-assert.equal(totalImagem, 759);
-assert.equal(totalSemImagem, 516);
+assert.equal(totalImagem, esperadoComImagem);
+assert.equal(totalSemImagem, 1275 - esperadoComImagem);
+assert.equal(meta.comImagem, esperadoComImagem);
 // Reexecutar com os mesmos dados deve produzir exactamente a mesma distribuição.
 const first = JSON.stringify(w.EXAMES_DISTRIBUIDOS_ORIGENS);
 const secondContext = { window: { EXAMES: originais }, Math, JSON, Object, Array, Error };
@@ -50,4 +53,4 @@ vm.createContext(secondContext);
 vm.runInContext(fs.readFileSync(script, "utf8"), secondContext);
 assert.equal(JSON.stringify(secondContext.window.EXAMES_DISTRIBUIDOS_ORIGENS), first,
   "A distribuição deve ser determinística");
-console.log("OK — 51 exames, 1.275 perguntas únicas, 759 com imagem, 516 sem imagem; originais intactos e distribuição reproduzível.");
+console.log("OK — 51 exames, 1.275 perguntas únicas, " + esperadoComImagem + " com imagem, " + (1275 - esperadoComImagem) + " sem imagem; quotas equilibradas, originais intactos e distribuição reproduzível.");
