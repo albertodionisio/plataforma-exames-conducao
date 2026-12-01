@@ -229,14 +229,17 @@ const vm = require("node:vm");
   for(let n=26;n<=30;n++){
     await navegar("#/exame/"+n);
     assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas");
-    const primeiraPergunta=context.window.EXAMES[n] && context.window.EXAMES[n][0];
+    const primeiraPergunta=context.window.EXAMES_DISTRIBUIDOS[n][0];
     const imagemInicial=primeiraPergunta && primeiraPergunta.imagem && primeiraPergunta.imagem.src;
-    assert.ok(typeof imagemInicial==="string" && imagemInicial.length>0,
-      "A primeira pergunta do Exame "+n+" deve declarar a imagem correspondente");
-    assert.ok(fs.existsSync(path.join(root,imagemInicial)),
-      "O ficheiro da imagem inicial do Exame "+n+" deve existir: "+imagemInicial);
-    assert.ok(app.innerHTML.includes("src='"+imagemInicial+"'"),
-      "A imagem real da primeira pergunta do Exame "+n+" deve ser apresentada: "+imagemInicial);
+    if(imagemInicial){
+      assert.ok(fs.existsSync(path.join(root,imagemInicial)),
+        "O ficheiro da imagem inicial do Exame "+n+" deve existir: "+imagemInicial);
+      assert.ok(app.innerHTML.includes("src='"+imagemInicial+"'"),
+        "A imagem real da pergunta deve ser apresentada: "+imagemInicial);
+    }else{
+      assert.ok(!app.innerHTML.includes("<img class='img'"),
+        "Uma pergunta sem imagem não deve mostrar uma imagem de outra pergunta");
+    }
   }
   for(let n=31;n<=51;n++){
     await navegar("#/exame/"+n);
@@ -255,10 +258,10 @@ const vm = require("node:vm");
   intervalCallback();
   assert.notEqual(timerNodes.tempo.textContent,tempoInicial,"O cronómetro deve actualizar o tempo");
   for(let i=0;i<25;i++){
-    app.click("responder",{"data-indice":String(context.window.EXAMES[39][i].correta)});
+    app.click("responder",{"data-indice":String(context.window.EXAMES_DISTRIBUIDOS[39][i].correta)});
     assert.ok(!app.innerHTML.includes("Certo.") && !app.innerHTML.includes("Errado.") && !app.innerHTML.includes("<div class='expl'"));
     if(i<24){
-      assert.equal(app.lastFocused,"alternativa:"+context.window.EXAMES[39][i].correta,
+      assert.equal(app.lastFocused,"alternativa:"+context.window.EXAMES_DISTRIBUIDOS[39][i].correta,
         "Depois de responder, o foco deve regressar à alternativa escolhida");
       app.click("proxima");
     }
@@ -296,12 +299,18 @@ const vm = require("node:vm");
   assert.match(app.innerHTML,/Revisão do exame 39/);
 
   // Confirma que a descrição da imagem é usada tanto no exame como na revisão.
-  const descricaoImagem=context.window.EXAMES[1][0].imagem.descricao;
+  const perguntas1=context.window.EXAMES_DISTRIBUIDOS[1];
+  const indiceImagem1=perguntas1.findIndex(q=>q.imagem && q.imagem.src);
+  assert.ok(indiceImagem1>=0,"O Exame 1 redistribuído deve conter perguntas com imagem");
+  valoresAleatorios=Array(24).fill(0.999999);
   await navegar("#/exame/1");
+  for(let i=0;i<indiceImagem1;i++)app.click("proxima");
+  const descricaoImagem=perguntas1[indiceImagem1].imagem.descricao;
   assert.ok(app.innerHTML.includes("alt='"+descricaoImagem+"'"),
     "A imagem da pergunta deve usar imagem.descricao como texto alternativo");
+  for(let i=indiceImagem1;i>0;i--)app.click("anterior");
   for(let i=0;i<25;i++){
-    app.click("responder",{"data-indice":String(context.window.EXAMES[1][i].correta)});
+    app.click("responder",{"data-indice":String(perguntas1[i].correta)});
     if(i<24)app.click("proxima");
   }
   await new Promise(resolve=>setImmediate(resolve));
@@ -312,7 +321,7 @@ const vm = require("node:vm");
   async function concluirComAcertos(n, certas){
     await navegar("#/exame/"+n);
     for(let i=0;i<25;i++){
-      const correcta=context.window.EXAMES[n][i].correta;
+      const correcta=context.window.EXAMES_DISTRIBUIDOS[n][i].correta;
       const resposta=i<certas?correcta:(correcta+1)%4;
       app.click("responder",{"data-indice":String(resposta)});
       if(i<24)app.click("proxima");
@@ -364,7 +373,7 @@ const vm = require("node:vm");
   localStorage.removeItem("estrada.exame.em-curso.46");
   // A tentativa activa deve sobreviver ao reload sem reiniciar o cronómetro.
   await navegar("#/exame/43");
-  const respostaGuardada=context.window.EXAMES[43][0].correta;
+  const respostaGuardada=context.window.EXAMES_DISTRIBUIDOS[43][0].correta;
   app.click("responder",{"data-indice":String(respostaGuardada)});
   app.click("proxima");
   const estadoGuardado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.43"));
@@ -452,11 +461,15 @@ const vm = require("node:vm");
   await definirSubscricao(assinatura("weekly_basic",25,agora+86400000,agora+86400000));
   await navegar("#/exame/5");
   assert.match(app.innerHTML,/Exame 5 · Pergunta 1 de 25/);
-  const perguntas5=context.window.EXAMES[5];
+  const perguntas5Originais=context.window.EXAMES[5];
+  const perguntas5=context.window.EXAMES_DISTRIBUIDOS[5];
   const imagens5=perguntas5.filter(q=>q.imagem && q.imagem.src);
-  assert.equal(perguntas5.length,25);
-  assert.equal(imagens5.length,11,"O Exame 5 deve manter as 11 imagens previstas");
-  for(const q of imagens5)assert.ok(fs.existsSync(path.join(root,q.imagem.src)),"Imagem do Exame 5 em falta: "+q.imagem.src);
+  assert.equal(perguntas5Originais.length,25);
+  assert.equal(perguntas5Originais.filter(q=>q.imagem && q.imagem.src).length,11,
+    "O banco original do Exame 5 deve conservar as 11 imagens");
+  assert.ok(imagens5.length===14 || imagens5.length===15,
+    "O Exame 5 redistribuído deve ter 14 ou 15 perguntas com imagem");
+  for(const q of imagens5)assert.ok(fs.existsSync(path.join(root,q.imagem.src)),"Imagem redistribuída em falta: "+q.imagem.src);
   app.click("responder",{"data-indice":String(perguntas5[0].correta)});
   app.click("proxima");
   confirmar=true;
@@ -472,12 +485,13 @@ const vm = require("node:vm");
   valoresAleatorios=Array(24).fill(0);
   await navegar("#/exame/51");
   const tentativa51a=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
-  assert.equal(tentativa51a.versao,2,"A tentativa nova deve guardar o formato com ordem");
+  assert.equal(tentativa51a.versao,3,"A tentativa nova deve guardar a versão com origem e ordem");
+  assert.equal(tentativa51a.origens.length,25,"A tentativa deve preservar os 25 identificadores de origem");
   assert.equal(tentativa51a.ordem[0],1,"O embaralhamento deve alterar a primeira pergunta neste cenário determinístico");
-  assert.ok(app.innerHTML.includes(context.window.EXAMES[51][1].enunciado),
+  assert.ok(app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[51][1].enunciado),
     "O enunciado apresentado deve corresponder ao índice guardado na ordem aleatória");
   const ordem51a=tentativa51a.ordem.slice();
-  const correcta51=context.window.EXAMES[51][ordem51a[0]].correta;
+  const correcta51=context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[0]].correta;
   app.click("responder",{"data-indice":String(correcta51)});
   app.click("proxima");
   const estado51guardado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
@@ -488,7 +502,7 @@ const vm = require("node:vm");
   const estado51recarregado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
   assert.deepEqual(estado51recarregado.ordem,ordem51a,"O reload deve preservar exactamente a mesma ordem");
   assert.equal(estado51recarregado.resp[0],correcta51,"O reload deve preservar a resposta associada à pergunta");
-  assert.ok(app.innerHTML.includes(context.window.EXAMES[51][ordem51a[1]].enunciado),
+  assert.ok(app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[1]].enunciado),
     "Após reload deve aparecer a pergunta seguinte da mesma ordem");
   confirmar=true;
   app.click("submeter");
@@ -496,8 +510,8 @@ const vm = require("node:vm");
   vm.runInContext(appSource,context);
   await new Promise(resolve=>setImmediate(resolve));
   await navegar("#/rever");
-  const posicaoPrimeira=app.innerHTML.indexOf(context.window.EXAMES[51][ordem51a[0]].enunciado);
-  const posicaoSegunda=app.innerHTML.indexOf(context.window.EXAMES[51][ordem51a[1]].enunciado);
+  const posicaoPrimeira=app.innerHTML.indexOf(context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[0]].enunciado);
+  const posicaoSegunda=app.innerHTML.indexOf(context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[1]].enunciado);
   assert.ok(posicaoPrimeira>=0 && posicaoSegunda>posicaoPrimeira,
     "A revisão após reload do resultado deve manter a ordem apresentada");
   valoresAleatorios=Array(24).fill(0.999999);
