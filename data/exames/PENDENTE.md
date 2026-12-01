@@ -551,7 +551,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
   - Exame 47 P25: A75 é atrelado de balizamento e A76 é seta luminosa; alternativa correcta e explicação corrigidas.
 - Os recortes foram extraídos a 600 DPI, sem legendas, e os ficheiros oficiais já existentes foram reutilizados quando correspondiam. Os mapas dos Exames 39, 40, 41, 42 e 47 registam código, página e caminho da imagem.
 - Compatibilidade de tentativas: foi criado `data/exames/perguntas-legado-dados082.js` com as quatro versões antigas das perguntas cujo conteúdo foi corrigido. Tentativas e revisões antigas (estados v1/v2/v3) continuam a recuperar o texto anterior; novas tentativas usam a distribuição v2 e os dados corrigidos.
-- Testes: GitHub Actions `Auditar PDF de sinais` run [46699206197](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46699206197) SUCCESS; GitHub Actions `Validar exames` run [46699695729](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46699695729) SUCCESS antes do último complemento O6/O7 e do teste de auditoria de imagens. Aguarda-se a CI final desse último commit.
+- Testes: GitHub Actions `Auditar PDF de sinais` run [46699987722](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46699987722) SUCCESS; recorte conjunto O6/O7 incluído e verificado. O teste de distribuição agora verifica todos os códigos explícitos e a existência de cada ficheiro de imagem. Aguarda-se a CI final após o commit do recorte e da auditoria.
 - Pronto quando: CI final SUCCESS, Preview READY e verificação visual/funcional do proprietário. Sem alterações à `main` ou produção.
 
 ## DADOS-084 — Redistribuição global e auditável das 1.275 perguntas pelos 51 exames
