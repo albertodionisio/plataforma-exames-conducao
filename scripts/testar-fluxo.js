@@ -162,7 +162,10 @@ const vm = require("node:vm");
   const root=path.join(__dirname,"..");
   const appSource=fs.readFileSync(path.join(root,"app.js"),"utf8");
   const indexSource=fs.readFileSync(path.join(root,"index.html"),"utf8");
+  const tagLegado='<script src="data/exames/perguntas-legado-dados082.js"></script>';
   const tagDistribuicao='<script src="data/exames/distribuicao-global.js"></script>';
+  assert.ok(indexSource.includes(tagLegado),"O snapshot das perguntas antigas deve estar registado no index.html");
+  assert.ok(indexSource.indexOf(tagLegado)<indexSource.indexOf(tagDistribuicao),"O snapshot legado deve carregar antes da distribuição global");
   assert.ok(indexSource.includes(tagDistribuicao),"A distribuição global deve estar registada no index.html");
   assert.ok(indexSource.indexOf(tagDistribuicao)<indexSource.indexOf('<script src="app.js"></script>'),
     "A distribuição global deve carregar antes de app.js");
@@ -181,6 +184,7 @@ const vm = require("node:vm");
     assert.ok(fs.existsSync(file),"O ficheiro-fonte do Exame "+n+" deve existir");
     vm.runInContext(fs.readFileSync(file,"utf8"),context);
   }
+  vm.runInContext(fs.readFileSync(path.join(root,"data","exames","perguntas-legado-dados082.js"),"utf8"),context);
   const distribuicaoSource=fs.readFileSync(path.join(root,"data","exames","distribuicao-global.js"),"utf8");
   vm.runInContext(distribuicaoSource,context);
   assert.equal(context.window.EXAMES_DISTRIBUICAO_META.totalPerguntas,1275,
@@ -469,6 +473,21 @@ const vm = require("node:vm");
   assert.match(app.innerHTML,/Exame 48 · Pergunta 3 de 25/,
     "A tentativa antiga deve continuar recuperável depois de abrir a revisão");
 
+  // DADOS-082: as tentativas anteriores mantêm o enunciado antigo, enquanto as novas usam o sinal oficial corrigido.
+  assert.match(context.window.EXAMES_POR_ORIGEM_LEGADO["40:8"].enunciado,/número 60/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["40:8"].enunciado,/número 80/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["40:12"].enunciado,/4,42 m/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["41:21"].enunciado,/marca R11/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["47:25"].opcoes[3],/atrelado de balizamento/);
+  localStorage.setItem("estrada.exame.em-curso.40",JSON.stringify({
+    versao:3,n:40,ordem:Array.from({length:25},(_,i)=>i),origens:Array.from({length:25},(_,i)=>"40:"+(i+1)),
+    i:7,fim:agora+3600000,resp:{}
+  }));
+  await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
+  await navegar("#/exame/40");
+  assert.ok(app.innerHTML.includes("número 60"),"Uma tentativa antiga v3 deve recuperar a versão anterior do E12");
+  localStorage.removeItem("estrada.exame.em-curso.40");
+
   await definirSubscricao(assinatura("weekly_full",50,agora-86400000,agora-1000));
   await navegar("#/exames");
   await navegar("#/exame/50");
@@ -499,8 +518,8 @@ const vm = require("node:vm");
   assert.equal(perguntas5Originais.length,25);
   assert.equal(perguntas5Originais.filter(q=>q.imagem && q.imagem.src).length,11,
     "O banco original do Exame 5 deve conservar as 11 imagens");
-  assert.ok(imagens5.length===14 || imagens5.length===15,
-    "O Exame 5 redistribuído deve ter 14 ou 15 perguntas com imagem");
+  assert.ok(imagens5.length===15 || imagens5.length===16,
+    "O Exame 5 redistribuído deve ter 15 ou 16 perguntas com imagem");
   for(const q of imagens5)assert.ok(fs.existsSync(path.join(root,q.imagem.src)),"Imagem redistribuída em falta: "+q.imagem.src);
   app.click("responder",{"data-indice":String(perguntas5[0].correta)});
   app.click("proxima");
@@ -517,7 +536,8 @@ const vm = require("node:vm");
   valoresAleatorios=Array(24).fill(0);
   await navegar("#/exame/51");
   const tentativa51a=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
-  assert.equal(tentativa51a.versao,3,"A tentativa nova deve guardar a versão com origem e ordem");
+  assert.equal(tentativa51a.versao,4,"A tentativa nova deve guardar a versão com origem, ordem e versão da distribuição");
+  assert.equal(tentativa51a.versaoDistribuicao,2,"A tentativa nova deve identificar a distribuição com imagens oficiais");
   assert.equal(tentativa51a.origens.length,25,"A tentativa deve preservar os 25 identificadores de origem");
   assert.equal(tentativa51a.ordem[0],1,"O embaralhamento deve alterar a primeira pergunta neste cenário determinístico");
   assert.ok(app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[51][1].enunciado),
