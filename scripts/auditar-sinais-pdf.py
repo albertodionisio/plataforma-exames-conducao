@@ -272,6 +272,10 @@ def extract_dados082_vectors(doc: fitz.Document, dpi: int, overwrite: bool) -> l
             selected.append(Image.frombytes("RGB", (pix.width, pix.height), pix.samples))
         if len(selected) == 1:
             result = selected[0]
+            # O objecto vectorial E23 inclui um pequeno fragmento da legenda abaixo do sinal.
+            # Cortar apenas essa margem inferior, preservando integralmente o pictograma.
+            if filename.startswith("E23-"):
+                result = result.crop((0, 0, result.width, int(result.height * 0.975)))
         else:
             cell_w = max(im.width for im in selected)
             cell_h = max(im.height for im in selected)
