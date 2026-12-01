@@ -113,13 +113,13 @@ window.EXAMES[40] = [
     "numero": 8,
     "tema": "E12 — limite indicado pelo sinal",
     "dificuldade": "média",
-    "enunciado": "Um sinal E12 apresenta o número 60. Qual é a obrigação do condutor?",
+    "enunciado": "Um sinal E12 apresenta o número 80. Qual é a obrigação do condutor?",
     "imagem": null,
     "opcoes": [
-      "Circular exactamente a 60 km/h, mesmo quando as condições não o permitem.",
-      "Circular sempre a pelo menos 60 km/h.",
+      "Circular exactamente a 80 km/h, mesmo quando as condições não o permitem.",
+      "Circular sempre a pelo menos 80 km/h.",
       "Ignorar o número se não houver fiscalização.",
-      "Não exceder 60 km/h, respeitando também a necessidade de adaptar a velocidade às condições."
+      "Não exceder 80 km/h, respeitando também a necessidade de adaptar a velocidade às condições."
     ],
     "correta": 3,
     "explicacao": "O E12 proíbe circular a velocidade superior à indicada no sinal. A velocidade deve ainda ser adequada às condições da via e do trânsito. (Art. 27.º, n.º 6, E12; Código da Estrada, art. 32.º)."
@@ -173,7 +173,7 @@ window.EXAMES[40] = [
     "numero": 12,
     "tema": "E23 — restrição de altura",
     "dificuldade": "média",
-    "enunciado": "Um sinal E23 apresenta uma altura máxima de 3,5 m. Um veículo com altura total de 3,8 m aproxima-se. O condutor deve:",
+    "enunciado": "Um sinal E23 apresenta uma altura máxima de 4,42 m. Um veículo com altura total de 4,50 m aproxima-se. O condutor deve:",
     "imagem": null,
     "opcoes": [
       "Avançar devagar e medir a altura no local.",
