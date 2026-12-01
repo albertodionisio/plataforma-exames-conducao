@@ -304,9 +304,9 @@ window.EXAMES[41] = [
   },
   {
     "numero": 21,
-    "tema": "R10 — verificação obrigatória",
+    "tema": "R11 — verificação obrigatória",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor encontra no pavimento a marca R10, «Verificação obrigatória». Que indicação deve cumprir?",
+    "enunciado": "Um condutor encontra no pavimento a marca R11, «Verificação obrigatória». Que indicação deve cumprir?",
     "imagem": null,
     "opcoes": [
       "Deve seguir pela via indicada para a verificação obrigatória pela autoridade.",
@@ -315,7 +315,7 @@ window.EXAMES[41] = [
       "Deve utilizar obrigatoriamente a berma."
     ],
     "correta": 0,
-    "explicacao": "A marca R10 indica a via que todos os veículos devem seguir para verificação obrigatória pela autoridade. (Regulamento de Sinais de Trânsito, art. 45.º)."
+    "explicacao": "A marca R11 indica a via que todos os veículos devem seguir para verificação obrigatória pela autoridade. (Regulamento de Sinais de Trânsito, art. 45.º)."
   },
   {
     "numero": 22,
