@@ -236,6 +236,7 @@ DADOS082_VECTORS = [
     ("O5-linha-descontinua-aviso-600dpi.png", 58, [5], "O5", "Linha descontínua de aviso", 1),
     ("O6-linha-descontinua-abrandamento-600dpi.png", 59, [1], "O6", "Linha descontínua de abrandamento", 1),
     ("O7-linha-descontinua-aceleracao-600dpi.png", 59, [2], "O7", "Linha descontínua de aceleração", 1),
+    ("O6-O7-linhas-descontinuas-abrandamento-aceleracao-600dpi.png", 59, [1, 2], "O6/O7", "Linhas descontínuas de abrandamento e aceleração", 2),
     ("O8-corredor-bus-600dpi.png", 59, [4], "O8", "Linha de identificação de corredor BUS", 1),
     ("P1-linha-paragem-obrigatoria-600dpi.png", 60, [2], "P1", "Linha de paragem obrigatória", 1),
     ("P2-linha-paragem-stop-600dpi.png", 60, [1], "P2", "Linha de paragem obrigatória com STOP", 1),
