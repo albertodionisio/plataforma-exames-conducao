@@ -439,6 +439,36 @@ const vm = require("node:vm");
   assert.match(app.innerHTML,/Pergunta 1 de 25/,
     "O plano Completo deve manter acesso durante a carência válida");
 
+  // DADOS-084: tentativas e revisões anteriores à distribuição continuam ligadas ao banco original.
+  const perguntasOriginais48=context.window.EXAMES[48];
+  const ordemAntiga48=Array.from({length:25},(_,i)=>24-i);
+  const respostaAntiga48=perguntasOriginais48[24].correta;
+  localStorage.setItem("estrada.exame.em-curso.48",JSON.stringify({
+    versao:2,n:48,ordem:ordemAntiga48,i:2,fim:agora+20*60*1000,resp:{"0":respostaAntiga48}
+  }));
+  await navegar("#/exame/48");
+  assert.match(app.innerHTML,/Exame 48 · Pergunta 3 de 25/,
+    "A tentativa antiga deve retomar na posição original guardada");
+  assert.ok(app.innerHTML.includes(perguntasOriginais48[22].enunciado),
+    "A pergunta antiga deve vir do Exame 48 original, não da nova distribuição");
+  const resultadoAntigo48={
+    certas:1,erradas:0,branco:24,total:25,nota:0.8,aprovado:false,n:48,motivo:"manual",
+    respostas:[respostaAntiga48,...Array(24).fill(null)]
+  };
+  sessionStorage.setItem("ultima",JSON.stringify({
+    n:48,ordem:ordemAntiga48,respostas:resultadoAntigo48.respostas,res:resultadoAntigo48
+  }));
+  vm.runInContext(appSource,context);
+  await navegar("#/rever");
+  assert.ok(app.innerHTML.includes(perguntasOriginais48[24].enunciado),
+    "A revisão antiga deve reconstruir as perguntas originais pela ordem guardada");
+  assert.ok(!app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[48][24].enunciado) ||
+    context.window.EXAMES_DISTRIBUIDOS[48][24].enunciado===perguntasOriginais48[24].enunciado,
+    "A revisão antiga não pode trocar o conteúdo pela nova distribuição");
+  await navegar("#/exame/48");
+  assert.match(app.innerHTML,/Exame 48 · Pergunta 3 de 25/,
+    "A tentativa antiga deve continuar recuperável depois de abrir a revisão");
+
   await definirSubscricao(assinatura("weekly_full",50,agora-86400000,agora-1000));
   await navegar("#/exames");
   await navegar("#/exame/50");
