@@ -210,6 +210,7 @@ def extract_vector_review(doc: fitz.Document, out_dir: Path, dpi: int) -> list[d
 # Recortes DADOS-082: índices dos objectos vectoriais confirmados visualmente
 # nas folhas de contacto do PDF. Os índices são 1-based e não incluem legendas.
 DADOS082_VECTORS = [
+    ("D62-sinal-pdf-600dpi.png", 24, [1], "D62", "Visibilidade reduzida", 1),
     ("D75-D79-passagem-nivel-600dpi.png", 24, [15, 16, 17, 19, 22], "D75–D79", "Sinais de aproximação e passagem de nível", 3),
     ("E2-sentido-proibido-600dpi.png", 26, [4], "E2", "Sentido proibido", 1),
     ("E8-proibicao-ultrapassar-600dpi.png", 26, [10], "E8", "Proibição de ultrapassar", 1),
