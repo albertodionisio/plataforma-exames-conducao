@@ -38,7 +38,7 @@ jobs:
       - name: Renderizar páginas e extrair sinais confirmados
         run: |
           echo "DADOS-079: gerar e publicar os recortes exactos do PDF oficial a 600 DPI"
-          python scripts/auditar-sinais-pdf.py --dpi 160 --contact-dpi 100 --crop-dpi 600 --extract-crops --extract-dados079-crops --overwrite-crops --extract-vector-review
+          python scripts/auditar-sinais-pdf.py --dpi 160 --contact-dpi 100 --crop-dpi 600 --extract-crops --extract-dados079-crops --extract-dados082-crops --overwrite-crops --extract-vector-review
 
       - name: Publicar recortes sem perder alterações concorrentes
         run: |
