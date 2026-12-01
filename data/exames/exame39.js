@@ -243,7 +243,7 @@ window.EXAMES[39] = [
     "tema": "Sinal de paragem e segurança",
     "dificuldade": "média",
     "enunciado": "Depois de parar perante o sinal M2, observa os dois sentidos da via transversal e confirma que estão livres. Em que momento pode avançar?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal M2 — paragem obrigatória","src":"public/sinais/M2-paragem-obrigatoria-pdf.png"},
     "opcoes": [
       "Avançar sem observar os outros sentidos.",
       "Aguardar obrigatoriamente cinco minutos.",
