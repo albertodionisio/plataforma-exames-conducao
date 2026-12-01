@@ -57,6 +57,9 @@ jobs:
           node --check app.js
           node --check config.js
           node --check public/assinaturas/planos.js
+          node --check data/exames/distribuicao-global.js
+      - name: Testar redistribuição global dos exames
+        run: node scripts/testar-distribuicao-global.js
       - name: Testar componente de assinaturas
         run: node scripts/testar-assinaturas.js
       - name: Testar fluxo completo dos exames
