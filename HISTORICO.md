@@ -229,3 +229,11 @@
 - Mantidos os temas e a ordem das 25 perguntas; clarificada a excepção de segurança quanto ao lado da faixa. Distribuição das respostas: A=6, B=6, C=7, D=6, sem padrão cíclico.
 - Auditoria scripts/auditar-estilo.js 38: artigos=0, «Segundo o Código»/expressões equivalentes=0, resposta correcta como única mais longa=3 (limite 6). Validador estrutural e workflow Validar exames run 46261527081 SUCCESS no commit 530a1e16.
 - Fontes oficiais do Código da Estrada (INATRO), arts. 5.º, 22.º, 32.º e 102.º–107.º, registadas no mapa. Sem alterações a imagens, regras de pontuação, tempo, pagamentos ou main.
+
+
+## DADOS-084 — Redistribuição global e auditável das 1.275 perguntas pelos 51 exames — EM VALIDAÇÃO (2026-12-01)
+- Criado `data/exames/distribuicao-global.js`: distribuição global determinística, com seed fixa, mantendo os 51 ficheiros de origem intactos e cada pergunta como objecto indivisível. Cada novo exame contém 25 perguntas; a distribuição tem 14–15 perguntas com imagem e mistura aleatoriamente as posições.
+- O mapa `EXAMES_DISTRIBUIDOS_ORIGENS` identifica para cada pergunta a origem exacta (exame e posição); `EXAMES_POR_ORIGEM` permite reconstruir o conteúdo original. O teste específico confirma 1.275 origens únicas, 759 perguntas com imagem, 516 sem imagem, ausência de perdas/duplicações, igualdade integral dos objectos e reprodutibilidade.
+- `app.js` passou a guardar a origem em novas tentativas (estado v3) e a reconstruir estados antigos v1/v2 e revisões antigas a partir dos bancos originais. A ordem de cada tentativa continua fixa após reload.
+- GitHub Actions `Validar exames` run 46687259039 SUCCESS: teste de distribuição, fluxo de retoma/revisão, validador dos 51 exames (0 problemas), documentos/PDFs e build de publicação passaram. Preview Vercel READY no commit dc622f6; build do commit 0424f21 (apenas alterações de teste) em validação.
+- Próximo passo: verificar o Preview no dispositivo do proprietário e fechar a tarefa apenas após confirmação visual/funcional. Sem alterações a `main` ou produção.
