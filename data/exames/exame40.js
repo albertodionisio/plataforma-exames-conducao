@@ -69,7 +69,7 @@ window.EXAMES[40] = [
     "tema": "E1 — trânsito proibido",
     "dificuldade": "fácil",
     "enunciado": "O sinal E1, «Trânsito proibido», indica que:",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E1 — trânsito proibido em ambos os sentidos","src":"public/sinais/E1-sinal-pdf-600dpi.png"},
     "opcoes": [
       "É proibida a circulação apenas de veículos pesados.",
       "É proibido transitar em ambos os sentidos.",
@@ -159,7 +159,7 @@ window.EXAMES[40] = [
     "tema": "E28 — inversão do sentido de marcha",
     "dificuldade": "média",
     "enunciado": "Um condutor vê o sinal E28. Que comportamento está proibido?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E28 — proibição de inversão de marcha","src":"public/sinais/E28-proibicao-inversao-noite-600dpi.png"},
     "opcoes": [
       "Efectuar a manobra de inversão do sentido de marcha.",
       "Mudar de faixa para ultrapassar, em qualquer local.",
@@ -324,7 +324,7 @@ window.EXAMES[40] = [
     "tema": "F13 — pista para peões e velocípedes",
     "dificuldade": "média",
     "enunciado": "O sinal F13 indica uma pista obrigatória para peões e velocípedes. Qual é a sua finalidade?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F13 — pista obrigatória para peões e velocípedes","src":"public/sinais/F13-sinal-pdf-600dpi.png"},
     "opcoes": [
       "Reservar a pista apenas aos veículos automóveis.",
       "Permitir estacionamento de motociclos.",
