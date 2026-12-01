@@ -112,7 +112,7 @@ window.EXAMES[41] = [
     "tema": "Linhas O6 e O7",
     "dificuldade": "média",
     "enunciado": "Qual é a função das linhas descontínuas O6 e O7?",
-    "imagem": {"descricao":"Marcas O6 e O7 — linhas de abrandamento e aceleração","src":"public/sinais/O6-linha-descontinua-abrandamento-600dpi.png"},
+    "imagem": {"descricao":"Marcas O6 e O7 — linhas de abrandamento e aceleração","src":"public/sinais/O6-O7-linhas-descontinuas-abrandamento-aceleracao-600dpi.png"},
     "opcoes": [
       "Indicar o limite de velocidade máxima.",
       "Separar obrigatoriamente sentidos opostos.",
