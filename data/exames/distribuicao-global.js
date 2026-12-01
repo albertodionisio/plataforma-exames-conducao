@@ -40,7 +40,7 @@
   baralhar(imagens); baralhar(semImagem);
   var distribuicao = {}, origens = {}, cursorImagem = 0, cursorSemImagem = 0;
   for (var e = 1; e <= totalExames; e++) {
-    var quotaImagem = e <= 45 ? 15 : 14;
+    var quotaImagem = Math.floor(imagens.length / totalExames) + (e <= (imagens.length % totalExames) ? 1 : 0);
     var ids = [], perguntas = [];
     for (var a = 0; a < quotaImagem; a++) {
       var comImagem = imagens[cursorImagem++];
@@ -64,8 +64,8 @@
   global.EXAMES_DISTRIBUIDOS = distribuicao;
   global.EXAMES_DISTRIBUIDOS_ORIGENS = origens;
   global.EXAMES_DISTRIBUICAO_META = {
-    versao:1, semente:"0x45535452", exames:totalExames, perguntasPorExame:porExame,
+    versao:2, semente:"0x45535452", exames:totalExames, perguntasPorExame:porExame,
     totalPerguntas:totalExames * porExame, comImagem:imagens.length,
-    semImagem:semImagem.length, imagensPorExame:"15 nos exames 1–45; 14 nos exames 46–51"
+    semImagem:semImagem.length, imagensPorExame:"distribuição equilibrada entre floor(total/51) e ceil(total/51)"
   };
 })(window);
