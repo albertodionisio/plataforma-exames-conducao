@@ -803,3 +803,30 @@ body:has(#app > .estado) main#app{
     padding-bottom:8px;
   }
 }
+
+
+/* Quadro identificador para perguntas sem imagem — DADOS-086 */
+.quadro-identificador{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:min(100%, 360px);
+  height:200px;
+  margin:10px auto;
+  overflow:hidden;
+  background:#fff;
+  border:1px solid var(--linha);
+  border-radius:8px;
+}
+.quadro-identificador span{
+  display:block;
+  max-width:90%;
+  color:var(--azul);
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(1rem, 4vw, 1.55rem);
+  font-weight:bold;
+  letter-spacing:.12em;
+  white-space:nowrap;
+  transform:rotate(-45deg);
+}
