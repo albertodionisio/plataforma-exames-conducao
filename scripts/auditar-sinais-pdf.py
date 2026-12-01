@@ -171,7 +171,7 @@ def extract_vector_review(doc: fitz.Document, out_dir: Path, dpi: int) -> list[d
     font = ImageFont.load_default()
     cell_w, cell_h, columns = 360, 300, 4
 
-    for page_number in [3, 4, 5, 11, 14, 18, 21, 22, 24, 26, 27, 28, 29, 31, 35, 36]:
+    for page_number in [3, 4, 5, 6, 7, 11, 14, 18, 21, 22, 24, 26, 27, 28, 29, 30, 31, 32, 35, 36, 37, 52, 53, 54, 55, 58, 59, 60, 61, 62, 63, 64, 65]:
         page = doc[page_number - 1]
         page_dir = review_dir / f"page-{page_number:02d}"
         page_dir.mkdir(parents=True, exist_ok=True)
