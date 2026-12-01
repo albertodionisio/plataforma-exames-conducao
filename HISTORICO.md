@@ -237,3 +237,11 @@
 - `app.js` passou a guardar a origem em novas tentativas (estado v3) e a reconstruir estados antigos v1/v2 e revisões antigas a partir dos bancos originais. A ordem de cada tentativa continua fixa após reload.
 - GitHub Actions `Validar exames` run 46687425066 SUCCESS: teste de distribuição, migração de tentativas antigas v2 e revisão de resultados antigos, retoma de novas tentativas v3, validador dos 51 exames (0 problemas), documentos/PDFs e build de publicação passaram. Preview Vercel READY no commit 05414fb: https://plataforma-exames-conducao-dpza6r5rj-jjb18.vercel.app.
 - Próximo passo: verificação visual/funcional pelo proprietário no Preview. A tarefa permanece EM VALIDAÇÃO até essa confirmação. Sem alterações a `main` ou produção.
+
+
+## DADOS-082 — Auditoria e integração de imagens oficiais nos enunciados com códigos de sinais — EM CURSO (2026-12-01)
+- Retomada a pedido do dono após captura do Preview: a pergunta original do Exame 40 P8, redistribuída para Exame 3 P4, mostra «sinal E12» com número 60 mas não tem imagem.
+- A auditoria dos 51 ficheiros-fonte confirmou outros grupos de perguntas sem imagem: Exame 39 P7 (D75–D79) e P15 (M2); Exame 40 P5–P13 e P15–P25 (sinais E/F); Exame 41 P3–P10 e P12–P24 (marcas O/P/R); Exame 42 P24 (A64); Exame 47 P21–P22 (A70–A72). O inventário será validado antes da integração final.
+- O PDF-fonte está em `original/referencia/sinais.pdf`; existem 158 imagens em `public/sinais/`, mas a imagem E12 disponível mostra 80 e não serve para a pergunta que apresenta 60. A imagem deve corresponder exactamente ao sinal e ao número referidos.
+- Regra de preservação: alterar apenas `imagem` e documentação de rastreabilidade; manter intocados enunciados, alternativas, resposta correcta, explicação, tema e dificuldade. Não criar desenhos genéricos quando o PDF fornece o sinal oficial.
+- Próximos passos: completar inventário e correspondência código/página, extrair apenas imagens em falta, integrar sem duplicar ficheiros existentes, executar validador/CI e confirmar visualmente no Preview. Sem alterações à `main` ou produção.
