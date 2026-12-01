@@ -321,7 +321,7 @@ window.EXAMES[47] = [
     "tema": "Pórtico A70",
     "dificuldade": "média",
     "enunciado": "Um pórtico A70 é instalado antes de uma obra numa via com limitação de altura. Que informação pode transmitir?",
-    "imagem": null,
+    "imagem": {"descricao":"Dispositivo A70 — pórticos","src":"public/sinais/A70-porticos-600dpi.png"},
     "opcoes": [
       "A largura máxima da faixa de rodagem.",
       "A distância até ao posto de combustível.",
@@ -336,7 +336,7 @@ window.EXAMES[47] = [
     "tema": "Conjuntos de lanternas A71/A72",
     "dificuldade": "média",
     "enunciado": "Que dispositivos são identificados pelas referências A71 e A72 no Regulamento?",
-    "imagem": null,
+    "imagem": {"descricao":"Dispositivos A71 e A72 — conjuntos de lanternas sequenciais","src":"public/sinais/A71-A72-lanternas-sequenciais-600dpi.png"},
     "opcoes": [
       "Conjuntos de lanternas sequenciais, respectivamente sem fios e com fios.",
       "Baias direccionais para a esquerda e para a direita.",
