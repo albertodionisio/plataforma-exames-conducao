@@ -34,7 +34,7 @@ CROPS = [
     ("D12-sinal-pdf.png", 21, (940, 610, 1220, 810), "D12", "Túnel"),
     ("D14-sinal-pdf.png", 21, (350, 1070, 610, 1350), "D14", "Descida de inclinação acentuada"),
     ("D27-sinal-pdf.png", 22, (650, 400, 900, 680), "D27", "Cruzamento com estrada sem prioridade"),
-    ("D62-sinal-pdf.png", 24, (335, 90, 605, 320), "D62", "Visibilidade reduzida"),
+    ("D62-sinal-pdf.png", 24, (300, 60, 640, 350), "D62", "Visibilidade reduzida"),
     ("D63-sinal-pdf.png", 24, (650, 90, 925, 320), "D63", "Congestionamento de tráfego"),
     ("D64-sinal-pdf.png", 24, (950, 70, 1220, 255), "D64", "Cruzamento com trânsito nos dois sentidos"),
     ("D68-sinal-pdf.png", 24, (940, 335, 1220, 615), "D68", "Passagem de nível"),
@@ -62,7 +62,7 @@ CROPS = [
 # Confirmed DADOS-079 replacements. Separate names keep older shared assets intact.
 # Exact vector-object bounds in PDF points: page, (x0, y0, x1, y1), code, designation.
 DADOS079_CROPS = [
-    ("A19-sinal-pdf-600dpi.png", 4, (300.08, 15.07, 424.61, 119.61), "A19", "Congestionamento de tráfego"),
+    ("A19-sinal-pdf-600dpi.png", 4, (300.08, 15.07, 424.61, 111.0), "A19", "Congestionamento de tráfego"),
     ("D79-sinal-pdf-600dpi.png", 24, (412.67, 638.91, 541.75, 746.12), "D79", "Local de passagem de nível sem guarda com duas ou mais vias"),
     ("E12-sinal-pdf-600dpi.png", 26, (422.34, 448.79, 547.54, 566.0), "E12", "Proibição de exceder a velocidade de 80 km/h"),
     ("G62-sinal-pdf-600dpi.png", 37, (151.83, 623.66, 208.52, 699.68), "G62", "Área reservada para veículos de emergência"),
