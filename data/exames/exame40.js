@@ -84,7 +84,7 @@ window.EXAMES[40] = [
     "tema": "E2 — sentido proibido",
     "dificuldade": "fácil",
     "enunciado": "Um condutor encontra o sinal E2 orientado para a entrada de uma rua. O que significa?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E2 — sentido proibido","src":"public/sinais/E2-sentido-proibido-600dpi.png"},
     "opcoes": [
       "A rua está reservada a veículos ligeiros.",
       "É obrigatório virar à direita.",
@@ -99,7 +99,7 @@ window.EXAMES[40] = [
     "tema": "E8 — proibição de ultrapassar",
     "dificuldade": "média",
     "enunciado": "O sinal E8 está colocado numa estrada. Qual é a sua indicação?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E8 — proibição de ultrapassar","src":"public/sinais/E8-proibicao-ultrapassar-600dpi.png"},
     "opcoes": [
       "É proibido ultrapassar a todos os veículos automóveis abrangidos pelo sinal.",
       "É obrigatório ultrapassar veículos lentos.",
@@ -114,7 +114,7 @@ window.EXAMES[40] = [
     "tema": "E12 — limite indicado pelo sinal",
     "dificuldade": "média",
     "enunciado": "Um sinal E12 apresenta o número 80. Qual é a obrigação do condutor?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E12 — proibição de exceder 80 km/h","src":"public/sinais/E12-sinal-pdf-600dpi.png"},
     "opcoes": [
       "Circular exactamente a 80 km/h, mesmo quando as condições não o permitem.",
       "Circular sempre a pelo menos 80 km/h.",
@@ -129,7 +129,7 @@ window.EXAMES[40] = [
     "tema": "E26 — proibição de voltar à esquerda",
     "dificuldade": "média",
     "enunciado": "O sinal E26 encontra-se antes de uma intersecção. Que manobra proíbe?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E26 — proibição de voltar à esquerda","src":"public/sinais/E26-proibicao-voltar-esquerda-600dpi.png"},
     "opcoes": [
       "Virar à direita na próxima intersecção.",
       "Virar à esquerda na próxima intersecção.",
@@ -144,7 +144,7 @@ window.EXAMES[40] = [
     "tema": "E27 — proibição de voltar à direita",
     "dificuldade": "média",
     "enunciado": "Qual é a indicação do sinal E27?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E27 — proibição de voltar à direita","src":"public/sinais/E27-proibicao-voltar-direita-600dpi.png"},
     "opcoes": [
       "Proibição de inverter o sentido de marcha.",
       "Proibição de estacionar à direita.",
@@ -174,7 +174,7 @@ window.EXAMES[40] = [
     "tema": "E23 — restrição de altura",
     "dificuldade": "média",
     "enunciado": "Um sinal E23 apresenta uma altura máxima de 4,42 m. Um veículo com altura total de 4,50 m aproxima-se. O condutor deve:",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E23 — restrição de altura de 4,42 m","src":"public/sinais/E23-restricao-altura-4-42m-600dpi.png"},
     "opcoes": [
       "Avançar devagar e medir a altura no local.",
       "Passar se não transportar carga.",
@@ -189,7 +189,7 @@ window.EXAMES[40] = [
     "tema": "E50/E51 — estacionamento e paragem",
     "dificuldade": "média",
     "enunciado": "Qual é a diferença essencial entre os sinais E50 e E51, conforme a descrição regulamentar?",
-    "imagem": null,
+    "imagem": {"descricao":"Comparação dos sinais E50 e E51 — estacionamento proibido e paragem/estacionamento proibidos","src":"public/sinais/E50-E51-estacionamento-paragem-proibidos-600dpi.png"},
     "opcoes": [
       "E50 proíbe parar; E51 permite parar e estacionar.",
       "E50 proíbe estacionar; E51 proíbe parar e estacionar.",
@@ -219,7 +219,7 @@ window.EXAMES[40] = [
     "tema": "F3 — contornar obstáculo à esquerda",
     "dificuldade": "média",
     "enunciado": "O sinal F3 indica a obrigação de:",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F3 — contornar obstáculo à esquerda","src":"public/sinais/F3-contornar-obstaculo-esquerda-600dpi.png"},
     "opcoes": [
       "Contornar a placa ou o obstáculo pelo lado esquerdo.",
       "Parar antes do obstáculo e recuar.",
@@ -234,7 +234,7 @@ window.EXAMES[40] = [
     "tema": "F4 — contornar obstáculo à direita",
     "dificuldade": "média",
     "enunciado": "Perante o sinal F4 colocado junto de uma ilha ou obstáculo, o condutor deve:",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F4 — contornar obstáculo à direita","src":"public/sinais/F4-contornar-obstaculo-direita-600dpi.png"},
     "opcoes": [
       "Passar por qualquer dos lados.",
       "Parar e aguardar instruções.",
@@ -249,7 +249,7 @@ window.EXAMES[40] = [
     "tema": "F5/F6 — sentido obrigatório",
     "dificuldade": "fácil",
     "enunciado": "Um sinal F5 apresenta uma seta para a esquerda. Que comportamento impõe?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F5 — sentido obrigatório para a esquerda","src":"public/sinais/F5-sentido-obrigatorio-esquerda-600dpi.png"},
     "opcoes": [
       "É proibido virar à esquerda, mas é permitido seguir em frente.",
       "O condutor é obrigado a seguir à esquerda.",
@@ -264,7 +264,7 @@ window.EXAMES[40] = [
     "tema": "F7 — seguir em frente",
     "dificuldade": "fácil",
     "enunciado": "O sinal F7 indica sentido obrigatório para a frente. O condutor pode virar numa rua lateral antes do sinal?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F7 — sentido obrigatório para a frente","src":"public/sinais/F7-sentido-obrigatorio-frente-600dpi.png"},
     "opcoes": [
       "Sim, se sinalizar a manobra.",
       "Sim, se não houver trânsito.",
@@ -279,7 +279,7 @@ window.EXAMES[40] = [
     "tema": "F10 — sentidos obrigatórios possíveis",
     "dificuldade": "média",
     "enunciado": "Um sinal F10 apresenta duas setas em direcções diferentes. O que significa?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F10 — sentidos obrigatórios possíveis","src":"public/sinais/F10-sentidos-obrigatorios-possiveis-600dpi.png"},
     "opcoes": [
       "O condutor deve escolher um dos sentidos indicados pelas setas.",
       "O condutor deve seguir obrigatoriamente nas duas direcções.",
@@ -294,7 +294,7 @@ window.EXAMES[40] = [
     "tema": "F11 — pista obrigatória para peões",
     "dificuldade": "fácil",
     "enunciado": "A quem se destina a obrigação indicada pelo sinal F11?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F11 — pista obrigatória para peões","src":"public/sinais/F11-pista-obrigatoria-peoes-600dpi.png"},
     "opcoes": [
       "Aos veículos pesados.",
       "Aos motociclos.",
@@ -309,7 +309,7 @@ window.EXAMES[40] = [
     "tema": "F12 — pista obrigatória para velocípedes",
     "dificuldade": "fácil",
     "enunciado": "Um ciclista encontra o sinal F12. Como deve proceder?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F12 — pista obrigatória para velocípedes","src":"public/sinais/F12-pista-obrigatoria-velocipedes-600dpi.png"},
     "opcoes": [
       "Circular sempre pelo passeio, mesmo que exista pista própria.",
       "Utilizar a pista especialmente destinada aos velocípedes.",
@@ -339,7 +339,7 @@ window.EXAMES[40] = [
     "tema": "F17 — sentido giratório obrigatório",
     "dificuldade": "média",
     "enunciado": "Ao encontrar o sinal F17, o condutor deve:",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F17 — sentido obrigatório giratório","src":"public/sinais/F17-sentido-giratorio-obrigatorio-600dpi.png"},
     "opcoes": [
       "Efectuar o movimento giratório indicado pelas setas.",
       "Inverter o sentido de marcha antes da intersecção.",
@@ -354,7 +354,7 @@ window.EXAMES[40] = [
     "tema": "E54/E55 — estacionamento condicionado",
     "dificuldade": "média",
     "enunciado": "Um condutor encontra um sinal E54/E55 relativo a estacionamento condicionado. O que deve compreender?",
-    "imagem": null,
+    "imagem": {"descricao":"Comparação dos sinais E54 e E55 — estacionamento condicionado","src":"public/sinais/E54-E55-estacionamento-condicionado-600dpi.png"},
     "opcoes": [
       "O estacionamento está permanentemente proibido a todos os veículos.",
       "A paragem e o estacionamento estão sempre proibidos.",
@@ -369,7 +369,7 @@ window.EXAMES[40] = [
     "tema": "F14 — via obrigatória para substâncias perigosas",
     "dificuldade": "média",
     "enunciado": "Um veículo que transporta substâncias perigosas aproxima-se do sinal F14. Que obrigação estabelece o sinal?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F14 — via obrigatória para veículos que transportam substâncias perigosas","src":"public/sinais/F14-via-obrigatoria-substancias-perigosas-600dpi.png"},
     "opcoes": [
       "O veículo deve parar e aguardar autorização policial em todos os cruzamentos.",
       "O veículo deve circular pela via especialmente destinada aos veículos que transportam substâncias perigosas.",
