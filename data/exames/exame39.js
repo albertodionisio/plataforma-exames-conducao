@@ -105,7 +105,7 @@ window.EXAMES[39] = [
     "tema": "Excepções à forma triangular",
     "dificuldade": "difícil",
     "enunciado": "Durante a condução, encontra um sinal de perigo que não tem a forma triangular habitual. Que formas especiais deve reconhecer nos sinais D75 a D79?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinais D75 a D79 de aproximação e passagem de nível","src":"public/sinais/D75-D79-passagem-nivel-600dpi.png"},
     "opcoes": [
       "Os sinais de perigo de passagem de nível são sempre quadrados.",
       "Todos os sinais de perigo de obras são circulares.",
