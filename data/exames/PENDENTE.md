@@ -536,7 +536,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-082 — Auditoria transversal e integração de sinais oficiais nos 51 exames
-- Estado: EM VALIDAÇÃO — ChatGPT-6 — 2026-12-01 — branch `feat/firebase-full-migration` — último sinal: 2026-12-01.
+- Estado: IMPLEMENTAÇÃO E CI CONCLUÍDAS — falta validação visual/funcional do proprietário — ChatGPT-6 — 2026-12-01 — branch `feat/firebase-full-migration` — último sinal: 2026-12-01.
 - Auditoria transversal concluída aos 51 exames. As perguntas que citavam códigos de sinais/marcas sem a imagem correspondente foram identificadas nos Exames 39, 40, 41, 42 e 47. Nos restantes exames não foram encontradas referências explícitas a códigos de sinais sem imagem associada.
 - Imagens oficiais associadas:
   - Exame 39: P7 — D75–D79 (página 24 do PDF).
@@ -551,8 +551,9 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
   - Exame 47 P25: A75 é atrelado de balizamento e A76 é seta luminosa; alternativa correcta e explicação corrigidas.
 - Os recortes foram extraídos a 600 DPI, sem legendas, e os ficheiros oficiais já existentes foram reutilizados quando correspondiam. Os mapas dos Exames 39, 40, 41, 42 e 47 registam código, página e caminho da imagem.
 - Compatibilidade de tentativas: foi criado `data/exames/perguntas-legado-dados082.js` com as quatro versões antigas das perguntas cujo conteúdo foi corrigido. Tentativas e revisões antigas (estados v1/v2/v3) continuam a recuperar o texto anterior; novas tentativas usam a distribuição v2 e os dados corrigidos.
-- Testes: GitHub Actions `Auditar PDF de sinais` run [46699987722](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46699987722) SUCCESS; recorte conjunto O6/O7 incluído e verificado. O teste de distribuição agora verifica todos os códigos explícitos e a existência de cada ficheiro de imagem. Aguarda-se a CI final após o commit do recorte e da auditoria.
-- Pronto quando: CI final SUCCESS, Preview READY e verificação visual/funcional do proprietário. Sem alterações à `main` ou produção.
+- Testes: GitHub Actions `Auditar PDF de sinais` run [46699987722](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46699987722) SUCCESS; `Validar exames` run [46702621588](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46702621588) SUCCESS, incluindo distribuição, 1.275 origens únicas, cobertura de códigos/imagens, fluxo de retoma/revisão, validador oficial e pacote de publicação; `Validar integração Firebase` run [46702621658](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46702621658) SUCCESS. A verificação automática detectou ainda a pergunta M2 sem imagem no Exame 39; foi associada à imagem oficial M2 e a CI passou depois dessa correcção.
+- Preview Vercel READY no commit `11c7cb4`: https://plataforma-exames-conducao-cksdycl7c-jjb18.vercel.app (branch `feat/firebase-full-migration`).
+- Falta apenas: verificação visual/funcional do proprietário no Preview, confirmando imagens, enunciados e apresentação no telemóvel. Sem alterações à `main` ou produção.
 
 ## DADOS-084 — Redistribuição global e auditável das 1.275 perguntas pelos 51 exames
 - Estado: EM VALIDAÇÃO — ChatGPT-6 — 2026-12-01 — branch `feat/firebase-full-migration` — último sinal: 2026-12-01.
@@ -560,6 +561,6 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Após a integração das imagens oficiais DADOS-082, o conjunto tem 806 perguntas com imagem e 469 sem imagem. A distribuição atribui 15 ou 16 perguntas com imagem a cada exame, equilibradamente.
 - Os 51 ficheiros `exameN.js` continuam a ser as fontes canónicas; as alterações autorizadas DADOS-082 limitaram-se a adicionar imagens em falta e corrigir quatro inconsistências pedagógicas identificadas no PDF oficial. O manifesto mantém a origem de cada pergunta.
 - Compatibilidade: novas tentativas guardam estado v4 e versão da distribuição; tentativas antigas v1/v2/v3 continuam a reconstruir a ordem e o conteúdo anterior, incluindo as quatro perguntas corrigidas em DADOS-082. Não há novo baralhamento durante tentativa activa.
-- Testes: teste de distribuição confirma 1.275 origens únicas, igualdade dos objectos com as fontes actuais, quotas equilibradas e reprodutibilidade. O fluxo funcional testa retoma, revisão e compatibilidade com perguntas antigas. A CI final após a auditoria automática de códigos e imagens está em execução.
-- Preview: aguarda confirmação final do deployment Vercel associado ao HEAD actual e verificação visual/funcional do proprietário. Sem merge para `main` nem deploy de produção.
+- Testes: GitHub Actions `Validar exames` run [46702621588](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46702621588) SUCCESS e `Validar integração Firebase` run [46702621658](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46702621658) SUCCESS. Testes confirmam 1.275 origens únicas, 25 perguntas por exame, quotas de imagens equilibradas, determinismo, integridade dos dados e compatibilidade de tentativas antigas.
+- Preview Vercel READY no commit `11c7cb4`: https://plataforma-exames-conducao-cksdycl7c-jjb18.vercel.app. Aguarda verificação visual/funcional do proprietário. Sem merge para `main` nem deploy de produção.
 - Nota de segurança: o snapshot legado preserva as perguntas antigas para tentativas já iniciadas e resultados anteriores; a nova versão usa os valores e imagens confirmados no PDF.
