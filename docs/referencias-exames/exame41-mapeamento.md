@@ -32,7 +32,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: sinalização horizo
 | 18 | Seta de bifurcação P12 | Interpretar a marca ou aplicar a sua indicação ao cenário. | Art. 43.º, P12 |
 | 19 | Setas de obrigação P13 | Interpretar a marca ou aplicar a sua indicação ao cenário. | Art. 43.º, P13 |
 | 20 | Raias oblíquas R1 | Interpretar a marca ou aplicar a sua indicação ao cenário. | Art. 45.º, R1 |
-| 21 | Caixa amarela R2 | Interpretar a marca ou aplicar a sua indicação ao cenário. | Art. 45.º, R2 |
+| 21 | R11 — verificação obrigatória | Identificar a via que todos os veículos devem seguir para verificação obrigatória pela autoridade. | Art. 45.º, R11 |
 | 22 | Marca de cedência de prioridade R5 | Interpretar a marca ou aplicar a sua indicação ao cenário. | Art. 45.º, R5 |
 | 23 | R3 — trânsito proibido a motociclos | Proibição de circulação de motociclos | Regulamento, art. 45.º, R3 |
 | 24 | R4 — passagem de nível | Advertência de aproximação de passagem de nível | Regulamento, art. 45.º, R4 |
@@ -49,7 +49,24 @@ As posições não seguem sequência cíclica. As alternativas foram construída
 
 ## Imagens
 
-Todas as perguntas usam `imagem: null`. Não foram incluídas imagens de marcas porque não foi obtida uma reprodução oficial com qualidade e correspondência comprovadas. As designações O1–O8, P1–P13 e R1–R5 são usadas apenas nos casos descritos no texto regulamentar consultado.
+As marcas O, P e R foram recortadas do PDF oficial `original/referencia/sinais.pdf`, sem legendas, e associadas às perguntas correspondentes:
+
+| Perguntas | Marcas ilustradas | Páginas do PDF | Ficheiros |
+|---:|---|---:|---|
+| 3–9 | O1–O8 | 58–59 | `O1-*` a `O8-*` em `public/sinais/` |
+| 10–11 | P1/P2 — linhas de paragem e inscrição STOP | 60 | `P1-*` e `P2-*` |
+| 12 | P3/P4 — cedência de prioridade | 60 | `P3-P4-linhas-cedencia-prioridade-600dpi.png` |
+| 13 | P5 — passagem para ciclistas | 60 | `P5-passagem-ciclistas-600dpi.png` |
+| 14 | P6/P7 — passagens para peões | 61 | `P6-P7-passagem-peoes-600dpi.png` |
+| 15–19 | P8, P9, P11, P12 e P13 | 62 | ficheiros individuais `P*-600dpi.png` em `public/sinais/` |
+| 20 | R1 — raias oblíquas | 64 | `R1-raias-obliquas-600dpi.png` |
+| 21 | R11 — verificação obrigatória | 65 | `R11-verificacao-obrigatoria-600dpi.png` |
+| 22 | R5 — cedência de prioridade | 65 | `R5-marca-cedencia-prioridade-600dpi.png` |
+| 23 | R3 — trânsito proibido a motociclos | 64 | `R3-transito-proibido-motociclos-600dpi.png` |
+| 24 | R4 — aproximação de passagem de nível | 65 | `R4-aproximacao-passagem-nivel-600dpi.png` |
+| 25 | R6 — listras de obstáculos | 65 | `R6-listras-obstaculos-600dpi.png` |
+
+**Correcção de código:** a pergunta 21 dizia R10, mas o PDF identifica a «Verificação obrigatória» como **R11**. O código e o tema foram corrigidos; R10 é a marca de redução de filas de trânsito e não corresponde a esta pergunta.
 
 ## Revisão normativa e limitações
 
