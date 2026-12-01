@@ -64,3 +64,15 @@ Extraídas de `original/referencia/sinais.pdf` (Quadro II, sinais temporários, 
 Nos enunciados, os códigos («A64», «A65», …) foram trocados por «da imagem». Perguntas 12, 15 e 16 ficam sem imagem por agora.
 
 **A rever na reformulação (DADOS-074):** a opção certa da pergunta 25 diz que o A75 «assinala mudança brusca de direcção», mas o PDF designa o A75 como «Atrelado de balizamento» (um atrelado com sinais e luzes). Confirmar no Regulamento antes de manter essa resposta.
+
+
+## Imagens oficiais e correcções de correspondência
+
+As perguntas 17–20 e 23–25 já usam os recortes existentes dos dispositivos A64–A69 e A73–A76. Foram acrescentadas as imagens em falta:
+
+| Pergunta | Dispositivo | Página do PDF | Ficheiro |
+|---:|---|---:|---|
+| 21 | A70 — pórticos | 6 | `public/sinais/A70-porticos-600dpi.png` |
+| 22 | A71/A72 — conjuntos de lanternas sequenciais sem fios/com fios | 7 | `public/sinais/A71-A72-lanternas-sequenciais-600dpi.png` |
+
+A revisão confirmou que o A75 é o **atrelado de balizamento** e o A76 é a **seta luminosa** (página 7). A alternativa correcta da pergunta 25 foi corrigida para não atribuir ao A75 a função de assinalar uma mudança brusca de direcção. A explicação passou a descrever os dois dispositivos conforme o Regulamento, art. 13.º, n.º 4, alíneas i) e j).
