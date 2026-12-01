@@ -484,7 +484,7 @@
     if (!estado || estado.res) return;
     try {
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
-        versao:3, n:estado.n, ordem:estado.ordem.slice(),
+        versao:Array.isArray(estado.origens) ? 3 : 2, n:estado.n, ordem:estado.ordem.slice(),
         origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
         i:estado.i, fim:estado.fim, resp:estado.resp
       }));
