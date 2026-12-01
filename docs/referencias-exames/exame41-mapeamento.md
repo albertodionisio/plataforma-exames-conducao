@@ -53,7 +53,7 @@ As marcas O, P e R foram recortadas do PDF oficial `original/referencia/sinais.p
 
 | Perguntas | Marcas ilustradas | Páginas do PDF | Ficheiros |
 |---:|---|---:|---|
-| 3–9 | O1–O8 | 58–59 | `O1-*` a `O8-*` em `public/sinais/` |
+| 3–9 | O1–O8 | 58–59 | `O1-*` a `O8-*` em `public/sinais/`, incluindo o comparativo O6/O7 |
 | 10–11 | P1/P2 — linhas de paragem e inscrição STOP | 60 | `P1-*` e `P2-*` |
 | 12 | P3/P4 — cedência de prioridade | 60 | `P3-P4-linhas-cedencia-prioridade-600dpi.png` |
 | 13 | P5 — passagem para ciclistas | 60 | `P5-passagem-ciclistas-600dpi.png` |
