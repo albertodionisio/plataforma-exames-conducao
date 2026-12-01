@@ -49,7 +49,28 @@ A distribuição não segue sequência cíclica deliberada. As alternativas fora
 
 ## Imagens e sinais
 
-Todas as perguntas usam `imagem: null`. Não foram incorporadas imagens dos sinais porque não foi obtida uma reprodução oficial com correspondência e licença/qualidade confirmadas. Os códigos E e F são usados apenas para os sinais cuja designação e função constam do texto regulamentar consultado.
+Os sinais foram extraídos do PDF oficial `original/referencia/sinais.pdf`, sem legendas, e associados às perguntas correspondentes. A revisão corrigiu duas incompatibilidades entre o código do sinal e o valor numérico apresentado:
+
+- **Pergunta 8 — E12:** o PDF oficial (página 26) mostra o E12 com **80 km/h**, não 60 km/h. O enunciado, as alternativas e a imagem foram harmonizados para 80 km/h.
+- **Pergunta 12 — E23:** o PDF oficial (página 27) mostra **4,42 m**, não 3,5 m. O enunciado passou a apresentar 4,42 m e o veículo do cenário tem 4,50 m, excedendo o limite.
+
+| Pergunta | Sinal | Página do PDF | Ficheiro |
+|---:|---|---:|---|
+| 5 | E1 — trânsito proibido | 26 | `public/sinais/E1-sinal-pdf-600dpi.png` |
+| 6 | E2 — sentido proibido | 26 | `public/sinais/E2-sentido-proibido-600dpi.png` |
+| 7 | E8 — proibição de ultrapassar | 26 | `public/sinais/E8-proibicao-ultrapassar-600dpi.png` |
+| 8 | E12 — limite de 80 km/h | 26 | `public/sinais/E12-sinal-pdf-600dpi.png` |
+| 9–10 | E26/E27 — proibição de voltar à esquerda/direita | 27 | ficheiros individuais `E26-*` e `E27-*` em `public/sinais/` |
+| 11 | E28 — inversão do sentido de marcha | 27 | `public/sinais/E28-proibicao-inversao-noite-600dpi.png` |
+| 12 | E23 — restrição de altura de 4,42 m | 27 | `public/sinais/E23-restricao-altura-4-42m-600dpi.png` |
+| 13 | E50/E51 — estacionamento e paragem/estacionamento proibidos | 29 | `public/sinais/E50-E51-estacionamento-paragem-proibidos-600dpi.png` |
+| 15–21 | F3, F4, F5, F7, F10, F11 e F12 | 31 | ficheiros individuais `F*-600dpi.png` em `public/sinais/` |
+| 22 | F13 — pista obrigatória para peões e velocípedes | 31 | `public/sinais/F13-sinal-pdf-600dpi.png` |
+| 23 | F17 — sentido giratório obrigatório | 32 | `public/sinais/F17-sentido-giratorio-obrigatorio-600dpi.png` |
+| 24 | E54/E55 — estacionamento condicionado | 29 | `public/sinais/E54-E55-estacionamento-condicionado-600dpi.png` |
+| 25 | F14 — via obrigatória para veículos com substâncias perigosas | 31 | `public/sinais/F14-via-obrigatoria-substancias-perigosas-600dpi.png` |
+
+A pergunta 14 trata genericamente do fim de uma proibição, sem identificar um código específico; por isso não recebeu um sinal particular que pudesse restringir indevidamente a interpretação.
 
 ## Revisão normativa e limitações
 
