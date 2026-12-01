@@ -37,7 +37,7 @@ window.EXAMES[41] = [
     "tema": "Linha contínua O1",
     "dificuldade": "fácil",
     "enunciado": "Um condutor encontra uma linha longitudinal contínua O1 a delimitar a sua via. O que deve fazer?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca O1 — linha contínua","src":"public/sinais/O1-linha-continua-600dpi.png"},
     "opcoes": [
       "Não pisar nem transpor a linha.",
       "Transpor a linha sempre que não venha trânsito.",
@@ -52,7 +52,7 @@ window.EXAMES[41] = [
     "tema": "Linha contínua adjacente O2",
     "dificuldade": "média",
     "enunciado": "Quando a linha contínua adjacente O2 separa sentidos de trânsito, que dever adicional indica?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca O2 — linhas contínuas adjacentes","src":"public/sinais/O2-linhas-continuas-adjacentes-600dpi.png"},
     "opcoes": [
       "Circular sobre a linha para aumentar a distância.",
       "Transpor a linha se a estrada estiver vazia.",
@@ -67,7 +67,7 @@ window.EXAMES[41] = [
     "tema": "Linha descontínua O3",
     "dificuldade": "fácil",
     "enunciado": "O que indica normalmente uma linha longitudinal descontínua O3?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca O3 — linha descontínua","src":"public/sinais/O3-linha-descontinua-600dpi.png"},
     "opcoes": [
       "Que a via está encerrada.",
       "Que o condutor deve manter-se na sua via, podendo pisar ou transpor a linha para efectuar manobras.",
@@ -82,7 +82,7 @@ window.EXAMES[41] = [
     "tema": "Linha mista O4",
     "dificuldade": "difícil",
     "enunciado": "Um condutor encontra uma linha mista O4, formada por uma linha contínua e outra descontínua. Qual deve considerar?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca O4 — linha mista","src":"public/sinais/O4-linha-mista-600dpi.png"},
     "opcoes": [
       "A linha mais afastada do veículo.",
       "Sempre a linha descontínua.",
@@ -97,7 +97,7 @@ window.EXAMES[41] = [
     "tema": "Linha descontínua de aviso O5",
     "dificuldade": "média",
     "enunciado": "O que anuncia uma linha descontínua de aviso O5?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca O5 — linha descontínua de aviso","src":"public/sinais/O5-linha-descontinua-aviso-600dpi.png"},
     "opcoes": [
       "A aproximação de uma linha contínua ou de uma passagem estreita.",
       "O início de uma zona de estacionamento gratuito.",
@@ -112,7 +112,7 @@ window.EXAMES[41] = [
     "tema": "Linhas O6 e O7",
     "dificuldade": "média",
     "enunciado": "Qual é a função das linhas descontínuas O6 e O7?",
-    "imagem": null,
+    "imagem": {"descricao":"Marcas O6 e O7 — linhas de abrandamento e aceleração","src":"public/sinais/O6-linha-descontinua-abrandamento-600dpi.png"},
     "opcoes": [
       "Indicar o limite de velocidade máxima.",
       "Separar obrigatoriamente sentidos opostos.",
@@ -127,7 +127,7 @@ window.EXAMES[41] = [
     "tema": "Corredor BUS O8",
     "dificuldade": "média",
     "enunciado": "Uma linha larga identifica um corredor exclusivo e surge acompanhada da inscrição «BUS». O que indica esta marca O8?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca O8 — corredor de uso exclusivo BUS","src":"public/sinais/O8-corredor-bus-600dpi.png"},
     "opcoes": [
       "Uma zona de estacionamento de autocarros.",
       "Um corredor de circulação destinado a veículos de transporte público, conforme a sinalização.",
@@ -142,7 +142,7 @@ window.EXAMES[41] = [
     "tema": "Linha de paragem P1",
     "dificuldade": "fácil",
     "enunciado": "Uma linha transversal contínua P1 está colocada antes de um cruzamento, associada a sinal que impõe paragem. O que assinala?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P1 — linha de paragem obrigatória","src":"public/sinais/P1-linha-paragem-obrigatoria-600dpi.png"},
     "opcoes": [
       "O local onde termina a via.",
       "O local de estacionamento de curta duração.",
@@ -157,7 +157,7 @@ window.EXAMES[41] = [
     "tema": "Inscrição STOP no pavimento",
     "dificuldade": "média",
     "enunciado": "A inscrição «STOP» aparece no pavimento junto de uma linha transversal contínua. Qual é a sua função?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P2 — linha de paragem obrigatória com STOP","src":"public/sinais/P2-linha-paragem-stop-600dpi.png"},
     "opcoes": [
       "Reforçar a indicação de paragem obrigatória imposta pela sinalização vertical.",
       "Autorizar a passagem sem reduzir a velocidade.",
@@ -172,7 +172,7 @@ window.EXAMES[41] = [
     "tema": "Linha de cedência P3/P4",
     "dificuldade": "média",
     "enunciado": "Uma linha transversal descontínua P3 ou P4 está associada a um sinal vertical de cedência de prioridade. O que indica?",
-    "imagem": null,
+    "imagem": {"descricao":"Marcas P3 e P4 — linhas de cedência de prioridade","src":"public/sinais/P3-P4-linhas-cedencia-prioridade-600dpi.png"},
     "opcoes": [
       "Uma paragem obrigatória em todos os casos.",
       "Uma zona de ultrapassagem permitida.",
@@ -187,7 +187,7 @@ window.EXAMES[41] = [
     "tema": "Passagem para ciclistas P5",
     "dificuldade": "fácil",
     "enunciado": "Que local assinala a marca transversal P5?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P5 — passagem para ciclistas","src":"public/sinais/P5-passagem-ciclistas-600dpi.png"},
     "opcoes": [
       "A zona reservada ao estacionamento de bicicletas.",
       "O local por onde os ciclistas devem fazer a travessia da faixa de rodagem.",
@@ -202,7 +202,7 @@ window.EXAMES[41] = [
     "tema": "Passagem para peões P6/P7",
     "dificuldade": "fácil",
     "enunciado": "O que indicam as marcas P6 e P7?",
-    "imagem": null,
+    "imagem": {"descricao":"Marcas P6 e P7 — passagens para peões","src":"public/sinais/P6-P7-passagem-peoes-600dpi.png"},
     "opcoes": [
       "O local onde os peões devem efectuar a travessia da faixa de rodagem.",
       "O local onde os veículos devem estacionar.",
@@ -217,7 +217,7 @@ window.EXAMES[41] = [
     "tema": "Setas de pré-sinalização P8",
     "dificuldade": "média",
     "enunciado": "Ao aproximar-se de um cruzamento, um condutor vê setas P8 pintadas na sua via, delimitada por linhas contínuas. O que significam?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P8 — setas de pré-sinalização de desvio","src":"public/sinais/P8-setas-presinalizacao-desvio-600dpi.png"},
     "opcoes": [
       "São apenas recomendações sem valor obrigatório.",
       "Indicam a distância até à próxima localidade.",
@@ -232,7 +232,7 @@ window.EXAMES[41] = [
     "tema": "Aproximação de local perigoso P9",
     "dificuldade": "difícil",
     "enunciado": "As setas oblíquas P9 estão repetidas no pavimento antes de uma zona perigosa. Qual é a sua função?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P9 — setas de aproximação de local perigoso","src":"public/sinais/P9-aproximacao-local-perigoso-600dpi.png"},
     "opcoes": [
       "Indicar a posição de estacionamento.",
       "Orientar o condutor para a via apontada, indicando conveniência ou obrigação de mudar conforme a restante sinalização.",
@@ -247,7 +247,7 @@ window.EXAMES[41] = [
     "tema": "Seta P11",
     "dificuldade": "média",
     "enunciado": "Uma seta P11 está marcada numa via. Que informação transmite?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P11 — seta de informação","src":"public/sinais/P11-seta-informacao-600dpi.png"},
     "opcoes": [
       "Que a via ou faixa é de sentido único.",
       "Que é proibido seguir em frente.",
@@ -262,7 +262,7 @@ window.EXAMES[41] = [
     "tema": "Seta de bifurcação P12",
     "dificuldade": "média",
     "enunciado": "O que indica a seta P12, de bifurcação da via?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P12 — setas de bifurcação da via","src":"public/sinais/P12-setas-bifurcacao-via-600dpi.png"},
     "opcoes": [
       "Que o condutor deve parar no local.",
       "Que a via está reservada a autocarros.",
@@ -277,7 +277,7 @@ window.EXAMES[41] = [
     "tema": "Setas de obrigação P13",
     "dificuldade": "média",
     "enunciado": "Um condutor circula numa faixa onde está marcada uma seta P13 de cor branca. Qual é o significado?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca P13 — setas de obrigação","src":"public/sinais/P13-setas-obrigacao-600dpi.png"},
     "opcoes": [
       "A seta é apenas decorativa.",
       "Deve seguir um dos sentidos indicados pelas setas.",
@@ -292,7 +292,7 @@ window.EXAMES[41] = [
     "tema": "Raias oblíquas R1",
     "dificuldade": "média",
     "enunciado": "Uma área do pavimento está preenchida com raias oblíquas R1 e delimitada por linha contínua. O condutor pode entrar nela para ultrapassar uma fila?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca R1 — raias oblíquas delimitadas por linha contínua","src":"public/sinais/R1-raias-obliquas-600dpi.png"},
     "opcoes": [
       "Sim, se ligar os indicadores.",
       "Sim, se a área estiver vazia.",
@@ -307,7 +307,7 @@ window.EXAMES[41] = [
     "tema": "R11 — verificação obrigatória",
     "dificuldade": "difícil",
     "enunciado": "Um condutor encontra no pavimento a marca R11, «Verificação obrigatória». Que indicação deve cumprir?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca R11 — verificação obrigatória","src":"public/sinais/R11-verificacao-obrigatoria-600dpi.png"},
     "opcoes": [
       "Deve seguir pela via indicada para a verificação obrigatória pela autoridade.",
       "Deve parar apenas se encontrar um semáforo vermelho.",
@@ -322,7 +322,7 @@ window.EXAMES[41] = [
     "tema": "Marca de cedência de prioridade R5",
     "dificuldade": "média",
     "enunciado": "Qual é a indicação da marca R5, segundo o regulamento?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca R5 — cedência de prioridade","src":"public/sinais/R5-marca-cedencia-prioridade-600dpi.png"},
     "opcoes": [
       "Local de estacionamento de veículos ligeiros.",
       "Fim de uma via de sentido único.",
@@ -337,7 +337,7 @@ window.EXAMES[41] = [
     "tema": "R3 — trânsito proibido a motociclos",
     "dificuldade": "média",
     "enunciado": "Uma marca R3 está inscrita no pavimento. Que proibição transmite?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca R3 — trânsito proibido a motociclos","src":"public/sinais/R3-transito-proibido-motociclos-600dpi.png"},
     "opcoes": [
       "Proíbe apenas o estacionamento de motociclos.",
       "Proíbe o trânsito de motociclos.",
@@ -352,7 +352,7 @@ window.EXAMES[41] = [
     "tema": "R4 — aproximação de passagem de nível",
     "dificuldade": "média",
     "enunciado": "Um condutor encontra a marca R4 no pavimento. Que informação deve retirar?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca R4 — aproximação de passagem de nível","src":"public/sinais/R4-aproximacao-passagem-nivel-600dpi.png"},
     "opcoes": [
       "Está a aproximar-se de uma passagem de nível.",
       "Tem obrigação de parar a 10 metros.",
@@ -367,7 +367,7 @@ window.EXAMES[41] = [
     "tema": "R6 — obstáculos ou construções perigosas",
     "dificuldade": "média",
     "enunciado": "Um condutor vê listras alternadas amarelas e pretas numa estrutura junto à faixa de rodagem. O que assinalam?",
-    "imagem": null,
+    "imagem": {"descricao":"Marca R6 — listras alternadas de cores amarela e preta","src":"public/sinais/R6-listras-obstaculos-600dpi.png"},
     "opcoes": [
       "Uma zona de estacionamento condicionado.",
       "Uma passagem obrigatória para peões.",
