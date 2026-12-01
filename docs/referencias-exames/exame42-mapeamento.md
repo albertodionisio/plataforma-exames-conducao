@@ -49,7 +49,7 @@ As posições não seguem sequência cíclica deliberada. As alternativas foram 
 
 ## Imagens
 
-Todas as perguntas usam `imagem: null`. As perguntas testam a interpretação de gestos e sinais luminosos descritos por texto; não foram associadas imagens sem reprodução oficial e correspondência comprovadas.
+A pergunta 24 foi ilustrada com a imagem oficial A64 (raqueta e bandeirola de sinalização), extraída do PDF `original/referencia/sinais.pdf`, página 6, e reutiliza o recorte já existente `public/sinais/temp-A64-raquetas-e-bandeirola.png`. As restantes perguntas descrevem gestos e sinais luminosos de forma contextual; não foi associado um pictograma genérico quando este não representa exactamente o estado luminoso ou o gesto descrito.
 
 ## Revisão normativa e limitações
 
