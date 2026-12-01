@@ -352,7 +352,7 @@ window.EXAMES[42] = [
     "tema": "Raquetas e bandeirolas na circulação alternada",
     "dificuldade": "difícil",
     "enunciado": "Numa zona de obras, um operador regula manualmente a circulação alternada com uma raqueta ou bandeirola A64. O que significam as duas faces?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal A64 — raqueta e bandeirola de sinalização","src":"public/sinais/temp-A64-raquetas-e-bandeirola.png"},
     "opcoes": [
       "A face verde indica sentido autorizado e a vermelha sentido não autorizado.",
       "A face vermelha indica prioridade e a verde obriga a parar.",
