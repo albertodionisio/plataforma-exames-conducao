@@ -162,6 +162,10 @@ const vm = require("node:vm");
   const root=path.join(__dirname,"..");
   const appSource=fs.readFileSync(path.join(root,"app.js"),"utf8");
   const indexSource=fs.readFileSync(path.join(root,"index.html"),"utf8");
+  const tagDistribuicao='<script src="data/exames/distribuicao-global.js"></script>';
+  assert.ok(indexSource.includes(tagDistribuicao),"A distribuição global deve estar registada no index.html");
+  assert.ok(indexSource.indexOf(tagDistribuicao)<indexSource.indexOf('<script src="app.js"></script>'),
+    "A distribuição global deve carregar antes de app.js");
   for(let n=26;n<=30;n++){
     const tag=`<script src="data/exames/exame${n}.js"></script>`;
     assert.ok(indexSource.includes(tag), "O Exame "+n+" deve estar registado no index.html");
@@ -172,10 +176,15 @@ const vm = require("node:vm");
     "A configuração não pode abrir exames pagos em modo de testes");
   assert.deepEqual(Array.from(context.window.APP.examesAbertosTeste),[],
     "Não deve existir uma lista de exames pagos abertos por excepção");
-  for(const n of [1,2,3,4,5,...Array.from({length:5},(_,i)=>i+26),...Array.from({length:21},(_,i)=>i+31)]){
+  for(let n=1;n<=51;n++){
     const file=path.join(root,"data","exames","exame"+n+".js");
-    if(fs.existsSync(file))vm.runInContext(fs.readFileSync(file,"utf8"),context);
+    assert.ok(fs.existsSync(file),"O ficheiro-fonte do Exame "+n+" deve existir");
+    vm.runInContext(fs.readFileSync(file,"utf8"),context);
   }
+  const distribuicaoSource=fs.readFileSync(path.join(root,"data","exames","distribuicao-global.js"),"utf8");
+  vm.runInContext(distribuicaoSource,context);
+  assert.equal(context.window.EXAMES_DISTRIBUICAO_META.totalPerguntas,1275,
+    "A distribuição global deve conter as 1.275 perguntas");
   vm.runInContext(appSource,context);
   async function navegar(destino){
     location.hash=destino;
