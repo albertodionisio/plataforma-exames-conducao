@@ -395,9 +395,9 @@ window.EXAMES[47] = [
       "Aumentar a velocidade máxima permitida no troço.",
       "Autorizar o estacionamento de veículos particulares.",
       "Indicar a presença de uma passagem de nível.",
-      "O A75 assinala mudança brusca de direcção e o A76 é uma seta luminosa de sinalização."
+      "O A75 é um atrelado de balizamento e o A76 é uma seta luminosa usada para orientar a circulação na zona de trabalhos."
     ],
-    "explicacao": "undefined Art. 13.º, n.º 4, als. i) e j)",
+    "explicacao": "O A75 corresponde ao atrelado de balizamento e o A76 à seta luminosa. Ambos são dispositivos complementares de sinalização temporária. (Regulamento, art. 13.º, n.º 4, als. i) e j)).",
     "correta": 3
   }
 ];
