@@ -10,6 +10,7 @@ on:
       - 'scripts/testar-fluxo.js'
       - 'scripts/build-netlify.js'
       - 'scripts/testar-documentos.js'
+      - 'scripts/testar-distribuicao-global.js'
       - 'original/referencia/*.pdf'
       - 'index.html'
       - 'styles.css'
