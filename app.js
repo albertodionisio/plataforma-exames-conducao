@@ -11,6 +11,35 @@
   var subscriptionData = null, subscriptionReady = false;
   var authMode = "login", authFeedback = "";
 
+  // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
+  // A classificação não altera enunciados, alternativas, respostas, explicações nem a ordem dos exames.
+  (function classificarApresentacaoPerguntas() {
+    var colecoes = [EX_ORIG, EX, EX_POR_ORIGEM], vistas = [];
+    var precisaImagem = /(?:\bobserve\s+(?:o|a|esta|este)?\s*(?:sinal|imagem|figura|fotografia|marca)|\bna imagem\b|\bda imagem\b|\bapresentad[oa]s? na imagem\b|\bmostrad[oa]s? na imagem\b|\bmarca(?:s)? rodovi[aá]ria(?:s)?\b|\bfaixa(?:s)? pintada(?:s)?\b|\bpintad[oa]s? no pavimento\b|\bescrit[oa]s? no pavimento\b|\bsinaliza[cç][aã]o horizontal\b|\bsetas mostram\b|\besquema de vias\b|\bfigura apresentada\b)/i;
+    var institucional = /\b(?:INATRO|contraven[cç][aã]o|multa|san[cç][aã]o|documento|matr[ií]cula|carta de condu[cç][aã]o|registo|cadastro|autoridade|compet[eê]ncia|legal|c[oó]digo|regulamento|inspec[cç][aã]o|seguro|categoria|defini[cç][aã]o|classifica[cç][aã]o|fiscaliza[cç][aã]o|t[ií]tulo de condu[cç][aã]o)\b/i;
+    function processar(q) {
+      if (!q || typeof q !== "object" || vistas.indexOf(q) !== -1) return;
+      vistas.push(q);
+      if (q.imagem && q.imagem.src) return;
+      if (q.imagem) return;
+      var texto = String(q.enunciado || "") + " " + String(q.tema || "");
+      if (precisaImagem.test(texto)) {
+        q.imagemGerar = true;
+        delete q.quadro;
+        return;
+      }
+      q.quadro = institucional.test(texto) ? "INATRO" : "ESTRADA-JB";
+      delete q.imagemGerar;
+    }
+    colecoes.forEach(function (colecao) {
+      Object.keys(colecao || {}).forEach(function (chave) {
+        var valor = colecao[chave];
+        if (Array.isArray(valor)) valor.forEach(processar);
+        else processar(valor);
+      });
+    });
+  })();
+
   function iniciarAuth() {
     var config = A.firebase;
     if (!window.firebase || !config || !config.apiKey || !config.authDomain ||
@@ -994,7 +1023,7 @@
     } else if (q.quadro) {
       var nomeQuadro = String(q.quadro).replace(/\s+/g, "").split("").join(" ");
       h += "<div class='img quadro-identificador' role='img' aria-label='" + esc(nomeQuadro) + "'><span>" + esc(nomeQuadro) + "</span></div>";
-    } else if (q.imagem) {
+    } else if (q.imagemGerar || q.imagem) {
       h += "<div class='img pend'>Imagem em preparação</div>";
     }
     h += "<div class='opcoes' role='group' aria-label='Alternativas'>";
