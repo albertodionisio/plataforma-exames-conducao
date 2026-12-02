@@ -386,7 +386,7 @@ window.EXAMES[2] = [
     "enunciado": "O que indica o sinal triangular temporário colocado junto à estrada na imagem?",
     "imagem": {
       "descricao": "Sinal D62 de visibilidade reduzida, extraído do PDF oficial (página 24)",
-      "src": "public/sinais/D62-sinal-pdf-600dpi.png"
+      "src": "public/sinais/D62-sinal-pdf-600dpi.svg"
     },
     "opcoes": [
       "Pavimento escorregadio.",
