@@ -1019,7 +1019,12 @@
       Math.round((respondidas / Q.length) * 100) + "%'></span></div>";
     h += "<h2 id='titulo-pergunta' tabindex='-1'>" + esc(q.enunciado) + "</h2>";
     if (q.imagem && q.imagem.src) {
-      h += "<img class='img' src='" + esc(q.imagem.src) + "' alt='" + esc(q.imagem.descricao || "Imagem da pergunta") + "'>";
+      var srcImagem = String(q.imagem.src);
+      if (/D62-sinal-pdf-600dpi\\.png/i.test(srcImagem)) {
+        h += "<div class='img-recorte-d62'><img class='img' src='" + esc(srcImagem) + "' alt='" + esc(q.imagem.descricao || "Sinal D62 — Visibilidade reduzida") + "'></div>";
+      } else {
+        h += "<img class='img' src='" + esc(srcImagem) + "' alt='" + esc(q.imagem.descricao || "Imagem da pergunta") + "'>";
+      }
     } else if (q.quadro) {
       var nomeQuadro = String(q.quadro).replace(/\s+/g, "").split("").join(" ");
       h += "<div class='img quadro-identificador' role='img' aria-label='" + esc(nomeQuadro) + "'><span>" + esc(nomeQuadro) + "</span></div>";
