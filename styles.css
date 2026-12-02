@@ -805,7 +805,7 @@ body:has(#app > .estado) main#app{
 }
 
 
-/* Quadro identificador para perguntas sem imagem — DADOS-086 */
+/* Quadro identificador — tipografia e acabamento inspirados no BORJA do ecrã de abertura */
 .quadro-identificador{
   position:relative;
   display:flex;
@@ -821,13 +821,14 @@ body:has(#app > .estado) main#app{
 }
 .quadro-identificador span{
   display:block;
-  max-width:90%;
-  color:var(--azul);
+  max-width:none;
+  color:#b8b8b8;
   font-family:"Montserrat","Poppins",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  font-size:clamp(.95rem, 3.8vw, 1.45rem);
+  font-size:clamp(1.25rem, 5vw, 1.75rem);
   font-weight:850;
-  letter-spacing:.08em;
+  letter-spacing:.22em;
   line-height:1.2;
   white-space:nowrap;
-  transform:rotate(-45deg);
+  text-shadow:0 1px 0 rgba(0,0,0,.06);
+  transform:translate(1px, 1px) rotate(-45deg);
 }
