@@ -2,7 +2,7 @@
 
 **Projecto Firebase:** `plataforma-exames-conducao`  
 **Registado em:** 2026-12-02  
-**Fonte:** captura de ecrã da consola Firebase fornecida pelo utilizador. A captura original está arquivada em `docs/firebase/references/firebase-authorized-domains-2026-12-02.jpg.base64` (conteúdo JPEG em Base64; descodificar para recuperar a imagem).
+**Fonte:** captura de ecrã da consola Firebase fornecida pelo utilizador nesta conversa. Os domínios legíveis foram transcritos abaixo. A imagem original ainda não foi adicionada como ficheiro binário ao repositório.
 
 ## Domínios visíveis na captura
 
