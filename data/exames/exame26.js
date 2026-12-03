@@ -41,19 +41,19 @@ window.EXAMES[26] = [
     "numero": 3,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "As pessoas que são encontradas a conduzir sem possuir carta de condução:",
+    "enunciado": "Qual é a idade mínima legal para obter a carta de condução da categoria B?",
     "imagem": {
       "src": "public/exames/exame26/exame26_3.jpg",
       "descricao": "Imagem original da pergunta 3 do Exame 26"
     },
     "opcoes": [
-      "São punidas apenas com uma multa de 500 Mt.",
-      "São punidas com pena de prisão de três dias  a seis meses e multa de 5000 Mt.",
-      "São punidas com pena de prisão de um a três dia e multas de 5000 Mt.",
-      "Não podem ser punidas."
+      "16 anos.",
+      "18 anos.",
+      "21 anos.",
+      "25 anos."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. São punidas com pena de prisão de três dias  a seis meses e multa de 5000 Mt. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "A idade mínima para obter carta de condução da categoria B é 18 anos, conforme o artigo 130.º, n.º 2, alínea b), do Código da Estrada."
   },
   {
     "numero": 4,
@@ -311,19 +311,19 @@ window.EXAMES[26] = [
     "numero": 18,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Dentro das localidades, é proibido parar ou estacionar?",
+    "enunciado": "É permitido parar ou estacionar sobre passeios ou noutros locais destinados ao trânsito de peões?",
     "imagem": {
       "src": "public/exames/exame26/exame26_18.jpg",
       "descricao": "Imagem original da pergunta 18 do Exame 26"
     },
     "opcoes": [
-      "A menos de 50 metros dos cruzamentos ou entrocamentos.",
-      "A menos de 5 metros antes da passagens assinaladas para a travessia de peões e velocípedes.",
-      "A menos de 25 metros para um e outro lado dos cruzamentos ou entrocamentos.",
-      "Na faixa de rodagem, em qualquer caso."
+      "Sim, desde que reste espaço para os peões.",
+      "Não, é proibido nos passeios e demais locais destinados ao trânsito de peões.",
+      "Sim, quando o condutor permanece no veículo.",
+      "Apenas durante a noite."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. A menos de 5 metros antes da passagens assinaladas para a travessia de peões e velocípedes. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "É proibido parar ou estacionar nos passeios e demais locais destinados ao trânsito de peões (art. 50.º, n.º 1, al. f)."
   },
   {
     "numero": 19,
