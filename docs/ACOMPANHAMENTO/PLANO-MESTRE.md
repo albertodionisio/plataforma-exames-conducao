@@ -50,7 +50,7 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 ### Etapa 2.1 — Validar a redistribuição das 1.275 perguntas (DADOS-084)
 **Estado: EM VALIDAÇÃO DO PROPRIETÁRIO**
 
-- A redistribuição determinística v2 está implementada: 51 × 25 = 1.275, com manifesto reversível, 806 perguntas com imagem e 469 sem imagem, quotas equilibradas e compatibilidade com tentativas antigas.
+- A redistribuição determinística v2 está implementada: 51 × 25 = 1.275, com manifesto reversível, 807 perguntas com imagem e 468 sem imagem (confirmado no CI do commit `cbfc2af`, run `47092488058`), quotas equilibradas e compatibilidade com tentativas antigas.
 - CI registado como aprovado nos runs 46702621588 e 46702621658; o Preview READY registado no documento é o commit 11c7cb4. Consultar sempre o deployment mais recente antes de testar.
 - **Como executar:** abrir o Preview actual; percorrer o catálogo e abrir exames de diferentes números, incluindo 1, 31 e 51; confirmar que cada exame tem 25 perguntas, que imagens pertencem à pergunta certa, que a ordem não muda durante uma tentativa, que reload/retoma preserva progresso e que uma nova tentativa gera nova ordem; testar submissão e revisão.
 - **Critério de saída:** testes técnicos e validação visual/funcional do proprietário registados; actualizar estado e retirar DADOS-084 das pendências apenas quando todos os critérios estiverem cumpridos.
