@@ -353,12 +353,12 @@ window.EXAMES[25] = [
       "src": "public/exames/exame25/exame25_20.jpg"
     },
     "opcoes": [
-      "Confirmar que a manobra pode ser feita sem perigo ou embaraço para o trânsito.",
-      "Avançar logo que o indicador de direcção comece a piscar.",
-      "Esperar que os veículos atrás lhe concedam prioridade.",
-      "Entrar na via contrária para completar a curva mais aberta."
-    ],
-    "correta": 0,
+        "Avançar logo que o indicador de direcção comece a piscar.",
+        "Confirmar que a manobra pode ser feita sem perigo ou embaraço para o trânsito.",
+        "Esperar que os veículos atrás lhe concedam prioridade.",
+        "Entrar na via contrária para completar a curva mais aberta."
+      ],
+    "correta": 1,
     "explicacao": "Antes de iniciar a mudança de direcção, o condutor deve confirmar que a manobra não cria perigo nem embaraço para o restante trânsito. Sinalizar a intenção não lhe dá prioridade."
   },
   {
