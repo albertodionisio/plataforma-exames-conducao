@@ -5,19 +5,19 @@ window.EXAMES[26] = [
     "numero": 1,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Quando existe dificuldade na recolha de informação, a velocidade:",
+    "enunciado": "Ao aproximar-se de uma curva de visibilidade reduzida, como deve o condutor adaptar a velocidade?",
     "imagem": {
       "src": "public/exames/exame26/exame26_1.jpg",
       "descricao": "Imagem original da pergunta 1 do Exame 26"
     },
     "opcoes": [
-      "Deve aumentar.",
-      "Deve diminuir.",
-      "Deve manter-se, desde que as luzes do veículo estejam ligadas.",
-      "A velocidade pode manter-se, mesmo que a informação recolhida seja insuficiente."
+      "Deve manter a velocidade, porque a curva faz parte da via.",
+      "Deve reduzir a velocidade para conseguir imobilizar o veículo dentro do espaço visível.",
+      "Deve acelerar para terminar a curva rapidamente.",
+      "Deve usar apenas o sinal sonoro, sem alterar a velocidade."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Deve diminuir. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Perante uma curva de visibilidade reduzida, o condutor deve moderar a velocidade e conservar distância suficiente para imobilizar o veículo dentro do espaço que consegue observar."
   },
   {
     "numero": 2,
