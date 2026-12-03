@@ -221,7 +221,7 @@ window.EXAMES[25] = [
     "numero": 13,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "A idade mínima para poder obter a carta de condução da categoria , é...",
+    "enunciado": "A idade mínima para obter a carta de condução da categoria B é... ",
     "imagem": {
       "descricao": "Verso de uma carta de condução com códigos de categorias",
       "src": "public/exames/exame25/exame25_13.jpg"
@@ -233,7 +233,7 @@ window.EXAMES[25] = [
       "25 anos."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. 18 anos. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Para obter a carta da categoria B, o candidato deve ter, no mínimo, 18 anos."
   },
   {
     "numero": 14,
