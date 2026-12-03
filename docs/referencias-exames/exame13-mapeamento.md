@@ -8,7 +8,7 @@
 - Distribuição actual das respostas correctas: **A=7, B=6, C=6, D=6**.
 - As 25 perguntas mantêm as referências de imagem já existentes. Nenhum campo de imagem ou ficheiro visual foi alterado nesta revisão.
 - A validação visual dos sinais/marcas e a integração/redistribuição de sinais ficam adiadas para o final da Fase 2.
-- A revisão pedagógica foi actualizada em 03-12-2026. A revisão jurídica tem referências oficiais para as regras abaixo, mas Q23 permanece por resolver devido a uma divergência entre o Código da Estrada e o regulamento posterior de cintos de segurança.
+- A revisão pedagógica e jurídica foi actualizada em 03-12-2026. Q23 foi esclarecida pela leitura conjunta da regra geral do banco traseiro e da excepção expressa do Código da Estrada para automóveis sem banco traseiro ou sem cintos nesse banco.
 
 ## Rastreabilidade e revisão
 
@@ -36,21 +36,21 @@
 | 20 | Colocação dos dois sinais de pré-sinalização quando veículo não é visível a 100 m | B | Código da Estrada, art. 91.º, n.º 2, al. a), e n.º 3 | Revisão jurídica concluída |
 | 21 | Circulação de peões na faixa quando não há passeio/berma utilizável | A | Código da Estrada, arts. 102.º, n.º 2, al. b), e 103.º, n.os 2 e 3 | Revisão jurídica concluída |
 | 22 | Sinal de pré-aviso de saída de auto-estrada a 300 m | C | Regulamento de Sinais de Trânsito — correspondência visual por confirmar no fecho de sinais | Pendente de validação visual |
-| 23 | Criança de 6 anos no banco dianteiro | B na versão actual | Código da Estrada, art. 87.º, n.º 5, al. b), prevê excepção a partir dos 3 anos se não existir banco traseiro ou cintos atrás; Diploma Ministerial n.º 74/2013, art. 11, n.º 3, determina banco da retaguarda para crianças dos 3 aos 12 anos | **Divergência normativa por resolver; não considerar juridicamente validada** |
+| 23 | Criança de 6 anos no banco dianteiro | B | Regra geral: Diploma Ministerial n.º 74/2013, art. 11.º, n.º 3 — banco traseiro com sistema de retenção adequado. Excepção expressa: Código da Estrada, art. 87.º, n.º 5, al. b) — criança com 3 ou mais anos pode viajar à frente se o automóvel não tiver banco traseiro ou cintos nesse banco | Revisão jurídica concluída — excepção delimitada |
 | 24 | Limite de velocidade dos motociclos simples dentro das localidades | C | Código da Estrada, art. 33.º, n.º 1 — 50 km/h | Revisão jurídica concluída |
 | 25 | Sinal que obriga a acender as luzes do veículo | B | Regulamento de Sinais de Trânsito — código e correspondência visual por confirmar no fecho de sinais | Pendente de validação visual |
 
 ## Duplicações e distinção de competências
 - **E13Q3 / E39Q19:** E13Q3 avalia quando sinalizar a entrada na via a partir de acesso particular (art. 23.º); E39Q19 avalia a cedência de passagem ao sair de parque/caminho particular (art. 39.º). Competências distintas.
 - **E13Q14 / E22Q5:** a pergunta 14 foi reformulada para avaliar o planeamento de pausas regulares antes de a fadiga se acumular. E22Q5 mantém a resposta imediata quando o condutor já sente fadiga/sono. São ângulos distintos da prevenção da fadiga; não repetir a mesma pergunta.
-- **E13Q23 / E23Q20:** o relatório de duplicações regista que E23Q20 foi reformulada para avaliar o uso de sistema de retenção homologado e adequado, enquanto E13Q23 aborda a colocação da criança no banco dianteiro. Mantêm-se relacionadas, mas com competências distintas; a questão E13Q23 continua juridicamente pendente pela divergência acima.
+- **E13Q23 / E23Q20:** E13Q23 avalia a excepção limitada para viajar à frente quando não há banco traseiro ou cintos atrás; E23Q20 avalia o uso de sistema de retenção homologado e adequado. Mantêm-se relacionadas, mas com competências distintas.
 - Não foram alteradas imagens nem sinais durante esta revisão.
 
 ## Fontes normativas consultadas
 - INATRO, *Código da Estrada da República de Moçambique*, PDF oficial: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf
 - Imprensa Nacional de Moçambique, Boletim da República de 19-06-2013, Diploma Ministerial n.º 74/2013, Regulamento sobre o Uso de Cintos e demais Acessórios de Segurança: https://inm.gov.mz/pt-br/content/minist%C3%A9rio-dos-transportes-e-comunica%C3%A7%C3%B5es-br-n%C2%BA-1-de-190613-boletim-da-rep%C3%BAblica-i-serie-p%C3%A1g
 
-**Nota de rigor:** as referências legais acima foram confrontadas com as publicações disponíveis. A confirmação visual de sinais/marcas e a resolução da divergência normativa da Q23 continuam pendentes; não declarar o Exame 13 integralmente validado enquanto esses pontos não forem resolvidos.
+**Nota de rigor:** as referências legais acima foram confrontadas com as publicações disponíveis. A confirmação visual de sinais/marcas continua pendente; Q23 está juridicamente fundamentada com a regra geral e a excepção delimitada.
 
 
 **Actualização 03-12-2026:** E13Q3 passou a avaliar a sinalização antecipada da manobra (art. 23.º, n.º 1), distinguindo-se de E39Q19, que avalia a cedência de passagem. Imagem original preservada.
