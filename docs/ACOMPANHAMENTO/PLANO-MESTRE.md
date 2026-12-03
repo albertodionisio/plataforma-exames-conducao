@@ -272,7 +272,7 @@ A integração e redistribuição de sinais/imagens foi expressamente adiada par
 
 ## Próxima acção recomendada
 
-**Fase 2 — continuar a validação dos exames e sinais.** A FE-001 — Responsividade Web foi concluída e removida das pendências em 03/12/2026. O teste do Exame 42 será realizado separadamente pelo proprietário para apurar a falha de acesso/planos (FE-015); não reabrir a responsividade por causa desse teste. Prosseguir com as tarefas de conteúdo e validação respeitando as reservas existentes.
+**Fase 2 — executar as três tarefas autorizadas pelo proprietário em 03/12/2026:** (1) revisão pedagógica, jurídica e de duplicações dos 51 exames; (2) reconciliação das tarefas antigas e do conteúdo; (3) validação dos planos, tentativas e fluxo completo dos exames (FE-015). A integração/redistribuição de sinais e imagens fica para a parte final da Fase 2. A FE-001 — Responsividade Web está concluída; não a reabrir. O teste do Exame 42 não deve voltar a ser tratado como tarefa isolada sem necessidade; validar o fluxo geral FE-015 conforme o plano.
 
 ## Regra de manutenção deste plano
 
