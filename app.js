@@ -166,7 +166,7 @@
       "auth/too-many-requests": "Demasiadas tentativas. Aguarda um pouco e tenta novamente.",
       "auth/popup-closed-by-user": "A janela de autenticação foi fechada antes de concluir.",
       "auth/popup-blocked": "O navegador bloqueou a janela de autenticação. Tenta novamente.",
-      "auth/unauthorized-domain": "O domínio desta página (" + window.location.hostname + ") não está autorizado para o Google Login no Firebase. Abre o endereço estável de testes: https://" + (A.googleOAuthCanonicalHost || "plataforma-exames-conducao.vercel.app") + ". Se o erro persistir nesse endereço, esse domínio precisa de ser autorizado uma única vez nas definições do Firebase Authentication.",
+      "auth/unauthorized-domain": "O Google Login ainda não está activo neste endereço (" + window.location.hostname + "). Entra com o teu email ou número de telefone. O endereço precisa de ser autorizado uma única vez nas definições do Firebase Authentication.",
       "auth/network-request-failed": "Falha de ligação. Verifica a Internet e tenta novamente."
     };
     return mensagens[code] || (error && error.message) || fallback;
