@@ -1,3 +1,8 @@
+## Exame 31 — ilustrações contextuais nas perguntas 7, 10, 21, 22 e 24 — CONCLUÍDA (2026-12-04)
+
+- Cinco ilustrações SVG (`public/cenas/exame31-pergunta-*.svg`) ligadas por `imagem` em `data/exames/exame31.js`; mapa em `docs/referencias-exames/exame31-mapeamento.md`. Rotunda desenhada com circulação à esquerda (sentido horário) e viragem à esquerda correcta. Enunciados, alternativas, respostas e explicações não foram alterados; a pergunta 14 manteve o sinal oficial já existente.
+- Integrado directamente na `main` (conteúdo da antiga branch `feat/exame31-imagens-preview`, PR #9, sem merge entre branches). A branch e a PR #9 ficam para fechar com autorização do dono.
+
 ## Decisão do dono: integrar tudo na `main` e deixar de usar branches — CONCLUÍDA (2026-12-04)
 
 - Documento `docs/DECISAO-INTEGRACAO-SO-MAIN-2026-12-04.md`: porquê, estado medido (1 PR integrada na `main`; 6 branches já totalmente na `main`; 5 com trabalho por rever; 4 de teste) e plano de integração em passos. A regra curta continua em `INSTRUCOES.md`.

@@ -30,10 +30,10 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: regras gerais de circ
 | 4 | Posição na via | média | Escolher a via de trânsito em estradas com várias vias no mesmo sentido | art. 18.º, n.º 1 | 6 | regra | nenhuma |
 | 5 | Posição na via | média | Distinguir a regra de utilização das vias dentro das localidades | art. 18.º, n.º 2 | 6 | regra | nenhuma |
 | 6 | Manobras | fácil | Sinalizar e tomar precauções ao iniciar ou retomar a marcha | art. 19.º, n.º 1 | 6 | situação prática | nenhuma |
-| 7 | Condução defensiva | média | Manter distância de segurança adaptada às condições da via | art. 20.º, n.º 1 | 7 | situação prática | nenhuma |
+| 7 | Condução defensiva | média | Manter distância de segurança adaptada às condições da via | art. 20.º, n.º 1 | 7 | situação prática | `public/cenas/exame31-pergunta-07-chuva-distancia.svg` |
 | 8 | Posição na via | média | Manter distância lateral de segurança em relação a outros veículos | art. 20.º, n.º 2 | 7 | situação prática | nenhuma |
 | 9 | Posição na via | difícil | Conhecer a única situação em que se atravessa a berma ou o passeio | art. 21.º, n.º 1 | 7 | regra | nenhuma |
-| 10 | Cruzamentos e rotundas | média | Saber como se circula numa rotunda | art. 22.º, n.º 1 (com o art. 17.º, n.º 1) | 7 | regra | nenhuma |
+| 10 | Cruzamentos e rotundas | média | Saber como se circula numa rotunda | art. 22.º, n.º 1 (com o art. 17.º, n.º 1) | 7 | regra | `public/cenas/exame31-pergunta-10-rotunda.svg` |
 | 11 | Cruzamentos e rotundas | fácil | Adotar comportamento prudente na aproximação de intersecções | art. 22.º, n.º 3 | 7 | situação prática | nenhuma |
 | 12 | Sinalização da manobra | média | Saber em que manobras é obrigatório sinalizar | art. 23.º, n.º 1 | 8 | regra | nenhuma |
 | 13 | Sinalização da manobra | fácil | Cessar o sinal depois da manobra | art. 23.º, n.º 2 | 8 | regra | nenhuma |
@@ -44,10 +44,10 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: regras gerais de circ
 | 18 | Velocidade | média | Evitar a marcha lenta injustificada | art. 31.º, n.º 1 | 10 | situação prática | nenhuma |
 | 19 | Velocidade | fácil | Identificar locais que exigem velocidade especialmente moderada | art. 32.º, n.º 1, al. i) | 10 | regra | nenhuma |
 | 20 | Veículos pesados | média | Conhecer a regra de condução de pesados em descidas | art. 32.º, n.º 2 | 10 | regra | nenhuma |
-| 21 | Cruzamento de veículos | difícil | Dar passagem ao contornar um obstáculo na via | art. 41.º, n.º 3 | 15 | situação prática | nenhuma |
-| 22 | Cruzamento de veículos | difícil | Facilitar o cruzamento com veículos de grandes dimensões | art. 41.º, n.º 6 | 15 | situação prática | nenhuma |
+| 21 | Cruzamento de veículos | difícil | Dar passagem ao contornar um obstáculo na via | art. 41.º, n.º 3 | 15 | situação prática | `public/cenas/exame31-pergunta-21-obstaculo.svg` |
+| 22 | Cruzamento de veículos | difícil | Facilitar o cruzamento com veículos de grandes dimensões | art. 41.º, n.º 6 | 15 | situação prática | `public/cenas/exame31-pergunta-22-ponte-estreita.svg` |
 | 23 | Manobras | média | Suspender uma manobra quando ela se torna perigosa | art. 42.º | 16 | regra | nenhuma |
-| 24 | Mudança de direção | média | Posicionar o veículo para virar à esquerda | art. 46.º, n.º 1 (com o art. 45.º, n.º 4) | 18 | regra | nenhuma |
+| 24 | Mudança de direção | média | Posicionar o veículo para virar à esquerda | art. 46.º, n.º 1 (com o art. 45.º, n.º 4) | 18 | regra | `public/cenas/exame31-pergunta-24-virar-esquerda.svg` |
 | 25 | Manobras | média | Saber onde a marcha-atrás é proibida | art. 48.º, n.os 2 e 4 | 18 | regra | nenhuma |
 
 ## Resposta correcta por posição
