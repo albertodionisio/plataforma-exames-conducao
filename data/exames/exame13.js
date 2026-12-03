@@ -404,7 +404,7 @@ window.EXAMES[13] = [
     "enunciado": "É permitido que uma criança de 6 anos viaje no banco da frente de um automóvel?",
     "opcoes": [
       "Não, em nenhum caso.",
-      "Sim, se não houver banco ou cintos atrás.",
+      "Sim, se o automóvel não tiver banco traseiro ou cintos de segurança nesse banco.",
       "Sim, mesmo que não utilize cinto de segurança.",
       "Sim, sempre que utilize o cinto de segurança"
     ],
