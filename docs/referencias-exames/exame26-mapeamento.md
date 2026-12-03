@@ -10,7 +10,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 
 | Nº | Tema | Enunciado | Chave APK | Imagem original | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
-| 1 | Comportamento, prevenção e segurança | Quando existe dificuldade na recolha de informação, a velocidade: | B | imagens/exame26/exame26_1.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
+| 1 | Velocidade em curva de visibilidade reduzida | Ao aproximar-se de uma curva de visibilidade reduzida, como deve o condutor adaptar a velocidade? | B | imagens/exame26/exame26_1.jpg | Revista | Reduzir a velocidade para conseguir imobilizar o veículo dentro do espaço visível; diferencia-se da dificuldade geral de recolha de informação em E17Q3. |
 | 2 | Comportamento, prevenção e segurança | O que se entende por sanção | B | imagens/exame26/exame26_2.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 3 | Idade mínima para a categoria B | Qual é a idade mínima legal para obter a carta de condução da categoria B? | B | imagens/exame26/exame26_3.jpg | Revista | 18 anos (art. 130.º, n.º 2, al. b)); diferencia-se da sanção por conduzir sem habilitação em E20Q10. |
 | 4 | Sinalização e regras da via | Perante a luz verde de um semáforo? | B | imagens/exame26/exame26_4.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
@@ -51,3 +51,6 @@ Pergunta 14 (J28): imagem do APK (~440 px, com contorno desfocado e ruído) subs
 DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do PDF oficial, página 37, a 600 DPI; corresponde ao parque de estacionamento para veículos de emergência.
 
 **Actualização 03-12-2026:** E26Q3 passou a avaliar a idade mínima de 18 anos para a categoria B (art. 130.º, n.º 2, al. b)); E26Q18 passou a avaliar a proibição de parar/estacionar nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f)). Imagens preservadas.
+
+
+**Actualização 03-12-2026:** E26Q1 passou a avaliar a adaptação da velocidade numa curva de visibilidade reduzida, diferenciando-se da dificuldade geral de recolha de informação em E17Q3. Imagem preservada.
