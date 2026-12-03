@@ -27,7 +27,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 15 | Álcool, substâncias e comportamento | Se o condutor consome álcool, em que momento aumenta o risco de acidente? | A | imagens/exame20/exame20_15.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 16 | Sinalização e regras da via | O significado deste sinal é: | A | `public/sinais/A19-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A19 de congestionamento de tráfego, página 4 do PDF oficial; substitui a imagem antiga. |
 | 17 | Comportamento e segurança do condutor | Os jovens, têm mais possibilidades de ter acidentes rodoviários | C | imagens/exame20/exame20_17.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 18 | Circulação, velocidade e manobras | Qual é a velocidade instantânea que não devem exceder os automóveis ligeiros de passageiros e mistos dentro das localidades? | B | imagens/exame20/exame20_18.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 18 | Limite de velocidade com reboque | Fora das localidades, qual é o limite geral para automóveis ligeiros de passageiros que circulem com reboque? | B | imagens/exame20/exame20_18.jpg | Revista | 100 km/h, nos termos da tabela do art. 33.º, n.º 1. Distingue-se do limite de 60 km/h dentro das localidades em E15Q24. |
 | 19 | Veículos, ocupantes e carga | A definição de estacionamento é: | C | imagens/exame20/exame20_19.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 20 | Circulação, velocidade e manobras | Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h) | C | imagens/exame20/exame20_20.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 21 | Álcool, substâncias e comportamento | Como o álcool afecta a tarefa de conduzir | A | imagens/exame20/exame20_21.jpg | Pendente | Quatro alternativas existentes na fonte. |
@@ -47,3 +47,6 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 
 
 **Actualização 03-12-2026:** E20Q5 passou a avaliar a finalidade dos sinais sonoros (art. 27.º, n.º 1); E20Q22 passou a avaliar a reacção segura ao vento lateral. Imagens preservadas.
+
+
+**Actualização 03-12-2026:** E20Q18 passou a avaliar o limite fora das localidades para automóveis ligeiros de passageiros com reboque (100 km/h), distinguindo-se do limite dentro das localidades em E15Q24. Imagem preservada.
