@@ -3,7 +3,7 @@
 - E24Q14 passou a testar os limites da categoria B quando o reboque excede 750 kg (art. 127.º, n.º 1), enquanto E22Q7 mantém a regra até 750 kg.
 - E24Q16 passou a testar peso bruto (tara + carga transportável), enquanto E19Q3 mantém tara (peso do veículo em vazio).
 - E27Q9 passou a testar a função suplementar do airbag; E22Q23 mantém o risco de usar airbag sem cinto.
-- E24 e E27 ficaram com distribuição A=6/B=6/C=6/D=7; mapas actualizados e imagens preservadas.
+- E24 e E27 mantiveram a ordem original das alternativas e as chaves do APK; mapas actualizados e imagens preservadas.
 - CI `Validar exames` run `47108691969` SUCCESS: 106 candidatos semânticos E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
 
 ## DADOS-024 — Revisão de duplicações no Exame 23 — EM CURSO (2026-12-03)
