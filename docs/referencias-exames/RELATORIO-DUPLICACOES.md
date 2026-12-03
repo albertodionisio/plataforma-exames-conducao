@@ -119,7 +119,15 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 
 - **E13Q14 / E22Q5 — distinção executada:** E13Q14 passou a avaliar o planeamento de pausas regulares numa viagem longa; E22Q5 continua a avaliar a resposta quando o condutor já sente fadiga/sono. As competências são relacionadas, mas os momentos de decisão são diferentes. Mapa E13 actualizado.
 - **E13Q23 / E23Q20 — distinção mantida:** E13Q23 trata da excepção de transporte no banco dianteiro; E23Q20 passou a avaliar o uso de sistema de retenção homologado e adequado. A Q23 do Exame 13 continua juridicamente pendente pela divergência entre o art. 87.º, n.º 5, al. b), do Código da Estrada e o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013.
-- **E5Q23 / E32Q20 — duplicação semântica confirmada:** ambas exigem confirmar que não se aproxima veículo ferroviário numa passagem de nível sem barreiras nem sinalização. Manter a pergunta APK E5Q23 como referência; reformular E32Q20 para avaliar outra regra de passagem de nível, sem alterar imagens.
+- **E5Q23 / E32Q20 — duplicação semântica resolvida:** E5Q23 mantém a confirmação de que não se aproxima veículo ferroviário numa passagem sem barreiras nem sinalização; E32Q20 passou a avaliar a obrigação de parar quando as barreiras estão atravessadas ou em movimento (art. 67.º, n.º 2).
 - **E12Q13 / E48Q8 — distintas:** E12Q13 pergunta a distância a que o triângulo deve ficar visível (100 m); E48Q8 pergunta a distância mínima de colocação dos dois sinais (30 m, à frente e atrás). Não alterar.
-- **E25Q20 / E33Q14 — duplicação da mesma regra:** ambas testam a posição do veículo antes de virar à direita numa via de dois sentidos (aproximação ao eixo da via). E33 está reservado em DADOS-034; não alterar esse ficheiro. A distinção deverá ser feita em E25Q20 ou coordenada com a sessão proprietária de E33.
-- O relatório de CI continua a ser uma triagem lexical: os 124 candidatos não são 124 duplicações confirmadas. A revisão humana tem de considerar enunciado, opções, chave, explicação, competência e origem.
+- **E25Q20 / E33Q14 — distinção executada:** E33Q14 mantém a posição de aproximação ao eixo da via antes de virar à direita; E25Q20 passou a testar a verificação de segurança antes de iniciar a manobra (art. 45.º, n.º 4). O ficheiro reservado E33 não foi alterado.
+- O relatório de CI continua a ser uma triagem lexical: os 124 candidatos dos Exames 1–30 não são 124 duplicações confirmadas. Os três pares cruzados do run 47102707698 foram classificados e os dois duplicados foram diferenciados. A revisão humana tem de considerar enunciado, opções, chave, explicação, competência e origem.
+
+
+### Correcções dos pares cruzados — 03-12-2026
+
+- **E32Q20:** passou a testar a obrigação de parar quando as barreiras da passagem de nível começam a descer; base legal art. 67.º, n.º 2. E5Q23 mantém a verificação de aproximação de veículo ferroviário quando não há barreiras nem sinalização. Mapa E32 actualizado.
+- **E25Q20:** passou a testar a verificação de que uma mudança de direcção não cria perigo ou embaraço ao trânsito (art. 45.º, n.º 4), enquanto E33Q14 mantém a posição de aproximação ao eixo da via (art. 45.º, n.º 2). O Exame 33 reservado não foi alterado. Mapa E25 actualizado.
+- **E12Q13 / E48Q8:** mantidas distintas. A primeira avalia a visibilidade do triângulo a 100 m; a segunda avalia a distância mínima de colocação dos dois sinais (30 m, à frente e atrás), conforme art. 91.º, n.os 2 e 3.
+- **E13Q14 / E22Q5:** E13Q14 agora avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta. Mapa E13 actualizado.
