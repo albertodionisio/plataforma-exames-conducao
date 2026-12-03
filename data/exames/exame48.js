@@ -18,18 +18,18 @@ window.EXAMES[48] = [
   },
   {
     "numero": 2,
-    "tema": "Reparação de veículo imobilizado",
+    "tema": "Avaria das luzes em auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Uma avaria deixa o veículo imobilizado na faixa de rodagem, sem possibilidade imediata de remoção. Em que situação excepcional pode ser reparado na via pública?",
+    "enunciado": "Durante uma viagem numa auto-estrada, as luzes do veículo avariam e o condutor já não consegue circular em segurança. Onde deve imobilizar o veículo?",
     "imagem": null,
     "opcoes": [
-      "Apenas se houver impedimento absoluto de remoção e o veículo estiver devidamente sinalizado.",
-      "Sempre que o condutor ligue os quatro indicadores de mudança de direcção.",
-      "Sempre que a reparação demore menos de dez minutos.",
-      "Quando a estrada estiver pouco movimentada."
+      "Fora da faixa de rodagem, num local seguro, sem continuar a circular pela auto-estrada.",
+      "Na faixa da direita, com os quatro indicadores ligados, e aguardar ali pela chegada da assistência.",
+      "No centro da via, deixando espaço apenas para os veículos mais rápidos passarem.",
+      "Na berma, mas continuar a viagem lentamente até à próxima saída."
     ],
     "correta": 0,
-    "explicacao": "A reparação na via pública só é admitida quando exista impedimento absoluto de remoção do veículo e este esteja devidamente sinalizado. Fora dessa situação excepcional, o veículo deve ser removido para um local adequado."
+    "explicacao": "Se as luzes avariarem numa auto-estrada, o condutor deve imobilizar o veículo fora da faixa de rodagem e não prosseguir sem condições de segurança. Deve pedir assistência e sinalizar a situação conforme as regras aplicáveis."
   },
   {
     "numero": 3,
@@ -123,18 +123,18 @@ window.EXAMES[48] = [
   },
   {
     "numero": 9,
-    "tema": "Distância de colocação do triângulo",
+    "tema": "Colete reflectivo ao sinalizar uma avaria",
     "dificuldade": "média",
-    "enunciado": "Após uma avaria, o condutor coloca o sinal de pré-sinalização de perigo. A que distância mínima deve posicioná-lo do veículo, à frente e à retaguarda?",
+    "enunciado": "Depois de uma avaria, o condutor sai do veículo para colocar o triângulo de pré-sinalização. Que equipamento de segurança deve vestir antes de sair?",
     "imagem": null,
     "opcoes": [
-      "A 10 metros.",
-      "A 20 metros.",
-      "A pelo menos 30 metros.",
-      "A 50 metros."
+      "Usar apenas luvas de trabalho, porque o triângulo já é reflector.",
+      "Vestir um casaco escuro para não reflectir a luz dos veículos.",
+      "Vestir o colete reflectivo antes de sair para colocar o triângulo.",
+      "Permanecer com o cinto de segurança e colocar o triângulo à distância."
     ],
     "correta": 2,
-    "explicacao": "O sinal de pré-sinalização deve ser colocado verticalmente, a uma distância nunca inferior a 30 metros, à frente e à retaguarda do veículo, e ficar visível a pelo menos 100 metros."
+    "explicacao": "Antes de sair do veículo para colocar o triângulo, reparar a avaria ou remover carga, o condutor deve vestir o colete reflectivo. Isso aumenta a sua visibilidade para os outros condutores."
   },
   {
     "numero": 10,
