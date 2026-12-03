@@ -1,6 +1,6 @@
 // Configuração central. O nome é provisório: mudar só aqui.
 window.APP = {
-  nome: "ESTRADA",
+  nome: "ESTRADA-JB",
   slogan: "Exames de condução em Moçambique",
   // Configuração pública da aplicação Web Firebase (a apiKey do Firebase é identificador público).
   // O domínio Vercel é usado como authDomain através do proxy /__/auth configurado em vercel.json.
