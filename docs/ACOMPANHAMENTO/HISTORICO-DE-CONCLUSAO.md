@@ -1,3 +1,9 @@
+## DADOS-071 — Exame 44 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Corrigida a chave da Q15, que anteriormente apontava para uma alternativa incorrecta; a resposta agora exige assinalar a entrada de gado e utilizar os caminhos destinados.
+- Respostas A=6/B=7/C=6/D=6; auditor de estilo sem alertas; imagens preservadas. CI `Validar exames` run `47096194546` SUCCESS.
+
 ## DADOS-075 — Exame 48 — CONCLUÍDA (2026-12-03)
 
 - 25 perguntas e explicações convertidas em situações de condução; artigos mantidos no mapa, não no texto do candidato.
