@@ -120,7 +120,7 @@ window.EXAMES[48] = [
       "A pelo menos 30 m, à frente e atrás."
     ],
     "correta": 3,
-    "explicacao": "O sinal deve ser colocado verticalmente, a uma distância nunca inferior a 30 metros à frente e à retaguarda do veículo ou da carga."
+    "explicacao": "O sinal deve ser colocado verticalmente, a pelo menos 30 metros à frente e à retaguarda do veículo ou da carga, e ficar visível a pelo menos 100 metros."
   },
   {
     "numero": 9,
