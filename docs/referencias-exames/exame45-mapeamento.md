@@ -56,11 +56,15 @@ Todas as perguntas usam `imagem: null`. O conteúdo avalia deveres e documentos 
 
 As regras foram confrontadas com a republicação do Código da Estrada disponibilizada pelo INATRO. Não foram incluídos valores de multas, taxas, prazos de validade por categoria ou requisitos administrativos mutáveis, salvo o prazo legal de 30 dias que consta expressamente do art. 122.º. A página institucional do INATRO foi usada apenas como complemento informativo, não para substituir a lei.
 
+**Actualização legislativa (03-12-2026):** a Lei n.º 8/2019, publicada no BR n.º 130 de 08-07-2019, revogou especificamente o n.º 6 do artigo 117.º. As perguntas 14 e 15 deste exame referem, respectivamente, os n.ºs 2 e 7 do artigo 117.º, não o número revogado; a revogação identificada não altera directamente essas duas referências. Em 06-11-2026, a Assembleia da República aprovou uma autorização legislativa para o Governo rever o Código da Estrada; essa autorização não deve ser confundida com a publicação e entrada em vigor do novo Código. O BR n.º 212 de 06-11-2026, consultado na Imprensa Nacional, publica o Decreto n.º 69/2026 e não apresenta no respectivo sumário um novo Código da Estrada. A confirmação de qualquer diploma posterior deve ser repetida antes do lançamento.
+
+Fontes oficiais: [INM — Lei n.º 8/2019, BR n.º 130](https://inm.gov.mz/pt-br/content/assembleia-da-rep%C3%BAblica-br-n%C2%BA-130-de-080719-boletim-da-rep%C3%BAblica-i-serie-p%C3%A1g-2553); [INM — BR n.º 212 de 06-11-2026](https://inm.gov.mz/pt-br/content/br-n%C2%BA-212-de-061126-boletim-da-rep%C3%BAblica-i-serie); [INATRO — legislação](https://www.inatro.gov.mz/?page_id=701). A aprovação da autorização legislativa em 06-11-2026 foi noticiada pela Lusa: [relato de 06-11-2026](https://www.correiodamanhacanada.com/mocambique-reve-codigo-da-estrada-prevendo-criminalizacao-e-carta-por-pontos/).
+
 A consulta documental não constitui parecer jurídico profissional nem certifica todas as alterações posteriores à republicação. Antes do lançamento, deve confirmar-se a versão vigente no Boletim da República.
 
 ## Originalidade e validação
 
-As perguntas são redacções originais e não foram copiadas do APK. A comparação integral com todos os exames do catálogo ainda não é exaustiva, pois nem todos os exames 1–50 estão publicados e acessíveis na branch.
+As perguntas são redacções originais e não foram copiadas do APK. Os 51 ficheiros estão actualmente presentes na branch; a comparação lexical automatizada foi executada, mas a revisão semântica de todos os pares sinalizados ainda está em curso. A semelhança textual não basta para concluir duplicação, sobretudo em perguntas que usam imagens diferentes.
 
 - 25 perguntas, quatro alternativas não vazias, índice correcto válido e explicação por pergunta.
 - Distribuição: A=7, B=7, C=6, D=5.
