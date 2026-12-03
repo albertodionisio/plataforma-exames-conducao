@@ -293,19 +293,19 @@ window.EXAMES[30] = [
     "numero": 17,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "A marcha atrás, é uma manobra que deve ser efectuada...",
+    "enunciado": "Em que locais é proibido efectuar a manobra de marcha-atrás?",
     "imagem": {
       "src": "public/exames/exame30/exame30_17.jpg",
       "descricao": "Imagem original da pergunta 17 do Exame 30"
     },
     "opcoes": [
-      "O mais à direita possível, em locais de boa visibilidade.",
-      "Lentamente e o mais possível à esquerda.",
-      "O mais rapidamente possível, em local onde não prejudique o trânsito.",
-      "Rapidamente e no menor trajecto possível."
+      "Em locais de boa visibilidade e sem trânsito.",
+      "Nas curvas, cruzamentos ou entroncamentos de visibilidade reduzida, pontes, passagens de nível, túneis e auto-estradas.",
+      "Em locais planos e com espaço suficiente.",
+      "Em qualquer local onde o condutor consiga ver atrás."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Lentamente e o mais possível à esquerda. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "A marcha-atrás é proibida nas curvas, cruzamentos ou entroncamentos de visibilidade reduzida, pontes, passagens de nível, túneis e auto-estradas, entre outros locais de visibilidade insuficiente (art. 48.º, n.º 4)."
   },
   {
     "numero": 18,
