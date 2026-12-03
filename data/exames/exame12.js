@@ -440,12 +440,12 @@ window.EXAMES[12] = [
     "enunciado": "Uma mulher grávida viaja num automóvel. Deve utilizar o cinto de segurança e como deve colocá-lo?",
     "opcoes": [
       "Não, porque é prejudicial para à criança.",
-      "Sim, com o cinto bem colocado.",
+      "Sim: faixa inferior sob o abdómen e diagonal entre os seios.",
       "Não é obrigatório, mas é aconselhável.",
       "Sim, mas apenas fora das cidades."
     ],
     "correta": 1,
-    "explicacao": "A mulher grávida deve usar o cinto de segurança, correctamente colocado. O cinto reduz o risco de lesões para a mãe e para a criança em caso de acidente.",
+    "explicacao": "A mulher grávida deve usar sempre o cinto. A faixa inferior deve ficar ajustada sobre as ancas, abaixo do abdómen; a faixa diagonal deve passar entre os seios e sobre o ombro, nunca sobre o ventre nem por baixo do braço.",
     "imagem": {
       "descricao": "Imagem original da pergunta 25 do Exame 12",
       "src": "public/exames/exame12/exame12_25.jpg"
