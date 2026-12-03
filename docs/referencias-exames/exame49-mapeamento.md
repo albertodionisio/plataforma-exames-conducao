@@ -24,7 +24,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: condução defensiva
 | 11 | Nevoeiro | Prevenir risco e adaptar a condução às condições reais. | Ver explicação da pergunta |
 | 12 | Uso de luzes de nevoeiro | Prevenir risco e adaptar a condução às condições reais. | Ver explicação da pergunta |
 | 13 | Máximos e encandeamento | Prevenir risco e adaptar a condução às condições reais. | Art. 61.º, n.º 5 |
-| 14 | Condução nocturna | Prevenir risco e adaptar a condução às condições reais. | Art. 61.º, n.º 1 |
+| 14 | Marcha-atrás e inversão do sentido em auto-estrada | Não inverter o sentido de marcha nem fazer marcha-atrás | Art. 72.º, n.º 2, als. c) e d) | — |
 | 15 | Auscultadores durante a marcha | Identificar a proibição geral de usar auscultadores sonoros durante a marcha. | Art. 89.º, n.ºs 1 e 2 |
 | 16 | Telefone durante a condução | Aplicar as excepções de auricular ou alta-voz sem manuseamento continuado. | Art. 89.º, n.ºs 1 e 2 |
 | 17 | Cinto de segurança | Reconhecer a obrigação de utilização de cintos e acessórios de segurança. | Art. 87.º, n.º 1 |
