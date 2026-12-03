@@ -123,18 +123,18 @@ window.EXAMES[48] = [
   },
   {
     "numero": 9,
-    "tema": "Colete reflectivo ao sinalizar uma avaria",
+    "tema": "Orientação vertical do triângulo",
     "dificuldade": "média",
-    "enunciado": "Depois de uma avaria, o condutor sai do veículo para colocar o triângulo de pré-sinalização. Que equipamento de segurança deve vestir antes de sair?",
+    "enunciado": "Depois de uma avaria, o condutor coloca o triângulo de pré-sinalização na estrada. A distância está correcta, mas o sinal fica deitado no pavimento. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Usar apenas luvas de trabalho, porque o triângulo já é reflector.",
-      "Vestir um casaco escuro para não reflectir a luz dos veículos.",
-      "Vestir o colete reflectivo antes de sair para colocar o triângulo.",
-      "Permanecer com o cinto de segurança e colocar o triângulo à distância."
+      "Deixá-lo deitado, desde que seja visível aos veículos que se aproximam.",
+      "Colocá-lo na berma, mesmo que fique oculto por outros veículos.",
+      "Levantá-lo e colocá-lo na posição vertical, para ser reconhecido pelos outros condutores.",
+      "Retirá-lo e usar apenas os quatro indicadores de mudança de direcção."
     ],
     "correta": 2,
-    "explicacao": "Antes de sair do veículo para colocar o triângulo, reparar a avaria ou remover carga, o condutor deve vestir o colete reflectivo. Isso aumenta a sua visibilidade para os outros condutores."
+    "explicacao": "O triângulo deve ficar colocado na posição vertical, à frente e à retaguarda do veículo, a uma distância mínima de 30 metros e visível a pelo menos 100 metros. A posição vertical ajuda os outros condutores a reconhecerem o aviso."
   },
   {
     "numero": 10,
