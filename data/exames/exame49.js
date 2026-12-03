@@ -1,326 +1,327 @@
-// Exame 49 — revisão de duplicações e precisão jurídica.
+// Exame 49 — revisão pedagógica, jurídica e de duplicações.
+// As fontes normativas e os artigos ficam exclusivamente no mapa de rastreabilidade.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[49] = [
   {
     "numero": 1,
-    "tema": "Transporte de bebidas alcoólicas ou substâncias psicotrópicas",
+    "tema": "Transporte de bebidas alcoólicas",
     "dificuldade": "fácil",
-    "enunciado": "Um condutor transporta bebidas alcoólicas na parte do automóvel reservada aos passageiros, sem que estejam acondicionadas na bagageira. Qual é a regra do Código?",
+    "enunciado": "Um condutor leva garrafas de bebidas alcoólicas na área reservada aos passageiros, sem as guardar na bagageira. Essa forma de transporte é permitida?",
     "imagem": null,
     "opcoes": [
-      "É proibido transportar bebidas alcoólicas ou substâncias psicotrópicas na parte reservada aos passageiros.",
-      "É permitido se o veículo estiver parado.",
-      "É permitido apenas em viagens fora das localidades.",
-      "É permitido quando o condutor não consome as bebidas."
+      "Não; essa zona não pode ser usada para transportar bebidas alcoólicas.",
+      "Sim, desde que as garrafas estejam fechadas e não sejam abertas durante a viagem.",
+      "Sim, se o condutor não consumir as bebidas e mantiver a condução normal.",
+      "É permitido apenas em viagens fora das localidades."
     ],
     "correta": 0,
-    "explicacao": "É proibido o porte e transporte de bebidas alcoólicas ou substâncias psicotrópicas na parte reservada aos passageiros em veículos automóveis. (Art. 81.º, n.º 1)."
+    "explicacao": "As bebidas alcoólicas e as substâncias psicotrópicas não podem ser transportadas na parte do veículo reservada aos passageiros."
   },
   {
     "numero": 2,
     "tema": "Decisão segura após consumir álcool",
     "dificuldade": "média",
-    "enunciado": "Um condutor bebeu álcool durante uma refeição e sente-se em condições de conduzir. Qual é a decisão mais segura?",
+    "enunciado": "Depois de beber álcool numa refeição, o condutor sente-se normal e pretende conduzir até casa. Qual é a decisão mais segura?",
     "imagem": null,
     "opcoes": [
-      "Beber café e aguardar alguns minutos antes de conduzir.",
-      "Conduzir devagar por ruas com pouco trânsito.",
+      "Beber café e aguardar alguns minutos antes de iniciar a viagem.",
+      "Conduzir devagar, escolhendo ruas com pouco trânsito.",
       "Não conduzir e escolher outro meio de transporte.",
-      "Conduzir apenas se o percurso for curto."
+      "Conduzir apenas se o percurso for curto e conhecido."
     ],
     "correta": 2,
-    "explicacao": "O álcool pode afectar a atenção, a avaliação do risco e o tempo de reacção, mesmo quando a pessoa sente que está bem. A recomendação de segurança rodoviária é simples: se beber, não conduza."
+    "explicacao": "O álcool pode afectar a atenção, a avaliação do risco e o tempo de reacção, mesmo quando a pessoa sente que está bem. A recomendação de segurança é não conduzir depois de beber."
   },
   {
     "numero": 3,
     "tema": "Uso moderado dos sinais sonoros",
     "dificuldade": "média",
-    "enunciado": "Um condutor fica irritado com uma fila e mantém a buzina accionada para protestar contra a demora. Essa utilização é permitida?",
+    "enunciado": "Um condutor fica irritado numa fila e mantém a buzina accionada para protestar contra a demora. Pode fazê-lo?",
     "imagem": null,
     "opcoes": [
-      "Sim, sempre que o trânsito estiver parado.",
-      "Sim, se os outros condutores não responderem.",
-      "Sim, desde que o veículo esteja parado.",
-      "Não; os sinais sonoros devem ser breves e moderados e não podem servir de protesto contra interrupções do trânsito."
+      "Sim, se o trânsito estiver parado há vários minutos.",
+      "Sim, desde que os outros condutores também estejam a buzinar.",
+      "É permitido quando o condutor pretende apressar a fila.",
+      "Não; a buzina não pode ser usada como protesto."
     ],
     "correta": 3,
-    "explicacao": "Os sinais sonoros devem ser breves e usados de forma moderada; não podem servir de protesto contra interrupções do trânsito nem como meio de chamamento. (Código da Estrada, art. 24.º, n.º 1)."
+    "explicacao": "Os sinais sonoros devem ser breves e usados de forma moderada. Não podem servir de protesto contra interrupções do trânsito nem como meio de chamamento."
   },
   {
     "numero": 4,
-    "tema": "Taxa zero para transporte profissional e perigoso",
+    "tema": "Taxa de álcool para transporte profissional",
     "dificuldade": "média",
-    "enunciado": "Um motorista conduz um veículo de transporte público de passageiros durante o serviço. Qual é a taxa de álcool permitida pelo Código?",
+    "enunciado": "Um motorista está a conduzir um veículo de transporte público em serviço. Qual é a taxa de álcool permitida?",
     "imagem": null,
     "opcoes": [
-      "0,0 mg/l, tanto no ar expirado como no sangue.",
-      "Até 0,3 mg/l no ar expirado.",
-      "Até 0,6 mg/l no sangue.",
-      "A mesma taxa geral aplicável a todos os condutores."
+      "Zero, tanto no ar expirado como no sangue.",
+      "Até 0,3 mg/l no ar expirado, se conduzir com prudência.",
+      "Até 0,5 g/l no sangue, desde que não transporte passageiros.",
+      "A mesma taxa geral aplicável aos restantes condutores."
     ],
     "correta": 0,
-    "explicacao": "Para o condutor de transporte de serviço público ou de transporte de carga perigosa, quando em exercício, a taxa é de 0,0 mg/l no teste de ar expirado e no teste sanguíneo. (Art. 81.º, n.º 4)."
+    "explicacao": "Para condutores de transporte público ou de transporte de carga perigosa, quando em exercício, a taxa permitida é zero, tanto no ar expirado como no sangue."
   },
   {
     "numero": 5,
     "tema": "Influência de substâncias psicotrópicas",
     "dificuldade": "média",
-    "enunciado": "Para efeitos do Código, como se considera que um condutor está sob influência de substâncias psicotrópicas?",
+    "enunciado": "Um condutor é submetido a exame depois de suspeita de consumo de substâncias psicotrópicas. Como se determina se está sob influência?",
     "imagem": null,
     "opcoes": [
-      "Sempre que apresente sono durante a condução.",
-      "Quando transporte medicamentos no veículo.",
-      "Quando outro condutor o acusa de estar alterado.",
-      "Quando seja assim considerado em relatório médico ou pericial após exame realizado nos termos legais."
+      "Pela simples suspeita de outro condutor que circulava na mesma via.",
+      "Pelo facto de transportar medicamentos na bagageira do veículo.",
+      "Apenas pela declaração do próprio condutor, sem avaliação.",
+      "Por relatório médico ou pericial emitido após o exame."
     ],
     "correta": 3,
-    "explicacao": "Considera-se sob influência de substâncias psicotrópicas o condutor que, após exame, seja como tal considerado em relatório médico ou pericial. (Art. 81.º, n.º 5)."
+    "explicacao": "A influência de substâncias psicotrópicas é determinada por exame e pelo respectivo relatório médico ou pericial."
   },
   {
     "numero": 6,
-    "tema": "Tempos de condução e descanso profissional",
+    "tema": "Condução e descanso profissional",
     "dificuldade": "média",
-    "enunciado": "Por razões de segurança, que medida pode ser definida para condutores profissionais de veículos de transporte?",
+    "enunciado": "Uma empresa organiza viagens longas com motoristas profissionais. Que medidas podem ser definidas para reduzir o risco de fadiga?",
     "imagem": null,
     "opcoes": [
-      "A dispensa geral de períodos de descanso.",
-      "Tempos de condução e descanso e, se necessário, a presença de mais de uma pessoa habilitada para conduzir o mesmo veículo.",
-      "A condução contínua sem substituição.",
-      "Apenas uma pausa obrigatória no fim da semana."
+      "Permitir que o motorista conduza sem pausas quando a viagem é urgente.",
+      "Definir períodos de condução e descanso e, se necessário, dois condutores.",
+      "Substituir todos os períodos de descanso por paragens para abastecimento.",
+      "Fixar apenas uma pausa semanal, independentemente da duração da viagem."
     ],
     "correta": 1,
-    "explicacao": "Por razões de segurança, podem ser definidos tempos de condução e descanso para condutores profissionais e pode ser exigida a presença de mais de uma pessoa habilitada para conduzir o mesmo veículo. (Art. 88.º, n.º 2)."
+    "explicacao": "Por razões de segurança, podem ser definidos tempos de condução e descanso para motoristas profissionais e pode ser exigida a presença de mais de uma pessoa habilitada para conduzir o mesmo veículo."
   },
   {
     "numero": 7,
     "tema": "Responsabilidade da entidade patronal",
     "dificuldade": "média",
-    "enunciado": "Uma infracção às regras de condução profissional previstas no artigo 88.º é cometida por um motorista ao serviço de uma empresa. Quem responde pela multa?",
+    "enunciado": "Um motorista comete uma infracção às regras de condução profissional enquanto trabalha para uma empresa. Quem pode responder pela multa?",
     "imagem": null,
     "opcoes": [
-      "Apenas os passageiros transportados.",
-      "Apenas o proprietário da estrada.",
-      "O contraventor e a entidade patronal, solidariamente.",
-      "Exclusivamente a seguradora."
+      "Apenas os passageiros transportados durante a viagem.",
+      "Exclusivamente a seguradora do veículo, em qualquer situação.",
+      "O motorista e a entidade patronal, solidariamente.",
+      "Somente o proprietário da estrada onde ocorreu a infracção."
     ],
     "correta": 2,
-    "explicacao": "Pela contravenção ao artigo 88.º respondem solidariamente o contraventor e a entidade patronal cujo serviço se encontra adstrito. (Art. 88.º, n.º 3)."
+    "explicacao": "Pelas infracções às regras de condução profissional previstas para o serviço respondem solidariamente o condutor e a entidade patronal."
   },
   {
     "numero": 8,
     "tema": "Dispositivos que detectam fiscalização",
     "dificuldade": "média",
-    "enunciado": "Um condutor instala no automóvel um aparelho destinado a revelar a presença ou perturbar o funcionamento dos instrumentos de detecção ou registo de transgressões. A instalação é permitida?",
+    "enunciado": "Um condutor instala no automóvel um aparelho que detecta radares ou interfere com instrumentos de fiscalização. A instalação é permitida?",
     "imagem": null,
     "opcoes": [
-      "Não. A instalação e utilização desses aparelhos, dispositivos ou produtos é proibida.",
-      "Sim, desde que o aparelho esteja desligado durante a noite.",
-      "Sim, se o veículo pertencer a uma empresa.",
-      "É permitida apenas em auto-estradas."
+      "Não; a instalação e utilização desses dispositivos são proibidas.",
+      "Sim, se o aparelho estiver desligado durante a condução.",
+      "Sim, desde que o veículo pertença a uma empresa de transporte.",
+      "É permitido apenas em auto-estradas e fora das localidades."
     ],
     "correta": 0,
-    "explicacao": "É proibida a instalação e utilização de aparelhos, dispositivos ou produtos susceptíveis de revelar a presença ou perturbar o funcionamento de instrumentos destinados à detecção ou registo das transgressões. (Art. 89.º, n.º 3)."
+    "explicacao": "É proibida a instalação e utilização de aparelhos ou produtos capazes de revelar a presença ou perturbar o funcionamento dos instrumentos de detecção ou registo de transgressões."
   },
   {
     "numero": 9,
-    "tema": "Consequência da utilização de detector de fiscalização",
+    "tema": "Consequência da utilização de detector",
     "dificuldade": "média",
-    "enunciado": "Durante uma fiscalização, é encontrado no veículo um dispositivo proibido pelo artigo 89.º, n.º 3. Que consequência prevê o Código?",
+    "enunciado": "Durante uma fiscalização, é encontrado no veículo um aparelho proibido que interfere com instrumentos de detecção. O que pode acontecer?",
     "imagem": null,
     "opcoes": [
-      "Apenas uma advertência verbal.",
-      "A multa prevista e a perda do objecto, com remoção e apreensão imediata pelo agente, nos termos legais.",
-      "A substituição obrigatória do veículo.",
-      "A renovação automática do título de condução."
+      "Apenas uma advertência verbal, sem apreensão do equipamento.",
+      "Multa e perda do dispositivo, com remoção ou apreensão nos termos legais.",
+      "A substituição obrigatória do veículo por outro modelo.",
+      "A renovação automática da carta após a entrega do aparelho."
     ],
     "correta": 1,
-    "explicacao": "A violação do artigo 89.º, n.º 3, é punida com multa e perda dos objectos; o agente deve proceder à sua remoção e apreensão imediata ou, se isso não for possível, apreender o documento de identificação do veículo até à remoção. (Art. 89.º, n.º 5)."
+    "explicacao": "A utilização destes dispositivos pode implicar multa e perda do objecto, que deve ser removido e apreendido pelo agente nos termos legais."
   },
   {
     "numero": 10,
-    "tema": "Veículos proibidos em auto-estradas",
+    "tema": "Veículos proibidos em auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Numa via com o sinal da imagem, qual dos seguintes veículos está expressamente incluído entre os que não podem transitar?",
+    "enunciado": "Um condutor aproxima-se de uma auto-estrada devidamente sinalizada. Qual destes utentes não pode transitar nessa via?",
     "imagem": {
       "descricao": "Sinal de auto-estrada: rectângulo azul com o desenho de uma estrada de duas faixas",
       "src": "public/sinais/G74-auto-estrada-pdf.png"
     },
     "opcoes": [
-      "Um automóvel ligeiro capaz de atingir a velocidade regulamentar.",
-      "Um autocarro de transporte colectivo.",
-      "Um motociclo com cilindrada de 125 cm³.",
+      "Um automóvel ligeiro capaz de atingir a velocidade mínima exigida.",
+      "Um autocarro de transporte colectivo devidamente autorizado.",
+      "Um motociclo com cilindrada superior a 50 cm³.",
       "Um velocípede."
     ],
     "correta": 3,
-    "explicacao": "Nas auto-estradas e respectivos acessos devidamente sinalizados é proibido o trânsito de velocípedes, entre outras categorias enumeradas no Código. (Art. 72.º, n.º 1)."
+    "explicacao": "Nas auto-estradas e respectivos acessos devidamente sinalizados, os velocípedes estão entre as categorias de utentes cuja circulação é proibida."
   },
   {
     "numero": 11,
     "tema": "Paragem e estacionamento em auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Um condutor pretende parar numa via com o sinal da imagem fora de uma área de serviço ou de outro local especialmente destinado a esse fim. O que determina o Código?",
+    "enunciado": "Um condutor pretende parar na berma de uma auto-estrada para consultar o telemóvel. O que determina a regra?",
     "imagem": {
       "descricao": "Sinal de auto-estrada: rectângulo azul com o desenho de uma estrada de duas faixas",
       "src": "public/sinais/G74-auto-estrada-pdf.png"
     },
     "opcoes": [
-      "A paragem é permitida se durar menos de cinco minutos.",
-      "A paragem e o estacionamento são proibidos, mesmo fora da faixa de rodagem, salvo nos locais especialmente destinados.",
-      "Apenas o estacionamento nocturno é proibido.",
-      "É permitido parar na berma sempre que haja boa visibilidade."
+      "Pode parar se ligar os quatro indicadores e ficar junto ao veículo.",
+      "Não pode parar nem estacionar fora dos locais destinados.",
+      "Pode estacionar na berma por poucos minutos, se houver boa visibilidade.",
+      "A paragem é permitida durante o dia, mas proibida à noite."
     ],
     "correta": 1,
-    "explicacao": "Nas auto-estradas e respectivos acessos devidamente sinalizados é proibido parar ou estacionar, ainda que fora das faixas de rodagem, salvo nos locais especialmente destinados a esse fim. (Art. 72.º, n.º 2, al. b))."
+    "explicacao": "Nas auto-estradas e respectivos acessos devidamente sinalizados, é proibido parar ou estacionar, mesmo fora da faixa de rodagem, salvo nos locais especialmente destinados a esse fim."
   },
   {
     "numero": 12,
     "tema": "Transposição dos separadores em auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Um condutor perde a saída pretendida e considera atravessar uma abertura do separador central para alcançar a faixa contrária. Essa manobra é permitida?",
+    "enunciado": "Um condutor perde a saída e pensa atravessar uma abertura no separador central para alcançar a faixa contrária. Pode fazê-lo?",
     "imagem": null,
     "opcoes": [
-      "Sim, se não houver veículos próximos.",
-      "Sim, desde que ligue os quatro piscas.",
-      "Não. É proibido transpor os separadores de tráfego ou as aberturas neles existentes.",
-      "É permitido apenas durante o dia."
+      "Sim, se não houver veículos a aproximar-se em sentido contrário.",
+      "Sim, desde que ligue os quatro indicadores de mudança de direcção.",
+      "Não; é proibido atravessar o separador ou as suas aberturas.",
+      "É permitido apenas quando a saída seguinte fica muito distante."
     ],
     "correta": 2,
-    "explicacao": "Nas auto-estradas e respectivos acessos devidamente sinalizados é proibido transpor os separadores de tráfego ou as aberturas neles existentes. (Art. 72.º, n.º 2, al. e))."
+    "explicacao": "Nas auto-estradas e respectivos acessos devidamente sinalizados, é proibido transpor os separadores de tráfego ou as aberturas neles existentes."
   },
   {
     "numero": 13,
     "tema": "Utilização da via de aceleração",
     "dificuldade": "média",
-    "enunciado": "Ao entrar numa auto-estrada através de um acesso com via de aceleração, o condutor deve:",
+    "enunciado": "Ao entrar numa auto-estrada por uma via de aceleração, como deve proceder o condutor?",
     "imagem": null,
     "opcoes": [
-      "Utilizar a via de aceleração e ajustar a velocidade para entrar na via adjacente sem perigo ou embaraço.",
-      "Parar obrigatoriamente no início da via de aceleração, mesmo com trânsito livre.",
-      "Entrar directamente na via mais à esquerda.",
-      "Obrigar os veículos que já circulam a reduzir a velocidade."
+      "Usar a via de aceleração e ajustar a velocidade para entrar com segurança.",
+      "Parar no início da via, mesmo quando não existe trânsito à frente.",
+      "Entrar directamente na via mais à esquerda, sem adaptar a velocidade.",
+      "Obrigar os veículos que já circulam a reduzir para lhe dar passagem."
     ],
     "correta": 0,
-    "explicacao": "Se existir via de aceleração, o condutor que pretenda entrar na auto-estrada deve utilizá-la e regular a velocidade para tomar a via adjacente sem perigo ou embaraço. (Art. 73.º, n.º 2)."
+    "explicacao": "Quando existe via de aceleração, o condutor deve utilizá-la e regular a velocidade para entrar na via adjacente sem perigo ou embaraço."
   },
   {
     "numero": 14,
     "tema": "Saída pela via de desaceleração",
     "dificuldade": "média",
-    "enunciado": "Um condutor pretende sair de uma auto-estrada que dispõe de via de desaceleração. Qual é a preparação correcta?",
+    "enunciado": "Ao sair da auto-estrada, o condutor dispõe de uma via de desaceleração. Como deve preparar a saída?",
     "imagem": null,
     "opcoes": [
-      "Mudar directamente para a berma no último momento.",
-      "Ocupar com antecedência a via de trânsito mais à esquerda e entrar na via de desaceleração logo que possível.",
-      "Circular pela via mais à direita desde o início da viagem, independentemente da saída.",
-      "Parar na faixa de rodagem antes da saída."
+      "Mudar para a berma no último momento e travar bruscamente.",
+      "Preparar a saída com antecedência e entrar na via de desaceleração logo que possível.",
+      "Parar na faixa de rodagem antes de alcançar a saída.",
+      "Manter-se na via principal até passar a saída e inverter a marcha."
     ],
     "correta": 1,
-    "explicacao": "Para sair de uma auto-estrada, o condutor deve ocupar com a necessária antecedência a via mais à esquerda e, existindo via de desaceleração, entrar nela logo que possível. (Art. 73.º, n.º 3)."
+    "explicacao": "Para sair de uma auto-estrada, o condutor deve preparar a manobra com antecedência e entrar na via de desaceleração logo que possível."
   },
   {
     "numero": 15,
     "tema": "Auscultadores durante a marcha",
     "dificuldade": "média",
-    "enunciado": "Um condutor utiliza auscultadores sonoros enquanto conduz. Qual é a regra geral?",
+    "enunciado": "Durante a marcha, um condutor usa auscultadores para ouvir música. É permitido?",
     "imagem": null,
     "opcoes": [
-      "É permitido se o volume for baixo.",
-      "É permitido apenas fora das localidades.",
-      "É permitido se utilizar um ouvido.",
-      "É proibido utilizar auscultadores sonoros durante a marcha, sem prejuízo das excepções legais para equipamentos específicos."
+      "Sim, se o volume for baixo e permitir ouvir parte do trânsito.",
+      "Sim, desde que o condutor utilize apenas um dos auscultadores.",
+      "É permitido fora das localidades, independentemente do volume.",
+      "Não; auscultadores sonoros são proibidos durante a marcha."
     ],
     "correta": 3,
-    "explicacao": "É proibido utilizar durante a marcha auscultadores sonoros, aparelhos radiotelefónicos e televisores, com as excepções previstas no n.º 2. (Art. 89.º, n.ºs 1 e 2)."
+    "explicacao": "A utilização de auscultadores sonoros durante a marcha é proibida. O condutor deve manter a atenção aos sons e acontecimentos do trânsito."
   },
   {
     "numero": 16,
-    "tema": "Telefone durante a condução",
+    "tema": "Manuseamento do telemóvel",
     "dificuldade": "média",
-    "enunciado": "O condutor pretende manusear continuamente um telemóvel enquanto o veículo está em marcha. O que determina o Código?",
+    "enunciado": "Um condutor pretende manusear continuamente o telemóvel enquanto o veículo está em marcha. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Não deve fazê-lo; a utilização permitida de certos equipamentos não pode implicar manuseamento continuado.",
-      "É permitido se circular devagar.",
-      "É permitido em cruzamentos sem semáforo.",
-      "É permitido se o veículo tiver caixa automática."
+      "Não o manusear; só são permitidos sistemas sem manuseamento contínuo.",
+      "Usá-lo apenas quando circula abaixo de 30 km/h.",
+      "Manuseá-lo se mantiver uma mão no volante e outra no telefone.",
+      "Utilizá-lo apenas em cruzamentos sem sinalização luminosa."
     ],
     "correta": 0,
-    "explicacao": "O Código proíbe o uso durante a marcha de aparelhos radiotelefónicos, ressalvando sistemas de auricular ou alta-voz que não impliquem manuseamento continuado. (Art. 89.º, n.ºs 1 e 2)."
+    "explicacao": "A utilização de equipamentos de comunicação durante a marcha só é admitida nas condições legais, sem manuseamento continuado, como nos sistemas de auricular ou alta-voz."
   },
   {
     "numero": 17,
-    "tema": "Cinto de segurança",
+    "tema": "Uso do cinto de segurança",
     "dificuldade": "média",
-    "enunciado": "Num automóvel equipado com cintos de segurança, quem está obrigado a utilizá-los?",
+    "enunciado": "Num automóvel equipado com cintos de segurança, quem deve utilizá-los?",
     "imagem": null,
     "opcoes": [
-      "Apenas o condutor.",
-      "Apenas os passageiros da frente.",
-      "O condutor e os passageiros transportados, nos termos regulamentares.",
-      "Somente os passageiros em viagens longas."
+      "Apenas o condutor e o passageiro da frente.",
+      "Somente os passageiros que viajam no banco traseiro.",
+      "O condutor e todos os passageiros transportados.",
+      "Apenas os ocupantes que viajam fora das localidades."
     ],
     "correta": 2,
-    "explicacao": "O condutor e os passageiros transportados em automóveis são obrigados a usar cintos e demais acessórios de segurança nos termos regulamentares. (Art. 87.º, n.º 1)."
+    "explicacao": "O condutor e os passageiros transportados em automóveis equipados devem utilizar os cintos e os acessórios de segurança aplicáveis."
   },
   {
     "numero": 18,
     "tema": "Capacete em motociclos",
     "dificuldade": "média",
-    "enunciado": "O condutor e o passageiro de um motociclo devem:",
+    "enunciado": "Um motociclista transporta um passageiro sem capacete, alegando que o trajecto é curto. Qual é a regra?",
     "imagem": null,
     "opcoes": [
-      "Usar apenas boné ou chapéu.",
-      "Usar capacete de modelo oficialmente aprovado, ajustado e apertado.",
-      "Usar capacete apenas fora das localidades.",
-      "Transportar o capacete no braço."
+      "Só o condutor deve usar capacete, se o passageiro for adulto.",
+      "Condutor e passageiro devem usar capacete aprovado, ajustado e apertado.",
+      "O capacete é necessário apenas fora das localidades.",
+      "O passageiro pode levar o capacete na mão durante o trajecto."
     ],
     "correta": 1,
-    "explicacao": "Condutores e passageiros de motociclos e ciclomotores devem usar capacete de modelo oficialmente aprovado, devidamente ajustado e apertado, ressalvadas as excepções legais. (Art. 87.º, n.º 2)."
+    "explicacao": "Os condutores e passageiros de motociclos e ciclomotores devem usar capacete de modelo aprovado, devidamente ajustado e apertado, ressalvadas as excepções legais."
   },
   {
     "numero": 19,
-    "tema": "Crianças em automóveis",
+    "tema": "Sistema de retenção para crianças",
     "dificuldade": "média",
-    "enunciado": "Uma criança com menos de 12 anos é transportada num automóvel equipado com cintos. Que sistema deve ser utilizado?",
+    "enunciado": "Uma criança de oito anos viaja num automóvel equipado com cintos. Como deve ser protegida?",
     "imagem": null,
     "opcoes": [
-      "Apenas o cinto normal do adulto, em qualquer idade.",
-      "A criança pode viajar ao colo.",
-      "Não é necessário qualquer sistema se a viagem for curta.",
-      "Sistema de retenção homologado e adaptado ao tamanho e peso da criança."
+      "Apenas com o cinto normal de adulto, independentemente da altura.",
+      "Ao colo de um adulto, desde que a viagem seja curta.",
+      "Sem sistema próprio, se viajar no banco traseiro.",
+      "Com sistema de retenção homologado e adequado ao tamanho e peso."
     ],
     "correta": 3,
-    "explicacao": "Crianças com menos de 12 anos, em automóveis equipados com cintos, devem ser seguras por sistema de retenção homologado e adaptado ao tamanho e peso. (Art. 87.º, n.º 4)."
+    "explicacao": "As crianças abrangidas pela regra devem ser transportadas com sistema de retenção homologado e adaptado ao seu tamanho e peso."
   },
   {
     "numero": 20,
-    "tema": "Criança no banco traseiro",
+    "tema": "Lugar da criança no automóvel",
     "dificuldade": "média",
-    "enunciado": "Em regra, onde deve ser transportada a criança abrangida pelo artigo 87.º, n.º 4?",
+    "enunciado": "Uma criança com menos de 12 anos é transportada num automóvel. Onde deve viajar em regra?",
     "imagem": null,
     "opcoes": [
-      "No banco da retaguarda, ressalvadas as excepções expressamente previstas.",
-      "Sempre no banco da frente.",
-      "Ao colo de um adulto.",
-      "Em pé entre os bancos."
+      "No banco traseiro, salvo as excepções previstas.",
+      "Sempre no banco da frente, junto do condutor.",
+      "Ao colo de um adulto, com o cinto colocado nos dois.",
+      "Em pé entre os bancos, se estiver acompanhada."
     ],
     "correta": 0,
-    "explicacao": "O transporte deve ocorrer no banco da retaguarda, salvo as excepções previstas no art. 87.º, n.º 5. (Art. 87.º, n.º 5)."
+    "explicacao": "Em regra, a criança deve viajar no banco da retaguarda, respeitando as excepções legalmente previstas."
   },
   {
     "numero": 21,
-    "tema": "Posição de veículos pesados em auto-estrada",
+    "tema": "Vias para veículos pesados em auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Numa auto-estrada com três ou mais vias no mesmo sentido, um veículo pesado de mercadorias tem 8 metros de comprimento. Que vias pode utilizar?",
+    "enunciado": "Numa auto-estrada com três ou mais vias no mesmo sentido, um veículo pesado de mercadorias mede oito metros. Que vias pode utilizar?",
     "imagem": null,
     "opcoes": [
+      "Apenas a via mais à direita, em qualquer circunstância.",
       "Todas as vias, desde que circule abaixo do limite de velocidade.",
-      "Apenas a via mais à direita.",
       "As duas vias mais à esquerda.",
-      "As duas vias mais à direita."
+      "As duas vias mais à direita, independentemente do comprimento."
     ],
     "correta": 2,
-    "explicacao": "Nas auto-estradas ou troços com três ou mais vias no mesmo sentido, os veículos pesados de mercadorias ou conjuntos com comprimento superior a 7 m só podem utilizar as duas vias de trânsito mais à esquerda. (Art. 74.º, n.º 1)."
+    "explicacao": "Nas auto-estradas ou troços com três ou mais vias no mesmo sentido, os veículos pesados de mercadorias ou conjuntos com comprimento superior a sete metros só podem utilizar as duas vias mais à esquerda."
   },
   {
     "numero": 22,
@@ -329,13 +330,13 @@ window.EXAMES[49] = [
     "enunciado": "Um automóvel circula muito abaixo de uma velocidade razoável, sem necessidade de segurança, e provoca uma fila atrás de si. Que princípio deve o condutor observar?",
     "imagem": null,
     "opcoes": [
-      "Deve manter essa marcha, porque circular lentamente nunca pode embaraçar o trânsito.",
-      "Não deve transitar em marcha cuja lentidão cause embaraço injustificado aos restantes utentes, sem prejuízo dos limites máximos.",
-      "Deve parar imediatamente no meio da faixa de rodagem.",
-      "Pode ocupar a berma para permitir que os outros o ultrapassem em qualquer local."
+      "Manter sempre a menor velocidade possível, mesmo que bloqueie a via.",
+      "Evitar uma lentidão que cause embaraço injustificado, sem ultrapassar os limites.",
+      "Circular pela berma para permitir que os outros ultrapassem em qualquer local.",
+      "Acelerar acima do limite para desfazer rapidamente a fila."
     ],
     "correta": 1,
-    "explicacao": "Sem prejuízo dos limites máximos fixados, os veículos automóveis não devem transitar em marcha cuja lentidão cause embaraço injustificado aos restantes utentes da via. (Art. 31.º, n.º 1)."
+    "explicacao": "Sem prejuízo dos limites máximos, os veículos não devem circular tão lentamente que causem embaraço injustificado aos restantes utentes."
   },
   {
     "numero": 23,
@@ -344,13 +345,13 @@ window.EXAMES[49] = [
     "enunciado": "Um condutor utiliza o sistema de som do automóvel num volume que causa incómodo aos moradores e aos restantes utentes. Qual é a regra aplicável?",
     "imagem": null,
     "opcoes": [
-      "É permitido em qualquer volume, desde que as janelas estejam fechadas.",
-      "Só é proibido se o veículo estiver estacionado.",
-      "O Código regula apenas o ruído do motor, nunca o dos aparelhos de som.",
-      "A condução e as operações com o veículo devem evitar ruídos incómodos, e os aparelhos sonoros não podem ultrapassar os limites regulamentares."
+      "É permitido qualquer volume se as janelas estiverem fechadas.",
+      "Só existe infracção quando o veículo está estacionado.",
+      "O limite de ruído aplica-se apenas ao motor, nunca aos aparelhos sonoros.",
+      "Evitar ruídos incómodos e respeitar os limites sonoros regulamentares."
     ],
     "correta": 3,
-    "explicacao": "A condução e as operações de carga e descarga devem evitar ruídos incómodos; também é proibido exceder os limites sonoros regulamentares nos aparelhos instalados no veículo. (Art. 79.º, n.ºs 1 a 3)."
+    "explicacao": "A condução e as operações com o veículo devem evitar ruídos incómodos, e os aparelhos sonoros instalados não podem ultrapassar os limites regulamentares."
   },
   {
     "numero": 24,
@@ -359,13 +360,13 @@ window.EXAMES[49] = [
     "enunciado": "Um veículo circula a emitir fumos acima dos limites regulamentares e deixa óleo no pavimento. Qual é a avaliação correcta?",
     "imagem": null,
     "opcoes": [
-      "A circulação é proibida quando o veículo emite fumos ou gases acima dos limites regulamentares ou derrama óleo ou outras substâncias.",
-      "A circulação é permitida se o condutor reduzir a velocidade.",
-      "O condutor só tem de limpar o pavimento no fim da viagem.",
-      "A situação só é proibida em zonas urbanas."
+      "Não pode circular se emitir fumos acima dos limites ou derramar substâncias.",
+      "Pode continuar se o condutor reduzir a velocidade e ligar as luzes de perigo.",
+      "Só é proibido se o derrame ocorrer numa zona urbana.",
+      "Pode circular até ao fim da viagem e limpar o pavimento depois."
     ],
     "correta": 0,
-    "explicacao": "É proibido o trânsito de veículos com motor que emitam fumos ou gases em quantidade superior à fixada em regulamento ou que derramem óleo ou quaisquer outras substâncias. (Art. 78.º, n.º 1)."
+    "explicacao": "É proibida a circulação de veículos que emitam fumos ou gases acima dos limites regulamentares ou que derramem óleo ou outras substâncias na via."
   },
   {
     "numero": 25,
@@ -375,11 +376,11 @@ window.EXAMES[49] = [
     "imagem": null,
     "opcoes": [
       "Sempre que o condutor prefira não usar a buzina, independentemente das condições.",
-      "Apenas quando o veículo estiver parado.",
-      "Quando a insuficiência de visibilidade resultar de condições meteorológicas ou ambientais e os faróis forem usados intermitentemente sem causar encandeamento.",
-      "Só em auto-estradas, com máximos permanentes."
+      "Apenas quando o veículo está parado numa berma iluminada.",
+      "Com baixa visibilidade por condições ambientais e faróis intermitentes sem encandear.",
+      "Só em auto-estradas, mantendo os máximos permanentemente ligados. "
     ],
     "correta": 2,
-    "explicacao": "Quando os veículos transitam com luzes acesas por insuficiência de luminosidade causada por condições meteorológicas ou ambientais, os sinais sonoros podem ser substituídos por sinais luminosos dos faróis usados intermitentemente e sem encandeamento. (Art. 26.º, n.º 1)."
+    "explicacao": "Quando a insuficiência de visibilidade resulta de condições meteorológicas ou ambientais, os sinais sonoros podem ser substituídos por sinais luminosos dos faróis usados intermitentemente, sem provocar encandeamento."
   }
 ];
