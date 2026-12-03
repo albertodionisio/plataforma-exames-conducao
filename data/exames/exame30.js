@@ -131,19 +131,19 @@ window.EXAMES[30] = [
     "numero": 8,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "A medida que aumenta a velocidade...",
+    "enunciado": "À medida que a velocidade aumenta, o que acontece à distância de travagem?",
     "imagem": {
       "src": "public/exames/exame30/exame30_8.jpg",
       "descricao": "Imagem original da pergunta 8 do Exame 30"
     },
     "opcoes": [
-      "Aumenta o campo de visão do condutor.",
-      "Reduz-se o campo de visão do condutor e aumenta a fadiga.",
-      "A fadiga demora mais a aparecer.",
-      "Melhora a capacidade de controlar o veículo nas situações de emergência."
+      "Diminui, porque os travões actuam com maior força.",
+      "Aumenta, exigindo maior distância para imobilizar o veículo.",
+      "Mantém-se constante, independentemente da velocidade.",
+      "Desaparece se o condutor travar com antecedência."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Reduz-se o campo de visão do condutor e aumenta a fadiga. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Quanto maior for a velocidade, maior será a distância necessária para imobilizar o veículo, pelo que o condutor deve manter uma velocidade adequada e distância de segurança."
   },
   {
     "numero": 9,
