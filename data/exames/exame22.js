@@ -239,19 +239,19 @@ window.EXAMES[22] = [
     "numero": 14,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Nesta situação, se não for possível efectuar o cruzamento com segurança, como deve proceder o condutor?",
+    "enunciado": "Quando uma via está parcialmente obstruída e dois veículos circulam em sentidos opostos, quem deve ceder passagem?",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 22",
       "src": "public/exames/exame22/exame22_14.jpg"
     },
     "opcoes": [
-      "Acelerar para passar antes do veículo que circula em sentido contrário.",
-      "Reduz a velocidade ou parar, de modo a dar a passagem ao outro veículo.",
-      "Nada, porque eu tenho prioridade de passagem.",
-      "Utilizar os sinais sonoros para que o outro condutor pare."
+      "O veículo que circula em sentido descendente.",
+      "O condutor que tem de contornar o obstáculo.",
+      "O veículo mais pesado, sempre.",
+      "O veículo que chegou primeiro, independentemente da obstrução."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Reduz a velocidade ou parar, de modo a dar a passagem ao outro veículo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando o cruzamento não é possível porque a via está parcialmente obstruída, deve ceder passagem o condutor que tem de contornar o obstáculo, reduzindo a velocidade ou parando se necessário (art. 41.º, n.º 3)."
   },
   {
     "numero": 15,
@@ -293,19 +293,19 @@ window.EXAMES[22] = [
     "numero": 17,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "É necessário regular e ajustar o encosto de cabeça para a altura dos ocupantes",
+    "enunciado": "Qual é a posição correcta do encosto de cabeça para proteger o ocupante?",
     "imagem": {
       "descricao": "Imagem original da pergunta 17 do Exame 22",
       "src": "public/exames/exame22/exame22_17.jpg"
     },
     "opcoes": [
-      "Sim, porque pode evitar lesões na zona de pescoço.",
-      "Não é necessária, porque é apenas um elemento de conforto.",
-      "Sim, mas só nos bancos da frente.",
-      "Não, se o veículo tiver cintos de segurança."
+      "A parte superior deve ficar aproximadamente ao nível do topo da cabeça e próxima da nuca.",
+      "Deve ficar à altura dos ombros, afastado da cabeça.",
+      "Deve ficar abaixo da nuca para não limitar a visão.",
+      "Só deve ser utilizado nos bancos da frente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Sim, porque pode evitar lesões na zona de pescoço. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O encosto deve ser ajustado à altura do ocupante e ficar próximo da cabeça, de modo a reduzir o risco de lesões cervicais em caso de colisão. Esta pergunta avalia a posição correcta, não apenas a necessidade de o regular."
   },
   {
     "numero": 18,
