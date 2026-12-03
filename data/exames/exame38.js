@@ -121,7 +121,7 @@ window.EXAMES[38] = [
       "Em qualquer lado, mudando constantemente.",
       "Sempre junto à linha central."
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "Quando precisa de usar a faixa, o peão deve manter-se o mais próximo possível do limite, sem se colocar desnecessariamente no espaço dos veículos."
   },
   {
@@ -136,7 +136,7 @@ window.EXAMES[38] = [
       "Pelo lado direito, mesmo quando isso cria perigo.",
       "Pelo lado esquerdo, mesmo que seja perigoso."
     ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Em regra, o peão usa o lado direito. Se esse lado comprometer a sua segurança, deve escolher o lado que lhe ofereça melhores condições para caminhar."
   },
   {
