@@ -76,6 +76,15 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 - Campos de imagem preservados; mapa de rastreabilidade actualizado.
 - Evidência: commit `7f854fba9281`; GitHub Actions [Validar exames run 47095737179](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47095737179) SUCCESS.
 
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-075 — Exame 48 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=7/B=6/C=6/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única alternativa mais longa e 0 enunciados curtos.
+- Q2 passou a testar a imobilização segura do veículo quando as luzes avariam numa auto-estrada; Q9 passou a testar a posição vertical do triângulo, distinta da distância de colocação e da visibilidade; Q25 foi reformulada sem referência ao Código no enunciado.
+- Campos de imagem preservados; mapa de rastreabilidade actualizado.
+- Evidência: commit `be730f0650a6`; GitHub Actions [Validar exames run 47096002648](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096002648) SUCCESS.
+
 ## Registos adicionados após 2026-12-03
 
 As próximas entradas devem ser acrescentadas no topo desta secção, com data, fase/etapa, ID da tarefa, sessão, commit e evidência de validação. Exemplo:
