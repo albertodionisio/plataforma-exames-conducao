@@ -269,7 +269,7 @@
     formulario.appendChild(grupo);
     formulario.appendChild(aviso);
     raiz.appendChild(formulario);
-    raiz.appendChild(elemento("p", "assinaturas-nota", "Os preços e as condições apresentados correspondem aos planos actualmente definidos no ESTRADA."));
+    raiz.appendChild(elemento("p", "assinaturas-nota", "Os preços e as condições apresentados correspondem aos planos actualmente definidos na ESTRADA-JB."));
     verificarRetornoPagamento(aviso);
   }
 

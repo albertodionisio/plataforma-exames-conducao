@@ -12,6 +12,7 @@ on:
       - 'public/cache-manager.js'
       - 'service-worker.js'
       - 'scripts/testar-documentos.js'
+      - 'public/assinaturas/**'
       - 'scripts/testar-distribuicao-global.js'
       - 'scripts/auditar-estilo.js'
       - 'scripts/auditar-duplicacoes-exames.js'
