@@ -25,8 +25,8 @@ window.EXAMES[29] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "src": "public/exames/exame29/exame29_2.jpg",
-      "descricao": "Imagem original da pergunta 2 do Exame 29"
+      "src": "public/sinais/E51-sinal-pdf-600dpi.png",
+      "descricao": "Sinal E51 de paragem e estacionamento proibidos, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "Estacionamento proibido.",
@@ -115,8 +115,8 @@ window.EXAMES[29] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal vertical?",
     "imagem": {
-      "src": "public/exames/exame29/exame29_7.jpg",
-      "descricao": "Imagem original da pergunta 7 do Exame 29"
+      "src": "public/sinais/E9-sinal-pdf-600dpi.png",
+      "descricao": "Sinal E9 de fim da proibição de ultrapassar, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "Fim da proibição de ultrapassagem.",
@@ -223,8 +223,8 @@ window.EXAMES[29] = [
     "dificuldade": "média",
     "enunciado": "A que grupo pertence o sinal?",
     "imagem": {
-      "src": "public/exames/exame29/exame29_13.jpg",
-      "descricao": "Imagem original da pergunta 13 do Exame 29"
+      "src": "public/sinais/J5-sinal-pdf-600dpi.png",
+      "descricao": "Sinal J5 de praia, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "Sinais de direcção para áreas turísticas.",
@@ -293,7 +293,7 @@ window.EXAMES[29] = [
     "numero": 17,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Qual é o comportamento correcto para ajudar em caso de acidente?",
+    "enunciado": "Após um acidente, em que situação pode o socorrista mover uma vítima ferida?",
     "imagem": {
       "src": "public/exames/exame29/exame29_17.jpg",
       "descricao": "Imagem original da pergunta 17 do Exame 29"
@@ -347,19 +347,19 @@ window.EXAMES[29] = [
     "numero": 20,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Na tarefa da condução, em que momento é a audição um sentido muito importante?",
+    "enunciado": "Quando se aproxima um veículo prioritário devidamente assinalado, o que deve fazer o condutor?",
     "imagem": {
       "src": "public/exames/exame29/exame29_20.jpg",
       "descricao": "Imagem original da pergunta 20 do Exame 29"
     },
     "opcoes": [
-      "Na decisão.",
-      "No tratamento da informação.",
-      "Na recolha da informação.",
-      "Na execução da manobra."
+      "Aumentar a velocidade para sair da frente.",
+      "Seguir atrás do veículo prioritário.",
+      "Facilitar-lhe a passagem, adoptando medidas seguras e sem criar perigo.",
+      "Parar imediatamente no meio da faixa de rodagem."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Na recolha da informação. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O condutor deve facilitar a passagem do veículo prioritário devidamente assinalado, adoptando uma manobra segura, sem criar perigo para os restantes utentes."
   },
   {
     "numero": 21,
@@ -401,19 +401,19 @@ window.EXAMES[29] = [
     "numero": 23,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Nesta via de sentido duplo, onde deve estacionar se não existem locais destinados para este fim?",
+    "enunciado": "Ao estacionar e abandonar o veículo, que precaução deve tomar o condutor?",
     "imagem": {
       "src": "public/exames/exame29/exame29_23.jpg",
       "descricao": "Imagem original da pergunta 23 do Exame 29"
     },
     "opcoes": [
-      "O mais próximo possível do limite direito da faixa de rodagem, paralelamente a esta e no sentido da marcha.",
-      "Nesta situação é proibido.",
-      "Paralelamente ao lado esquerdo no sentido da marcha.",
-      "Nos passeios."
+      "Deixar o motor ligado e a chave na ignição.",
+      "Deixar o veículo em ponto morto, sem travão de estacionamento.",
+      "Tomar as precauções necessárias para evitar que o veículo se ponha em movimento.",
+      "Deixar as portas destrancadas para facilitar o acesso."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Paralelamente ao lado esquerdo no sentido da marcha. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Ao estacionar, o condutor deve tomar as precauções indispensáveis para evitar que o veículo se ponha em movimento (art. 49.º, n.º 5)."
   },
   {
     "numero": 24,
@@ -437,18 +437,18 @@ window.EXAMES[29] = [
     "numero": 25,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Sempre que o veículo esteja parado ou estacionado do lado esquerdo da faixa de rodagem...",
+    "enunciado": "Quando podem os passageiros entrar ou sair de um veículo?",
     "imagem": {
       "src": "public/exames/exame29/exame29_25.jpg",
       "descricao": "Imagem original da pergunta 25 do Exame 29"
     },
     "opcoes": [
-      "Os passageiros devem entrar e sair pelo lado direito do veículo.",
-      "Os passageiros não podem sair do veículo.",
-      "Os passageiros devem entrar e sair pelo lado esquerdo do veículo.",
-      "O condutor deve entrar e sair pelo lado esquerdo do veículo."
+      "Enquanto o veículo ainda circula a baixa velocidade.",
+      "Sempre que o veículo esteja parado em fila de trânsito, mesmo sem segurança.",
+      "Depois de o veículo estar completamente parado e quando a abertura da porta não constitua perigo.",
+      "Apenas depois de o motor ser desligado, independentemente do local."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Os passageiros devem entrar e sair pelo lado esquerdo do veículo. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "É proibido entrar ou sair antes de o veículo estar completamente parado (art. 54.º, n.º 1). O condutor e os passageiros também devem confirmar que abrir a porta ou sair não constitui perigo para si nem para os outros utentes (art. 55.º, n.º 5)."
   }
 ];

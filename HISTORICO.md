@@ -1,7 +1,164 @@
+## Revisões adicionais — Exames 21, 24, 29 e 30 — VALIDADAS POR CI (2026-12-03)
+
+- E21Q13 passou a avaliar a colocação correcta do cinto de três pontos, distinta das consequências do uso incorrecto em E13Q12.
+- E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), distinto da cedência a veículos em sentido contrário em E11Q6.
+- E29Q17 passou a avaliar quando é seguro movimentar uma vítima ferida, distinto da protecção do local do acidente em E18Q7.
+- E30Q7 passou a avaliar a postura do tronco apoiado no encosto, distinta do ajuste dos braços e pernas em E22Q10.
+- Imagens e ordem original das alternativas preservadas. CI `Validar exames` run `47111948567` SUCCESS; 80 candidatos semânticos permanecem, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+
+## FE-015 — Preview actualizado para validação manual — READY (2026-12-03)
+
+- Vercel deployment `dpl_Fcj56huWwG9XkqZ3wYFUSjd7iTy7` está READY, commit de deployment `d89547d280b2b83cfb247fbd600e1e0c1c2e9161`.
+- Alias estável da branch `plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app` confirmado na lista de aliases do deployment; corresponde ao domínio autorizado já registado em `docs/firebase/README.md`.
+- O HTML da aplicação respondeu HTTP 200 e inclui os 51 scripts de exames, `distribuicao-global.js`, `planos.js` e Firebase Auth/Firestore. Isto confirma entrega do HTML e referências, não execução interactiva no browser.
+- A validação automatizada FE-015 passou no CI `47111948567`. A validação visual/interactiva manual continua pendente do proprietário no alias estável. Não houve alteração de domínios Firebase nem publicação em produção.
+
+## Revisões adicionais — Exames 16, 20, 21, 24, 26 e 30 — VALIDADAS POR CI (2026-12-03)
+
+- E16Q5: uso do colete reflector antes de sair para colocar o triângulo, distinto do equipamento que o veículo deve transportar em E11Q5.
+- E20Q18: limite de 100 km/h fora das localidades para automóveis ligeiros de passageiros com reboque (art. 33.º, n.º 1), distinto de E15Q24.
+- E21Q2: redução de velocidade e aumento da distância de segurança em faixa molhada, distinto de E17Q3.
+- E24Q25: correcção jurídica para «a menos de 5 metros das passagens», conforme art. 50.º, n.º 1, al. d). E26Q18: proibição nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f).
+- E26Q3: idade mínima de 18 anos para categoria B (art. 130.º, n.º 2, al. b), distinta da sanção por conduzir sem habilitação em E20Q10.
+- E30Q9: automóvel ligeiro da categoria B — peso bruto até 3 500 kg e lotação até nove lugares, incluindo o condutor (arts. 109.º e 127.º), distinto das regras de reboque em E22Q7.
+- Imagens e ordem original das alternativas preservadas. CI `Validar exames` run `47111948567` SUCCESS; 84 candidatos semânticos permanecem, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+
+## Revisões adicionais de duplicações — Exames 16, 17, 20, 22, 23, 29 e 30 — VALIDADAS POR CI (2026-12-03)
+
+- E16Q6: atenção a peões, ciclistas e veículos a entrar/sair em contexto urbano, distinta da intensidade de trânsito em E11Q21.
+- E17Q22: cedência a peão em cadeira de rodas que iniciou a travessia, alinhada com a imagem original e distinta da posição para virar à esquerda em E9Q15.
+- E20Q5: finalidade dos sinais sonoros (art. 27.º, n.º 1), distinta da manutenção em E9Q22. E20Q22: reacção segura ao vento lateral, distinta do efeito do vento em E9Q11.
+- E22Q14: cedência perante obstáculo (art. 41.º, n.º 3), distinta do cruzamento sem segurança em E18Q23. E22Q17: posição correcta do encosto de cabeça, distinta da necessidade de ajuste em E20Q8.
+- E23Q9: condução geral em nevoeiro, distinta da utilização de máximos em E21Q19.
+- E29Q20: cedência a veículo prioritário (art. 66.º, n.º 1); E29Q23: imobilização segura ao abandonar o veículo (art. 49.º, n.º 5); E29Q25: momento/segurança de entrada e saída (arts. 54.º e 55.º).
+- E30Q8: distância de travagem, distinta do campo visual/fadiga em E9Q16. E30Q17: locais onde a marcha-atrás é proibida (art. 48.º, n.º 4), distinta da forma de executar a manobra em E19Q8.
+- Ordem original das alternativas e chaves do APK preservadas; imagens preservadas. CI `Validar exames` run `47111948567` SUCCESS; 93 candidatos semânticos permanecem, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+
+## DADOS-025 / DADOS-028 — Diferenciação de duplicações nos Exames 24 e 27 — EM CURSO (2026-12-03)
+
+- E24Q14 passou a testar os limites da categoria B quando o reboque excede 750 kg (art. 127.º, n.º 1), enquanto E22Q7 mantém a regra até 750 kg.
+- E24Q16 passou a testar peso bruto (tara + carga transportável), enquanto E19Q3 mantém tara (peso do veículo em vazio).
+- E27Q9 passou a testar a função suplementar do airbag; E22Q23 mantém o risco de usar airbag sem cinto.
+- E24 e E27 mantiveram a ordem original das alternativas e as chaves do APK; mapas actualizados e imagens preservadas.
+- CI `Validar exames` run `47111948567` SUCCESS: 106 candidatos semânticos E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+
+## DADOS-024 — Revisão de duplicações no Exame 23 — EM CURSO (2026-12-03)
+
+- E23Q5 foi reformulada para avaliar limites de motociclos simples (50 km/h dentro e 90 km/h fora das localidades), diferenciando-se dos limites de automóveis ligeiros em E17Q17 (art. 33.º, n.º 1).
+- E23Q7 foi reformulada para avaliar a resposta a nível de líquido de travões abaixo da marca MIN, diferenciando-se da manutenção e substituição periódica do fluido em E25Q8.
+- Imagens preservadas; mapa actualizado; distribuição das respostas correctas A=6/B=8/C=4/D=7.
+- CI `Validar exames` run `47111948567` SUCCESS; auditoria de duplicações reduziu a lista a 111 candidatos semânticos em E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+
+## DADOS-013 — Complemento pedagógico do Exame 12 — EM CURSO (2026-12-03)
+
+- Q25 especificada: a grávida deve usar a faixa inferior sob o abdómen, ajustada às ancas, e a diagonal entre os seios e sobre o ombro. A resposta anterior «com o cinto bem colocado» era vaga.
+- Base legal geral: Código da Estrada, art. 87.º, n.º 1. Orientação de segurança: HealthLink BC e AAFP. Chave B mantida; distribuição A=6/B=6/C=6/D=7; imagem preservada.
+- Código: `data/exames/exame12.js`; mapa: `docs/referencias-exames/exame12-mapeamento.md`. CI após esta alteração ainda em execução.
+
+## FE-015 — Validação automatizada dos planos, tentativas e fluxo completo — VALIDADA POR CI (2026-12-03)
+
+- CI `Validar exames` run `47111948567` SUCCESS.
+- Testes confirmaram Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada `exams: 50`, embaralhamento independente por tentativa, persistência de ordem/respostas/progresso/prazo, retoma, revisão pós-submissão e nova ordem na tentativa seguinte.
+- Também passaram validador oficial, auditoria de estilo, identificação de duplicações, testes da barra inferior/PDFs e build Netlify.
+- A confirmação visual/interactiva pelo proprietário continua pendente: o último Preview READY disponível é o commit antigo `c92670c`, não o código validado. Não declarar FE-015 integralmente encerrada até existir Preview actualizado e confirmação manual.
+- Não houve merge, publicação de produção, alteração de preços, activação ePay Live ou publicação de regras Firebase reais.
+
+## Revisão pedagógica/jurídica e duplicações — Exames 14, 25 e 32 — EM CURSO (2026-12-03)
+
+- **Exame 14 (DADOS-015):** Q9 corrigida para pressão directa sobre hemorragia externa intensa e pedido de ajuda; Q11 reformulada para avaliar efeito do sono na atenção; Q19 reformulada para avaliar limites de reboque da categoria B. Duplicações E14Q11/E24Q9 e E14Q19/E29Q1 diferenciadas. Distribuição A=6/B=6/C=6/D=7; quatro respostas correctas são a alternativa única mais longa. Mapa actualizado; Q5 e sinais visuais continuam pendentes.
+- **Exame 25 (DADOS-026):** E25Q20 reformulada para avaliar cedência de passagem a peões que já iniciaram a travessia da via de destino quando o condutor vira à direita (art. 39.º, n.º 1, al. f)), distinguindo-a das perguntas sobre posição e segurança geral da manobra. Distribuição A=6/B=6/C=6/D=7; imagem preservada.
+- **Exame 32:** E32Q20 reformulada para avaliar a obrigação de parar quando as barreiras da passagem de nível estão atravessadas ou em movimento (art. 67.º, n.º 2), diferenciando-a da passagem sem barreiras em E5Q23.
+- **Exame 13 (DADOS-014):** Q3 passou a avaliar a sinalização antecipada da manobra (art. 23.º, n.º 1), distinguindo-a da cedência de passagem em E39Q19. Q14 mantém a distinção entre planeamento de pausas e resposta imediata à fadiga em E22Q5.
+- Mapas actualizados em `docs/referencias-exames/exame14-mapeamento.md`, `exame25-mapeamento.md`, `exame32-mapeamento.md` e `exame13-mapeamento.md`. Nenhuma imagem ou sinal foi alterado.
+- CI `Validar exames` run `47111948567` SUCCESS após as últimas reformulações de E13Q3 e E25Q20. Sintaxe, validador oficial, auditoria de estilo, auditoria de duplicações, fluxo de planos/tentativas, PDFs e build Netlify passaram.
+- Tarefas DADOS-014, DADOS-015, DADOS-026 e DADOS-086 permanecem abertas; a integração/redistribuição de sinais fica para o final da Fase 2.
+
+## DADOS-014 — Revisão pedagógica e jurídica parcial do Exame 13 — EM CURSO (2026-12-03)
+
+- Reformuladas perguntas para situações mais claras e explicações mais úteis; corrigidas alternativas repetidas/malformadas e a gralha da Q17.
+- Distribuição das respostas correctas A=7/B=6/C=6/D=6; auditoria local: nenhuma resposta correcta é a única alternativa mais longa.
+- Q14 foi diferenciada de E22Q5: planeamento de pausas regulares vs resposta imediata à fadiga.
+- Referências legais registadas no mapa E13. Q23 foi esclarecida: o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013 estabelece a regra geral do banco traseiro; o art. 87.º, n.º 5, al. b), do Código da Estrada prevê a excepção limitada quando o automóvel não dispõe de banco traseiro ou de cintos nesse banco.
+- Sinais/marcas não foram alterados; a validação visual fica para o final da Fase 2.
+- Código: `data/exames/exame13.js`; mapa: `docs/referencias-exames/exame13-mapeamento.md`; relatório: `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
+- Commits de trabalho: `c92670c`, `9405853`, `5f5a5cf`, `ba86d09`, `03b6400`, `eb967e9`. CI `Validar exames` run `47111948567` SUCCESS após as alterações da Q23. A tarefa permanece aberta apenas para a revisão restante e a validação visual dos sinais adiada.
+
+## DADOS-073 — Revisão pedagógica e jurídica do Exame 46 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram contextualizadas como situações de classificação e utilização de veículos; artigos mantidos no mapa, não no texto do candidato.
+- Corrigida a Q3: um veículo com peso bruto de 3 700 kg é automóvel pesado, mesmo com lotação reduzida.
+- Respostas A=6/B=6/C=6/D=7; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Mapa actualizado.
+- CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-077 — Revisão pedagógica e jurídica do Exame 50 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de contravenções, sanções e procedimentos; artigos mantidos no mapa, não no texto do candidato.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Mapa e conteúdo preservados sem imagens.
+- CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-078 — Revisão pedagógica e jurídica do Exame 51 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Corrigidos temas desalinhados e completada a rastreabilidade das Q8, Q9, Q13 e Q15; sem alteração de imagens.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Corrigido falso positivo do auditor que contava «artigos» como citação jurídica.
+- CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-071 — Revisão pedagógica e jurídica do Exame 44 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de condução, sem artigos nem citações do Código no texto apresentado ao candidato; as referências permanecem no mapa.
+- Corrigida a chave da Q15: a resposta correcta é a opção que exige assinalar a entrada de gado e utilizar caminhos ou serventias destinados a esse fim.
+- Respostas correctas A=6/B=7/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Imagens preservadas.
+- CI `Validar exames` run `47096194546` SUCCESS; auditoria de duplicações: zero perguntas completas exactamente iguais e zero candidatos lexicais entre Exames 31–51.
+
+## DADOS-075 — Revisão pedagógica, jurídica e de duplicações do Exame 48 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reescritas como situações de condução, sem artigos no texto apresentado ao candidato; a fundamentação permanece no mapa de rastreabilidade.
+- Corrigida a sobreposição de Q2 com E10Q3 e de Q9 com E16Q1: Q2 avalia a excepção de reparação simples necessária à marcha; Q9 avalia a orientação vertical do triângulo, enquanto Q8 trata da distância de colocação.
+- Corrigidas as referências de Q2/Q3 para os arts. 90.º, n.ºs 3 e 4; mapa completo actualizado. Campos de imagem preservados.
+- Respostas correctas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos.
+- CI `Validar exames` run `47096002648` SUCCESS; auditoria de duplicações: zero perguntas completas exactamente iguais e zero candidatos lexicais entre Exames 31–51.
+
+## DADOS-076 — Revisão pedagógica, jurídica e de duplicações do Exame 49 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de condução, sem artigos no texto apresentado ao candidato; a fundamentação permanece no mapa.
+- Q2 passou a avaliar a decisão segura de não conduzir depois de consumir álcool, evitando repetir o limiar legal do Exame 8. Q14 passou a testar a proibição de marcha-atrás/inversão em auto-estrada, evitando repetir a saída pela via de desaceleração.
+- Respostas correctas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Campos de imagem preservados.
+- CI `Validar exames` run `47096002648` SUCCESS; auditoria de duplicações: zero perguntas completas exactamente iguais e zero candidatos lexicais entre Exames 31–51.
+
+## DADOS-062 — Equilíbrio da extensão das alternativas do Exame 1 — CONCLUÍDA (2026-12-03)
+
+- Foram reformuladas 17 alternativas apenas na linguagem, preservando enunciados, respostas correctas, índices, sentido jurídico, explicações, imagens e ordem das perguntas.
+- Auditoria de estilo no CI `Validar exames` run `47093649822` SUCCESS: nenhuma resposta correcta é a única alternativa mais longa no Exame 1; as posições e o conteúdo foram preservados.
+- A tarefa foi retirada de `data/exames/PENDENTE.md`. O mapa do Exame 1 e as associações de imagens que ainda carecem de reconciliação pertencem à revisão global de conteúdo/sinais, não a esta tarefa de extensão das alternativas.
+
+## DADOS-067 — Reformulação pedagógica do Exame 40 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas foram reescritas como situações de condução e as explicações passaram a ensinar o comportamento sem citar artigos ou diplomas. As referências legais e a competência avaliada por pergunta permanecem no mapa de rastreabilidade.
+- Distribuição das respostas correctas: A=7, B=6, C=6, D=6. Nenhuma resposta correcta é a única alternativa mais longa; os 25 enunciados têm situação contextual e não contêm citações legais.
+- Foram preservadas as 20 associações de imagem oficiais que já existiam antes da reformulação; as cinco perguntas sem imagem mantiveram `imagem: null`. Não foi feita nova integração nem redistribuição de sinais, respeitando a decisão do proprietário de deixar essa tarefa para o final da Fase 2.
+- GitHub Actions `Validar exames` run `47093649822` SUCCESS no commit `b04b4d811163dd09f71d20b66dfc5506a94ccfb6`: redistribuição global, assinaturas, fluxo completo, validador oficial, auditoria de estilo, auditoria de duplicações, documentos e build passaram.
+- A comparação semântica com os restantes exames continua integrada na auditoria global; a conclusão desta tarefa não declara concluída a revisão de duplicações dos 51 exames.
+
+## GER-031 — Leitores internos dos documentos — CONCLUÍDA (2026-12-03)
+
+- Confirmação do proprietário: os leitores internos dos **Sinais de Trânsito** e do **Código da Estrada** já tinham sido validados anteriormente.
+- A pendência antiga sobre o leitor dos Sinais foi retirada de `PENDENTE.md`; não se repetem testes já confirmados pelo proprietário.
+- Esta conclusão refere-se apenas aos leitores dos documentos. A integração/redistribuição de sinais nas perguntas dos exames continua adiada para o final da Fase 2.
+
 # HISTÓRICO — o que já foi feito
-- DADOS-084 — CONCLUÍDA — Claude-SINAIS-31-39-B (2026-11-29): fecho dos sinais nos Exames 31 a 39, a pedido do dono (29/11/2026: sinal só onde é necessário). Assumida com autorização expressa do dono; a reserva anterior de Claude-SINAIS-31-39 (29/11 08:18 UTC) não teve nenhuma entrega. Foram lidas, uma a uma, as 32 perguntas opcionais deixadas por DADOS-080, DADOS-081 e DADOS-083. Leva sinal (M2, ficheiro já existente) o Exame 39 P15 e P18, em que o sinal de paragem obrigatória é o objecto de que depende a resposta; as outras 30 ficam sem imagem (14 são regras gerais, 9 porque o sinal revelaria a resposta, 7 porque não nomeiam um sinal concreto ou nomeiam dois). Decisão e motivo de cada pergunta em `docs/auditorias/sinais-exames-31-39.md` (novo). Só o campo `imagem` do Exame 39 mudou; mapas dos Exames 31, 32, 33 e 39 actualizados (deixam de dizer «a decidir pelo dono»). Estado final dos sinais nos Exames 31 a 38: 31 (P14), 32 (P9, P14, P17, P19, P21), 33 (P4, P9, P10), 36 (P13) e 37 (P11, P15, P20) integrados; 34, 35 e 38 não precisam. Nada fica em curso nestes exames quanto a sinais. Testado: `scripts/validar-exames.js` (51 ficheiros, 0 problemas); auditor de estilo sem alterações; coerência entre o relatório e os ficheiros dos Exames 31 a 39 (as 32 decisões batem com o estado real); teste de fluxo do Exame 39 no simulador de DOM (12 imagens; passa com as alterações e falha sem elas), não num navegador real. POR CONFIRMAR PELO DONO: J109 (Exame 37 P11) e G66 (Exame 37 P20); se a P9 do Exame 32 e a P4 do Exame 33 passam a dizer «o sinal da imagem». A reserva DADOS-034 (conteúdo do Exame 33) continua «em curso» desde 13/11 com «teste de navegador e revisão profissional pendentes»; não foi fechada aqui por falta de prova dessa revisão. Nota: `scripts/testar-fluxo.js` continua a falhar no `main` (exame 42 bloqueado sem login), igual com e sem esta tarefa.
-- DADOS-081 — CONCLUÍDA — Claude-SINAIS-32-33 (2026-11-22): sinais do PDF nas perguntas que precisam deles dos Exames 32 e 33, a pedido do dono. Análise das 50 perguntas: recebem imagem o Exame 32 (P9 paragem obrigatória M2; P14, P17 e P21 semáforo; P19 cancela D67) e o Exame 33 (P4 paragem obrigatória M2; P9 e P10 semáforo); as restantes não precisam de sinal. Reutilizados os ficheiros já extraídos do PDF a 600 ppp na DADOS-079 (`M2-paragem-obrigatoria-pdf.png`, `temp-semaforo-tres-luzes.png`, `D67-cancela-pdf.png`), sem criar cópias; as páginas 52, 20 e 24 do PDF foram conferidas visualmente. Só o campo `imagem` foi alterado (enunciados, alternativas, respostas e explicações intactos) e os mapas dos Exames 32 e 33 foram actualizados. Perguntas opcionais não tocadas, a decidir pelo dono: Exame 32 P4, P5, P8, P16, P18, P22 e P25; Exame 33 P11, P18, P24 e P25. Também a decidir: se a P9 do Exame 32 e a P4 do Exame 33 passam a dizer «o sinal da imagem», como na DADOS-079. Testado: `scripts/validar-exames.js` (51 ficheiros, 0 problemas), auditor de estilo (sem alterações nas linhas dos Exames 32 e 33) e teste de fluxo dos Exames 32 e 33 no simulador de DOM (passa com as alterações e falha sem elas). Nota: `scripts/testar-fluxo.js` falha no `main` limpo na secção FE-012 («O exame só deve começar depois do login», Exame 42), com e sem esta tarefa. A reserva DADOS-034 (Exame 33) continua EM CURSO no PENDENTE apesar de o exame estar publicado (`277ea65`); falta o dono fechá-la.
-- DADOS-079 — CONCLUÍDA — Claude-SINAIS-47 (2026-11-22): imagens de sinais extraídas de `original/referencia/sinais.pdf` (600 ppp, sem legenda) nas perguntas que precisam delas dos Exames 45–51. Exame 47: Q17, 18, 19, 20, 23, 24, 25 (sinais temporários A64–A76). Exame 51: Q2, 15, 16 (semáforo), Q14 (cedência M1), Q19 (cancela D67), Q24 (paragem obrigatória M2). Exame 49: Q10 e Q11 (auto-estrada G74). Exames 45, 46, 48 e 50 não precisam de sinal (48: o triângulo de pré-sinalização é equipamento do veículo e não consta do PDF). Nomes `temp-*` para os sinais temporários, porque os códigos A64–A76 repetem códigos de outros quadros. A rever em DADOS-074: Exame 47 Q25 (opção certa fala em «mudança brusca de direcção» para o A75, que o PDF chama «Atrelado de balizamento»). Mapas dos Exames 47, 49 e 51 actualizados.
+
+- FE-012 — CONCLUÍDA — auditoria ChatGPT (2026-11-27): confirmada a navegação pública do catálogo e a exigência de autenticação ao seleccionar um exame. `app.js` guarda o número do exame em `localStorage`, encaminha o visitante para `#/entrar` e, após autenticação Firebase e carregamento da subscrição, retoma exactamente `#/exame/{n}`. Cancelamento limpa a selecção pendente. `scripts/testar-fluxo.js` cobre catálogo público, redireccionamento, preservação do Exame 42, cancelamento, Google, registo/login por email, retoma e logout. CI `Validar exames` run 45949323808 — SUCCESS. O proprietário confirmou manualmente no Preview o percurso completo. Sem merge ou deploy de produção.
+
+- FE-013 — CONCLUÍDA — auditoria ChatGPT (2026-11-27): confirmada na branch `feat/firebase-full-migration` a persistência local isolada por exame de `n`, pergunta actual (`i`), respostas (`resp`) e prazo absoluto (`fim`). O reload recupera a tentativa sem reiniciar os 60 minutos; o cronómetro desconta o tempo decorrido e a tentativa é submetida automaticamente se expirar durante a ausência. Dados inválidos são tratados sem bloquear a aplicação. `scripts/testar-fluxo.js` cobre recuperação após 30 minutos, pergunta/resposta preservadas, 29:59 restantes, expiração offline e estado corrompido; CI `Validar exames` run 45949323808 — SUCCESS. O proprietário confirmou manualmente no Preview que actualizar durante o exame regressa ao mesmo exame e mantém a contagem a partir do prazo original. Limite: recuperação apenas no mesmo navegador/dispositivo; não sincroniza tentativas entre dispositivos nem substitui validação de prazo no servidor. Sem merge ou deploy de produção.
+
+- GER-027 — CONCLUÍDA — ChatGPT-ESTRADA-ACCESS1 / auditoria ChatGPT (2026-11-27): o proprietário confirmou a validação manual e a revisão independente da branch `feat/firebase-full-migration` confirmou a lógica de acesso no catálogo e na rota directa. Exames 1–3 gratuitos; Básico 1–25; Completo 1–50; Exame 51 bloqueado; validação de UID, estado, início/fim e carência. `scripts/testar-fluxo.js` cobre ausência de assinatura, limites dos planos, carência, expiração, UID divergente, rota directa e Exame 51; o teste identifica GER-027 como PASSOU. Limite documentado: ficheiros estáticos JS/imagens permanecem acessíveis por URL directo. Sem alteração funcional, merge, deploy de produção ou publicação de regras Firebase.
+
+- DOC-ESTADO-001 — CONCLUÍDA — ChatGPT-ESTRADA-DOC1 (2026-11-27): criada a fonte consolidada `docs/ESTADO-ATUAL.md` e actualizados README, documentação Firebase, ePay, plano de migração e nota de estado em PENDENTE. Registadas as validações manuais do proprietário no Preview (Google login, plano Free, assinatura semanal Sandbox, confirmação/activação, desbloqueio e Exame 27), os workflows CI actuais e a falha conhecida da asserção da imagem do Exame 27. Preservadas as reservas existentes e os registos históricos; sem alterações a código funcional, `main`, regras Firebase ou produção. Commits documentais: `749d798`, `4272f51`, `a883350`, `0ebe462`, `81a5695`, `07b630c`.
+
+- DADOS-001 — CONCLUÍDA — ChatGPT-ESTRADA-SIGNALS1 (2026-11-21): revisão cruzada do Exame 2 com os Exames 3 e 4; eliminada a sobreposição da antiga pergunta 1 sobre excepções de veículos prioritários, substituindo-a por uma situação sobre facilitar a passagem numa via congestionada (Código da Estrada, art. 39.º, n.º 2). Mapa actualizado; preservadas as restantes perguntas e imagens. Exame 2 já integrado em `index.html`; CI `Validar exames` run 44934353829 e `Validar definições` run 44934353814 — SUCCESS; Preview Vercel READY no commit `73589e2`. A pergunta 25 e o Exame 3, pergunta 22, mantêm tema geral próximo (doença/medicação), mas competências distintas: reconhecimento do risco vs. decisão preventiva.
+- GER-028 — CONCLUÍDA — ChatGPT-ESTRADA-PAYFIX1 (2026-11-20): corrigida a activação idempotente ePay. Um pagamento já marcado `paid` deixa de ser confundido com uma subscrição activada; a rotina cria/actualiza `subscriptions/{uid}` quando `subscriptionActivated` ainda não é verdadeiro, e só considera duplicado quando a activação já está confirmada. `/api/payments/status` tenta recuperar activações pendentes mesmo com estado `paid`; a interface só anuncia «já foi activado» após confirmação e mantém consulta automática sem incentivar novo pagamento. Testes de regressão cobrem pagamento `paid` sem subscrição, activação única, callback repetido sem prolongamento duplicado, recuperação no endpoint e mensagem de activação pendente. CI aprovados: [Validar exames](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/44784492897), [Validar definições](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/44784492833) e [Validar integração Firebase](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/44784481598). Preview Vercel READY no commit `f060b7283bf071a77f991e0509118cdd0d4bcb73`, alias estável da branch. Não houve merge, deploy de produção nem nova cobrança.
+- BE-002 / Etapa 2 (verificação independente) — CONCLUÍDA — Claude-DADOS005 (2026-11-17): confirmado que a Etapa 2 já estava concluída por outra sessão. `main` é ancestral da branch (0 atrás, 97 à frente); PR #6 integrada e PR #3 aberta em rascunho, sem merge; dados e mapas dos exames idênticos aos da `main`; Exames 1–51 presentes e ligados; validador 0 problemas; auditor sem avisos nos Exames 34–37; checks do topo da branch todos verdes. Nada foi alterado além deste registo; Etapa 3 não iniciada por esta sessão.
+- GER-021 — CONCLUÍDA — ChatGPT-ESTRADA-3 (2026-11-17): corrigido `scripts/testar-fluxo.js` para simular `Element.closest()`, a relação de descendência e `app.contains()`; acrescentado cenário de clique num descendente do botão de autenticação. A falha inicial da expressão regular do mock foi corrigida antes da validação final. GitHub Actions `Validar exames`, run [43992938585](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/43992938585), passou integralmente: teste de assinaturas, fluxo FE-002, fluxo BE-002, validador oficial e build Netlify. Commits de implementação: `90bc2e3c5b4a58210cc3eb7e52e7e9095ebbb30a` e `2298f05804b36439c2c3fc1c3bdbbb4f989815ab`; reserva e coordenação: `5e01b79aae6adfde415696db87fcf47174044593`. Não foram alterados `app.js`, `index.html`, `config.js`, perguntas, regras Firebase, nem serviços externos; sem merge ou deploy de produção.
 - DADOS-064 — CONCLUÍDA — Claude-DADOS005 (2026-11-16): Exame 37 reescrito em situações ao estilo do APK, sem artigos nem «Segundo o Código»; certa a única mais longa em 4 de 25; posições A7/B6/C6/D6; mapa actualizado com artigos e distâncias conferidos.
 - DADOS-063 — CONCLUÍDA — Claude-DADOS005 (2026-11-16): Exame 36 reescrito em situações, sem artigos nem «Segundo o Código»; certa nunca a única mais longa; posições A7/B6/C6/D6; mapa actualizado. Auditor sem avisos.
 - GER-020 — CONCLUÍDA — Claude-DADOS005 (2026-11-16): a tarefa única DADOS-063 foi dividida em DADOS-063 a DADOS-078, uma por exame (36 a 51), todas LIVRES e com a regra do dono («nunca Segundo o Código», só situações) no `docs/GUIA-PERGUNTAS.md`.
@@ -22,15 +179,15 @@
 - DEF-003 — CONCLUÍDA TECNICAMENTE — ChatGPT-ESTRADA-DEF1 (2026-11-14): adicionados controlos para activar/desactivar avisos locais e enviar uma notificação de teste, com pedido de permissão apenas após clique explícito; estados de HTTPS, navegador não suportado e permissões por conceder/concedida/recusada são tratados. Não há push, notificações em segundo plano nem alertas automáticos de subscrição, pois não existe backend/serviço de push nesta versão. Teste e build serão confirmados pelo GitHub Actions; validação visual pelo dono fica para DEF-008.
 - DEF-004 — CONCLUÍDA TECNICAMENTE — ChatGPT-ESTRADA-DEF1 (2026-11-14): a área Conta e segurança passou a informar claramente que não existe registo, início de sessão nem autenticação; por isso, perfil, palavra-passe, dispositivos e terminar sessão não são apresentados como funções activas. Documentada a persistência local real: resumo das últimas 20 tentativas em localStorage, sem conta nem sincronização, e resultado da sessão em sessionStorage. Sem recolha/edição de dados pessoais fictícia. Teste e build validados no GitHub Actions; validação visual integrada fica para DEF-008.
 - DEF-002 — CONCLUÍDA TECNICAMENTE — ChatGPT-ESTRADA-DEF1 (2026-11-14): implementado selector acessível de tema claro/escuro na página Definições; preferência `estrada.tema` persistida em localStorage e aplicada globalmente à aplicação principal e à página Definições; meta theme-color actualizada; cartões, estados e cores adaptados ao tema escuro. Som e idiomas adicionais continuam explicitamente indisponíveis, sem controlos fictícios. Teste dedicado e build aprovados no GitHub Actions run 43589398555: https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/43589398555. Commits: `761f50f` e `10e86cf`. A validação visual final em telemóvel fica incluída na verificação global DEF-008. Um workflow paralelo de validação dos exames (run 43589331010) falhou numa asserção sobre `modoTesteAcessoPago` em `config.js`, ficheiro não alterado nesta tarefa; não é falha do teste DEF-002.
-
-Não é instrução: serve para consultar e para evitar repetir trabalho. Uma linha por tarefa concluída (ID, data, sessão, o que mudou).
-Os IDs aqui nunca são reutilizados. O detalhe técnico fica no `git log`.
+- DADOS-081 — CONCLUÍDA — Claude-SINAIS-32-33 (2026-11-22): sinais do PDF nas perguntas que precisam deles dos Exames 32 e 33, a pedido do dono. Análise das 50 perguntas: recebem imagem o Exame 32 (P9 paragem obrigatória M2; P14, P17 e P21 semáforo; P19 cancela D67) e o Exame 33 (P4 paragem obrigatória M2; P9 e P10 semáforo); as restantes não precisam de sinal. Reutilizados os ficheiros já extraídos do PDF a 600 ppp na DADOS-079 (`M2-paragem-obrigatoria-pdf.png`, `temp-semaforo-tres-luzes.png`, `D67-cancela-pdf.png`), sem criar cópias; as páginas 52, 20 e 24 do PDF foram conferidas visualmente. Só o campo `imagem` foi alterado (enunciados, alternativas, respostas e explicações intactos) e os mapas dos Exames 32 e 33 foram actualizados. Perguntas opcionais não tocadas, a decidir pelo dono: Exame 32 P4, P5, P8, P16, P18, P22 e P25; Exame 33 P11, P18, P24 e P25. Também a decidir: se a P9 do Exame 32 e a P4 do Exame 33 passam a dizer «o sinal da imagem», como na DADOS-079. Testado: `scripts/validar-exames.js` (51 ficheiros, 0 problemas), auditor de estilo (sem alterações nas linhas dos Exames 32 e 33) e teste de fluxo dos Exames 32 e 33 no simulador de DOM (passa com as alterações e falha sem elas). Nota: `scripts/testar-fluxo.js` falha no `main` limpo na secção FE-012 («O exame só deve começar depois do login», Exame 42), com e sem esta tarefa. A reserva DADOS-034 (Exame 33) continua EM CURSO no PENDENTE apesar de o exame estar publicado (`277ea65`); falta o dono fechá-la.
+- DADOS-079 — CONCLUÍDA — Claude-SINAIS-47 (2026-11-22): imagens de sinais extraídas de `original/referencia/sinais.pdf` (600 ppp, sem legenda) nas perguntas que precisam delas dos Exames 45–51. Exame 47: Q17, 18, 19, 20, 23, 24, 25 (sinais temporários A64–A76). Exame 51: Q2, 15, 16 (semáforo), Q14 (cedência M1), Q19 (cancela D67), Q24 (paragem obrigatória M2). Exame 49: Q10 e Q11 (auto-estrada G74). Exames 45, 46, 48 e 50 não precisam de sinal (48: o triângulo de pré-sinalização é equipamento do veículo e não consta do PDF). Nomes `temp-*` para os sinais temporários, porque os códigos A64–A76 repetem códigos de outros quadros. A rever em DADOS-074: Exame 47 Q25 (opção certa fala em «mudança brusca de direcção» para o A75, que o PDF chama «Atrelado de balizamento»). Mapas dos Exames 47, 49 e 51 actualizados.
 
 ## Antes do protocolo de sessões (sem ID)
 - Primeira versão do site: início, catálogo de 50 exames (3 grátis), página de planos, exame com cronómetro e base PWA.
 - Exame 1 completo com 25 perguntas reescritas (as de demonstração foram removidas).
 - Sinal A17 redesenhado em SVG (`public/sinais/`).
 - `.gitignore` e README com regras do repositório.
+
 
 ## Com ID
 - DADOS-063 — CONCLUÍDA — Claude-DADOS063 (2026-11-16): complemento ao Exame 7 (DADOS-008, concluída por outra sessão), feito sem alterar alternativas, respostas correctas, temas nem ordem. Pergunta 10 corrigida: o enunciado, a explicação e a descrição diziam «braços abertos», mas a fotografia mostra um braço levantado na vertical e o outro estendido na horizontal (a resposta correcta mantém-se). Imagens das perguntas 2, 18 e 20 passam a sinais do PDF a 600 ppp, sem a marca de água do APK (novos `sem-codigo-area-reservada-veiculos-emergencia.png` e `sem-codigo-parque-estacionamento-limitado-60-min.png`; a 20 reutiliza o ficheiro existente). Mapa `docs/referencias-exames/exame7-mapeamento.md`: corrigidos os artigos das perguntas 5 (art. 56.º, n.º 1, e não 52.º) e 24 (art. 20.º, n.º 1, e não 36.º) e registados os artigos confirmados das perguntas 1, 10, 11, 12, 13, 15 e 21. Testado: `scripts/validar-exames.js` (51 ficheiros, 0 problemas) e teste do fluxo completo do Exame 7 no simulador de DOM (passa com a versão nova e falha com a anterior). Por confirmar com o dono: função exacta do INATRO e a frase «as multas podem ser pagas em mais de um local» na pergunta 12; art. 9.º do Regulamento de Sinais a conferir no texto oficial. Nota: `scripts/testar-fluxo.js` já falhava no `main` antes desta tarefa («Google deve permanecer desactivado», efeito da FE-012), sem relação com este trabalho. Aviso de ID duplicado: o número DADOS-063 foi reutilizado horas depois (lote DADOS-063 a DADOS-078, Exames 36 a 51; entrada do Exame 36 por Claude-DADOS005). Esta linha refere-se apenas ao complemento do Exame 7: reserva `0a6308a` e conclusão `9398313`. Cabe ao dono decidir se renumera alguma das duas.
@@ -95,5 +252,258 @@ Os IDs aqui nunca são reutilizados. O detalhe técnico fica no `git log`.
 - DADOS-061 — CONCLUÍDA — Claude-DADOS061 (2026-11-14): extraídos do APK os exames originais 21 a 30 (250 perguntas, 4 posições de alternativa, resposta indicada pelo APK, 250 imagens ligadas pelo mesmo índice), com o extractor `tools/extrair_apk.py`. Âmbito do extractor, dos testes e da documentação alargado a 1–30: ficam recuperados os 30 exames do APK (750 perguntas e 750 imagens) em `original/extraido/`, em que se baseiam os exames 1 a 30 da plataforma (os 31 a 50 são originais). Os JSON dos exames 1 a 20 não mudaram ao voltar a extrair. 8 testes a passar, também numa cópia limpa do remoto. O APK não tem explicações nem tema; respostas por validar. Commits: 114a02e, 4ea94c4, 8865027.
 - DADOS-016 — CONCLUÍDA — Claude-DADOS016 (2026-11-15): Exame 15 (25 perguntas do APK extraídas e adaptadas, 25 imagens, explicações novas) em `data/exames/exame15.js`, mapa em `docs/referencias-exames/exame15-mapeamento.md`, imagens em `public/exames/exame15/`, ligado em `index.html`. Reserva retomada com autorização expressa do dono (Borja), dada nesta conversa; tinha sido transferida para Claude-DADOS005, que deve saltar o Exame 15. Validador sem problemas; simulação no navegador sem erros (nota 16 certas = 12,8/20; revisão com imagem, resposta e explicação). Por validar: painel adicional «noite» da pergunta 2, código da seta luminosa (pergunta 5) e regra legal da pergunta 6; ver o mapa.
 - DADOS-018 (complemento de imagens do Exame 17) — CONCLUÍDO — Claude-DADOS018-sinais (2026-11-15): complementa GER-017/GER-018 sem substituir nada. Acrescentados 4 sinais extraídos do PDF oficial a 600 ppp, com código e designação lidos na legenda: G13 (pergunta 2), F50 (pergunta 24) e dois painéis amarelos sem código impresso (perguntas 12 e 23), que o método de GER-018 não encontrava (painéis e sinais dentro de fotografias). Descrições de todas as 25 imagens do Exame 17 passaram de «Imagem original da pergunta N» para texto descritivo; coluna «Estado da imagem» do mapa actualizada (estava «Pendente») e tabela dos 6 sinais do PDF acrescentada. Só mudaram os campos `imagem` de `data/exames/exame17.js`, 4 ficheiros novos em `public/sinais/`, o mapa e o PENDENTE/HISTORICO. Verificado: validador 0 problemas (51 ficheiros); as 25 imagens do Exame 17 carregam no navegador (cópia de teste). Não verificado: o fluxo completo do exame no navegador (a aplicação exige início de sessão). POR FAZER: o mesmo método para as 43 perguntas de sinais dos Exames 9 a 25 que GER-018 deixou com a imagem do APK.
-- DADOS-083 — CONCLUÍDA — Claude-SINAIS-31-34 (2026-11-27): sinais do PDF nos Exames 31 e 34, a pedido do dono (26/11/2026). Análise das 100 perguntas: o Exame 34 não precisa de sinal; no Exame 31 só a pergunta 14 (semáforo e agente regulador) segue o critério de DADOS-081. A P14 do Exame 31 passou a ter o semáforo de três luzes (Quadro III, pág. 20 do `sinais.pdf`, conferido visualmente), reutilizando `public/sinais/temp-semaforo-tres-luzes.png`. Só o campo `imagem` mudou. Mapa `exame31-mapeamento.md` actualizado. Perguntas opcionais por decidir pelo dono: Exame 31 P10, P19 e P22; Exame 34 P19 a P23 (regras que mencionam lomba, curva, passagem de nível, paragem e passagem de peões, sem pedir o sinal). `node scripts/validar-exames.js` sem problemas (51 ficheiros); P14 verificada num navegador simulado (imagem, descrição e ficheiro), não num navegador real. Verificado à parte, sem relação com esta tarefa: `scripts/testar-fluxo.js` passa a parte do FE-002 mas falha depois (exame 42 bloqueado sem login), tanto com esta alteração como sem ela; e o `app.js` publicado ainda usa o cliente Supabase para a autenticação.
-- DADOS-080 — CONCLUÍDA — Claude-SINAIS-35-39 (2026-11-27): análise dos Exames 35 a 39 e sinais do PDF oficial (`original/referencia/sinais.pdf`, 600 ppp, sem legenda) nas perguntas que precisam deles, só no campo `imagem`: Exame 36 P13 (E12, já existente); Exame 37 P11 (J109), P15 (M5), P20 (G66); Exame 39 P5 (D3), P6 (D46), P8 (M1), P9 (M2), P10 (M3), P11 (M4), P12 (M5), P13 (M6), P21 (M11), P22 (M7+M8). 9 ficheiros novos em `public/sinais/`; tabela dos sinais acrescentada aos mapas dos Exames 36, 37 e 39. Exames 35 e 38 não precisam de sinal (falam de gestos, luzes e passagens de peões como situação, não de um sinal concreto). Verificado: validador 0 problemas (51 ficheiros); as 14 imagens carregam no navegador; enunciados, alternativas e respostas intactos. A CONFIRMAR PELO DONO: J109 (Exame 37 P11) é o único «Paragem de autocarros» do PDF (pictograma castanho); G66 (Exame 37 P20) foi escolhido como exemplo de «reservado a certos veículos». OPCIONAIS NÃO FEITAS (aguardam decisão do dono): Exame 36 P9 (escola), P10 (passagem de peões), P22 (sinal de perigo); Exame 37 P8 (passagem de peões); Exame 38 P15, P16, P19 (passagem de peões); Exame 39 P2, P3, P7 (formas e cores dos sinais), P15, P18, P24 (STOP e paragem obrigatória em geral).
+
+
+## 2026-11-19 — BE-002 / Integração ePay (ChatGPT-ESTRADA-EPAY2)
+- Assumida a continuação da BE-002 com autorização expressa do dono para concluir tarefas pendentes; preservada a migração Firebase já existente na branch.
+- Criado backend ePay em Vercel: checkout por plano com preço definido no servidor, Firebase ID token obrigatório, referência UUID, idempotência local e cabeçalho Idempotency-Key na ePay, callback individual HMAC-SHA256, webhook geral opcional com segredo whsec, consulta de estado à ePay e activação idempotente em Firestore.
+- Subscrições escritas apenas pelo backend em subscriptions/{uid}; acesso do utilizador limitado à própria assinatura; planos de 7/30 dias, com 5 dias de carência nos planos mensais; app.js passou a verificar validade e limite de 25/50 exames quando o modo de testes for desligado.
+- Os botões dos planos pagos deixaram de usar o checkout fixo e passaram a pedir um checkout individual pela API. O link fixo não foi apagado do painel ePay. A documentação oficial informa que links de produtos criados no painel cobram em produção mesmo quando a chave API de teste está configurada; por isso não deve ser usado para testes nem partilhado enquanto não for deliberadamente activado para vendas.
+- As variáveis EPAY_SECRET_KEY e EPAY_WEBHOOK_SECRET foram movidas para Preview da branch feat/firebase-full-migration; os valores não foram lidos, copiados para o Git ou alterados, e Production ficou intocado.
+- Testes actualizados: scripts/testar-epay.js, scripts/testar-assinaturas.js, scripts/testar-fluxo.js e workflow validar-firebase.yml. No commit 491ad9a, Validar exames, Validar definições e Validar integração Firebase passaram (push run 44521620972); o Preview Vercel dpl_AYixpV2uhZV7Q4vXXwDD47Y1VENe ficou READY no alias estável da branch.
+- Não houve merge, deploy de produção, cobrança real, publicação de regras Firestore nem alteração do modo temporário de acesso. A integração permanece em validação até um pagamento sandbox real confirmar o formato da resposta e do callback.
+
+
+- BE-002 — continuação ChatGPT-ESTRADA-EPAY2 (2026-11-19): revisão de segurança do fluxo ePay. A referência UUID da transacção passou a ser gerada exclusivamente no backend (não no browser); o frontend envia apenas o código do plano. O backend exige agora o identificador do pagamento nos avisos, rejeita callbacks e respostas de estado que não correspondam à transacção e valida eventos do webhook geral sem bloquear eventos de vendas alheias à integração ESTRADA. Testes locais/CI: workflows «Validar exames» e «Validar definições» passaram no commit 3281cdd; «Validar integração Firebase» estava ainda a executar o Emulator Suite na última consulta. Preview Vercel do commit 3281cdd ficou READY: https://plataforma-exames-conducao-kza7n5z94-jjb18.vercel.app. Variáveis EPAY_SECRET_KEY, EPAY_WEBHOOK_SECRET e FIREBASE_SERVICE_ACCOUNT_JSON estão registadas no ambiente Preview da branch; os valores permanecem secretos e não foram expostos. Ainda não foi possível verificar o prefixo da chave nem executar um pagamento sandbox autenticado. Próximo passo indispensável: confirmar que EPAY_SECRET_KEY no Preview começa por sk_test_ e realizar um pagamento sandbox no Preview para validar o callback real e a activação da subscrição. Sem merge, deploy de produção, cobrança real ou publicação de regras.
+
+
+- BE-002 — correcção adicional de autenticação (ChatGPT-ESTRADA-EPAY2, 2026-11-19): o registo por email deixou de enviar o hostname temporário da Vercel como `continueUrl` para o Firebase; verificação e recuperação usam agora o handler padrão Firebase, reduzindo a dependência de autorizar cada Preview efémero. O formulário mantém um único campo «Email ou número de telefone», sem atalho separado para telefone. Testes estáticos reforçados em `scripts/testar-firebase.js`. Commits: `5c6eb67` (código), `629f31d` (testes), `dc3d846` (registo de pendências). A confirmação final depende do teste no Preview real; se `auth/unauthorized-domain` persistir, o domínio exacto da aplicação ainda terá de ser autorizado no Firebase Console. Sem merge, deploy de produção ou publicação de regras.
+
+
+- GER-024 / BE-002 — correcção de autenticação por telefone moçambicano — ChatGPT-ESTRADA-AUTH1 (2026-11-19): corrigido bug de regex no frontend que impedia reconhecer números; validação consistente cliente/servidor para exactamente 9 algarismos, prefixos Vodacom 84/85 e Movitel 86/87/88, com normalização E.164 +258; rejeitados números fora dos prefixos, comprimentos incorrectos e números estrangeiros. Testes cobrem os cinco prefixos, formatos nacional/+258/00258, entradas inválidas, hash scrypt e comparação segura. Código integrado na branch `feat/firebase-full-migration`; teste funcional no Preview ainda pendente. Não foram criadas contas reais, expostos segredos, nem feito deploy de produção.
+
+
+- BE-002 — perfil de utilizador e nome no cadastro (ChatGPT-ESTRADA-AUTH1, 2026-11-19): por decisão do dono, o formulário «Criar conta» recolhe primeiro nome obrigatório e sobrenome/apelido opcional, além do identificador email/telefone e palavra-passe com confirmação. «Iniciar sessão» permanece apenas com email/telefone e palavra-passe. O nome é associado ao Firebase Authentication e sincronizado com `users/{uid}` no Firestore; o cabeçalho apresenta o nome do perfil em vez de email/número autenticado. No registo por telefone, os campos são guardados no documento de autenticação do telefone e devolvidos em login, para preservar o nome em sessões futuras. Alterações limitadas ao fluxo de autenticação/perfil, sem modificar exames, assinaturas, preços ou pagamentos. Validação automatizada pendente.
+
+
+- BE-002 — descrições próprias do checkout ESTRADA-JB (ChatGPT-ESTRADA-EPAY2, 2026-11-19): cada plano passou a ter a sua descrição enviada pelo backend à ePay: «ESTRADA-JB — Subscrição Semanal Básica», «ESTRADA-JB — Subscrição Semanal Completa», «ESTRADA-JB — Subscrição Mensal Básica» e «ESTRADA-JB — Subscrição Mensal Completa». A mudança limita-se ao texto do checkout; preços, duração, carência e benefícios dos planos não foram alterados. Testes específicos adicionados; CI e confirmação no Preview ainda pendentes. Sem pagamento, merge ou deploy de produção.
+
+- BE-001 / BE-002 — consolidação da fundação Firebase (ChatGPT-FB-ETAPA1, 2026-11-19): fundação da PR #2 consolidada na branch principal de migração `feat/firebase-full-migration` para evitar integrar duas PRs com os mesmos ficheiros. `firestore.rules` e `scripts/testar-regras-firestore.js` actualizados com validação segura de custom claims telefónicas, isolamento de consultas de pagamentos por UID e testes de permissões positivos/negativos; `.gitignore` reforçado para `.firebaserc`, cache/logs Firebase e ficheiros comuns de service account/Admin SDK; documentação actualizada; BE-001 marcada como concluída/consolidada em `PENDENTE.md`. CI da branch de migração está a validar a consolidação nos runs `44602402122`, `44602416733` e workflows associados; ainda sem resultado final na última consulta. PR #2 mantida em rascunho e assinalada como não integrável separadamente; PR #3 continua a entrega consolidada. Sem merge, deploy de produção ou publicação das regras no Firebase real.
+
+- BE-002 — decisão de conta e assinatura simplificada (ChatGPT-ESTRADA-EPAY2, 2026-11-19): por autorização expressa do dono, o registo por email passa a criar a conta e iniciar sessão sem confirmação obrigatória; login e regras Firestore deixam de exigir `email_verified`, mantendo cada perfil isolado pelo UID e campos permitidos. O registo/login por telefone mantém palavra-passe e custom token, sem SMS/OTP e sem alegar verificação de titularidade. O checkout fixa `uid` e `accountUid` da conta autenticada antes de chamar a ePay; o pagador pode usar M-Pesa de familiar/terceiro. A activação usa sempre a conta que iniciou a compra, nunca o número/titular do meio de pagamento; divergência de UID é rejeitada e transacções antigas com apenas `uid` continuam compatíveis. Actualizados `app.js`, `firestore.rules`, `lib/epay.js`, endpoints de criação/consulta, testes e documentação. Acrescentados `lib/email-validation.js` e `api/auth/email-check.js`, com pré-validação de formato, DNS MX/A/AAAA e lista de domínios temporários; a verificação não prova titularidade e não substitui confirmação. Commits publicados na branch `feat/firebase-full-migration`; CI final e teste sandbox ainda pendentes. Sem deploy de produção, publicação das regras Firebase ou cobrança real.
+
+
+
+## 2026-11-20 — Continuação BE-002 / actualização documental
+- Confirmados os três workflows do commit `171067915212193db3ca64709236fe3efea005f3`: `Validar exames` (44608120969), `Validar definições` (44608121080) e `Validar integração Firebase` (44608121032), todos concluídos com sucesso; o último inclui os testes Auth e Firestore Emulator.
+- Actualizado `README.md` para reflectir as decisões actuais: registo por email com acesso imediato sem confirmação obrigatória, telefone sem SMS/OTP e ePay com backend preparado mas ainda dependente de validação sandbox. Commit documental: `76035d9513f919bd9936d01047c4f6e9f1e01796`.
+- Preview Vercel READY encontrado em `f3820bf`, anterior ao HEAD da branch; não representa a versão actual. Não foi criado novo deployment por causa do rate limit Vercel previamente observado.
+- A variável EPAY_SECRET_KEY está listada no ambiente Preview, mas o conector não revelou o valor nem o prefixo. Não foi iniciado pagamento para evitar risco de cobrança real. Próximo bloqueio externo: confirmar que a chave é `sk_test_` e então executar o pagamento sandbox e validar callback e activação. Sem merge, produção ou publicação de regras Firestore.
+
+
+- Actualização 2026-11-20 — validação CI e chave ePay: no commit `3645d395d942140988828e644bc34d0f73777f44`, os workflows `Validar exames` (44703809913), `Validar definições` (44703809898) e `Validar integração Firebase` (44703809909) concluíram com sucesso. O job Firebase confirmou todos os passos, incluindo testes de API ePay sem chamadas externas, validação de email, configuração Firebase, autenticação por telefone, Auth Emulator e Firestore Emulator. O dono confirmou que a variável `EPAY_SECRET_KEY` no Preview começa por `sk_test_`, pelo que a próxima etapa é testar o checkout sandbox autenticado e confirmar callback e activação automática. Não foi iniciada cobrança, nem feito merge, deploy de produção ou publicação das regras.
+
+- GER-030 — Pulsação do indicador do plano activo — CONCLUÍDA (2026-11-20, ChatGPT-ESTRADA-UI1): a bolinha do selo «PLANO ACTIVO» recebeu uma animação CSS de três pulsações suaves por ciclo, com escala e halo discretos. A animação é aplicada exclusivamente ao selo de plano dentro da validade, identificada pelo aria-label já existente; «EM CARÊNCIA» permanece estático. A regra só é activada em `prefers-reduced-motion:no-preference`, pelo que utilizadores que preferem movimento reduzido não recebem animação. Implementação verificada directamente no GitHub em `public/assinaturas/planos.css` (commit `d01fa0a`). Sem alterações à lógica, planos, preços, pagamentos, autenticação ou restantes componentes; sem merge nem deploy de produção.
+
+
+
+## 2026-11-21 — DADOS-079: auditoria de sinais dos Exames 1–30 (parcial)
+- O PDF oficial `original/referencia/sinais.pdf` foi renderizado integralmente (69 páginas) por GitHub Actions. O workflow `Auditar PDF de sinais` publica folhas de contacto, layout vectorial e recortes PNG a 600 DPI, sem redesenho nem interpolação. A publicação foi serializada com `concurrency` para evitar conflitos de ficheiros binários.
+- Foram confirmadas 25 substituições de imagens em 10 exames: Exames 6, 18, 19, 20, 21, 22, 23, 24, 25 e 30. Os mapas de referência correspondentes foram actualizados. Os novos recortes incluem A1, A8, A18, A19, A37, A46, A51, D79, E12, E19, E37, E50, E51, G26 e G62, todos extraídos directamente do PDF a 600 DPI. O sinal E5 do Exame 30 foi exportado em JPEG de qualidade 96 no caminho legado para manter compatibilidade com o teste E2E.
+- A validação `Validar exames` e `Validar definições` passou no commit `9f345920`. O workflow de auditoria terminou com sucesso no run 44939772077; artefacto `auditoria-pdf-sinais` ID 14720074389.
+- Divergência registada no Exame 19, Q23: o sinal corresponde visualmente a E50, mas o mapa da extracção indica a opção B («Estacionamento proibido») e o JS actual marca A («Paragem e estacionamento proibidos»). A chave não foi alterada. Mantida também a imagem do Exame 6, Q20, até identificar o painel quadrado azul exacto.
+- Fotografias e painéis foram preservados quando o contexto é essencial (por exemplo, painéis adicionais de 60 m/8 km e placas direccionais compostas). Não foram alterados enunciados, alternativas, respostas ou explicações.
+- DADOS-079 permanece EM CURSO: ainda falta concluir a auditoria dos exames cujos ficheiros estão reservados por tarefas activas (Exames 1, 3, 8–16) e verificar os restantes casos sem correspondência exacta. Sem merge, deploy ou produção.
+
+
+- DADOS-079 — continuação directa por ChatGPT-ESTRADA-SIGNALS1 (2026-11-21): após autorização expressa do dono, assumida a execução da auditoria e substituição, sem a deixar apenas reservada. No Exame 5, Q3 (D79), Q9 (E12) e Q12 (G62) passaram para recortes vectoriais oficiais a 600 DPI; os ficheiros antigos foram comparados visualmente e representam os mesmos sinais. Commits: `9163729` (JS) e `bf3d53e` (mapa). Corrigido `scripts/auditar-sinais-pdf.py`: a lista antiga `CROPS` documenta coordenadas em pixels da pré-visualização de 160 DPI, pelo que a extracção passa a usar `render_crop` em vez de interpretar esses valores como pontos PDF; novos recortes recebem sufixo `-600dpi.png`. Workflow `Auditar PDF de sinais` alterado para gerar a lista de recortes confirmados e preservar as imagens geradas ao reconciliar commits concorrentes. Run 44948568082 estava em execução na última consulta. CI `Validar exames` no commit `f2ce87a` falhou no teste E2E do Exame 27, primeira pergunta (`scripts/testar-fluxo.js:220`), antes do validador de exames; não foi alterado conteúdo do Exame 27. DADOS-079 permanece EM CURSO; sem merge, deploy ou produção.
+
+- DADOS-079 — correcção do workflow (2026-11-21): a extracção de 49 recortes terminou com sucesso, mas a primeira publicação falhou por erro de escape no `find -exec`. Corrigido o passo para um ciclo `for` POSIX e alterado o `git add` para incluir todos os ficheiros `*-600dpi.png`. Nova execução do workflow no run 44948692198; estado em curso na última consulta. Nenhuma imagem foi publicada pela tentativa falhada.
+
+
+- DADOS-079 — substituição de sinais do Exame 2 (2026-11-22, ChatGPT-ESTRADA-SIGNALS1): após publicação bem-sucedida dos recortes oficiais a 600 DPI (workflow run 44948692198; commit de extracção `e91dc8c`), seis imagens de sinais do Exame 2 foram substituídas por recortes exactos do PDF: F13 Q2 (p.31), E3 Q8 (p.26), sinal combinado 120 km/h diurno Q9 (p.18), D27 Q20 (p.22), D62 Q22 (p.24) e E50 Q23 (p.29). Não houve alterações a enunciados, alternativas, respostas ou explicações. Actualizados `data/exames/exame2.js` (commit `8ee468b`) e `docs/referencias-exames/exame2-mapeamento.md` (commit `15ed132`). G13 Q13 e placa direccional Q17 mantidos por não haver recorte exacto confirmado/por dependerem do contexto completo. Auditoria DADOS-079 continua EM CURSO.
+
+- DADOS-079 (2026-11-22): extracção vectorial directa do PDF oficial a 600 DPI, com verificação visual e integração nos Exames 1, 2, 5, 7 e 17. Foram usados recortes exactos para G11/E1/E47; F13/E3/G13/D27/D62/E50 e sinal combinado 120 km/h diurno; painel de emergência e parque 60 min; G13, painel N4, A50, alta tonelagem, F50 e A9. O painel com losango 12 do Exame 7 foi preservado por não corresponder ao painel vectorial sem número do PDF. Imagens com legendas ou objectos adjacentes foram recortadas novamente. Confirmada a existência de todos os novos caminhos referenciados nos JS. A auditoria 1–30 permanece em curso.
+
+- DADOS-079 (2026-11-22): adicionados ao extractor os recortes oficiais A47 (PDF p. 5) e G63 (PDF p. 37). Workflow de extracção run `44983205289` em curso; as referências dos Exames 7 e 6 só serão actualizadas após publicação e verificação visual dos ficheiros. Até lá, mantêm-se os recursos anteriores.
+
+- DADOS-079 (2026-11-22): workflow 44983205289 SUCCESS; publicados e conferidos visualmente os recortes A47 (PDF p. 5) e G63 (PDF p. 37). Exame 7 Q22 e Exame 6 Q25 actualizados com os novos recortes 600 DPI; mapas de rastreabilidade actualizados. O utilizador autorizou expressamente concluir substituições de sinais mesmo em exames com reservas de outras sessões, mantendo o âmbito estrito nos sinais dos Exames 1–30.
+
+- DADOS-079 (2026-11-22): substituições adicionais por recortes PDF 600 DPI: Exame 3 Q3 E50, Q6 D63, Q12 D68; Exame 6 Q25 G63; Exame 7 Q22 A47; Exame 15 Q23 E36; Exame 19 Q4 A47; Exame 21 Q14 G11; Exame 26 Q19 G63; Exame 27 Q25 G63; Exame 28 Q8 G63. Mapas de rastreabilidade actualizados nos exames onde existem. Não alterados enunciados, opções, respostas ou explicações. Sinais compostos, placas de destino e imagens de contexto foram preservados quando o recorte isolado não seria equivalente. CI: `Validar definições` passou; `Validar exames` falhou no teste E2E preexistente da primeira pergunta do Exame 27 (`scripts/testar-fluxo.js:220`), antes do validador oficial.
+
+- DADOS-079 (2026-11-22): Exame 8 Q3 G13 e Exame 16 Q23 F13 passaram a usar recortes oficiais a 600 DPI. Corrigida a revisão visual: D68 (Exame 3 Q12) e E36 (Exame 15 Q23) não ficaram aplicados, porque os recortes disponíveis incluem legendas e/ou cortam o sinal; referências revertidas para as imagens originais até nova extracção exacta. Não aceitar recortes incompletos apenas por terem 600 DPI.
+
+- DADOS-079 (2026-11-22): Exame 8 Q3 G13, Exame 16 Q23 F13 e Exame 30 Q1 E5 actualizados com recortes do PDF oficial. Registadas como pendências as correspondências que exigem recorte novo ou dependem de painel/placa contextual (D68 Q12 no Exame 3 e E36 Q23 no Exame 15 ficaram preservados porque os recortes disponíveis cortam o sinal; Exame 9 Q6, Exame 15 Q11/Q12 e restantes painéis/placas compostos listados em `data/exames/PENDENTE.md`).
+
+- DADOS-079 — continuação (2026-11-22, ChatGPT-ESTRADA-SIGNALS1): corrigidas as coordenadas dos recortes do PDF oficial e publicados seis sinais completos a 600 DPI, verificados visualmente: D12 (p. 21), D64 e D68 (p. 24), E36 (p. 28), G27 (p. 36) e G86 (p. 39). Aplicados no Exame 3 Q12 (D68) e Q25 (G27), Exame 9 Q6 (D64) e Exame 15 Q11 (D12), Q12 (G86) e Q23 (E36). Mapas dos Exames 9 e 15 actualizados. Nenhum enunciado, alternativa, resposta ou explicação foi alterado. A auditoria dos restantes sinais dos Exames 1–30 continua EM CURSO; sem merge, deploy ou produção.
+
+
+- DADOS-079 — continuação e verificação (2026-11-22): corrigidas as coordenadas dos recortes D12, D64, D68, E36, G27 e G86 no extractor; workflow `Auditar PDF de sinais` run `44985471327` terminou SUCCESS, incluindo extracção, publicação dos recortes e upload do artefacto de auditoria. Actualizados Exame 3 Q12 (D68) e Q25 (G27), Exame 9 Q6 (D64), Exame 15 Q11 (D12), Q12 (G86) e Q23 (E36), todos com PNG a 600 DPI do PDF oficial. Criado `docs/referencias-exames/exame3-mapeamento.md`; mapas dos Exames 9 e 15 já registam as respectivas imagens. Enunciados, alternativas, respostas e explicações mantidos. A lista antiga de pendências foi complementada em `data/exames/PENDENTE.md`: esses seis itens estão resolvidos; continuam preservados apenas elementos compostos/contextuais sem correspondência exacta. A conclusão global de DADOS-079 ainda depende da revisão integral dos restantes sinais dos Exames 1–30 e da validação de todas as referências e imagens, não apenas deste lote.
+
+
+
+- GER-029 — conclusão (2026-11-27): o dono confirmou manualmente no Web que os PDFs do Código da Estrada e dos Sinais de Trânsito abrem correctamente dentro da aplicação e que o controlo de download no canto superior direito descarrega o próprio ficheiro PDF. Implementação e validação Web concluídas; comportamento específico no APK Android não foi confirmado nesta validação. Estado actualizado para CONCLUÍDA em `PENDENTE.md`. Sem alterações funcionais, merge para `main` ou deploy de produção.
+
+
+- BE-002 — conclusão técnica (2026-11-27): migração Firebase estabilizada na branch `feat/firebase-full-migration`. Corrigido `scripts/testar-fluxo.js` para validar o caminho real da imagem da primeira pergunta dos Exames 26–30, existência do ficheiro e renderização; a CI de exames passou no run 45949323808. Implementada idempotência estável no checkout ePay: o browser persiste uma chave UUID por tentativa/plano, o backend deriva uma referência UUIDv8 por UID + chave, reutiliza a mesma referência na ePay e permite retry após falha ou estado `creating` expirado há mais de 2 minutos. Testes cobrem falha, retry, mesma referência, repetição sem nova chamada ao fornecedor, conflito de plano e nova tentativa; CI Firebase run 45949604987 SUCCESS, incluindo Auth/Firestore Emulator. Regras Firestore revistas e aprovadas no emulador, mas não publicadas no projecto real. Confirmado que os secrets Firebase Admin, telefone e ePay estão limitados ao Preview da branch; valores não foram lidos nem expostos. Preview Vercel READY no deployment `dpl_AH9K5qUVJf5bCQpSm4gLLQZwmVzy`, commit `b3e72828`. Documentos actualizados: README, `docs/ESTADO-ATUAL.md`, plano de migração, documentação Firebase/ePay e PENDENTE. BE-002 marcada CONCLUÍDA em `PENDENTE.md`. PR #3 continua aberta em draft, sem merge. A branch está 663 commits à frente e 2 atrás da `main`; os dois commits pendentes pertencem à DADOS-083 (Exames 31/34) e ficam preservados para sincronização controlada. Não houve alteração da `main`, publicação de regras, deploy de produção, cobrança real ou alteração do projecto Supabase. Antes de produção ainda é necessário confirmar IAM mínimo da service account, publicar regras com autorização, configurar ePay live após aprovação e concluir auditorias de lançamento.
+
+- GER-012 — CONCLUÍDA (2026-11-27, ChatGPT-6): criada a nomenclatura oficial da plataforma em `docs/GUIA-NOMENCLATURA.md`; alinhados os nomes visíveis «Código da Estrada», «Sinais de Trânsito», «Resultado do exame», «Revisão do exame» e «Ajuda e suporte»; a regra «exame/exames» foi ligada ao README e às regras do projecto. Acrescentados testes automáticos para os rótulos principais. Preservados nomes técnicos, rotas internas e referências históricas; não foram criadas funções ainda indisponíveis. Sem alterações à `main`, merge ou deploy de produção.
+
+- FE-002 — CONCLUÍDA — ChatGPT-6 (2026-11-27): regularização documental após confirmação expressa do proprietário de que a validação visual no Preview foi concluída. A implementação existente apresenta submissão manual/automática, nota de 0,8 por resposta, limiar de 18/20, contagens de certas/erradas/em branco, semáforo gráfico e revisão pedagógica das perguntas. Os testes de fluxo reforçados cobrem 25/0/0, 23/2/0 (18,4) e 22/3/0 (17,6), incluindo a distinção entre resposta seleccionada e correcta. CI `Validar exames`, run `45949323808`, SUCCESS. Removida a reserva antiga e transferida a tarefa de `PENDENTE.md` para este histórico. Sem alteração funcional nesta regularização, sem merge ou deploy de produção.
+
+- FE-008 — CONCLUÍDA — ChatGPT-6 (2026-11-27): regularização após confirmação do proprietário de que a navegação visual foi validada. A implementação contém ícones SVG para os destinos funcionais, o item placeholder sem acção e o menu hambúrguer responsivo com estado ARIA e fecho após selecção. O CI histórico `Validar exames`, run `43498563745`, terminou SUCCESS; a confirmação visual do proprietário completa a validação pendente. Removida a reserva antiga de ChatGPT-ESTRADA-8 e transferida a tarefa para o histórico. Sem alterações funcionais nesta regularização, sem merge ou deploy de produção.
+
+- FE-011 — CONCLUÍDA — auditoria ChatGPT (2026-11-27): integração dos Exames 26–30 confirmada na branch. `index.html` carrega os cinco ficheiros antes de `app.js`; cada ficheiro contém 25 perguntas e referências de imagem; os mapas de rastreabilidade dos Exames 26–30 estão presentes. O teste de fluxo e a validação de exames passaram no CI `Validar exames`, run `45949323808`, SUCCESS, incluindo a correcção da asserção do caminho de imagem para os Exames 26–30. A tarefa foi retirada de `PENDENTE.md` e registada aqui; não se declara revisão jurídica independente nem se alteram perguntas nesta regularização. Sem merge ou deploy de produção.
+
+
+- FE-010 — implementação inicial (2026-11-27, ChatGPT-7): por pedido expresso do proprietário, iniciada a integração da demonstração aprovada «From BORJA» na abertura real da plataforma. Criado `splash.css`, isolando os estilos e preservando a composição, cores, tipografia e movimentos da página `preview-from-borja.html`; actualizado `index.html` para apresentar o ecrã sobre a aplicação e removê-lo após a animação, respeitando `prefers-reduced-motion`. A aplicação continua a inicializar por baixo do splash. Não foi alterado `app.js`, o fluxo de autenticação, navegação, exames, planos ou preços. Commits iniciais: `21307d9` (CSS), `f15f1e4` (HTML) e `f8d0148` (reserva/documentação). Estado ainda EM CURSO, à espera de CI, Preview READY e validação visual do proprietário; sem merge ou deploy de produção.
+
+
+- FE-014 — implementação inicial (2026-11-27, ChatGPT): uniformizadas as acções dos cinco cartões de subscrição. O plano pago válido da conta mantém o círculo seleccionado, recebe o selo «PLANO ACTIVO» e apresenta o botão desactivado «Plano activo»; durante a carência, indica «Plano em carência». Os restantes planos pagos passam a apresentar «Mudar para [plano]», e o Free apresenta «Aceder aos exames gratuitos» sem cancelar nem desmarcar a subscrição paga. Antes de iniciar uma mudança, é apresentada confirmação com plano actual, plano de destino, preço, duração e informação de que a alteração só ocorre após pagamento aprovado, preservando e acrescentando o período restante conforme o comportamento actual do backend. Acrescentados testes ao componente para o estado activo, carência, confirmação/cancelamento e preservação da selecção ao aceder ao Free. Commits: `97545a5`, `2f03de6`, `a248410`, `019691e`, `77a32ad`. Preview Vercel READY no commit `019691e`; deploy-preview Netlify SUCCESS. CI de testes automatizados e validação visual pelo proprietário ainda por confirmar. Sem alterações a preços, benefícios, duração, backend, `main` ou produção.
+
+- FE-014 — validação visual pelo proprietário (2026-11-27): o utilizador confirmou com capturas de ecrã que a conta com Semanal Básico activo apresenta correctamente o círculo seleccionado, o selo «PLANO ACTIVO» e o botão «Plano activo»; os outros planos pagos apresentam «Mudar para [plano]» e o Free «Aceder aos exames gratuitos». A implementação cobre também os planos mensais e a confirmação antes de mudar de plano. Mantém-se pendente apenas a confirmação do CI automatizado. Sem alterações a preços, duração, backend, `main` ou produção.
+
+- FE-010 — CONCLUÍDA (2026-11-27, ChatGPT-7): regularização final após confirmação visual expressa do proprietário e verificação do CI. A animação «From BORJA» está integrada na primeira abertura da aplicação; mantém a composição, tipografia, cores e movimentos aprovados, remove o overlay no fim, inicializa a aplicação por baixo, limita a apresentação à primeira abertura da sessão do separador e respeita `prefers-reduced-motion`. O proprietário confirmou que a animação integrada está correcta e pediu para a manter sem alterações. CI: `Validar exames` run `45995490018` SUCCESS; `Validar definições` run `45995281493` SUCCESS; `Validar integração Firebase` run `45995490243` SUCCESS, incluindo os testes Firebase Emulator. Preview Vercel READY no commit `9e6c09a237fb953b49f9b6ea8afa26c608b6893c`; commit documental posterior `0a98c683c3b584e374e6b051aa9202f5f84b9da5` também com Vercel SUCCESS; Netlify deploy-preview SUCCESS. Removida a tarefa de `PENDENTE.md` e preservada a demonstração isolada `preview-from-borja.html`; botão «Repetir animação» permanece apenas na demonstração. Sem alterações a autenticação, navegação, exames, planos ou preços; sem merge para `main` ou deploy de produção.
+
+
+## FE-014 — Coerência dos cartões e acções de subscrição — CONCLUÍDA (2026-11-27)
+- Nos cinco cartões, o estado visual acompanha a subscrição real: o plano pago activo apresenta selecção, selo «PLANO ACTIVO» e botão desactivado «Plano activo»; os outros planos pagos apresentam «Mudar para …»; o Free mantém «Aceder aos exames gratuitos» sem cancelar nem desmarcar a assinatura paga; o estado de carência tem indicação própria.
+- A mudança para outro plano pago pede confirmação com plano actual, destino, preço, duração e preservação do período restante. Cancelar mantém a assinatura e não inicia checkout; a alteração só ocorre após pagamento aprovado.
+- O proprietário confirmou visualmente o comportamento dos cartões em 2026-11-27.
+- Corrigida a asserção automatizada que verificava preço/duração errados na mudança para Semanal Básico (50 MT, 7 dias) e a ordem de inicialização da lista de cartões alternativos em `scripts/testar-assinaturas.js`.
+- CI `Validar exames`, run [46061776718](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/46061776718), SUCCESS: sintaxe, componente de assinaturas, fluxo completo dos exames, validador oficial, barra inferior/PDFs e build Netlify.
+- Alterações sem mudança de preços, benefícios, duração dos planos, backend de pagamentos, `main` ou produção.
+
+## DADOS-058 — Auditoria de duplicações nos Exames 40–51 — CONCLUÍDA (2026-11-29)
+- Âmbito: comparação cruzada dos Exames 40–51 entre si e com os Exames 31–39. Não foram encontrados enunciados exactamente iguais entre os Exames 40–50; as semelhanças textuais próximas foram revistas como regras distintas, incluindo a regra especial de circulação de veículos pesados em auto-estrada (E49Q21) face à posição geral de circulação em vias com várias faixas (E31Q4).
+- Exame 51: substituídas as perguntas 1, 2, 7, 12, 14, 16, 18, 19, 21, 24 e 25 para remover repetições detectadas com os Exames 32, 33, 38, 42, 43, 44, 48 e 49. A segunda revisão ajustou novamente Q7, Q14, Q16 e Q24. O exame mantém 25 perguntas, quatro alternativas, uma resposta correcta por pergunta e distribuição A=7/B=6/C=6/D=6. O mapa pergunta-a-pergunta foi actualizado; as perguntas substituídas têm base legal indicada no mapa e foram confrontadas com a republicação do Código da Estrada do INATRO.
+- Verificação final: a comparação textual não encontrou duplicações fortes entre o Exame 51 e os Exames 31–50. CI Validar exames run 46250486204 — SUCCESS; CI Validar integração Firebase run 46250486231 — SUCCESS. Preview Vercel READY no deployment dpl_BzXBz91PnyZwT5byjbGnQELJKSmS. Implementação na branch feat/firebase-full-migration; sem alterações a main, produção ou pagamentos Live.
+- Fora do âmbito desta tarefa, a auditoria 31–39 entre si identificou pares duplicados/fortemente semelhantes: E32Q17/E33Q9, E33Q4/E39Q18, E33Q13/E39Q20, E35Q13/E35Q23 e E38Q8/E38Q9. Não foram alterados aqui; devem ser tratados separadamente e coordenados com DADOS-034 (Exame 33) e as tarefas LIVRE DADOS-065/066 (Exames 38/39).
+- A Etapa 5 global permanece PARCIAL: a revisão semântica de exames 1–8 e 15–16 e a resolução das duplicações 31–39 continuam pendentes.
+
+## DADOS-065 — Reformular o Exame 38 (situações, sem artigos) — CONCLUÍDA (2026-11-29)
+- As 25 perguntas passaram a apresentar situações do quotidiano; as explicações ensinam a conduta sem citar artigos ou diplomas. A base normativa permanece no mapa de rastreabilidade, incluindo a autorização exigida para cortejos na via pública.
+- Mantidos os temas e a ordem das 25 perguntas; clarificada a excepção de segurança quanto ao lado da faixa. Distribuição das respostas: A=6, B=6, C=7, D=6, sem padrão cíclico.
+- Auditoria scripts/auditar-estilo.js 38: artigos=0, «Segundo o Código»/expressões equivalentes=0, resposta correcta como única mais longa=3 (limite 6). Validador estrutural e workflow Validar exames run 46261527081 SUCCESS no commit 530a1e16.
+- Fontes oficiais do Código da Estrada (INATRO), arts. 5.º, 22.º, 32.º e 102.º–107.º, registadas no mapa. Sem alterações a imagens, regras de pontuação, tempo, pagamentos ou main.
+
+
+## DADOS-084 — Redistribuição global e auditável das 1.275 perguntas pelos 51 exames — EM VALIDAÇÃO (2026-12-01)
+- Criado `data/exames/distribuicao-global.js`: distribuição global determinística, com seed fixa, mantendo os 51 ficheiros de origem intactos e cada pergunta como objecto indivisível. Cada novo exame contém 25 perguntas; a distribuição tem 14–15 perguntas com imagem e mistura aleatoriamente as posições.
+- O mapa `EXAMES_DISTRIBUIDOS_ORIGENS` identifica para cada pergunta a origem exacta (exame e posição); `EXAMES_POR_ORIGEM` permite reconstruir o conteúdo original. O teste específico confirma 1.275 origens únicas, 759 perguntas com imagem, 516 sem imagem, ausência de perdas/duplicações, igualdade integral dos objectos e reprodutibilidade.
+- `app.js` passou a guardar a origem em novas tentativas (estado v3) e a reconstruir estados antigos v1/v2 e revisões antigas a partir dos bancos originais. A ordem de cada tentativa continua fixa após reload.
+- GitHub Actions `Validar exames` run 46687425066 SUCCESS: teste de distribuição, migração de tentativas antigas v2 e revisão de resultados antigos, retoma de novas tentativas v3, validador dos 51 exames (0 problemas), documentos/PDFs e build de publicação passaram. Preview Vercel READY no commit 05414fb: https://plataforma-exames-conducao-dpza6r5rj-jjb18.vercel.app.
+- Próximo passo: verificação visual/funcional pelo proprietário no Preview. A tarefa permanece EM VALIDAÇÃO até essa confirmação. Sem alterações a `main` ou produção.
+
+
+## DADOS-082 — Auditoria e integração de imagens oficiais nos enunciados com códigos de sinais — EM CURSO (2026-12-01)
+- Retomada a pedido do dono após captura do Preview: a pergunta original do Exame 40 P8, redistribuída para Exame 3 P4, mostra «sinal E12» com número 60 mas não tem imagem.
+- A auditoria dos 51 ficheiros-fonte confirmou outros grupos de perguntas sem imagem: Exame 39 P7 (D75–D79) e P15 (M2); Exame 40 P5–P13 e P15–P25 (sinais E/F); Exame 41 P3–P10 e P12–P24 (marcas O/P/R); Exame 42 P24 (A64); Exame 47 P21–P22 (A70–A72). O inventário será validado antes da integração final.
+- O PDF-fonte está em `original/referencia/sinais.pdf`; existem 158 imagens em `public/sinais/`, mas a imagem E12 disponível mostra 80 e não serve para a pergunta que apresenta 60. A imagem deve corresponder exactamente ao sinal e ao número referidos.
+- Regra de preservação: alterar apenas `imagem` e documentação de rastreabilidade; manter intocados enunciados, alternativas, resposta correcta, explicação, tema e dificuldade. Não criar desenhos genéricos quando o PDF fornece o sinal oficial.
+- Próximos passos: completar inventário e correspondência código/página, extrair apenas imagens em falta, integrar sem duplicar ficheiros existentes, executar validador/CI e confirmar visualmente no Preview. Sem alterações à `main` ou produção.
+
+
+## DADOS-082 — Integração transversal de sinais oficiais e correcção de inconsistências — IMPLEMENTAÇÃO EM VALIDAÇÃO (2026-12-01)
+- Auditados os 51 exames; as lacunas de imagem por código foram localizadas nos Exames 39, 40, 41, 42 e 47. Os outros exames não apresentaram referências explícitas a códigos sem imagem associada.
+- Extraídos do PDF oficial `original/referencia/sinais.pdf` os recortes em falta, a 600 DPI e sem legendas. Reutilizados os assets oficiais já existentes. Os mapas de rastreabilidade dos cinco exames foram actualizados.
+- Corrigidos os conflitos: E12 passou de 60 para 80 km/h (PDF p.26); E23 passou de 3,5 m para 4,42 m e o veículo do cenário de 3,8 m para 4,50 m (PDF p.27); a pergunta de verificação obrigatória passou de R10 para R11 (PDF p.65); A75/A76 foram corrigidos para atrelado de balizamento/seta luminosa (PDF p.7).
+- Criado snapshot `data/exames/perguntas-legado-dados082.js` e actualizado `app.js` para preservar perguntas antigas em tentativas/resultados anteriores às correcções. Novas tentativas usam dados corrigidos e estado v4.
+- Distribuição global actualizada para versão 2: 806 perguntas com imagem, 469 sem imagem; cada exame recebe 15 ou 16 imagens. Teste funcional run 46699695729 SUCCESS antes do último complemento O6/O7 e do novo teste que verifica todos os códigos e caminhos de imagem; aguarda-se a CI final.
+- Sem alterações à `main` ou produção. Próximo passo: confirmar CI final, Preview e validação visual pelo proprietário.
+
+
+## DADOS-082 — Recorte O6/O7 e verificação de caminhos de imagem — EM VALIDAÇÃO (2026-12-01)
+- O workflow `Auditar PDF de sinais` run 46699987722 terminou SUCCESS e publicou `public/sinais/O6-O7-linhas-descontinuas-abrandamento-aceleracao-600dpi.png`, recorte conjunto das duas marcas do PDF oficial (página 59). A pergunta 8 do Exame 41 usa agora o comparativo O6/O7.
+- O inventário `public/sinais/` contém 99 ficheiros PNG a 600 DPI; os recortes DADOS-082 foram extraídos do PDF-fonte, sem legendas, e verificados visualmente.
+- `scripts/testar-distribuicao-global.js` foi reforçado para exigir imagem em todas as perguntas com código explícito de sinal/marca e confirmar que todos os caminhos de imagem existem. A CI final foi accionada pela actualização de `data/exames/PENDENTE.md`.
+
+- **GER-032 — Plano mestre e histórico contínuo das oito fases — CONCLUÍDA (2026-12-03, ChatGPT-6).** Criada a pasta `docs/ACOMPANHAMENTO/` com roteiro vivo das oito fases, histórico permanente e instruções de continuidade entre sessões. O plano distingue implementação, validação do proprietário, bloqueios e autorização; define como retirar etapas concluídas sem apagar a memória do projecto. Publicado na branch `feat/firebase-full-migration`; ver commit desta actualização e leitura remota dos três ficheiros.
+
+
+## FE-001 — Responsividade Web — CONCLUÍDA (2026-12-03)
+
+- Âmbito concluído: adaptação automática da versão Web a dimensões e orientação do ecrã; ecrãs estreitos, menu/cabeçalho, catálogo, cartões de planos, imagens flexíveis, tabelas com scroll interno, alvos de toque, foco visível, PDFs e disposição do exame com imagem em orientação horizontal.
+- Confirmação do proprietário: em 03/12/2026 confirmou que as restantes verificações visuais e funcionais da responsividade já estão comprovadas e não precisam de ser repetidas. O teste do Exame 42 será feito separadamente por ser uma questão do fluxo de acesso/planos, fora do âmbito FE-001.
+- Verificação estática de `styles.css`: estrutura CSS equilibrada; viewport; foco visível; alvos de toque mínimos de 44 px; breakpoints 600/360 px; imagens flexíveis; tabelas com scroll interno; orientação horizontal; `prefers-reduced-motion` — todos aprovados.
+- Preview Vercel READY antes do encerramento: deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`; alias estável da branch preservado. Não houve alteração à `main`, merge ou publicação de produção.
+- A falha E2E do Exame 42 no run `46276241018` foi executada sobre `origin/main` e não é evidência de defeito responsivo. O diagnóstico do acesso ao Exame 42 fica separado na FE-015, sem alterar ficheiros reservados.
+- Documentação da auditoria actualizada; FE-001 removida de `PENDENTE.md`; conclusão registada neste histórico e no plano mestre.
+
+
+## 2026-12-03 — DADOS-068 — Exame 41 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos ou fórmulas como «Segundo o Código».
+- Preservadas as 23 imagens existentes; as perguntas 1 e 2 continuam sem imagem. Nenhuma integração ou redistribuição de sinais foi feita.
+- Distribuição das respostas correctas: A=6, B=6, C=7, D=6. Auditor de estilo: 0 referências a artigos, 0 enunciados curtos, 4 respostas correctas com maior comprimento único (limite 6).
+- Mapa de rastreabilidade actualizado: distribuição, imagens, comparação entre exames e correcção da marca R11 na pergunta 21.
+- Evidência: commit `421e7a88fdc4`; GitHub Actions [Validar exames run 47094300241](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47094300241) SUCCESS.
+
+
+## 2026-12-03 — DADOS-076 — Exame 49 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=7/B=6/C=6/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única alternativa mais longa e 0 enunciados curtos.
+- Q2 mantém-se distinta de E8Q6: avalia a decisão segura de não conduzir após consumir álcool, enquanto E8Q6 avalia o limite legal. Q14 passou a testar a proibição de marcha atrás/inversão na auto-estrada, sem repetir a saída pela via de desaceleração do Exame 32.
+- Campos de imagem preservados; mapa de rastreabilidade actualizado.
+- Evidência: commit `7f854fba9281`; GitHub Actions [Validar exames run 47095737179](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47095737179) SUCCESS.
+
+
+## 2026-12-03 — DADOS-075 — Exame 48 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=7/B=6/C=6/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única alternativa mais longa e 0 enunciados curtos.
+- Q2 passou a testar a imobilização segura do veículo quando as luzes avariam numa auto-estrada; Q9 passou a testar a posição vertical do triângulo, distinta da distância de colocação e da visibilidade; Q25 foi reformulada sem referência ao Código no enunciado.
+- Campos de imagem preservados; mapa de rastreabilidade actualizado.
+- Evidência: commit `be730f0650a6`; GitHub Actions [Validar exames run 47096002648](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096002648) SUCCESS.
+
+
+## 2026-12-03 — DADOS-072 — Exame 45 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações como situações do dia-a-dia, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=6/B=6/C=7/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 2 respostas correctas como única alternativa mais longa (limite 6) e 0 enunciados curtos.
+- Preservados os temas e a ordem das 25 perguntas; nenhuma imagem foi alterada. O mapa de rastreabilidade foi actualizado com a competência e a base legal de cada pergunta.
+- Evidência: commit `74cc123918d1`; GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS.
+
+
+## 2026-12-03 — DADOS-066 — Exame 39 — CONCLUÍDA
+
+- As 25 perguntas e explicações mantêm formato de situações práticas, sem artigos no texto apresentado ao candidato; fundamentação jurídica fica no mapa.
+- Corrigidas as sobreposições e repetições: Q18 avalia a cedência de passagem dos velocípedes aos veículos a motor, com a excepção legal de saída de propriedade particular (art. 40.º, n.º 2); Q20 avalia a prioridade aos veículos sobre carris (art. 40.º, n.º 3); Q14 mantém a entrada na rotunda.
+- Mapa de rastreabilidade actualizado para Q18 e Q20; preservadas as 12 associações de imagem e não alterados campos imagem. A integração de sinais continua adiada para o final da Fase 2.
+- Auditor de estilo: 0 artigos, 0 «Segundo o Código», 6 respostas correctas como única alternativa mais longa (limite 6), 0 enunciados curtos; distribuição A=5/B=7/C=7/D=6.
+- Evidência: GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS; auditoria transversal sem candidatos restantes entre os Exames 31–51.
+
+
+## 2026-12-03 — DADOS-085 — Auditoria transversal de duplicações nos Exames 31–51 — CONCLUÍDA
+
+- A comparação semântica manual e as correcções eliminaram as sobreposições confirmadas nos exames novos; o Exame 33 reservado e os Exames 1–30 do APK não foram alterados.
+- Foram revistas as questões E31Q16; E32Q5/Q7/Q15/Q17/Q22; E35Q5; E38Q16; E39Q18/Q20; E48Q2/Q9; E49Q14. E49Q2 foi mantida por avaliar uma competência diferente do limite legal de álcool.
+- Mapas E31, E32, E35, E38, E39, E48 e E49 actualizados; imagens e sinais não foram integrados nem redistribuídos.
+- CI [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS: zero candidatos lexicais restantes entre os Exames 31–51. Os 182 candidatos concentrados nos Exames 1–30 não são duplicações confirmadas e foram separados para classificação manual em DADOS-086.
+
+
+## 2026-12-03 — DADOS-069 — Exame 42 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas em situações práticas e reescritas as 25 explicações sem referências a artigos no texto apresentado ao candidato; a fundamentação legal ficou no mapa.
+- Corrigidos os enunciados e o mapa de rastreabilidade das perguntas 1, 12 e 24 para reflectir os temas efectivamente presentes: fiscalização dos sinais (art. 6.º), altura dos semáforos (art. 20.º, n.º 8) e raquetas/bandeirolas A64 (art. 13.º, n.º 4, al. a)).
+- Alternativas ajustadas para evitar que a correcta seja a única mais longa; distribuição mantida A=7/B=7/C=6/D=5. Auditor de estilo: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa, 5 enunciados curtos.
+- Imagem A64 da pergunta 24 preservada; não foram alteradas imagens ou sinais.
+- Evidência: GitHub Actions [Validar exames run 47098712926](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098712926) SUCCESS; validador dos 51 exames sem problemas.
+
+
+## 2026-12-03 — DADOS-074 — Exame 47 — CONCLUÍDA
+
+- As 25 perguntas foram contextualizadas e as 25 explicações reescritas em linguagem pedagógica, sem artigos nem fórmulas como «Segundo o Código» ou «nos termos do Regulamento».
+- Corrigida a explicação da Q25 para reflectir que o A75 é atrelado de balizamento usado na sinalização de posição, indicando mudança brusca de direcção, e que o A76 é seta luminosa; a pergunta passou a avaliar a identificação dos dois dispositivos.
+- Corrigida a Q14 para uma situação prática e removida a referência normativa do enunciado. O mapa foi actualizado: Q17–Q25 usam as imagens A64–A76 já integradas; Q1–Q16 não têm imagem.
+- Distribuição A=7/B=6/C=6/D=6; auditor de estilo: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 4 enunciados curtos. Fontes legais dos arts. 10.º–15.º do Decreto n.º 51/2009 mantidas no mapa.
+- Imagens e sinais preservados; não foi executada integração/redistribuição de sinais nesta etapa.
+- Evidência: GitHub Actions [Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS; validador dos 51 exames sem problemas.
+
+
+## 2026-12-03 — DADOS-070 — Exame 43 — CONCLUÍDA
+
+- As 25 perguntas e explicações foram reformuladas como situações do quotidiano, sem artigos nem fórmulas como «Segundo o Código»; as bases legais ficam no mapa.
+- Mapa actualizado: Q17 inclui a restrição de uso das luzes de nevoeiro e Q18 corresponde à regra do art. 97.º, n.º 2.
+- Distribuição A=7/B=6/C=6/D=6; auditor de estilo no CI: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 0 enunciados curtos.
+- Evidência: GitHub Actions [Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS; validador dos 51 exames sem problemas. O Preview READY conhecido no branch já contém o Exame 43 revisto; não foi feito teste visual novo nesta execução.
+
+
+## 2026-12-03 — Reconciliação documental — Mapa do Exame 1 criado
+
+- Criado docs/referencias-exames/exame1-mapeamento.md, com rastreabilidade das 25 perguntas entre o extracto APK e o código ESTRADA, chaves e imagens actuais.
+- Confirmadas referências legais no Código da Estrada para Q5, Q8, Q9, Q12, Q13, Q18–Q20 e Q22–Q24; referências aos sinais A17, G11, E1, N21, D16, H4, E47 e N34 ficam registadas no Regulamento de Sinais de Trânsito.
+- Q7 mantém correspondência exacta da marca de lomba por confirmar no PDF oficial. As 13 perguntas sem imagem no código ficam assinaladas para reconciliação; as 12 associações existentes foram preservadas.
+- Inventário actualizado: 51 ficheiros de exame e 51 mapas. Nenhuma imagem ou sinal foi alterado; a integração/redistribuição de sinais continua adiada para o final da Fase 2.
+- Evidência: CI Validar exames run 47099273424 SUCCESS no commit b0e68c3.

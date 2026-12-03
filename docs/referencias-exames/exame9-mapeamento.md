@@ -1,12 +1,12 @@
 # Exame 9 — mapa de rastreabilidade (DADOS-010)
 
-Conteúdo elaborado a partir de `original/extraido/exame9.json`. Por decisão do responsável do projecto, a revisão legal foi dispensada nesta fase. As respostas correctas seguem a chave extraída do APK e não representam validação jurídica independente.
+Conteúdo elaborado a partir de `original/extraido/exame9.json`. A revisão pedagógica e jurídica foi iniciada em 03-12-2026; a pergunta 4 foi reformulada e validada com base nos artigos 16.º, n.º 2, e 29.º, n.º 1. As restantes perguntas mantêm a chave do APK e aguardam classificação em DADOS-086.
 
 ## Estado
 - 25 perguntas estruturadas, com quatro alternativas preenchidas.
 - Distratores novos acrescentados às alternativas D vazias da extracção.
 - Explicações pedagógicas incluídas.
-- Imagens pendentes para uma etapa posterior; ainda não associadas no JavaScript.
+- Imagens associadas no JavaScript; a pergunta 6 usa o recorte oficial D64 extraído do PDF de sinais (página 24).
 - Exame ainda não ligado à aplicação, conforme a sequência definida.
 
 ## Respostas
@@ -16,7 +16,7 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. Por decisão do
 | 1 | A | A | Chave mantida. |
 | 2 | B | B | Chave mantida. |
 | 3 | B | B | Distrator D acrescentado. |
-| 4 | C | C | Chave mantida. |
+| 4 | C | C | Reformulada para prevenção geral; arts. 16.º, n.º 2, e 29.º, n.º 1. Imagem original preservada. |
 | 5 | C | C | Distrator D acrescentado. |
 | 6 | C | C | Distrator D acrescentado. |
 | 7 | B | B | Distrator D acrescentado. |
@@ -43,4 +43,4 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. Por decisão do
 - As perguntas 1 e 18 usam o mesmo enunciado genérico, mas têm imagens e conteúdos de sinalização distintos na fonte.
 - As perguntas 3, 5, 6, 7, 10, 12, 13, 17, 19, 21 e 25 tinham a alternativa D vazia; foi acrescentado um distrator.
 - Não foram acrescentados artigos nem valores de coimas.
-- Fonte: `original/extraido/exame9.json`; imagens originais previstas em `original/extraido/imagens/exame9/`.
+- Fonte: `original/extraido/exame9.json`; o recorte D64 da pergunta 6 está em `public/sinais/D64-sinal-pdf-600dpi.png` (PDF oficial, p. 24).

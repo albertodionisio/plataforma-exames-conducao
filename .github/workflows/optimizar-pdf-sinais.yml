@@ -1,0 +1,50 @@
+name: Optimizar PDF dos Sinais de Trânsito
+
+# GER-031: execução só manual. O PDF é quase todo vectorial, por isso a compressão de
+# imagens (Ghostscript) não reduz o tamanho; o script reduz a precisão dos desenhos.
+# Nunca altera original/referencia/sinais.pdf.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: optimizar-pdf-sinais
+  cancel-in-progress: false
+
+jobs:
+  optimizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@v4
+        with:
+          ref: feat/firebase-full-migration
+          persist-credentials: true
+
+      - name: Instalar ferramentas PDF
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y qpdf poppler-utils
+          python3 -m pip install --disable-pip-version-check pikepdf
+
+      - name: Gerar PDF optimizado
+        run: python3 scripts/optimizar-pdf-sinais.py original/referencia/sinais.pdf public/documentos/sinais-de-transito-otimizado.pdf
+
+      - name: Validar estrutura, 69 páginas e redução
+        run: |
+          qpdf --check public/documentos/sinais-de-transito-otimizado.pdf
+          test "$(pdfinfo public/documentos/sinais-de-transito-otimizado.pdf | awk '/^Pages:/ {print $2}')" = "69"
+          O="$(stat -c%s original/referencia/sinais.pdf)"; N="$(stat -c%s public/documentos/sinais-de-transito-otimizado.pdf)"
+          echo "Original: $O bytes; optimizado: $N bytes"
+          test "$N" -lt "$((O * 75 / 100))"
+
+      - name: Guardar PDF validado na branch de trabalho
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/documentos/sinais-de-transito-otimizado.pdf
+          git diff --cached --quiet && exit 0
+          git commit -m "GER-031: regenerar PDF optimizado dos Sinais"
+          git push origin HEAD:feat/firebase-full-migration

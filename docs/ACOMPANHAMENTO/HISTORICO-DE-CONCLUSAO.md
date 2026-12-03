@@ -1,0 +1,182 @@
+## DADOS-073 — Exame 46 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas contextualizadas; artigos mantidos no mapa. Corrigida a classificação do veículo de 3 700 kg para automóvel pesado.
+- Respostas A=6/B=6/C=6/D=7; auditor de estilo sem alertas. CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-077 — Exame 50 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de contravenções e procedimentos; artigos mantidos no mapa.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas. CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-078 — Exame 51 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa. Temas desalinhados e rastreabilidade das Q8, Q9, Q13 e Q15 corrigidos.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas; falso positivo de «artigos» corrigido no auditor. CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-071 — Exame 44 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Corrigida a chave da Q15, que anteriormente apontava para uma alternativa incorrecta; a resposta agora exige assinalar a entrada de gado e utilizar os caminhos destinados.
+- Respostas A=6/B=7/C=6/D=6; auditor de estilo sem alertas; imagens preservadas. CI `Validar exames` run `47096194546` SUCCESS.
+
+## DADOS-075 — Exame 48 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações convertidas em situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Duplicações E48Q2/E10Q3 e E48Q9/E16Q1 resolvidas; Q2/Q3 fundamentadas nos arts. 90.º, n.ºs 3 e 4; Q8/Q9 distinguem distância e orientação do triângulo.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas; imagens preservadas. CI `Validar exames` run `47096002648` SUCCESS.
+
+## DADOS-076 — Exame 49 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Q2 substituída por decisão preventiva após consumo de álcool; Q14 substituída por proibição de marcha-atrás/inversão em auto-estrada para eliminar duplicações.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas; imagens preservadas. CI `Validar exames` run `47096002648` SUCCESS.
+
+## DADOS-062 — Exame 1: equilíbrio das alternativas — CONCLUÍDA (2026-12-03)
+
+- 17 alternativas reformuladas apenas na linguagem; enunciados, chaves, índices correctos, explicações, imagens e ordem preservados.
+- Auditor de estilo no CI `Validar exames` run `47093649822` SUCCESS: nenhuma resposta correcta é a única alternativa mais longa.
+- O mapa de rastreabilidade do Exame 1 e a auditoria das imagens permanecem assuntos separados da DADOS-062.
+
+## DADOS-067 — Exame 40 reformulado — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram convertidas em situações de condução, sem artigos no texto apresentado ao candidato; o mapa mantém a rastreabilidade normativa.
+- Respostas correctas: A=7/B=6/C=6/D=6; auditor de estilo reportou zero artigos, zero «Segundo o Código», zero respostas correctas como única alternativa mais longa e zero enunciados curtos.
+- As imagens permaneceram inalteradas; a integração de sinais continua adiada para o final da Fase 2.
+- CI `Validar exames` run `47093649822` SUCCESS; a conclusão de DADOS-067 não encerra a revisão de duplicações de todos os 51 exames.
+
+# Histórico de conclusão — ESTRADA-JB
+
+Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e validadas. Não é uma lista de tarefas abertas. Uma etapa só entra aqui quando existe evidência verificável e, quando exigido, confirmação do proprietário.
+
+## Registos de base importados para continuidade
+
+> Estes registos resumem entregas anteriores consultadas no GitHub e na memória de trabalho. Quando um registo histórico mais antigo tiver evidência incompleta, a limitação fica explícita. Não transforma tarefas ainda abertas em concluídas.
+
+### Base funcional e de infraestrutura
+
+- **BE-002 — Migração Firebase e backend ePay — CONCLUÍDA NA BRANCH (não é lançamento em produção).** Firebase Authentication, perfil mínimo Firestore, backend Vercel Functions, ePay Sandbox, callback assinado, associação da subscrição ao UID e testes de Emulator/Sandbox foram implementados. Regras Firebase reais ainda não publicadas; pagamentos Live não activados. Referência operacional: `docs/ESTADO-ATUAL.md` (deve ser actualizado para o HEAD actual).
+- **FE-014 — Coerência dos cartões e acções de subscrição — CONCLUÍDA (2026-11-27).** Registo já existente em `HISTORICO.md`.
+- **DADOS-058 — Auditoria de duplicações nos Exames 40–51 — CONCLUÍDA (2026-11-29) no âmbito definido.** O histórico de origem indica Exame 51 revisto e 11 perguntas substituídas; duplicações 31–39 ficaram fora desse âmbito.
+- **DADOS-065 — Reformulação do Exame 38 — CONCLUÍDA (2026-11-29).** Registo existente em `HISTORICO.md`.
+
+### Experiência Web e documentos — estado de validação
+
+- **FE-001 — Responsividade Web — validação visual do proprietário confirmada; encerramento documental ainda pendente.** O proprietário confirmou que verificou a versão Web no telemóvel em vertical e horizontal e que estava correcta. Não declarar a tarefa formalmente concluída até reconciliar os critérios detalhados e actualizar `PENDENTE.md`, auditoria e histórico.
+- **GER-031 — Leitores internos dos Sinais e do Código da Estrada — CONCLUÍDA (2026-12-03).** O proprietário confirmou que ambos os leitores já tinham sido validados anteriormente. A pendência foi retirada de `PENDENTE.md`. Esta conclusão não inclui a integração/redistribuição de sinais nas perguntas dos exames, que permanece adiada para o final da Fase 2.
+
+### Exames, sinais e distribuição — entregas técnicas em validação
+
+- **DADOS-080 — Integração de imagens dos Exames 36, 37 e 39 — implementação portada para a branch.** Commit de integração anteriormente registado: `fe1161ff961fcf45a15f813fcbac01ea9c4eeb21`; CI histórico aprovado. Permanecem confirmação visual e confirmação das correspondências J109/G66, bem como auditoria oficial do Exame 39. Não concluída.
+- **DADOS-082 — Auditoria transversal e integração de sinais oficiais — implementação e CI registados como concluídos; validação visual/funcional do proprietário pendente.** Exames 39, 40, 41, 42 e 47; correcções confrontadas com PDF oficial; compatibilidade com tentativas antigas. Runs registados: 46702621588 e 46702621658. Não concluída até validação do proprietário.
+- **DADOS-084 — Redistribuição determinística das 1.275 perguntas — implementação e CI registados; validação do proprietário pendente.** 51 exames × 25 perguntas, 1.275 origens únicas, quotas de imagens equilibradas e compatibilidade de tentativas antigas. Runs registados: 46702621588 e 46702621658. Não concluída até validação do proprietário.
+- **FE-015 — Planos completos 1–51 e ordem aleatória por tentativa — implementação e CI anteriores aprovados; validação visual/funcional do proprietário pendente.** Free 1–3, Básicos 1–25, Completos 1–51; persistência da ordem e revisão. Não concluída.
+- **DADOS-066 — Reformulação do Exame 39 — texto reformulado e publicado parcialmente; auditor oficial e sobreposições com Exame 33 ainda por resolver.** Não concluída.
+- **DADOS-079 — Auditoria de sinais dos Exames 1–30 — trabalho parcial histórico; reserva pertence a outra sessão.** Não concluída; requer autorização do proprietário para eventual transferência.
+- **DADOS-034 — Exame 33 — tarefa reservada a outra sessão e com sinal antigo.** Não assumir sem autorização do proprietário; há sobreposições a coordenar com Exame 39.
+
+### GitHub, CI e Preview — fotografia da consulta de 2026-12-03
+
+- Branch de trabalho: `feat/firebase-full-migration`.
+- Commit consultado antes da criação deste acompanhamento: `e6469b15b6baeff3de1dda4392ca2ac17f42a456`.
+- Preview Vercel para esse commit: **READY**, deployment `dpl_HT3KAEDrzwzNBCFuFxh3n7Xm36Lh`; alias estável da branch: `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`.
+- GitHub Actions: `Validar integração Firebase` SUCCESS no commit `e6469b15`; `Validar exames` SUCCESS no commit anterior `95e10375`. Confirmar sempre os runs do HEAD antes de declarar o estado actual.
+- PR #3: aberta, draft, não merged; a consulta indicou `mergeable_state: dirty`, 939 commits e 361 ficheiros alterados. Exige reconciliação e revisão; não fazer merge sem autorização.
+- `main` não foi alterada por este acompanhamento; nenhuma publicação de produção foi efectuada.
+
+## Registos adicionados em 2026-12-03
+
+### 2026-12-03 — Fase 1 / Etapa 1.1 — FE-001 — CONCLUÍDA
+
+- **O que foi concluído:** responsividade da versão Web, incluindo adaptação a ecrãs estreitos e orientação vertical/horizontal, layout de exame com imagem, imagens flexíveis, tabelas, cartões, controlos de toque e foco.
+- **Evidência:** confirmação final do proprietário em 03/12/2026 de que as restantes verificações visuais/funcionais já estão comprovadas; verificação estática CSS aprovada; Preview Vercel READY no deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH` (commit `a018a65b`). A falha do Exame 42 foi separada da responsividade e será testada pelo proprietário no fluxo de acesso/planos.
+- **Documentos/IDs actualizados:** FE-001 removida de `PENDENTE.md`; auditoria `docs/auditorias/interface-movel.md` actualizada; conclusão registada em `HISTORICO.md`; etapa 1.1 retirada do plano activo. Sem alterações a `main`, merge ou produção.
+
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-068 — Exame 41 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos ou fórmulas como «Segundo o Código».
+- Preservadas as 23 imagens existentes; as perguntas 1 e 2 continuam sem imagem. Nenhuma integração ou redistribuição de sinais foi feita.
+- Distribuição das respostas correctas: A=6, B=6, C=7, D=6. Auditor de estilo: 0 referências a artigos, 0 enunciados curtos, 4 respostas correctas com maior comprimento único (limite 6).
+- Mapa de rastreabilidade actualizado: distribuição, imagens, comparação entre exames e correcção da marca R11 na pergunta 21.
+- Evidência: commit `421e7a88fdc4`; GitHub Actions [Validar exames run 47094300241](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47094300241) SUCCESS.
+
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-076 — Exame 49 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=7/B=6/C=6/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única alternativa mais longa e 0 enunciados curtos.
+- Q2 mantém-se distinta de E8Q6: avalia a decisão segura de não conduzir após consumir álcool, enquanto E8Q6 avalia o limite legal. Q14 passou a testar a proibição de marcha atrás/inversão na auto-estrada, sem repetir a saída pela via de desaceleração do Exame 32.
+- Campos de imagem preservados; mapa de rastreabilidade actualizado.
+- Evidência: commit `7f854fba9281`; GitHub Actions [Validar exames run 47095737179](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47095737179) SUCCESS.
+
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-075 — Exame 48 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=7/B=6/C=6/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única alternativa mais longa e 0 enunciados curtos.
+- Q2 passou a testar a imobilização segura do veículo quando as luzes avariam numa auto-estrada; Q9 passou a testar a posição vertical do triângulo, distinta da distância de colocação e da visibilidade; Q25 foi reformulada sem referência ao Código no enunciado.
+- Campos de imagem preservados; mapa de rastreabilidade actualizado.
+- Evidência: commit `be730f0650a6`; GitHub Actions [Validar exames run 47096002648](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096002648) SUCCESS.
+
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-072 — Exame 45 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações como situações do dia-a-dia, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=6/B=6/C=7/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 2 respostas correctas como única alternativa mais longa (limite 6) e 0 enunciados curtos.
+- Preservados os temas e a ordem das 25 perguntas; nenhuma imagem foi alterada. O mapa de rastreabilidade foi actualizado com a competência e a base legal de cada pergunta.
+- Evidência: commit `74cc123918d1`; GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS.
+
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-066 — Exame 39 — CONCLUÍDA
+
+- As 25 perguntas e explicações mantêm formato de situações práticas, sem artigos no texto apresentado ao candidato; fundamentação jurídica fica no mapa.
+- Corrigidas as sobreposições e repetições: Q18 avalia a cedência de passagem dos velocípedes aos veículos a motor, com a excepção legal de saída de propriedade particular (art. 40.º, n.º 2); Q20 avalia a prioridade aos veículos sobre carris (art. 40.º, n.º 3); Q14 mantém a entrada na rotunda.
+- Mapa de rastreabilidade actualizado para Q18 e Q20; preservadas as 12 associações de imagem e não alterados campos imagem. A integração de sinais continua adiada para o final da Fase 2.
+- Auditor de estilo: 0 artigos, 0 «Segundo o Código», 6 respostas correctas como única alternativa mais longa (limite 6), 0 enunciados curtos; distribuição A=5/B=7/C=7/D=6.
+- Evidência: GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS; auditoria transversal sem candidatos restantes entre os Exames 31–51.
+
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-085 — Auditoria transversal 31–51 — CONCLUÍDA
+
+- A comparação semântica manual e as correcções eliminaram as sobreposições confirmadas nos exames novos; o Exame 33 reservado e os Exames 1–30 do APK não foram alterados.
+- Foram revistas as questões E31Q16; E32Q5/Q7/Q15/Q17/Q22; E35Q5; E38Q16; E39Q18/Q20; E48Q2/Q9; E49Q14. E49Q2 foi mantida por avaliar uma competência diferente do limite legal de álcool.
+- Mapas E31, E32, E35, E38, E39, E48 e E49 actualizados; imagens e sinais não foram integrados nem redistribuídos.
+- CI [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS: zero candidatos lexicais restantes entre os Exames 31–51. Os 182 candidatos concentrados nos Exames 1–30 não são duplicações confirmadas e foram separados para classificação manual em DADOS-086.
+
+## Registos adicionados após 2026-12-03
+
+### 2026-12-03 — Fase 2 / Tarefa 2.1 — DADOS-069 — Exame 42 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas em situações práticas e reescritas as explicações sem artigos no texto apresentado ao candidato; fundamentação jurídica mantida no mapa.
+- Corrigidos os enunciados e o mapa das Q1, Q12 e Q24; alternativas equilibradas, sem resposta correcta como única mais longa. Distribuição A=7/B=7/C=6/D=5.
+- Commits de código/documentação: 90b89fe, 3b6f6f2, 9f2700e. Evidência: [CI Validar exames run 47098712926](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098712926) SUCCESS.
+- DADOS-069 removida de data/exames/PENDENTE.md e registada em HISTORICO.md.
+
+### 2026-12-03 — Fase 2 / Tarefa 2.1 — DADOS-070 — Exame 43 — CONCLUÍDA
+
+- Estado reconciliado com o código e o mapa existentes; as 25 perguntas/explicações já estavam reformuladas como situações práticas e sem referências a artigos no enunciado.
+- Auditor de estilo no CI: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 0 enunciados curtos. Distribuição A=7/B=6/C=6/D=6.
+- Evidência: [CI Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS. DADOS-070 removida de data/exames/PENDENTE.md e registada em HISTORICO.md.
+
+### 2026-12-03 — Fase 2 / Tarefa 2.1 — DADOS-074 — Exame 47 — CONCLUÍDA
+
+- Reescritas as 25 explicações e contextualizados os enunciados; removidas referências automáticas a artigos e «Segundo o Código».
+- Q25 clarificada para identificar A75 e A76; a explicação mantém a função do A75 como atrelado de balizamento para sinalização de posição, indicando mudança brusca de direcção, e do A76 como seta luminosa. Q14 contextualizada.
+- Mapa actualizado quanto às imagens A64–A76 e às bases legais. Distribuição A=7/B=6/C=6/D=6; auditor de estilo sem artigos, sem «Segundo o Código» e sem respostas correctas como única mais longa.
+- Commits principais: bf2f341, 38367df, 8551ea9, b3d9cf2, 71079b4, 081bb62, 31105a3. Evidência: [CI Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS.
+- DADOS-074 removida de data/exames/PENDENTE.md e registada em HISTORICO.md.
+
+### 2026-12-03 — Reconciliação documental — Mapa de rastreabilidade do Exame 1 criado
+
+- Criado docs/referencias-exames/exame1-mapeamento.md com as 25 perguntas, origem APK, chaves e imagens actuais; bases legais preenchidas para as questões verificadas.
+- Q7 mantém correspondência exacta da marca de lomba por confirmar; 13 perguntas continuam sem imagem associada no código. Nenhuma imagem ou sinal foi alterado.
+- Inventário actualizado para 51/51 mapas. Commits: 2e271d3, 2694749, 9d8c535. Evidência: [CI Validar exames run 47099273424](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47099273424) SUCCESS.
+
+
+As próximas entradas devem ser acrescentadas no topo desta secção, com data, fase/etapa, ID da tarefa, sessão, commit e evidência de validação. Exemplo:
+
+`### 2026-12-04 — Fase 1 / Etapa 1.1 — FE-001 — CONCLUÍDA`
+
+- O que foi concluído:
+- Evidência: commit, CI, Preview, teste ou confirmação do proprietário.
+- Documentos/IDs actualizados:

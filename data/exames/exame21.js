@@ -23,19 +23,19 @@ window.EXAMES[21] = [
     "numero": 2,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "Quando existe dificuldade na recolha de informação, a velocidade:",
+    "enunciado": "Quando a faixa de rodagem está molhada pela chuva, como deve o condutor adaptar a velocidade?",
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 21",
       "src": "public/exames/exame21/exame21_2.jpg"
     },
     "opcoes": [
-      "Deve aumentar.",
-      "Deve diminuir.",
-      "Deve manter-se, desde que as luzes do veículo estejam ligadas.",
-      "Manter a manobra sem considerar as condições de segurança."
+      "Deve manter a velocidade máxima permitida.",
+      "Deve reduzir a velocidade e aumentar a distância de segurança.",
+      "Deve travar bruscamente sempre que encontrar água.",
+      "Deve aproximar-se do veículo da frente para seguir as suas marcas."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Deve diminuir. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Com a faixa molhada, a aderência diminui e a distância de travagem pode aumentar. O condutor deve reduzir a velocidade e aumentar a distância de segurança."
   },
   {
     "numero": 3,
@@ -221,19 +221,19 @@ window.EXAMES[21] = [
     "numero": 13,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Pode ter consequências num acidente o facto de não levar o cinto de segurança bem colocado?",
+    "enunciado": "Como deve ser colocado o cinto de segurança de três pontos?",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 21",
       "src": "public/exames/exame21/exame21_13.jpg"
     },
     "opcoes": [
-      "Não, se o veículo estiver equipado com airbag.",
-      "Não, o cinto é sempre eficaz.",
-      "Sim, porque pode provocar ferimentos graves.",
-      "Sim, por isso o uso não é obrigatório"
+      "Faixa diagonal por baixo do braço e inferior sobre o abdómen.",
+      "Faixa diagonal atrás das costas e inferior sobre as ancas.",
+      "Faixa inferior ajustada sobre as ancas e diagonal sobre o peito e ombro.",
+      "Faixa inferior sobre o abdómen e diagonal junto ao pescoço."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sim, porque pode provocar ferimentos graves. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A faixa inferior deve ficar ajustada sobre as ancas, e a diagonal deve atravessar o peito e apoiar-se no ombro. O cinto não deve passar por baixo do braço, atrás das costas ou sobre o pescoço."
   },
   {
     "numero": 14,
@@ -241,8 +241,8 @@ window.EXAMES[21] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal de informação?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 14 do Exame 21",
-      "src": "public/exames/exame21/exame21_14.jpg"
+      "descricao": "Sinal G11 de área reservada para automóveis ligeiros, extraído do PDF oficial",
+      "src": "public/sinais/G11-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Área reservada para automóveis ligeiros.",
@@ -376,26 +376,26 @@ window.EXAMES[21] = [
       "Antes de mudar de via de trânsito.",
       "Só depois de percorrer uma distância de 500 metros."
     ],
-    "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Quando termine de mudar de via de trânsito. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "correta": 2,
+    "explicacao": "A luz indicadora deve ser accionada antes de iniciar a mudança de via, com antecedência suficiente para avisar os outros utentes (art. 23.º, n.º 1). A opção A descreve o momento de desligar o indicador, não o de o ligar."
   },
   {
     "numero": 22,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Quais são os princípios gerais de socorrismo?",
+    "enunciado": "Ao alertar os serviços de emergência após um acidente, que informação deve ser transmitida?",
     "imagem": {
       "descricao": "Imagem original da pergunta 22 do Exame 21",
       "src": "public/exames/exame21/exame21_22.jpg"
     },
     "opcoes": [
-      "Prevenir, alertar e socorrer.",
-      "Prevenir, socorrer e evacuar.",
-      "Prevenir, observar e socorrer.",
-      "Prosseguir a marcha sem sinalizar nem proteger o local."
+      "Local exacto, tipo de acidente, número e estado das vítimas e perigos existentes.",
+      "Apenas o nome do condutor envolvido.",
+      "Somente a matrícula do veículo, sem indicar o local.",
+      "A opinião pessoal sobre quem causou o acidente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Prevenir, alertar e socorrer. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Ao alertar os serviços de emergência, deve comunicar com clareza a localização, o tipo de ocorrência, o número e estado das vítimas e os perigos existentes, seguindo as instruções recebidas."
   },
   {
     "numero": 23,

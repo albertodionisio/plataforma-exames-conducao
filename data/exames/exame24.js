@@ -65,11 +65,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_4.jpg"
     },
     "opcoes": [
-      "Conduzir com maior velocidade.",
-      "Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente.",
-      "Só é importante dentro das localidades para ver os peões que se propõem a atravessar a via e também toda a sinalização envolvente.",
-      "Que o condutor observe apenas o veículo que segue à sua frente."
-    ],
+        "Conduzir com maior velocidade.",
+        "Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente.",
+        "Só é importante dentro das localidades para ver os peões que se propõem a atravessar a via e também toda a sinalização envolvente.",
+        "Que o condutor observe apenas o veículo que segue à sua frente."
+      ],
     "correta": 1,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -101,11 +101,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_6.jpg"
     },
     "opcoes": [
-      "Sinalizar a situação utilizando os máximos e médios alternadamente.",
-      "Ligar as luzes de perigo para avistar os outros utentes da via.",
-      "Ligar as luzes de presença para avisar aos outro utentes da via.",
-      "Desligar todas as luzes e continuar a marcha normalmente."
-    ],
+        "Sinalizar a situação utilizando os máximos e médios alternadamente.",
+        "Ligar as luzes de perigo para avistar os outros utentes da via.",
+        "Ligar as luzes de presença para avisar aos outro utentes da via.",
+        "Desligar todas as luzes e continuar a marcha normalmente."
+      ],
     "correta": 1,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ligar as luzes de perigo para avistar os outros utentes da via. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -119,11 +119,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_7.jpg"
     },
     "opcoes": [
-      "Não ultrapassar os 30 km em zonas urbanas.",
-      "Ajustar a velocidade e a trajectória de forma a evitar acidentes.",
-      "Não efectuar manobras que possam colocar em perigo, independentemente dos outros condutores.",
-      "Circular sempre a 40 km/h para evitar ser surpreendido por algum perigo."
-    ],
+        "Não ultrapassar os 30 km em zonas urbanas.",
+        "Ajustar a velocidade e a trajectória de forma a evitar acidentes.",
+        "Não efectuar manobras que possam colocar em perigo, independentemente dos outros condutores.",
+        "Circular sempre a 40 km/h para evitar ser surpreendido por algum perigo."
+      ],
     "correta": 1,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ajustar a velocidade e a trajectória de forma a evitar acidentes. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -137,11 +137,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_8.jpg"
     },
     "opcoes": [
-      "O poder que o Homem tem de dominar a ciência e a técnica.",
-      "A condução de veículos automóveis por longos períodos de tempo.",
-      "O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento.",
-      "A faculdade de num cruzamento não sinalizado, avançar sem observar a regra de prioridade."
-    ],
+        "O poder que o Homem tem de dominar a ciência e a técnica.",
+        "A condução de veículos automóveis por longos períodos de tempo.",
+        "O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento.",
+        "A faculdade de num cruzamento não sinalizado, avançar sem observar a regra de prioridade."
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -155,11 +155,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_9.jpg"
     },
     "opcoes": [
-      "É aconselhável tomar bastante substâncias estimulantes para ficar acordado.",
-      "Deve dormir mais horas para conduzir.",
-      "Não se encontra em perfeitas condições para conduzir.",
-      "O seu estado não tem influência na condução"
-    ],
+        "É aconselhável tomar bastante substâncias estimulantes para ficar acordado.",
+        "Deve dormir mais horas para conduzir.",
+        "Não se encontra em perfeitas condições para conduzir.",
+        "O seu estado não tem influência na condução"
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Não se encontra em perfeitas condições para conduzir. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -169,8 +169,8 @@ window.EXAMES[24] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 10 do Exame 24",
-      "src": "public/exames/exame24/exame24_10.jpg"
+      "descricao": "Sinal E51 de paragem e estacionamento proibidos, extraído do PDF oficial a 600 DPI",
+      "src": "public/sinais/E51-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Paragem e estacionamento proibidos.",
@@ -185,19 +185,19 @@ window.EXAMES[24] = [
     "numero": 11,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "O condutor do veículo amarelo ao mudar de direcção para a direita, a quem deve ceder a passagem?",
+    "enunciado": "Para mudar de direcção à direita, como deve o condutor posicionar o veículo antes da manobra?",
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 24",
       "src": "public/exames/exame24/exame24_11.jpg"
     },
     "opcoes": [
-      "Apenas aos condutores que se apresentem pela direita.",
-      "Aos que circulam em sentido contrário e pretendam seguir em frente ou mudar de direcção para a esquerda.",
-      "A todos os condutores que circulem pela via transversal.",
-      "Só os condutores que circulam em sentido contrário e sigam em frente"
+      "Aproximar-se da margem esquerda e executar a manobra no trajecto mais curto.",
+      "Aproximar-se, com a devida antecedência, da margem direita e efectuar a manobra no trajecto mais curto.",
+      "Aproximar-se do eixo da via e executar a manobra no trajecto mais longo.",
+      "Manter-se no centro da faixa e ocupar a via contrária."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Aos que circulam em sentido contrário e pretendam seguir em frente ou mudar de direcção para a esquerda. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Para mudar de direcção à direita, o condutor deve aproximar-se, com a necessária antecedência, da margem direita da faixa de rodagem e efectuar a manobra no trajecto mais curto (art. 45.º, n.º 1)."
   },
   {
     "numero": 12,
@@ -209,49 +209,49 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_12.jpg"
     },
     "opcoes": [
-      "Errado.",
-      "Certo.",
-      "Depende do clima.",
-      "Certo, em todas as situações e sem necessidade de observar a via."
-    ],
+        "Errado.",
+        "Certo.",
+        "Depende do clima.",
+        "Certo, em todas as situações e sem necessidade de observar a via."
+      ],
     "correta": 1,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Certo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
     "numero": 13,
-    "tema": "Circulação e manobras",
+    "tema": "Cobertura do seguro de responsabilidade civil",
     "dificuldade": "média",
-    "enunciado": "Que veículos devem ter o seguro de responsabilidade civil para transitar na via pública?",
+    "enunciado": "Depois de uma colisão, o proprietário do veículo causador tem seguro obrigatório de responsabilidade civil automóvel. Que tipo de prejuízo se destina a indemnizar a cobertura obrigatória?",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 24",
       "src": "public/exames/exame24/exame24_13.jpg"
     },
     "opcoes": [
-      "Todos os veículos.",
-      "Só os ciclomotores.",
-      "Os veículos a motor.",
-      "Apenas os veículos automóveis"
-    ],
+        "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças após a colisão.",
+        "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites e independentemente da apólice.",
+        "Os danos pessoais e materiais causados a terceiros, dentro dos limites legais da cobertura.",
+        "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente e sem prova de responsabilidade."
+      ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Os veículos a motor. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A cobertura obrigatória protege terceiros lesados pelos danos pessoais e materiais causados pelo veículo segurado. Danos próprios e protecção dos ocupantes podem depender de coberturas facultativas contratadas à parte."
   },
   {
     "numero": 14,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Pode conduzir um automóvel ligeiro com reboque com a carta de condução da categoria B?",
+    "enunciado": "Um condutor com carta B pretende rebocar um atrelado com peso bruto superior a 750 kg. Em que condições pode fazê-lo?",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 24",
       "src": "public/exames/exame24/exame24_14.jpg"
     },
     "opcoes": [
-      "Não, é necessária a da categoria C1E.",
-      "Sim, desde que o peso bruto do reboque não exceda 750 kg.",
-      "Sim, desde que o peso bruto do reboque não exceda 3500 kg.",
-      "Não é necessária a da categoria G."
+      "Nunca; a categoria B só permite reboques até 750 kg.",
+      "Se o reboque não exceder a tara do automóvel e o conjunto não exceder 3 500 kg.",
+      "Se o reboque tiver peso bruto até 3 500 kg, independentemente do peso do automóvel.",
+      "Se o condutor possuir categoria C1E, mesmo que não respeite o peso do conjunto."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, desde que o peso bruto do reboque não exceda 750 kg. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando o reboque excede 750 kg, a categoria B só permite o conjunto se o peso bruto do reboque não ultrapassar a tara do automóvel e a soma dos pesos brutos do automóvel e do reboque não exceder 3 500 kg (art. 127.º, n.º 1)."
   },
   {
     "numero": 15,
@@ -275,19 +275,19 @@ window.EXAMES[24] = [
     "numero": 16,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "A definição de tara é:",
+    "enunciado": "Segundo o Código da Estrada, o peso bruto de um veículo corresponde a quê?",
     "imagem": {
       "descricao": "Imagem original da pergunta 16 do Exame 24",
       "src": "public/exames/exame24/exame24_16.jpg"
     },
     "opcoes": [
-      "Peso do veículo em vazio.",
-      "Peso do veículo com carga.",
-      "Peso da carga que o veículo transporta.",
-      "Peso do veículo mais o condutor."
+      "À soma da tara e da carga que o veículo pode transportar.",
+      "Ao peso do veículo em vazio.",
+      "Ao peso da carga que o veículo transporta.",
+      "Ao peso do veículo mais o condutor."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Peso do veículo em vazio. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O peso bruto corresponde à soma da tara e da carga que o veículo pode transportar, conforme a definição do Código da Estrada."
   },
   {
     "numero": 17,
@@ -295,8 +295,8 @@ window.EXAMES[24] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 17 do Exame 24",
-      "src": "public/exames/exame24/exame24_17.jpg"
+      "descricao": "Sinal A19 de congestionamento de tráfego, extraído do PDF oficial de sinais",
+      "src": "public/sinais/A19-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Terreno falso à direita.",
@@ -313,8 +313,8 @@ window.EXAMES[24] = [
     "dificuldade": "média",
     "enunciado": "O significado deste sinal é:",
     "imagem": {
-      "descricao": "Imagem original da pergunta 18 do Exame 24",
-      "src": "public/exames/exame24/exame24_18.jpg"
+      "descricao": "Sinal A46 de passagem de peões, extraído do PDF oficial a 600 DPI",
+      "src": "public/sinais/A46-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Travessia de peões.",
@@ -335,11 +335,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_19.jpg"
     },
     "opcoes": [
-      "São forças que actuam no mesmo sentido e se acumulam uma à outra.",
-      "Só depende do raio da trajectória não tendo a velocidade nenhuma influência.",
-      "São forças que actuam em sentido contrário uma em relação à outra.",
-      "São forças que só ocorrem quando o veículo vai em linha recta."
-    ],
+        "São forças que actuam no mesmo sentido e se acumulam uma à outra.",
+        "Só depende do raio da trajectória não tendo a velocidade nenhuma influência.",
+        "São forças que actuam em sentido contrário uma em relação à outra.",
+        "São forças que só ocorrem quando o veículo vai em linha recta."
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. São forças que actuam em sentido contrário uma em relação à outra. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -347,19 +347,19 @@ window.EXAMES[24] = [
     "numero": 20,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Quem exceder mais de 3o Km/h de velocidade (automóveis ligeiros e motociclos) os limites, fora das localidades é punido:",
+    "enunciado": "Fora das localidades, um condutor de automóvel ligeiro excede o limite de velocidade em 20 km/h. Como é classificada a contravenção?",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 24",
       "src": "public/exames/exame24/exame24_20.jpg"
     },
     "opcoes": [
-      "Com multa de 2.000,00 Mt e contravenção leve.",
-      "Com multa de 1.000,00 Mt e contravenção média.",
-      "Com multa de 1.000,00 Mt e contravenção leve.",
-      "Com multa de 1.000,00 Mt e contravenção grave."
+      "Leve.",
+      "Média.",
+      "Grave.",
+      "Não constitui contravenção."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Com multa de 1.000,00 Mt e contravenção leve. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "correta": 0,
+    "explicacao": "Para automóveis ligeiros e motociclos, fora das localidades, um excesso até 30 km/h é classificado como contravenção leve. Os escalões superiores recebem classificação mais grave."
   },
   {
     "numero": 21,
@@ -445,10 +445,10 @@ window.EXAMES[24] = [
     "opcoes": [
       "A menos de 50 metros de cruzamentos ou entroncamentos.",
       "A menos de 25 metros para um e outro lado dos cruzamentos ou entroncamentos.",
-      "A menos de 5 metros antes das passagens assinaladas para a travessia de peões e velocípedes.",
+      "A menos de 5 metros das passagens assinaladas para a travessia de peões e velocípedes.",
       "Na faixa de rodagem, em qualquer caso."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. A menos de 5 metros antes das passagens assinaladas para a travessia de peões e velocípedes. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O Código da Estrada proíbe parar ou estacionar a menos de 5 metros das passagens assinaladas para a travessia de peões e velocípedes (art. 50.º, n.º 1, al. d). A distância conta-se em relação à passagem, não apenas antes dela."
   }
 ];

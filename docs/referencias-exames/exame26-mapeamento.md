@@ -10,16 +10,16 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 
 | Nº | Tema | Enunciado | Chave APK | Imagem original | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
-| 1 | Comportamento, prevenção e segurança | Quando existe dificuldade na recolha de informação, a velocidade: | B | imagens/exame26/exame26_1.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
+| 1 | Velocidade em curva de visibilidade reduzida | Ao aproximar-se de uma curva de visibilidade reduzida, como deve o condutor adaptar a velocidade? | B | imagens/exame26/exame26_1.jpg | Revista | Reduzir a velocidade para conseguir imobilizar o veículo dentro do espaço visível; diferencia-se da dificuldade geral de recolha de informação em E17Q3. |
 | 2 | Comportamento, prevenção e segurança | O que se entende por sanção | B | imagens/exame26/exame26_2.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 3 | Comportamento, prevenção e segurança | As pessoas que são encontradas a conduzir sem possuir carta de condução: | B | imagens/exame26/exame26_3.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 3 | Idade mínima para a subcategoria A1 | Qual é a idade mínima legal para obter a carta de condução da subcategoria A1? | A | `public/exames/exame26/exame26_3.jpg` | CI pendente | 16 anos (art. 130.º, n.º 2, al. a)); diferencia-se da categoria B em E25Q13. |
 | 4 | Sinalização e regras da via | Perante a luz verde de um semáforo? | B | imagens/exame26/exame26_4.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 5 | Sinalização e regras da via | Diante do sinal, o condutor deve: | B | imagens/exame26/exame26_5.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
+| 5 | Sinalização e regras da via | Diante do sinal, o condutor deve: | B | `public/sinais/D45-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal D45 de intersecção com sentido giratório, página 23, recorte vectorial a 600 DPI. |
 | 6 | Comportamento, prevenção e segurança | Entende-se por moral: | C | imagens/exame26/exame26_6.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 7 | Comportamento, prevenção e segurança | O condutor que pretende iniciar a sua marcha, deve... | C | imagens/exame26/exame26_7.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 8 | Comportamento, prevenção e segurança | O socorrista, na avaliação do grau de consciência deve: | C | imagens/exame26/exame26_8.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 9 | Comportamento, prevenção e segurança | Pode provocar distracção no condutor: | C | imagens/exame26/exame26_9.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 10 | Sinalização e regras da via | O que indica o sinal circular? | C | imagens/exame26/exame26_10.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
+| 10 | Sinalização e regras da via | O que indica o sinal circular? | C | `public/sinais/E14-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E14 de proibição de ultrapassar para motociclos simples, página 26, recorte vectorial a 600 DPI. |
 | 11 | Sinalização e regras da via | O agente regulador de trânsito, manda: | A | imagens/exame26/exame26_11.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 12 | Sinalização e regras da via | O sinal da fotografia proíbe: | B | imagens/exame26/exame26_12.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 13 | Veículos, ocupantes e deveres do condutor | Pode o condutor evitar um acidente devido ao mau estado do seu veículo? | C | imagens/exame26/exame26_13.jpg | Copiada e associada | Alternativas da fonte preservadas. |
@@ -27,8 +27,8 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 | 15 | Sinalização e regras da via | De dia e com boa visibilidade, que veículos estão obrigados a transitar com as luzes de cruzamento acesas? | B | imagens/exame26/exame26_15.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 16 | Circulação e manobras | O que deve fazer o condutor se a fila da esquerda estiver a circular mais rapidamente? | C | imagens/exame26/exame26_16.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 17 | Veículos, ocupantes e deveres do condutor | O sistema de iluminação dos veículos automóveis... | D | imagens/exame26/exame26_17.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 18 | Circulação e manobras | Dentro das localidades, é proibido parar ou estacionar? | B | imagens/exame26/exame26_18.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 19 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame26/exame26_19.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
+| 18 | Proibição de parar/estacionar em passeios | É permitido parar ou estacionar sobre passeios ou noutros locais destinados ao trânsito de peões? | B | imagens/exame26/exame26_18.jpg | Revista | Não; art. 50.º, n.º 1, al. f). Distingue-se da proibição a menos de 5 m das passagens de peões em E24Q25. |
+| 19 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/G63-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G63 de parque de estacionamento para veículos de emergência, página 37. |
 | 20 | Sinalização e regras da via | Que deve fazer o condutor perante a marca rodoviária de cor branca? | A | imagens/exame26/exame26_20.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 21 | Veículos, ocupantes e deveres do condutor | Os sistemas de segurança activa de um veículo... | B | imagens/exame26/exame26_21.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 22 | Sinalização e regras da via | O que indica o sinal complementar de perigo? | C | imagens/exame26/exame26_22.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
@@ -46,3 +46,16 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 ## Sinais de melhor qualidade (2026-11-15, Claude-DADOS005)
 
 Pergunta 14 (J28): imagem do APK (~440 px, com contorno desfocado e ruído) substituída pelo sinal vectorial do `original/referencia/sinais.pdf`, desenhado a 600 ppp e guardado em `public/sinais/` com o código no nome. Desenho confirmado igual ao do APK.
+
+
+DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do PDF oficial, página 37, a 600 DPI; corresponde ao parque de estacionamento para veículos de emergência.
+
+**Actualização 03-12-2026:** E26Q3 passou a avaliar a idade mínima de 18 anos para a categoria B (art. 130.º, n.º 2, al. b)); E26Q18 passou a avaliar a proibição de parar/estacionar nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f)). Imagens preservadas.
+
+
+**Actualização 03-12-2026:** E26Q1 passou a avaliar a adaptação da velocidade numa curva de visibilidade reduzida, diferenciando-se da dificuldade geral de recolha de informação em E17Q3. Imagem preservada.
+
+
+### Diferenciação jurídica E26Q3 — 03-12-2026
+
+A pergunta foi alterada da categoria B (18 anos), que repetia E25Q13, para a subcategoria A1 (16 anos), conforme art. 130.º, n.º 2, al. a). A chave passou para A; a imagem original foi preservada.

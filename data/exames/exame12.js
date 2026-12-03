@@ -5,15 +5,15 @@ window.EXAMES[12] = [
     "numero": 1,
     "tema": "Circulação de peões",
     "dificuldade": "fácil",
-    "enunciado": "Nas vias públicas, os peões devem transitar...",
+    "enunciado": "Ao circular numa via pública, onde devem os peões transitar quando existem passeios, pistas ou passagens próprias?",
     "opcoes": [
-      "Pelos passeios, pistas ou passagens a eles destinados ou, se não existirem, pelas bermas.",
+      "Pelos passeios ou pistas próprios; na falta deles, pelas bermas.",
       "Pela faixa de rodagem, mesmo que existam bermas.",
       "Sempre pelas bermas, mesmo que existam pistas especiais destinados a eles.",
       "Pelos passeios, se empurram um veículo de tracção manual."
     ],
     "correta": 0,
-    "explicacao": "Os peões devem utilizar os passeios, pistas ou passagens que lhes são destinados. Quando estes não existam, devem circular pelas bermas, respeitando as condições de segurança.",
+    "explicacao": "Os peões devem utilizar os passeios, pistas ou passagens que lhes são destinados. Quando estes não existam, devem circular pelas bermas, sempre com prudência.",
     "imagem": {
       "descricao": "Imagem original da pergunta 1 do Exame 12",
       "src": "public/exames/exame12/exame12_1.jpg"
@@ -21,17 +21,17 @@ window.EXAMES[12] = [
   },
   {
     "numero": 2,
-    "tema": "Prevenção rodoviária",
+    "tema": "Ultrapassagem segura de veículos pesados",
     "dificuldade": "fácil",
-    "enunciado": "São evitáveis os acidentes de viação?",
+    "enunciado": "Um condutor segue numa estrada de dois sentidos e pretende ultrapassar um camião que circula à sua frente. O que deve confirmar antes de iniciar a manobra?",
     "opcoes": [
-      "Não, porque os acidentes ocorrem por acaso.",
-      "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
-      "Sim, mas só se o estado das estradas melhorar.",
-      "Sim, excepto os causados pelo mau estado dos pneus."
+      "Que o camião esteja a circular devagar, mesmo sem visibilidade da faixa contrária.",
+      "Que possa acelerar bastante, regressar rapidamente à faixa e continuar sem verificar o trânsito contrário.",
+      "Que o veículo de trás não tenha iniciado uma ultrapassagem, mas pode avançar mesmo sem espaço.",
+      "Que tem visibilidade e espaço suficientes e que não se aproxima qualquer veículo em sentido contrário."
     ],
-    "correta": 1,
-    "explicacao": "Os acidentes podem ser evitados ou ter consequências reduzidas através de aprendizagem, prevenção, atenção e respeito pelas regras de trânsito.",
+    "correta": 3,
+    "explicacao": "A ultrapassagem só deve começar quando existe visibilidade e espaço suficientes para a concluir e não se aproxima qualquer veículo em sentido contrário. Se houver dúvida, o condutor deve aguardar.",
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 12",
       "src": "public/exames/exame12/exame12_2.jpg"
@@ -41,15 +41,15 @@ window.EXAMES[12] = [
     "numero": 3,
     "tema": "Sistema de travagem",
     "dificuldade": "média",
-    "enunciado": "Ao travar, o que é que pode acontecer se os travões actuarem de forma desigual sobre as rodas do mesmo eixo?",
+    "enunciado": "Durante uma travagem, o condutor sente o veículo desviar-se para um dos lados. O que pode acontecer quando os travões actuam de forma desigual nas rodas do mesmo eixo?",
     "opcoes": [
       "As rodas bloqueiam.",
-      "O veículo altera a sua trajectória.",
+      "O veículo desvia-se.",
       "A distância de paragem diminui.",
       "Melhora a estabilidade do veículo"
     ],
     "correta": 1,
-    "explicacao": "Quando os travões actuam de forma desigual nas rodas do mesmo eixo, o veículo pode desviar-se da trajectória pretendida, comprometendo a estabilidade e o controlo.",
+    "explicacao": "Travões com actuação desigual nas rodas do mesmo eixo podem fazer o veículo desviar-se da trajectória pretendida, comprometendo a estabilidade e o controlo.",
     "imagem": {
       "descricao": "Imagem original da pergunta 3 do Exame 12",
       "src": "public/exames/exame12/exame12_3.jpg"
@@ -59,7 +59,7 @@ window.EXAMES[12] = [
     "numero": 4,
     "tema": "Sinais de proibição",
     "dificuldade": "fácil",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Ao aproximar-se de uma zona agrícola, o condutor vê o sinal mostrado. Que veículos estão proibidos de circular?",
     "opcoes": [
       "Fim da proibição de circulação de tractores agrícolas.",
       "Trânsito proibido a veículos de construção.",
@@ -67,7 +67,7 @@ window.EXAMES[12] = [
       "Trânsito proibido a máquinas agrícolas rebocadas."
     ],
     "correta": 2,
-    "explicacao": "O sinal apresentado indica trânsito proibido a tractores agrícolas. O condutor deve respeitar a restrição representada na sinalização.",
+    "explicacao": "O sinal apresentado proíbe a circulação de tractores agrícolas. O condutor deve respeitar a restrição indicada.",
     "imagem": {
       "descricao": "Imagem original da pergunta 4 do Exame 12",
       "src": "public/exames/exame12/exame12_4.jpg"
@@ -77,15 +77,15 @@ window.EXAMES[12] = [
     "numero": 5,
     "tema": "Inversão do sentido de marcha",
     "dificuldade": "média",
-    "enunciado": "Se pretender inverter o sentido de marcha numa via cuja largura não permite fazê-lo sem prejudicar o trânsito, deve:",
+    "enunciado": "Numa via estreita, o condutor pretende inverter o sentido de marcha, mas percebe que a manobra prejudicaria o trânsito. O que deve fazer?",
     "opcoes": [
       "Inverter o sentido de marcha com menor número de manobras possíveis.",
       "Parar o veículo perto do eixo da via e esperar até que não haja tráfego.",
-      "Continuar até encontrar um local adequado onde não prejudique o trânsito.",
+      "Prosseguir até encontrar local adequado.",
       "Fazer a manobra, mesmo que prejudique o trânsito."
     ],
     "correta": 2,
-    "explicacao": "Se a largura da via não permite inverter o sentido de marcha sem prejudicar o trânsito, deve prosseguir até encontrar um local adequado para efectuar a manobra.",
+    "explicacao": "A inversão do sentido de marcha deve ser feita num local e de forma que não prejudique o trânsito. Se a via for demasiado estreita, o condutor deve continuar até encontrar um local adequado.",
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 12",
       "src": "public/exames/exame12/exame12_5.jpg"
@@ -95,15 +95,15 @@ window.EXAMES[12] = [
     "numero": 6,
     "tema": "Cedência de passagem a peões",
     "dificuldade": "fácil",
-    "enunciado": "O condutor, quando mude de direcção, tem que ceder passagem aos peões que estejam a atravessar a faixa de rodagem?",
+    "enunciado": "Ao mudar de direcção num cruzamento, o condutor encontra peões a atravessar a faixa de rodagem. Deve ceder-lhes passagem?",
     "opcoes": [
       "Não.",
       "Sim, mas só aos que o façam pela passagem para peões.",
-      "Sim.",
-      "Não, excepto quando os peões já tenham iniciado a travessia."
+      "Não, excepto quando os peões já tenham iniciado a travessia.",
+      "Sim."
     ],
-    "correta": 2,
-    "explicacao": "Ao mudar de direcção, o condutor deve ceder passagem aos peões que estejam a atravessar a faixa de rodagem, tendo especial atenção aos utentes vulneráveis.",
+    "correta": 3,
+    "explicacao": "Ao mudar de direcção, o condutor deve reduzir a velocidade e, se necessário, parar para deixar passar os peões que estejam a atravessar a faixa de rodagem da via em que pretende entrar.",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 12",
       "src": "public/exames/exame12/exame12_6.jpg"
@@ -113,15 +113,15 @@ window.EXAMES[12] = [
     "numero": 7,
     "tema": "Álcool e comportamento",
     "dificuldade": "média",
-    "enunciado": "De que modo, o consumo de álcool altera o comportamento do condutor?",
+    "enunciado": "Um condutor consome álcool antes de conduzir. Que efeito pode ocorrer no seu comportamento ao volante?",
     "opcoes": [
       "Diminuir o seu tempo de reacção.",
-      "Aumenta a autoconfiança, e por isso aumentam os riscos.",
+      "Reduz a sua agressividade na condução",
       "Diminui os seus erros na condução.",
-      "Reduz a sua agressividade na condução"
+      "Leva a avaliar mal os riscos."
     ],
-    "correta": 1,
-    "explicacao": "O álcool pode aumentar a autoconfiança e levar o condutor a avaliar mal os riscos, favorecendo comportamentos perigosos e decisões inadequadas.",
+    "correta": 3,
+    "explicacao": "O álcool pode aumentar a autoconfiança e prejudicar a avaliação dos riscos, levando a decisões perigosas. Também reduz a capacidade de conduzir com segurança.",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 12",
       "src": "public/exames/exame12/exame12_7.jpg"
@@ -131,7 +131,7 @@ window.EXAMES[12] = [
     "numero": 8,
     "tema": "Sinais de proibição",
     "dificuldade": "fácil",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Ao aproximar-se de um local com o sinal apresentado, o condutor pretende imobilizar o veículo. O que proíbe o sinal?",
     "opcoes": [
       "Trânsito proibido a senhoras.",
       "Paragem proibida.",
@@ -139,7 +139,7 @@ window.EXAMES[12] = [
       "Fim da proibição de estacionamento."
     ],
     "correta": 1,
-    "explicacao": "O sinal apresentado corresponde a uma proibição de paragem. O condutor deve evitar imobilizar voluntariamente o veículo no local abrangido.",
+    "explicacao": "O sinal apresentado proíbe a paragem. O condutor não deve imobilizar voluntariamente o veículo no local abrangido.",
     "imagem": {
       "descricao": "Imagem original da pergunta 8 do Exame 12",
       "src": "public/exames/exame12/exame12_8.jpg"
@@ -149,15 +149,15 @@ window.EXAMES[12] = [
     "numero": 9,
     "tema": "Passagem de peões",
     "dificuldade": "fácil",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Ao aproximar-se de uma zona de travessia, o condutor vê o sinal mostrado. O que indica?",
     "opcoes": [
-      "Passagem de peões.",
+      "Pista obrigatória para ciclistas.",
       "Pista obrigatória para peões.",
       "Passagem desnivelada para peões.",
-      "Pista obrigatória para ciclistas."
+      "Passagem de peões."
     ],
-    "correta": 0,
-    "explicacao": "A imagem representa uma passagem de peões. O condutor deve moderar a velocidade e estar preparado para parar para permitir a travessia em segurança.",
+    "correta": 3,
+    "explicacao": "O sinal indica uma passagem de peões. O condutor deve moderar a velocidade e estar preparado para parar para permitir a travessia em segurança.",
     "imagem": {
       "descricao": "Imagem original da pergunta 9 do Exame 12",
       "src": "public/exames/exame12/exame12_9.jpg"
@@ -167,15 +167,15 @@ window.EXAMES[12] = [
     "numero": 10,
     "tema": "Transporte de crianças",
     "dificuldade": "média",
-    "enunciado": "Pode uma criança com a idade inferior a 3 anos viajar no banco da frente do automóvel?",
+    "enunciado": "Uma criança com menos de três anos vai viajar no banco da frente. Em que condições a lei permite esse transporte?",
     "opcoes": [
-      "Sim, utilizando um sistema de retenção virado para a retaguarda e com a almofada de ar frontal (airbag) do lado do passageiro desactivado.",
+      "Sim, com sistema virado para trás e airbag frontal desactivado.",
       "Sim, sempre que utilize o cinto de segurança.",
       "Não, em nenhum caso.",
-      "Sim, quando o automóvel não tenha nenhum cinto de segurança"
+      "Sim, quando não existem cintos traseiros, mesmo com o airbag frontal activo."
     ],
     "correta": 0,
-    "explicacao": "Uma criança com menos de três anos pode viajar no banco da frente nas condições indicadas na opção A, incluindo sistema de retenção voltado para trás e airbag frontal desactivado.",
+    "explicacao": "Uma criança com menos de três anos pode viajar no banco da frente se utilizar um sistema de retenção virado para a retaguarda e o airbag frontal do passageiro estiver desactivado.",
     "imagem": {
       "descricao": "Imagem original da pergunta 10 do Exame 12",
       "src": "public/exames/exame12/exame12_10.jpg"
@@ -185,7 +185,7 @@ window.EXAMES[12] = [
     "numero": 11,
     "tema": "Álcool e condução",
     "dificuldade": "média",
-    "enunciado": "Considera-se sob influência de álcool, o condutor que apresente uma taxa de álcool igual ou superior a:",
+    "enunciado": "Um condutor apresenta determinada taxa de álcool no organismo. A partir de que valores é considerado sob influência de álcool?",
     "opcoes": [
       "0.3 mg/l no teste de ar expirado, ou de 0.6 mg/l em teste sanguíneo.",
       "0.1 mg/l no teste de ar expirado, ou de 0.3 mg/l em teste sanguíneo.",
@@ -193,7 +193,7 @@ window.EXAMES[12] = [
       "0,8 mg/l no ar expirado ou 1,2 mg/l no sangue."
     ],
     "correta": 0,
-    "explicacao": "A opção A apresenta os valores indicados na chave extraída para a taxa de álcool considerada na pergunta. A resposta foi mantida conforme a fonte do exame.",
+    "explicacao": "O Código considera o condutor sob influência de álcool a partir de 0,3 mg/l no ar expirado ou 0,6 mg/l no sangue. Para condutores profissionais em serviço e de transporte de carga perigosa aplicam-se limites próprios.",
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 12",
       "src": "public/exames/exame12/exame12_11.jpg"
@@ -201,17 +201,17 @@ window.EXAMES[12] = [
   },
   {
     "numero": 12,
-    "tema": "Primeiros socorros",
+    "tema": "Identificação de inconsciência",
     "dificuldade": "fácil",
-    "enunciado": "O que se entende por inconsciência?",
+    "enunciado": "Após um acidente, uma pessoa permanece imóvel e não reage quando é chamada ou tocada. Que condição indica esse comportamento?",
     "opcoes": [
-      "O estado em que o peito da vitima de acidente de viação, desce e sobe regularmente.",
-      "O estado no qual o cérebro não está a funcionar bem.",
-      "A perda de sangue, resultante da abertura dos vasos sanguíneos.",
-      "O aumento da frequência das pulsações por minuto"
+      "Uma respiração regular e visível, que confirma que a pessoa está consciente.",
+      "Uma aceleração normal do pulso provocada pelo susto do acidente.",
+      "Uma hemorragia externa, mesmo quando não existe perda de sangue visível.",
+      "Uma perda de consciência, em que a pessoa não responde a estímulos."
     ],
-    "correta": 1,
-    "explicacao": "A inconsciência é um estado em que o funcionamento normal do cérebro está comprometido, podendo a pessoa não responder adequadamente aos estímulos.",
+    "correta": 3,
+    "explicacao": "A inconsciência é a perda de resposta normal à voz ou a estímulos. Deve verificar-se a respiração e pedir ajuda de emergência, sem movimentar a pessoa desnecessariamente.",
     "imagem": {
       "descricao": "Imagem original da pergunta 12 do Exame 12",
       "src": "public/exames/exame12/exame12_12.jpg"
@@ -221,15 +221,15 @@ window.EXAMES[12] = [
     "numero": 13,
     "tema": "Pré-sinalização de perigo",
     "dificuldade": "média",
-    "enunciado": "Em caso de avaria, os sinais de pré-sinalização de perigo devem colocar-se por forma a ficar bem visíveis a uma distância de...",
+    "enunciado": "Depois de imobilizar o veículo por avaria, a que distância deve o sinal de pré-sinalização ficar visível para os outros condutores?",
     "opcoes": [
       "Pelo menos 50 metros.",
-      "Pelo menos 100 metros.",
+      "10 metros.",
       "Pelo menos 25 metros.",
-      "10 metros."
+      "100 metros."
     ],
-    "correta": 1,
-    "explicacao": "Em caso de avaria, o sinal de pré-sinalização deve ficar visível a uma distância de pelo menos 100 metros, de acordo com a resposta indicada na fonte.",
+    "correta": 3,
+    "explicacao": "O sinal de pré-sinalização deve ficar visível a pelo menos 100 metros. A sua colocação deve respeitar também a distância mínima de 30 metros do veículo, sempre que aplicável.",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 12",
       "src": "public/exames/exame12/exame12_13.jpg"
@@ -239,15 +239,15 @@ window.EXAMES[12] = [
     "numero": 14,
     "tema": "Condução urbana",
     "dificuldade": "fácil",
-    "enunciado": "Deve ter alguma precaução especial quando circula dentro das localidades?",
+    "enunciado": "Ao circular dentro de uma localidade, que precaução deve o condutor adoptar, sobretudo nas vias ladeadas por edifícios?",
     "opcoes": [
       "Não.",
       "Sim, utilizar os sinais sonoros quando se aproximar de peões.",
-      "Sim, moderar a velocidade, especialmente nas vias marginadas por edificações.",
+      "Sim, reduza a velocidade nas vias ladeadas por edifícios.",
       "Sim, apenas não ficar imobilizado nos cruzamentos e entroncamentos."
     ],
     "correta": 2,
-    "explicacao": "Nas localidades, o condutor deve moderar a velocidade, sobretudo em vias ladeadas por edifícios, onde podem surgir peões e outros perigos de forma inesperada.",
+    "explicacao": "Nas localidades, o condutor deve moderar a velocidade, sobretudo nas vias ladeadas por edifícios, onde podem surgir peões ou outros perigos de forma inesperada.",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 12",
       "src": "public/exames/exame12/exame12_14.jpg"
@@ -257,7 +257,7 @@ window.EXAMES[12] = [
     "numero": 15,
     "tema": "Marcas rodoviárias",
     "dificuldade": "fácil",
-    "enunciado": "O que indica a marca rodoviária amarela?",
+    "enunciado": "Ao aproximar-se de uma marca amarela pintada na via, o condutor deve respeitar que restrição?",
     "opcoes": [
       "Proibição de paragem.",
       "Estacionamento condicionado.",
@@ -265,7 +265,7 @@ window.EXAMES[12] = [
       "Proibição de circulação de veículos pesados."
     ],
     "correta": 2,
-    "explicacao": "A marca rodoviária amarela apresentada indica proibição de estacionamento. O condutor deve respeitar a marcação e não deixar o veículo estacionado nesse local.",
+    "explicacao": "A marca amarela apresentada indica proibição de estacionamento. O condutor deve manter o local livre de veículos estacionados.",
     "imagem": {
       "descricao": "Imagem original da pergunta 15 do Exame 12",
       "src": "public/exames/exame12/exame12_15.jpg"
@@ -275,7 +275,7 @@ window.EXAMES[12] = [
     "numero": 16,
     "tema": "Sinais de perigo",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal de perigo?",
+    "enunciado": "Ao aproximar-se de uma passagem de nível, o condutor vê o sinal de perigo mostrado. Que situação anuncia?",
     "opcoes": [
       "Controle policial por pirilampos.",
       "Aproximação de uma estrada com prioridades.",
@@ -293,15 +293,15 @@ window.EXAMES[12] = [
     "numero": 17,
     "tema": "Ultrapassagem",
     "dificuldade": "média",
-    "enunciado": "Nesta via de dois sentidos, posso ultrapassar o veículo azul que assinala a sua intenção de ultrapassar o veículo que procede?",
+    "enunciado": "Numa estrada de dois sentidos, o condutor pretende ultrapassar um veículo azul que já assinalou a intenção de ultrapassar outro. Pode iniciar a manobra?",
     "opcoes": [
       "Sim, pela direita.",
-      "Não.",
+      "Sim, se existir espaço suficiente para os três na faixa de rodagem.",
       "Sim, pela esquerda.",
-      "Sim, se existir espaço suficiente para os três na faixa de rodagem."
+      "Não."
     ],
-    "correta": 1,
-    "explicacao": "Não se deve iniciar uma ultrapassagem quando o veículo da frente já assinalou a intenção de ultrapassar. É necessário aguardar uma oportunidade segura.",
+    "correta": 3,
+    "explicacao": "Não se deve iniciar a ultrapassagem quando o veículo da frente já assinalou a intenção de ultrapassar outro. O condutor deve aguardar uma oportunidade legal e segura.",
     "imagem": {
       "descricao": "Imagem original da pergunta 17 do Exame 12",
       "src": "public/exames/exame12/exame12_17.jpg"
@@ -311,7 +311,7 @@ window.EXAMES[12] = [
     "numero": 18,
     "tema": "Ética profissional",
     "dificuldade": "fácil",
-    "enunciado": "Das seguintes, qual ou quais não fazem parte das virtudes profissionais necessárias para a boa condução de veículos automóveis",
+    "enunciado": "Um condutor avalia as virtudes necessárias à condução profissional. Qual das características seguintes não contribui para uma condução segura?",
     "opcoes": [
       "Responsabilidade.",
       "Egoísmo.",
@@ -319,7 +319,7 @@ window.EXAMES[12] = [
       "Honestidade"
     ],
     "correta": 1,
-    "explicacao": "A responsabilidade, a cortesia, as boas maneiras e a honestidade são virtudes profissionais. O egoísmo não contribui para uma condução segura e respeitosa.",
+    "explicacao": "A responsabilidade, a cortesia, as boas maneiras e a honestidade contribuem para a condução profissional. O egoísmo não é uma virtude profissional.",
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 12",
       "src": "public/exames/exame12/exame12_18.jpg"
@@ -329,7 +329,7 @@ window.EXAMES[12] = [
     "numero": 19,
     "tema": "Sinais de obrigação",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Ao circular numa via com várias filas, o condutor vê o sinal apresentado. Que velocidade mínima deve respeitar na fila indicada?",
     "opcoes": [
       "Obrigação de circular à velocidade mínima de 60 km/h na fila à direita.",
       "Proibição de circular à velocidade máximas de 60 km/h na fila à direita.",
@@ -337,7 +337,7 @@ window.EXAMES[12] = [
       "Obrigação de circular à velocidade máxima de 60 km/h."
     ],
     "correta": 0,
-    "explicacao": "O sinal apresentado indica a obrigação de circular a uma velocidade mínima de 60 km/h na fila da direita, conforme a chave extraída da fonte.",
+    "explicacao": "O sinal apresentado estabelece uma velocidade mínima de 60 km/h na fila da direita. O condutor deve respeitar a obrigação indicada, salvo situação que justifique reduzir a velocidade por segurança.",
     "imagem": {
       "descricao": "Imagem original da pergunta 19 do Exame 12",
       "src": "public/exames/exame12/exame12_19.jpg"
@@ -347,15 +347,15 @@ window.EXAMES[12] = [
     "numero": 20,
     "tema": "Sono e condução",
     "dificuldade": "fácil",
-    "enunciado": "O sono pode provocar um acidente durante o dia?",
+    "enunciado": "O sono pode afectar a condução mesmo quando o condutor viaja durante o dia?",
     "opcoes": [
       "Não, esse tipo de acidentes só acontecem à noite.",
-      "Sim, os acidentes motivados pelo sono também acontecem durante o dia.",
+      "Sim, também durante o dia.",
       "Sim, mas só se conduz sob a influência de álcool.",
       "Sim, mas apenas durante as primeiras horas da manhã."
     ],
     "correta": 1,
-    "explicacao": "O sono pode provocar acidentes também durante o dia. A sonolência reduz a atenção e a capacidade de reacção, independentemente da hora.",
+    "explicacao": "A sonolência pode provocar acidentes durante o dia ou à noite. Reduz a atenção e a capacidade de reacção, independentemente da hora.",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 12",
       "src": "public/exames/exame12/exame12_20.jpg"
@@ -365,7 +365,7 @@ window.EXAMES[12] = [
     "numero": 21,
     "tema": "Manutenção do veículo",
     "dificuldade": "fácil",
-    "enunciado": "O condutor, pode fazer a verificação do nível do óleo no motor do veículo?",
+    "enunciado": "Um condutor pretende verificar o nível do óleo do motor antes de iniciar a viagem. Pode fazê-lo sem recorrer a um técnico?",
     "opcoes": [
       "Sim, desde que mantenha o motor do veículo a trabalhar.",
       "Não, apenas técnicos especializados o podem fazer.",
@@ -373,7 +373,7 @@ window.EXAMES[12] = [
       "Sim, mas apenas com o motor acelerado."
     ],
     "correta": 2,
-    "explicacao": "O condutor pode verificar o nível do óleo do motor, desde que conheça e siga o procedimento correcto de verificação.",
+    "explicacao": "O condutor pode verificar o nível do óleo do motor, desde que conheça e siga o procedimento correcto, com o veículo imobilizado em segurança.",
     "imagem": {
       "descricao": "Imagem original da pergunta 21 do Exame 12",
       "src": "public/exames/exame12/exame12_21.jpg"
@@ -383,7 +383,7 @@ window.EXAMES[12] = [
     "numero": 22,
     "tema": "Pistas obrigatórias",
     "dificuldade": "fácil",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Ao aproximar-se de uma via reservada, o condutor vê o sinal mostrado. A que utilizadores se destina a pista obrigatória?",
     "opcoes": [
       "Pista obrigatória para veículos de tracção manual.",
       "Pista obrigatória para veículos de tracção animal.",
@@ -401,7 +401,7 @@ window.EXAMES[12] = [
     "numero": 23,
     "tema": "Iluminação do veículo",
     "dificuldade": "média",
-    "enunciado": "Para a iluminação da via, os condutores devem ligar as luzes de:",
+    "enunciado": "Durante a noite ou em condições de pouca luz, que luzes deve utilizar para iluminar a via à frente do veículo?",
     "opcoes": [
       "Médios ou máximos.",
       "Mínimos ou máximos.",
@@ -409,7 +409,7 @@ window.EXAMES[12] = [
       "Luzes de presença ou luzes de emergência."
     ],
     "correta": 0,
-    "explicacao": "Para iluminar a via, os condutores utilizam as luzes de médios ou máximos, escolhendo a opção adequada às condições de circulação para não encandear outros utentes.",
+    "explicacao": "Para iluminar a via, devem ser utilizadas as luzes de médios ou máximos, escolhendo a opção adequada às condições e evitando encandear outros utentes.",
     "imagem": {
       "descricao": "Imagem original da pergunta 23 do Exame 12",
       "src": "public/exames/exame12/exame12_23.jpg"
@@ -419,7 +419,7 @@ window.EXAMES[12] = [
     "numero": 24,
     "tema": "Velocidade",
     "dificuldade": "média",
-    "enunciado": "Os condutores de motociclos simples, fora das localidades, não devem exceder a velocidade instantânea de:",
+    "enunciado": "Fora das localidades, qual é a velocidade máxima permitida aos condutores de motociclos simples?",
     "opcoes": [
       "90 km/h.",
       "60 km/h.",
@@ -427,7 +427,7 @@ window.EXAMES[12] = [
       "80 km/h."
     ],
     "correta": 0,
-    "explicacao": "A resposta indicada na fonte para motociclos simples fora das localidades é 90 km/h. A chave foi mantida conforme a extracção do APK.",
+    "explicacao": "Fora das localidades, os motociclos simples não devem exceder 90 km/h, salvo se existir um limite inferior devidamente sinalizado.",
     "imagem": {
       "descricao": "Imagem original da pergunta 24 do Exame 12",
       "src": "public/exames/exame12/exame12_24.jpg"
@@ -437,15 +437,15 @@ window.EXAMES[12] = [
     "numero": 25,
     "tema": "Cinto de segurança",
     "dificuldade": "fácil",
-    "enunciado": "Uma mulher grávida, é obrigada a usar o cinto de segurança?",
+    "enunciado": "Uma mulher grávida viaja num automóvel. Deve utilizar o cinto de segurança e como deve colocá-lo?",
     "opcoes": [
       "Não, porque é prejudicial para à criança.",
-      "Sim e é muito importante que esteja bem colocado porque senão, tanto ela como a criança, podem sofrer lesões graves em caso de acidente.",
+      "Sim: faixa inferior sob o abdómen e diagonal entre os seios.",
       "Não é obrigatório, mas é aconselhável.",
       "Sim, mas apenas fora das cidades."
     ],
     "correta": 1,
-    "explicacao": "A mulher grávida deve utilizar o cinto de segurança, correctamente colocado, para reduzir o risco de lesões para si e para a criança em caso de acidente.",
+    "explicacao": "A mulher grávida deve usar sempre o cinto. A faixa inferior deve ficar ajustada sobre as ancas, abaixo do abdómen; a faixa diagonal deve passar entre os seios e sobre o ombro, nunca sobre o ventre nem por baixo do braço.",
     "imagem": {
       "descricao": "Imagem original da pergunta 25 do Exame 12",
       "src": "public/exames/exame12/exame12_25.jpg"

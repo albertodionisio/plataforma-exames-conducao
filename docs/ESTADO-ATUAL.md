@@ -1,0 +1,76 @@
+# Estado actual do projecto ESTRADA-JB
+
+**Actualizado:** 3 de Dezembro de 2026  
+**Branch de referência:** `feat/firebase-full-migration`  
+**Código validado:** `bbcc5b5fb0535c5c62d05a96a95fb598eb6a4ffb` (CI `Validar exames` run `47112747125` SUCCESS). **HEAD documental actual:** `bf737d88306f7c53384af0153a9800e7d7984831`; a comparação GitHub confirma que os commits posteriores ao código validado alteraram apenas documentação, sem alterações de código.  
+**Produção:** não publicada; `main` não foi alterada nesta fase.
+
+Este documento é a fonte central do estado operacional. Registos históricos e anexos datados continuam preservados; quando divergirem, prevalece este documento e o código da branch indicada.
+
+**Nota de sincronização de 03/12/2026:** foi recebido e reconciliado o PDF «ESTRADA-JB — Estado actual do projecto» (15 capturas de ecrã). A sequência das oito fases coincide com o plano-mestre. O PDF é uma fotografia contextual; os estados, reservas, critérios e evidências mais recentes dos ficheiros `PENDENTE.md`, `HISTORICO.md`, `docs/auditorias/interface-movel.md` e `docs/ACOMPANHAMENTO/PLANO-MESTRE.md` prevalecem. Os commits de documentação posteriores ao commit funcional de referência não representam, por si só, nova validação de código, CI ou Preview. Confirmar sempre a evidência do HEAD antes de declarar testes ou deployment actuais.
+
+## Estado geral
+
+| Área | Estado actual | Evidência / limite |
+|---|---|---|
+| BE-002 — migração Firebase | **CONCLUÍDA na branch e PR #3** | Migração funcional, backend, testes, documentação e Preview estabilizados. Não significa lançamento em produção. |
+| Sincronização Git | Branch de migração preservada | `feat/firebase-full-migration` está 2 commits atrás da `main`. Os 2 commits em falta pertencem à DADOS-083 (Exames 31/34); preservar e reconciliar antes de qualquer merge. |
+| Autenticação Google | Validada manualmente no Preview | O proprietário confirmou login Google funcional depois de autorizar os domínios de Preview. |
+| Email/palavra-passe | Implementado e testado | Registo, login, recuperação e confirmação testados no Auth Emulator; não afirmar entrega real de todos os emails no Preview. |
+| Telefone/palavra-passe | Implementado e testado | Firebase custom token, scrypt, HMAC e limites anti-abuso. Não usa SMS/OTP e não comprova titularidade do número. |
+| Perfil Firestore | Implementado | Perfil mínimo em `users/{uid}`, limitado ao próprio UID. |
+| Regras Firestore | Revistas no repositório e aprovadas no Emulator Suite | Isolamento por UID, default-deny e escritas de tentativas/subscrições/pagamentos bloqueadas ao cliente. **Ainda não publicadas no projecto Firebase real.** |
+| Persistência de tentativas | Estrutura `exam_attempts` e regras preparadas | Ainda não existe endpoint Admin para sincronizar tentativas/resultados; o estado do exame permanece local no browser. Histórico multi-dispositivo requer tarefa própria. |
+| Migração Supabase | Concluída no frontend activo | `app.js`, `index.html` e `config.js` não contêm dependências Supabase. O projecto antigo não foi apagado nem alterado. Contas antigas eram de teste; não foi feita migração de contas. |
+| Backend ePay | Implementado e testado em Sandbox | Firebase ID token, catálogo de planos no servidor, UID beneficiário, checkout individual, callback HMAC e consulta de estado. |
+| Idempotência do checkout | Reforçada e testada automaticamente | Chave por tentativa/conta, referência determinística UUIDv8, reutilização da mesma chave na ePay e recuperação de pedidos falhados ou presos em criação há mais de 2 minutos. |
+| Assinaturas | Activação transaccional | Subscrição associada ao UID que iniciou o checkout; callbacks repetidos não prolongam duas vezes a validade. |
+| Catálogo de exames | 51 exames | 25 perguntas por exame; 3 gratuitos; Básicos 1–25; Completos 1–51. Assinaturas completas legadas com `exams: 50` mantêm acesso; novos checkouts registam 51. |
+| Auditoria pedagógica/jurídica/duplicações — 51 exames | Parcial; em execução | 1.275 perguntas e 51 mapas de rastreabilidade presentes. DADOS-069 (E42), DADOS-070 (E43) e DADOS-074 (E47) concluídas e removidas de PENDENTE após CI. Auditor de estilo mais recente: ainda assinala E12, E14, E16, E20, E26 e E28–E30; E2, E5, E10, E25, E42, E43 e E47 já passaram sem artigos, sem «Segundo o Código» e sem resposta correcta como única mais longa. E5 mantém uma pendência de conteúdo: Q13 não identifica a categoria de carta na origem APK. E2 mantém pendência visual da distinção G13 (área reservada a táxis) vs «parque de estacionamento para táxis» na Q13, a resolver apenas na etapa final de sinais. E1 tem 20 enunciados curtos e mapa criado nesta sessão; a revisão de conteúdo e imagem continua. DADOS-085 confirmou zero candidatos lexicais em E31–E51. DADOS-086: o CI mais recente emitiu 71 pares candidatos nos Exames 1–30; esse número inclui pares já classificados e não equivale a 71 pendências ainda abertas. A contagem real por decidir depende da reconciliação individual da lista do CI com o relatório manual. O único par cruzado E12Q13/E48Q8 foi classificado como falso positivo por testar distâncias legais diferentes. A integração de sinais continua adiada para o final da Fase 2. |
+| DADOS-058 — Duplicações 40–51 | CONCLUÍDA na branch | Exame 51 revisto; 11 perguntas substituídas, mapa actualizado, 25 perguntas preservadas e distribuição A7/B6/C6/D6. CI de exames e Firebase SUCCESS. A auditoria transversal DADOS-085 foi concluída; os candidatos APK 1–30 seguem em DADOS-086. |
+| DADOS-086 — Classificação de candidatos APK 1–30 | EM CURSO | CI `47112747125` SUCCESS: 71 pares candidatos emitidos pelo auditor em E1–E30 (inclui casos já classificados; não é a contagem de pendências reais), zero perguntas com enunciado e quatro alternativas exactamente iguais e um par cruzado E12Q13/E48Q8 classificado como falso positivo (100 m de visibilidade vs colocação a pelo menos 30 m). Na primeira passagem aos 17 grupos de maior confiança, a reclassificação final confirmou 13 grupos de duplicação real, 3 falsos positivos e 1 erro jurídico corrigido; 12 grupos foram diferenciados por reformulação e 1 grupo de sinais permanece adiado. E13Q3/E39Q19, E13Q14/E22Q5, E14Q11/E24Q9, E14Q19/E29Q1, E5Q23/E32Q20 e E25Q20 foram diferenciadas por reformulação, sem alterar imagens/sinais. |
+| FE-001 — Responsividade Web | **CONCLUÍDA (03/12/2026)** | Confirmação final do proprietário de que as restantes verificações visuais/funcionais estão comprovadas; CSS estático aprovado (`styles.css` blob `c33cd5d`); Preview READY no deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65b`. FE-001 removida de `PENDENTE.md` e registada nos históricos. O teste do Exame 42 é separado e pertence ao fluxo de acesso/planos (FE-015). |
+| FE-015 — Planos, tentativas e fluxo completo | Validação automatizada aprovada; confirmação visual do proprietário pendente | CI `Validar exames` run `47112747125` SUCCESS: testes cobrem Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada, ordem aleatória, persistência, retoma e revisão pós-submissão. O Preview foi actualizado e está READY; falta a validação interactiva do proprietário. |
+| CI — exames | **SUCCESS no código do commit `8fc14ba` (03/12/2026)** | Run [47112747125](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47112747125): sintaxe, distribuição 51×25, assinaturas, fluxo completo, validador oficial, auditoria de estilo, auditoria de duplicações, barra inferior, PDFs e pacote Netlify aprovados. Auditoria de duplicações: 71 pares candidatos emitidos em E1–E30 (inclui pares já classificados; não é a contagem de pendências reais), zero perguntas com enunciado e quatro alternativas exactamente iguais e um par cruzado E12Q13/E48Q8, classificado como falso positivo. |
+| CI — Firebase | **SUCCESS no código do commit `b0e68c3`** | Run [47099273238](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47099273238); sintaxe/API, ePay, validação de email, configuração Firebase, autenticação por telefone e testes isolados de Authentication/Firestore aprovados. |
+| Preview Vercel | **READY, actualizado em 03/12/2026** | Deployment `dpl_8CPi1U9AbB1YHa9SsNd9dt6iEjA3`, commit de deployment `1b2bf91cfd594f11f583524066b5510d69a3d74d`; URL única `https://plataforma-exames-conducao-9nxijz1t5-jjb18.vercel.app`; alias estável da branch `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`. O deployment está READY e é antecessor do HEAD documental actual; a comparação GitHub confirma que os commits posteriores não alteraram código, pelo que continua adequado à validação FE-015. O CI `47112747125` confirmou os testes automatizados de planos e tentativas. Usar o alias estável para testes e confirmar Firebase Authentication → Authorized domains antes de testar Google. A validação visual/interactiva do proprietário ainda está pendente. |
+| Produção Web/Android | Não lançada | Não houve merge para `main`, publicação de regras Firestore ou activação de ePay live. |
+
+## Autenticação e dados
+
+Firebase Authentication é o fornecedor activo no frontend. Google foi validado manualmente no Preview. Email/password e recuperação estão implementados; os testes de emulador cobrem registo, verificação, recuperação e novo login. O método telefónico usa custom token, sem SMS/OTP; não apresentar o número como verificado.
+
+O cliente só trabalha directamente com o perfil próprio. Tentativas, subscrições e pagamentos são operações de servidor através do Firebase Admin SDK. As regras negam por omissão e os testes verificam acesso próprio, isolamento entre utilizadores e bloqueio de escritas privilegiadas.
+
+## Pagamentos e assinaturas
+
+O proprietário comprovou anteriormente o fluxo ePay Sandbox: selecção do plano, checkout, confirmação, activação da assinatura e desbloqueio dos exames. A assinatura pertence ao UID autenticado que iniciou o checkout, mesmo quando o meio de pagamento pertence a familiar/terceiro.
+
+A criação de checkout exige uma chave de idempotência do cliente. O backend combina essa chave com o UID para derivar uma referência estável e envia a mesma referência à ePay. Retries após falha reutilizam a transacção; pedidos em estado `creating` sem actualização há mais de 2 minutos podem ser recuperados. O teste automatizado simula falha, retry, resposta repetida e conflito de plano. A alteração da idempotência ainda não foi submetida a um novo pagamento manual Sandbox.
+
+**Sandbox não é produção.** As variáveis `EPAY_SECRET_KEY`, `EPAY_WEBHOOK_SECRET`, `FIREBASE_SERVICE_ACCOUNT_JSON` e `PHONE_AUTH_PEPPER` estão configuradas como secrets apenas para Preview da branch `feat/firebase-full-migration`. A consulta de ambientes não mostrou variáveis de Production; os valores nunca foram lidos ou expostos.
+
+## Serviços complementares
+
+- **Vercel Functions:** backend activo nesta arquitectura.
+- **Firebase Hosting / Cloud Functions:** não adoptados.
+- **Cloud Storage:** não adoptado; perguntas e imagens continuam estáticas no repositório/CDN.
+- **App Check, FCM, Analytics, Remote Config e Crashlytics:** avaliados, mas não activos nesta entrega.
+- Não declarar qualquer serviço como activo sem configuração, consentimento e testes específicos.
+
+## Limites antes de produção
+
+1. Publicar as regras Firestore apenas depois de autorização expressa.
+2. Confirmar directamente no Firebase/IAM que a service account tem apenas as permissões mínimas necessárias; o conector de ambiente permite confirmar a presença e o alvo dos secrets, mas não inspeccionar a política IAM sem aceder à credencial.
+3. Confirmar domínios definitivos e callback OAuth de produção.
+4. Configurar e validar credenciais ePay live apenas após aprovação comercial e autorização expressa.
+5. Fazer sincronização controlada dos 2 commits DADOS-083 antes de eventual merge; não perder trabalho concorrente.
+6. Completar auditorias de lançamento Android, acessibilidade, privacidade, suporte e recuperação.
+
+## Regras de operação
+
+- GitHub é a fonte principal de verdade; continuar o trabalho na branch Firebase até decisão explícita de integração.
+- PR #3 permanece aberta e em draft para revisão; não fazer merge para `main` sem autorização expressa.
+- Não publicar regras Firestore nem fazer deploy de produção sem autorização expressa.
+- Não apagar, pausar ou alterar o projecto Supabase antigo.
+- Nunca guardar segredos no repositório nem copiar secrets Preview para Production.

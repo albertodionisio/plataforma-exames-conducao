@@ -58,3 +58,9 @@ O exame foi reformulado para remover a sobreposição extensa com o Exame 44, qu
 - Distribuição: A=6, B=6, C=6, D=7.
 - GitHub Actions run 43488394173 aprovado no commit 974f150ff81974da2d556443f8d0aea7f3a41e22 (sintaxe, testes de fluxo/assinaturas e validador oficial). A auditoria de duplicações entre todos os exames 31–51 continua em curso.
 - Teste funcional no navegador fica reservado ao dono.
+
+## Revisão pedagógica — 03-12-2026
+
+- As 25 perguntas foram contextualizadas como situações de classificação e utilização de veículos; artigos e referências normativas permanecem apenas neste mapa.
+- Corrigida a classificação da Q3: peso bruto de 3 700 kg determina automóvel pesado.
+- Distribuição das respostas correctas: A=6/B=6/C=6/D=7; auditor local sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos.

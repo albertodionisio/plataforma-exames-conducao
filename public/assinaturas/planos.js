@@ -9,12 +9,268 @@
   }
 
   function beneficios(plano) {
+    var quantidade = Number.parseInt(String(plano.exames || ""), 10);
+    var faixa = Number.isInteger(quantidade) && quantidade > 0 ?
+      "Acesso aos Exames 1–" + quantidade : "Acesso conforme o plano";
     return [
-      { titulo: plano.exames + " exames", detalhe: "Acesso conforme o plano" },
+      { titulo: plano.exames + " exames", detalhe: faixa },
       { titulo: plano.anuncios === "Sim" ? "Com publicidade" : plano.anuncios === "Reduzida" ? "Publicidade reduzida" : "Sem anúncios", detalhe: "Condição durante a validade" },
       { titulo: plano.suporte === "Prioritário" ? "Atendimento prioritário" : "Atendimento normal", detalhe: "Apoio ao utilizador" },
       { titulo: plano.validade === "Sem limite" ? "Acesso sem limite de tempo" : "Válido por " + plano.validade, detalhe: "Tentativas ilimitadas nos exames disponíveis" }
     ];
+  }
+
+  var CODIGOS_PLANOS = ["free", "weekly_basic", "weekly_full", "monthly_basic", "monthly_full"];
+
+  function dataEmMilissegundos(valor) {
+    if (valor && typeof valor.toMillis === "function") return valor.toMillis();
+    if (valor instanceof Date) return valor.getTime();
+    if (typeof valor === "number") return valor;
+    var convertido = Date.parse(valor);
+    return Number.isFinite(convertido) ? convertido : NaN;
+  }
+
+  function estadoDaAssinatura(assinatura, uid) {
+    if (!assinatura || assinatura.status !== "active" || (uid && assinatura.uid !== uid)) return "";
+    var limites = { weekly_basic: 25, monthly_basic: 25, weekly_full: 51, monthly_full: 51 };
+    var limite = limites[assinatura.planCode] || 0;
+    var quantidade = Number(assinatura.exams);
+    var quantidadeValida = limite === 51 ? (quantidade === 50 || quantidade === 51) : quantidade === limite;
+    if (!limite || !quantidadeValida) return "";
+    var agora = Date.now();
+    var inicio = dataEmMilissegundos(assinatura.startsAt);
+    var fim = dataEmMilissegundos(assinatura.endsAt);
+    var carencia = dataEmMilissegundos(assinatura.graceUntil);
+    if (!Number.isFinite(inicio) || !Number.isFinite(fim) || inicio > agora) return "";
+    var acessoAte = Number.isFinite(carencia) ? Math.max(fim, carencia) : fim;
+    if (acessoAte <= agora) return "";
+    return fim <= agora ? "EM CARÊNCIA" : "PLANO ACTIVO";
+  }
+
+  function assinalarPlanoActivo(grupo, codigo, estado) {
+    var indice = CODIGOS_PLANOS.indexOf(codigo);
+    if (indice < 1 || !estado) return;
+    var radio = grupo.querySelector("#estrada-plano-" + indice);
+    var cartao = radio && radio.closest(".plano-cartao");
+    var topo = cartao && cartao.querySelector(".plano-topo");
+    if (!radio || !cartao || !topo) return;
+
+    grupo.querySelectorAll("input").forEach(function (opcao) {
+      opcao.checked = opcao === radio;
+    });
+    grupo.querySelectorAll(".plano-cartao").forEach(function (item) {
+      item.classList.remove("plano-escolhido");
+    });
+    cartao.classList.add("plano-escolhido");
+
+    if (!topo.querySelector(".plano-selo-activo")) {
+      var selo = elemento("span", "plano-selo-activo", estado);
+      selo.setAttribute("aria-label", estado === "EM CARÊNCIA" ?
+        "Este plano está dentro do período de carência" : "Este é o plano actualmente activo na tua conta");
+      topo.appendChild(selo);
+    }
+    cartao.classList.add("plano-cartao-activo");
+    grupo._estradaPlanoActivo = {
+      codigo: codigo,
+      nome: radio.getAttribute("data-plano-nome") || "plano actual",
+      estado: estado
+    };
+    grupo.querySelectorAll(".plano-cartao").forEach(function (item, indiceCartao) {
+      var acao = item.querySelector("button");
+      if (!acao) return;
+      if (indiceCartao === indice) {
+        acao.textContent = estado === "EM CARÊNCIA" ? "Plano em carência" : "Plano activo";
+        acao.disabled = true;
+        acao.setAttribute("aria-label", estado === "EM CARÊNCIA" ?
+          "O plano " + grupo._estradaPlanoActivo.nome + " está em carência" :
+          "O plano " + grupo._estradaPlanoActivo.nome + " já está activo");
+      } else {
+        acao.disabled = false;
+        if (indiceCartao === 0) {
+          acao.textContent = "Aceder aos exames gratuitos";
+          acao.setAttribute("aria-label", "Aceder aos exames gratuitos sem alterar a subscrição actual");
+        } else {
+          var nomeDestino = acao.getAttribute("data-plano-nome") || "plano";
+          acao.textContent = "Mudar para " + nomeDestino;
+          acao.setAttribute("aria-label", "Mudar para " + nomeDestino);
+        }
+      }
+    });
+  }
+
+  function carregarPlanoActivo(grupo) {
+    var auth = window.firebase && window.firebase.auth && window.firebase.auth();
+    if (!auth) return;
+    var primeiraNotificacao = false;
+    var unsubscribe = null;
+    function aoRestaurarSessao(utilizador) {
+      if (primeiraNotificacao || !utilizador) return;
+      primeiraNotificacao = true;
+      if (unsubscribe) unsubscribe();
+      if (!window.firebase.firestore) return;
+      window.firebase.firestore().collection("subscriptions").doc(utilizador.uid).get()
+        .then(function (snap) {
+          if (!snap || !snap.exists) return;
+          var assinatura = typeof snap.data === "function" ? snap.data() : null;
+          var estado = estadoDaAssinatura(assinatura, utilizador.uid);
+          if (estado) assinalarPlanoActivo(grupo, assinatura.planCode, estado);
+        })
+        .catch(function () {
+          // A falha de leitura não deve impedir a consulta dos planos ou um novo checkout.
+        });
+    }
+    if (typeof auth.onAuthStateChanged === "function") {
+      unsubscribe = auth.onAuthStateChanged(aoRestaurarSessao);
+      if (primeiraNotificacao && unsubscribe) unsubscribe();
+    } else {
+      aoRestaurarSessao(auth.currentUser || null);
+    }
+  }
+
+  var chavesCheckoutMemoria = {};
+  var PREFIXO_CHAVE_CHECKOUT = "estrada.epay.idempotency.";
+
+  function novaChaveCheckout() {
+    if (window.crypto && typeof window.crypto.randomUUID === "function") return window.crypto.randomUUID();
+    return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, function (c) {
+      var r = Math.random() * 16 | 0;
+      return (c === "x" ? r : (r & 3 | 8)).toString(16);
+    });
+  }
+
+  function obterChaveCheckout(codigo) {
+    var storageKey = PREFIXO_CHAVE_CHECKOUT + codigo;
+    try {
+      if (window.sessionStorage) {
+        var guardada = window.sessionStorage.getItem(storageKey);
+        if (guardada) return guardada;
+        var criada = novaChaveCheckout();
+        window.sessionStorage.setItem(storageKey, criada);
+        return criada;
+      }
+    } catch (_) {}
+    if (!chavesCheckoutMemoria[codigo]) chavesCheckoutMemoria[codigo] = novaChaveCheckout();
+    return chavesCheckoutMemoria[codigo];
+  }
+
+  function limparChavesCheckout() {
+    Object.keys(chavesCheckoutMemoria).forEach(function (codigo) { delete chavesCheckoutMemoria[codigo]; });
+    try {
+      var storage = window.sessionStorage;
+      if (!storage) return;
+      for (var i = storage.length - 1; i >= 0; i--) {
+        var key = storage.key(i);
+        if (key && key.indexOf(PREFIXO_CHAVE_CHECKOUT) === 0) storage.removeItem(key);
+      }
+    } catch (_) {}
+  }
+
+  function iniciarCheckout(codigo, botao, aviso) {
+    var utilizador = window.firebase && window.firebase.auth && window.firebase.auth().currentUser;
+    if (!utilizador) {
+      aviso.textContent = "Inicia sessão para poderes aderir a um plano pago. Depois volta a esta página.";
+      window.location.hash = "#/entrar";
+      return;
+    }
+    botao.disabled = true;
+    botao.textContent = "A preparar pagamento...";
+    var chaveIdempotencia = obterChaveCheckout(codigo);
+    utilizador.getIdToken().then(function (token) {
+      return fetch("/api/payments/create", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer " + token,
+          "Idempotency-Key": chaveIdempotencia
+        },
+        body: JSON.stringify({ planCode: codigo })
+      });
+    }).then(function (resposta) {
+      return resposta.json().then(function (dados) {
+        if (!resposta.ok) throw new Error(dados.error || "Não foi possível iniciar o pagamento.");
+        return dados;
+      });
+    }).then(function (dados) {
+      var destino = new URL(dados.payment_url);
+      if (destino.protocol !== "https:" || destino.hostname !== "checkout.epay.co.mz") {
+        throw new Error("A ePay devolveu um endereço de pagamento inválido.");
+      }
+      window.location.assign(destino.toString());
+    }).catch(function (erro) {
+      aviso.textContent = erro && erro.message ? erro.message : "Não foi possível iniciar o pagamento. Tenta novamente.";
+      botao.disabled = false;
+      botao.textContent = "Tentar novamente";
+    });
+  }
+
+  function verificarRetornoPagamento(aviso) {
+    var referencia = new URLSearchParams(window.location.search).get("payment");
+    if (!referencia) return;
+    var auth = window.firebase && window.firebase.auth && window.firebase.auth();
+    if (!auth) {
+      aviso.textContent = "Entra na tua conta para consultar o estado do pagamento.";
+      return;
+    }
+    var iniciou = false;
+    var unsubscribe = null;
+    function iniciarConsulta(utilizador) {
+      if (iniciou) return;
+      if (!utilizador) {
+        aviso.textContent = "Entra na tua conta para consultar o estado do pagamento. O pagamento não será repetido.";
+        return;
+      }
+      iniciou = true;
+      if (unsubscribe) unsubscribe();
+      var tentativas = 0;
+      var notificouActivacao = false;
+      function consultar() {
+        tentativas++;
+        utilizador.getIdToken().then(function (token) {
+          return fetch("/api/payments/status?transactionId=" + encodeURIComponent(referencia), {
+            headers: { "Authorization": "Bearer " + token }, cache: "no-store"
+          });
+        }).then(function (resposta) {
+          return resposta.json().then(function (dados) {
+            if (!resposta.ok) throw new Error(dados.error || "Não foi possível consultar o pagamento.");
+            return dados;
+          });
+        }).then(function (dados) {
+          if (dados.status === "paid" && dados.subscriptionActivated === true) {
+            limparChavesCheckout();
+            aviso.textContent = "Pagamento confirmado. O plano " + dados.planName + " já foi activado na tua conta.";
+            if (!notificouActivacao) {
+              notificouActivacao = true;
+              window.dispatchEvent(new Event("estrada:subscription-updated"));
+            }
+          } else if (dados.status === "paid") {
+            if (tentativas < 24) {
+              aviso.textContent = "Pagamento confirmado. Estamos a concluir a activação do plano " + dados.planName + ". Não faças outro pagamento.";
+              window.setTimeout(consultar, 5000);
+            } else {
+              aviso.textContent = "O pagamento foi confirmado, mas a activação ainda não foi validada. Não faças outro pagamento; contacta o suporte ou tenta consultar novamente mais tarde.";
+            }
+          } else if (dados.status === "failed" || dados.status === "cancelled") {
+            limparChavesCheckout();
+            aviso.textContent = "O pagamento não foi concluído. Podes tentar novamente quando quiseres.";
+          } else if (tentativas < 24) {
+            aviso.textContent = "Estamos a confirmar o pagamento com a ePay. Aguarda, por favor...";
+            window.setTimeout(consultar, 5000);
+          } else {
+            aviso.textContent = "O pagamento ainda está pendente. Não precisas de pagar novamente; actualiza esta página mais tarde para consultar o estado.";
+          }
+        }).catch(function (erro) {
+          aviso.textContent = erro && erro.message ? erro.message : "Não foi possível consultar o pagamento.";
+        });
+      }
+      consultar();
+    }
+    // O observador só entrega null depois de restaurar a persistência local do Firebase.
+    if (typeof auth.onAuthStateChanged === "function") {
+      unsubscribe = auth.onAuthStateChanged(iniciarConsulta);
+      if (iniciou && unsubscribe) unsubscribe();
+    } else {
+      iniciarConsulta(auth.currentUser || null);
+    }
   }
 
   function renderizar() {
@@ -66,6 +322,7 @@
       radio.value = String(indice);
       radio.checked = indice === 0;
       radio.setAttribute("aria-label", "Seleccionar plano " + plano.nome);
+      radio.setAttribute("data-plano-nome", plano.nome);
       radio.addEventListener("change", function () { seleccionar(indice); });
 
       var conteudo = elemento("label", "plano-conteudo");
@@ -94,11 +351,26 @@
 
       var botao = elemento("button", "assinaturas-botao", "Aderir ao plano " + plano.nome);
       botao.type = "button";
+      botao.setAttribute("data-plano-nome", plano.nome);
+      botao.setAttribute("data-plano-codigo", CODIGOS_PLANOS[indice]);
       botao.addEventListener("click", function () {
-        seleccionar(indice);
-        aviso.textContent = plano.preco === "0 MT"
-          ? "O plano Free é gratuito. A adesão aos planos pagos ainda não está disponível nesta versão."
-          : "O plano " + plano.nome + " foi seleccionado. A adesão e os pagamentos ainda não estão activos nesta versão.";
+        if (botao.disabled) return;
+        var assinaturaActual = grupo._estradaPlanoActivo;
+        if (plano.preco !== "0 MT" && assinaturaActual && assinaturaActual.codigo !== CODIGOS_PLANOS[indice]) {
+          var mensagem = "Tens actualmente o plano " + assinaturaActual.nome + ".\\n\\n" +
+            "O plano " + plano.nome + " custa " + plano.preco + " e é válido por " + plano.validade + ".\\n\\n" +
+            "Se confirmares e o pagamento for aprovado, o novo plano será activado imediatamente. " +
+            "O período que ainda resta da subscrição actual será preservado e acrescentado à duração deste novo plano.\\n\\n" +
+            "Queres continuar para o pagamento?";
+          if (typeof window.confirm === "function" && !window.confirm(mensagem)) return;
+        }
+        if (!grupo._estradaPlanoActivo) seleccionar(indice);
+        if (plano.preco === "0 MT") {
+          aviso.textContent = "O plano Free é gratuito. Podes consultar os exames disponíveis sem alterar a subscrição paga.";
+          window.location.hash = "#/exames";
+          return;
+        }
+        iniciarCheckout(CODIGOS_PLANOS[indice], botao, aviso);
       });
 
       cartao.appendChild(radio);
@@ -109,10 +381,19 @@
       grupo.appendChild(cartao);
     });
 
+    raiz._estradaGrupoPlanos = grupo;
+    if (!raiz._estradaListenerPlanoActivo) {
+      raiz._estradaListenerPlanoActivo = function () {
+        if (raiz._estradaGrupoPlanos) carregarPlanoActivo(raiz._estradaGrupoPlanos);
+      };
+      window.addEventListener("estrada:subscription-updated", raiz._estradaListenerPlanoActivo);
+    }
+    carregarPlanoActivo(grupo);
     formulario.appendChild(grupo);
     formulario.appendChild(aviso);
     raiz.appendChild(formulario);
-    raiz.appendChild(elemento("p", "assinaturas-nota", "Os preços e as condições apresentados correspondem aos planos actualmente definidos no ESTRADA."));
+    raiz.appendChild(elemento("p", "assinaturas-nota", "Os preços e as condições apresentados correspondem aos planos actualmente definidos na ESTRADA-JB."));
+    verificarRetornoPagamento(aviso);
   }
 
   window.renderizarPlanosEstrada = renderizar;

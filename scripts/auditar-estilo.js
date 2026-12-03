@@ -12,7 +12,7 @@ for (const f of ficheiros) {
   const n = parseInt(f.slice(5)); if (alvo.length && !alvo.includes(n)) continue;
   require(path.join(dir, f)); const E = window.EXAMES[n] || [];
   const txt = q => q.enunciado + ' ' + q.opcoes.join(' ') + ' ' + q.explicacao;
-  const art = E.filter(q => /\bArt(igo|\.)|n\.º|alínea|Decreto/i.test(txt(q))).length;
+  const art = E.filter(q => /\bArtigo\b|\bArt\.\s*\d+|\bn\.º\s*\d+|\balínea\s+[a-z0-9]|\bDecreto(?:-Lei)?\b/i.test(txt(q))).length;
   const seg = E.filter(q => /Código|Segundo (o|a)|De acordo com|nos termos/i.test(q.enunciado)).length;
   const lg = E.filter(q => { const L = q.opcoes.map(o => o.length), m = Math.max(...L); return L[q.correta] === m && L.filter(x => x === m).length === 1; }).length;
   const c = [0, 0, 0, 0]; E.forEach(q => c[q.correta]++);

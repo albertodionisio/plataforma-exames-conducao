@@ -23,7 +23,7 @@ O exame foi reformulado porque a versão anterior repetia extensamente conteúdo
 | 11 | Circulação alternada em via estreita | Quando uma via só permite a circulação alternada nos dois sentidos, como deve ser regulado o trânsito? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
 | 12 | Circulação alternada durante a noite | Numa zona de obras, a circulação alternada ocorre durante a noite e não existe visibilidade entre os extremos da zona regulada. Que sinalização é obrigatória? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
 | 13 | Vestuário do pessoal em obras | Uma pessoa trabalha dentro da zona regulada por sinalização temporária. Que equipamento deve utilizar? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
-| 14 | Identificação luminosa dos veículos de obra | Um veículo opera dentro de uma zona regulada por sinalização temporária. Como deve ser sinalizado, nos termos do Regulamento? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
+| 14 | Identificação luminosa dos veículos de obra | Um veículo de apoio está a trabalhar dentro da zona de obras. Que elementos de sinalização deve apresentar? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
 | 15 | Cor dos sinais temporários | Qual é a configuração geral dos sinais temporários, quanto ao fundo e aos símbolos? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
 | 16 | Valor dos sinais temporários | Um sinal temporário apresenta cor diferente do sinal permanente correspondente, mas transmite a mesma indicação. Que valor tem essa indicação? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
 | 17 | Raqueta A64 — significados das duas faces | Um operador de trânsito numa zona de obras utiliza a raqueta A64. Que significado têm, respectivamente, as faces verde e vermelha? | Regulamento de Sinais de Trânsito, arts. 10.º–15.º |
@@ -40,7 +40,7 @@ O exame foi reformulado porque a versão anterior repetia extensamente conteúdo
 - 25 perguntas, quatro alternativas e uma resposta correcta por pergunta.
 - Nenhuma questão sobre sinalização temporária repete o conteúdo anterior de manobras dos Exames 33 e 35.
 - Distribuição das respostas: A=7, B=6, C=6, D=6.
-- Todas as perguntas usam imagem nula.
+- As perguntas 1–16 não têm imagem associada; as perguntas 17–25 usam os dispositivos temporários A64–A76 indicados no quadro «Imagens oficiais».
 - O validador estrutural e a CI devem ser confirmados após a publicação deste commit.
 - O teste visual no navegador permanece reservado ao dono do projecto.
 
@@ -63,4 +63,25 @@ Extraídas de `original/referencia/sinais.pdf` (Quadro II, sinais temporários, 
 
 Nos enunciados, os códigos («A64», «A65», …) foram trocados por «da imagem». Perguntas 12, 15 e 16 ficam sem imagem por agora.
 
-**A rever na reformulação (DADOS-074):** a opção certa da pergunta 25 diz que o A75 «assinala mudança brusca de direcção», mas o PDF designa o A75 como «Atrelado de balizamento» (um atrelado com sinais e luzes). Confirmar no Regulamento antes de manter essa resposta.
+**Revisão jurídica (03-12-2026):** o art. 13.º, n.º 4, al. i), identifica o A75 como atrelado de balizamento, utilizado na sinalização de posição e indicando mudança brusca de direcção; a al. j) identifica o A76 como seta luminosa.
+
+
+## Imagens oficiais e correcções de correspondência
+
+As perguntas 17–20 e 23–25 já usam os recortes existentes dos dispositivos A64–A69 e A73–A76. Foram acrescentadas as imagens em falta:
+
+| Pergunta | Dispositivo | Página do PDF | Ficheiro |
+|---:|---|---:|---|
+| 21 | A70 — pórticos | 6 | `public/sinais/A70-porticos-600dpi.png` |
+| 22 | A71/A72 — conjuntos de lanternas sequenciais sem fios/com fios | 7 | `public/sinais/A71-A72-lanternas-sequenciais-600dpi.png` |
+
+A revisão confirmou que o A75 é o **atrelado de balizamento** e o A76 é a **seta luminosa** (página 7). A pergunta 25 foi reformulada para pedir a identificação dos dispositivos A75 e A76. A explicação mantém a função regulamentar completa do A75 (sinalização de posição, indicando mudança brusca de direcção) e identifica o A76 como seta luminosa, conforme o art. 13.º, n.º 4, alíneas i) e j).
+
+
+## Revisão pedagógica e jurídica (03-12-2026)
+
+- As 25 explicações foram reescritas em linguagem pedagógica, sem referências a artigos nem expressões automáticas como «undefined»; as bases legais permanecem neste mapa.
+- Foram confirmados os conteúdos dos arts. 10.º–15.º do Regulamento de Sinais de Trânsito, aprovado pelo Decreto n.º 51/2009, de 29 de Setembro, incluindo as excepções dos arts. 12.º, a circulação alternada do art. 14.º e os dispositivos A64–A76 do art. 13.º, n.º 4.
+- A pergunta 25 passou a avaliar a identificação de A75 e A76; a explicação distingue a função do atrelado de balizamento da seta luminosa.
+- Distribuição das respostas mantida: A=7, B=6, C=6, D=6. As alternativas foram ajustadas para evitar que a correcta seja a única mais longa.
+- A validação estrutural e o auditor pedagógico serão confirmados pela CI após este commit; a confirmação visual continua reservada ao proprietário.

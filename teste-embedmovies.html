@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>Teste EmbedMovies</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #101522; color: #f4f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at top, #1d2b45 0, #101522 58%); }
+    main { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 36px 0 52px; }
+    header { margin-bottom: 22px; }
+    .eyebrow { color: #9db5dc; font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 8px 0; font-size: clamp(1.55rem, 4vw, 2.25rem); }
+    .intro { margin: 0; color: #bac5d8; line-height: 1.6; }
+    .player-shell { overflow: hidden; border: 1px solid #34445f; border-radius: 16px; background: #05080e; box-shadow: 0 18px 55px #0006; }
+    .player { width: 100%; aspect-ratio: 16 / 9; min-height: 220px; }
+    iframe { display: block; width: 100%; height: 100%; min-height: 220px; border: 0; background: #05080e; }
+    .details { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 2px; }
+    .id { color: #c8d4e8; font-size: .9rem; }
+    a { color: #9fc2ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 8px 0 18px; }
+    .action { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 9px; padding: 12px 16px; border: 1px solid #5875a5; border-radius: 12px; background: #203657; color: #fff; font: inherit; font-weight: 700; text-align: center; cursor: pointer; }
+    .action.secondary { background: #172235; border-color: #3a4b67; }
+    .action:focus-visible { outline: 3px solid #9fc2ff; outline-offset: 3px; }
+    .share-status { min-height: 1.4em; margin: 0 0 12px; color: #b9c9e2; font-size: .85rem; }
+    .note { margin-top: 20px; padding: 14px 16px; border: 1px solid #34445f; border-radius: 12px; color: #aebbd0; font-size: .88rem; line-height: 1.55; }
+    @media (max-width: 520px) { main { width: min(100% - 20px, 1040px); padding-top: 24px; } .player, iframe { min-height: 210px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Página de demonstração independente</div>
+      <h1>Teste do player EmbedMovies</h1>
+      <p class="intro">Esta página demonstra como incorporar um player externo numa página HTML usando um iframe.</p>
+    </header>
+
+    <section class="player-shell" aria-label="Player de vídeo incorporado">
+      <div class="player">
+        <iframe
+          src="https://myembed.biz/filme/tt0462499"
+          title="Player EmbedMovies — IMDb tt0462499"
+          allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+          allowfullscreen
+          loading="eager"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+    </section>
+
+    <div class="details">
+      <span class="id">Identificador IMDb: <strong>tt0462499</strong></span>
+      <a href="https://myembed.biz/filme/tt0462499" target="_blank" rel="noopener noreferrer">Abrir o endereço original</a>
+    </div>
+
+    <section class="actions" aria-label="Partilhar e testar download">
+      <button class="action" id="share-player" type="button">↗ Partilhar link do player</button>
+      <button class="action secondary" id="copy-player" type="button">Copiar link do player</button>
+    </section>
+    <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+
+    <p class="note">Teste de partilha: o primeiro botão abre o menu nativo do Android para escolher uma aplicação, incluindo um gestor de downloads se este aceitar links de páginas. O link partilhado é o endereço do player, não um ficheiro de vídeo directo. O EmbedMovies documenta integração por iframe e não publica uma API de download; por isso, a partilha pode abrir a página no gestor, mas não garante que o 1DM consiga obter o vídeo. Esta página não tenta contornar protecções nem extrair streams de terceiros.</p>
+
+    <section aria-labelledby="viduki-heading" style="margin-top:34px">
+      <header>
+        <div class="eyebrow">Segundo fornecedor de reprodução</div>
+        <h1 id="viduki-heading">Teste do player Viduki</h1>
+        <p class="intro">Segundo player incorporado, separado do EmbedMovies, usando o mesmo identificador IMDb fornecido no endereço.</p>
+      </header>
+      <section class="player-shell" aria-label="Player Viduki">
+        <div class="player">
+          <iframe
+            src="https://www.viduki.net/1/movie/tt0137523"
+            title="Player Viduki — IMDb tt0137523"
+            allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+        </div>
+      </section>
+      <div class="details">
+        <span class="id">Identificador IMDb: <strong>tt0137523</strong></span>
+        <a href="https://www.viduki.net/1/movie/tt0137523" target="_blank" rel="noopener noreferrer">Abrir o endereço original</a>
+      </div>
+      <section class="actions" aria-label="Partilhar player Viduki">
+        <button class="action" id="share-viduki" type="button">↗ Partilhar link Viduki</button>
+        <button class="action secondary" id="copy-viduki" type="button">Copiar link Viduki</button>
+      </section>
+      <p class="share-status" id="viduki-status" role="status" aria-live="polite"></p>
+      <p class="note">O Viduki apresenta uma API de incorporação por iframe para filmes e episódios, aceitando identificadores TMDB ou IMDb. O serviço declara agregar fontes externas e não alojar os ficheiros de vídeo. A página testa apenas a reprodução incorporada e a partilha do endereço do player; não disponibiliza um URL directo de download.</p>
+    </section>
+
+    <section aria-labelledby="autoembed-heading" style="margin-top:34px">
+      <header>
+        <div class="eyebrow">Terceiro fornecedor de reprodução</div>
+        <h1 id="autoembed-heading">Teste do player AutoEmbed</h1>
+        <p class="intro">Terceiro player incorporado, utilizando o identificador IMDb tt0137523.</p>
+      </header>
+      <section class="player-shell" aria-label="Player AutoEmbed">
+        <div class="player">
+          <iframe src="https://autoembed.me/movie/imdb/tt0137523" title="Player AutoEmbed — IMDb tt0137523" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </section>
+      <div class="details">
+        <span class="id">Identificador IMDb: <strong>tt0137523</strong></span>
+        <a href="https://autoembed.me/movie/imdb/tt0137523" target="_blank" rel="noopener noreferrer">Abrir o endereço original</a>
+      </div>
+      <section class="actions" aria-label="Partilhar player AutoEmbed">
+        <button class="action" id="share-autoembed" type="button">↗ Partilhar link AutoEmbed</button>
+        <button class="action secondary" id="copy-autoembed" type="button">Copiar link AutoEmbed</button>
+      </section>
+      <p class="share-status" id="autoembed-status" role="status" aria-live="polite"></p>
+      <p class="note">A documentação do AutoEmbed indica suporte para filmes por IMDb ou TMDB através de iframe. O serviço declara que não aloja os ficheiros de vídeo; este teste verifica apenas o carregamento e a reprodução incorporada.</p>
+    </section>
+
+    <section aria-labelledby="bingeapi-heading" style="margin-top:34px">
+      <header>
+        <div class="eyebrow">Quarto fornecedor de reprodução</div>
+        <h1 id="bingeapi-heading">Teste do player BingeAPI</h1>
+        <p class="intro">Quarto player incorporado, utilizando o identificador IMDb tt0137523.</p>
+      </header>
+      <section class="player-shell" aria-label="Player BingeAPI">
+        <div class="player">
+          <iframe src="https://bingeapi.st/embed/movie/tt0137523" title="Player BingeAPI — IMDb tt0137523" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </section>
+      <div class="details">
+        <span class="id">Identificador IMDb: <strong>tt0137523</strong></span>
+        <a href="https://bingeapi.st/embed/movie/tt0137523" target="_blank" rel="noopener noreferrer">Abrir o endereço original</a>
+      </div>
+      <section class="actions" aria-label="Partilhar player BingeAPI">
+        <button class="action" id="share-bingeapi" type="button">↗ Partilhar link BingeAPI</button>
+        <button class="action secondary" id="copy-bingeapi" type="button">Copiar link BingeAPI</button>
+      </section>
+      <p class="share-status" id="bingeapi-status" role="status" aria-live="polite"></p>
+      <p class="note">A documentação do BingeAPI confirma suporte para IMDb e TMDB, filmes e episódios de séries através de iframe. O serviço agrega servidores externos; a disponibilidade do conteúdo depende desses fornecedores.</p>
+    </section>
+
+  </main>
+  <script>
+    (() => {
+      const playerUrl = "https://myembed.biz/filme/tt0462499";
+      const status = document.getElementById("share-status");
+      const vidukiUrl = "https://www.viduki.net/1/movie/tt0137523";
+      const vidukiStatus = document.getElementById("viduki-status");
+      document.getElementById("share-viduki").addEventListener("click", async () => {
+        try {
+          if (navigator.share) {
+            await navigator.share({ title: "Player Viduki — tt0137523", text: "Abrir este player:", url: vidukiUrl });
+            vidukiStatus.textContent = "Menu de partilha aberto. Escolhe a aplicação pretendida.";
+          } else {
+            await navigator.clipboard.writeText(vidukiUrl);
+            vidukiStatus.textContent = "Partilha nativa indisponível. Link copiado.";
+          }
+        } catch (error) {
+          if (error && error.name === "AbortError") vidukiStatus.textContent = "Partilha cancelada.";
+          else vidukiStatus.textContent = "Não foi possível abrir a partilha. Usa «Copiar link Viduki».";
+        }
+      });
+      document.getElementById("copy-viduki").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(vidukiUrl);
+          vidukiStatus.textContent = "Link Viduki copiado.";
+        } catch (_) {
+          vidukiStatus.textContent = "Não foi possível copiar automaticamente. Abre o endereço original.";
+        }
+      });
+      document.getElementById("share-player").addEventListener("click", async () => {
+        try {
+          if (navigator.share) {
+            await navigator.share({ title: "Player EmbedMovies — tt0462499", text: "Abrir este player:", url: playerUrl });
+            status.textContent = "Menu de partilha aberto. Escolhe a aplicação pretendida.";
+          } else {
+            await navigator.clipboard.writeText(playerUrl);
+            status.textContent = "Este navegador não disponibiliza partilha nativa. O link foi copiado.";
+          }
+        } catch (error) {
+          if (error && error.name === "AbortError") status.textContent = "Partilha cancelada.";
+          else status.textContent = "Não foi possível abrir a partilha. Usa «Copiar link do player».";
+        }
+      });
+
+      const setupShare = (buttonId, copyId, statusId, url, title) => {
+        const output = document.getElementById(statusId);
+        document.getElementById(buttonId).addEventListener("click", async () => {
+          try {
+            if (navigator.share) {
+              await navigator.share({ title, text: "Abrir este player:", url });
+              output.textContent = "Menu de partilha aberto. Escolhe a aplicação pretendida.";
+            } else {
+              await navigator.clipboard.writeText(url);
+              output.textContent = "Partilha nativa indisponível. Link copiado.";
+            }
+          } catch (error) {
+            if (error && error.name === "AbortError") output.textContent = "Partilha cancelada.";
+            else output.textContent = "Não foi possível abrir a partilha. Usa «Copiar link».";
+          }
+        });
+        document.getElementById(copyId).addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(url);
+            output.textContent = "Link copiado.";
+          } catch (_) {
+            output.textContent = "Não foi possível copiar automaticamente. Abre o endereço original.";
+          }
+        });
+      };
+      setupShare("share-autoembed", "copy-autoembed", "autoembed-status", "https://autoembed.me/movie/imdb/tt0137523", "Player AutoEmbed — tt0137523");
+      setupShare("share-bingeapi", "copy-bingeapi", "bingeapi-status", "https://bingeapi.st/embed/movie/tt0137523", "Player BingeAPI — tt0137523");
+      document.getElementById("copy-player").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(playerUrl);
+          status.textContent = "Link do player copiado.";
+        } catch (_) {
+          status.textContent = "Não foi possível copiar automaticamente. Abre o endereço original acima.";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -5,19 +5,19 @@ window.EXAMES[26] = [
     "numero": 1,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Quando existe dificuldade na recolha de informação, a velocidade:",
+    "enunciado": "Ao aproximar-se de uma curva de visibilidade reduzida, como deve o condutor adaptar a velocidade?",
     "imagem": {
       "src": "public/exames/exame26/exame26_1.jpg",
       "descricao": "Imagem original da pergunta 1 do Exame 26"
     },
     "opcoes": [
-      "Deve aumentar.",
-      "Deve diminuir.",
-      "Deve manter-se, desde que as luzes do veículo estejam ligadas.",
-      "A velocidade pode manter-se, mesmo que a informação recolhida seja insuficiente."
+      "Deve manter a velocidade, porque a curva faz parte da via.",
+      "Deve reduzir a velocidade para conseguir imobilizar o veículo dentro do espaço visível.",
+      "Deve acelerar para terminar a curva rapidamente.",
+      "Deve usar apenas o sinal sonoro, sem alterar a velocidade."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Deve diminuir. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Perante uma curva de visibilidade reduzida, o condutor deve moderar a velocidade e conservar distância suficiente para imobilizar o veículo dentro do espaço que consegue observar."
   },
   {
     "numero": 2,
@@ -41,19 +41,19 @@ window.EXAMES[26] = [
     "numero": 3,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "As pessoas que são encontradas a conduzir sem possuir carta de condução:",
+    "enunciado": "Qual é a idade mínima legal para obter a carta de condução da subcategoria A1?",
     "imagem": {
       "src": "public/exames/exame26/exame26_3.jpg",
       "descricao": "Imagem original da pergunta 3 do Exame 26"
     },
     "opcoes": [
-      "São punidas apenas com uma multa de 500 Mt.",
-      "São punidas com pena de prisão de três dias  a seis meses e multa de 5000 Mt.",
-      "São punidas com pena de prisão de um a três dia e multas de 5000 Mt.",
-      "Não podem ser punidas."
+      "16 anos.",
+      "18 anos.",
+      "21 anos.",
+      "25 anos."
     ],
-    "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. São punidas com pena de prisão de três dias  a seis meses e multa de 5000 Mt. A chave foi preservada para manter a correspondência com o exame de origem."
+    "correta": 0,
+    "explicacao": "A subcategoria A1 pode ser obtida a partir dos 16 anos. A idade mínima depende da categoria de condução pretendida."
   },
   {
     "numero": 4,
@@ -79,8 +79,8 @@ window.EXAMES[26] = [
     "dificuldade": "média",
     "enunciado": "Diante do sinal, o condutor deve:",
     "imagem": {
-      "src": "public/exames/exame26/exame26_5.jpg",
-      "descricao": "Imagem original da pergunta 5 do Exame 26"
+      "src": "public/sinais/D45-sinal-pdf-600dpi.png",
+      "descricao": "Sinal D45 de intersecção com sentido giratório, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "Inverter o sentido de marcha.",
@@ -169,8 +169,8 @@ window.EXAMES[26] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal circular?",
     "imagem": {
-      "src": "public/exames/exame26/exame26_10.jpg",
-      "descricao": "Imagem original da pergunta 10 do Exame 26"
+      "src": "public/sinais/E14-sinal-pdf-600dpi.png",
+      "descricao": "Sinal E14 de proibição de ultrapassar para motociclos simples, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "Trânsito proibido para todos os veículos automóveis.",
@@ -311,19 +311,19 @@ window.EXAMES[26] = [
     "numero": 18,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Dentro das localidades, é proibido parar ou estacionar?",
+    "enunciado": "É permitido parar ou estacionar sobre passeios ou noutros locais destinados ao trânsito de peões?",
     "imagem": {
       "src": "public/exames/exame26/exame26_18.jpg",
       "descricao": "Imagem original da pergunta 18 do Exame 26"
     },
     "opcoes": [
-      "A menos de 50 metros dos cruzamentos ou entrocamentos.",
-      "A menos de 5 metros antes da passagens assinaladas para a travessia de peões e velocípedes.",
-      "A menos de 25 metros para um e outro lado dos cruzamentos ou entrocamentos.",
-      "Na faixa de rodagem, em qualquer caso."
+      "Sim, desde que reste espaço para os peões.",
+      "Não, é proibido nos passeios e demais locais destinados ao trânsito de peões.",
+      "Sim, quando o condutor permanece no veículo.",
+      "Apenas durante a noite."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. A menos de 5 metros antes da passagens assinaladas para a travessia de peões e velocípedes. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "É proibido parar ou estacionar nos passeios e demais locais destinados ao trânsito de peões (art. 50.º, n.º 1, al. f)."
   },
   {
     "numero": 19,
@@ -331,8 +331,8 @@ window.EXAMES[26] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "src": "public/exames/exame26/exame26_19.jpg",
-      "descricao": "Imagem original da pergunta 19 do Exame 26"
+      "src": "public/sinais/G63-sinal-pdf-600dpi.png",
+      "descricao": "Sinal G63 de parque de estacionamento para veículos de emergência, extraído do PDF oficial"
     },
     "opcoes": [
       "Indica a existência de um parque de estacionamento para veículos da policia.",

@@ -5,19 +5,19 @@ window.EXAMES[20] = [
     "numero": 1,
     "tema": "Álcool, substâncias e comportamento",
     "dificuldade": "média",
-    "enunciado": "Fumar enquanto conduz...",
+    "enunciado": "Um condutor procura acender um cigarro enquanto segue na via. Qual é a decisão mais segura?",
     "imagem": {
       "descricao": "Imagem original da pergunta 1 do Exame 20",
       "src": "public/exames/exame20/exame20_1.jpg"
     },
     "opcoes": [
-      "É aconselhável, pois ajuda a manter a atenção.",
-      "É proibido.",
-      "Pode afectar a atenção na condução.",
-      "Reduz a agressividade do condutor."
+      "Continuar a conduzir e acender o cigarro apenas nas rectas.",
+      "Parar num local permitido e seguro antes de o acender.",
+      "Segurar o volante com uma mão e procurar o isqueiro com a outra.",
+      "Reduzir ligeiramente a velocidade e continuar a conduzir."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Pode afectar a atenção na condução. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 1,
+    "explicacao": "Procurar o isqueiro e acender um cigarro desvia a atenção e pode comprometer o controlo do veículo. Se pretender fazê-lo, o condutor deve primeiro parar num local permitido e seguro."
   },
   {
     "numero": 2,
@@ -77,19 +77,19 @@ window.EXAMES[20] = [
     "numero": 5,
     "tema": "Comportamento e segurança do condutor",
     "dificuldade": "média",
-    "enunciado": "Os sinais sonoros:",
+    "enunciado": "Qual é a finalidade dos sinais sonoros utilizados pelos condutores?",
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 20",
       "src": "public/exames/exame20/exame20_5.jpg"
     },
     "opcoes": [
-      "Não podem ser afinados ou reparados na via pública.",
-      "Podem ser afinados ou reparados na via pública.",
-      "Podem ser afinados ou reparados na via pública só durante a noite.",
-      "Podem ser afinados ou reparados na via pública só durante o dia."
+      "Advertir os outros utentes de um perigo ou evitar um acidente.",
+      "Cumprimentar outros condutores e chamar a atenção de peões.",
+      "Apresentar impaciência perante filas de trânsito.",
+      "Indicar que o condutor pretende estacionar."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Não podem ser afinados ou reparados na via pública. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Os sinais sonoros devem ser usados apenas quando necessários para advertir os outros utentes de um perigo ou evitar um acidente, não como forma de saudação ou impaciência (art. 27.º, n.º 1)."
   },
   {
     "numero": 6,
@@ -97,8 +97,8 @@ window.EXAMES[20] = [
     "dificuldade": "média",
     "enunciado": "O significado deste sinal é:",
     "imagem": {
-      "descricao": "Imagem original da pergunta 6 do Exame 20",
-      "src": "public/exames/exame20/exame20_6.jpg"
+      "descricao": "Sinal A37 de subida de inclinação acentuada, extraído do PDF oficial a 600 DPI",
+      "src": "public/sinais/A37-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Descida de inclinação acentuada.",
@@ -115,8 +115,8 @@ window.EXAMES[20] = [
     "dificuldade": "média",
     "enunciado": "Que indica o sinal?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 7 do Exame 20",
-      "src": "public/exames/exame20/exame20_7.jpg"
+      "descricao": "Sinal A18 de visibilidade reduzida, extraído do PDF oficial a 600 DPI",
+      "src": "public/sinais/A18-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Pavimento escorregadio.",
@@ -277,8 +277,8 @@ window.EXAMES[20] = [
     "dificuldade": "média",
     "enunciado": "O significado deste sinal é:",
     "imagem": {
-      "descricao": "Imagem original da pergunta 16 do Exame 20",
-      "src": "public/sinais/A19-sinal-pdf.png"
+      "descricao": "Sinal A19 de congestionamento de tráfego, extraído do PDF oficial de sinais a 600 DPI",
+      "src": "public/sinais/A19-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Congestionamento de tráfego.",
@@ -311,7 +311,7 @@ window.EXAMES[20] = [
     "numero": 18,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "Qual é a velocidade instantânea que não devem exceder os automóveis ligeiros de passageiros e mistos dentro das localidades?",
+    "enunciado": "Fora das localidades, qual é o limite geral de velocidade para automóveis ligeiros de passageiros que circulem com reboque?",
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 20",
       "src": "public/exames/exame20/exame20_18.jpg"
@@ -383,19 +383,19 @@ window.EXAMES[20] = [
     "numero": 22,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "O vento afecta a estabilidade do veículo",
+    "enunciado": "Ao conduzir com vento lateral forte, qual é a atitude mais segura?",
     "imagem": {
       "descricao": "Imagem original da pergunta 22 do Exame 20",
       "src": "public/exames/exame20/exame20_22.jpg"
     },
     "opcoes": [
-      "Particularmente quando é mais forte em túneis.",
-      "Particularmente quando é muito forte e sopra lateralmente.",
-      "Particularmente em veículos de caixa aberta.",
-      "Não."
+      "Aumentar a velocidade para reduzir o tempo de exposição.",
+      "Reduzir a velocidade, segurar firmemente o volante e evitar movimentos bruscos.",
+      "Soltar o volante por instantes para corrigir o trajecto.",
+      "Aproximar-se de veículos pesados para obter protecção."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Particularmente quando é muito forte e sopra lateralmente. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Perante vento lateral forte, o condutor deve reduzir a velocidade, manter o controlo firme do volante e evitar movimentos bruscos, sobretudo em zonas expostas."
   },
   {
     "numero": 23,

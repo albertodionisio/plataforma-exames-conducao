@@ -20,7 +20,7 @@ Conteúdo adaptado das 25 perguntas de `original/extraido/exame16.json`. As 25 i
 | 3 | Sinal de via temporariamente interrompida | A | A | exame16_3.jpg — Enunciado repetido na fonte; a imagem distingue o sinal. |
 | 4 | Seta verde luminosa | B | B | exame16_4.jpg — D vazia no APK; distrator criado. |
 | 5 | Equipamento obrigatório de segurança | C | C | exame16_5.jpg |
-| 6 | Características da condução urbana | B | B | exame16_6.jpg |
+| 6 | Atenção na condução urbana | Na cidade, que situação exige especial atenção do condutor? | B | exame16_6.jpg |
 | 7 | Fumo negro em motor Diesel | B | B | exame16_7.jpg |
 | 8 | Sinal de entroncamento | A | A | exame16_8.jpg — Enunciado repetido na fonte; imagem essencial. |
 | 9 | Sinal de travessia de peões | A | A | exame16_9.jpg — Enunciado repetido e igual ao da pergunta anterior; imagem essencial. |
@@ -48,3 +48,11 @@ Conteúdo adaptado das 25 perguntas de `original/extraido/exame16.json`. As 25 i
 - Imagens: 25 ficheiros originais copiados e associados (25/25); correspondência por número de pergunta.
 - Integração na aplicação: não realizada.
 - Validação automática: pendente de reexecução global após publicação das imagens. Teste no navegador: pendente.
+
+
+DADOS-079 (2026-11-22): a pergunta 23 passou a usar a versão vectorial extraída directamente do PDF oficial a 600 DPI para o sinal F13. Correspondência visual confirmada; a pergunta e as respostas foram preservadas.
+
+**Actualização 03-12-2026:** E16Q6 reformulada para avaliar a antecipação de peões, ciclistas e veículos a entrar/sair da via, distinguindo-se da caracterização geral da intensidade de trânsito em E11Q21. Chave B mantida; imagem preservada.
+
+
+**Actualização 03-12-2026:** E16Q5 passou a avaliar o uso do colete reflector antes de sair do veículo para colocar o triângulo; E11Q5 mantém o equipamento obrigatório que o automóvel deve transportar. Chave C e imagem preservadas.

@@ -1,6 +1,4 @@
-// Exame 35 (25 perguntas originais, conteúdo ESTRADA; não existe no APK).
-// Foco: sinalização, segurança e mudança de direcção, em situações do dia-a-dia.
-// Rastreabilidade e páginas do documento oficial: docs/referencias-exames/exame35-mapeamento.md.
+// Exame 35 — revisão de duplicações e precisão jurídica.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[35] = [
   {
@@ -65,18 +63,18 @@ window.EXAMES[35] = [
   },
   {
     "numero": 5,
-    "tema": "Mudança à direita",
+    "tema": "Sinalização da mudança de direcção",
     "dificuldade": "média",
-    "enunciado": "Numa estrada de dois sentidos, o condutor vai virar à direita num cruzamento. Como deve posicionar-se?",
+    "enunciado": "Numa estrada com trânsito, um condutor pretende virar à esquerda num cruzamento. Quando deve accionar o indicador de direcção e até quando deve mantê-lo ligado?",
     "imagem": null,
     "opcoes": [
-      "Aproximar-se do eixo da via e virar deixando o centro do cruzamento à sua esquerda.",
-      "Encostar-se à margem esquerda e contornar o centro do cruzamento pela direita, fazendo uma curva larga.",
-      "Ficar em qualquer posição na via, desde que ligue o indicador de direcção.",
-      "Passar para a faixa do sentido contrário antes de começar a virar."
+      "Sinalizar com antecedência e manter o indicador durante a manobra.",
+      "Accionar apenas depois de começar a virar, para avisar os veículos que seguem atrás.",
+      "Usar o indicador só quando existir um veículo imediatamente atrás, para evitar sinalização desnecessária.",
+      "Ligar o indicador depois de entrar na nova via, para anunciar a manobra concluída."
     ],
     "correta": 0,
-    "explicacao": "Com a circulação pela esquerda, quem vira à direita atravessa a frente do trânsito contrário. Por isso se aproxima do eixo e faz a curva à volta do centro do cruzamento, em vez de a fazer larga."
+    "explicacao": "O condutor deve indicar a mudança com antecedência suficiente para que os outros a compreendam, manter o sinal enquanto executa a manobra e desligá-lo logo que a conclua."
   },
   {
     "numero": 6,

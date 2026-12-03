@@ -46,3 +46,8 @@ Conteúdo reformulado para evitar a repetição de competências de circulação
 
 ## Limitações
 A comparação integral com os Exames 1–30 depende da extracção estruturada do APK original. Este mapa regista a comparação com os exames ESTRADA acessíveis nesta tarefa e não afirma validação integral contra dados ainda não extraídos.
+
+## Revisão pedagógica — 03-12-2026
+
+- As 25 perguntas e explicações foram reformuladas como situações de contravenções, sanções e procedimentos; artigos e referências normativas permanecem apenas neste mapa.
+- Distribuição das respostas correctas: A=7/B=6/C=6/D=6; auditor local sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos.

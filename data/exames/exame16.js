@@ -77,37 +77,37 @@ window.EXAMES[16] = [
     "numero": 5,
     "tema": "Equipamento obrigatório de segurança",
     "dificuldade": "média",
-    "enunciado": "Os automóveis ligeiros de passageiros devem estar equipados com sinais de pré-sinalização de perigo?",
+    "enunciado": "Depois de uma avaria na via pública, que equipamento deve o condutor vestir antes de colocar o triângulo de pré-sinalização?",
     "imagem": {
       "descricao": "Equipamento de segurança de um automóvel, incluindo triângulo e colete reflector.",
       "src": "public/exames/exame16/exame16_5.jpg"
     },
     "opcoes": [
-      "Sim, com um colete reflector e um triângulo de pré-sinalização de perigo.",
-      "Não, esse equipamento só é necessário nos veículos pesados.",
-      "Sim, com dois triângulos e um colete reflector.",
-      "Sim, apenas com dois triângulos de pré-sinalização de perigo."
+      "Um casaco de cor escura.",
+      "Uma faixa de tecido sem elementos reflectores.",
+      "Um colete reflector de alta visibilidade.",
+      "Nenhum equipamento, se for de dia."
     ],
     "correta": 2,
-    "explicacao": "O equipamento de segurança permite sinalizar uma imobilização ou avaria e tornar o condutor mais visível quando precisa de sair do veículo. Mantém-se aqui a resposta indicada na fonte original."
+    "explicacao": "O condutor deve vestir o colete reflector antes de sair do veículo para colocar o triângulo ou realizar outras operações na via, aumentando a sua visibilidade. O equipamento obrigatório do automóvel é tratado separadamente em E11Q5."
   },
   {
     "numero": 6,
     "tema": "Características da condução urbana",
     "dificuldade": "fácil",
-    "enunciado": "A condução urbana caracteriza-se essencialmente por quê?",
+    "enunciado": "Na condução urbana, que situação exige especial atenção do condutor?",
     "imagem": {
       "descricao": "Trânsito intenso numa rua urbana com vários veículos e peões.",
       "src": "public/exames/exame16/exame16_6.jpg"
     },
     "opcoes": [
-      "Pela abundância de sinais luminosos.",
-      "Pela grande intensidade de trânsito.",
-      "Pela ausência de regras de trânsito.",
-      "Pela pouca presença de peões."
+      "A ausência de cruzamentos e de mudanças de direcção.",
+      "A presença de peões, ciclistas e veículos a entrar ou sair da via.",
+      "A possibilidade de manter sempre a velocidade máxima permitida.",
+      "A inexistência de veículos estacionados junto à faixa de rodagem."
     ],
     "correta": 1,
-    "explicacao": "Nas localidades existe normalmente maior concentração de veículos, cruzamentos, peões, paragens e mudanças de direcção. O condutor precisa de observar continuamente o ambiente e adaptar a velocidade."
+    "explicacao": "Na condução urbana, o condutor deve antecipar a presença de peões, ciclistas, veículos estacionados e entradas/saídas de vias, mantendo atenção e velocidade adequadas."
   },
   {
     "numero": 7,
@@ -403,8 +403,8 @@ window.EXAMES[16] = [
     "dificuldade": "fácil",
     "enunciado": "O que indica o sinal apresentado?",
     "imagem": {
-      "descricao": "Sinal azul de obrigação relativo à circulação de peões e velocípedes.",
-      "src": "public/exames/exame16/exame16_23.jpg"
+      "descricao": "Sinal F13 de pista obrigatória para velocípedes e peões, extraído do PDF oficial de sinais",
+      "src": "public/sinais/F13-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Pista obrigatória para veículos de tracção manual.",

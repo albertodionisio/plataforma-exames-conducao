@@ -6,16 +6,16 @@ window.EXAMES[42] = [
     "numero": 1,
     "tema": "Entidades competentes para fiscalizar a sinalização",
     "dificuldade": "fácil",
-    "enunciado": "Qual das seguintes entidades está expressamente incluída entre as competentes para fiscalizar os sinais de trânsito em Moçambique?",
+    "enunciado": "Um condutor detecta sinais de trânsito danificados e quer saber quem fiscaliza a sinalização rodoviária em Moçambique. Qual entidade está entre as competentes?",
     "imagem": null,
     "opcoes": [
-      "Apenas as empresas privadas de transporte colectivo.",
-      "Apenas as seguradoras dos veículos.",
-      "A Polícia de Trânsito.",
-      "Exclusivamente as associações de automobilistas."
+      "Empresas privadas de transporte.",
+      "Seguradoras dos veículos.",
+      "Polícia de Trânsito.",
+      "Associações de automobilistas."
     ],
     "correta": 2,
-    "explicacao": "A fiscalização dos sinais de trânsito compete, entre outras entidades, à Polícia de Trânsito, à PRM, à Polícia Municipal, ao pessoal técnico do INAV e da ANE e a outras entidades indicadas no Regulamento. (Regulamento de Sinais de Trânsito, art. 6.º)."
+    "explicacao": "A Polícia de Trânsito é uma das entidades competentes para fiscalizar os sinais. A fiscalização também cabe ao pessoal técnico do INAV e da ANE, à PRM, à Polícia Municipal, aos governos locais e às autoridades comunitárias formadas para o efeito."
   },
   {
     "numero": 2,
@@ -25,12 +25,12 @@ window.EXAMES[42] = [
     "imagem": null,
     "opcoes": [
       "Acelerar para atravessar o cruzamento.",
-      "Paragem do trânsito que vem de frente.",
+      "Paragem do trânsito da frente.",
       "Avançar apenas para virar à esquerda.",
-      "Paragem apenas dos peões."
+      "Paragem dos peões."
     ],
     "correta": 1,
-    "explicacao": "O gesto descrito significa paragem do trânsito que venha de frente. (Regulamento de Sinais de Trânsito, art. 9.º, al. a))."
+    "explicacao": "O braço direito levantado verticalmente, com a palma voltada para a frente, ordena a paragem do trânsito que vem de frente."
   },
   {
     "numero": 3,
@@ -41,11 +41,11 @@ window.EXAMES[42] = [
     "opcoes": [
       "Avançar para a frente.",
       "Aproximar-se do passeio.",
-      "Paragem do trânsito que vem da retaguarda.",
+      "Paragem do trânsito de trás.",
       "Virar obrigatoriamente à esquerda."
     ],
     "correta": 2,
-    "explicacao": "O gesto corresponde à paragem do trânsito que venha da retaguarda, do lado a que o sinal se destina. (Regulamento, art. 9.º, al. b))."
+    "explicacao": "O braço esquerdo estendido horizontalmente do lado do trânsito, com a palma voltada para a frente, ordena a paragem do trânsito que vem da retaguarda."
   },
   {
     "numero": 4,
@@ -54,13 +54,13 @@ window.EXAMES[42] = [
     "enunciado": "O agente realiza simultaneamente os gestos de paragem previstos para o trânsito da frente e da retaguarda. O que determina?",
     "imagem": null,
     "opcoes": [
-      "Paragem do trânsito que venha da frente e da retaguarda.",
+      "Paragem do trânsito da frente e da retaguarda.",
       "Avanço simultâneo de todos os veículos.",
       "Paragem apenas dos veículos pesados.",
-      "Autorização para atravessar o cruzamento."
+      "Autorização para os veículos atravessarem o cruzamento sem parar."
     ],
     "correta": 0,
-    "explicacao": "A realização simultânea dos sinais das alíneas a) e b) determina a paragem do trânsito da frente e da retaguarda. (Regulamento, art. 9.º, al. c))."
+    "explicacao": "A combinação dos dois gestos de paragem determina que parem os veículos que se aproximam pela frente e pela retaguarda."
   },
   {
     "numero": 5,
@@ -72,25 +72,25 @@ window.EXAMES[42] = [
       "Ao trânsito que vem da esquerda.",
       "Ao trânsito que vem da direita.",
       "Aos peões que atravessam.",
-      "Ao trânsito que vem da frente, para o fazer avançar."
+      "Ao trânsito que vem de frente."
     ],
     "correta": 3,
-    "explicacao": "O gesto descrito é o sinal para fazer avançar o trânsito da frente. (Regulamento, art. 9.º, al. d))."
+    "explicacao": "O movimento do antebraço da frente para a retaguarda, com a palma voltada para trás, manda avançar o trânsito que vem de frente."
   },
   {
     "numero": 6,
     "tema": "Avançar o trânsito da direita",
     "dificuldade": "média",
-    "enunciado": "Que gesto é usado pelo agente para fazer avançar o trânsito da direita?",
+    "enunciado": "Numa intersecção, o agente pretende fazer avançar o trânsito que vem da direita. Que gesto deve utilizar?",
     "imagem": null,
     "opcoes": [
       "Braço esquerdo estendido horizontalmente, sem movimento.",
-      "Braço direito levantado, antebraço movido da direita para a esquerda e palma voltada para a esquerda.",
+      "Braço direito levantado, antebraço movido para a esquerda.",
       "Ambos os braços levantados verticalmente.",
       "Braço direito junto ao corpo, com a palma voltada para baixo."
     ],
     "correta": 1,
-    "explicacao": "O regulamento descreve o gesto com o braço direito levantado e movimento do antebraço da direita para a esquerda, palma voltada para a esquerda. (Art. 9.º, al. e))."
+    "explicacao": "Para fazer avançar o trânsito da direita, o agente levanta o braço direito e move o antebraço da direita para a esquerda, com a palma voltada para a esquerda."
   },
   {
     "numero": 7,
@@ -99,13 +99,13 @@ window.EXAMES[42] = [
     "enunciado": "O agente pretende fazer avançar o trânsito da esquerda. Qual é o gesto regulamentar?",
     "imagem": null,
     "opcoes": [
-      "Braço direito levantado e palma para a frente.",
+      "Braço direito levantado, com a palma virada para a frente.",
       "Braço esquerdo estendido para baixo.",
-      "Braço esquerdo levantado, antebraço movido da esquerda para a direita e palma voltada para a direita.",
+      "Braço esquerdo levantado, movendo o antebraço à direita.",
       "Ambos os braços estendidos horizontalmente."
     ],
     "correta": 2,
-    "explicacao": "O sinal para fazer avançar o trânsito da esquerda é feito com o braço esquerdo levantado e movimento do antebraço da esquerda para a direita, palma voltada para a direita. (Art. 9.º, al. f))."
+    "explicacao": "Para fazer avançar o trânsito da esquerda, o agente levanta o braço esquerdo e move o antebraço da esquerda para a direita, com a palma voltada para a direita."
   },
   {
     "numero": 8,
@@ -114,13 +114,13 @@ window.EXAMES[42] = [
     "enunciado": "Ao aproximar-se de um semáforo, o condutor encontra a luz vermelha acesa. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Parar antes de atingir a zona regulada pelo sinal.",
+      "Parar antes da zona regulada.",
       "Abrandar e avançar se não houver peões.",
       "Avançar se o veículo da frente já passou.",
       "Parar apenas se existir um agente."
     ],
     "correta": 0,
-    "explicacao": "A luz vermelha significa passagem proibida e obriga os condutores a parar antes de atingir a zona regulada pelo sinal. (Regulamento, art. 17.º, n.º 1, al. a))."
+    "explicacao": "A luz vermelha proíbe a passagem. O condutor deve parar antes da zona regulada e só avançar quando a indicação o permitir."
   },
   {
     "numero": 9,
@@ -130,12 +130,12 @@ window.EXAMES[42] = [
     "imagem": null,
     "opcoes": [
       "Acelerar para passar antes do vermelho.",
-      "Parar, porque a luz amarela proíbe entrar na zona regulada, salvo a excepção de proximidade sem possibilidade de paragem segura.",
+      "Parar antes da zona regulada, se puder fazê-lo em segurança.",
       "Ignorar a luz e seguir em frente.",
-      "Parar apenas se houver trânsito transversal."
+      "Parar apenas se houver trânsito transversal ou peões a atravessar."
     ],
     "correta": 1,
-    "explicacao": "A luz amarela proíbe a entrada na zona regulada, excepto quando o veículo já está muito perto e não pode parar em segurança. (Regulamento, art. 17.º, n.º 1, al. b))."
+    "explicacao": "A luz amarela fixa proíbe entrar na zona regulada quando o condutor ainda consegue parar em segurança. Não deve acelerar para tentar passar."
   },
   {
     "numero": 10,
@@ -145,12 +145,12 @@ window.EXAMES[42] = [
     "imagem": null,
     "opcoes": [
       "Fazer marcha-atrás.",
-      "Parar bruscamente, independentemente do risco.",
+      "Parar bruscamente, mesmo que isso crie perigo para os veículos atrás.",
       "Desligar o motor.",
-      "Pode prosseguir, se não conseguir parar em condições de segurança."
+      "Prosseguir, se já não puder parar em segurança."
     ],
     "correta": 3,
-    "explicacao": "A excepção da luz amarela permite prosseguir quando o condutor já está muito perto da zona e não pode parar em condições de segurança. (Art. 17.º, n.º 1, al. b))."
+    "explicacao": "Se a luz amarela acender quando o veículo já está demasiado perto para parar sem perigo, o condutor pode prosseguir com cautela."
   },
   {
     "numero": 11,
@@ -159,13 +159,13 @@ window.EXAMES[42] = [
     "enunciado": "O semáforo apresenta luz verde. Isso significa que o condutor:",
     "imagem": null,
     "opcoes": [
-      "Pode entrar na zona regulada, mas deve respeitar as restantes regras e não bloquear o cruzamento.",
+      "Entrar apenas se não bloquear o cruzamento.",
       "Tem prioridade absoluta e pode avançar sem observar o trânsito.",
       "Pode ignorar peões e outros utentes.",
       "Deve parar até o semáforo mudar."
     ],
     "correta": 0,
-    "explicacao": "A luz verde autoriza a entrada na zona regulada, mas não permite entrar num cruzamento se for previsível ficar imobilizado e bloquear a passagem. (Art. 17.º, n.º 1, al. c))."
+    "explicacao": "A luz verde autoriza a entrada, mas não permite bloquear o cruzamento. O condutor deve avançar apenas se conseguir atravessar sem impedir os outros."
   },
   {
     "numero": 12,
@@ -180,52 +180,52 @@ window.EXAMES[42] = [
       "Exactamente 5 m."
     ],
     "correta": 1,
-    "explicacao": "Os sinais luminosos destinados a regular o trânsito de veículos, quando colocados ao lado da faixa de rodagem, devem ficar entre 2 m e 3,5 m de altura, medida do solo ao limite inferior. (Regulamento, art. 20.º, n.º 8)."
+    "explicacao": "Um semáforo lateral destinado a regular veículos deve ficar entre 2 m e 3,5 m de altura, medidos do solo ao limite inferior."
   },
   {
     "numero": 13,
     "tema": "Seta verde",
     "dificuldade": "média",
-    "enunciado": "Uma seta verde está acesa sobre fundo negro e aponta para a direita. O que autoriza?",
+    "enunciado": "Ao aproximar-se de um semáforo, o condutor vê uma seta verde sobre fundo negro apontada para a direita. O que pode fazer?",
     "imagem": null,
     "opcoes": [
       "Avançar em qualquer direcção.",
-      "Passar no sentido indicado pela seta, observando a segurança e as restantes regras.",
+      "Passar na direcção indicada pela seta.",
       "Parar obrigatoriamente até acender a luz verde circular.",
       "Seguir apenas em frente."
     ],
     "correta": 1,
-    "explicacao": "A seta verde sobre fundo negro autoriza o acesso ou passagem no sentido indicado. (Art. 17.º, n.º 2, al. a), e n.º 3)."
+    "explicacao": "A seta verde sobre fundo negro autoriza a passagem no sentido que indica. Não permite seguir noutra direcção."
   },
   {
     "numero": 14,
     "tema": "Cruz vermelha de Santo André",
     "dificuldade": "difícil",
-    "enunciado": "Um sinal luminoso apresenta uma cruz vermelha de Santo André sobre fundo negro numa via. O que significa?",
+    "enunciado": "Num semáforo de via reversível, o condutor vê uma cruz vermelha de Santo André sobre fundo negro. O que significa?",
     "imagem": null,
     "opcoes": [
       "Passagem autorizada a todos os veículos.",
       "Apenas os veículos pesados devem parar.",
       "A via está reservada a peões.",
-      "Acesso ou passagem interditos no sentido regulado."
+      "Passagem interdita no sentido regulado."
     ],
     "correta": 3,
-    "explicacao": "A cruz de Santo André vermelha sobre fundo negro significa acesso ou passagem interdita. (Regulamento, art. 17.º, n.º 2, al. b))."
+    "explicacao": "A cruz vermelha de Santo André sobre fundo negro indica que o acesso ou a passagem está interdito no sentido regulado."
   },
   {
     "numero": 15,
     "tema": "Seta amarela oblíqua",
     "dificuldade": "média",
-    "enunciado": "Uma seta amarela oblíqua surge sobre fundo negro num semáforo. Qual é o significado geral?",
+    "enunciado": "Ao aproximar-se de um semáforo, o condutor vê uma seta amarela oblíqua sobre fundo negro. Como deve interpretar a indicação?",
     "imagem": null,
     "opcoes": [
-      "Acesso ou passagem condicionada no sentido indicado.",
+      "Passagem condicionada na direcção indicada.",
       "Passagem livre sem qualquer precaução.",
-      "Obrigação de inverter o sentido de marcha.",
+      "Obrigação de inverter imediatamente o sentido de marcha.",
       "Proibição permanente de circular na via."
     ],
     "correta": 0,
-    "explicacao": "A seta amarela oblíqua sobre fundo negro indica acesso ou passagem condicionada no sentido indicado. (Art. 17.º, n.º 2, al. c))."
+    "explicacao": "A seta amarela oblíqua indica passagem condicionada na direcção assinalada. O condutor deve observar as condições de segurança e a sinalização local."
   },
   {
     "numero": 16,
@@ -235,12 +235,12 @@ window.EXAMES[42] = [
     "imagem": null,
     "opcoes": [
       "Avançar se a via estiver vazia.",
-      "Virar devagar, sem parar.",
-      "Imobilizar-se antes da zona protegida e só retomar quando acender a luz verde, se for seguro.",
+      "Virar devagar sem parar, mesmo com a seta vermelha.",
+      "Parar antes da zona e aguardar o verde.",
       "Seguir em frente e virar depois."
     ],
     "correta": 2,
-    "explicacao": "A seta vermelha dirigida à esquerda ou direita exige imobilização antes da zona protegida para quem pretenda seguir nessa direcção, retomando apenas com verde e em segurança. (Art. 17.º, n.º 4)."
+    "explicacao": "A seta vermelha para a esquerda exige que o condutor que pretende virar à esquerda pare antes da zona protegida. Só pode retomar quando acender o verde e se a manobra for segura."
   },
   {
     "numero": 17,
@@ -250,12 +250,12 @@ window.EXAMES[42] = [
     "imagem": null,
     "opcoes": [
       "Circular em todas as direcções.",
-      "Prosseguir apenas na direcção indicada pela seta, com atenção aos utentes e às condições de segurança.",
+      "Seguir apenas na direcção indicada.",
       "Ignorar o sinal vermelho e seguir em frente.",
       "Parar até a seta desaparecer."
     ],
     "correta": 1,
-    "explicacao": "A seta verde intermitente autoriza prosseguir apenas na direcção indicada e funciona em simultâneo com o vermelho da direcção oposta. (Art. 18.º, n.º 5)."
+    "explicacao": "A seta verde intermitente permite avançar apenas na direcção indicada. O vermelho mantém-se para a direcção oposta."
   },
   {
     "numero": 18,
@@ -265,12 +265,12 @@ window.EXAMES[42] = [
     "imagem": null,
     "opcoes": [
       "Parar obrigatoriamente e aguardar cinco minutos.",
-      "Acelerar para atravessar antes que fique vermelho.",
+      "Acelerar para atravessar antes que o sinal volte a ficar vermelho.",
       "Considerar a via encerrada.",
-      "Pode passar, mas com especial prudência e atendendo às regras de prioridade aplicáveis."
+      "Passar com especial prudência e respeitar prioridades."
     ],
     "correta": 3,
-    "explicacao": "A luz amarela intermitente autoriza a passagem com especial prudência, atendendo às regras de prioridade num cruzamento não sinalizado. (Art. 18.º, n.º 1)."
+    "explicacao": "A luz amarela intermitente permite passar com especial prudência. O condutor deve respeitar as regras de prioridade do cruzamento."
   },
   {
     "numero": 19,
@@ -279,13 +279,13 @@ window.EXAMES[42] = [
     "enunciado": "Duas luzes vermelhas acendem alternadamente junto de uma passagem para peões. Qual é a obrigação do condutor?",
     "imagem": null,
     "opcoes": [
-      "Parar para dar prioridade aos peões que atravessam a via.",
+      "Parar e dar prioridade aos peões.",
       "Abrandar e passar antes dos peões.",
       "Buzinar e continuar.",
       "Parar apenas se houver crianças."
     ],
     "correta": 0,
-    "explicacao": "A luz vermelha intermitente, ou o sistema de duas luzes vermelhas alternadas, obriga a parar para dar prioridade aos peões que atravessam. (Art. 18.º, n.º 2)."
+    "explicacao": "As luzes vermelhas alternadas obrigam a parar para dar passagem aos peões que atravessam a via."
   },
   {
     "numero": 20,
@@ -296,11 +296,11 @@ window.EXAMES[42] = [
     "opcoes": [
       "Que pode atravessar se não vir veículos.",
       "Que deve atravessar rapidamente.",
-      "Que não pode iniciar o atravessamento da faixa de rodagem.",
+      "Não iniciar a travessia.",
       "Que a passagem está reservada a bicicletas."
     ],
     "correta": 2,
-    "explicacao": "A luz vermelha destinada aos peões proíbe que iniciem o atravessamento da faixa de rodagem. (Art. 19.º, al. a))."
+    "explicacao": "A luz vermelha para peões proíbe iniciar a travessia. O peão deve aguardar pela autorização."
   },
   {
     "numero": 21,
@@ -315,22 +315,22 @@ window.EXAMES[42] = [
       "Que a passagem está encerrada durante todo o dia."
     ],
     "correta": 1,
-    "explicacao": "A luz verde autoriza os peões a passar; quando intermitente, indica que está iminente o aparecimento da luz vermelha. (Art. 19.º, al. b))."
+    "explicacao": "A luz verde intermitente avisa que a luz vermelha está prestes a aparecer. O peão não deve iniciar uma nova travessia."
   },
   {
     "numero": 22,
     "tema": "Colocação do semáforo",
     "dificuldade": "média",
-    "enunciado": "Em regra, onde devem ser colocados os sinais luminosos destinados a regular o trânsito de veículos?",
+    "enunciado": "Numa via, a autoridade instala um semáforo para regular o trânsito de veículos. Em regra, de que lado deve colocá-lo?",
     "imagem": null,
     "opcoes": [
       "Do lado direito, sempre, independentemente do sentido.",
       "No centro do cruzamento.",
       "Apenas por cima da faixa de rodagem.",
-      "Do lado esquerdo da via, no sentido do trânsito a que respeitam."
+      "Do lado esquerdo, no sentido do trânsito."
     ],
     "correta": 3,
-    "explicacao": "Os sinais luminosos destinados a regular o trânsito de veículos devem ser colocados do lado esquerdo da via no sentido a que respeitam. (Art. 20.º, n.º 2)."
+    "explicacao": "Em regra, o semáforo destinado a regular veículos é colocado à esquerda da via, no sentido do trânsito a que se destina."
   },
   {
     "numero": 23,
@@ -339,28 +339,31 @@ window.EXAMES[42] = [
     "enunciado": "Um semáforo colocado à esquerda não pode ser visto com antecedência devido às condições do local. O que prevê o regulamento?",
     "imagem": null,
     "opcoes": [
-      "Pode ser repetido do lado direito ou por cima da faixa de rodagem.",
+      "Repeti-lo à direita ou por cima da faixa.",
       "Deve ser retirado, sem substituição.",
       "O condutor deve ignorar o sinal.",
       "Deve ser substituído por uma placa publicitária."
     ],
     "correta": 0,
-    "explicacao": "Quando o sinal à esquerda não puder ser apercebido à distância conveniente, deve ser repetido do lado direito ou por cima da faixa. (Art. 20.º, n.º 3)."
+    "explicacao": "Se o semáforo da esquerda não puder ser visto a tempo, deve ser repetido do lado direito ou por cima da faixa de rodagem."
   },
   {
     "numero": 24,
     "tema": "Raquetas e bandeirolas na circulação alternada",
     "dificuldade": "difícil",
     "enunciado": "Numa zona de obras, um operador regula manualmente a circulação alternada com uma raqueta ou bandeirola A64. O que significam as duas faces?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Sinal A64 — raqueta e bandeirola de sinalização",
+      "src": "public/sinais/temp-A64-raquetas-e-bandeirola.png"
+    },
     "opcoes": [
-      "A face verde indica sentido autorizado e a vermelha sentido não autorizado.",
+      "Verde: autorizado; vermelho: não autorizado.",
       "A face vermelha indica prioridade e a verde obriga a parar.",
       "As duas faces indicam apenas redução de velocidade.",
       "A face verde destina-se aos peões e a vermelha aos ciclistas."
     ],
     "correta": 0,
-    "explicacao": "As raquetas e bandeirolas A64 têm uma face verde e outra vermelha, significando, respectivamente, sentido autorizado e sentido não autorizado. (Regulamento, art. 13.º, n.º 4, al. a))."
+    "explicacao": "Na raqueta A64, a face verde autoriza o sentido de circulação e a vermelha indica que esse sentido não está autorizado."
   },
   {
     "numero": 25,
@@ -369,12 +372,12 @@ window.EXAMES[42] = [
     "enunciado": "Um semáforo está apagado e não há agente a regular o cruzamento. Qual deve ser a atitude do condutor?",
     "imagem": null,
     "opcoes": [
-      "Atravessar rapidamente porque o semáforo não funciona.",
+      "Atravessar rapidamente, porque o semáforo apagado já não regula o cruzamento.",
       "Seguir a indicação de um veículo que buzina.",
-      "Reduzir a velocidade, observar a sinalização existente e aplicar as regras de prioridade pertinentes, avançando apenas com segurança.",
+      "Reduzir, observar os outros sinais e avançar com segurança.",
       "Parar no meio do cruzamento até alguém passar."
     ],
     "correta": 2,
-    "explicacao": "Na ausência de indicação luminosa operacional ou de ordem de agente, o condutor deve respeitar a sinalização restante e as regras gerais de prioridade, actuando com prudência. (Código da Estrada, arts. 22.º, 38.º e 39.º)."
+    "explicacao": "Quando o semáforo está apagado e não há agente a regular o cruzamento, o condutor deve reduzir a velocidade, observar os outros sinais e aplicar as regras de prioridade, avançando apenas com segurança."
   }
 ];

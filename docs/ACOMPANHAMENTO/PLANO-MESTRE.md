@@ -1,0 +1,287 @@
+# Plano mestre de execução — ESTRADA-JB
+
+**Actualizado:** 2026-12-03  
+**Branch de acompanhamento:** `feat/firebase-full-migration`  
+**Fonte de verdade:** GitHub. Este plano é o roteiro transversal das oito fases; os ficheiros `PENDENTE.md` continuam a controlar reservas, IDs, ficheiros protegidos e critérios específicos de cada tarefa.
+
+> **Regra principal:** este documento é uma lista viva do que ainda falta. Quando uma etapa estiver concluída **e validada**, ela sai daqui e entra em `HISTORICO-DE-CONCLUSAO.md`, com data, evidência e commit. O plano deve diminuir à medida que o projecto avança; não se mantém trabalho concluído como pendência.
+
+## Como uma sessão nova deve retomar
+
+1. Abrir o repositório e confirmar a branch `feat/firebase-full-migration` e o último commit directamente no GitHub.
+2. Ler primeiro `INSTRUCOES.md`, depois `docs/ACOMPANHAMENTO/README.md`, este plano, `docs/ESTADO-ATUAL.md`, `PENDENTE.md`, `data/exames/PENDENTE.md` e o fim de `HISTORICO.md`. Ler também `REGRAS.md`, `docs/GUIA-PERGUNTAS.md` e `docs/firebase/README.md` quando o trabalho tocar nessas áreas.
+3. Consultar o histórico deste acompanhamento para não repetir trabalho e confirmar os commits referidos.
+4. Escolher apenas uma tarefa livre nos ficheiros `PENDENTE.md`. Respeitar reservas `EM CURSO`; tarefa parada há mais de 24 horas só pode ser assumida com autorização do proprietário.
+5. Antes de editar, reservar a tarefa no GitHub e confirmar a reserva remotamente. Trabalhar em blocos pequenos, testar e publicar.
+6. Ao terminar, confirmar CI/Preview/teste e, quando aplicável, obter a validação do proprietário. Só então retirar a etapa deste plano e do `PENDENTE.md`, registando-a no histórico permanente.
+7. Actualizar também `docs/ESTADO-ATUAL.md` quando o estado operacional, os commits, os testes, o Preview ou os bloqueios mudarem.
+8. Nunca fazer merge para `main`, publicar em produção, activar ePay Live ou publicar regras Firebase reais sem autorização expressa.
+
+## Estados usados neste plano
+
+- **POR FAZER:** ainda não iniciado ou sem evidência suficiente de execução.
+- **EM CURSO:** existe trabalho reservado; consultar o ID e o proprietário da reserva em `PENDENTE.md`.
+- **EM VALIDAÇÃO:** implementação feita, mas falta teste, revisão ou confirmação do proprietário.
+- **BLOQUEADO:** depende de autorização, credenciais, decisão ou serviço externo.
+- **CONCLUÍDO:** não permanece neste plano; é transferido para o histórico permanente.
+
+---
+
+## Reconciliação documental — PDF recebido em 03/12/2026
+
+O PDF foi incorporado como contexto complementar, não como substituto dos registos operacionais do GitHub. A sequência geral coincide com as oito fases. Foram preservadas estas distinções:
+
+- 51 exames e 1.275 perguntas existentes não significam aprovação pedagógica/jurídica global.
+- Firebase/ePay implementados e testados em Sandbox não significam regras Firestore reais publicadas nem pagamentos Live activos.
+- PR #3 continua sem merge; `main` e produção permanecem protegidas por autorização expressa.
+- O APK, a auditoria técnica global, a preparação comercial e o lançamento continuam como fases próprias, posteriores à conclusão dos conteúdos e funcionalidades.
+- A prioridade do PDF — conteúdos, validações/documentação, consolidação Sandbox, APK, auditoria global, preparação comercial/lançamento — é compatível com este plano; a ordem imediata é concluir a reconciliação FE-001 e depois avançar nas validações e revisões da Fase 2.
+
+# Fase 1 — Responsividade e experiência Web
+
+**Objectivo:** entregar uma única versão Web que se adapte automaticamente ao tamanho e à orientação do ecrã.
+
+> **Reconciliação com o PDF «ESTRADA-JB — Estado actual do projecto» (15 capturas, 03/12/2026):** a confirmação do proprietário cobre a observação da Web num telemóvel em vertical e horizontal. Não equivale, por si só, à matriz completa de larguras 320/360/390/600 px e à inspecção de todos os componentes enumerados na tarefa. A implementação e a adaptação horizontal estão documentadas; a conclusão formal continua condicionada à evidência de CI/Preview e à confirmação dos critérios detalhados. O selector manual de orientação permanece exclusivo da futura APK. O PDF é fonte complementar de contexto; os estados, reservas e critérios do GitHub prevalecem quando mais recentes ou específicos.
+
+# Fase 2 — Exames, perguntas, imagens e conteúdo pedagógico
+
+**Objectivo:** assegurar que os 51 exames são correctos, coerentes, juridicamente fundamentados e integrados num fluxo de avaliação fiável.
+
+## Autorização actual do proprietário — 03-12-2026
+
+O proprietário definiu como trabalho imediato **duas tarefas**, nesta ordem:
+
+1. Validação dos planos, tentativas e fluxo completo dos exames (FE-015).
+2. Reconciliação das tarefas antigas de conteúdo.
+
+A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos 51 exames não são frentes activas nesta sequência; preservar apenas correcções e decisões já registadas, sem abrir uma nova revisão geral. A integração e redistribuição de sinais/imagens foi expressamente adiada para a parte final da Fase 2. Não executar agora DADOS-079, DADOS-080 ou DADOS-082, nem alterar campos de imagem/sinal durante estas duas tarefas. A redistribuição global das 1.275 perguntas (DADOS-084) já está implementada e não deve ser confundida com a integração de sinais.
+
+## Tarefa 2.1 — Revisão pedagógica, jurídica e de duplicação dos 51 exames
+
+**Estado: EM CURSO — revisão integral por lotes.**
+
+- Rever enunciado, competência avaliada, alternativas, chave correcta e explicação das 1.275 perguntas; confrontar as respostas legais com o Código da Estrada e os regulamentos aplicáveis.
+- As perguntas devem apresentar situações claras do quotidiano; as explicações ensinam o que fazer e porquê, sem artigos no texto apresentado ao candidato. A fundamentação legal fica nos mapas de rastreabilidade.
+- Distinguir duplicação exacta, repetição semântica da mesma competência e falsos positivos por pontuação, acentuação, imagens ou sinais diferentes. Não tratar os candidatos do auditor como duplicações confirmadas.
+- **Concluídas nesta sessão:** DADOS-069 (Exame 42), DADOS-070 (Exame 43) e DADOS-074 (Exame 47). Os três exames foram reformulados, os mapas actualizados e as validações do CI passaram. O Exame 5 (DADOS-006) também recebeu revisão pedagógica/jurídica e passou no auditor, mas permanece aberto porque a Q13 não identifica a categoria de carta na origem APK; não inferir a categoria sem decisão do proprietário. O Exame 2 (DADOS-001) recebeu revisão de Q1, Q4 e Q11 e passou no auditor; permanece aberto para classificação de duplicações com E3/E4 e para confirmar, no final dos sinais, a distinção visual G13/«parque de estacionamento para táxis» na Q13. O Exame 25 (DADOS-026) recebeu revisão de 23 perguntas; Q3 (marca longitudinal) e Q13 (categoria da carta omitida no APK) permanecem pendentes. E25Q20 foi reformulada para testar a cedência de passagem a peões que já iniciaram a travessia numa mudança à direita (art. 39.º, n.º 1, al. f), mantendo a imagem. O Exame 10 (DADOS-011) recebeu revisão pedagógica/jurídica, distribuição A=6/B=6/C=6/D=7 e auditor de estilo limpo; a Q21 aguarda confirmação visual da marca na imagem. CI `Validar exames` run `47111948567` terminou com SUCCESS após as alterações aos Exames 13, 14, 25 e 32, incluindo a etapa legada de pacote Netlify.
+- **DADOS-086 — Exames 1–30:** a primeira passagem aos 17 grupos de maior confiança identificou 14 grupos de duplicação, 2 falsos positivos e a questão juridicamente defeituosa E23Q3, já corrigida. Foram corrigidos quatro grupos da primeira passagem (prevenção de acidentes, seguro obrigatório, transporte de crianças com menos de 3 anos e transporte de crianças de 6 anos). Foram também diferenciados três pares exactos adicionais identificados na leitura dos ficheiros: E10Q19/E20Q1, E18Q11/E19Q25 e E19Q16/E25Q6; assim, sete grupos estão resolvidos e dez dos 14 grupos da primeira passagem aguardam reformulação. O CI mais recente, run `47111948567`, detectou 80 candidatos semânticos ainda por classificar nos Exames 1–30, zero perguntas integralmente iguais e um único par cruzado E12Q13/E48Q8, classificado como falso positivo por testar distâncias legais diferentes. As reformulações recentes de E13Q3, E13Q14, E14Q11, E14Q19, E25Q20 e E32Q20 já não surgem como candidatos cruzados.
+- **Restante trabalho:** classificar os 80 candidatos; resolver os grupos confirmados restantes; rever juridicamente as respostas dos exames ainda não auditados; esclarecer a divergência normativa da E13Q23 e o enunciado incompleto E14Q5; actualizar mapas e relatório a cada lote.
+- Não alterar imagens/sinais nesta tarefa. Preservar a rastreabilidade ao APK nos Exames 1–30 e a identidade das perguntas.
+
+## Tarefa 2.2 — Reconciliação das tarefas antigas e do conteúdo
+
+**Estado: AUDITORIA DOCUMENTAL REALIZADA; actualização individual de entradas pendente quando as reservas forem libertadas.**
+
+- Relatório desta passagem: `docs/ACOMPANHAMENTO/RECONCILIACAO-TAREFAS-ANTIGAS.md`.
+- Foram identificadas notas superadas (mapas/scripts já presentes), dúvidas específicas ainda abertas, referências contraditórias e tarefas adiadas/reservadas. Não foram alterados dados dos exames.
+- A limpeza de cada entrada em `data/exames/PENDENTE.md` deve respeitar as reservas activas; não remover tarefas nem reservas por inferência.
+
+- Comparar cada entrada de data/exames/PENDENTE.md, PENDENTE.md e HISTORICO.md com os ficheiros reais, mapas, carregamento em index.html, imagens existentes, CI e estado actual da tarefa.
+- Classificar cada tarefa antiga como concluída, parcialmente concluída, obsoleta/duplicada, ainda necessária ou reservada a outra sessão. Corrigir estados e instruções desactualizados; retirar de PENDENTE apenas tarefas comprovadamente concluídas e registar o fecho em HISTORICO.
+- Não apagar reservas válidas nem declarar imagens visualmente confirmadas apenas porque o caminho existe no código.
+- DADOS-069, DADOS-070 e DADOS-074 já foram removidas de PENDENTE e registadas em HISTORICO após CI aprovado. O mapa de rastreabilidade do Exame 1 foi criado; o inventário passou a 51/51 mapas, com 13 imagens ainda sem associação no código e Q7 a aguardar confirmação exacta da marca de lomba. DADOS-001 (E2), DADOS-002 (E3), DADOS-006 (E5), DADOS-009 (E8), DADOS-012 (E11) e DADOS-017/018 (E16/17) foram reconciliadas quanto à presença de ficheiros, mapas, imagens e scripts; permanecem abertas para revisão pedagógica/jurídica, duplicações e/ou lacunas reais. DADOS-026 (E25) foi reconciliada: 25 imagens já estão associadas e carregadas no catálogo; Q3 e Q13 continuam por validar, e Q20 foi reformulada. DADOS-014/015 (E13/E14) permanecem em revisão parcial; E13Q23 está juridicamente esclarecida pela regra geral e excepção do transporte infantil, enquanto E14Q5 continua com enunciado incompleto na origem. DADOS-079/080/082 continuam adiadas para o final da fase.
+- DADOS-079, DADOS-080 e DADOS-082 permanecem adiadas para o final da Fase 2, por decisão do proprietário.
+
+## Tarefa 2.3 — Validação dos planos, tentativas e fluxo completo dos exames (FE-015)
+
+**Estado: VALIDAÇÃO AUTOMATIZADA APROVADA; confirmação visual do proprietário pendente.**
+
+- Planos: Free desbloqueia Exames 1–3; Básicos, 1–25; Semanal Completo e Mensal Completo, 1–51. Compatibilidade com assinaturas antigas que registam exams: 50 deve ser preservada.
+- Tentativas: cada nova tentativa gera uma ordem aleatória independente; a associação entre pergunta, imagem, alternativas, resposta correcta e resposta do candidato permanece intacta. Reload/retoma conserva ordem, progresso, respostas e prazo; a revisão pós-submissão respeita a ordem apresentada.
+- CI Validar exames run `47111948567` SUCCESS: sintaxe, redistribuição global, assinaturas, fluxo completo, validador oficial, auditoria de estilo, identificação de duplicações, barra inferior, PDFs e pacote Netlify passaram. Os testes de fluxo cobrem Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada, ordem aleatória, persistência, retoma e revisão pós-submissão.
+- Falta a confirmação visual/interactiva do proprietário num Preview que corresponda ao código actual. O último Preview READY é `dpl_7RndRBtwpux2JPmAQL5jWkwjCx6i`, commit `c92670c72c102039de170fd65237ad32e3017026`; está desactualizado em relação ao código validado. Não foi realizado teste manual de navegador nesta execução.
+- Não alterar preços, duração, período de carência, credenciais, pagamentos Live, regras Firebase publicadas ou produção sem autorização expressa.
+
+## Parte final da Fase 2 — Integração e redistribuição de sinais
+
+**Estado: ADIADA, por decisão do proprietário em 03-12-2026.**
+
+- Retomar apenas depois de concluídas as três tarefas acima.
+- Abrange DADOS-079 (sinais dos Exames 1–30), DADOS-080 (Exames 36/37/39) e DADOS-082 (Exames 39/40/41/42/47), respeitando reservas, mapas, correspondência exacta com o PDF oficial e validação visual.
+- Não confundir esta etapa com DADOS-084: a redistribuição global das 1.275 perguntas já está implementada e validada por CI.
+
+# Fase 3 — Firebase, contas, dados e pagamentos
+
+**Objectivo:** deixar autenticação e pagamentos tecnicamente preparados, seguros e testados, sem activar serviços reais sem autorização.
+
+### Etapa 3.1 — Preservar e validar a base Firebase
+**Estado: IMPLEMENTADA; validação operacional contínua**
+
+- Firebase Authentication e perfil mínimo Firestore estão implementados; Google, email/palavra-passe e telefone/palavra-passe sem SMS foram testados conforme documentação.
+- **Como executar:** antes de cada Preview, confirmar domínio estável autorizado em `docs/firebase/README.md`; testar registo/login/recuperação no ambiente permitido; não expor credenciais.
+- **Critério de saída:** testes de autenticação e regras no Emulator aprovados e documentação alinhada.
+
+### Etapa 3.2 — Decidir e implementar sincronização multi-dispositivo de tentativas
+**Estado: POR FAZER**
+
+- O estado de exame permanece local no browser; existe estrutura e regras preparadas, mas não existe endpoint Admin para sincronizar tentativas/resultados.
+- **Como executar:** definir contrato de sincronização e conflitos; implementar endpoint seguro com Firebase Admin; limitar acesso por UID; testar isolamento, recuperação e concorrência; documentar retenção e falhas.
+- **Critério de saída:** um utilizador consegue retomar o seu exame em outro dispositivo sem aceder aos dados de terceiros; testes de segurança e recuperação aprovados.
+
+### Etapa 3.3 — Validar ePay Sandbox após reforço da idempotência
+**Estado: IMPLEMENTADA; falta novo teste manual Sandbox**
+
+- Backend, callback HMAC, associação ao UID e idempotência têm testes automatizados.
+- **Como executar:** com autorização para um pagamento de teste, repetir o checkout após falha/retry e confirmar que não cria cobrança nem extensão duplicada; verificar activação do plano correcto.
+- **Critério de saída:** prova manual Sandbox e logs sem exposição de segredos.
+
+### Etapa 3.4 — Preparar activação real
+**Estado: BLOQUEADO POR AUTORIZAÇÃO/REQUISITOS EXTERNOS**
+
+- Confirmar requisitos comerciais, credenciais Live, callback, moeda, valores, reconciliação e procedimento de reembolso/apoio.
+- Publicar regras Firestore reais apenas após revisão e autorização expressa.
+- Activar ePay Live e testar dinheiro real apenas com autorização expressa.
+- **Critério de saída:** checklist de produção aprovada pelo proprietário; nunca confundir Sandbox com Live.
+
+---
+
+# Fase 4 — Integração, GitHub e publicação Web
+
+**Objectivo:** consolidar o trabalho da branch sem perder alterações e preparar a versão Web final.
+
+### Etapa 4.1 — Reconciliar a branch de migração com main
+**Estado: BLOQUEADO POR DIVERGÊNCIAS**
+
+- PR #3 está aberta e em draft; a consulta de 2026-12-03 indicou `mergeable_state: dirty`, 939 commits e 361 ficheiros alterados. A branch de trabalho estava no commit `e6469b15`.
+- **Como executar:** actualizar referências; comparar a branch e main; identificar conflitos por ficheiro e commits DADOS-083 ausentes; preservar trabalho de ambas as linhas; resolver em branch de trabalho sem force push; executar CI completo.
+- **Critério de saída:** diff revisto, conflitos resolvidos, CI aprovado e PR pronta para revisão do proprietário.
+- Não fazer merge nem alterar main sem autorização expressa.
+
+### Etapa 4.2 — Actualizar documentação operacional
+**Estado: POR FAZER / CONTÍNUO**
+
+- Actualizar `docs/ESTADO-ATUAL.md`, `PENDENTE.md`, `data/exames/PENDENTE.md` e `HISTORICO.md` quando os factos mudarem.
+- Actualizar este plano e o histórico de acompanhamento a cada etapa concluída.
+- **Critério de saída:** documentos coerentes com o código, CI, Preview e reservas; nenhuma conclusão sem evidência.
+
+### Etapa 4.3 — Preparar publicação Web
+**Estado: BLOQUEADO ATÉ À INTEGRAÇÃO AUTORIZADA**
+
+- Após revisão da PR, obter autorização para merge; verificar CI, domínio, Firebase Authorized domains e variáveis de ambiente de produção sem revelar valores.
+- Publicar apenas depois de autorização explícita e checklist de rollback.
+- **Critério de saída:** versão de produção acessível e validada pelo proprietário.
+
+---
+
+# Fase 5 — Aplicação Android (APK)
+
+**Objectivo:** empacotar a versão Web estabilizada como aplicação Android instalável e testável.
+
+### Etapa 5.1 — Definir a estratégia de empacotamento
+**Estado: POR FAZER**
+
+- Inspeccionar a arquitectura Web actual e escolher/confirmar a tecnologia Android adequada sem duplicar a lógica de exames.
+- Documentar navegação, armazenamento local, permissões, conectividade e actualização.
+- **Critério de saída:** decisão técnica documentada e aprovada antes de iniciar implementação de grande alcance.
+
+### Etapa 5.2 — Implementar a experiência Android
+**Estado: POR FAZER**
+
+- Criar pacote Android com identidade ESTRADA-JB, ícone, ecrã inicial e navegação adequados.
+- Implementar selector de orientação Automático/Vertical/Horizontal, guardando preferência, conforme melhoria futura já decidida.
+- Garantir abertura de documentos, imagens, autenticação e checkout compatíveis com Android.
+- **Critério de saída:** APK instalável sem erros e com fluxos principais funcionais.
+
+### Etapa 5.3 — Testar instalação, actualização e dispositivos
+**Estado: POR FAZER**
+
+- Testar instalação limpa, actualização sobre versão anterior, persistência de sessão/tentativa, orientação, rotação, rede fraca e recuperação.
+- **Critério de saída:** matriz de testes Android preenchida e defeitos bloqueadores resolvidos.
+
+---
+
+# Fase 6 — Auditoria técnica global e estabilização
+
+**Objectivo:** testar o produto integrado de ponta a ponta depois de concluídos os exames e funcionalidades obrigatórias.
+
+### Etapa 6.1 — Auditoria funcional ponta a ponta
+**Estado: POR FAZER — executar após Fases 2–5**
+
+- Testar registo, login, catálogo, planos, checkout Sandbox, acesso, exame, cronómetro, submissão, nota, revisão, documentos e recuperação.
+- **Critério de saída:** todos os fluxos críticos passam; defeitos têm correcção ou decisão registada.
+
+### Etapa 6.2 — Segurança e privacidade
+**Estado: POR FAZER**
+
+- Rever regras Firebase, endpoints, autenticação, autorização por UID, validação de callbacks, segredos, dados pessoais e abuso.
+- **Critério de saída:** testes de isolamento e abuso aprovados; nenhum segredo no repositório; riscos residuais documentados.
+
+### Etapa 6.3 — Desempenho, acessibilidade e compatibilidade
+**Estado: POR FAZER**
+
+- Medir carregamento, imagens, documentos, cache, consumo de dados, ecrãs pequenos, teclado/foco e navegadores/dispositivos.
+- **Critério de saída:** critérios de desempenho e acessibilidade definidos e verificados; regressões bloqueadoras corrigidas.
+
+### Etapa 6.4 — Correcção e regressão
+**Estado: POR FAZER**
+
+- Corrigir problemas encontrados por prioridade; executar novamente testes relevantes e CI integral.
+- **Critério de saída:** nenhuma falha crítica/alta aberta sem decisão expressa do proprietário.
+
+---
+
+# Fase 7 — Preparação comercial e operacional
+
+**Objectivo:** preparar a operação real, suporte e obrigações comerciais antes de cobrar utilizadores.
+
+### Etapa 7.1 — Confirmar requisitos comerciais e legais
+**Estado: POR FAZER**
+
+- Verificar requisitos moçambicanos aplicáveis à actividade, pagamentos, facturação, dados pessoais, termos e política de privacidade.
+- Confirmar requisitos directamente com entidades/fornecedores competentes; não presumir que a integração técnica substitui registo ou autorização comercial.
+- **Critério de saída:** lista de requisitos, custos, documentos e responsáveis confirmada.
+
+### Etapa 7.2 — Preparar suporte e operação
+**Estado: POR FAZER**
+
+- Definir contacto de suporte, tratamento de falhas de pagamento, reembolsos, recuperação de conta, reclamações e incidentes.
+- Preparar instruções para utilizadores e administração.
+- **Critério de saída:** procedimentos operacionais escritos e testados.
+
+### Etapa 7.3 — Aprovar preços, planos e activação
+**Estado: BLOQUEADO POR DECISÃO DO PROPRIETÁRIO**
+
+- Preservar preços e regras actuais; qualquer alteração exige aprovação.
+- Confirmar ePay Live, contas de recebimento e reconciliação antes da activação.
+- **Critério de saída:** aprovação explícita e prova de configuração, sem segredos no GitHub.
+
+---
+
+# Fase 8 — Lançamento e acompanhamento
+
+**Objectivo:** disponibilizar a Web e o APK de forma controlada e acompanhar a operação.
+
+### Etapa 8.1 — Checklist final de lançamento
+**Estado: POR FAZER**
+
+- Confirmar Fases 1–7, CI, segurança, documentos, termos, suporte, domínio, backups e plano de rollback.
+- **Critério de saída:** checklist assinada/aprovada pelo proprietário; sem bloqueios críticos.
+
+### Etapa 8.2 — Publicação controlada
+**Estado: BLOQUEADO POR AUTORIZAÇÃO EXPRESSA**
+
+- Fazer merge e deploy de produção apenas depois da autorização do proprietário.
+- Publicar APK no canal de distribuição escolhido apenas após aprovação.
+- **Critério de saída:** versão publicada, instalada e testada pelo proprietário.
+
+### Etapa 8.3 — Monitorização pós-lançamento
+**Estado: POR FAZER**
+
+- Acompanhar erros, desempenho, pagamentos, autenticação, feedback e pedidos de suporte.
+- Corrigir incidentes com tarefas identificadas e histórico actualizado.
+- **Critério de saída:** rotina de monitorização e resposta operacional estabelecida.
+
+---
+
+## Próxima acção recomendada
+
+**Fase 2 — executar as três tarefas autorizadas pelo proprietário em 03/12/2026:** (1) revisão pedagógica, jurídica e de duplicações dos 51 exames; (2) reconciliação das tarefas antigas e do conteúdo; (3) validação dos planos, tentativas e fluxo completo dos exames (FE-015). A integração/redistribuição de sinais e imagens fica para a parte final da Fase 2. A FE-001 — Responsividade Web está concluída; não a reabrir. O teste do Exame 42 não deve voltar a ser tratado como tarefa isolada sem necessidade; validar o fluxo geral FE-015 conforme o plano.
+
+## Regra de manutenção deste plano
+
+- Não adicionar novamente etapas concluídas.
+- Ao concluir uma etapa, removê-la desta lista e acrescentar uma entrada ao `HISTORICO-DE-CONCLUSAO.md`.
+- Se uma etapa for dividida, manter apenas os subpassos ainda pendentes.
+- Se uma tarefa for bloqueada, indicar exactamente a dependência e quem pode desbloqueá-la.
+- Não apagar os registos antigos: o plano diminui, o histórico permanente cresce.
+- Este plano não substitui os IDs/reservas de `PENDENTE.md`; os dois devem ser actualizados de forma coerente.

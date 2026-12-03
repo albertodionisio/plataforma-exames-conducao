@@ -34,7 +34,7 @@
     else if (permissao === "denied") estadoNotificacoes.textContent = "Permissão bloqueada no navegador. Altera-a nas definições do site para poderes activar.";
     else if (permissao === "default") estadoNotificacoes.textContent = "Ainda não autorizadas. Só será pedido acesso quando tocares em «Activar notificações».";
     else if (activo) estadoNotificacoes.textContent = "Notificações autorizadas e activas neste dispositivo.";
-    else estadoNotificacoes.textContent = "O navegador autorizou notificações, mas os avisos do ESTRADA estão desactivados.";
+    else estadoNotificacoes.textContent = "O navegador autorizou notificações, mas os avisos da ESTRADA-JB estão desactivados.";
     if (activarNotificacoes) activarNotificacoes.hidden = !suportado || (permissao === "granted" && activo);
     if (desactivarNotificacoes) desactivarNotificacoes.hidden = !activo;
     if (testarNotificacao) testarNotificacao.hidden = !activo;
@@ -64,7 +64,7 @@
   if (desactivarNotificacoes) desactivarNotificacoes.addEventListener("click", function () {
     try { localStorage.setItem(CHAVE_NOTIFICACOES, "false"); }
     catch (e) { actualizarEstadoNotificacoes("Não foi possível guardar a preferência neste dispositivo."); return; }
-    actualizarEstadoNotificacoes("Avisos do ESTRADA desactivados neste dispositivo. A permissão do navegador não foi revogada.");
+    actualizarEstadoNotificacoes("Avisos da ESTRADA-JB desactivados neste dispositivo. A permissão do navegador não foi revogada.");
   });
 
   if (testarNotificacao) testarNotificacao.addEventListener("click", function () {
@@ -73,7 +73,7 @@
       return;
     }
     try {
-      new Notification("ESTRADA", { body: "As notificações estão activas neste dispositivo." });
+      new Notification("ESTRADA-JB", { body: "As notificações estão activas neste dispositivo." });
       actualizarEstadoNotificacoes("Notificação de teste enviada.");
     } catch (e) {
       actualizarEstadoNotificacoes("O navegador não conseguiu apresentar a notificação de teste.");

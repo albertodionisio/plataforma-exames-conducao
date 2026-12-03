@@ -25,9 +25,38 @@ const vm = require("node:vm");
       }
       return null;
     }
-    click(action, attrs={}) {
+    contains(node){
+      for(let actual=node;actual;actual=actual.parentElement){
+        if(actual===this)return true;
+      }
+      return false;
+    }
+    click(action, attrs={}, clickDescendant=false) {
       const values=Object.assign({"data-action":action},attrs);
-      this.listeners.click({target:{getAttribute:k=>values[k]===undefined?null:String(values[k])}});
+      const actionNode={
+        parentElement:this,
+        getAttribute(k){return values[k]===undefined?null:String(values[k]);},
+        matches(selector){
+          if(selector==="[data-action]")return values["data-action"]!==undefined;
+          const prefix='[data-action="';
+          return selector.startsWith(prefix) && selector.endsWith('"]') &&
+            String(values["data-action"])===selector.slice(prefix.length,-2);
+        },
+        closest(selector){
+          for(let actual=this;actual;actual=actual.parentElement){
+            if(typeof actual.matches==="function" && actual.matches(selector))return actual;
+          }
+          return null;
+        }
+      };
+      // Reproduz tanto o clique no próprio controlo como o clique num SVG/texto
+      // interno que deve subir até ao elemento que contém data-action.
+      const target=clickDescendant?{
+        parentElement:actionNode,
+        matches(){return false;},
+        closest:actionNode.closest
+      }:actionNode;
+      this.listeners.click({target});
     }
   }
   const app=new FakeApp(), name={textContent:""}, timerNodes={};
@@ -50,77 +79,177 @@ const vm = require("node:vm");
   const localStorage={getItem:k=>storage[k]||null,setItem:(k,v)=>{storage[k]=v;},removeItem:k=>{delete storage[k];}};
   const sessionStorage={getItem:k=>session[k]||null,setItem:(k,v)=>{session[k]=v;},removeItem:k=>{delete session[k];}};
   let intervalCallback=null, agora=1700000000000, confirmar=true;
+  let valoresAleatorios=[];
+  const MathTeste=Object.create(Math);
+  MathTeste.random=()=>valoresAleatorios.length?valoresAleatorios.shift():0.999999;
   const confirmacoes=[];
   class FakeDate extends Date { static now(){ return agora; } }
-  const authState={session:{user:{email:"candidato@estrada.test"}},listener:null,calls:[]};
+  const authState={user:null,listener:null,calls:[]};
+  let emailCheckCalls=0;
+  function makeUser(email, verified, providerId) {
+    return {uid:"uid-teste",email,emailVerified:verified,displayName:"Candidato",
+      photoURL:null,providerData:[{providerId:providerId||"password"}],
+      updateProfile(data){this.displayName=data.displayName;return Promise.resolve();},
+      };
+  }
+  authState.user=makeUser("candidato@estrada.test",true,"password");
   const fakeAuth={
-    onAuthStateChange(fn){authState.listener=fn;return {data:{subscription:{unsubscribe(){}}}};},
-    getSession(){return Promise.resolve({data:{session:authState.session}});},
-    signInWithPassword({email,password}){
+    setPersistence(){return Promise.resolve();},
+    onAuthStateChanged(fn){authState.listener=fn;queueMicrotask(()=>fn(authState.user));return ()=>{};},
+    getRedirectResult(){return Promise.resolve(null);},
+    signInWithEmailAndPassword(email,password){
       authState.calls.push({method:"login",email,password});
-      authState.session={user:{email}};
-      if(authState.listener)authState.listener("SIGNED_IN",authState.session);
-      return Promise.resolve({data:{session:authState.session,user:authState.session.user},error:null});
+      authState.user=makeUser(email,true,"password");
+      if(authState.listener)queueMicrotask(()=>authState.listener(authState.user));
+      return Promise.resolve({user:authState.user});
     },
-    signUp({email,password}){
+    createUserWithEmailAndPassword(email,password){
       authState.calls.push({method:"registo",email,password});
-      return Promise.resolve({data:{session:null,user:{email}},error:null});
+      authState.user=makeUser(email,false,"password");
+      if(authState.listener)queueMicrotask(()=>authState.listener(authState.user));
+      return Promise.resolve({user:authState.user});
     },
-    signInWithOAuth({provider,options}){
-      authState.calls.push({method:"google",provider,options});
-      return Promise.resolve({data:{provider,url:"https://accounts.google.com/o/oauth2/auth"},error:null});
+    signInWithPopup(provider){
+      authState.calls.push({method:"google",provider:provider.providerId});
+      authState.user=makeUser("google@estrada.test",true,"google.com");
+      if(authState.listener)queueMicrotask(()=>authState.listener(authState.user));
+      return Promise.resolve({user:authState.user});
     },
+    signInWithRedirect(){return Promise.resolve();},
+    sendPasswordResetEmail(email){authState.calls.push({method:"reset",email});return Promise.resolve();},
     signOut(){
-      authState.session=null;
-      if(authState.listener)authState.listener("SIGNED_OUT",null);
-      return Promise.resolve({error:null});
+      authState.user=null;
+      if(authState.listener)queueMicrotask(()=>authState.listener(null));
+      return Promise.resolve();
     }
   };
-  const window={APP:null,EXAMES:{},supabase:{createClient:()=>({auth:fakeAuth})},addEventListener:(n,fn)=>{listeners[n]=fn;}};
+  const authFactory=()=>fakeAuth;
+  authFactory.Auth={Persistence:{LOCAL:"local"}};
+  authFactory.GoogleAuthProvider=class {
+    constructor(){this.providerId="google";}
+    setCustomParameters(){}
+  };
+  let subscriptionFixture=null;
+  const fakeDb={collection(nome){return {doc(){return {
+    get(){
+      if(nome==="subscriptions" && subscriptionFixture)
+        return Promise.resolve({exists:true,data:()=>subscriptionFixture});
+      return Promise.resolve({exists:false});
+    },
+    set(){return Promise.resolve();}
+  };}};}};
+  function firestoreFactory(){return fakeDb;}
+  firestoreFactory.FieldValue={serverTimestamp(){return {__serverTimestamp:true};}};
+  const firebase={apps:[],initializeApp(){const a={};this.apps.push(a);return a;},
+    app(){return this.apps[0];},auth:authFactory,firestore:firestoreFactory};
+  const window={APP:null,EXAMES:{},firebase,addEventListener:(n,fn)=>{listeners[n]=fn;}};
   const fakeSetInterval=fn=>{intervalCallback=fn;return 1;};
   const fakeClearInterval=()=>{intervalCallback=null;};
   const context={
-    window,document,location,localStorage,sessionStorage,Date:FakeDate,Math,JSON,Object,Array,String,Number,
+    window,document,location,localStorage,sessionStorage,Date:FakeDate,Math:MathTeste,JSON,Object,Array,String,Number,
     setInterval:fakeSetInterval,clearInterval:fakeClearInterval,confirm:msg=>{confirmacoes.push(msg);return confirmar;},
-    queueMicrotask,console
+    queueMicrotask,console,
+    fetch(url, options){
+      if(url === "/api/auth/email-check"){
+        emailCheckCalls++;
+        const payload=JSON.parse(options.body);
+        return Promise.resolve({ok:true,json:()=>Promise.resolve({valid:payload.email==="novo@estrada.test"})});
+      }
+      return Promise.reject(new Error("Endpoint inesperado no teste: "+url));
+    }
   };
   vm.createContext(context);
   const root=path.join(__dirname,"..");
   const appSource=fs.readFileSync(path.join(root,"app.js"),"utf8");
   const indexSource=fs.readFileSync(path.join(root,"index.html"),"utf8");
+  const tagLegado='<script src="data/exames/perguntas-legado-dados082.js"></script>';
+  const tagDistribuicao='<script src="data/exames/distribuicao-global.js"></script>';
+  assert.ok(indexSource.includes(tagLegado),"O snapshot das perguntas antigas deve estar registado no index.html");
+  assert.ok(indexSource.indexOf(tagLegado)<indexSource.indexOf(tagDistribuicao),"O snapshot legado deve carregar antes da distribuição global");
+  assert.ok(indexSource.includes(tagDistribuicao),"A distribuição global deve estar registada no index.html");
+  assert.ok(indexSource.indexOf(tagDistribuicao)<indexSource.indexOf('<script src="app.js"></script>'),
+    "A distribuição global deve carregar antes de app.js");
   for(let n=26;n<=30;n++){
     const tag=`<script src="data/exames/exame${n}.js"></script>`;
     assert.ok(indexSource.includes(tag), "O Exame "+n+" deve estar registado no index.html");
     assert.ok(indexSource.indexOf(tag)<indexSource.indexOf('<script src="app.js"></script>'), "O Exame "+n+" deve carregar antes de app.js");
   }
   vm.runInContext(fs.readFileSync(path.join(root,"config.js"),"utf8"),context);
-  assert.equal(context.window.APP.modoTesteAcessoPago,true,
-    "A configuração actual de testes deve manter os exames abertos");
-  assert.deepEqual(Array.from(context.window.APP.examesAbertosTeste),[1,51],
-    "O intervalo de testes deve abranger os Exames 1 a 51");
-  for(const n of [1,...Array.from({length:5},(_,i)=>i+26),...Array.from({length:21},(_,i)=>i+31)]){
+  assert.equal(context.window.APP.modoTesteAcessoPago,false,
+    "A configuração não pode abrir exames pagos em modo de testes");
+  assert.deepEqual(Array.from(context.window.APP.examesAbertosTeste),[],
+    "Não deve existir uma lista de exames pagos abertos por excepção");
+  for(let n=1;n<=51;n++){
     const file=path.join(root,"data","exames","exame"+n+".js");
-    if(fs.existsSync(file))vm.runInContext(fs.readFileSync(file,"utf8"),context);
+    assert.ok(fs.existsSync(file),"O ficheiro-fonte do Exame "+n+" deve existir");
+    vm.runInContext(fs.readFileSync(file,"utf8"),context);
   }
+  vm.runInContext(fs.readFileSync(path.join(root,"data","exames","perguntas-legado-dados082.js"),"utf8"),context);
+  const distribuicaoSource=fs.readFileSync(path.join(root,"data","exames","distribuicao-global.js"),"utf8");
+  vm.runInContext(distribuicaoSource,context);
+  assert.equal(context.window.EXAMES_DISTRIBUICAO_META.totalPerguntas,1275,
+    "A distribuição global deve conter as 1.275 perguntas");
   vm.runInContext(appSource,context);
   async function navegar(destino){
     location.hash=destino;
     await new Promise(resolve=>setImmediate(resolve));
   }
+  const timestamp=ms=>({toMillis:()=>ms});
+  function assinatura(planCode,exams,fim,carencia,uid="uid-teste"){
+    return {uid,planCode,exams,status:"active",startsAt:timestamp(agora-60000),
+      endsAt:timestamp(fim),graceUntil:timestamp(carencia)};
+  }
+  async function definirSubscricao(dados){
+    subscriptionFixture=dados;
+    if(authState.listener)authState.listener(authState.user);
+    await new Promise(resolve=>setImmediate(resolve));
+    await new Promise(resolve=>setImmediate(resolve));
+  }
 
-  assert.equal(name.textContent,"ESTRADA");
+  assert.equal(name.textContent,"ESTRADA-JB");
   assert.equal(typeof listeners.hashchange,"function");
+  await definirSubscricao(null);
   await navegar("#/exames");
-  for(let n=26;n<=30;n++)assert.ok(app.innerHTML.includes("Exame "+n) && app.innerHTML.includes("Aberto para testes"), "Exame "+n+" deve aparecer aberto no catálogo");
-  for(let n=31;n<=51;n++)assert.ok(app.innerHTML.includes("Exame "+n) && app.innerHTML.includes("Aberto para testes"));
+  for(let n=1;n<=3;n++)assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/"+n+"'><b>Exame "+n+"</b><small>Grátis</small>"),
+    "O Exame "+n+" deve estar sempre gratuito");
+  assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/4'><b>Exame 4</b><small>Bloqueado — requer plano</small>"),
+    "Sem assinatura, o Exame 4 deve aparecer bloqueado");
+  assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/51'>"),
+    "O Exame 51 deve aparecer bloqueado sem assinatura");
+  await navegar("#/exame/4");
+  assert.match(app.innerHTML,/bloqueado e requer um plano|exige um plano Básico ou Completo/,
+    "A rota directa não deve permitir abrir o Exame 4 sem plano");
+
+  await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
+  await navegar("#/exames");
+  assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/50'><b>Exame 50</b><small>Desbloqueado pelo plano</small>"),
+    "Um plano Completo deve desbloquear o Exame 50");
+  assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/51'><b>Exame 51</b><small>Desbloqueado pelo plano</small>"),
+    "Um plano Completo deve desbloquear também o Exame 51");
+  await navegar("#/exame/51");
+  assert.match(app.innerHTML,/Pergunta 1 de 25/,
+    "A rota directa do Exame 51 deve abrir com um plano Completo");
+
   for(let n=26;n<=30;n++){
     await navegar("#/exame/"+n);
     assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas");
-    assert.ok(app.innerHTML.includes("public/exames/exame"+n+"/exame"+n+"_1.jpg"),"A imagem da primeira pergunta do Exame "+n+" deve ser apresentada");
+    const estadoInicial=JSON.parse(localStorage.getItem("estrada.exame.em-curso."+n));
+    assert.ok(estadoInicial && Array.isArray(estadoInicial.ordem),"A ordem da tentativa deve ser guardada");
+    const primeiraPergunta=context.window.EXAMES_DISTRIBUIDOS[n][estadoInicial.ordem[0]];
+    const imagemInicial=primeiraPergunta && primeiraPergunta.imagem && primeiraPergunta.imagem.src;
+    if(imagemInicial){
+      assert.ok(fs.existsSync(path.join(root,imagemInicial)),
+        "O ficheiro da imagem inicial do Exame "+n+" deve existir: "+imagemInicial);
+      assert.ok(app.innerHTML.includes("src='"+imagemInicial+"'"),
+        "A imagem real da pergunta deve ser apresentada: "+imagemInicial);
+    }else{
+      assert.ok(!app.innerHTML.includes("<img class='img'"),
+        "Uma pergunta sem imagem não deve mostrar uma imagem de outra pergunta");
+    }
   }
   for(let n=31;n<=51;n++){
     await navegar("#/exame/"+n);
-    assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas");
+    assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas num plano Completo");
     assert.match(app.innerHTML,/id='tempo'/,"Exame "+n+" deve mostrar o cronómetro");
     assert.ok(timerNodes.tempo,"O elemento do cronómetro deve existir no DOM simulado");
     assert.equal(typeof intervalCallback,"function","O cronómetro deve estar activo");
@@ -135,16 +264,18 @@ const vm = require("node:vm");
   intervalCallback();
   assert.notEqual(timerNodes.tempo.textContent,tempoInicial,"O cronómetro deve actualizar o tempo");
   for(let i=0;i<25;i++){
-    app.click("responder",{"data-indice":String(context.window.EXAMES[39][i].correta)});
+    app.click("responder",{"data-indice":String(context.window.EXAMES_DISTRIBUIDOS[39][i].correta)});
     assert.ok(!app.innerHTML.includes("Certo.") && !app.innerHTML.includes("Errado.") && !app.innerHTML.includes("<div class='expl'"));
     if(i<24){
-      assert.equal(app.lastFocused,"alternativa:"+context.window.EXAMES[39][i].correta,
+      assert.equal(app.lastFocused,"alternativa:"+context.window.EXAMES_DISTRIBUIDOS[39][i].correta,
         "Depois de responder, o foco deve regressar à alternativa escolhida");
       app.click("proxima");
     }
   }
   await new Promise(resolve=>setImmediate(resolve));
   assert.ok(app.innerHTML.includes("20,0 / 20 valores"));
+  assert.ok(app.innerHTML.includes("Certas: <b>25</b> · Erradas: <b>0</b> · Em branco: <b>0</b>"),
+    "O resultado deve apresentar a contagem exacta de certas, erradas e em branco");
   assert.match(app.innerHTML,/APROVADO/);
   assert.ok(app.innerHTML.includes("class='semaforo aprovado'"));
   assert.ok(app.innerHTML.includes("class='luz verde'"));
@@ -171,15 +302,21 @@ const vm = require("node:vm");
   // Recarregar também na rota de revisão.
   vm.runInContext(appSource,context);
   await navegar("#/rever");
-  assert.match(app.innerHTML,/Revisão do Exame 39/);
+  assert.match(app.innerHTML,/Revisão do exame 39/);
 
   // Confirma que a descrição da imagem é usada tanto no exame como na revisão.
-  const descricaoImagem=context.window.EXAMES[1][0].imagem.descricao;
+  const perguntas1=context.window.EXAMES_DISTRIBUIDOS[1];
+  const indiceImagem1=perguntas1.findIndex(q=>q.imagem && q.imagem.src);
+  assert.ok(indiceImagem1>=0,"O Exame 1 redistribuído deve conter perguntas com imagem");
+  valoresAleatorios=Array(24).fill(0.999999);
   await navegar("#/exame/1");
+  for(let i=0;i<indiceImagem1;i++)app.click("proxima");
+  const descricaoImagem=perguntas1[indiceImagem1].imagem.descricao;
   assert.ok(app.innerHTML.includes("alt='"+descricaoImagem+"'"),
     "A imagem da pergunta deve usar imagem.descricao como texto alternativo");
+  for(let i=indiceImagem1;i>0;i--)app.click("anterior");
   for(let i=0;i<25;i++){
-    app.click("responder",{"data-indice":String(context.window.EXAMES[1][i].correta)});
+    app.click("responder",{"data-indice":String(perguntas1[i].correta)});
     if(i<24)app.click("proxima");
   }
   await new Promise(resolve=>setImmediate(resolve));
@@ -190,7 +327,7 @@ const vm = require("node:vm");
   async function concluirComAcertos(n, certas){
     await navegar("#/exame/"+n);
     for(let i=0;i<25;i++){
-      const correcta=context.window.EXAMES[n][i].correta;
+      const correcta=context.window.EXAMES_DISTRIBUIDOS[n][i].correta;
       const resposta=i<certas?correcta:(correcta+1)%4;
       app.click("responder",{"data-indice":String(resposta)});
       if(i<24)app.click("proxima");
@@ -199,9 +336,16 @@ const vm = require("node:vm");
   }
   await concluirComAcertos(41,23);
   assert.ok(app.innerHTML.includes("18,4 / 20 valores"));
+  assert.ok(app.innerHTML.includes("Certas: <b>23</b> · Erradas: <b>2</b> · Em branco: <b>0</b>"),
+    "23 respostas certas devem produzir 18,4 valores e duas erradas");
   assert.match(app.innerHTML,/APROVADO/);
+  await navegar("#/rever");
+  assert.ok(app.innerHTML.includes("resposta-errada") && app.innerHTML.includes("resposta-correcta"),
+    "A revisão deve distinguir visualmente a resposta seleccionada errada e a correcta");
   await concluirComAcertos(42,22);
   assert.ok(app.innerHTML.includes("17,6 / 20 valores"));
+  assert.ok(app.innerHTML.includes("Certas: <b>22</b> · Erradas: <b>3</b> · Em branco: <b>0</b>"),
+    "22 respostas certas devem produzir 17,6 valores e três erradas");
   assert.match(app.innerHTML,/REPROVADO/);
   assert.ok(app.innerHTML.includes("class='semaforo reprovado'"));
   assert.ok(app.innerHTML.includes("class='luz vermelha'"));
@@ -230,54 +374,256 @@ const vm = require("node:vm");
   assert.match(app.innerHTML,/exame submetido automaticamente/);
   assert.ok(app.innerHTML.includes("Em branco: <b>25</b>"));
 
-  context.window.APP.modoTesteAcessoPago=false;
-  await navegar("#/exames");
-  assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/39'><b>Exame 39</b>"),
-    "O catálogo deve encaminhar todos os exames disponíveis para autenticação antes de verificar o acesso");
-  await navegar("#/exame/39");
-  assert.match(app.innerHTML,/bloqueado e requer um plano/);
-  console.log("FE-002 PASSOU: hashchange assíncrono, cronómetro, foco, ausência de feedback, submissão automática/manual, confirmação de brancas, notas 20,0/18,4/17,6, semáforo, revisão e persistência após recarregar.");
+  // FE-013: isola o cenário de persistência de tentativas anteriores criadas nos testes de catálogo.
+  localStorage.removeItem("estrada.exame.em-curso.43");
+  localStorage.removeItem("estrada.exame.em-curso.46");
+  // A tentativa activa deve sobreviver ao reload sem reiniciar o cronómetro.
+  await navegar("#/exame/43");
+  const respostaGuardada=context.window.EXAMES_DISTRIBUIDOS[43][0].correta;
+  app.click("responder",{"data-indice":String(respostaGuardada)});
+  app.click("proxima");
+  const estadoGuardado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.43"));
+  assert.equal(estadoGuardado.n,43,"O exame activo deve ser guardado");
+  assert.equal(estadoGuardado.i,1,"A pergunta actual deve ser guardada");
+  assert.equal(estadoGuardado.resp[0],respostaGuardada,"A resposta anterior deve ser guardada");
 
-  // FE-012: visitante pode navegar, mas um acesso directo a exame exige autenticação.
-  authState.session=null;
-  if(authState.listener)authState.listener("SIGNED_OUT",null);
+  // Abrir outro exame não pode invalidar nem apagar a tentativa do Exame 43.
+  const prazo43=estadoGuardado.fim;
+  await navegar("#/exame/46");
+  assert.match(app.innerHTML,/Exame 46 · Pergunta 1 de 25/,"Outro exame deve abrir sem ser bloqueado pela tentativa anterior");
+  assert.ok(localStorage.getItem("estrada.exame.em-curso.43"),"A tentativa do Exame 43 deve continuar guardada ao abrir o Exame 46");
+  const estado46=JSON.parse(localStorage.getItem("estrada.exame.em-curso.46"));
+  assert.equal(estado46.n,46,"O Exame 46 deve ter uma chave de armazenamento independente");
+  await navegar("#/exame/43");
+  assert.match(app.innerHTML,/Exame 43 · Pergunta 2 de 25/,"Ao regressar ao Exame 43, deve recuperar a pergunta em que ficou");
+  assert.equal(JSON.parse(localStorage.getItem("estrada.exame.em-curso.43")).fim,prazo43,"Alternar de exame não pode reiniciar o prazo original");
+
+  agora+=30*60*1000+1000;
+  vm.runInContext(appSource,context);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.match(app.innerHTML,/Pergunta 2 de 25/,"Após reload deve retomar na pergunta actual");
+  intervalCallback();
+  assert.equal(timerNodes.tempo.textContent,"29:59","Após 30 minutos decorridos, o cronómetro deve mostrar o tempo real restante, não 60:00");
+  app.click("anterior");
+  assert.ok(app.innerHTML.includes("aria-pressed='true'"),"A resposta já seleccionada deve continuar seleccionada após reload");
+  assert.equal(JSON.parse(localStorage.getItem("estrada.exame.em-curso.43")).resp[0],respostaGuardada);
+
+  // Se o prazo terminar enquanto a página estiver fechada, o reload submete automaticamente.
+  await navegar("#/exame/44");
+  app.click("proxima");
+  agora+=61*60*1000;
+  vm.runInContext(appSource,context);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.ok(app.innerHTML.includes("exame submetido automaticamente"),"Uma tentativa expirada durante o reload deve ser submetida automaticamente");
+  assert.ok(app.innerHTML.includes("Em branco: <b>25</b>"));
+  assert.equal(localStorage.getItem("estrada.exame.em-curso.44"),null,"A tentativa do Exame 44 deve ser limpa após a submissão");
+
+  // Um estado corrompido deste exame deve ser tratado sem alerta e sem bloquear a abertura.
+  localStorage.setItem("estrada.exame.em-curso.45","{estado-corrompido");
+  confirmar=false;
+  await navegar("#/exame/45");
+  assert.match(app.innerHTML,/Pergunta 1 de 25/,"Estado inválido deve ser limpo automaticamente e o exame deve abrir");
+  const estado45=JSON.parse(localStorage.getItem("estrada.exame.em-curso.45"));
+  assert.equal(estado45.n,45,"O novo estado válido do Exame 45 deve substituir o registo corrompido");
+
+  // GER-027/FE-015: os planos Básicos dão acesso até 25; os Completos até 51.
+  await definirSubscricao(assinatura("weekly_basic",25,agora+86400000,agora+86400000));
+  await navegar("#/exames");
+  assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/4'>"),
+    "O plano Básico deve desbloquear os Exames 4–25");
+  assert.ok(app.innerHTML.includes("<a class='sim bloq' href='#/exame/26'>"),
+    "O plano Básico deve bloquear os Exames 26–51");
+  await navegar("#/exame/26");
+  assert.match(app.innerHTML,/exige um plano Completo/);
+
+  // Remove a tentativa antiga criada antes de avançar o relógio simulado.
+  localStorage.removeItem("estrada.exame.em-curso.50");
+  await definirSubscricao(assinatura("monthly_full",50,agora-1000,agora+86400000));
+  await navegar("#/exame/50");
+  assert.match(app.innerHTML,/Pergunta 1 de 25/,
+    "O plano Completo deve manter acesso durante a carência válida");
+
+  // DADOS-084: tentativas e revisões anteriores à distribuição continuam ligadas ao banco original.
+  const perguntasOriginais48=context.window.EXAMES[48];
+  const ordemAntiga48=Array.from({length:25},(_,i)=>24-i);
+  const respostaAntiga48=perguntasOriginais48[24].correta;
+  localStorage.setItem("estrada.exame.em-curso.48",JSON.stringify({
+    versao:2,n:48,ordem:ordemAntiga48,i:2,fim:agora+20*60*1000,resp:{"0":respostaAntiga48}
+  }));
+  await navegar("#/exame/48");
+  assert.match(app.innerHTML,/Exame 48 · Pergunta 3 de 25/,
+    "A tentativa antiga deve retomar na posição original guardada");
+  assert.ok(app.innerHTML.includes(perguntasOriginais48[22].enunciado),
+    "A pergunta antiga deve vir do Exame 48 original, não da nova distribuição");
+  const resultadoAntigo48={
+    certas:1,erradas:0,branco:24,total:25,nota:0.8,aprovado:false,n:48,motivo:"manual",
+    respostas:[respostaAntiga48,...Array(24).fill(null)]
+  };
+  sessionStorage.setItem("ultima",JSON.stringify({
+    n:48,ordem:ordemAntiga48,respostas:resultadoAntigo48.respostas,res:resultadoAntigo48
+  }));
+  vm.runInContext(appSource,context);
+  await navegar("#/rever");
+  assert.ok(app.innerHTML.includes(perguntasOriginais48[24].enunciado),
+    "A revisão antiga deve reconstruir as perguntas originais pela ordem guardada");
+  assert.ok(!app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[48][24].enunciado) ||
+    context.window.EXAMES_DISTRIBUIDOS[48][24].enunciado===perguntasOriginais48[24].enunciado,
+    "A revisão antiga não pode trocar o conteúdo pela nova distribuição");
+  await navegar("#/exame/48");
+  assert.match(app.innerHTML,/Exame 48 · Pergunta 3 de 25/,
+    "A tentativa antiga deve continuar recuperável depois de abrir a revisão");
+
+  // DADOS-082: as tentativas anteriores mantêm o enunciado antigo, enquanto as novas usam o sinal oficial corrigido.
+  assert.match(context.window.EXAMES_POR_ORIGEM_LEGADO["40:8"].enunciado,/número 60/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["40:8"].enunciado,/número 80|80 km\/h/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["40:12"].enunciado,/4,42 m/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["41:21"].enunciado,/marca R11/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["47:25"].opcoes[3],/atrelado de balizamento/);
+  localStorage.setItem("estrada.exame.em-curso.40",JSON.stringify({
+    versao:3,n:40,ordem:Array.from({length:25},(_,i)=>i),origens:Array.from({length:25},(_,i)=>"40:"+(i+1)),
+    i:7,fim:agora+3600000,resp:{}
+  }));
+  await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
+  await navegar("#/exame/40");
+  assert.ok(app.innerHTML.includes("número 60"),"Uma tentativa antiga v3 deve recuperar a versão anterior do E12");
+  localStorage.removeItem("estrada.exame.em-curso.40");
+
+  await definirSubscricao(assinatura("weekly_full",50,agora-86400000,agora-1000));
+  await navegar("#/exames");
+  await navegar("#/exame/50");
+  assert.match(app.innerHTML,/bloqueado/,
+    "Uma assinatura expirada também depois da carência não pode abrir o Exame 50");
+
+  await definirSubscricao(assinatura("weekly_basic",25,agora+86400000,agora+86400000,"outro-uid"));
+  await navegar("#/exame/4");
+  assert.match(app.innerHTML,/bloqueado/,
+    "Uma assinatura pertencente a outro UID não pode desbloquear exames");
+
+  await definirSubscricao(assinatura("monthly_full",50,agora+86400000,agora+86400000));
+  await navegar("#/exames");
+  assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/51'><b>Exame 51</b><small>Desbloqueado pelo plano</small>"),
+    "Uma assinatura Completa antiga com exams:50 deve continuar a desbloquear o Exame 51");
+  await definirSubscricao(assinatura("weekly_full",51,agora+86400000,agora+86400000));
+  localStorage.removeItem("estrada.exame.em-curso.51");
+  await navegar("#/exame/51");
+  assert.match(app.innerHTML,/Exame 51 · Pergunta 1 de 25/,
+    "O plano Semanal Completo também deve abrir o Exame 51");
+  // DADOS-006: verificar as 25 perguntas e as 11 imagens do Exame 5, incluindo a revisão.
+  await definirSubscricao(assinatura("weekly_basic",25,agora+86400000,agora+86400000));
+  await navegar("#/exame/5");
+  assert.match(app.innerHTML,/Exame 5 · Pergunta 1 de 25/);
+  const perguntas5Originais=context.window.EXAMES[5];
+  const perguntas5=context.window.EXAMES_DISTRIBUIDOS[5];
+  const imagens5=perguntas5.filter(q=>q.imagem && q.imagem.src);
+  assert.equal(perguntas5Originais.length,25);
+  assert.equal(perguntas5Originais.filter(q=>q.imagem && q.imagem.src).length,11,
+    "O banco original do Exame 5 deve conservar as 11 imagens");
+  assert.ok(imagens5.length===15 || imagens5.length===16,
+    "O Exame 5 redistribuído deve ter 15 ou 16 perguntas com imagem");
+  for(const q of imagens5)assert.ok(fs.existsSync(path.join(root,q.imagem.src)),"Imagem redistribuída em falta: "+q.imagem.src);
+  app.click("responder",{"data-indice":String(perguntas5[0].correta)});
+  app.click("proxima");
+  confirmar=true;
+  app.click("submeter");
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.match(app.innerHTML,/Resultado do exame 5/);
+  await navegar("#/rever");
+  for(const q of imagens5)assert.ok(app.innerHTML.includes("src='"+q.imagem.src+"'"),"A revisão deve apresentar a imagem "+q.imagem.src);
+
+  // FE-015: ordem aleatória persistente e nova ordem numa nova tentativa.
+  await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
+  localStorage.removeItem("estrada.exame.em-curso.51");
+  valoresAleatorios=Array(24).fill(0);
+  await navegar("#/exame/51");
+  const tentativa51a=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.equal(tentativa51a.versao,4,"A tentativa nova deve guardar a versão com origem, ordem e versão da distribuição");
+  assert.equal(tentativa51a.versaoDistribuicao,2,"A tentativa nova deve identificar a distribuição com imagens oficiais");
+  assert.equal(tentativa51a.origens.length,25,"A tentativa deve preservar os 25 identificadores de origem");
+  assert.equal(tentativa51a.ordem[0],1,"O embaralhamento deve alterar a primeira pergunta neste cenário determinístico");
+  assert.ok(app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[51][1].enunciado),
+    "O enunciado apresentado deve corresponder ao índice guardado na ordem aleatória");
+  const ordem51a=tentativa51a.ordem.slice();
+  const correcta51=context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[0]].correta;
+  app.click("responder",{"data-indice":String(correcta51)});
+  app.click("proxima");
+  const estado51guardado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.equal(estado51guardado.i,1);
+  assert.equal(estado51guardado.resp[0],correcta51);
+  vm.runInContext(appSource,context);
+  await new Promise(resolve=>setImmediate(resolve));
+  const estado51recarregado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.deepEqual(estado51recarregado.ordem,ordem51a,"O reload deve preservar exactamente a mesma ordem");
+  assert.equal(estado51recarregado.resp[0],correcta51,"O reload deve preservar a resposta associada à pergunta");
+  assert.ok(app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[1]].enunciado),
+    "Após reload deve aparecer a pergunta seguinte da mesma ordem");
+  confirmar=true;
+  app.click("submeter");
+  await new Promise(resolve=>setImmediate(resolve));
+  vm.runInContext(appSource,context);
+  await new Promise(resolve=>setImmediate(resolve));
+  await navegar("#/rever");
+  const posicaoPrimeira=app.innerHTML.indexOf(context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[0]].enunciado);
+  const posicaoSegunda=app.innerHTML.indexOf(context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[1]].enunciado);
+  assert.ok(posicaoPrimeira>=0 && posicaoSegunda>posicaoPrimeira,
+    "A revisão após reload do resultado deve manter a ordem apresentada");
+  valoresAleatorios=Array(24).fill(0.999999);
+  await navegar("#/exame/51");
+  const tentativa51b=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  assert.equal(tentativa51b.ordem[0],0,"Uma nova tentativa deve gerar uma nova ordem");
+  assert.notDeepEqual(tentativa51b.ordem,ordem51a,"A nova tentativa não deve reutilizar a ordem anterior");
+  console.log("GER-027/FE-002/FE-013/FE-015/DADOS-006 PASSOU: acesso completo 1–51, compatibilidade legacy, ordem aleatória, retoma, revisão e Exame 5.");
+
+  // BE-002: visitante pode navegar, mas precisa de autenticação Firebase antes de iniciar um exame.
+  // Mantém uma subscrição Completa válida para testar a retoma do exame seleccionado após login.
+  authState.user=null;
+  if(authState.listener)authState.listener(null);
   await navegar("#/exames");
   assert.match(app.innerHTML,/<h1>Exames<\/h1>/,"O catálogo deve continuar público");
   await navegar("#/exame/42");
   assert.equal(location.hash,"#/entrar","Visitante deve ser encaminhado para autenticação");
   assert.equal(localStorage.getItem("estrada.exame.pendente"),"42","O exame seleccionado deve ficar preservado");
   assert.match(app.innerHTML,/id='auth-form'/,"O ecrã de autenticação deve apresentar formulário real");
-  app.click("auth-cancel");
+  app.click("auth-cancel",{},true); // clique num descendente: closest() deve encontrar o botão
   assert.equal(localStorage.getItem("estrada.exame.pendente"),null,"Cancelar deve limpar o exame pendente");
   await navegar("#/exames");
   await navegar("#/exame/42");
   assert.equal(localStorage.getItem("estrada.exame.pendente"),"42","Uma nova selecção deve ser guardada");
   assert.ok(app.innerHTML.includes("Continuar com Google"),"O botão Google deve estar disponível quando OAuth está activado");
-  assert.ok(!app.innerHTML.includes("Google — brevemente"),"O botão Google não deve aparecer como indisponível");
   app.click("auth-google");
   await new Promise(resolve=>setImmediate(resolve));
-  assert.ok(authState.calls.some(c=>c.method==="google" && c.provider==="google"),"O botão deve iniciar OAuth Google pelo Supabase");
+  assert.ok(authState.calls.some(c=>c.method==="google" && c.provider==="google"),"O botão deve iniciar Firebase Google Auth");
+  // Termina a sessão Google e selecciona novamente o exame para testar o fluxo email isoladamente.
+  app.click("auth-logout");
+  await new Promise(resolve=>setImmediate(resolve));
+  await navegar("#/exames");
+  await navegar("#/exame/42");
   app.click("auth-mode");
   assert.ok(app.innerHTML.includes("Criar conta"),"Deve existir modo de registo");
-  const senhaCurta={"#auth-email":{value:"candidato@estrada.test"},"#auth-password":{value:"1234567"}};
+  assert.ok(app.innerHTML.includes("Email ou número de telefone"),"O formulário deve ter um único campo para email ou telefone");
+  assert.ok(!app.innerHTML.includes("Entrar ou criar conta com telefone"),"Não deve existir uma opção separada para mudar para telefone");
+  const senhaCurta={"#auth-first-name":{value:"Candidato"},"#auth-last-name":{value:"Teste"},"#auth-identifier":{value:"candidato@estrada.test"},"#auth-password":{value:"1234567"},"#auth-confirm-password":{value:"1234567"}};
   app.listeners.submit({target:{id:"auth-form",querySelector:s=>senhaCurta[s]},preventDefault(){}});
-  assert.ok(app.innerHTML.includes("pelo menos 8 caracteres"),"O registo deve exigir palavra-passe com pelo menos 8 caracteres");
-  const registoValido={"#auth-email":{value:"candidato@estrada.test"},"#auth-password":{value:"senha-segura-123"}};
+  assert.ok(app.innerHTML.includes("entre 8 e 128 caracteres"),"O registo deve exigir palavra-passe com pelo menos 8 caracteres");
+  const registoValido={"#auth-first-name":{value:"Novo"},"#auth-last-name":{value:"Utilizador"},"#auth-identifier":{value:"novo@estrada.test"},"#auth-password":{value:"senha-segura-123"},"#auth-confirm-password":{value:"senha-segura-123"}};
   app.listeners.submit({target:{id:"auth-form",querySelector:s=>registoValido[s]},preventDefault(){}});
   await new Promise(resolve=>setImmediate(resolve));
-  assert.ok(app.innerHTML.includes("Confirma o teu email"),"O registo deve informar quando a confirmação por email é necessária");
-  assert.ok(!app.innerHTML.includes("Pergunta 1 de 25"),"O registo sem sessão não pode iniciar o exame");
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.ok(!app.innerHTML.includes("confirmares o teu email"),"O registo não deve exigir confirmação por email");
+  assert.ok(emailCheckCalls>0,"O registo deve validar o domínio do email antes de criar a conta");
+  assert.ok(authState.calls.some(c=>c.method==="registo"),"O Firebase deve criar a conta por email");
+  assert.ok(authState.user && authState.user.emailVerified===false,"A conta não verificada deve continuar autenticada");
+  assert.equal(authState.user.email,"novo@estrada.test","A sessão deve pertencer à conta criada sem confirmação");
   app.click("auth-mode");
-  const authInputs={"#auth-email":{value:"candidato@estrada.test"},"#auth-password":{value:"senha-segura-123"}};
+  const authInputs={"#auth-identifier":{value:"candidato@estrada.test"},"#auth-password":{value:"senha-segura-123"}};
   app.listeners.submit({target:{id:"auth-form",querySelector:s=>authInputs[s]},preventDefault(){}});
   await new Promise(resolve=>setImmediate(resolve));
   await new Promise(resolve=>setImmediate(resolve));
   assert.equal(location.hash,"#/exame/42","Após login deve retomar o exame seleccionado");
   assert.match(app.innerHTML,/Pergunta 1 de 25/,"O exame só deve começar depois do login");
   assert.equal(localStorage.getItem("estrada.exame.pendente"),null,"O destino pendente deve ser limpo após retomar");
-  assert.ok(authState.calls.some(c=>c.method==="login"),"O login deve usar o Supabase Auth");
+  assert.ok(authState.calls.some(c=>c.method==="login"),"O login deve usar Firebase Authentication");
   app.click("auth-logout");
   await new Promise(resolve=>setImmediate(resolve));
-  assert.equal(authState.session,null,"O logout deve terminar a sessão Supabase");
-  console.log("FE-012 PASSOU: acesso visitante bloqueado antes do exame, destino preservado, login Supabase e retoma automática, logout.");
+  assert.equal(authState.user,null,"O logout deve terminar a sessão Firebase");
+  console.log("BE-002 PASSOU: fluxo de exames preservado e autenticação Firebase simulada, incluindo visitante, registo email sem verificação obrigatória, Google, retoma e logout.");
 })().catch(error=>{console.error(error);process.exitCode=1;});

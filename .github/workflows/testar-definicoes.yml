@@ -2,10 +2,13 @@ name: Validar definições
 
 on:
   push:
-    branches: [main]
+    branches: [main, feat/firebase-full-migration]
     paths:
       - 'index.html'
+      - 'app.js'
       - 'public/definicoes/**'
+      - 'public/ajuda/**'
+      - 'docs/GUIA-NOMENCLATURA.md'
       - 'scripts/testar-definicoes.js'
       - 'scripts/build-netlify.js'
       - '.github/workflows/testar-definicoes.yml'
@@ -13,6 +16,8 @@ on:
     paths:
       - 'index.html'
       - 'public/definicoes/**'
+      - 'public/ajuda/**'
+      - 'docs/GUIA-NOMENCLATURA.md'
       - 'scripts/testar-definicoes.js'
       - 'scripts/build-netlify.js'
       - '.github/workflows/testar-definicoes.yml'

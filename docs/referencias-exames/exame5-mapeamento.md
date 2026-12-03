@@ -4,6 +4,8 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 
 ## Resumo
 
+**Reconciliação de imagens (03-12-2026):** o extracto APK contém 25/25 imagens, sem imagens assinaladas como em branco. O código ESTRADA associa actualmente 11; 14 referências de imagem da origem ainda não estão associadas. A presença de imagem na origem não significa que todas sejam indispensáveis para responder, mas a correspondência deve ser classificada no fecho de sinais/imagens da Fase 2. Não integrar nesta etapa.
+
 | Ponto | Resultado |
 |---|---|
 | Perguntas | 25, na ordem do APK |
@@ -14,7 +16,7 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 | Imagens de sinais | 8, extraídas do `sinais.pdf` (A54, D79, E12, E25, E52, G62, J12, M3) |
 | Fotografias copiadas do APK | 3 (perguntas 8, 20 e 21), as que são necessárias para responder |
 | Validação automática | `node scripts/validar-exames.js`: 0 problemas |
-| Perguntas repetidas noutros exames do repositório | nenhuma (comparação com os exames publicados à data) |
+| Perguntas repetidas noutros exames do repositório | Há repetições semânticas já assinaladas no APK, sobretudo com E28; DADOS-086 continua a classificação global. CI 47100584276: 153 candidatos semânticos, zero pares exactos. |
 
 ## Fontes
 
@@ -49,7 +51,7 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 
 - **APK:** «O que indica o sinal de perigo?» (exame5, pergunta 3).
 - **Imagem no APK:** Fotografia: sinal de passagem de nível com dois X e painel luminoso, ao fundo (exame5_3.jpg).
-- **Imagem no ESTRADA:** public/sinais/D79-local-passagem-nivel-sem-guarda-duas-ou-mais-vias.png (PDF, pág. 24, Quadro IV)
+- **Imagem no ESTRADA:** public/sinais/D79-sinal-pdf-600dpi.png (PDF, pág. 24, Quadro IV)
 - **Resposta certa no APK:** B) Passagem de nível sem guarda com duas ou mais vias.
 - **Resposta certa no ESTRADA:** D) Local de passagem de nível sem guarda com duas ou mais vias.
 - **Alternativas:** as 3 do APK, com adaptação leve, e uma 4.ª acrescentada (ver nota).
@@ -119,7 +121,7 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 
 - **APK:** «O que deve fazer o condutor perante o sinal?» (exame5, pergunta 9).
 - **Imagem no APK:** Fotografia: sinal circular com «80» à beira da estrada (exame5_9.jpg).
-- **Imagem no ESTRADA:** public/sinais/E12-proibicao-exceder-velocidade.png (PDF, pág. 26, Quadro V)
+- **Imagem no ESTRADA:** public/sinais/E12-sinal-pdf-600dpi.png (PDF, pág. 26, Quadro V)
 - **Resposta certa no APK:** C) Circular a uma velocidade que vá até os 80 km/h.
 - **Resposta certa no ESTRADA:** B) Circular a uma velocidade que vá até aos 80 km/h.
 - **Alternativas:** as 3 do APK, com adaptação leve, e uma 4.ª acrescentada (ver nota).
@@ -154,7 +156,7 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 
 - **APK:** «O que indica o sinal?» (exame5, pergunta 12).
 - **Imagem no APK:** Fotografia: sinal azul com «R» e símbolo, à frente de um edifício (exame5_12.jpg).
-- **Imagem no ESTRADA:** public/sinais/G62-area-reservada-veiculos-emergencia.png (PDF, pág. 37, Quadro VII)
+- **Imagem no ESTRADA:** public/sinais/G62-sinal-pdf-600dpi.png (PDF, pág. 37, Quadro VII)
 - **Resposta certa no APK:** B) Área reservada para veículos de emergência.
 - **Resposta certa no ESTRADA:** B) Área reservada para veículos de emergência.
 - **Alternativas:** as 3 do APK, com adaptação leve, e uma 4.ª acrescentada (ver nota).
@@ -211,12 +213,13 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 ### Pergunta 17 — Segurança rodoviária
 
 - **APK:** «A maioria dos acidentes de trânsito são devidos...» (exame5, pergunta 17).
+- **Enunciado ESTRADA (revisto):** «Entre os factores que podem contribuir para acidentes, qual está directamente ligado ao comportamento do condutor?»
 - **Imagem no APK:** Fotografia: camioneta vermelha danificada (exame5_17.jpg).
 - **Imagem no ESTRADA:** Não usada: ilustrativa.
 - **Resposta certa no APK:** A) Às pessoas.
-- **Resposta certa no ESTRADA:** B) Às pessoas (factor humano).
+- **Resposta certa no ESTRADA:** B) Ao comportamento do condutor (factor humano).
 - **Alternativas:** as 4 do APK, com adaptação leve.
-- **Base:** Não consta do Código. Afirmação geral do original (factor humano).
+- **Base:** Não consta do Código. Conceito geral de segurança rodoviária; o enunciado foi ajustado para não fazer uma afirmação estatística sem fonte.
 - **Também no APK:** a mesma pergunta e resposta aparecem no exame 28 do APK. Quem fizer esse exame deve evitar repeti-la.
 
 ### Pergunta 18 — Carta de condução
@@ -317,9 +320,9 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 | Pergunta | Código | Designação (como no PDF) | Pág. PDF | Ficheiro |
 |---|---|---|---|---|
 | 2 | J12 | Cascata | 47 | `public/sinais/J12-cascata.png` |
-| 3 | D79 | Local de passagem de nível sem guarda com duas ou mais vias | 24 | `public/sinais/D79-local-passagem-nivel-sem-guarda-duas-ou-mais-vias.png` |
-| 9 | E12 | Proibição de exceder a velocidade de....Km/h | 26 | `public/sinais/E12-proibicao-exceder-velocidade.png` |
-| 12 | G62 | Área reservada para veículos de emergência | 37 | `public/sinais/G62-area-reservada-veiculos-emergencia.png` |
+| 3 | D79 | Local de passagem de nível sem guarda com duas ou mais vias | 24 | `public/sinais/D79-sinal-pdf-600dpi.png` |
+| 9 | E12 | Proibição de exceder a velocidade de....Km/h | 26 | `public/sinais/E12-sinal-pdf-600dpi.png` |
+| 12 | G62 | Área reservada para veículos de emergência | 37 | `public/sinais/G62-sinal-pdf-600dpi.png` |
 | 14 | E52 | Paragem proibida | 29 | `public/sinais/E52-paragem-proibida.png` |
 | 19 | M3 | Dar prioridade nas passagens estreitas | 52 | `public/sinais/M3-dar-prioridade-passagens-estreitas.png` |
 | 24 | A54 | Acidente | 5 | `public/sinais/A54-acidente.png` |
@@ -327,11 +330,43 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 
 Os recortes foram feitos a 300 dpi a partir das páginas do PDF, sem a legenda e sem redesenhar. A pág. 5 e a pág. 27 são de quadros diferentes: A54 pertence ao Quadro II (sinais temporários) e E25 ao Quadro V.
 
+## Integração e validação na aplicação
+
+- **Carregamento:** `index.html` inclui `data/exames/exame5.js` antes de `app.js`; o módulo principal usa `window.EXAMES` para obter os exames. A integração já está presente na branch consultada; não foi necessário alterar ficheiros partilhados.
+- **Dados:** 25 perguntas; as 11 imagens referenciadas existem no repositório (8 sinais em `public/sinais/` e 3 fotografias em `public/cenas/`).
+- **Validação estrutural e CI:** o validador oficial e o workflow `Validar exames` passaram no commit `73589e2` (run 44934353829); `Validar definições` também passou (run 44934353814). O build Preview Vercel do mesmo commit ficou READY.
+- **Limitação de teste:** `scripts/testar-fluxo.js` não carrega actualmente o Exame 5 na sua lista de exames de fluxo. Assim, o CI confirma a validação estrutural, mas não demonstra, por si só, o percurso específico do Exame 5 até ao resultado e à revisão. Falta uma validação ponta a ponta específica no navegador (iniciar, responder, submeter, resultado e revisão).
+
 ## Limites e pontos por confirmar
 
-- **Teste no navegador e registo na aplicação:** o exame ainda não está registado em `index.html` e `app.js`, ficheiros reservados pela DADOS-001. O ficheiro `exame5.js` segue o mesmo formato do Exame 1 e passa na validação automática, mas **não foi testado no navegador**.
 - **Perguntas sem base no Código** (1, 6, 7, 15, 17): vêm do original e são orientações técnicas ou gerais. A validade legal não foi confirmada.
 - **Pergunta 25:** a imagem E25 (fim de proibição) é ilustrativa e pode induzir em erro; ficou como no original. Decisão do dono: manter, trocar pelo sinal E24 («Proibição de sinais sonoros») ou retirar a imagem.
 - **Pergunta 3:** a designação certa foi alinhada com o PDF («Local de passagem de nível...»); o APK dizia «Passagem de nível...».
 - **Respostas legais:** a pergunta 16 foi completada com a condição do art. 44.º, n.º 3 do Código. O APK tinha uma versão mais curta da mesma resposta.
 - **Fotografias não usadas:** 14 imagens do APK ficaram de fora por serem ilustrativas (perguntas 1, 4, 5, 6, 7, 10, 11, 13, 15, 16, 17, 18, 22 e 23). Continuam no APK; se o dono quiser fotografias em todas as perguntas, é uma tarefa à parte.
+
+
+### Actualização DADOS-079 — recortes a 600 DPI (2026-11-21)
+
+As perguntas 3 (D79), 9 (E12) e 12 (G62) passaram a utilizar os recortes vectoriais `*-sinal-pdf-600dpi.png`, extraídos directamente do PDF oficial. As imagens anteriores foram comparadas visualmente com os novos recortes: os três representam exactamente os mesmos sinais; a substituição melhora a resolução sem alterar o conteúdo visual nem o significado das perguntas. Não foram alterados enunciados, alternativas, respostas ou explicações.
+
+
+## Revisão pedagógica e jurídica — 03-12-2026
+
+- As 25 perguntas foram contextualizadas em situações de condução, observação de sinais ou decisões de segurança. As 25 explicações foram reescritas em linguagem clara, sem citações de artigos no texto apresentado ao candidato; as referências legais permanecem neste mapa.
+- Bases legais verificadas: Q4 (Código da Estrada, arts. 60.º–61.º); Q5 (art. 29.º, n.º 2); Q10 (art. 87.º, n.º 1, e art. 146.º); Q11 (art. 38.º, n.º 1); Q13 (art. 147.º, n.º 1, al. c)); Q16 (art. 44.º, n.os 2–3); Q18 (art. 127.º, n.º 15); Q20 (art. 17.º, n.º 1); Q22 (art. 29.º, n.º 1); Q23 (art. 67.º, n.º 3); Q25 (art. 24.º, n.º 3).
+- Q1 (pressão dos pneus), Q6 (dever moral), Q7 (primeiros socorros), Q15 (fadiga/calor) e Q17 (factor humano) são recomendações ou conceitos gerais, não regras específicas do Código. A Q17 foi reformulada para não apresentar uma afirmação estatística de «maioria» sem fonte de dados.
+- A distribuição das respostas mantém-se A=6/B=6/C=7/D=6. As alternativas foram ajustadas para evitar que a correcta seja a única mais longa.
+- As 11 imagens existentes foram preservadas. As 14 fotografias ilustrativas do APK que não estão associadas no ESTRADA continuam registadas no mapa; não foram adicionadas ou removidas imagens nesta tarefa.
+- A imagem E25 da Q25 foi mantida conforme o APK e o enunciado foi contextualizado com o significado do sinal (fim da proibição). A explicação esclarece que, dentro das localidades, a buzina continua reservada a situações de perigo iminente. Nenhum sinal foi integrado ou redistribuído nesta revisão.
+- Duplicações conhecidas no APK (por exemplo, perguntas também presentes no Exame 28) permanecem em classificação global na DADOS-086; não se presume que a repetição de origem esteja resolvida apenas por pequenas diferenças de redacção.
+- A validação estrutural e o teste ponta a ponta anteriores passaram em CI (run 46249638759); os novos enunciados e explicações aguardam o próximo CI. A confirmação visual no Preview Android continua pendente.
+
+
+## Estado da revisão — 03-12-2026
+
+- As 25 perguntas foram contextualizadas e as 25 explicações reescritas em linguagem clara, sem artigos no texto apresentado ao candidato; a fundamentação legal permanece nas fichas acima.
+- Auditor de estilo no CI run 47100584276: 0 artigos, 0 «Segundo o Código», 0 respostas correctas como única mais longa e 2 enunciados curtos. Distribuição A=6/B=6/C=7/D=6.
+- Q13 permanece incompleta na própria origem APK: a frase refere «categoria» mas não identifica qual. A imagem da carta não permite inferir a categoria. Não preencher por suposição; aguardar decisão do proprietário.
+- A integração visual dos sinais/imagens foi preservada, não alterada; a validação visual final permanece adiada para o final da Fase 2.
+- O mapa contém repetições do APK com outros exames, pelo que a análise de duplicação global continua na DADOS-086. A validação automática não encontrou pares exactos no conjunto actual, mas os 153 candidatos semânticos ainda exigem classificação manual.

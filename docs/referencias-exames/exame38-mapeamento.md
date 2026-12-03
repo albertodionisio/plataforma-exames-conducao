@@ -6,7 +6,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 
 - **Fonte primária:** Código da Estrada da República de Moçambique, republicação disponibilizada no portal oficial do INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf
 - **Diploma de aprovação:** Decreto-Lei n.º 1/2011, de 23 de Março; o portal do INATRO continua a listar este Código na página de legislação: https://www.inatro.gov.mz/?page_id=701
-- **Artigos usados:** 22.º, n.º 3; 32.º, n.º 1, alíneas e) e i); 102.º a 107.º.
+- **Artigos usados:** 5.º, n.º 1; 22.º, n.º 3; 32.º, n.º 1, alíneas e) e i); 102.º a 107.º.
 - **Páginas impressas do PDF:** art. 22.º — p. 7; art. 32.º — p. 10; arts. 102.º a 107.º — pp. 41–42.
 - **Imagens:** todas as perguntas usam `imagem: null`. As regras são procedimentais e não dependem de um sinal gráfico específico; não foram associadas imagens sem correspondência comprovada.
 
@@ -18,7 +18,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 2 | Falta de passeio | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. b) |
 | 3 | Atravessamento da faixa | Aplicar a regra legal ao cenário descrito. | Arts. 102.º, n.º 2, al. a), e 104.º |
 | 4 | Objectos volumosos | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. c) |
-| 5 | Cortejo organizado | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. e), e art. 105.º |
+| 5 | Cortejo organizado e autorizado | Utilizar a via pública em formação organizada, sob orientação do monitor. | Art. 5.º, n.º 1; art. 102.º, n.º 2, al. e), e art. 105.º |
 | 6 | Peões na faixa à noite | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 7 | Fila única e visibilidade | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 8 | Peão junto ao limite da faixa | Aplicar a regra legal ao cenário descrito. | Art. 103.º, n.º 2 |
@@ -29,7 +29,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 13 | Ausência de passagem próxima | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.ºs 1 e 3 |
 | 14 | Paragem na faixa | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 4 |
 | 15 | Peão já iniciou a travessia | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 2 |
-| 16 | Passagem sem semáforo nem agente | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 3 |
+| 16 | Peões ao mudar de direcção | Ceder passagem aos peões que atravessam a via em que o condutor vai entrar | Art. 106.º, n.º 4 |
 | 17 | Mudança de direcção e peões | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 4 |
 | 18 | Peão com deficiência visual | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 1 |
 | 19 | Aproximação de passagem pedonal | Aplicar a regra legal ao cenário descrito. | Art. 32.º, n.º 1, al. i) |
@@ -38,14 +38,14 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 22 | Cadeira de rodas | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. e) |
 | 23 | Bicicleta conduzida à mão | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. c) |
 | 24 | Patins | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. d) |
-| 25 | Formação organizada à noite | Aplicar a regra legal ao cenário descrito. | Art. 105.º, n.º 1 |
+| 25 | Formação organizada e autorizada à noite | Assinalar a presença do cortejo com iluminação dianteira e traseira. | Art. 5.º, n.º 1; art. 105.º, n.º 1 |
 
 ## Distribuição das respostas correctas
 
 - A: 6
 - B: 8
-- C: 7
-- D: 4
+- C: 6
+- D: 5
 
 As posições não seguem sequência cíclica deliberada. As alternativas foram redigidas para evitar que a resposta correcta seja sistematicamente a mais longa.
 
@@ -55,6 +55,8 @@ As perguntas foram confrontadas com os artigos indicados no PDF disponibilizado 
 
 A aprovação da autorização legislativa é relatada por fontes jornalísticas; essas notícias não foram usadas para criar regras de trânsito. Esta revisão documental não equivale a parecer jurídico profissional.
 
+
+**Correcção de chave (03-12-2026):** na auditoria jurídica das perguntas 8 e 9, verificou-se que a alternativa assinalada como correcta contradizia a explicação e o artigo 103.º do Código. Na Q8, a resposta correcta é «Junto ao limite da faixa de rodagem» (n.º 2); na Q9, é «Pelo lado mais seguro, ainda que não seja o direito» (n.º 3, excepção quando circular pela direita comprometer a segurança). Foram corrigidos apenas os índices das respostas (`2 → 1` e `3 → 1`); enunciados, alternativas e explicações foram preservados. A nova distribuição é A=6/B=8/C=6/D=5.
 ## Originalidade e limitações
 
 As perguntas foram redigidas de forma original a partir das normas citadas. A comparação textual e por semelhança foi refeita com o Exame 1 e todos os Exames 31–51 publicados. Foram identificadas sobreposições com o bloco de peões do Exame 44: perguntas 1, 2, 6, 8 e 9 (circulação de peões em passeios/faixa, fila única e posição na faixa) e pergunta 25 (iluminação de cortejo). Como o Exame 38 é o exame dedicado a passagens de peões e utilizadores vulneráveis, estas perguntas permanecem aqui; a duplicação será eliminada pela substituição do bloco redundante do Exame 44 quando a tarefa DADOS-045 for revista. Os Exames 2–30 serão comparados quando forem incorporados a partir do aplicativo original.
@@ -64,6 +66,11 @@ Não foram introduzidas multas, dimensões, distâncias ou procedimentos não co
 ## Validação técnica e limites
 
 - Estrutura: 25 perguntas, quatro alternativas não vazias, índice correcto entre 0 e 3 e explicação por pergunta.
-- Distribuição: A=6, B=8, C=7, D=4.
+- Distribuição: A=6, B=8, C=6, D=5.
 - O validador oficial `node scripts/validar-exames.js` deve ser confirmado pelo GitHub Actions após publicação.
 - Não foi executado teste interactivo em navegador nesta sessão; a confirmação visual e funcional fica para o dono.
+
+
+## Linguagem pedagógica
+
+Os enunciados foram apresentados como situações do quotidiano e as explicações passaram a orientar a conduta prática, sem referências a artigos ou diplomas. A base normativa de cada pergunta permanece indicada exclusivamente no mapa acima.

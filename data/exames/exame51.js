@@ -1,400 +1,394 @@
-// Exame 51 — 25 perguntas originais do ESTRADA.
-// Exame integrador avançado: combina circulação, segurança, fiscalização e regras especiais para veículos de duas rodas.
-// Base legal: Código da Estrada de Moçambique e Regulamento de Sinais de Trânsito, com referências específicas no mapa.
-// Rastreabilidade: docs/referencias-exames/exame51-mapeamento.md.
+// Exame 51 — revisão pedagógica e jurídica de velocípedes, motociclos e regras especiais.
+// A fundamentação normativa permanece no mapa de rastreabilidade.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[51] = [
   {
     "numero": 1,
-    "tema": "Prioridade e emergência",
+    "tema": "Marcas reflectivas nos velocípedes",
     "dificuldade": "difícil",
-    "enunciado": "Uma ambulância devidamente identificada aproxima-se numa via congestionada. O que devem fazer os restantes condutores?",
+    "enunciado": "Um ciclista prepara-se para circular numa via pública ao fim da tarde. Que equipamento reflector deve confirmar no velocípede?",
     "imagem": null,
     "opcoes": [
-      "Aumentar a velocidade para a acompanhar.",
-      "Manter a posição porque a ambulância deve esperar.",
-      "Facilitar a passagem, encostando o mais possível à esquerda e ocupando a berma se necessário, salvo as excepções legais.",
-      "Seguir atrás da ambulância para aproveitar a passagem."
+      "Apenas uma luz azul intermitente na parte dianteira.",
+      "Uma bandeira vermelha presa ao guiador, em qualquer situação.",
+      "Marcas reflectivas nas condições exigidas.",
+      "Somente um colete escuro para ser facilmente identificado."
     ],
     "correta": 2,
-    "explicacao": "Os condutores devem ceder passagem aos veículos em serviço de urgência; em vias congestionadas devem encostar o mais possível à esquerda, podendo ocupar a berma, salvo auto-estradas e vias com corredores próprios. (Art. 66.º, n.ºs 1–3)."
+    "explicacao": "O velocípede deve estar equipado com as marcas reflectivas exigidas para circular na via pública."
   },
   {
     "numero": 2,
-    "tema": "Ambulância perante sinal vermelho",
+    "tema": "Manobras perigosas em motociclos",
     "dificuldade": "difícil",
-    "enunciado": "Uma ambulância em missão urgente, com sinais regulamentares activos, aproxima-se de um semáforo vermelho. Pode atravessar sem parar?",
+    "enunciado": "Um motociclista levanta a roda dianteira durante o arranque para fazer uma exibição. Como é avaliada esta manobra?",
     "imagem": {
       "descricao": "Semáforo de três luzes: vermelha em cima, amarela ao meio e verde em baixo",
       "src": "public/sinais/temp-semaforo-tres-luzes.png"
     },
     "opcoes": [
-      "Deve suspender a marcha perante o vermelho e só pode prosseguir depois de tomar as devidas precauções.",
-      "Pode atravessar à velocidade máxima.",
-      "Tem prioridade absoluta e não precisa de observar o cruzamento.",
-      "Deve desligar os sinais de emergência."
+      "É proibido levantar uma roda no arranque ou em circulação.",
+      "É permitido se a estrada estiver vazia e o trajecto for curto.",
+      "É permitido apenas fora das localidades e durante o dia.",
+      "É permitido quando o motociclo tem cilindrada superior a 125 cm³."
     ],
     "correta": 0,
-    "explicacao": "Mesmo em missão urgente, o condutor deve suspender a marcha perante o vermelho e só pode prosseguir depois de tomar as devidas precauções. (Art. 65.º, n.º 2, al. a))."
+    "explicacao": "Levantar a roda dianteira ou traseira no arranque ou durante a circulação é uma manobra proibida."
   },
   {
     "numero": 3,
-    "tema": "Circulação de motociclos e velocípedes lado a lado",
+    "tema": "Circulação de velocípedes lado a lado",
     "dificuldade": "difícil",
-    "enunciado": "Dois ciclistas pretendem circular lado a lado numa estrada comum, sem pista especial. Qual é a regra geral?",
+    "enunciado": "Dois ciclistas pretendem seguir lado a lado numa estrada comum, sem pista especial. Qual é a regra geral?",
     "imagem": null,
     "opcoes": [
-      "É sempre permitido, desde que ambos usem capacete.",
-      "É permitido apenas fora das localidades.",
-      "É permitido se a estrada tiver boa iluminação.",
-      "Não podem seguir a par, salvo se transitarem em pista especial e não causarem perigo ou embaraço ao trânsito."
+      "Podem circular a par sempre que usem capacete e colete reflectivo.",
+      "Podem ocupar toda a faixa, desde que avancem à mesma velocidade.",
+      "Só podem circular lado a lado em estradas fora das localidades.",
+      "Não podem circular a par, salvo em pista especial e sem perigo."
     ],
     "correta": 3,
-    "explicacao": "Os condutores de motociclos, ciclomotores ou velocípedes não podem seguir a par, salvo se transitarem em pista especial e não causarem perigo ou embaraço ao trânsito. (Art. 93.º, n.º 1, al. e))."
+    "explicacao": "Os velocípedes não devem seguir a par na via comum, salvo nas condições previstas para pistas especiais e desde que não criem perigo ou embaraço."
   },
   {
     "numero": 4,
     "tema": "Posicionamento dos velocípedes",
     "dificuldade": "difícil",
-    "enunciado": "Numa estrada com várias filas de trânsito no mesmo sentido, por onde deve circular o condutor de um velocípede?",
+    "enunciado": "Numa estrada com várias filas de trânsito no mesmo sentido, por onde deve circular um ciclista?",
     "imagem": null,
     "opcoes": [
-      "Sempre pelo centro da via mais rápida.",
-      "O mais próximo possível das bermas ou passeios, mesmo quando existam duas ou mais filas no mesmo sentido.",
-      "Pela faixa da direita apenas quando houver fiscalização.",
-      "Pela berma contrária ao sentido de marcha."
+      "No centro da faixa, para obrigar os veículos a manter distância.",
+      "O mais próximo possível da berma ou do passeio.",
+      "Sempre pela fila mais à esquerda, independentemente do percurso.",
+      "Pela berma, mesmo quando não existe espaço seguro para circular."
     ],
     "correta": 1,
-    "explicacao": "Os condutores de velocípedes devem transitar o mais próximo possível das bermas ou passeios, mesmo quando no mesmo sentido sejam possíveis duas ou mais filas. (Art. 93.º, n.º 2)."
+    "explicacao": "O condutor do velocípede deve circular o mais próximo possível das bermas ou passeios, respeitando as condições de segurança."
   },
   {
     "numero": 5,
     "tema": "Controlo do motociclo",
     "dificuldade": "difícil",
-    "enunciado": "Um motociclista circula numa via pública e retira ambas as mãos do guiador para ajustar um objecto. Qual é a avaliação correcta?",
+    "enunciado": "Um motociclista retira ambas as mãos do guiador para ajustar um objecto enquanto circula. Qual é a avaliação correcta?",
     "imagem": null,
     "opcoes": [
-      "É permitido se a velocidade for inferior a 20 km/h.",
-      "É permitido quando a estrada estiver vazia.",
-      "É proibido conduzir com as mãos fora do guiador, salvo para assinalar uma manobra.",
-      "É permitido se o motociclo tiver motor de pequena cilindrada."
+      "É permitido se mantiver os joelhos junto ao depósito e circular devagar.",
+      "É permitido fora das localidades, desde que não existam curvas.",
+      "Não; deve manter as mãos no guiador, salvo para sinalizar manobra.",
+      "É permitido quando o motociclo tem controlo electrónico de estabilidade."
     ],
     "correta": 2,
-    "explicacao": "Os condutores de motociclos, ciclomotores ou velocípedes não podem conduzir com as mãos fora do guiador, salvo para assinalar qualquer manobra. (Art. 93.º, n.º 1, al. a))."
+    "explicacao": "O condutor deve manter o controlo do veículo e as mãos no guiador, excepto quando retira uma mão para assinalar uma manobra."
   },
   {
     "numero": 6,
     "tema": "Transporte de carga em veículos de duas rodas",
     "dificuldade": "difícil",
-    "enunciado": "O transporte de carga num motociclo, ciclomotor ou velocípede deve ser feito de que forma?",
+    "enunciado": "Um motociclista precisa transportar uma caixa de ferramentas. Como deve acondicionar a carga?",
     "imagem": null,
     "opcoes": [
-      "Apenas em atrelado ou caixa de carga.",
-      "Sobre o depósito, desde que a carga seja leve.",
-      "Nas mãos do passageiro, se estiver sentado.",
-      "Em qualquer suporte improvisado, desde que esteja amarrado."
+      "Em atrelado ou caixa de carga apropriada.",
+      "Sobre o depósito, mesmo que impeça o movimento do guiador.",
+      "Pendurada num dos braços do condutor durante a marcha.",
+      "Entre o condutor e o passageiro, sem qualquer fixação."
     ],
     "correta": 0,
-    "explicacao": "O transporte de carga em motociclos, ciclomotores ou velocípedes só pode fazer-se em atrelado ou caixa de carga. (Art. 95.º, n.º 1)."
+    "explicacao": "A carga nos veículos de duas rodas deve ser transportada nos dispositivos permitidos, como atrelado ou caixa de carga apropriada."
   },
   {
     "numero": 7,
-    "tema": "Iluminação obrigatória nos motociclos",
+    "tema": "Velocípede com reboque em pista própria",
     "dificuldade": "difícil",
-    "enunciado": "Um motociclo circula durante o dia, com boa visibilidade. Que regra especial deve cumprir quanto às luzes?",
+    "enunciado": "Um ciclista pretende entrar numa pista reservada a velocípedes, mas leva um reboque atrelado. Pode utilizá-la?",
     "imagem": null,
     "opcoes": [
-      "Pode circular sem luzes se usar roupa reflectora.",
-      "Só precisa de ligar as luzes fora das localidades.",
-      "Deve utilizar apenas as luzes de presença quando houver trânsito.",
-      "Deve manter os dispositivos de iluminação e sinalização luminosa em uso, circulando com a luz de cruzamento acesa."
+      "Sim, se o reboque tiver apenas um eixo e transportar pouca carga.",
+      "Sim, desde que o ciclista circule atrás de outro velocípede.",
+      "É permitido apenas quando a pista estiver vazia.",
+      "Não; é proibido usar a pista com reboque atrelado."
     ],
     "correta": 3,
-    "explicacao": "Nos motociclos, triciclos, quadriciclos e ciclomotores, o uso dos dispositivos de sinalização luminosa e iluminação é obrigatório em qualquer circunstância; motociclos e ciclomotores devem transitar com a luz de cruzamento acesa. (Art. 96.º, n.ºs 1 e 2)."
+    "explicacao": "É proibida a utilização da pista especial por velocípedes que atrelem reboque."
   },
   {
     "numero": 8,
-    "tema": "Criança em motociclo",
+    "tema": "Transporte de crianças em motociclos",
     "dificuldade": "difícil",
-    "enunciado": "Um motociclista pretende transportar uma criança de seis anos num motociclo comum, sem caixa rígida destinada ao transporte de passageiros. É permitido?",
+    "enunciado": "Um motociclista pretende transportar uma criança de seis anos num motociclo comum, sem caixa rígida destinada a passageiros. É permitido?",
     "imagem": null,
     "opcoes": [
-      "Sim, se a criança usar capacete.",
-      "Não; é proibido transportar passageiros com menos de sete anos nos veículos abrangidos, salvo a excepção legal da caixa rígida.",
-      "Sim, se o percurso for curto.",
-      "Sim, desde que a criança viaje à frente."
+      "Sim, se a criança usar capacete e o trajecto for curto.",
+      "Não, salvo a excepção legal da caixa rígida.",
+      "Sim, desde que viaje à frente do condutor e segure o guiador.",
+      "É permitido em estradas rurais, independentemente da idade."
     ],
     "correta": 1,
-    "explicacao": "Nos motociclos, triciclos, quadriciclos e ciclomotores é proibido transportar passageiros com menos de sete anos, salvo a excepção prevista para veículos providos de caixa rígida não destinada apenas à carga. (Art. 94.º, n.º 1)."
+    "explicacao": "É proibido transportar passageiros com menos de sete anos nos veículos abrangidos, salvo a excepção legal relativa à caixa rígida."
   },
   {
     "numero": 9,
-    "tema": "Objectos transportados em motociclo",
+    "tema": "Objectos transportados em motociclos",
     "dificuldade": "difícil",
-    "enunciado": "Um motociclista transporta um objecto comprido que interfere com o guiador e pode comprometer a estabilidade. O que determina o Código?",
+    "enunciado": "Um motociclista transporta uma peça comprida que interfere com o guiador e pode comprometer a estabilidade. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "É permitido se o motociclista tiver experiência.",
-      "É permitido se circular na berma.",
-      "É proibido transportar objectos susceptíveis de prejudicar a condução ou constituir perigo para a segurança.",
-      "É permitido se o objecto estiver preso com uma corda."
+      "Continuar se o passageiro segurar a extremidade da peça.",
+      "Prender a peça apenas de um lado, mesmo que altere o equilíbrio.",
+      "Não transportar objectos que prejudiquem a condução.",
+      "Circular lentamente, ainda que o objecto impeça a manobra segura."
     ],
     "correta": 2,
-    "explicacao": "É proibido aos condutores e passageiros de motociclos, ciclomotores ou velocípedes transportar objectos susceptíveis de prejudicar a condução ou constituir perigo. (Art. 95.º, n.º 2)."
+    "explicacao": "Não podem ser transportados objectos susceptíveis de prejudicar a condução ou constituir perigo para a segurança rodoviária."
   },
   {
     "numero": 10,
     "tema": "Carta de condutor profissional",
     "dificuldade": "difícil",
-    "enunciado": "Uma pessoa pretende prestar serviços remunerados de transporte rodoviário. Que habilitação específica exige o Código da Estrada?",
+    "enunciado": "Uma pessoa pretende exercer actividade remunerada de transporte rodoviário de passageiros ou mercadorias. Que habilitação específica deve possuir?",
     "imagem": null,
     "opcoes": [
-      "Deve ser titular da carta de condutor profissional.",
-      "Basta possuir qualquer carta de condução particular, independentemente do serviço.",
-      "É suficiente apresentar o documento de identificação do veículo.",
-      "A autorização verbal da empresa substitui o título profissional."
+      "Carta de condutor profissional.",
+      "Apenas uma licença municipal de transporte, sem carta adequada.",
+      "Uma carta de condução de qualquer categoria, mesmo não habilitante.",
+      "Somente uma declaração da empresa que contrata o motorista."
     ],
     "correta": 0,
-    "explicacao": "A prestação de serviços remunerados só é permitida aos titulares da carta de condutor profissional. (Código da Estrada, art. 88.º, n.º 1)."
+    "explicacao": "O exercício da actividade profissional de condução exige a carta de condutor profissional, além da habilitação adequada ao veículo."
   },
   {
     "numero": 11,
     "tema": "Direito à contraprova de álcool",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor recebe resultado positivo num teste de álcool no ar expirado. Que informação e possibilidade deve receber do agente de autoridade?",
+    "enunciado": "Um condutor recebe resultado positivo num teste de álcool no ar expirado. Que informação e possibilidade deve receber do agente?",
     "imagem": null,
     "opcoes": [
-      "Apenas a informação de que o veículo será apreendido, sem possibilidade de contestação.",
-      "A indicação de que só pode pedir uma análise de sangue no dia seguinte.",
-      "A ordem para abandonar imediatamente o local, sem conhecer o resultado.",
-      "A notificação do resultado e das sanções, bem como a informação de que pode requerer de imediato uma contraprova."
+      "Apenas a indicação verbal de que deve deixar de conduzir.",
+      "A possibilidade de repetir o teste apenas no dia seguinte.",
+      "A informação de que não pode contestar o resultado em nenhuma circunstância.",
+      "Resultado, sanções e direito de pedir contraprova imediata."
     ],
     "correta": 3,
-    "explicacao": "Perante resultado positivo, o agente deve notificar o examinando do resultado e das sanções e informar que pode requerer de imediato contraprova, suportando as despesas se esta também for positiva. (Art. 82.º, n.º 2)."
+    "explicacao": "O agente deve notificar o resultado e as sanções aplicáveis, informando o condutor de que pode requerer de imediato uma contraprova."
   },
   {
     "numero": 12,
-    "tema": "Carga acima do limite",
+    "tema": "Carga que reduz a visibilidade",
     "dificuldade": "difícil",
-    "enunciado": "Um camião transporta carga a 4,5 m de altura, medida a partir do solo, sem autorização especial. Qual é a conclusão geral?",
+    "enunciado": "Um camião leva uma carga que tapa parte do campo de visão do condutor. O que deve fazer antes de iniciar a viagem?",
     "imagem": null,
     "opcoes": [
-      "É permitido se a estrada for larga.",
-      "A carga excede a altura máxima geral de 4,3 m prevista no Código e não deve circular assim.",
-      "É permitido se o condutor circular devagar.",
-      "A altura só importa em auto-estradas."
+      "Prosseguir e confiar apenas nos espelhos retrovisores exteriores.",
+      "Reorganizar a carga para não reduzir a visibilidade.",
+      "Pedir a um passageiro que indique os obstáculos durante todo o trajecto.",
+      "Circular apenas de dia, mantendo a carga na mesma posição."
     ],
     "correta": 1,
-    "explicacao": "A disposição da carga não deve exceder a altura de 4,3 m a contar do solo. (Art. 56.º, n.º 3, al. f))."
+    "explicacao": "A carga deve ser disposta de forma a não reduzir a visibilidade necessária à condução segura."
   },
   {
     "numero": 13,
-    "tema": "Carga e estabilidade",
+    "tema": "Equilíbrio da carga",
     "dificuldade": "difícil",
-    "enunciado": "Um veículo pesado leva carga concentrada de um só lado, com risco de desequilíbrio numa curva. O que deve fazer o condutor?",
+    "enunciado": "Um veículo pesado leva a carga concentrada de um só lado, com risco de desequilíbrio numa curva. O que deve fazer o condutor?",
     "imagem": null,
     "opcoes": [
-      "Reduzir a velocidade e continuar.",
-      "Usar a buzina antes da curva.",
-      "Não iniciar a marcha até a carga estar disposta de modo a assegurar o equilíbrio do veículo.",
-      "Aumentar a pressão dos pneus sem mexer na carga."
+      "Manter a carga e reduzir a velocidade apenas nas curvas.",
+      "Colocar passageiros no lado oposto para compensar o peso.",
+      "Redistribuir a carga até garantir o equilíbrio.",
+      "Prender a carga sem alterar a distribuição do peso."
     ],
     "correta": 2,
-    "explicacao": "A disposição da carga deve assegurar o equilíbrio do veículo, parado ou em marcha. (Art. 56.º, n.º 3, al. a))."
+    "explicacao": "A carga deve ser distribuída de modo a assegurar o equilíbrio do veículo, tanto parado como em marcha."
   },
   {
     "numero": 14,
-    "tema": "Sinal de cedência e peões",
+    "tema": "Acesso a garagens por corredores reservados",
     "dificuldade": "difícil",
-    "enunciado": "O condutor aproxima-se de uma intersecção com o sinal da imagem e vê um peão a atravessar a via em que vai entrar. O que deve fazer?",
-    "imagem": {
-      "descricao": "Sinal de cedência de passagem: triângulo invertido com borda vermelha",
-      "src": "public/sinais/M1-cedencia-de-passagem-pdf.png"
-    },
+    "enunciado": "Um condutor encontra um corredor reservado a determinadas espécies de veículos e precisa de aceder à garagem da sua residência. Pode utilizar esse corredor?",
     "opcoes": [
-      "Ceder passagem ao peão e aos veículos com prioridade, avançando apenas em segurança.",
-      "Avançar porque o sinal só se refere a veículos.",
-      "Buzinar e atravessar rapidamente.",
-      "Parar apenas se o peão estiver numa passagem pintada."
+      "Pode usá-lo para aceder a garagem ou propriedade.",
+      "Pode utilizá-lo para ultrapassar filas e seguir até ao destino.",
+      "Só pode entrar se transportar passageiros em serviço público.",
+      "Nunca pode atravessar o corredor, mesmo para aceder à propriedade."
     ],
     "correta": 0,
-    "explicacao": "O condutor deve ceder passagem nos casos previstos e, ao mudar de direcção, deixar passar os peões que atravessam a via em que vai entrar. (Arts. 39.º e 106.º, n.º 4)."
+    "explicacao": "É permitido utilizar o corredor reservado para aceder a garagem, propriedade ou local de estacionamento, nas condições previstas."
   },
   {
     "numero": 15,
     "tema": "Ordem do agente e semáforo",
     "dificuldade": "difícil",
-    "enunciado": "O semáforo apresenta verde, mas o agente manda parar o trânsito. Qual é a indicação a cumprir?",
+    "enunciado": "O semáforo apresenta luz verde, mas um agente regulador faz sinal para parar o trânsito. Qual indicação deve cumprir o condutor?",
     "imagem": {
       "descricao": "Semáforo de três luzes: vermelha em cima, amarela ao meio e verde em baixo",
       "src": "public/sinais/temp-semaforo-tres-luzes.png"
     },
     "opcoes": [
-      "A luz verde, porque é automática.",
-      "A ordem do agente regulador, que prevalece sobre os sinais.",
-      "A indicação do veículo da frente.",
-      "A regra de prioridade à direita."
+      "Avançar, porque a luz verde prevalece sobre qualquer ordem.",
+      "Obedecer ao agente, cuja ordem prevalece sobre o semáforo.",
+      "Abrandar e avançar se não houver peões na passadeira.",
+      "Buzinar e atravessar lentamente para não bloquear o cruzamento."
     ],
     "correta": 1,
-    "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições dos sinais e as regras de trânsito. (Art. 14.º, n.º 3)."
+    "explicacao": "As ordens dos agentes reguladores prevalecem sobre os sinais luminosos e sobre as regras gerais de trânsito."
   },
   {
     "numero": 16,
-    "tema": "Amarelo e distância de paragem",
+    "tema": "Mudança de velocidade na passagem de nível",
     "dificuldade": "difícil",
-    "enunciado": "A luz amarela acende quando o veículo está tão próximo que não consegue parar sem perigo. O que pode fazer?",
+    "enunciado": "Um condutor atravessa uma passagem de nível e pensa engrenar outra velocidade enquanto está sobre os carris. Pode fazê-lo?",
     "imagem": {
       "descricao": "Semáforo de três luzes: vermelha em cima, amarela ao meio e verde em baixo",
       "src": "public/sinais/temp-semaforo-tres-luzes.png"
     },
     "opcoes": [
-      "Parar bruscamente dentro do cruzamento.",
-      "Fazer marcha atrás.",
-      "Acelerar sem observar os outros utentes.",
-      "Prosseguir, se não puder parar em condições de segurança."
+      "Sim, desde que a mudança seja feita rapidamente.",
+      "Sim, se o comboio ainda não estiver visível.",
+      "É permitido quando a passagem de nível não tem barreiras.",
+      "Não; não deve mudar de velocidade durante a travessia."
     ],
     "correta": 3,
-    "explicacao": "A luz amarela proíbe a entrada, excepto quando o veículo já está muito perto e não pode parar em condições de segurança. (Regulamento, art. 17.º, n.º 1, al. b))."
+    "explicacao": "Durante o atravessamento de uma passagem de nível, o condutor não deve engrenar outra velocidade."
   },
   {
     "numero": 17,
-    "tema": "Impedimento temporário de conduzir",
+    "tema": "Impedimento temporário de conduzir após teste positivo",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor apresenta resultado positivo no exame de álcool no ar expirado. Qual é a consequência imediata prevista no Código, sem prejuízo da possibilidade legal de comprovar que não está influenciado?",
+    "enunciado": "Um condutor recebe resultado positivo no exame de álcool no ar expirado e não apresenta contraprova imediata. Qual é a consequência prevista?",
     "imagem": null,
     "opcoes": [
-      "Pode continuar a conduzir se estiver acompanhado por outro adulto.",
-      "Fica impedido de conduzir por duas horas, sem qualquer excepção.",
-      "Fica impedido de conduzir durante doze horas, salvo se comprovar antes desse prazo, por exame por si requerido, que não está influenciado pelo álcool.",
-      "Só fica impedido de conduzir depois de decisão judicial definitiva."
+      "Pode continuar a conduzir se se sentir em condições.",
+      "Fica impedido apenas até terminar a fiscalização no local.",
+      "Fica impedido por 12 horas, salvo prova negativa anterior.",
+      "Pode conduzir após beber café e aguardar alguns minutos."
     ],
     "correta": 2,
-    "explicacao": "Quem apresenta resultado positivo, recusa ou não pode submeter-se ao exame fica impedido de conduzir durante doze horas, salvo se comprovar, antes de decorrido esse período, que não está influenciado pelo álcool, através de exame por si requerido. (Art. 83.º, n.º 1)."
+    "explicacao": "O condutor fica impedido de conduzir durante doze horas, salvo se comprovar antes desse prazo, por exame por si requerido, que não está influenciado pelo álcool."
   },
   {
     "numero": 18,
-    "tema": "Impossibilidade de teste no ar expirado",
+    "tema": "Exame médico perante suspeita de interferência no teste",
     "dificuldade": "difícil",
-    "enunciado": "Durante uma fiscalização, não é possível realizar a prova de álcool no ar expirado. Qual procedimento alternativo prevê o Código?",
+    "enunciado": "Durante uma fiscalização, o agente suspeita que foram usados meios capazes de alterar momentaneamente o resultado do teste de álcool. Que medida pode determinar?",
     "imagem": null,
     "opcoes": [
-      "O examinando deve ser submetido a colheita de sangue para análise ou, se a isso se recusar, a exame médico em estabelecimento oficial de saúde.",
-      "O condutor fica automaticamente dispensado de qualquer exame.",
-      "O agente deve estimar a taxa de álcool apenas pela aparência do condutor.",
-      "A prova é substituída obrigatoriamente por declaração de duas testemunhas."
+      "Submeter o examinando a exame médico.",
+      "Dispensar qualquer teste e permitir que o condutor siga viagem.",
+      "Apreender imediatamente o veículo sem realizar qualquer exame.",
+      "Substituir o exame por uma declaração escrita do condutor."
     ],
     "correta": 0,
-    "explicacao": "Quando não for possível realizar a prova no ar expirado, o examinando deve ser submetido a colheita de sangue para análise ou, se se recusar, a exame médico em estabelecimento oficial de saúde. (Art. 82.º, n.º 8)."
+    "explicacao": "Quando existam suspeitas de utilização de meios que possam alterar momentaneamente o resultado, o agente pode determinar a realização de exame médico."
   },
   {
     "numero": 19,
-    "tema": "Passagem de nível",
+    "tema": "Veículo imobilizado numa passagem de nível",
     "dificuldade": "difícil",
-    "enunciado": "As barreiras de uma passagem de nível estão em movimento para fechar a via. O condutor deve:",
+    "enunciado": "Um veículo avaria sobre uma passagem de nível ou a sua carga cai sobre os carris. O que deve o condutor fazer?",
     "imagem": {
       "descricao": "Sinal de perigo de cancela: triângulo com borda vermelha e o desenho de uma barreira de passagem de nível",
       "src": "public/sinais/D67-cancela-pdf.png"
     },
     "opcoes": [
-      "Acelerar para passar antes de fecharem.",
-      "Parar e não entrar na passagem enquanto os meios de protecção estiverem atravessados ou em movimento.",
-      "Parar sobre os carris e esperar.",
-      "Contornar a barreira pela berma."
+      "Aguardar dentro do veículo até chegar assistência rodoviária.",
+      "Remover o veículo ou alertar imediatamente os ferroviários.",
+      "Tentar reparar a avaria sem avisar os responsáveis ferroviários.",
+      "Abandonar o local e telefonar à polícia no dia seguinte."
     ],
     "correta": 1,
-    "explicacao": "O condutor não deve entrar na passagem de nível enquanto os meios de protecção estejam atravessados na via ou em movimento. (Art. 67.º, n.º 2)."
+    "explicacao": "O condutor deve promover a remoção imediata do veículo ou da carga; se não for possível, deve alertar os condutores ferroviários que se aproximem."
   },
   {
     "numero": 20,
-    "tema": "Condutor substituto após impedimento",
+    "tema": "Condutor substituto após teste positivo",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor fica impedido de conduzir após um teste positivo de álcool. Outra pessoa, com o seu consentimento, apresenta teste negativo e propõe-se a conduzir o veículo. O que permite o Código?",
+    "enunciado": "Um condutor fica impedido de conduzir após teste positivo. Outra pessoa, com o seu consentimento, apresenta resultado negativo e oferece-se para conduzir. O que permite a regra?",
     "imagem": null,
     "opcoes": [
-      "O veículo deve ser removido em todos os casos, mesmo havendo condutor substituto.",
-      "O veículo pode permanecer com o condutor inicialmente fiscalizado, desde que este prometa não conduzir.",
-      "A substituição só é permitida depois de decorridas doze horas.",
-      "Não há lugar à imobilização ou remoção se o condutor substituto consentido apresentar resultado negativo no teste de álcool."
+      "O veículo fica sempre imobilizado, mesmo com substituto habilitado.",
+      "O substituto só pode conduzir depois de pagar a multa do primeiro condutor.",
+      "A substituição é permitida mesmo que o segundo condutor teste positivo.",
+      "Não há imobilização se o substituto consentido testar negativo."
     ],
     "correta": 3,
-    "explicacao": "O Código afasta a imobilização ou remoção quando outro condutor, com consentimento do impedido ou do proprietário, se propõe a conduzir e apresenta resultado negativo no teste. (Art. 84.º, n.º 3)."
+    "explicacao": "Não há lugar à imobilização ou remoção se um condutor substituto consentido apresentar resultado negativo no teste de álcool."
   },
   {
     "numero": 21,
-    "tema": "Avaria das luzes num velocípede",
+    "tema": "Pés nos pedais durante a marcha",
     "dificuldade": "difícil",
-    "enunciado": "Um ciclista detecta que as luzes do velocípede deixaram de funcionar durante a noite. Como deve proceder?",
+    "enunciado": "Um ciclista circula numa estrada e retira os pés dos pedais enquanto mantém o velocípede em movimento. Qual é a regra?",
     "imagem": null,
     "opcoes": [
-      "Continuar a pedalar devagar, sem qualquer alteração.",
-      "Ligar a lanterna do telemóvel e continuar a circular normalmente.",
-      "Deve conduzir o velocípede à mão enquanto as luzes estiverem avariadas.",
-      "Circular apenas pela faixa central da estrada."
+      "Não; deve manter os pés nos pedais.",
+      "É permitido em descidas, desde que não use os travões.",
+      "É permitido quando o velocípede tem mudanças automáticas.",
+      "É permitido fora das localidades e em estradas sem trânsito."
     ],
     "correta": 0,
-    "explicacao": "Em caso de avaria nas luzes, os velocípedes devem ser conduzidos à mão. (Art. 97.º, n.º 2)."
+    "explicacao": "O condutor de velocípede não deve circular com os pés fora dos pedais."
   },
   {
     "numero": 22,
     "tema": "Reboque de veículos de duas rodas",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor pretende rebocar um motociclo ou velocípede com outro veículo, prendendo-o por uma corda. Qual é a regra geral?",
+    "enunciado": "Um motociclista pretende fazer-se rebocar por outro veículo, preso por uma corda, até à oficina. Qual é a regra geral?",
     "imagem": null,
     "opcoes": [
-      "É permitido se ambos os condutores concordarem.",
-      "É permitido apenas em estradas secundárias.",
-      "Os condutores de motociclos, ciclomotores ou velocípedes não podem fazer-se rebocar.",
-      "É permitido se a distância for inferior a um quilómetro."
+      "Podem ser rebocados se o trajecto for inferior a cinco quilómetros.",
+      "Podem ser rebocados apenas durante o dia e fora das localidades.",
+      "Não podem fazer-se rebocar.",
+      "Podem ser rebocados quando o condutor mantém os pés nos pedais."
     ],
     "correta": 2,
-    "explicacao": "Os condutores de motociclos, ciclomotores ou velocípedes não podem fazer-se rebocar. (Art. 93.º, n.º 1, al. c))."
+    "explicacao": "Os condutores de motociclos, ciclomotores ou velocípedes não podem fazer-se rebocar."
   },
   {
     "numero": 23,
-    "tema": "Proibição de lançar objectos para fora do veículo",
+    "tema": "Objectos lançados para fora do veículo",
     "dificuldade": "difícil",
     "enunciado": "Durante a marcha, um passageiro pretende lançar uma embalagem vazia pela janela para a berma. Como é avaliada essa conduta?",
     "imagem": null,
     "opcoes": [
-      "É permitida se o objecto for biodegradável.",
-      "É proibido ao condutor e aos passageiros atirar quaisquer objectos para o exterior do veículo.",
-      "É permitida quando não houver peões por perto.",
-      "Só é proibida em auto-estradas."
+      "É permitido se o objecto for pequeno e não tiver valor.",
+      "É proibido lançar objectos para o exterior do veículo.",
+      "É permitido quando o veículo circula fora das localidades.",
+      "É permitido se o condutor abrir a janela do lado do passeio."
     ],
     "correta": 1,
-    "explicacao": "O Código proíbe ao condutor e aos passageiros atirar quaisquer objectos para o exterior do veículo. (Art. 78.º, n.º 3)."
+    "explicacao": "É proibido ao condutor e aos passageiros atirar quaisquer objectos para o exterior do veículo."
   },
   {
     "numero": 24,
-    "tema": "Paragem em todas as direcções",
+    "tema": "Estacionamento de veículos de venda ou publicidade",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento, todas as vias têm o sinal da imagem. Dois veículos chegam em momentos diferentes. Como se determina a prioridade?",
+    "enunciado": "Um veículo utilizado para vender artigos está estacionado num parque público devidamente assinalado. Essa utilização é permitida?",
     "imagem": {
       "descricao": "Sinal de paragem obrigatória: octógono vermelho com a palavra STOP",
       "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
     },
     "opcoes": [
-      "Pelo tamanho dos veículos.",
-      "Pela velocidade máxima de cada veículo.",
-      "Pelo veículo que vem da esquerda.",
-      "Pela ordem sucessiva de chegada."
+      "Sim, desde que o vendedor permaneça dentro do veículo.",
+      "Sim, se o veículo ocupar apenas um lugar de estacionamento.",
+      "É permitido fora das horas de maior movimento.",
+      "Não; esses veículos não podem estacionar nesses parques."
     ],
     "correta": 3,
-    "explicacao": "Quando existe sinal de paragem obrigatória em todas as direcções, a prioridade é determinada pela ordem sucessiva de chegada. (Código da Estrada, art. 39.º, n.º 3)."
+    "explicacao": "É proibido estacionar em parques públicos devidamente assinalados veículos destinados à venda de artigos ou à publicidade."
   },
   {
     "numero": 25,
-    "tema": "Emissões e derrames do veículo",
+    "tema": "Cobertura de cargas pulverulentas",
     "dificuldade": "difícil",
-    "enunciado": "Um veículo circula a emitir fumos ou gases acima dos limites regulamentares e apresenta um derrame de óleo na via. Qual é a regra aplicável?",
+    "enunciado": "Um camião transporta areia ou outro material que pode espalhar-se pelo ar e pelo pavimento. Como deve acondicionar a carga?",
     "imagem": null,
     "opcoes": [
-      "A circulação é proibida quando o veículo emite fumos ou gases acima dos limites regulamentares ou derrama óleo ou outras substâncias.",
-      "A circulação é permitida se o veículo tiver inspecção periódica válida.",
-      "O condutor só deve actuar quando o derrame atingir uma localidade.",
-      "A situação é permitida desde que o veículo mantenha a velocidade reduzida."
+      "Cobrir com lona ou oleado de dimensões adequadas.",
+      "Deixar a carga descoberta, desde que o camião circule devagar.",
+      "Molhar apenas a parte superior, sem cobrir a carga.",
+      "Cobrir somente a traseira, deixando os lados expostos."
     ],
     "correta": 0,
-    "explicacao": "É proibido o trânsito de veículos com motor que emitam fumos ou gases em quantidade superior à fixada em regulamento ou que derramem óleo ou quaisquer outras substâncias. (Art. 78.º, n.º 1)."
+    "explicacao": "As cargas de materiais pulverulentos ou inertes devem ser cobertas com lona ou oleado de dimensões adequadas para evitar que se espalhem."
   }
 ];

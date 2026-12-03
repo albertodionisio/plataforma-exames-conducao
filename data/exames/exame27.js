@@ -7,8 +7,8 @@ window.EXAMES[27] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "src": "public/exames/exame27/exame27_1.jpg",
-      "descricao": "Imagem original da pergunta 1 do Exame 27"
+      "src": "public/sinais/D79-sinal-pdf-600dpi.png",
+      "descricao": "Sinal D79 de passagem de nível sem guarda com duas ou mais vias, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "Local de passagem de nível sem guarda.",
@@ -29,11 +29,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 2 do Exame 27"
     },
     "opcoes": [
-      "Leve.",
-      "Média.",
-      "Grave.",
-      "Muito grave."
-    ],
+        "Leve.",
+        "Média.",
+        "Grave.",
+        "Muito grave."
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Grave. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -57,21 +57,21 @@ window.EXAMES[27] = [
   },
   {
     "numero": 4,
-    "tema": "Circulação e manobras",
+    "tema": "Distância de segurança atrás de veículos pesados",
     "dificuldade": "média",
-    "enunciado": "São evitáveis os acidentes de viação?",
+    "enunciado": "Ao circular atrás de um camião numa estrada com tráfego nos dois sentidos, o condutor não consegue ver bem o que se passa à frente do veículo pesado. Como deve manter uma margem de segurança?",
     "imagem": {
       "src": "public/exames/exame27/exame27_4.jpg",
       "descricao": "Imagem original da pergunta 4 do Exame 27"
     },
     "opcoes": [
-      "Não, porque os acidentes ocorrem por acaso.",
-      "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
-      "Sim, mas só se o estado as estradas melhorar.",
-      "Sim, excepto os causados pelo mau estado dos pneus."
-    ],
+        "Seguir muito perto do camião para aproveitar o espaço que ele abre no trânsito.",
+        "Aumentar a distância para manter visibilidade e espaço de travagem.",
+        "Manter a mesma distância, mesmo quando a visibilidade fica reduzida e o trânsito abranda.",
+        "Mudar repetidamente de faixa para observar a estrada à frente do camião."
+      ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Sim, podemos aprender a evitá-los e a reduzir as suas consequências. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Um veículo pesado reduz a visibilidade da via à frente. Manter distância suficiente permite ver melhor, reagir e parar sem colisão. O condutor não deve seguir colado nem mudar de faixa sem segurança."
   },
   {
     "numero": 5,
@@ -101,11 +101,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 6 do Exame 27"
     },
     "opcoes": [
-      "Dando lhe a esquerda, se estão numa via de dois sentidos.",
-      "Pela direita ou pela esquerda, se estão numa via de dois sentidos.",
-      "Dando-lhes a direita, se estão numa via de dois sentidos.",
-      "Obrigatoriamente pela direita, se estão numa via de sentido único."
-    ],
+        "Dando lhe a esquerda, se estão numa via de dois sentidos.",
+        "Pela direita ou pela esquerda, se estão numa via de dois sentidos.",
+        "Dando-lhes a direita, se estão numa via de dois sentidos.",
+        "Obrigatoriamente pela direita, se estão numa via de sentido único."
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Dando-lhes a direita, se estão numa via de dois sentidos. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -133,8 +133,8 @@ window.EXAMES[27] = [
     "dificuldade": "média",
     "enunciado": "A velocidade controlada pelo sinal, é:",
     "imagem": {
-      "src": "public/exames/exame27/exame27_8.jpg",
-      "descricao": "Imagem original da pergunta 8 do Exame 27"
+      "src": "public/sinais/E12-sinal-pdf-600dpi.png",
+      "descricao": "Sinal E12 de proibição de exceder 80 km/h, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "A velocidade mínima.",
@@ -149,19 +149,19 @@ window.EXAMES[27] = [
     "numero": 9,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Se os ocupantes do veículo não utilizarem o cinto de segurança, o airbag é eficaz?",
+    "enunciado": "Qual é a função do airbag num automóvel equipado com cintos de segurança?",
     "imagem": {
       "src": "public/exames/exame27/exame27_9.jpg",
       "descricao": "Imagem original da pergunta 9 do Exame 27"
     },
     "opcoes": [
-      "Sim, o airbag é sempre eficaz.",
-      "Sim, sempre que o os passageiros estejam sentados correctamente.",
-      "Não e pode causar lesões graves.",
-      "Sim, mas apenas para o condutor."
-    ],
+        "Substituir o cinto nas colisões frontais.",
+        "Impedir qualquer movimento dos ocupantes em todos os acidentes.",
+        "Complementar o cinto e reduzir o impacto sobre os ocupantes.",
+        "Permitir dispensar o cinto em trajectos curtos."
+      ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Não e pode causar lesões graves. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O airbag é um sistema suplementar: trabalha em conjunto com o cinto de segurança e ajuda a reduzir o impacto sobre os ocupantes. Não substitui o cinto."
   },
   {
     "numero": 10,
@@ -187,8 +187,8 @@ window.EXAMES[27] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "src": "public/exames/exame27/exame27_11.jpg",
-      "descricao": "Imagem original da pergunta 11 do Exame 27"
+      "src": "public/sinais/E50-sinal-pdf-600dpi.png",
+      "descricao": "Sinal E50 de estacionamento proibido, extraído do PDF oficial a 600 DPI"
     },
     "opcoes": [
       "Estacionamento condicionado.",
@@ -245,11 +245,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 14 do Exame 27"
     },
     "opcoes": [
-      "Não, só é obrigatório para o condutor.",
-      "Só for a das localidades.",
-      "Sim, tanto os que ocupem o banco da frente como o da retaguarda.",
-      "Só os que ocupem o banco da frente."
-    ],
+        "Não, só é obrigatório para o condutor.",
+        "Só for a das localidades.",
+        "Sim, tanto os que ocupem o banco da frente como o da retaguarda.",
+        "Só os que ocupem o banco da frente."
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Sim, tanto os que ocupem o banco da frente como o da retaguarda. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -317,11 +317,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 18 do Exame 27"
     },
     "opcoes": [
-      "São universais, intransmissíveis e de reivindicação perante o estado.",
-      "São universais, naturais e de reivindicação.",
-      "São universais, individuais, inatos e de reivindicação.",
-      "São exclusivos de cidadãos adultos e nacionais."
-    ],
+        "São universais, intransmissíveis e de reivindicação perante o estado.",
+        "São universais, naturais e de reivindicação.",
+        "São universais, individuais, inatos e de reivindicação.",
+        "São exclusivos de cidadãos adultos e nacionais."
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. São universais, individuais, inatos e de reivindicação. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -407,11 +407,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 23 do Exame 27"
     },
     "opcoes": [
-      "Tem um tempo de reacção mais reduzido.",
-      "Tem o mesmo tempo de reacção que qualquer condutor.",
-      "Tem um tempo de reacção mais longo.",
-      "Tem um tempo de reacção normal."
-    ],
+        "Tem um tempo de reacção mais reduzido.",
+        "Tem o mesmo tempo de reacção que qualquer condutor.",
+        "Tem um tempo de reacção mais longo.",
+        "Tem um tempo de reacção normal."
+      ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Tem um tempo de reacção mais longo. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -439,7 +439,7 @@ window.EXAMES[27] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "src": "public/sinais/G63-parque-estacionamento-veiculos-emergencia.png",
+      "src": "public/sinais/G63-sinal-pdf-600dpi.png",
       "descricao": "Imagem original da pergunta 25 do Exame 27"
     },
     "opcoes": [

@@ -7,8 +7,8 @@ window.EXAMES[23] = [
     "dificuldade": "média",
     "enunciado": "A que grupo pertence o sinal triangular?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 1 do Exame 23",
-      "src": "public/exames/exame23/exame23_1.jpg"
+      "descricao": "Sinal A1 de trabalhos na estrada, extraído do PDF oficial a 600 DPI",
+      "src": "public/sinais/A1-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Sinais temporários de perigo.",
@@ -39,21 +39,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 3,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Posicionamento do veículo ao estacionar",
     "dificuldade": "média",
-    "enunciado": "A definição de estacionamento é:",
+    "enunciado": "Dentro de uma localidade, um condutor pretende estacionar na faixa de rodagem porque não encontra um lugar demarcado. Como deve posicionar o veículo para não criar perigo nem embaraço?",
     "imagem": {
       "descricao": "Imagem original da pergunta 3 do Exame 23",
       "src": "public/exames/exame23/exame23_3.jpg"
     },
     "opcoes": [
-      "Imobilização de um veículo que constitua paragem e que seja motivada por circunstâncias próprias da circulação.",
-      "Imobilização de um veículo que não constitua paragem e que seja motivada por circunstâncias próprias da circulação.",
-      "Imobilização de um veículo que constitua paragem e que seja motivada por circunstâncias de excesso de tráfego.",
-      "Imobilização de um veículo que não constitua paragem e que seja motivada por circunstâncias próprias da circulação."
+      "Deixar o veículo em diagonal junto ao passeio, mesmo que ocupe parte da faixa de rodagem.",
+      "Parar no lado direito, em sentido contrário, se isso facilitar a entrada e a saída.",
+      "Colocar o veículo no centro da faixa, desde que permaneça espaço para motociclos.",
+      "Estacionar junto ao limite esquerdo, paralelamente e no sentido da marcha."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Imobilização de um veículo que não constitua paragem e que seja motivada por circunstâncias próprias da circulação. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Dentro das localidades, quando não existe um local especialmente assinalado, o veículo deve ficar junto ao limite esquerdo da faixa de rodagem, paralelamente a esse limite e no sentido da marcha. O estacionamento não deve bloquear a circulação nem os acessos."
   },
   {
     "numero": 4,
@@ -77,91 +77,91 @@ window.EXAMES[23] = [
     "numero": 5,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h):",
+    "enunciado": "Quais são os limites gerais de velocidade para motociclos simples, dentro e fora das localidades (em km/h)?",
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 23",
       "src": "public/exames/exame23/exame23_5.jpg"
     },
     "opcoes": [
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 60, fora das localidades 120.",
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 50, fora das localidades 120.",
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 60, fora das localidades 100.",
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 50, fora das localidades 100."
+      "Motociclos simples: 50 dentro das localidades e 90 fora.",
+      "Motociclos simples: 60 dentro das localidades e 100 fora.",
+      "Motociclos simples: 50 dentro das localidades e 120 fora.",
+      "Motociclos simples: 60 dentro das localidades e 90 fora."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 60, fora das localidades 120. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Para motociclos simples, o limite geral é de 50 km/h dentro das localidades e 90 km/h fora delas, nos termos da tabela do artigo 33.º, n.º 1, do Código da Estrada."
   },
   {
     "numero": 6,
-    "tema": "Circulação e manobras",
+    "tema": "Comprovativo de seguro obrigatório",
     "dificuldade": "média",
-    "enunciado": "Que veículos devem ter seguro de responsabilidade civil para transitar na via pública?",
+    "enunciado": "Durante uma fiscalização, um agente pede ao condutor que comprove que o seguro obrigatório do automóvel está em vigor. Que documento deve apresentar para demonstrar essa cobertura?",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 23",
       "src": "public/exames/exame23/exame23_6.jpg"
     },
     "opcoes": [
-      "Todos os veículos.",
-      "Só os ciclomotores.",
-      "Apenas os veículos automóveis.",
-      "Os veículos a motor."
+      "O documento de identificação do veículo, mesmo que o seguro esteja expirado e o condutor tenha pago a inspecção.",
+      "A carta de condução, porque identifica a pessoa responsável pelo automóvel e a categoria para que está habilitada.",
+      "O certificado de inspecção periódica, que substitui a prova do seguro e confirma a legalidade do veículo.",
+      "O certificado ou comprovativo da apólice de seguro de responsabilidade civil válida."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Os veículos a motor. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O seguro obrigatório deve estar contratado e em vigor. O condutor deve apresentar o documento comprovativo da apólice válida; a matrícula, a carta e a inspecção não substituem essa cobertura."
   },
   {
     "numero": 7,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "É necessário verificar o nível do liquido de travão com frequência?",
+    "enunciado": "Durante uma verificação, o nível do líquido dos travões está abaixo da marca MIN. O que deve fazer o condutor?",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 23",
       "src": "public/exames/exame23/exame23_7.jpg"
     },
     "opcoes": [
-      "Sim e deve ser substituído dentro do período indicado pelo fabricante.",
-      "Sim, mas não precisa de ser substituído.",
-      "Não, porque não se desgasta com o uso.",
-      "Sim, para juntar óleo do motor em caso de necessidade"
+      "Mandar verificar o sistema e não continuar a circular sem confirmar que os travões estão seguros.",
+      "Completar com óleo do motor e continuar a viagem.",
+      "Ignorar o nível baixo se o pedal ainda responder.",
+      "Adicionar qualquer líquido disponível e verificar mais tarde."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Sim e deve ser substituído dentro do período indicado pelo fabricante. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Um nível abaixo da marca MIN pode indicar fuga ou desgaste. É necessário verificar a causa e garantir que o sistema de travagem está seguro antes de continuar a circular; nunca se deve adicionar óleo do motor ou um líquido qualquer."
   },
   {
     "numero": 8,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Para os condutores de transporte de serviço público ou de carga perigosa, quando em exercício, a taxa de álcool deve ser de:",
+    "enunciado": "A partir de que taxa de álcool no ar expirado um condutor é considerado sob influência de álcool?",
     "imagem": {
       "descricao": "Imagem original da pergunta 8 do Exame 23",
       "src": "public/exames/exame23/exame23_8.jpg"
     },
     "opcoes": [
-      "0,3 mg/l.",
       "0,0 mg/l.",
+      "0,3 mg/l.",
       "0,6 mg/l.",
-      "É sempre permitido, desde que a via esteja livre."
+      "0,5 mg/l."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. 0,0 mg/l. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Considera-se sob influência de álcool o condutor que apresente uma taxa igual ou superior a 0,3 mg/l no teste de ar expirado (art. 81.º, n.º 3). Para condutores de transporte público ou de carga perigosa em serviço, o limite é 0,0 mg/l (art. 81.º, n.º 4), matéria avaliada em E13Q7."
   },
   {
     "numero": 9,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "Em especial à noite, com nevoeiro (cacimba), as luzes de estrada?",
+    "enunciado": "Ao circular com nevoeiro intenso, que atitude deve adoptar o condutor?",
     "imagem": {
       "descricao": "Imagem original da pergunta 9 do Exame 23",
       "src": "public/exames/exame23/exame23_9.jpg"
     },
     "opcoes": [
-      "Devem ser evitadas porque reflectem-se no nevoeiro impedindo a visibilidade a maior distância.",
-      "Devem ser usadas porque permitem uma maior visibilidade a maior distância.",
-      "Devem ser evitadas porque permitem uma maior visibilidade a maior distância.",
-      "São as mais aconselháveis para garantir alguma visibilidade."
+      "Reduzir a velocidade, aumentar a distância de segurança e usar as luzes adequadas, evitando os máximos.",
+      "Manter a velocidade e usar máximos para ver mais longe.",
+      "Seguir de perto o veículo da frente para se orientar.",
+      "Usar apenas luzes de presença e acelerar para sair rapidamente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Devem ser evitadas porque reflectem-se no nevoeiro impedindo a visibilidade a maior distância. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Com nevoeiro intenso, o condutor deve reduzir a velocidade, aumentar a distância de segurança e utilizar as luzes adequadas à visibilidade, evitando os máximos que podem reflectir-se no nevoeiro."
   },
   {
     "numero": 10,
@@ -327,39 +327,39 @@ window.EXAMES[23] = [
   },
   {
     "numero": 19,
-    "tema": "Circulação e manobras",
+    "tema": "Facilitar a ultrapassagem",
     "dificuldade": "média",
-    "enunciado": "São evitáveis os acidentes de viação?",
+    "enunciado": "Numa estrada de dois sentidos, um condutor percebe que outro veículo iniciou a ultrapassagem do seu automóvel. Não existe obstáculo que impeça a manobra. Como deve facilitar a ultrapassagem?",
     "imagem": {
       "descricao": "Imagem original da pergunta 19 do Exame 23",
       "src": "public/exames/exame23/exame23_19.jpg"
     },
     "opcoes": [
-      "Não, porque os acidentes ocorrem por acaso.",
-      "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
-      "Sim, mas só se o estrado das estradas melhorar.",
-      "Sim, excepto os causados pelo mau estado dos pneus."
+      "Acelerar para impedir que o outro veículo entre à sua frente e manter a velocidade até ele desistir da manobra.",
+      "Desviar-se o mais possível para a esquerda e não aumentar a velocidade até ser ultrapassado.",
+      "Manter a velocidade e deslocar-se para o centro da faixa para proteger a posição.",
+      "Mudar de faixa e iniciar também uma ultrapassagem antes de o outro concluir."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, podemos aprender a evitá-los e a reduzir as suas consequências. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando outro veículo o ultrapassa, o condutor deve facilitar a manobra, desviando-se o mais possível para a esquerda e não aumentando a velocidade até ser ultrapassado. Deve evitar movimentos bruscos e manter a segurança."
   },
   {
     "numero": 20,
-    "tema": "Circulação e manobras",
+    "tema": "Sistema de retenção para criança no banco dianteiro",
     "dificuldade": "média",
-    "enunciado": "É permitido que uma criança de 6 anos viaje no banco de frente de um automóvel?",
+    "enunciado": "Uma criança de 6 anos viaja no banco dianteiro porque o automóvel não dispõe de banco traseiro com cintos de segurança. Que condição de segurança continua a ser obrigatória durante o transporte?",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 23",
       "src": "public/exames/exame23/exame23_20.jpg"
     },
     "opcoes": [
-      "Não, em nenhum caso.",
-      "Sim, se não tiver bancos ou cintos de segurança na retaguarda.",
-      "Sim, mesmo que não utilize cinto de segurança.",
-      "Sim, sempre que utilize o cinto de segurança."
+      "A criança pode viajar sem qualquer retenção, desde que o condutor conduza devagar e faça apenas um trajecto curto.",
+      "A criança deve usar um sistema de retenção homologado e adequado ao seu tamanho e peso.",
+      "Basta o adulto segurar a criança com os braços durante a viagem.",
+      "Apenas é necessário usar o cinto normal, mesmo que não se ajuste ao corpo da criança."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, se não tiver bancos ou cintos de segurança na retaguarda. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A excepção que permite a criança viajar no banco dianteiro quando não existe banco traseiro ou cintos não elimina a obrigação de usar um sistema de retenção homologado e adaptado ao tamanho e peso da criança."
   },
   {
     "numero": 21,
@@ -399,21 +399,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 23,
-    "tema": "Circulação e manobras",
+    "tema": "Airbag frontal e cadeira virada para a retaguarda",
     "dificuldade": "média",
-    "enunciado": "Pode uma criança com idade inferior a 3 anos viajar no banco de frente do automóvel?",
+    "enunciado": "Um pai instala uma cadeira de criança virada para a retaguarda no banco dianteiro para transportar uma criança com menos de 3 anos. O airbag frontal do passageiro continua activo. O que deve fazer antes de iniciar a viagem?",
     "imagem": {
       "descricao": "Imagem original da pergunta 23 do Exame 23",
       "src": "public/exames/exame23/exame23_23.jpg"
     },
     "opcoes": [
-      "Sim, sempre que utilize o cinto de segurança.",
-      "Não, em nenhum caso.",
-      "Sim, quando o automóvel não tenha nenhum cinto de segurança.",
-      "Sim, utilizando um sistema de retenção virado para a retaguarda e com a almofada de ar frontal (airbag) do lado do passageiro desactivado"
+      "Manter o airbag activo, porque o sistema de retenção protege a criança em qualquer situação, mesmo numa colisão.",
+      "Retirar o sistema de retenção e usar apenas o cinto de segurança normal.",
+      "Colocar a cadeira virada para a frente no banco dianteiro, sem alterar o airbag.",
+      "Desactivar o airbag frontal do passageiro ou colocar a cadeira no banco traseiro."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Sim, utilizando um sistema de retenção virado para a retaguarda e com a almofada de ar frontal (airbag) do lado do passageiro desactivado Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Uma cadeira de criança virada para a retaguarda não deve ser colocada no banco dianteiro com o airbag frontal activo. O condutor deve desactivar o airbag ou usar o banco traseiro."
   },
   {
     "numero": 24,

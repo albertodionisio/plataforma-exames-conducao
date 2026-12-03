@@ -26,7 +26,7 @@ window.EXAMES[17] = [
     "enunciado": "O que indica o sinal de informação?",
     "imagem": {
       "descricao": "Sinal G13 do PDF oficial: Área reservada para táxis.",
-      "src": "public/sinais/G13-area-reservada-taxis.png"
+      "src": "public/sinais/G13-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Inicio da faixa reservada para táxis do lado esquerdo.",
@@ -206,7 +206,7 @@ window.EXAMES[17] = [
     "enunciado": "O significado deste sinal é:",
     "imagem": {
       "descricao": "Painel amarelo do PDF oficial: Indicação de aproximação de saída de auto-estrada.",
-      "src": "public/sinais/sem-codigo-indicacao-aproximacao-saida-auto-estrada.png"
+      "src": "public/sinais/sem-codigo-indicacao-aproximacao-saida-auto-estrada-600dpi.png"
     },
     "opcoes": [
       "Indicação de aproximação de entrada de auto-estrada.",
@@ -350,7 +350,7 @@ window.EXAMES[17] = [
     "enunciado": "O significado deste sinal é:",
     "imagem": {
       "descricao": "Sinal A50 do PDF oficial: Animais.",
-      "src": "public/sinais/A50-sinal-pdf.png"
+      "src": "public/sinais/A50-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Bois ou vacas.",
@@ -383,19 +383,19 @@ window.EXAMES[17] = [
     "numero": 22,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "O condutor que pretenda mudar de direcção para a esquerda deve:",
+    "enunciado": "Ao aproximar-se de uma passagem para peões onde uma pessoa em cadeira de rodas iniciou a travessia, como deve proceder o condutor?",
     "imagem": {
       "descricao": "Pessoa em cadeira de rodas junto à passagem de peões, com um automóvel parado.",
       "src": "public/exames/exame17/exame17_22.jpg"
     },
     "opcoes": [
-      "Aproximar-se, com a necessária antecedência, da margem direita da faixa de rodagem e efectuar a manobra no trajecto mais curto.",
-      "Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais longo.",
-      "Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais curto.",
-      "Aproximar-se, com a necessária antecedência, do eixo da via e efectuar a manobra no trajecto mais curto."
+      "Acelerar para passar antes do peão.",
+      "Buzinar para que o peão aguarde.",
+      "Reduzir a velocidade e ceder passagem, permitindo que o peão atravesse em segurança.",
+      "Desviar-se para a faixa contrária sem verificar o trânsito."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais curto. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O condutor deve ceder passagem aos peões que já iniciaram a travessia na passagem assinalada e adoptar uma condução que não coloque em perigo a pessoa que atravessa (art. 39.º, n.º 1, al. f)."
   },
   {
     "numero": 23,
@@ -404,7 +404,7 @@ window.EXAMES[17] = [
     "enunciado": "O significado deste sinal é:",
     "imagem": {
       "descricao": "Painel amarelo do PDF oficial: Parque de estacionamento para veículos de alta tonelagem.",
-      "src": "public/sinais/sem-codigo-parque-estacionamento-veiculos-alta-tonelagem.png"
+      "src": "public/sinais/sem-codigo-parque-estacionamento-veiculos-alta-tonelagem-600dpi.png"
     },
     "opcoes": [
       "Parque de estacionamento para veículos de 12 toneladas.",
@@ -422,7 +422,7 @@ window.EXAMES[17] = [
     "enunciado": "O que indica o sinal?",
     "imagem": {
       "descricao": "Sinal F50 do PDF oficial: Pistas obrigatórias para peões e velocípedes.",
-      "src": "public/sinais/F50-pistas-obrigatorias-peoes-velocipedes.png"
+      "src": "public/sinais/F50-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Pista obrigatória para veículos de tracção manual.",
@@ -440,7 +440,7 @@ window.EXAMES[17] = [
     "enunciado": "O significado deste sinal é:",
     "imagem": {
       "descricao": "Sinal A9 do PDF oficial: Paragem obrigatória (pré-sinalização).",
-      "src": "public/sinais/A9-sinal-pdf.png"
+      "src": "public/sinais/A9-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Obrigação de ceder passagem no próximo cruzamento.",

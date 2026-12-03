@@ -10,13 +10,13 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 
 | Nº | Tema | Enunciado de origem | Chave APK | Imagem de origem | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
-| 1 | Álcool, substâncias e comportamento | Fumar enquanto conduz... | C | imagens/exame20/exame20_1.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 1 | Álcool, substâncias e comportamento | Um condutor procura acender um cigarro enquanto segue na via. Qual é a decisão mais segura? | B | imagens/exame20/exame20_1.jpg | Pendente | Reformulada para evitar repetição exacta com E10Q19; a fonte APK repete o tema do tabaco ao volante. |
 | 2 | Veículos, ocupantes e carga | Na via pública, a carga e descarga de um veículo deve ser feita: | C | imagens/exame20/exame20_2.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 3 | Comportamento e segurança do condutor | Que entende-se por consciência moral? | B | imagens/exame20/exame20_3.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 4 | Circulação, velocidade e manobras | Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h) | B | imagens/exame20/exame20_4.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 5 | Comportamento e segurança do condutor | Os sinais sonoros: | A | imagens/exame20/exame20_5.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 6 | Sinalização e regras da via | O significado deste sinal é: | B | imagens/exame20/exame20_6.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 7 | Sinalização e regras da via | Que indica o sinal? | B | imagens/exame20/exame20_7.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
+| 5 | Finalidade dos sinais sonoros | Qual é a finalidade dos sinais sonoros utilizados pelos condutores? | A | imagens/exame20/exame20_5.jpg | Revista | Advertir os outros utentes de um perigo ou evitar um acidente (art. 27.º, n.º 1); diferencia-se da proibição de afinar/reparar sinais sonoros na via pública em E9Q22. |
+| 6 | Sinalização e regras da via | O significado deste sinal é: | B | `public/sinais/A37-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A37 de subida de inclinação acentuada, página 4 do PDF oficial, recorte vectorial a 600 DPI. |
+| 7 | Sinalização e regras da via | Que indica o sinal? | B | `public/sinais/A18-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A18 de visibilidade reduzida, página 4 do PDF oficial, recorte vectorial a 600 DPI. |
 | 8 | Veículos, ocupantes e carga | É necessário regular e ajustar o encosto de cabeça para a altura dos ocupantes? | C | imagens/exame20/exame20_8.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 9 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame20/exame20_9.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 10 | Condução e segurança rodoviária | As pessoas que são encontradas a conduzir sem possuir a carta de condução | A | imagens/exame20/exame20_10.jpg | Pendente | Quatro alternativas existentes na fonte. |
@@ -25,13 +25,13 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 13 | Veículos, ocupantes e carga | O condutor selecciona o acto motor a realizar em que momento? | C | imagens/exame20/exame20_13.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 14 | Sinalização e regras da via | As luzes de máximos, com nevoeiro (cacimba): | B | imagens/exame20/exame20_14.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 15 | Álcool, substâncias e comportamento | Se o condutor consome álcool, em que momento aumenta o risco de acidente? | A | imagens/exame20/exame20_15.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 16 | Sinalização e regras da via | O significado deste sinal é: | A | imagens/exame20/exame20_16.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 16 | Sinalização e regras da via | O significado deste sinal é: | A | `public/sinais/A19-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A19 de congestionamento de tráfego, página 4 do PDF oficial; substitui a imagem antiga. |
 | 17 | Comportamento e segurança do condutor | Os jovens, têm mais possibilidades de ter acidentes rodoviários | C | imagens/exame20/exame20_17.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 18 | Circulação, velocidade e manobras | Qual é a velocidade instantânea que não devem exceder os automóveis ligeiros de passageiros e mistos dentro das localidades? | B | imagens/exame20/exame20_18.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 18 | Limite de velocidade com reboque | Fora das localidades, qual é o limite geral para automóveis ligeiros de passageiros que circulem com reboque? | B | imagens/exame20/exame20_18.jpg | Revista | 100 km/h, nos termos da tabela do art. 33.º, n.º 1. Distingue-se do limite de 60 km/h dentro das localidades em E15Q24. |
 | 19 | Veículos, ocupantes e carga | A definição de estacionamento é: | C | imagens/exame20/exame20_19.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 20 | Circulação, velocidade e manobras | Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h) | C | imagens/exame20/exame20_20.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 21 | Álcool, substâncias e comportamento | Como o álcool afecta a tarefa de conduzir | A | imagens/exame20/exame20_21.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 22 | Circulação, velocidade e manobras | O vento afecta a estabilidade do veículo | B | imagens/exame20/exame20_22.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 22 | Reacção ao vento lateral | Ao conduzir com vento lateral forte, qual é a atitude mais segura? | B | imagens/exame20/exame20_22.jpg | Revista | Reduzir velocidade, segurar o volante e evitar movimentos bruscos; diferencia-se do efeito do vento na estabilidade em E9Q11. |
 | 23 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame20/exame20_23.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 24 | Condução e segurança rodoviária | A paragem e o estacionamento devem fazer-se, fora das localidades: | C | imagens/exame20/exame20_24.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 25 | Sinalização e regras da via | A definição de auto-estrada é: | C | imagens/exame20/exame20_25.jpg | Pendente | Quatro alternativas existentes na fonte. |
@@ -44,3 +44,9 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 - Imagens: pendentes; os dados usam `imagem: null` para não apresentar imagens inexistentes.
 - Integração no catálogo/aplicação e teste funcional no navegador: não realizados nesta tarefa.
 - Não foram alteradas regras de acesso, assinaturas, cronómetro ou ficheiros de integração.
+
+
+**Actualização 03-12-2026:** E20Q5 passou a avaliar a finalidade dos sinais sonoros (art. 27.º, n.º 1); E20Q22 passou a avaliar a reacção segura ao vento lateral. Imagens preservadas.
+
+
+**Actualização 03-12-2026:** E20Q18 passou a avaliar o limite fora das localidades para automóveis ligeiros de passageiros com reboque (100 km/h), distinguindo-se do limite dentro das localidades em E15Q24. Imagem preservada.

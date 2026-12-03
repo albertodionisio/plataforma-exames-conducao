@@ -11,7 +11,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | Nº | Tema | Enunciado de origem | Chave APK | Imagem de origem | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
 | 1 | Sinalização e regras da via | Ao ligar as luzes, se no painel aparecer o símbolo do farol, com a cor azul, indica que: | A | imagens/exame21/exame21_1.jpg | Pendente | Distrator criado para completar opção vazia. |
-| 2 | Sinalização e regras da via | Quando existe dificuldade na recolha de informação, a velocidade: | B | imagens/exame21/exame21_2.jpg | Pendente | Distrator criado para completar opção vazia. |
+| 2 | Adaptação da velocidade à chuva | Quando a faixa de rodagem está molhada pela chuva, como deve o condutor adaptar a velocidade? | B | imagens/exame21/exame21_2.jpg | Revista | Reduzir a velocidade e aumentar a distância de segurança; distingue-se da dificuldade de recolha de informação em E17Q3. |
 | 3 | Comportamento, prevenção e segurança | Para que aconteçam graves acidentes de trânsito, a fadiga é um dos factores que mais contribuem, sobretudo: | B | imagens/exame21/exame21_3.jpg | Pendente | Quatro alternativas na fonte. |
 | 4 | Circulação e manobras | Nesta situação, posso ultrapassar? | C | imagens/exame21/exame21_4.jpg | Pendente | Quatro alternativas na fonte. |
 | 5 | Comportamento, prevenção e segurança | O condutor dum ciclomotor, pode levar o capacete mal ajustado e apertado? | A | imagens/exame21/exame21_5.jpg | Pendente | Quatro alternativas na fonte. |
@@ -22,15 +22,15 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 10 | Sinalização e regras da via | Que indica a marca rodoviária? | A | imagens/exame21/exame21_10.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 11 | Sinalização e regras da via | A definição de berma é | C | imagens/exame21/exame21_11.jpg | Pendente | Quatro alternativas na fonte. |
 | 12 | Sinalização e regras da via | O significado deste sinal? | B | imagens/exame21/exame21_12.jpg | Pendente | Distrator criado para completar opção vazia. |
-| 13 | Comportamento, prevenção e segurança | Pode ter consequências num acidente o facto de não levar o cinto de segurança bem colocado? | C | imagens/exame21/exame21_13.jpg | Pendente | Quatro alternativas na fonte. |
-| 14 | Sinalização e regras da via | O que indica o sinal de informação? | A | imagens/exame21/exame21_14.jpg | Pendente | Distrator criado para completar opção vazia. |
+| 13 | Colocação correcta do cinto de segurança | Como deve ser colocado o cinto de segurança de três pontos? | C | imagens/exame21/exame21_13.jpg | Revista | Faixa inferior sobre as ancas e diagonal sobre peito/ombro; distingue-se das consequências do uso incorrecto em E13Q12. |
+| 14 | Sinalização e regras da via | O que indica o sinal de informação? | A | `public/sinais/G11-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G11 de área reservada para automóveis ligeiros, página 35 do PDF oficial; substitui a fotografia de baixa resolução. |
 | 15 | Sinalização e regras da via | Posso mudar de direcção para a direita nesta situação? | B | imagens/exame21/exame21_15.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 16 | Sinalização e regras da via | Qual é a hierarquia entre as prescrições resultantes da sinalização? | C | imagens/exame21/exame21_16.jpg | Pendente | Quatro alternativas na fonte. |
 | 17 | Sinalização e regras da via | O significado deste sinal é: | A | imagens/exame21/exame21_17.jpg | Pendente | Quatro alternativas na fonte. |
 | 18 | Veículos, ocupantes e deveres do condutor | O condutor, quando muda de direcção, tem que ceder passagem aos peões que estejam a atravessar a faixa de rodagem? | C | imagens/exame21/exame21_18.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 19 | Sinalização e regras da via | Em especial, à noite, com nevoeiro (cacimba), as luzes de estrada: | C | imagens/exame21/exame21_19.jpg | Pendente | Quatro alternativas na fonte. |
 | 20 | Sinalização e regras da via | Em condição de nevoeiro (cacimba), a velocidade segura a que circula: | B | imagens/exame21/exame21_20.jpg | Pendente | Quatro alternativas na fonte. |
-| 21 | Circulação e manobras | A luz indicadora de mudança de direcção à direita accionada ao iniciar uma ultrapassagem, só deve ser ligada... | A | imagens/exame21/exame21_21.jpg | Pendente | Quatro alternativas na fonte. |
+| 21 | Sinalização da manobra de ultrapassagem | Ao iniciar uma ultrapassagem, quando deve ser accionado o indicador de mudança de direcção à direita? | C | imagens/exame21/exame21_21.jpg | Revista | Deve ser accionado antes de mudar de via, com antecedência suficiente (art. 23.º, n.º 1); E29Q15 pergunta quando deve ser desligado. Correcção da chave original. |
 | 22 | Comportamento, prevenção e segurança | Quais são os princípios gerais de socorrismo? | A | imagens/exame21/exame21_22.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 23 | Comportamento, prevenção e segurança | Num acidente há feridos muito graves. Que deve fazer se não sabe como ajudar? | B | imagens/exame21/exame21_23.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 24 | Sinalização e regras da via | A definição de passeio é? | C | imagens/exame21/exame21_24.jpg | Pendente | Quatro alternativas na fonte. |
@@ -44,3 +44,14 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 - Imagens pendentes; o conteúdo usa `imagem: null`.
 - Não integrado no catálogo nem testado no navegador nesta tarefa.
 - Nenhuma regra de acesso, assinatura, cronómetro ou ficheiro de integração foi alterado.
+
+
+DADOS-079 (2026-11-22): a imagem G11 foi substituída pelo recorte vectorial do PDF oficial, página 35, a 600 DPI; corresponde ao sinal de área reservada para automóveis ligeiros.
+
+**Actualização 03-12-2026:** E21Q2 passou a avaliar a adaptação da condução à faixa molhada, diferenciando-se da redução de velocidade por dificuldade na recolha de informação em E17Q3. Imagem preservada.
+
+
+**Actualização 03-12-2026:** E21Q13 passou a avaliar a colocação correcta do cinto de três pontos, diferenciando-se das consequências do uso incorrecto em E13Q12. Imagem preservada.
+
+
+**Correcção jurídica (03-12-2026):** E21Q21 tinha a chave incorrecta: «ligada» corresponde a antes de mudar de via (opção C), não a quando termina a mudança. E29Q15 mantém a pergunta sobre quando desligar o indicador.

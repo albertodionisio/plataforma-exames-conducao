@@ -19,17 +19,17 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 7 | Comportamento, prevenção e segurança | Considera-se 'condução defensiva': | B | imagens/exame24/exame24_7.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 8 | Comportamento, prevenção e segurança | Que entende-se por liberdade? | C | imagens/exame24/exame24_8.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 9 | Comportamento, prevenção e segurança | O condutor deve ter atenção que, se tem problemas de sono... | C | imagens/exame24/exame24_9.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 10 | Sinalização e regras da via | O que indica o sinal? | A | imagens/exame24/exame24_10.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
-| 11 | Circulação e manobras | O condutor do veículo amarelo ao mudar de direcção para a direita, a quem deve ceder a passagem? | B | imagens/exame24/exame24_11.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 10 | Sinalização e regras da via | O que indica o sinal? | A | `public/sinais/E51-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E51 de paragem e estacionamento proibidos, página 29 do PDF oficial; substitui a fotografia de baixa resolução. |
+| 11 | Posicionamento para virar à direita | Para mudar de direcção à direita, como deve o condutor posicionar o veículo antes da manobra? | B | imagens/exame24/exame24_11.jpg | Revista | Aproximar-se com antecedência da margem direita e efectuar a manobra no trajecto mais curto (art. 45.º, n.º 1); diferencia-se da cedência a veículos em sentido contrário em E11Q6. |
 | 12 | Comportamento, prevenção e segurança | Muitas tarefas que são necessárias à condução, exigem que o condutor retire os olhos da estrada: | B | imagens/exame24/exame24_12.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
-| 13 | Circulação e manobras | Que veículos devem ter o seguro de responsabilidade civil para transitar na via pública? | C | imagens/exame24/exame24_13.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 14 | Veículos, ocupantes e deveres do condutor | Pode conduzir um automóvel ligeiro com reboque com a carta de condução da categoria B? | B | imagens/exame24/exame24_14.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 13 | Cobertura do seguro de responsabilidade civil | Identificar que a cobertura obrigatória indemniza danos pessoais e materiais causados a terceiros | C | imagens/exame24/exame24_13.jpg | Pendente | Reformulada; Lei n.º 2/2003 e Decreto n.º 47/2005; Brochura do ISSM sobre Seguro Automóvel. Imagem original preservada. |
+| 14 | Limites de reboque na categoria B acima de 750 kg | Um condutor com carta B pretende rebocar um atrelado com peso bruto superior a 750 kg. Em que condições pode fazê-lo? | B | imagens/exame24/exame24_14.jpg | Revista | Art. 127.º, n.º 1 — peso bruto do reboque não superior à tara do automóvel e peso bruto do conjunto até 3 500 kg. E22Q7 mantém a regra para reboques até 750 kg. |
 | 15 | Comportamento, prevenção e segurança | Uma das partes importantes para praticar uma condução defensiva é: | A | imagens/exame24/exame24_15.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 16 | Veículos, ocupantes e deveres do condutor | A definição de tara é: | A | imagens/exame24/exame24_16.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 17 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame24/exame24_17.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
-| 18 | Sinalização e regras da via | O significado deste sinal é: | B | imagens/exame24/exame24_18.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 16 | Definição de peso bruto | Segundo o Código da Estrada, o peso bruto de um veículo corresponde a quê? | A | imagens/exame24/exame24_16.jpg | Revista | Glossário, al. x): soma da tara e da carga que o veículo pode transportar. E19Q3 mantém a definição de tara (peso do veículo em vazio). |
+| 17 | Sinalização e regras da via | O que indica o sinal? | C | `public/sinais/A19-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A19 de congestionamento de tráfego, extraído do PDF oficial; substitui a fotografia de baixa resolução. |
+| 18 | Sinalização e regras da via | O significado deste sinal é: | B | `public/sinais/A46-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A46 de passagem de peões, página 5 do PDF oficial; substitui a imagem de baixa resolução. |
 | 19 | Comportamento, prevenção e segurança | A força centrípeta e centrífuga: | C | imagens/exame24/exame24_19.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 20 | Comportamento, prevenção e segurança | Quem exceder mais de 3o Km/h de velocidade (automóveis ligeiros e motociclos) os limites, fora das localidades é punido: | C | imagens/exame24/exame24_20.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 20 | Contravenções por excesso de velocidade | Num automóvel ligeiro fora das localidades, classificar um excesso de 20 km/h sobre o limite. | A | `public/exames/exame24/exame24_20.jpg` | CI pendente | Art. 33.º, n.º 2, quadro «Fora das localidades», automóvel ligeiro/motociclo: excesso até 30 km/h = contravenção leve. Corrige a chave/ambiguidade do APK; sem valores de coima no texto do candidato. |
 | 21 | Comportamento, prevenção e segurança | Como pode definir derrapagem? | A | imagens/exame24/exame24_21.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 22 | Sinalização e regras da via | O que indica o sinal de interesse turístico? | B | imagens/exame24/exame24_22.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 23 | Circulação e manobras | Durante as ultrapassagens, a força do ar provocada pelos veículos pesados: | B | imagens/exame24/exame24_23.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -44,3 +44,26 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 - Imagens pendentes; o conteúdo usa `imagem: null`.
 - Não integrado no catálogo nem testado no navegador nesta tarefa.
 - Nenhuma regra de acesso, assinatura, cronómetro ou ficheiro de integração foi alterado.
+
+
+## Auditoria de qualidade dos sinais (DADOS-079, 2026-11-21)
+
+- Pergunta 17: a fotografia mostrava o sinal A19 de congestionamento de tráfego. Substituída pela imagem isolada de alta qualidade extraída do PDF oficial.
+
+
+## Revisão de duplicações — 03-12-2026
+
+- E24Q14 passou a testar os limites de reboque com carta B quando o reboque excede 750 kg (art. 127.º, n.º 1); E22Q7 mantém a regra simples para reboques até 750 kg.
+- E24Q16 passou a testar o peso bruto (tara + carga transportável, glossário al. x)); E19Q3 mantém a definição de tara (peso do veículo em vazio).
+- Ordem original das alternativas e chave do APK preservadas; imagem original preservada.
+
+
+**Correcção jurídica (03-12-2026):** E24Q25 foi ajustada para a redacção exacta do art. 50.º, n.º 1, al. d): é proibido parar ou estacionar a menos de 5 metros das passagens assinaladas, não apenas antes delas.
+
+
+**Actualização 03-12-2026:** E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), diferenciando-se da prioridade a veículos em sentido contrário em E11Q6. Imagem preservada.
+
+
+### Correcção jurídica de E24Q20 — 03-12-2026
+
+A formulação anterior dizia «mais de 30 km/h», mas mantinha como correcta a contravenção leve. O quadro do artigo 33.º, n.º 2, para automóvel ligeiro fora das localidades classifica o excesso até 30 km/h como leve e o escalão de 30–60 km/h como médio. A pergunta foi delimitada a um excesso de 20 km/h, sem valores de coima, e a chave passou para A («Leve»). A imagem original foi preservada; a validação CI desta alteração fica pendente.

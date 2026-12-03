@@ -23,6 +23,8 @@ h2{font-size:1.15rem;color:var(--azul)}
 .estado{display:flex;justify-content:space-between;color:var(--cinza);font-size:.95rem;margin-bottom:8px}
 .tempo{font-variant-numeric:tabular-nums;color:var(--azul);font-weight:bold}
 .img{display:block;max-width:100%;max-height:240px;margin:10px auto;background:#fff;border:1px solid var(--linha);border-radius:8px}
+.img-recorte-d62{width:min(100%,360px);aspect-ratio:1.17;overflow:hidden;margin:10px auto;background:#fff;border:1px solid var(--linha);border-radius:8px}
+.img-recorte-d62 .img{width:125%;max-width:none;max-height:none;height:125%;margin:-12.5% 0 0 -25%;border:0;border-radius:0}
 .op{display:block;width:100%;text-align:left;background:var(--cartao);border:1px solid var(--linha);border-radius:8px;padding:12px;margin:8px 0;font:inherit;cursor:pointer}
 .op.certa{border-color:var(--verde);background:var(--certo)}
 .op.errada{border-color:var(--erro);background:var(--errado)}
@@ -54,16 +56,24 @@ button,a{-webkit-tap-highlight-color:transparent}
   overflow-wrap:anywhere;
 }
 .img{
+  box-sizing:border-box;
   width:auto;
   max-width:100%;
   height:auto;
   object-fit:contain;
+  object-position:center center;
 }
 .card{
   min-width:0;
 }
 table{
-  min-width:560px;
+  display:block;
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  overflow-x:auto;
+  overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;
 }
 .estado{
   flex-wrap:wrap;
@@ -209,3 +219,618 @@ table{
 .link-button{padding:0;border:0;background:none;color:var(--azul);text-decoration:underline;font:inherit;cursor:pointer}
 .auth-google:disabled{opacity:.65;cursor:not-allowed}
 @media(max-width:600px){.conta-utilizador{width:100%;justify-content:flex-end;margin:0}.conta-email{max-width:125px}}
+
+.auth-google{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.auth-google-icon{display:block;flex:0 0 18px;width:18px;height:18px}
+
+/* Ajuste visual: manter o botão Google no tamanho compacto dos restantes botões */
+.auth-google{width:auto}
+
+/* GER-029 — barra inferior e consulta dos documentos */
+main{padding-bottom:112px}
+.barra-inferior{
+  position:fixed;
+  z-index:20;
+  right:0;
+  bottom:0;
+  left:0;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:center;
+  min-height:68px;
+  padding:7px 10px calc(7px + env(safe-area-inset-bottom));
+  background:var(--azul);
+  color:var(--marfim);
+  border-top:1px solid rgba(255,255,255,.18);
+  box-shadow:0 -4px 16px rgba(20,40,75,.12);
+}
+.item-barra{
+  display:flex;
+  min-width:0;
+  min-height:48px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  color:inherit;
+  text-decoration:none;
+  font:600 .7rem/1.2 Arial,sans-serif;
+  opacity:.96;
+}
+.item-barra:focus-visible{
+  outline:2px solid var(--ouro);
+  outline-offset:2px;
+  border-radius:7px;
+}
+.item-barra:hover{opacity:1}
+.icone-barra{
+  width:24px;
+  height:24px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.icone-barra .luz-vermelha{fill:#e35c5c;stroke:none}
+.icone-barra .luz-amarela{fill:#f2c94c;stroke:none}
+.icone-barra .luz-verde{fill:#55b879;stroke:none}
+.item-inactivo{opacity:.42;cursor:default}
+body.documento-aberto{overflow:hidden;background:#fff}
+body.documento-aberto .topo,
+body.documento-aberto .barra-inferior,
+body.documento-aberto .rodape{display:none!important}
+body.documento-aberto main{
+  width:100%;
+  max-width:none;
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+}
+.documento-pagina{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  max-width:none;
+  height:100vh;
+  height:100dvh;
+  margin:0;
+  overflow:hidden;
+  background:#fff;
+}
+.documento-toolbar{
+  display:grid;
+  grid-template-columns:48px minmax(0,1fr) 48px;
+  align-items:center;
+  gap:8px;
+  flex:0 0 58px;
+  min-height:58px;
+  padding:5px 12px;
+  background:var(--azul);
+  color:var(--marfim);
+  box-shadow:0 2px 8px rgba(0,0,0,.16);
+}
+.documento-toolbar h1{
+  min-width:0;
+  margin:0;
+  overflow:hidden;
+  color:var(--marfim);
+  font:700 1.05rem/1.2 Arial,sans-serif;
+  text-align:center;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.documento-voltar,.documento-download{
+  display:flex;
+  width:44px;
+  height:44px;
+  align-items:center;
+  justify-content:center;
+  color:var(--marfim);
+  border-radius:8px;
+  text-decoration:none;
+}
+.documento-download{
+  padding:0;
+  border:0;
+  background:transparent;
+  cursor:pointer;
+}
+.documento-download:disabled{opacity:.55;cursor:wait}
+.documento-voltar:focus-visible,.documento-download:focus-visible{
+  outline:2px solid var(--ouro);
+  outline-offset:2px;
+}
+.documento-voltar svg,.documento-download svg{
+  width:25px;
+  height:25px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.pdf-estado{
+  flex:0 0 auto;
+  padding:8px 12px;
+  color:var(--cinza);
+  background:var(--cartao);
+  font: .85rem/1.35 Arial,sans-serif;
+  text-align:center;
+}
+.pdf-paginas{
+  flex:1 1 auto;
+  min-height:0;
+  overflow:auto;
+  overscroll-behavior:contain;
+  padding:12px 8px 28px;
+  background:#e8e8e8;
+  -webkit-overflow-scrolling:touch;
+}
+.pdf-pagina{
+  display:block;
+  max-width:100%;
+  height:auto;
+  margin:0 auto 14px;
+  background:#fff;
+  box-shadow:0 2px 8px rgba(0,0,0,.18);
+}
+.pdf-pagina-img{width:100%;max-width:900px;aspect-ratio:1241/1754}
+.pdf-nativo{
+  display:block;
+  flex:1 1 auto;
+  width:100%;
+  min-height:0;
+  height:100%;
+  border:0;
+  background:#fff;
+}
+.documento-download.download-accionado{
+  background:rgba(255,255,255,.18);
+  transform:scale(.92);
+  box-shadow:0 0 0 3px rgba(255,255,255,.18);
+}
+.documento-download{
+  transition:transform .15s ease,background-color .15s ease,box-shadow .15s ease;
+}
+@media(prefers-reduced-motion:reduce){
+  .documento-download{transition:none}
+}
+@media(max-width:600px){
+  body.documento-aberto main{padding:0}
+  .documento-toolbar{flex-basis:56px;min-height:56px;padding:4px 8px}
+  .documento-toolbar h1{font-size:1rem}
+  .pdf-paginas{padding:8px 4px 24px}
+}
+@media(max-width:600px){
+  main{padding-bottom:112px}
+  .barra-inferior{min-height:66px;padding-right:5px;padding-left:5px}
+  .item-barra{font-size:.66rem}
+  .icone-barra{width:23px;height:23px}
+
+}
+
+/* FE-001 — áreas de toque da conta e alternância de autenticação */
+.conta-entrar,.conta-sair,.link-button{
+  display:inline-flex;
+  min-height:44px;
+  align-items:center;
+  justify-content:center;
+  padding:6px 10px;
+  line-height:1.3;
+}
+
+/* FE-001 — reorganização automática em orientação horizontal */
+@media (orientation:landscape) and (max-height:520px){
+  .topo{
+    align-items:center;
+    padding:7px 12px;
+    gap:6px 10px;
+  }
+  .topo .nav-links.aberto{
+    flex-direction:row;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:4px 8px;
+  }
+  .topo .nav-links.aberto a{
+    width:auto;
+    min-height:40px;
+    padding:6px 8px;
+  }
+  .conta-utilizador{
+    width:auto;
+    margin-left:auto;
+  }
+  .conta-email{max-width:150px}
+  main{
+    padding-top:12px;
+    padding-bottom:88px;
+  }
+  .assinaturas-pagina{
+    padding-top:14px;
+    padding-bottom:22px;
+  }
+  .assinaturas-cabecalho{margin-bottom:16px}
+  .assinaturas-lista{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+  .plano-cartao{padding:14px}
+  .plano-cartao.plano-escolhido{padding:13px}
+  .plano-preco{margin-top:12px;font-size:1.6rem}
+  .plano-periodicidade{min-height:0;margin-bottom:10px}
+  .plano-beneficios-titulo{padding-top:10px}
+  .plano-beneficios{gap:7px}
+  .assinaturas-botao{margin-top:12px}
+  .barra-inferior{
+    min-height:56px;
+    padding:4px 8px calc(4px + env(safe-area-inset-bottom));
+  }
+  .item-barra{min-height:44px}
+  .icone-barra{width:21px;height:21px}
+}
+
+/* Comportamento original: imagem acompanha o fluxo normal, sobretudo em orientação vertical. */
+.img{position:static}
+
+/* FE-001 — exame horizontal: ecrã completo, imagem ampla e conteúdo ajustado */
+@media (orientation:landscape) and (max-height:520px) and (min-width:560px){
+  body:has(#app > .img){
+    height:100dvh;
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+  }
+  body:has(#app > .img) .topo{
+    flex:0 0 auto;
+  }
+  body:has(#app > .img) main#app{
+    flex:1 1 0;
+    width:100%;
+    max-width:none;
+    min-width:0;
+    min-height:0;
+    height:auto;
+    margin:0;
+    padding:clamp(5px,1vh,10px) 12px calc(68px + env(safe-area-inset-bottom));
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:minmax(0,0.95fr) minmax(0,1.05fr);
+    grid-template-rows:auto auto auto minmax(0,1fr) auto auto;
+    align-items:stretch;
+    column-gap:clamp(10px,1.5vw,22px);
+    row-gap:clamp(3px,0.7vh,7px);
+  }
+  body:has(#app > .img) .rodape{
+    display:none;
+  }
+  #app:has(> .img) > .estado,
+  #app:has(> .img) > .progresso{
+    grid-column:1 / -1;
+    min-width:0;
+    margin:0;
+  }
+  #app:has(> .img) > h2{
+    grid-column:2;
+    grid-row:3;
+    min-width:0;
+    align-self:center;
+    margin:0;
+    font-size:clamp(.88rem,2.4vh,1.25rem);
+    line-height:1.2;
+  }
+  #app:has(> .img) > .img{
+    grid-column:1;
+    grid-row:3 / 7;
+    align-self:stretch;
+    justify-self:stretch;
+    box-sizing:border-box;
+    width:100%;
+    height:100%;
+    max-width:100%;
+    max-height:100%;
+    min-width:0;
+    min-height:0;
+    object-fit:contain;
+    object-position:center center;
+    position:static;
+    top:0;
+    margin:0;
+    padding:clamp(4px,1vh,10px);
+    object-fit:contain;
+  }
+  #app:has(> .img) > .opcoes{
+    grid-column:2;
+    grid-row:4;
+    min-width:0;
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:clamp(4px,0.7vh,8px);
+    overflow-x:hidden;
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    scrollbar-width:thin;
+    padding-right:2px;
+  }
+  #app:has(> .img) > .opcoes .op{
+    display:flex;
+    flex:0 0 auto;
+    align-items:center;
+    width:100%;
+    min-width:0;
+    min-height:clamp(38px,7vh,58px);
+    height:auto;
+    margin:0;
+    padding:clamp(6px,1vh,10px) clamp(8px,1vw,13px);
+    white-space:normal;
+    overflow:visible;
+    overflow-wrap:anywhere;
+    font-size:clamp(.76rem,1.9vh,1.02rem);
+    line-height:1.2;
+  }
+  #app:has(> .img) > .navegacao-exame{
+    grid-column:2;
+    grid-row:5;
+    min-width:0;
+    display:flex;
+    flex-wrap:nowrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:6px;
+  }
+  #app:has(> .img) > .rodape-exame{
+    grid-column:2;
+    grid-row:6;
+    min-width:0;
+    display:flex;
+    flex-wrap:nowrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:6px;
+    font-size:clamp(.7rem,1.5vh,.88rem);
+  }
+  #app:has(> .img) > .navegacao-exame .btn,
+  #app:has(> .img) > .rodape-exame .btn{
+    min-height:34px;
+    padding:5px 10px;
+    font-size:clamp(.72rem,1.6vh,.9rem);
+    white-space:nowrap;
+  }
+}
+
+
+/* FE-001 — composição final do exame horizontal (ajuste após validação visual) */
+@media (orientation:landscape) and (max-height:520px) and (min-width:900px){
+  body:has(#app > .img){
+    height:100dvh;
+    min-height:0;
+    overflow:hidden;
+  }
+  body:has(#app > .img) .topo{
+    position:relative;
+    z-index:30;
+    min-height:54px;
+    flex:0 0 54px;
+    padding:5px 12px;
+    gap:8px;
+  }
+  body:has(#app > .img) .topo .nav-links{
+    flex:0 1 auto;
+    min-width:0;
+    gap:4px;
+  }
+  body:has(#app > .img) .topo .nav-links a{
+    min-height:40px;
+    padding:5px 8px;
+    white-space:nowrap;
+  }
+  body:has(#app > .img) .conta-utilizador{
+    flex:0 0 auto;
+    width:auto;
+    margin-left:auto;
+    gap:8px;
+    white-space:nowrap;
+  }
+  body:has(#app > .img) .conta-email{max-width:145px}
+  body:has(#app > .img) main#app{
+    flex:1 1 0;
+    height:auto;
+    min-height:0;
+    width:100%;
+    max-width:none;
+    margin:0;
+    padding:5px 12px calc(62px + env(safe-area-inset-bottom));
+    display:grid;
+    grid-template-columns:minmax(0, .98fr) minmax(0, 1.02fr);
+    grid-template-rows:25px 5px minmax(48px,auto) minmax(0,1fr) 40px 22px;
+    column-gap:14px;
+    row-gap:5px;
+    overflow:hidden;
+    align-items:stretch;
+  }
+  body:has(#app > .img) #app > .estado{grid-column:1 / -1;grid-row:1;align-items:center;margin:0}
+  body:has(#app > .img) #app > .progresso{grid-column:1 / -1;grid-row:2;margin:0;min-height:4px}
+  body:has(#app > .img) #app > h2{
+    grid-column:2;grid-row:3;
+    align-self:center;
+    min-width:0;
+    margin:0;
+    max-height:100%;
+    overflow:auto;
+    font-size:clamp(.9rem,2.1vh,1.18rem);
+    line-height:1.18;
+  }
+  body:has(#app > .img) #app > .img{
+    grid-column:1;grid-row:3 / 7;
+    position:sticky;
+    top:0;
+    width:100%;height:100%;
+    min-width:0;min-height:0;
+    max-width:100%;max-height:100%;
+    margin:0;
+    padding:6px;
+    object-fit:contain;
+    align-self:stretch;
+  }
+  body:has(#app > .img) #app > .opcoes{
+    grid-column:2;grid-row:4;
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-auto-rows:minmax(0,1fr);
+    align-content:stretch;
+    align-items:stretch;
+    gap:5px;
+    min-width:0;min-height:0;
+    overflow-x:hidden;overflow-y:auto;
+    overscroll-behavior:contain;
+    scrollbar-width:thin;
+    padding:1px 3px 1px 0;
+  }
+  body:has(#app > .img) #app > .opcoes .op{
+    display:flex;
+    align-items:center;
+    flex:initial;
+    width:100%;height:auto;
+    min-width:0;min-height:0;
+    margin:0;
+    padding:6px 10px;
+    font-size:clamp(.78rem,1.75vh,.98rem);
+    line-height:1.18;
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+  body:has(#app > .img) #app > .navegacao-exame{
+    grid-column:2;grid-row:5;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    min-width:0;min-height:0;
+  }
+  body:has(#app > .img) #app > .navegacao-exame .btn{
+    min-height:36px;
+    padding:5px 12px;
+    white-space:nowrap;
+  }
+  body:has(#app > .img) #app > .rodape-exame{
+    grid-column:2;grid-row:6;
+    display:flex;
+    align-items:center;
+    min-width:0;min-height:0;
+    margin:0;
+    font-size:.72rem;
+    line-height:1;
+  }
+  body:has(#app > .img) #app > .rodape-exame .terminar{
+    position:fixed;
+    z-index:40;
+    top:6px;
+    right:clamp(190px,16vw,245px);
+    min-height:40px;
+    padding:5px 10px;
+    font-size:clamp(.72rem,1.5vh,.88rem);
+    white-space:nowrap;
+    box-shadow:0 1px 4px rgba(0,0,0,.2);
+  }
+  body:has(#app > .img) .barra-inferior{
+    min-height:54px;
+    padding:3px 8px calc(3px + env(safe-area-inset-bottom));
+  }
+  body:has(#app > .img) .item-barra{min-height:42px}
+  body:has(#app > .img) .icone-barra{width:20px;height:20px}
+}
+
+/* Em orientação vertical, o botão de submissão regressa ao fluxo original. */
+@media (orientation:portrait){
+  #app > .rodape-exame .terminar{position:static;inset:auto;box-shadow:none}
+}
+
+/* FE-001 — impedir que as alternativas encolham até ficarem ilegíveis */
+@media (orientation:landscape) and (max-height:520px) and (min-width:900px){
+  body:has(#app > .img) #app > .opcoes{
+    grid-auto-rows:minmax(42px,auto);
+    align-content:start;
+  }
+  body:has(#app > .img) #app > .opcoes .op{
+    min-height:42px;
+    flex:0 0 auto;
+    overflow:visible;
+  }
+}
+
+/* FE-001 — acabamento após validação do utilizador: botão no extremo direito e alternativas sem corte */
+@media (orientation:landscape) and (max-height:520px) and (min-width:900px){
+  body:has(#app > .img) .conta-utilizador{
+    margin-left:auto;
+    margin-right:clamp(170px,14vw,215px);
+  }
+  body:has(#app > .img) #app > .rodape-exame .terminar{
+    right:10px;
+    left:auto;
+  }
+  body:has(#app > .img) main#app{
+    padding-bottom:18px;
+    row-gap:3px;
+    grid-template-rows:25px 5px minmax(48px,auto) minmax(0,1fr) 36px 20px;
+  }
+  body:has(#app > .img) #app > .opcoes{
+    min-height:0;
+    padding-bottom:4px;
+    gap:6px;
+    overflow-y:auto;
+  }
+  body:has(#app > .img) #app > .opcoes .op{
+    min-height:48px;
+    padding:7px 12px;
+    line-height:1.22;
+  }
+}
+
+/* FE-001 — ocultar navegação inferior durante a realização do exame */
+body:has(#app > .estado) .barra-inferior{
+  display:none !important;
+}
+body:has(#app > .estado) main#app{
+  padding-bottom:18px;
+}
+@media (orientation:landscape) and (max-height:520px) and (min-width:560px){
+  body:has(#app > .estado) main#app{
+    padding-bottom:8px;
+  }
+}
+
+
+/* Quadro identificador — tipografia e acabamento inspirados no BORJA do ecrã de abertura */
+.quadro-identificador{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:min(100%, 360px);
+  height:200px;
+  margin:10px auto;
+  overflow:hidden;
+  background:#fff;
+  border:1px solid var(--linha);
+  border-radius:8px;
+}
+.quadro-identificador span{
+  display:block;
+  max-width:none;
+  color:#b8b8b8;
+  font-family:"Montserrat","Poppins",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:clamp(1.25rem, 5vw, 1.75rem);
+  font-weight:850;
+  letter-spacing:.22em;
+  line-height:1.2;
+  white-space:nowrap;
+  text-shadow:0 1px 0 rgba(0,0,0,.06);
+  transform:translate(1px, 1px) rotate(-45deg);
+}

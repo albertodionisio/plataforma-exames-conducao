@@ -11,7 +11,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | Nº | Tema | Enunciado de origem | Chave APK | Imagem de origem | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
 | 1 | Veículos, ocupantes e deveres do condutor | Os sistemas de segurança passiva dos veículos, têm a função de: | B | imagens/exame22/exame22_1.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
-| 2 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame22/exame22_2.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
+| 2 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/G62-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G62 de área reservada para veículos de emergência, extraído do PDF oficial, página física 37, recorte vectorial a 600 DPI; substitui a fotografia de baixa resolução. |
 | 3 | Comportamento, prevenção e segurança | A sonolência provocada pela fadiga provoca o aumento: | C | imagens/exame22/exame22_3.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 4 | Veículos, ocupantes e deveres do condutor | Num veículo equipado com motor Diesel em aceleração, a liberação de muito fumo negro pelo tubo de escape, significa: | A | imagens/exame22/exame22_4.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 5 | Comportamento, prevenção e segurança | Para combater a fadiga e o sono, o melhor remédio é: | A | imagens/exame22/exame22_5.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -23,13 +23,13 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 11 | Sinalização e regras da via | O significado deste sinal é: | B | imagens/exame22/exame22_11.jpg | Pendente | Quatro alternativas disponíveis na fonte. Enunciado repetido assinalado na extracção. |
 | 12 | Circulação e manobras | Nas vias públicas, os peões devem transitar... | A | imagens/exame22/exame22_12.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 13 | Comportamento, prevenção e segurança | A linha transversal descontínua, é uma | C | imagens/exame22/exame22_13.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
-| 14 | Comportamento, prevenção e segurança | Nesta situação, se não for possível efectuar o cruzamento com segurança, como deve proceder o condutor? | B | imagens/exame22/exame22_14.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 14 | Cedência de passagem perante obstáculo | Quando a via está parcialmente obstruída e dois veículos circulam em sentidos opostos, quem deve ceder passagem? | B | imagens/exame22/exame22_14.jpg | Revista | O condutor que tem de contornar o obstáculo deve reduzir a velocidade ou parar (art. 41.º, n.º 3); E18Q23 mantém a regra geral de cruzamento sem segurança. |
 | 15 | Sinalização e regras da via | Que deve fazer o condutor perante a marca rodoviária de cor branca? | C | imagens/exame22/exame22_15.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 16 | Comportamento, prevenção e segurança | As ordens dos agentes reguladores do trânsito, prevalecem sobre os sinais luminosos: | B | imagens/exame22/exame22_16.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 17 | Comportamento, prevenção e segurança | É necessário regular e ajustar o encosto de cabeça para a altura dos ocupantes | A | imagens/exame22/exame22_17.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 17 | Ajuste do encosto de cabeça | Qual é a posição correcta do encosto de cabeça para proteger o ocupante? | A | imagens/exame22/exame22_17.jpg | Revista | A parte superior deve ficar aproximadamente ao nível do topo da cabeça e próxima da nuca; E20Q8 mantém a necessidade de o ajustar. |
 | 18 | Sinalização e regras da via | O significado deste sinal é: | C | imagens/exame22/exame22_18.jpg | Pendente | Quatro alternativas disponíveis na fonte. Enunciado repetido assinalado na extracção. |
 | 19 | Comportamento, prevenção e segurança | Os sinais sonoros devem ser: | C | imagens/exame22/exame22_19.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 20 | Comportamento, prevenção e segurança | Para ter mais segurança, os peões devem... | B | imagens/exame22/exame22_20.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
+| 20 | Circulação de peões em fila única | Quando transitam na faixa de rodagem, em que circunstâncias os peões devem caminhar numa única fila? | B | imagens/exame22/exame22_20.jpg | Revista | Desde o anoitecer até ao amanhecer e quando a visibilidade ou intensidade do trânsito o aconselhem (art. 102.º, n.º 4); diferencia-se do lado de circulação em E18Q20. |
 | 21 | Sinalização e regras da via | O que indica a marca rodoviária? | B | imagens/exame22/exame22_21.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 22 | Sinalização e regras da via | Ao ligar as luzes, se no painel aparecer o símbolo do farol de cor verde, significa que estão ligadas: | B | imagens/exame22/exame22_22.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 23 | Veículos, ocupantes e deveres do condutor | Se os ocupantes do veículo não utilizarem o cinto de segurança, o airbag é eficaz? | A | imagens/exame22/exame22_23.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -44,3 +44,14 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 - Imagens pendentes; o conteúdo usa `imagem: null`.
 - Não integrado no catálogo nem testado no navegador nesta tarefa.
 - Nenhuma regra de acesso, assinatura, cronómetro ou ficheiro de integração foi alterado.
+
+
+## Auditoria de qualidade dos sinais (DADOS-079, 2026-11-21)
+
+- Pergunta 2: a fotografia mostrava o sinal G62 (área reservada para veículos de emergência). Substituída pela imagem isolada de alta qualidade extraída do PDF oficial.
+
+
+**Actualização 03-12-2026:** E22Q14 passou a testar quem cede passagem perante obstáculo (art. 41.º, n.º 3); E22Q17 passou a avaliar a posição correcta do encosto de cabeça, distinguindo-se da necessidade de ajuste em E20Q8. Imagens preservadas.
+
+
+**Actualização 03-12-2026:** E22Q20 passou a avaliar a obrigação de caminhar numa única fila em condições de pouca visibilidade/intensidade de trânsito (art. 102.º, n.º 4), distinta do lado de circulação em E18Q20. Imagem preservada.

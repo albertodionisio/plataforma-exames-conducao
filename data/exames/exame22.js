@@ -25,8 +25,8 @@ window.EXAMES[22] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 2 do Exame 22",
-      "src": "public/exames/exame22/exame22_2.jpg"
+      "descricao": "Sinal G62 de área reservada para veículos de emergência, extraído do PDF oficial de sinais",
+      "src": "public/sinais/G62-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Área reservada para mini-autocarros.",
@@ -239,19 +239,19 @@ window.EXAMES[22] = [
     "numero": 14,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Nesta situação, se não for possível efectuar o cruzamento com segurança, como deve proceder o condutor?",
+    "enunciado": "Quando uma via está parcialmente obstruída e dois veículos circulam em sentidos opostos, quem deve ceder passagem?",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 22",
       "src": "public/exames/exame22/exame22_14.jpg"
     },
     "opcoes": [
-      "Acelerar para passar antes do veículo que circula em sentido contrário.",
-      "Reduz a velocidade ou parar, de modo a dar a passagem ao outro veículo.",
-      "Nada, porque eu tenho prioridade de passagem.",
-      "Utilizar os sinais sonoros para que o outro condutor pare."
+      "O veículo que circula em sentido descendente.",
+      "O condutor que tem de contornar o obstáculo.",
+      "O veículo mais pesado, sempre.",
+      "O veículo que chegou primeiro, independentemente da obstrução."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Reduz a velocidade ou parar, de modo a dar a passagem ao outro veículo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando o cruzamento não é possível porque a via está parcialmente obstruída, deve ceder passagem o condutor que tem de contornar o obstáculo, reduzindo a velocidade ou parando se necessário (art. 41.º, n.º 3)."
   },
   {
     "numero": 15,
@@ -293,19 +293,19 @@ window.EXAMES[22] = [
     "numero": 17,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "É necessário regular e ajustar o encosto de cabeça para a altura dos ocupantes",
+    "enunciado": "Qual é a posição correcta do encosto de cabeça para proteger o ocupante?",
     "imagem": {
       "descricao": "Imagem original da pergunta 17 do Exame 22",
       "src": "public/exames/exame22/exame22_17.jpg"
     },
     "opcoes": [
-      "Sim, porque pode evitar lesões na zona de pescoço.",
-      "Não é necessária, porque é apenas um elemento de conforto.",
-      "Sim, mas só nos bancos da frente.",
-      "Não, se o veículo tiver cintos de segurança."
+      "A parte superior deve ficar aproximadamente ao nível do topo da cabeça e próxima da nuca.",
+      "Deve ficar à altura dos ombros, afastado da cabeça.",
+      "Deve ficar abaixo da nuca para não limitar a visão.",
+      "Só deve ser utilizado nos bancos da frente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Sim, porque pode evitar lesões na zona de pescoço. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O encosto deve ser ajustado à altura do ocupante e ficar próximo da cabeça, de modo a reduzir o risco de lesões cervicais em caso de colisão. Esta pergunta avalia a posição correcta, não apenas a necessidade de o regular."
   },
   {
     "numero": 18,
@@ -347,19 +347,19 @@ window.EXAMES[22] = [
     "numero": 20,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Para ter mais segurança, os peões devem...",
+    "enunciado": "Quando transitam na faixa de rodagem, em que circunstâncias os peões devem caminhar numa única fila?",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 22",
       "src": "public/exames/exame22/exame22_20.jpg"
     },
     "opcoes": [
-      "Transitar sempre do lado esquerdo da faixa de rodagem, em relação ao seu sentido de marcha.",
-      "Transitar pelo lado direito, em relação ao seu sentido de marcha, a não ser que tal comprometa a sua segurança.",
-      "Fazer o atravessamento da faixa de rodagem o mais lentamente possível.",
-      "Manter a condução sem adaptar o comportamento às condições da via."
+      "Apenas quando caminham em grupo durante o dia.",
+      "Desde o anoitecer até ao amanhecer e sempre que a visibilidade ou a intensidade do trânsito o aconselhem.",
+      "Sempre que exista um passeio disponível.",
+      "Somente quando atravessam uma passagem assinalada."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Transitar pelo lado direito, em relação ao seu sentido de marcha, a não ser que tal comprometa a sua segurança. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando transitam na faixa de rodagem, os peões devem caminhar numa única fila desde o anoitecer até ao amanhecer e sempre que as condições de visibilidade ou a intensidade do trânsito o aconselhem (art. 102.º, n.º 4)."
   },
   {
     "numero": 21,

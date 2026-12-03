@@ -97,12 +97,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O controle dinâmico do veículo é uma das tarefas da condução e é...",
     "opcoes": [
-      "Efectuar através da aceleração e travagem do veículo",
-      "Efectuar através do sistema de direcção",
-      "Efectuar através da definição da sua velocidade e da sua trajectória",
-      "Efectuar através da utilização exclusiva do pedal de travão."
-    ],
-    "correta": 2,
+        "Efectuar através da aceleração e travagem do veículo",
+        "Efectuar através do sistema de direcção",
+        "Efectuar através da utilização exclusiva do pedal de travão.",
+        "Definir a velocidade e a trajectória do veículo"
+      ],
+    "correta": 3,
     "explicacao": "O controlo dinâmico do veículo envolve definir e manter a velocidade e a trajectória adequadas à situação de circulação.",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 14",
@@ -115,12 +115,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O significado deste sinal é:",
     "opcoes": [
-      "Entroncamento transversal à esquerda",
-      "entroncamento colateral à esquerda",
-      "Entroncamento em forma de y ou bifurcação",
-      "Estrada convergente"
-    ],
-    "correta": 2,
+        "Entroncamento transversal à esquerda",
+        "entroncamento colateral à esquerda",
+        "Estrada convergente",
+        "Entroncamento em Y ou bifurcação"
+      ],
+    "correta": 3,
     "explicacao": "O sinal representa um entroncamento em forma de Y ou bifurcação. O condutor deve antecipar a divisão dos fluxos de trânsito.",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 14",
@@ -149,15 +149,15 @@ window.EXAMES[14] = [
     "numero": 9,
     "tema": "Primeiros socorros",
     "dificuldade": "média",
-    "enunciado": "Que deve fazer perante um ferido que tenha uma forte hemorragia na perna?",
+    "enunciado": "Num acidente, uma pessoa apresenta hemorragia externa intensa numa perna. Qual deve ser a primeira medida de socorro?",
     "opcoes": [
-      "Pôr pomada na ferida",
-      "Deve sempre fazer um torniquete na perna lesionada",
-      "Cobrir a ferida e levantar-lhe a perna para conduzir a hemorragia",
-      "Dar água à vítima e pedir-lhe que caminhe."
+      "Comprimir a ferida directamente e pedir ajuda.",
+      "Aplicar pomada e pedir à vítima que caminhe.",
+      "Fazer sempre um torniquete, mesmo sem formação.",
+      "Elevar a perna sem comprimir a ferida."
     ],
-    "correta": 2,
-    "explicacao": "Perante uma hemorragia forte na perna, a opção indicada é cobrir a ferida e elevar a perna, sem improvisar procedimentos que possam agravar a lesão.",
+    "correta": 0,
+    "explicacao": "A primeira medida é exercer pressão directa sobre a ferida para controlar a hemorragia e activar ajuda de emergência. Um torniquete só deve ser considerado em hemorragia grave de um membro que não se controla com pressão directa, de acordo com a formação e os recursos disponíveis.",
     "imagem": {
       "descricao": "Imagem original da pergunta 9 do Exame 14",
       "src": "public/exames/exame14/exame14_9.jpg"
@@ -185,15 +185,15 @@ window.EXAMES[14] = [
     "numero": 11,
     "tema": "Sono e condução",
     "dificuldade": "fácil",
-    "enunciado": "O condutor deve ter atenção que, se tem problemas de sono...?",
+    "enunciado": "Um condutor tem problemas de sono frequentes. Que efeito podem ter na condução?",
     "opcoes": [
-      "Não se encontra em perfeitas condições para conduzir",
-      "É aconselhável tomar bastante substâncias estimulantes para ficar acordado",
-      "Deve dormir mais horas para conduzir",
-      "O seu estado não tem influência na condução"
+      "Melhoram a concentração durante viagens longas.",
+      "Não alteram a capacidade de atenção.",
+      "Reduzem a atenção e a vigilância.",
+      "Só provocam cansaço depois de terminar a viagem."
     ],
-    "correta": 0,
-    "explicacao": "Problemas de sono significam que o condutor não se encontra em condições ideais para conduzir. Deve descansar antes de prosseguir.",
+    "correta": 2,
+    "explicacao": "Os problemas de sono podem diminuir a atenção e a vigilância, atrasar as reacções e aumentar o risco de acidente. O condutor deve assegurar que está apto antes de conduzir.",
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 14",
       "src": "public/exames/exame14/exame14_11.jpg"
@@ -205,12 +205,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "opcoes": [
-      "Trânsito proibido a peões, animais e veículos automóveis",
-      "Trânsito proibido a animais e veículos não automóveis",
-      "Trânsito proibido a peões, animais e veículos não automóveis",
-      "Trânsito proibido apenas a veículos pesados."
-    ],
-    "correta": 2,
+        "Trânsito proibido a peões, animais e veículos automóveis",
+        "Trânsito proibido a animais e veículos não automóveis",
+        "Trânsito proibido apenas a veículos pesados.",
+        "Proibido a peões, animais e veículos não automóveis"
+      ],
+    "correta": 3,
     "explicacao": "O sinal apresentado proíbe o trânsito a peões, animais e veículos não automóveis. Os utentes devem respeitar a restrição indicada.",
     "imagem": {
       "descricao": "Imagem original da pergunta 12 do Exame 14",
@@ -223,12 +223,12 @@ window.EXAMES[14] = [
     "dificuldade": "fácil",
     "enunciado": "Os acidentes devido ao sono acontecem...",
     "opcoes": [
-      "Somente quando o condutor fica a dormir profundamente",
-      "Sempre de noite",
-      "Também antes do condutor adormecer",
-      "Quando o condutor é inexperiente"
-    ],
-    "correta": 2,
+        "Somente quando o condutor fica a dormir profundamente",
+        "Sempre de noite",
+        "Quando o condutor é inexperiente",
+        "Também antes do condutor adormecer"
+      ],
+    "correta": 3,
     "explicacao": "Os acidentes relacionados com o sono podem ocorrer antes de o condutor adormecer completamente, quando a atenção e a vigilância já estão diminuídas.",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 14",
@@ -241,12 +241,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O condutor, pode utilizar aparelhos radiotelefónicos durante a marcha do veículo?",
     "opcoes": [
-      "Sim, já que não prejudica o exercício da condução com segurança",
-      "Sim, mas apenas para mensagens de texto",
-      "Apenas se for dotado de um auricular ou de microfone com sistema de alta voz, cuja utilização não implique um manuseamento continuado",
-      "Não, é sempre proibido ao condutor utilizar aparelhos radiotelefónicos"
-    ],
-    "correta": 2,
+        "Sim, já que não prejudica o exercício da condução com segurança",
+        "Sim, mas apenas para mensagens de texto",
+        "Não, a utilização de qualquer aparelho é sempre proibida, mesmo em mãos-livres.",
+        "Apenas com auricular ou microfone de alta voz, sem manuseamento continuado."
+      ],
+    "correta": 3,
     "explicacao": "A utilização de aparelhos radiotelefónicos durante a marcha só é permitida nas condições indicadas, sem manuseamento continuado do aparelho.",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 14",
@@ -277,12 +277,12 @@ window.EXAMES[14] = [
     "dificuldade": "fácil",
     "enunciado": "O que indica o sinal complementar de perigo",
     "opcoes": [
-      "Baia direccional para a direita",
-      "Baia indicadora de direcção à direita",
-      "Baia direccional para a esquerda",
-      "Baia direccional para a frente."
-    ],
-    "correta": 1,
+        "Baia direccional para a direita",
+        "Baia direccional para a frente.",
+        "Baia direccional para a esquerda",
+        "Baia indicadora de direcção à direita"
+      ],
+    "correta": 3,
     "explicacao": "O sinal complementar apresentado indica uma baia indicadora de direcção à direita. O condutor deve orientar-se pela indicação visual.",
     "imagem": {
       "descricao": "Imagem original da pergunta 16 do Exame 14",
@@ -313,12 +313,12 @@ window.EXAMES[14] = [
     "dificuldade": "fácil",
     "enunciado": "O sinal indica:",
     "opcoes": [
-      "Estacionamento limitado",
-      "Estacionamento proibido",
-      "Estacionamento condicionado",
-      "Paragem obrigatória."
-    ],
-    "correta": 2,
+        "Estacionamento limitado",
+        "Estacionamento proibido",
+        "Paragem obrigatória.",
+        "Estacionamento condicionado"
+      ],
+    "correta": 3,
     "explicacao": "O sinal indica estacionamento condicionado. O condutor deve observar as condições e limitações associadas à sinalização.",
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 14",
@@ -329,15 +329,15 @@ window.EXAMES[14] = [
     "numero": 19,
     "tema": "Categorias de carta de condução",
     "dificuldade": "fácil",
-    "enunciado": "Que veículos podem conduzir as pessoas que só possuam a carta de condução da categoria B?",
+    "enunciado": "Um condutor com carta da categoria B pretende rebocar um atrelado. Em que condições pode fazê-lo?",
     "opcoes": [
-      "Todos",
-      "Automóveis ligeiros",
-      "Automóveis pesados de mercadorias ou de passageiros",
-      "Motociclos com ou sem carro"
+      "Com qualquer reboque, desde que o automóvel tenha potência suficiente e travões adequados.",
+      "Até 750 kg; acima disso, respeitando a tara do automóvel e 3 500 kg do conjunto.",
+      "Apenas com reboques destinados ao transporte de mercadorias.",
+      "Com qualquer peso, desde que a viagem seja dentro da localidade."
     ],
     "correta": 1,
-    "explicacao": "A carta de condução da categoria B permite conduzir automóveis ligeiros, nos termos indicados na pergunta.",
+    "explicacao": "A categoria B permite reboque até 750 kg de peso bruto. Se o reboque exceder 750 kg, o seu peso bruto não pode ser superior à tara do automóvel e o peso bruto do conjunto não pode exceder 3 500 kg.",
     "imagem": {
       "descricao": "Imagem original da pergunta 19 do Exame 14",
       "src": "public/exames/exame14/exame14_19.jpg"
@@ -405,7 +405,7 @@ window.EXAMES[14] = [
     "opcoes": [
       "O embaciamento dos vidros e consequente aumento da visibilidade para o exterior",
       "Ser mais fácil limpar os vidros já que estes estão molhados",
-      "O embaciamento dos vidros e consequente a diminuição da visibilidade para o exterior",
+      "Embaciamento dos vidros e redução da visibilidade para o exterior",
       "O embaciamento dos vidros e consequente melhoria da visibilidade."
     ],
     "correta": 2,
@@ -424,7 +424,7 @@ window.EXAMES[14] = [
       "Sim, normalmente fazem uma avaliação incorrecta dos riscos",
       "Sim, devido à falta de reflexos",
       "Sim, a sua visão é mais reduzida",
-      "Não"
+      "Não, porque a idade não influencia a avaliação dos riscos."
     ],
     "correta": 0,
     "explicacao": "A opção indicada associa o maior risco rodoviário entre jovens a uma avaliação incorrecta dos perigos e das situações de trânsito.",

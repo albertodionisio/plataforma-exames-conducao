@@ -26,7 +26,7 @@ window.EXAMES[19] = [
     "enunciado": "O significado deste sinal é:",
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 19",
-      "src": "public/sinais/A19-sinal-pdf.png"
+      "src": "public/sinais/A19-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Zona onde só podem passar três carros de cada vez.",
@@ -62,7 +62,7 @@ window.EXAMES[19] = [
     "enunciado": "O significado deste sinal é:",
     "imagem": {
       "descricao": "Imagem original da pergunta 4 do Exame 19",
-      "src": "public/sinais/A47-sinal-pdf.png"
+      "src": "public/sinais/A47-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Passagem estreita.",
@@ -113,19 +113,19 @@ window.EXAMES[19] = [
     "numero": 7,
     "tema": "Veículos, ocupantes e carga",
     "dificuldade": "média",
-    "enunciado": "Nos veículos de mercadorias, a carga deve ser disposta de modo que:",
+    "enunciado": "Ao acondicionar a carga num veículo de mercadorias, que condição deve ser assegurada?",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 19",
       "src": "public/exames/exame19/exame19_7.jpg"
     },
     "opcoes": [
-      "O principal pesado fique sobre o eixo da retaguarda.",
-      "Seja assegurado o equilíbrio do veículo, parado ou em movimento.",
-      "Fique livre o maior espaço possível à retaguarda da caixa de carga.",
-      "É uma medida facultativa, sem influência na segurança."
+      "A carga pode oscilar, desde que não ultrapasse a altura do veículo.",
+      "A carga deve ficar segura, sem cair ou oscilar perigosamente e sem reduzir a visibilidade do condutor.",
+      "A carga deve ficar concentrada no eixo traseiro, mesmo que desequilibre o veículo.",
+      "A carga pode tapar os dispositivos de iluminação, desde que esteja bem amarrada."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Seja assegurado o equilíbrio do veículo, parado ou em movimento. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A carga deve ser acondicionada para não cair nem oscilar perigosamente e não reduzir a visibilidade do condutor (art. 56.º, n.º 3, als. b) e c)). O equilíbrio do veículo é avaliado separadamente em E1Q20."
   },
   {
     "numero": 8,
@@ -295,8 +295,8 @@ window.EXAMES[19] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 17 do Exame 19",
-      "src": "public/exames/exame19/exame19_17.jpg"
+      "descricao": "Sinal E37 de proibição de trânsito a veículos de peso por eixo múltiplo superior a 10 t, extraído do PDF oficial a 600 DPI",
+      "src": "public/sinais/E37-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Trânsito proibido ao conjunto de veículos de mercadorias, de peso total superior a 10t.",
@@ -313,8 +313,8 @@ window.EXAMES[19] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal de perigo?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 18 do Exame 19",
-      "src": "public/exames/exame19/exame19_18.jpg"
+      "descricao": "Sinal A8 de sinalização luminosa, extraído do PDF oficial a 600 DPI",
+      "src": "public/sinais/A8-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Controle policial por pirilampos.",
@@ -349,8 +349,8 @@ window.EXAMES[19] = [
     "dificuldade": "média",
     "enunciado": "Que indica o sinal?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 20 do Exame 19",
-      "src": "public/exames/exame19/exame19_20.jpg"
+      "descricao": "Sinal A19 de congestionamento de tráfego, extraído do PDF oficial de sinais",
+      "src": "public/sinais/A19-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Terreno falso à direita.",
@@ -403,8 +403,8 @@ window.EXAMES[19] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 23 do Exame 19",
-      "src": "public/exames/exame19/exame19_23.jpg"
+      "descricao": "Sinal E50 de estacionamento proibido, extraído do PDF oficial a 600 DPI; a chave original apresenta divergência por indicar paragem e estacionamento proibidos",
+      "src": "public/sinais/E50-sinal-pdf-600dpi.png"
     },
     "opcoes": [
       "Paragem e estacionamento proibidos.",
@@ -437,18 +437,18 @@ window.EXAMES[19] = [
     "numero": 25,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "Como deve actuar o condutor quando tem que fazer uma curva?",
+    "enunciado": "Ao aproximar-se de uma curva com piso molhado, por que deve o condutor adaptar a velocidade antes de entrar?",
     "imagem": {
       "descricao": "Imagem original da pergunta 25 do Exame 19",
       "src": "public/exames/exame19/exame19_25.jpg"
     },
     "opcoes": [
-      "Reduzir a velocidade, já dentro da curva.",
-      "Aumentar a velocidade, antes de entrar na curva.",
-      "Adaptar a velocidade, antes de entrar na curva.",
-      "Pressionar o pedal de embraiagem e não acelerar dentro da curva."
+      "Para chegar à curva com velocidade adequada e conservar o controlo do veículo.",
+      "Para aumentar a velocidade e terminar a curva mais depressa.",
+      "Para manter sempre a mesma velocidade, qualquer que seja o piso.",
+      "Para travar bruscamente quando já estiver a meio da curva."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Adaptar a velocidade, antes de entrar na curva. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 0,
+    "explicacao": "O piso molhado reduz a aderência dos pneus. Adaptar a velocidade antes de entrar na curva ajuda o condutor a manter o controlo e a evitar uma travagem brusca durante a manobra."
   }
 ];

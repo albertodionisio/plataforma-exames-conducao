@@ -17,7 +17,7 @@ Conteúdo original do ESTRADA. Foco: mudança de direcção, mudança de via e s
 | 2 | Momento de sinalizar | Um condutor pretende mudar de via numa estrada com trânsito. Quando deve i | 23.º | Não |
 | 3 | Duração do sinal | Durante uma mudança de direcção, por quanto tempo deve manter-se o sinal? | 23.º | Não |
 | 4 | Segurança da manobra | Mesmo depois de sinalizar uma mudança de via, o condutor deve: | 42.º | Não |
-| 5 | Mudança à direita | Numa via de dois sentidos, como deve posicionar-se para virar à direita, segundo o artigo 45.º, n.º 2? | 45.º, n.º 2 | Não |
+| 5 | Sinalização da mudança de direcção à esquerda | Accionar o indicador com antecedência e mantê-lo durante a manobra | Art. 23.º, n.ºs 1 e 2 | — |
 | 6 | Mudança à esquerda | Ao preparar uma mudança de direcção para a esquerda, qual é a regra geral  | 46.º | Não |
 | 7 | Sinal não dá prioridade | Um condutor liga o indicador para mudar de via, mas outro veículo já ocupa | 23.º e 42.º | Não |
 | 8 | Sinalização esquecida | Um condutor muda de direcção sem indicar previamente a sua intenção. Qual  | 23.º | Não |
