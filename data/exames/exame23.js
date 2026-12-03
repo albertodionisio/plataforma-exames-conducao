@@ -39,21 +39,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 3,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Posicionamento do veículo ao estacionar",
     "dificuldade": "média",
-    "enunciado": "A definição de estacionamento é:",
+    "enunciado": "Dentro de uma localidade, um condutor pretende estacionar na faixa de rodagem porque não encontra um lugar demarcado. Como deve posicionar o veículo para não criar perigo nem embaraço?",
     "imagem": {
       "descricao": "Imagem original da pergunta 3 do Exame 23",
       "src": "public/exames/exame23/exame23_3.jpg"
     },
     "opcoes": [
-      "Imobilização de um veículo que constitua paragem e que seja motivada por circunstâncias próprias da circulação.",
-      "Imobilização de um veículo que não constitua paragem e que seja motivada por circunstâncias próprias da circulação.",
-      "Imobilização de um veículo que constitua paragem e que seja motivada por circunstâncias de excesso de tráfego.",
-      "Imobilização de um veículo que não constitua paragem e que seja motivada por circunstâncias próprias da circulação."
+      "Deixar o veículo em diagonal junto ao passeio, mesmo que ocupe parte da faixa de rodagem.",
+      "Parar no lado direito, em sentido contrário, se isso facilitar a entrada e a saída.",
+      "Colocar o veículo no centro da faixa, desde que permaneça espaço para motociclos.",
+      "Estacionar junto ao limite esquerdo, paralelamente e no sentido da marcha."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Imobilização de um veículo que não constitua paragem e que seja motivada por circunstâncias próprias da circulação. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Dentro das localidades, quando não existe um local especialmente assinalado, o veículo deve ficar junto ao limite esquerdo da faixa de rodagem, paralelamente a esse limite e no sentido da marcha. O estacionamento não deve bloquear a circulação nem os acessos."
   },
   {
     "numero": 4,
