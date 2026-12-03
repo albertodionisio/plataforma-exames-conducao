@@ -383,19 +383,19 @@ window.EXAMES[20] = [
     "numero": 22,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "O vento afecta a estabilidade do veículo",
+    "enunciado": "Ao conduzir com vento lateral forte, qual é a atitude mais segura?",
     "imagem": {
       "descricao": "Imagem original da pergunta 22 do Exame 20",
       "src": "public/exames/exame20/exame20_22.jpg"
     },
     "opcoes": [
-      "Particularmente quando é mais forte em túneis.",
-      "Particularmente quando é muito forte e sopra lateralmente.",
-      "Particularmente em veículos de caixa aberta.",
-      "Não."
+      "Aumentar a velocidade para reduzir o tempo de exposição.",
+      "Reduzir a velocidade, segurar firmemente o volante e evitar movimentos bruscos.",
+      "Soltar o volante por instantes para corrigir o trajecto.",
+      "Aproximar-se de veículos pesados para obter protecção."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Particularmente quando é muito forte e sopra lateralmente. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Perante vento lateral forte, o condutor deve reduzir a velocidade, manter o controlo firme do volante e evitar movimentos bruscos, sobretudo em zonas expostas."
   },
   {
     "numero": 23,
