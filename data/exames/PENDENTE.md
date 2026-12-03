@@ -439,7 +439,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
 
-
+- Revisão pedagógica (03-12-2026): as 25 perguntas e explicações foram reformuladas como situações de condução; artigos removidos do texto apresentado ao candidato e mantidos no mapa. Distribuição A=7/B=6/C=6/D=6; auditor local: artigos=0, respostas correctas como única alternativa mais longa=0, enunciados curtos=0. Campos de imagem preservados. No CI `Validar exames` run `47095737179`, os passos de validação estrutural, fluxo e estilo passaram; a auditoria de duplicações ainda está em execução.
 ## DADOS-076 — Reformular o Exame 49 (situações, sem artigos)
 - Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — eliminar sobreposição E49Q2/E8Q6 no âmbito DADOS-085; preservar imagens.
 - Pedido: reescrever as 25 perguntas e explicações do Exame 49 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
@@ -448,7 +448,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
 
-
+- Revisão pedagógica (03-12-2026): as 25 perguntas e explicações foram reformuladas como situações de condução; artigos removidos do texto apresentado ao candidato e mantidos no mapa. Distribuição A=7/B=6/C=6/D=6; auditor local: artigos=0, respostas correctas como única alternativa mais longa=0, enunciados curtos=0. Q2 deixou de repetir o limiar legal do Exame 8; Q14 passou a testar a proibição de marcha-atrás/inversão na auto-estrada, evitando repetição da saída pela via de desaceleração. Campos de imagem preservados. No CI `Validar exames` run `47095737179`, os passos de validação estrutural, fluxo e estilo passaram; a auditoria de duplicações ainda está em execução.
 ## DADOS-077 — Reformular o Exame 50 (situações, sem artigos)
 - Estado: LIVRE
 - Pedido: reescrever as 25 perguntas e explicações do Exame 50 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
