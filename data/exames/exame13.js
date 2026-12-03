@@ -41,15 +41,15 @@ window.EXAMES[13] = [
     "numero": 3,
     "tema": "Cedência de passagem",
     "dificuldade": "fácil",
-    "enunciado": "Ao sair de um caminho particular para entrar numa estrada, como deve proceder o condutor?",
+    "enunciado": "Ao entrar numa estrada a partir de um acesso particular, quando deve o condutor accionar o indicador de mudança de direcção?",
     "opcoes": [
-      "Ceder passagem aos veículos que já circulam na estrada.",
-      "Ceder passagem apenas aos veículos motorizados.",
-      "Avançar primeiro, porque vem de um caminho particular.",
-      "Ceder passagem apenas aos veículos que se aproximem pela direita."
+      "Com a devida antecedência, antes de iniciar a manobra.",
+      "Só depois de entrar completamente na estrada.",
+      "Apenas se houver veículos atrás.",
+      "Não é necessário sinalizar, porque vem de um acesso particular."
     ],
     "correta": 0,
-    "explicacao": "Quem sai de um caminho particular deve ceder passagem aos veículos que já circulam na estrada. Só deve entrar quando puder fazê-lo sem perigo ou embaraço.",
+    "explicacao": "O condutor deve indicar a intenção de mudar de direcção com a devida antecedência, antes de iniciar a manobra. A sinalização não substitui a obrigação de verificar se a entrada pode ser feita em segurança.",
     "imagem": {
       "descricao": "Imagem original da pergunta 3 do Exame 13",
       "src": "public/exames/exame13/exame13_3.jpg"
