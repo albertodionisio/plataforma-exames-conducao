@@ -31,10 +31,10 @@ window.EXAMES[27] = [
     "opcoes": [
         "Leve.",
         "Média.",
-        "Muito grave.",
-        "Grave."
+        "Grave.",
+        "Muito grave."
       ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Grave. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -66,11 +66,11 @@ window.EXAMES[27] = [
     },
     "opcoes": [
         "Seguir muito perto do camião para aproveitar o espaço que ele abre no trânsito.",
-        "Mudar repetidamente de faixa para observar a estrada à frente do camião.",
+        "Aumentar a distância para manter visibilidade e espaço de travagem.",
         "Manter a mesma distância, mesmo quando a visibilidade fica reduzida e o trânsito abranda.",
-        "Aumentar a distância para manter visibilidade e espaço de travagem."
+        "Mudar repetidamente de faixa para observar a estrada à frente do camião."
       ],
-    "correta": 3,
+    "correta": 1,
     "explicacao": "Um veículo pesado reduz a visibilidade da via à frente. Manter distância suficiente permite ver melhor, reagir e parar sem colisão. O condutor não deve seguir colado nem mudar de faixa sem segurança."
   },
   {
@@ -103,10 +103,10 @@ window.EXAMES[27] = [
     "opcoes": [
         "Dando lhe a esquerda, se estão numa via de dois sentidos.",
         "Pela direita ou pela esquerda, se estão numa via de dois sentidos.",
-        "Obrigatoriamente pela direita, se estão numa via de sentido único.",
-        "Dando-lhes a direita, se estão numa via de dois sentidos."
+        "Dando-lhes a direita, se estão numa via de dois sentidos.",
+        "Obrigatoriamente pela direita, se estão numa via de sentido único."
       ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Dando-lhes a direita, se estão numa via de dois sentidos. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -157,10 +157,10 @@ window.EXAMES[27] = [
     "opcoes": [
         "Substituir o cinto nas colisões frontais.",
         "Impedir qualquer movimento dos ocupantes em todos os acidentes.",
-        "Permitir dispensar o cinto em trajectos curtos.",
-        "Complementar o cinto e reduzir o impacto sobre os ocupantes."
+        "Complementar o cinto e reduzir o impacto sobre os ocupantes.",
+        "Permitir dispensar o cinto em trajectos curtos."
       ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "O airbag é um sistema suplementar: trabalha em conjunto com o cinto de segurança e ajuda a reduzir o impacto sobre os ocupantes. Não substitui o cinto."
   },
   {
@@ -247,10 +247,10 @@ window.EXAMES[27] = [
     "opcoes": [
         "Não, só é obrigatório para o condutor.",
         "Só for a das localidades.",
-        "Só os que ocupem o banco da frente.",
-        "Sim, tanto os que ocupem o banco da frente como o da retaguarda."
+        "Sim, tanto os que ocupem o banco da frente como o da retaguarda.",
+        "Só os que ocupem o banco da frente."
       ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Sim, tanto os que ocupem o banco da frente como o da retaguarda. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -319,10 +319,10 @@ window.EXAMES[27] = [
     "opcoes": [
         "São universais, intransmissíveis e de reivindicação perante o estado.",
         "São universais, naturais e de reivindicação.",
-        "São exclusivos de cidadãos adultos e nacionais.",
-        "São universais, individuais, inatos e de reivindicação."
+        "São universais, individuais, inatos e de reivindicação.",
+        "São exclusivos de cidadãos adultos e nacionais."
       ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. São universais, individuais, inatos e de reivindicação. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -409,10 +409,10 @@ window.EXAMES[27] = [
     "opcoes": [
         "Tem um tempo de reacção mais reduzido.",
         "Tem o mesmo tempo de reacção que qualquer condutor.",
-        "Tem um tempo de reacção normal.",
-        "Tem um tempo de reacção mais longo."
+        "Tem um tempo de reacção mais longo.",
+        "Tem um tempo de reacção normal."
       ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Tem um tempo de reacção mais longo. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
