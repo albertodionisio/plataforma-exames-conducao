@@ -149,19 +149,19 @@ window.EXAMES[23] = [
     "numero": 9,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "Em especial à noite, com nevoeiro (cacimba), as luzes de estrada?",
+    "enunciado": "Ao circular com nevoeiro intenso, que atitude deve adoptar o condutor?",
     "imagem": {
       "descricao": "Imagem original da pergunta 9 do Exame 23",
       "src": "public/exames/exame23/exame23_9.jpg"
     },
     "opcoes": [
-      "Devem ser evitadas porque reflectem-se no nevoeiro impedindo a visibilidade a maior distância.",
-      "Devem ser usadas porque permitem uma maior visibilidade a maior distância.",
-      "Devem ser evitadas porque permitem uma maior visibilidade a maior distância.",
-      "São as mais aconselháveis para garantir alguma visibilidade."
+      "Reduzir a velocidade, aumentar a distância de segurança e usar as luzes adequadas, evitando os máximos.",
+      "Manter a velocidade e usar máximos para ver mais longe.",
+      "Seguir de perto o veículo da frente para se orientar.",
+      "Usar apenas luzes de presença e acelerar para sair rapidamente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Devem ser evitadas porque reflectem-se no nevoeiro impedindo a visibilidade a maior distância. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Com nevoeiro intenso, o condutor deve reduzir a velocidade, aumentar a distância de segurança e utilizar as luzes adequadas à visibilidade, evitando os máximos que podem reflectir-se no nevoeiro."
   },
   {
     "numero": 10,
