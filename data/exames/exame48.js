@@ -26,7 +26,7 @@ window.EXAMES[48] = [
     "opcoes": [
       "Sempre que o proprietário prefira não chamar assistência.",
       "Quando o trânsito estiver pouco intenso, mesmo sem necessidade de reparação imediata.",
-      "Quando a reparação simples for necessária para prosseguir a marcha ou permitir a remoção.",
+      "Só para remoção ou reparação simples necessária à marcha.",
       "Apenas depois de obter autorização escrita da seguradora."
     ],
     "correta": 2,
@@ -101,7 +101,7 @@ window.EXAMES[48] = [
     "opcoes": [
       "Apenas quando houver nevoeiro ou chuva intensa.",
       "Só quando o veículo estiver parado numa curva.",
-      "Em regra, sempre, salvo se a iluminação permitir reconhecê-lo facilmente a 100 metros.",
+      "Sempre, salvo se a iluminação permitir vê-lo facilmente a 100 m.",
       "Apenas fora das localidades e quando houver outros veículos próximos."
     ],
     "correta": 2,
@@ -117,7 +117,7 @@ window.EXAMES[48] = [
       "A 5 metros, apenas atrás do veículo.",
       "A 10 metros, sempre do lado do passeio.",
       "A 100 metros, apenas à frente do veículo.",
-      "A pelo menos 30 metros, à frente e à retaguarda do veículo."
+      "A pelo menos 30 m, à frente e atrás."
     ],
     "correta": 3,
     "explicacao": "O sinal deve ser colocado verticalmente, a uma distância nunca inferior a 30 metros à frente e à retaguarda do veículo ou da carga."
@@ -162,7 +162,7 @@ window.EXAMES[48] = [
       "Desligar todas as luzes para poupar a bateria.",
       "Usar apenas a buzina, de forma repetida.",
       "Colocar uma pessoa no meio da faixa para avisar o trânsito.",
-      "Ligar simultaneamente todas as luzes indicadoras de mudança de direcção."
+      "Ligar todos os indicadores de direcção em simultâneo."
     ],
     "correta": 3,
     "explicacao": "Quando a colocação do triângulo não é viável dentro de uma localidade, o veículo deve ser sinalizado com todas as luzes indicadoras de mudança de direcção em simultâneo."
@@ -175,7 +175,7 @@ window.EXAMES[48] = [
     "imagem": null,
     "opcoes": [
       "Apenas o primeiro nome e o contacto telefónico do condutor.",
-      "A identificação do condutor e do proprietário, a seguradora e o número da apólice.",
+      "Identificação do condutor e proprietário, seguradora e apólice.",
       "Somente a matrícula, sem identificar o proprietário ou a seguradora.",
       "Apenas o nome da oficina onde o veículo será reparado."
     ],
@@ -339,10 +339,10 @@ window.EXAMES[48] = [
     "enunciado": "A autoridade elabora o auto de um acidente. Que elementos devem constar do registo?",
     "imagem": null,
     "opcoes": [
-      "Apenas o nome de quem chamou a polícia e o custo estimado da reparação.",
+      "Apenas o nome de quem chamou a polícia e a estimativa dos custos de reparação do veículo.",
       "Somente a matrícula do veículo mais danificado.",
-      "Apenas a declaração da seguradora, sem dados dos intervenientes.",
-      "A identificação dos intervenientes, vítimas, veículos e proprietários, além da descrição e circunstâncias."
+      "Apenas a declaração da seguradora, sem os dados de identificação dos outros intervenientes.",
+      "Identificação dos envolvidos, vítimas, veículos e proprietários, e descrição do acidente."
     ],
     "correta": 3,
     "explicacao": "O auto deve reunir a identificação dos condutores, vítimas, veículos e proprietários, bem como a descrição, as circunstâncias e os restantes elementos legalmente previstos."
