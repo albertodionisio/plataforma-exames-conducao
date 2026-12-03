@@ -12,7 +12,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 |---:|---|---|:---:|---|---|---|
 | 1 | Sinalização e regras da via | A que grupo pertence o sinal triangular? | A | `public/sinais/A1-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A1 de trabalhos na estrada, página 3 do PDF oficial, recorte vectorial a 600 DPI; substitui a fotografia de baixa resolução. |
 | 2 | Comportamento, prevenção e segurança | Em situação de chuva forte: | A | imagens/exame23/exame23_2.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
-| 3 | Comportamento, prevenção e segurança | A definição de estacionamento é: | D | imagens/exame23/exame23_3.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 3 | Estacionamento e posição do veículo | Dentro de localidade sem lugar demarcado, como deve posicionar o veículo? | D | imagens/exame23/exame23_3.jpg | Pendente | Reformulada para avaliar a posição do veículo (art. 49.º, n.º 4), distinta da definição de estacionamento em E20Q19; imagem de origem preservada. |
 | 4 | Comportamento, prevenção e segurança | Os peões podem transitar pela faixa de rodagem nesta estrada? | B | imagens/exame23/exame23_4.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 5 | Comportamento, prevenção e segurança | Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h): | A | imagens/exame23/exame23_5.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 6 | Circulação e manobras | Que veículos devem ter seguro de responsabilidade civil para transitar na via pública? | D | imagens/exame23/exame23_6.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
