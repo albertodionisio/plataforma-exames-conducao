@@ -58,6 +58,15 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 - **Evidência:** confirmação final do proprietário em 03/12/2026 de que as restantes verificações visuais/funcionais já estão comprovadas; verificação estática CSS aprovada; Preview Vercel READY no deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH` (commit `a018a65b`). A falha do Exame 42 foi separada da responsividade e será testada pelo proprietário no fluxo de acesso/planos.
 - **Documentos/IDs actualizados:** FE-001 removida de `PENDENTE.md`; auditoria `docs/auditorias/interface-movel.md` actualizada; conclusão registada em `HISTORICO.md`; etapa 1.1 retirada do plano activo. Sem alterações a `main`, merge ou produção.
 
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-068 — Exame 41 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos ou fórmulas como «Segundo o Código».
+- Preservadas as 23 imagens existentes; as perguntas 1 e 2 continuam sem imagem. Nenhuma integração ou redistribuição de sinais foi feita.
+- Distribuição das respostas correctas: A=6, B=6, C=7, D=6. Auditor de estilo: 0 referências a artigos, 0 enunciados curtos, 4 respostas correctas com maior comprimento único (limite 6).
+- Mapa de rastreabilidade actualizado: distribuição, imagens, comparação entre exames e correcção da marca R11 na pergunta 21.
+- Evidência: commit `421e7a88fdc4`; GitHub Actions [Validar exames run 47094300241](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47094300241) SUCCESS.
+
 ## Registos adicionados após 2026-12-03
 
 As próximas entradas devem ser acrescentadas no topo desta secção, com data, fase/etapa, ID da tarefa, sessão, commit e evidência de validação. Exemplo:
