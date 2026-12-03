@@ -145,6 +145,34 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 
 ## Registos adicionados após 2026-12-03
 
+### 2026-12-03 — Fase 2 / Tarefa 2.1 — DADOS-069 — Exame 42 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas em situações práticas e reescritas as explicações sem artigos no texto apresentado ao candidato; fundamentação jurídica mantida no mapa.
+- Corrigidos os enunciados e o mapa das Q1, Q12 e Q24; alternativas equilibradas, sem resposta correcta como única mais longa. Distribuição A=7/B=7/C=6/D=5.
+- Commits de código/documentação: 90b89fe, 3b6f6f2, 9f2700e. Evidência: [CI Validar exames run 47098712926](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098712926) SUCCESS.
+- DADOS-069 removida de data/exames/PENDENTE.md e registada em HISTORICO.md.
+
+### 2026-12-03 — Fase 2 / Tarefa 2.1 — DADOS-070 — Exame 43 — CONCLUÍDA
+
+- Estado reconciliado com o código e o mapa existentes; as 25 perguntas/explicações já estavam reformuladas como situações práticas e sem referências a artigos no enunciado.
+- Auditor de estilo no CI: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 0 enunciados curtos. Distribuição A=7/B=6/C=6/D=6.
+- Evidência: [CI Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS. DADOS-070 removida de data/exames/PENDENTE.md e registada em HISTORICO.md.
+
+### 2026-12-03 — Fase 2 / Tarefa 2.1 — DADOS-074 — Exame 47 — CONCLUÍDA
+
+- Reescritas as 25 explicações e contextualizados os enunciados; removidas referências automáticas a artigos e «Segundo o Código».
+- Q25 clarificada para identificar A75 e A76; a explicação mantém a função do A75 como atrelado de balizamento para sinalização de posição, indicando mudança brusca de direcção, e do A76 como seta luminosa. Q14 contextualizada.
+- Mapa actualizado quanto às imagens A64–A76 e às bases legais. Distribuição A=7/B=6/C=6/D=6; auditor de estilo sem artigos, sem «Segundo o Código» e sem respostas correctas como única mais longa.
+- Commits principais: bf2f341, 38367df, 8551ea9, b3d9cf2, 71079b4, 081bb62, 31105a3. Evidência: [CI Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS.
+- DADOS-074 removida de data/exames/PENDENTE.md e registada em HISTORICO.md.
+
+### 2026-12-03 — Reconciliação documental — Mapa de rastreabilidade do Exame 1 criado
+
+- Criado docs/referencias-exames/exame1-mapeamento.md com as 25 perguntas, origem APK, chaves e imagens actuais; bases legais preenchidas para as questões verificadas.
+- Q7 mantém correspondência exacta da marca de lomba por confirmar; 13 perguntas continuam sem imagem associada no código. Nenhuma imagem ou sinal foi alterado.
+- Inventário actualizado para 51/51 mapas. Commits: 2e271d3, 2694749, 9d8c535. Evidência: [CI Validar exames run 47099273424](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47099273424) SUCCESS.
+
+
 As próximas entradas devem ser acrescentadas no topo desta secção, com data, fase/etapa, ID da tarefa, sessão, commit e evidência de validação. Exemplo:
 
 `### 2026-12-04 — Fase 1 / Etapa 1.1 — FE-001 — CONCLUÍDA`
