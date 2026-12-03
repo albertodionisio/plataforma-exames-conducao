@@ -386,3 +386,12 @@
 - Foram revistas as questões E31Q16; E32Q5/Q7/Q15/Q17/Q22; E35Q5; E38Q16; E39Q18/Q20; E48Q2/Q9; E49Q14. E49Q2 foi mantida por avaliar uma competência diferente do limite legal de álcool.
 - Mapas E31, E32, E35, E38, E39, E48 e E49 actualizados; imagens e sinais não foram integrados nem redistribuídos.
 - CI [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS: zero candidatos lexicais restantes entre os Exames 31–51. Os 182 candidatos concentrados nos Exames 1–30 não são duplicações confirmadas e foram separados para classificação manual em DADOS-086.
+
+
+## 2026-12-03 — DADOS-069 — Exame 42 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas em situações práticas e reescritas as 25 explicações sem referências a artigos no texto apresentado ao candidato; a fundamentação legal ficou no mapa.
+- Corrigidos os enunciados e o mapa de rastreabilidade das perguntas 1, 12 e 24 para reflectir os temas efectivamente presentes: fiscalização dos sinais (art. 6.º), altura dos semáforos (art. 20.º, n.º 8) e raquetas/bandeirolas A64 (art. 13.º, n.º 4, al. a)).
+- Alternativas ajustadas para evitar que a correcta seja a única mais longa; distribuição mantida A=7/B=7/C=6/D=5. Auditor de estilo: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa, 5 enunciados curtos.
+- Imagem A64 da pergunta 24 preservada; não foram alteradas imagens ou sinais.
+- Evidência: GitHub Actions [Validar exames run 47098712926](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098712926) SUCCESS; validador dos 51 exames sem problemas.
