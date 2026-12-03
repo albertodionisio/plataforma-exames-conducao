@@ -92,7 +92,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 8 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-010 — Exame 9
-- Estado: EM CURSO — ChatGPT-ESTRADA-9 — 2026-11-14 — conteúdo e mapa publicados; imagens pendentes.
+- Estado: EM CURSO — 25 perguntas, 25 associações de imagem, mapa e script presentes; revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Conteúdo criado em `data/exames/exame9.js`: 25 perguntas, quatro alternativas preenchidas e explicações pedagógicas.
 - Mapa criado em `docs/referencias-exames/exame9-mapeamento.md`.
 - Decisão do responsável: não realizar revisão legal nesta fase; as respostas seguem a chave extraída do APK, sem alegação de validação jurídica independente.
@@ -100,7 +100,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - As imagens ainda não foram copiadas nem associadas. Serão tratadas numa etapa posterior, conforme orientação do responsável.
 - O Exame 9 não foi ligado à aplicação. A sequência definida é concluir os Exames 9, 10, 11 e 12 antes de decidir a integração.
 - Commits: conteúdo `3c755910728ca92107b3b3f87b3826b1e8896197`; mapa `3b8c7dbbdef31b4c825289a6b1b88010ff8d48b5`.
-- Próximos passos: validação estrutural, resolver/adiar imagens conforme orientação e avançar para DADOS-011 (Exame 10).
+- Próximos passos: concluir revisão pedagógica/jurídica, classificar duplicações na DADOS-086 e aguardar validação visual dos sinais no fecho da Fase 2.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 9 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-011 — Exame 10
