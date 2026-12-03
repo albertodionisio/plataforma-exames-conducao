@@ -29,7 +29,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 17 | Sinalização e regras da via | Num automóvel, as luzes mínimas e as de presença, devem estar colocadas: | A | imagens/exame25/exame25_17.jpg | Associada | Foi criado um distrator para completar a quarta alternativa. |
 | 18 | Sinalização e regras da via | O que indica o sinal? | C | `public/sinais/E19-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E19 de trânsito proibido a veículos de peso por eixo superior a 2 t, página 27 do PDF oficial, recorte vectorial a 600 DPI. |
 | 19 | Sinalização e regras da via | O sinal realizado pelo operador da obra, indica: | C | imagens/exame25/exame25_19.jpg | Associada | Quatro alternativas disponíveis na fonte. |
-| 20 | Segurança na mudança de direcção | Um condutor já se posicionou para virar à direita. O que deve confirmar antes de iniciar a manobra? | B | imagens/exame25/exame25_20.jpg | Associada | Reformulada para avaliar a segurança da manobra (art. 45.º, n.º 4), evitando repetir a posição de aproximação ao eixo da via em E33Q14. |
+| 20 | Cedência de passagem ao virar à direita | Num cruzamento, um condutor pretende virar à direita e encontra um veículo em sentido contrário que segue em frente. A quem deve ceder passagem? | B | imagens/exame25/exame25_20.jpg | Associada | Reformulada para avaliar a cedência de passagem a veículos em sentido contrário que seguem em frente (art. 39.º, n.º 1, al. c), distinguindo-se da segurança geral da manobra em E35Q22 e da posição de aproximação em E33Q14. |
 | 21 | Comportamento, prevenção e segurança | O que se entende por inconsciência? | A | imagens/exame25/exame25_21.jpg | Associada | Quatro alternativas disponíveis na fonte. |
 | 22 | Veículos, ocupantes e deveres do condutor | O condutor num ciclomotor, pode levar o capacete mal ajustado e apertado? | A | imagens/exame25/exame25_22.jpg | Associada | Quatro alternativas disponíveis na fonte. |
 | 23 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame25/exame25_23.jpg | Associada | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
@@ -66,3 +66,6 @@ Perguntas 4 (E65) e 16 (J40): imagem do APK (~440 px, com contorno desfocado e r
 ## Revisão de duplicações — 03-12-2026
 
 - E25Q20 foi reformulada para avaliar a verificação de segurança antes de iniciar a mudança de direcção (art. 45.º, n.º 4). A pergunta já não testa a aproximação ao eixo da via, que permanece em E33Q14. A imagem original foi preservada.
+
+
+**Actualização 03-12-2026:** E25Q20 passou a avaliar a cedência de passagem no cruzamento (art. 39.º, n.º 1, al. c). A chave correcta mantém-se na alternativa B e a imagem original foi preservada.
