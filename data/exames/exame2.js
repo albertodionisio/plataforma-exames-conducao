@@ -12,7 +12,7 @@ window.EXAMES[2] = [
     },
     "opcoes": [
       "Encostar-se o mais possível à direita, deixando a passagem livre pelo lado esquerdo.",
-      "Deixar livre uma passagem à direita, chegando-se o mais possível à esquerda e, se necessário, usando a berma.",
+      "Deixar livre a direita, chegando-se à esquerda e usando a berma se necessário.",
       "Manter-se na faixa de rodagem e reduzir a velocidade, sem alterar a posição do veículo.",
       "Avançar para a faixa de sentido contrário, mesmo sem visibilidade, para abrir espaço."
     ],
@@ -59,7 +59,7 @@ window.EXAMES[2] = [
     "numero": 4,
     "tema": "Segurança rodoviária",
     "dificuldade": "fácil",
-    "enunciado": "Entre os factores associados aos acidentes rodoviários, qual é geralmente apontado como o principal?",
+    "enunciado": "Entre os factores que podem contribuir para acidentes rodoviários, qual está directamente ligado ao comportamento dos utentes da via?",
     "imagem": {
       "descricao": "Colisão entre veículos pesados",
       "src": "public/exames/exame2/exame2_4.jpg"
@@ -71,7 +71,7 @@ window.EXAMES[2] = [
       "O factor humano, relacionado com o comportamento dos utentes da via."
     ],
     "correta": 3,
-    "explicacao": "O comportamento humano — como excesso de velocidade, distracção, fadiga e desrespeito pelas regras — é um factor central na ocorrência de acidentes. A via, o veículo e o ambiente também podem contribuir."
+    "explicacao": "O factor humano abrange decisões e comportamentos como excesso de velocidade, distracção, fadiga e desrespeito pelas regras. A via, o veículo e o ambiente também podem contribuir para acidentes."
   },
   {
     "numero": 5,
@@ -185,7 +185,7 @@ window.EXAMES[2] = [
     "numero": 11,
     "tema": "Classificação dos veículos",
     "dificuldade": "fácil",
-    "enunciado": "Segundo o Código da Estrada, considera-se automóvel ligeiro aquele que tem:",
+    "enunciado": "Um condutor quer confirmar se o veículo que vai conduzir é classificado como automóvel ligeiro. Que características deve ter?",
     "imagem": {
       "descricao": "Automóveis ligeiros estacionados numa zona urbana",
       "src": "public/exames/exame2/exame2_11.jpg"
