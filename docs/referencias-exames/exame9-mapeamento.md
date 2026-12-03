@@ -1,6 +1,6 @@
 # Exame 9 — mapa de rastreabilidade (DADOS-010)
 
-Conteúdo elaborado a partir de `original/extraido/exame9.json`. Por decisão do responsável do projecto, a revisão legal foi dispensada nesta fase. As respostas correctas seguem a chave extraída do APK e não representam validação jurídica independente.
+Conteúdo elaborado a partir de `original/extraido/exame9.json`. A revisão pedagógica e jurídica foi iniciada em 03-12-2026; a pergunta 4 foi reformulada e validada com base nos artigos 16.º, n.º 2, e 29.º, n.º 1. As restantes perguntas mantêm a chave do APK e aguardam classificação em DADOS-086.
 
 ## Estado
 - 25 perguntas estruturadas, com quatro alternativas preenchidas.
@@ -16,7 +16,7 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. Por decisão do
 | 1 | A | A | Chave mantida. |
 | 2 | B | B | Chave mantida. |
 | 3 | B | B | Distrator D acrescentado. |
-| 4 | C | C | Chave mantida. |
+| 4 | C | C | Reformulada para prevenção geral; arts. 16.º, n.º 2, e 29.º, n.º 1. Imagem original preservada. |
 | 5 | C | C | Distrator D acrescentado. |
 | 6 | C | C | Distrator D acrescentado. |
 | 7 | B | B | Distrator D acrescentado. |
