@@ -349,3 +349,12 @@
 - Distribuição das respostas correctas A=6/B=6/C=7/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 2 respostas correctas como única alternativa mais longa (limite 6) e 0 enunciados curtos.
 - Preservados os temas e a ordem das 25 perguntas; nenhuma imagem foi alterada. O mapa de rastreabilidade foi actualizado com a competência e a base legal de cada pergunta.
 - Evidência: commit `74cc123918d1`; GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS.
+
+
+## 2026-12-03 — DADOS-066 — Exame 39 — CONCLUÍDA
+
+- As 25 perguntas e explicações mantêm formato de situações práticas, sem artigos no texto apresentado ao candidato; fundamentação jurídica fica no mapa.
+- Corrigidas as sobreposições e repetições: Q18 avalia a cedência de passagem dos velocípedes aos veículos a motor, com a excepção legal de saída de propriedade particular (art. 40.º, n.º 2); Q20 avalia a prioridade aos veículos sobre carris (art. 40.º, n.º 3); Q14 mantém a entrada na rotunda.
+- Mapa de rastreabilidade actualizado para Q18 e Q20; preservadas as 12 associações de imagem e não alterados campos imagem. A integração de sinais continua adiada para o final da Fase 2.
+- Auditor de estilo: 0 artigos, 0 «Segundo o Código», 6 respostas correctas como única alternativa mais longa (limite 6), 0 enunciados curtos; distribuição A=5/B=7/C=7/D=6.
+- Evidência: GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS; auditoria transversal sem candidatos restantes entre os Exames 31–51.
