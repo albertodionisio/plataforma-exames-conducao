@@ -1,3 +1,11 @@
+## FE-015 — Validação automatizada dos planos, tentativas e fluxo completo — VALIDADA POR CI (2026-12-03)
+
+- CI `Validar exames` run `47106982545` SUCCESS.
+- Testes confirmaram Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada `exams: 50`, embaralhamento independente por tentativa, persistência de ordem/respostas/progresso/prazo, retoma, revisão pós-submissão e nova ordem na tentativa seguinte.
+- Também passaram validador oficial, auditoria de estilo, identificação de duplicações, testes da barra inferior/PDFs e build Netlify.
+- A confirmação visual/interactiva pelo proprietário continua pendente: o último Preview READY disponível é o commit antigo `c92670c`, não o código validado. Não declarar FE-015 integralmente encerrada até existir Preview actualizado e confirmação manual.
+- Não houve merge, publicação de produção, alteração de preços, activação ePay Live ou publicação de regras Firebase reais.
+
 ## Revisão pedagógica/jurídica e duplicações — Exames 14, 25 e 32 — EM CURSO (2026-12-03)
 
 - **Exame 14 (DADOS-015):** Q9 corrigida para pressão directa sobre hemorragia externa intensa e pedido de ajuda; Q11 reformulada para avaliar efeito do sono na atenção; Q19 reformulada para avaliar limites de reboque da categoria B. Duplicações E14Q11/E24Q9 e E14Q19/E29Q1 diferenciadas. Distribuição A=6/B=6/C=6/D=7; quatro respostas correctas são a alternativa única mais longa. Mapa actualizado; Q5 e sinais visuais continuam pendentes.
@@ -5,7 +13,7 @@
 - **Exame 32:** E32Q20 reformulada para avaliar a obrigação de parar quando as barreiras da passagem de nível estão atravessadas ou em movimento (art. 67.º, n.º 2), diferenciando-a da passagem sem barreiras em E5Q23.
 - **Exame 13 (DADOS-014):** Q3 passou a avaliar a sinalização antecipada da manobra (art. 23.º, n.º 1), distinguindo-a da cedência de passagem em E39Q19. Q14 mantém a distinção entre planeamento de pausas e resposta imediata à fadiga em E22Q5.
 - Mapas actualizados em `docs/referencias-exames/exame14-mapeamento.md`, `exame25-mapeamento.md`, `exame32-mapeamento.md` e `exame13-mapeamento.md`. Nenhuma imagem ou sinal foi alterado.
-- CI `Validar exames` run `47106207233` SUCCESS para as alterações de conteúdo anteriores à última reformulação de E13Q3/E25Q20. Novo CI após estas últimas alterações encontra-se em execução; não declarar esta etapa integralmente validada até ao resultado.
+- CI `Validar exames` run `47106982545` SUCCESS após as últimas reformulações de E13Q3 e E25Q20. Sintaxe, validador oficial, auditoria de estilo, auditoria de duplicações, fluxo de planos/tentativas, PDFs e build Netlify passaram.
 - Tarefas DADOS-014, DADOS-015, DADOS-026 e DADOS-086 permanecem abertas; a integração/redistribuição de sinais fica para o final da Fase 2.
 
 ## DADOS-014 — Revisão pedagógica e jurídica parcial do Exame 13 — EM CURSO (2026-12-03)
