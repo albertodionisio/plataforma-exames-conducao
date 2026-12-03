@@ -78,6 +78,14 @@ Variáveis sensíveis são configuradas apenas como secrets no ambiente apropria
 
 Na configuração Vercel consultada, `FIREBASE_SERVICE_ACCOUNT_JSON`, `PHONE_AUTH_PEPPER`, `EPAY_SECRET_KEY` e `EPAY_WEBHOOK_SECRET` estão limitadas ao Preview da branch `feat/firebase-full-migration`; não foram encontradas variáveis de Production nessa consulta. Os valores não foram lidos nem expostos. Antes de produção, confirmar directamente no Firebase/IAM as permissões mínimas da service account. Nunca guardar valores secretos neste repositório, nem copiar secrets Preview para Production.
 
+
+### Preview actualizado — 03 de Dezembro de 2026
+
+- Vercel deployment READY: `dpl_Fcj56huWwG9XkqZ3wYFUSjd7iTy7`.
+- Commit do deployment: `d89547d280b2b83cfb247fbd600e1e0c1c2e9161`; o código funcional incluído foi validado em `43691ae` (CI `Validar exames` run `47110788332` SUCCESS).
+- Alias estável `plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app` confirmado na lista de aliases do deployment READY. É o alias autorizado que deve ser usado para testes Google; não usar o hostname único `plataforma-exames-conducao-7ghmjbohi-jjb18.vercel.app` como `authDomain`.
+- A lista de domínios autorizados do Firebase não foi alterada nesta execução. Antes do teste manual, confirmar o alias estável em Firebase Console → Authentication → Settings → Authorized domains.
+
 ## Testes e evidências
 
 No commit `b3e72828c9e74c0b1102f671bac62b8b881224a7`, o GitHub Actions **Validar integração Firebase**, run `45949604987`, terminou com sucesso. Incluiu:
