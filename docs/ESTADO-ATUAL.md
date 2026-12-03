@@ -2,7 +2,7 @@
 
 **Actualizado:** 3 de Dezembro de 2026  
 **Branch de referência:** `feat/firebase-full-migration`  
-**Código validado:** `bd9e2cf6fb0ddc8d99baca1024f2e93de1e01a24` (CI `Validar exames` run `47106982545` SUCCESS). **HEAD documental actual:** `53b0022e2913641f18504039baff66c8455d27d4`; os commits posteriores são actualizações documentais, sem novas alterações de código.  
+**Código validado:** `bd9e2cf6fb0ddc8d99baca1024f2e93de1e01a24` (CI `Validar exames` run `47106982545` SUCCESS). **HEAD documental actual:** `9b00306e9c1304b9d10229b2d440023f36e85836`; os commits posteriores são actualizações documentais, sem novas alterações de código.  
 **Produção:** não publicada; `main` não foi alterada nesta fase.
 
 Este documento é a fonte central do estado operacional. Registos históricos e anexos datados continuam preservados; quando divergirem, prevalece este documento e o código da branch indicada.
