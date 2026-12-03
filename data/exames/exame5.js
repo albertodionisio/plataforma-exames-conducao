@@ -157,7 +157,7 @@ window.EXAMES[5] = [
     "opcoes": [
       "Dentro e fora das localidades.",
       "Apenas fora das localidades.",
-      "Apenas dentro das localidades.",
+      "Apenas dentro das localidades urbanas.",
       "Só nas auto-estradas."
     ],
     "correta": 0,
