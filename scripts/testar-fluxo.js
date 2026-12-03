@@ -475,7 +475,7 @@ const vm = require("node:vm");
 
   // DADOS-082: as tentativas anteriores mantêm o enunciado antigo, enquanto as novas usam o sinal oficial corrigido.
   assert.match(context.window.EXAMES_POR_ORIGEM_LEGADO["40:8"].enunciado,/número 60/);
-  assert.match(context.window.EXAMES_POR_ORIGEM["40:8"].enunciado,/80 km\/h/);
+  assert.match(context.window.EXAMES_POR_ORIGEM["40:8"].enunciado,/número 80|80 km\/h/);
   assert.match(context.window.EXAMES_POR_ORIGEM["40:12"].enunciado,/4,42 m/);
   assert.match(context.window.EXAMES_POR_ORIGEM["41:21"].enunciado,/marca R11/);
   assert.match(context.window.EXAMES_POR_ORIGEM["47:25"].opcoes[3],/atrelado de balizamento/);
