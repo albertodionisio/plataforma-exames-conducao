@@ -104,16 +104,17 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 9 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-011 — Exame 10
-- Estado: EM CURSO — ChatGPT-ESTRADA-9 — 2026-11-14 — conteúdo e mapa publicados; imagens pendentes.
-- Conteúdo criado em `data/exames/exame10.js`: 25 perguntas, quatro alternativas preenchidas e explicações pedagógicas.
-- Mapa criado em `docs/referencias-exames/exame10-mapeamento.md`.
-- Por decisão do responsável, não foi feita revisão legal nesta fase; as respostas seguem a chave extraída do APK, sem alegação de validação jurídica independente.
-- As perguntas 1, 4, 5, 7, 13, 15, 16, 17, 20, 23, 24 e 25 tinham a alternativa D vazia; foram acrescentados distratores.
-- As imagens ainda não foram copiadas nem associadas; serão tratadas numa etapa posterior.
-- O Exame 10 não foi ligado à aplicação. A sequência definida é concluir os Exames 9, 10, 11 e 12 antes de decidir a integração.
-- Commits: conteúdo `480e705d05ebe3a71666c9f2d94169ef21b6475b`; mapa `6b13c934fdcde164e2b853371c68637ea2d83980`.
+- Estado: EM CURSO — revisão pedagógica/jurídica realizada; CI e validação visual final pendentes.
+- Conteúdo: data/exames/exame10.js tem 25 perguntas e quatro alternativas preenchidas; docs/referencias-exames/exame10-mapeamento.md actualizado.
+- Reconciliação factual (03-12-2026): as 25 associações imagem.src já existem no código e o script do exame está carregado em index.html. As antigas notas «imagens pendentes» e «não integrado» estão superadas quanto à presença no código; a correspondência visual dos sinais continua para o final da Fase 2.
+- Revisão pedagógica: os 25 enunciados foram contextualizados e as explicações reescritas sem artigos no texto do candidato. Distribuição A=6/B=6/C=6/D=7; zero artigos, zero «Segundo o Código» e zero respostas correctas como únicas mais longas no cálculo local.
+- Revisão jurídica: Q9 alinhada com o art. 80.º (condutores e peões intervenientes em acidentes); Q10 com o limite de 45 km/h do art. 33.º; Q11 corrigida para incluir veículos a motor e respectivos reboques, conforme art. 157.º; Q18 mantém a prioridade de quem já circula na rotunda, conforme art. 39.º, n.º 1, al. d).
+- Q8 foi actualizada para descrever um torniquete próprio e alertar que a aplicação exige formação e se reserva a hemorragia grave.
+- Q21 mantém resposta «Não», mas a leitura da marcação na fotografia precisa de confirmação visual no fecho de sinais. Nenhuma imagem foi alterada.
+- Duplicações entre exames continuam em classificação na DADOS-086.
+- Reserva anterior: ChatGPT-ESTRADA-9 (14-11-2026). O proprietário autorizou expressamente a revisão dos 51 exames nesta sessão em 03-12-2026.
+- CI Validar exames run 47102121386: em execução; só fechar a tarefa após sucesso e confirmação visual aplicável.
 
-- Reconciliação factual (03-12-2026): o ficheiro actual do Exame 10 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-012 — Exame 11
 - Estado: EM CURSO — ChatGPT-ESTRADA-9 — 2026-11-14 — conteúdo e mapa publicados; imagens pendentes.
 - Conteúdo criado em `data/exames/exame11.js`: 25 perguntas, quatro alternativas preenchidas e explicações pedagógicas.
