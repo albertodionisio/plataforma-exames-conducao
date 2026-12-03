@@ -40,7 +40,7 @@ window.EXAMES[40] = [
     "imagem": null,
     "opcoes": [
       "Fundo azul, orla branca e símbolos a vermelho.",
-      "Fundo branco, orla vermelha e símbolos ou inscrições a preto.",
+      "Fundo branco, orla vermelha e símbolos pretos.",
       "Fundo amarelo, orla preta e símbolos a branco.",
       "Fundo verde, orla branca e símbolos a preto."
     ],
@@ -85,7 +85,7 @@ window.EXAMES[40] = [
     "imagem": null,
     "opcoes": [
       "Entrar apenas para deixar um passageiro.",
-      "Não entrar nesse sentido, porque a circulação está proibida para quem se aproxima.",
+      "Não entrar pelo sentido proibido.",
       "Entrar se não houver trânsito em sentido contrário.",
       "Virar para dentro da rua e inverter a marcha mais à frente."
     ],
@@ -117,7 +117,7 @@ window.EXAMES[40] = [
       "Acelerar até 80 km/h, porque esse é o valor obrigatório.",
       "Manter pelo menos 80 km/h para não prejudicar o trânsito.",
       "Circular exactamente a 80 km/h, independentemente da chuva.",
-      "Não exceder 80 km/h e reduzir ainda mais se as condições o exigirem."
+      "Até 80 km/h, reduzindo se necessário."
     ],
     "correta": 3,
     "explicacao": "O sinal estabelece a velocidade máxima indicada, não uma velocidade que o condutor tenha de atingir. A chuva pode exigir uma velocidade inferior para manter o controlo do veículo."
@@ -175,7 +175,7 @@ window.EXAMES[40] = [
     "imagem": null,
     "opcoes": [
       "Avançar devagar, porque a diferença é pequena.",
-      "Não avançar, porque a altura do camião ultrapassa o limite indicado.",
+      "Não entrar: o camião excede a altura permitida.",
       "Passar se não transportar carga.",
       "Seguir outro veículo para confirmar se existe espaço."
     ],
@@ -204,7 +204,7 @@ window.EXAMES[40] = [
     "enunciado": "Depois de percorrer um troço com uma proibição sinalizada, um condutor encontra o sinal que indica o fim dessa proibição. O que muda a partir daí?",
     "imagem": null,
     "opcoes": [
-      "Termina a proibição específica indicada, mas as restantes regras continuam em vigor.",
+      "Termina apenas a proibição indicada.",
       "Todas as regras de circulação deixam de se aplicar.",
       "Passa a ser permitido qualquer comportamento anteriormente proibido.",
       "O limite de velocidade deixa automaticamente de existir."
@@ -309,7 +309,7 @@ window.EXAMES[40] = [
     "enunciado": "Um ciclista circula numa zona onde existe uma pista própria assinalada para velocípedes. Que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Utilizar a pista especialmente destinada aos velocípedes.",
+      "Usar a pista destinada aos velocípedes.",
       "Circular pelo passeio destinado aos peões.",
       "Continuar na faixa de rodagem, ignorando a pista.",
       "Utilizar a pista apenas quando estiver acompanhado."
@@ -326,7 +326,7 @@ window.EXAMES[40] = [
     "opcoes": [
       "A pista destina-se apenas a automóveis ligeiros.",
       "A pista é exclusiva para peões, sendo proibida a circulação de bicicletas.",
-      "Peões e velocípedes devem utilizar a pista especialmente destinada a ambos.",
+      "Peões e bicicletas devem usar essa pista.",
       "A pista serve apenas para estacionamento de bicicletas."
     ],
     "correta": 2,
@@ -342,7 +342,7 @@ window.EXAMES[40] = [
       "Atravessar a intersecção em linha recta, sem seguir as setas.",
       "Inverter o sentido de marcha antes de entrar.",
       "Escolher o sentido que lhe permita sair mais rapidamente.",
-      "Efectuar o movimento giratório no sentido indicado pelas setas."
+      "Seguir o sentido giratório indicado."
     ],
     "correta": 3,
     "explicacao": "A indicação impõe o movimento giratório mostrado pelas setas. O condutor deve respeitar esse sentido durante a circulação no local."
@@ -369,7 +369,7 @@ window.EXAMES[40] = [
     "enunciado": "Um veículo transporta substâncias perigosas e aproxima-se de um troço onde existe uma via obrigatória destinada a esse transporte. Que percurso deve seguir?",
     "imagem": null,
     "opcoes": [
-      "A via especialmente destinada aos veículos que transportam substâncias perigosas.",
+      "Usar a via reservada a esse transporte.",
       "A pista destinada aos peões e velocípedes.",
       "Qualquer via disponível, desde que circule lentamente.",
       "A via contrária, para evitar os restantes veículos."
