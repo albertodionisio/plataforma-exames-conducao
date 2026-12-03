@@ -401,19 +401,19 @@ window.EXAMES[29] = [
     "numero": 23,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Nesta via de sentido duplo, onde deve estacionar se não existem locais destinados para este fim?",
+    "enunciado": "Ao estacionar e abandonar o veículo, que precaução deve tomar o condutor?",
     "imagem": {
       "src": "public/exames/exame29/exame29_23.jpg",
       "descricao": "Imagem original da pergunta 23 do Exame 29"
     },
     "opcoes": [
-      "O mais próximo possível do limite direito da faixa de rodagem, paralelamente a esta e no sentido da marcha.",
-      "Nesta situação é proibido.",
-      "Paralelamente ao lado esquerdo no sentido da marcha.",
-      "Nos passeios."
+      "Deixar o motor ligado e a chave na ignição.",
+      "Deixar o veículo em ponto morto, sem travão de estacionamento.",
+      "Tomar as precauções necessárias para evitar que o veículo se ponha em movimento.",
+      "Deixar as portas destrancadas para facilitar o acesso."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Paralelamente ao lado esquerdo no sentido da marcha. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Ao estacionar, o condutor deve tomar as precauções indispensáveis para evitar que o veículo se ponha em movimento (art. 49.º, n.º 5)."
   },
   {
     "numero": 24,
