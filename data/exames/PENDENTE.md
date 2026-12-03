@@ -138,15 +138,15 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - CI Validar exames run 47102608918: em execução; actualizar o estado após conclusão.
 
 ## DADOS-014 — Exame 13
-- Estado: EM CURSO — revisão pedagógica/jurídica parcial; Q23 aguarda esclarecimento normativo e sinais visuais ficam para o final da Fase 2; CI de exames run 47106982545 SUCCESS.
+- Estado: EM CURSO — revisão pedagógica/jurídica parcial; Q23 juridicamente esclarecida; validação visual dos sinais fica para o final da Fase 2; CI após a última alteração da Q23 pendente.
 - Autorização: revisão dos 51 exames expressamente autorizada pelo proprietário em 2026-12-03; a reserva antiga ChatGPT-ESTRADA-9 não impede esta revisão autorizada.
 - Estrutura: 25 perguntas, quatro alternativas, explicações e 25 referências de imagem no código; script carregado em `index.html`. As imagens e sinais não foram alterados.
 - Revisão pedagógica (03-12-2026): reformuladas as perguntas 2, 3, 5, 8, 11, 13, 14, 18, 19, 20, 21 e 25; corrigidas alternativas repetidas/malformadas nas Q15 e Q16 e a gralha da Q17. Q14 passou a avaliar o planeamento de pausas regulares, distinguindo-a da resposta imediata à fadiga em E22Q5.
 - Distribuição das respostas correctas: A=7/B=6/C=6/D=6. Nenhuma resposta correcta é a única alternativa mais longa após a revisão local.
 - Revisão jurídica: referências confrontadas com o Código da Estrada publicado pelo INATRO. Confirmadas, entre outras, Q3 (art. 23.º, n.º 1), Q6 (art. 47.º, n.º 2), Q7 (art. 81.º, n.º 4), Q9 (arts. 23.º e 43.º), Q11 (art. 87.º, n.º 1), Q13 (art. 49.º, n.º 3), Q18 (art. 8.º, n.º 2), Q20 (art. 91.º, n.ºs 2 e 3), Q21 (arts. 102.º e 103.º) e Q24 (art. 33.º, n.º 1).
-- Bloqueio jurídico: Q23 contrapõe a excepção do art. 87.º, n.º 5, al. b), do Código da Estrada ao art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013, que determina o banco traseiro para crianças dos 3 aos 12 anos. Não declarar a resposta validada até resolver a relação entre os dois diplomas.
+- Q23 — fundamentação jurídica concluída: a regra geral é o banco traseiro com sistema de retenção adequado (Diploma Ministerial n.º 74/2013, art. 11.º, n.º 3); o Código da Estrada, art. 87.º, n.º 5, al. b), prevê excepção para criança com 3 ou mais anos quando o automóvel não dispõe de banco traseiro ou de cintos nesse banco. A resposta só permite viajar à frente nessa situação limitada.
 - Sinais adiados: Q1, Q4, Q10, Q15, Q16, Q17, Q22 e Q25 dependem de correspondência visual/código do sinal ou marca. Permanecem sem validação visual e serão tratados apenas no fecho de sinais da Fase 2.
-- Duplicações: E13Q14/E22Q5 foi diferenciada; E13Q23/E23Q20 mantém competências distintas após a reformulação de E23Q20, embora Q23 continue com bloqueio jurídico.
+- Duplicações: E13Q14/E22Q5 foi diferenciada; E13Q23/E23Q20 mantém competências distintas após a reformulação de E23Q20; a Q23 está agora juridicamente fundamentada com a excepção limitada do art. 87.º, n.º 5, al. b).
 - Mapa actualizado em `docs/referencias-exames/exame13-mapeamento.md`; conteúdo actualizado em `data/exames/exame13.js`. Não retirar a tarefa até resolver Q23 e concluir a validação visual reservada.
 ## DADOS-015 — Exame 14
 - Estado: EM CURSO — revisão pedagógica/jurídica parcial; Q5 e sinais visuais pendentes; CI de exames run 47106982545 SUCCESS.
