@@ -28,7 +28,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-001 — Exame 2 (grátis)
-- Estado: EM CURSO (integrado no site) — dados, mapa, imagens e integração concluídos; falta a revisão de duplicações com os Exames 3 e 4 — último sinal: 2026-11-13.
+- Estado: EM CURSO — 25 perguntas, mapa, imagens e integração presentes; revisão pedagógica/jurídica e classificação de duplicações ainda abertas; validação visual final adiada.
 - Pedido: extrair e analisar as 25 perguntas do Exame 2 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame2.js` (novo) e `docs/referencias-exames/exame2-mapeamento.md`. Se for preciso registar o ficheiro, `index.html`/`app.js` (confirmar que nenhuma outra tarefa EM CURSO os usa).
 - Pronto quando: as 25 perguntas correspondem às 25 do Exame 2 de origem, com adaptação leve e fiel; imagens correctas; quatro alternativas e resposta validada; explicação por pergunta para a revisão após submissão; abre no ESTRADA com cronómetro de 60 minutos, sem feedback durante a realização, resultado final e revisão comentada; mapa completo; validação automática e teste no navegador sem erros.
@@ -53,7 +53,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 **Pendências reais:** a DADOS-086 ainda classifica candidatos semânticos entre E2 e E3/E4. Na Q13, o ficheiro G13 representa uma área reservada a táxis, enquanto a alternativa está escrita como «parque de estacionamento para táxis»; confirmar a distinção no PDF oficial e só alterar imagem/sinal na etapa final de sinais. Não repetir a integração das 25 imagens, que já estão presentes.
 
 ## DADOS-002 — Exame 3 (grátis)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-13 — ficheiros: data/exames/exame3.js, docs/referencias-exames/exame3-mapeamento.md, public/exames/exame3/ (imagens), data/exames/PENDENTE.md — último sinal: 2026-11-13 — transferência autorizada expressamente pelo dono nesta sessão.
+- Estado: EM CURSO — 25 perguntas, 25 imagens, mapa e script presentes; falta revisão pedagógica/jurídica, classificação de duplicações com E2/E4 e validação visual final.
 - Nota (Claude-DADOS005, 2026-11-14): por ordem do dono, `data/exames/exame3.js` foi ligado em `index.html` (validador 0 problemas; abre no navegador sem erros). Falta apenas o mapa `docs/referencias-exames/exame3-mapeamento.md` e a revisão de duplicados com os Exames 2 e 4.
 - Pedido: extrair as 25 perguntas do Exame 3 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame3.js` (novo) e `docs/referencias-exames/exame3-mapeamento.md`. Para registar o exame na aplicação, avaliar primeiro os ficheiros partilhados e as reservas activas; não os alterar sem autorização e coordenação.
@@ -62,7 +62,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o mapa `docs/referencias-exames/exame3-mapeamento.md` existe; o Exame 3 tem 25 perguntas, 25 associações `imagem.src` e o script está em `index.html`. A nota antiga que dizia faltar o mapa fica superada. A tarefa permanece aberta para reconciliação de duplicações com os Exames 2 e 4 e validação jurídica/visual; não foram alterados os dados do exame.
 ## DADOS-006 — Exame 5
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-29 09:55:08 UTC — ficheiros: docs/referencias-exames/exame5-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-29 09:55:08 UTC — transferência autorizada pelo dono; integração confirmada; validação automatizada do fluxo concluída, falta confirmação visual no Preview Android. Três imagens actualizadas para recortes PDF a 600 DPI; extractor corrigido; workflow de extracção alargada run 44948568082.
+- Estado: EM CURSO — 25 perguntas e mapa presentes; 11 imagens associadas e 14 perguntas sem imagem, cuja correspondência com a origem ainda deve ser esclarecida; revisão pedagógica/jurídica e duplicações abertas; validação visual final adiada.
 - Nota (Claude-DADOS005, 2026-11-14): por ordem do dono, `data/exames/exame5.js` foi ligado em `index.html`; abre no navegador sem erros e as 11 imagens existem.
 - Parcial actualizado (2026-11-21): `index.html` já carrega `data/exames/exame5.js` antes de `app.js`; o registo genérico por `window.EXAMES` permite ao catálogo obter o exame. Confirmadas 25 perguntas e 11/11 imagens existentes (8 sinais PDF + 3 fotografias de cena). `Validar exames` run 44934353829 e `Validar definições` run 44934353814 — SUCCESS; Preview Vercel READY no commit `73589e2`. O mapa foi corrigido para reflectir a integração real. A análise de `scripts/testar-fluxo.js` revelou que o Exame 5 ainda não está incluído na lista de exames testados ponta a ponta; falta validar especificamente início, respostas, submissão, resultado e revisão no navegador. `index.html`/`app.js` não foram alterados, para preservar as reservas concorrentes.
 - Parcial (2026-11-29): `scripts/testar-fluxo.js` passou a carregar o Exame 5, verificar as 25 perguntas e as 11 imagens, executar resposta, submissão e revisão, confirmando todas as imagens no conteúdo de revisão. `Validar exames` run `46249638759` — SUCCESS. Continua pendente a confirmação visual do dono no Preview Android.
@@ -81,7 +81,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 **Pendências reais:** Q13 do APK não identifica a categoria de carta a que se refere; o código actual também não a especifica. Não inferir a categoria. É necessária decisão do proprietário para manter a pergunta com clarificação aprovada ou substituí-la. A confirmação visual das imagens permanece adiada para o final da Fase 2; não foram alteradas imagens nesta revisão.
 
 ## DADOS-009 — Exame 8
-- Estado: EM CURSO — ChatGPT-ESTRADA-9 — 2026-11-14 14:20 UTC+02 — ficheiros: data/exames/exame8.js, docs/referencias-exames/exame8-mapeamento.md, public/exames/exame8/, data/exames/PENDENTE.md — último sinal: 2026-11-14 14:56 UTC+02
+- Estado: EM CURSO — 25 perguntas, 25 associações de imagem, mapa e script presentes; revisão jurídica, pedagógica, duplicações e confirmação visual ainda pendentes.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame8.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame8/` para `public/exames/exame8/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
 - Pedido: extrair as 25 perguntas do Exame 8 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame8.js` (novo) e `docs/referencias-exames/exame8-mapeamento.md`. Para registar o exame na aplicação, avaliar primeiro os ficheiros partilhados e as reservas activas; não os alterar sem autorização e coordenação.
@@ -116,7 +116,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - CI Validar exames run 47102121386 SUCCESS: sintaxe, distribuição, assinaturas, fluxo, validador, estilo, duplicações e pacote de publicação passaram. A confirmação visual final permanece pendente.
 
 ## DADOS-012 — Exame 11
-- Estado: EM CURSO — ChatGPT-ESTRADA-9 — 2026-11-14 — conteúdo e mapa publicados; imagens pendentes.
+- Estado: EM CURSO — 25 perguntas, 25 associações de imagem, mapa e script presentes; revisão jurídica, pedagógica, duplicações e confirmação visual ainda pendentes.
 - Conteúdo criado em `data/exames/exame11.js`: 25 perguntas, quatro alternativas preenchidas e explicações pedagógicas.
 - Mapa criado em `docs/referencias-exames/exame11-mapeamento.md`.
 - Por decisão do responsável, não foi feita revisão legal nesta fase; as respostas seguem a chave extraída do APK, sem alegação de validação jurídica independente.
@@ -127,7 +127,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 11 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-013 — Exame 12
-- Estado: EM CURSO — revisão pedagógica/jurídica realizada; CI em execução; validação visual final e duplicações pendentes.
+- Estado: EM CURSO — revisão pedagógica/jurídica registada; CI de exames aprovado nas alterações de conteúdo; classificação de duplicações e validação visual dos sinais pendentes.
 - Conteúdo: data/exames/exame12.js tem 25 perguntas, quatro alternativas preenchidas e explicações; docs/referencias-exames/exame12-mapeamento.md actualizado.
 - Reconciliação factual (03-12-2026): as 25 imagens estão associadas no código e o exame está carregado em index.html. As antigas notas «imagens pendentes» e «não integrado» estão superadas quanto à presença no código; a correspondência visual final dos sinais fica para o fim da Fase 2.
 - Revisão pedagógica: os 25 enunciados foram contextualizados e as explicações reescritas sem artigos. Distribuição A=6/B=6/C=6/D=7; zero artigos, zero «Segundo o Código» e zero respostas correctas como únicas mais longas.
@@ -159,7 +159,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Código: `data/exames/exame14.js`; mapa actualizado: `docs/referencias-exames/exame14-mapeamento.md`. Nenhuma imagem foi alterada. Não retirar a tarefa até esclarecer Q5 e concluir a validação visual reservada.
 
 ## DADOS-017 — Exame 16
-- Estado: CONTEÚDO E IMAGENS PUBLICADOS — assumido por ChatGPT-ESTRADA-9 em 2026-11-14, com autorização expressa do dono nesta conversa; reserva anterior transferida — validação global e teste de navegador pendentes
+- Estado: EM CURSO — conteúdo, mapa, imagens e integração presentes; revisão pedagógica/jurídica, duplicações e validação visual final pendentes.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame16.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame16/` para `public/exames/exame16/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
 - Pedido: extrair as 25 perguntas do Exame 16 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame16.js` (novo) e `docs/referencias-exames/exame16-mapeamento.md`. Para registar o exame na aplicação, avaliar primeiro os ficheiros partilhados e as reservas activas; não os alterar sem autorização e coordenação.
@@ -169,7 +169,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 16 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-018 — Exame 17
-- Estado: CONTEÚDO E IMAGENS PUBLICADOS e LIGADO em index.html (GER-017, GER-018 e complemento de sinais, 2026-11-15) — falta só a revisão jurídica das respostas e o teste do fluxo completo no navegador (a aplicação exige agora início de sessão)
+- Estado: EM CURSO — conteúdo, mapa, imagens e integração presentes; revisão pedagógica/jurídica, duplicações e validação visual final pendentes.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame17.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame17/` para `public/exames/exame17/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
 - Pedido: extrair as 25 perguntas do Exame 17 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame17.js` (novo) e `docs/referencias-exames/exame17-mapeamento.md`. Para registar o exame na aplicação, avaliar primeiro os ficheiros partilhados e as reservas activas; não os alterar sem autorização e coordenação.
