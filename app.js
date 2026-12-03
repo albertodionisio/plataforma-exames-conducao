@@ -553,11 +553,11 @@
   }
   function catalogo() {
     var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
-      " primeiros são gratuitos. Durante a fase de testes, os Exames 1–51 estão temporariamente abertos.</p><div class='grelha'>";
+      " primeiros são gratuitos; os restantes exigem um plano activo.</p><div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
       var pronto = Array.isArray(EX[n]), livre = temAcesso(n);
       var rotulo = !pronto ? "Em preparação" : (n <= A.gratuitos ? "Grátis" :
-        (testeAberto(n) ? "Aberto para testes" : "Acesso por plano"));
+        (testeAberto(n) ? "Aberto para testes" : (livre ? "Desbloqueado pelo plano" : "Bloqueado — requer plano")));
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
