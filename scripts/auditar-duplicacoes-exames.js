@@ -94,6 +94,7 @@ for (const [texto, refs] of gruposExactos) {
 }
 
 const candidatos = [];
+const candidatos31a51 = [];
 for (let i = 0; i < perguntas.length; i++) {
   for (let j = i + 1; j < perguntas.length; j++) {
     const a = perguntas[i], b = perguntas[j];
@@ -104,6 +105,12 @@ for (let i = 0; i < perguntas.length; i++) {
     const combinado = jaccard(a.enunciado + " " + a.opcoes, b.enunciado + " " + b.opcoes);
     const score = enunciado * 0.65 + combinado * 0.35;
     const enunciadoInformativo = palavrasEnunciado >= 4 && palavrasEnunciadoB >= 4;
+    const exameA = Number(a.ref.match(/^E(\d+)/)[1]);
+    const exameB = Number(b.ref.match(/^E(\d+)/)[1]);
+    if ((exameA >= 31 || exameB >= 31) &&
+        ((enunciadoInformativo && score >= 0.38 && enunciado >= 0.25) || combinado >= 0.48)) {
+      candidatos31a51.push({ a, b, enunciado, combinado, score });
+    }
     if ((enunciadoInformativo && score >= 0.62 && enunciado >= 0.42) ||
         combinado >= 0.72) {
       candidatos.push({ a, b, enunciado, combinado, score });
@@ -125,11 +132,7 @@ if (candidatos.length > 250) {
   console.log("... " + (candidatos.length - 250) + " candidatos adicionais omitidos; aumentar o limite para inspecção.");
 }
 
-const novos = candidatos.filter(p => {
-  const exameA = Number(p.a.ref.match(/^E(\d+)/)[1]);
-  const exameB = Number(p.b.ref.match(/^E(\d+)/)[1]);
-  return exameA >= 31 || exameB >= 31;
-});
+const novos = candidatos31a51;
 console.log("\nCANDIDATOS ENVOLVENDO EXAMES 31–51 (prioridade para revisão humana): " + novos.length);
 for (const p of novos.slice(0, 250)) {
   console.log("- " + p.a.ref + " <> " + p.b.ref +
