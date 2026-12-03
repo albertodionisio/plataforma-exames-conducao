@@ -16,7 +16,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 4 | Sinalização e regras da via | O significado deste sinal é: | C | imagens/exame19/exame19_4.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 5 | Sinalização e regras da via | As luzes de travagem dos automóveis tem a cor: | C | imagens/exame19/exame19_5.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 6 | Álcool, substâncias e comportamento | Como é frito o processo de eliminação de álcool no organismo? | C | imagens/exame19/exame19_6.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 7 | Veículos, ocupantes e carga | Nos veículos de mercadorias, a carga deve ser disposta de modo que: | B | imagens/exame19/exame19_7.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
+| 7 | Acondicionamento seguro da carga | Ao acondicionar a carga num veículo de mercadorias, que condição deve ser assegurada? | B | imagens/exame19/exame19_7.jpg | Revista | A carga não deve cair, oscilar perigosamente nem reduzir a visibilidade (art. 56.º, n.º 3, als. b) e c)); E1Q20 mantém o equilíbrio do veículo. |
 | 8 | Condução e segurança rodoviária | A marcha atrás, é uma manobra que deve ser efectuada... | C | imagens/exame19/exame19_8.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 9 | Sinalização e regras da via | O que deve fazer o condutor se a fila da esquerda estiver a circular rapidamente? | A | imagens/exame19/exame19_9.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 10 | Veículos, ocupantes e carga | O condutor de veículo utilizado n transporte colectivo de passageiros, só pode parar nas faixas de rodagem para: | C | imagens/exame19/exame19_10.jpg | Pendente | Quatro alternativas existentes na fonte. |
@@ -52,3 +52,5 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 
 
 DADOS-079 (2026-11-22): a imagem A47 foi substituída pelo recorte vectorial do PDF oficial, página 5, a 600 DPI; correspondência confirmada visualmente.
+
+**Actualização 03-12-2026:** E19Q7 passou a avaliar a segurança do acondicionamento (queda, oscilação e visibilidade), diferenciando-se do equilíbrio do veículo em E1Q20. Imagem preservada.
