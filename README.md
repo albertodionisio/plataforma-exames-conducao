@@ -14,7 +14,7 @@ Aplicação de preparação para exames de condução em Moçambique.
 
 ## Autenticação e dados
 
-A migração para Firebase está integrada na branch `feat/firebase-full-migration`. O proprietário confirmou o login Google no Preview depois de autorizar os domínios correspondentes no Firebase Authentication. O código inclui também email/palavra-passe, recuperação por email e autenticação telefónica por palavra-passe/custom token sem SMS/OTP.
+A migração para Firebase está integrada na branch principal `main`, que é a referência única do estado actual. O proprietário confirmou o login Google no Preview depois de autorizar os domínios correspondentes no Firebase Authentication. O código inclui também email/palavra-passe, recuperação por email e autenticação telefónica por palavra-passe/custom token sem SMS/OTP.
 
 Os testes automáticos de Auth/Firestore Emulator passaram no workflow Firebase. Isto não significa que as regras Firestore estejam publicadas: continuam por rever/publicar no projecto real. A publicação exige autorização expressa.
 
@@ -22,7 +22,7 @@ Os testes automáticos de Auth/Firestore Emulator passaram no workflow Firebase.
 
 A integração individual ePay está implementada e os testes automatizados passaram. O proprietário comprovou o fluxo completo em Sandbox: selecção do plano, checkout, confirmação, activação da assinatura e desbloqueio dos exames. A assinatura é associada ao UID autenticado que iniciou o checkout, mesmo quando o meio de pagamento pertence a familiar/terceiro.
 
-**Sandbox não é produção.** Não há cobrança comercial activa, não foram autorizadas chaves live e não foi feito deploy de produção. Consultar [documentação ePay](epay/README.md).
+**A ePay continua em Sandbox.** As credenciais actuais são de teste e não devem ser usadas para cobrança comercial. A publicação da `main` no Vercel não activa pagamentos live. Consultar [documentação ePay](epay/README.md).
 
 ## CI e Preview conhecidos
 
@@ -38,7 +38,11 @@ A integração individual ePay está implementada e os testes automatizados pass
 - `node scripts/testar-fluxo.js` — testa o fluxo dos exames (há uma asserção conhecida por actualizar para o caminho actual da imagem do Exame 27).
 - `node scripts/testar-epay.js` — testes locais da integração ePay sem chamadas externas.
 - `node scripts/testar-firebase.js` e workflows do Firebase — validação da configuração e dos emuladores.
-- `node scripts/build-netlify.js` — gera a pasta estática `dist/`.
+- `node scripts/testar-cache.js` — valida cache e exclusões de dados privados.
+
+## Cache e utilização offline
+
+A cache individual mantém tentativas e preferências no navegador. O Service Worker reutiliza apenas recursos estáticos da própria origem e exclui API, autenticação, Firebase/Firestore, pagamentos, callbacks, webhooks, pedidos autenticados e URLs com parâmetros. A cache não sincroniza dados pessoais entre dispositivos. A configuração HTTP está em `vercel.json`; ver [documentação da cache](docs/cache-estrada.md).
 
 ## Documentação principal
 
@@ -49,8 +53,8 @@ A integração individual ePay está implementada e os testes automatizados pass
 5. [Firebase](docs/firebase/README.md) e [ePay](docs/epay/README.md).
 6. [Guia de nomenclatura oficial](docs/GUIA-NOMENCLATURA.md) — nomes da interface e regra «exame/exames».
 
-O GitHub é a fonte principal do projecto. A branch de trabalho é `feat/firebase-full-migration`; não integrar na `main`, publicar regras Firestore ou fazer deploy de produção sem autorização expressa.
+O GitHub é a fonte principal do projecto e `main` é a referência única. O alojamento e os deployments são geridos pelo Vercel; o Netlify foi abandonado. As actualizações normais passam a ser feitas directamente na `main`.
 
 ## Segurança
 
-Não guardar chaves, tokens, passwords, service accounts nem ficheiros `.env` no repositório. Segredos devem existir apenas no ambiente de servidor apropriado. Nunca usar credenciais live em Preview nem copiar secrets Preview para Production.
+Não guardar chaves, tokens, passwords, service accounts nem ficheiros `.env` no repositório. Segredos devem existir apenas no ambiente de servidor apropriado. Manter as credenciais ePay de teste até à decisão de comercialização; nessa altura, rever as variáveis de Preview e Production. Nunca guardar segredos no repositório.
