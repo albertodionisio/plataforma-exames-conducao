@@ -115,16 +115,19 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 **Estado:** primeira passagem concluída apenas para os 17 grupos de maior confiança. Quatro dos 14 grupos de duplicação confirmados já foram reformulados; os outros 10 aguardam correcção. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086, preservando a origem APK e sem alterar imagens/sinais nesta etapa.
 
 
-## Revisão complementar — 03-12-2026 (CI 47107512256)
+## Revisão complementar — 03-12-2026 (CI 47108048564)
 
-- **E13Q3 / E39Q19 — distinção executada:** E13Q3 avalia a sinalização antecipada ao entrar numa estrada a partir de acesso particular (art. 23.º, n.º 1); E39Q19 mantém a cedência de passagem ao sair de parque/caminho particular (art. 39.º, n.º 1, al. a). Não são a mesma competência.
-- **E13Q14 / E22Q5 — distinção executada:** E13Q14 avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta.
-- **E13Q23 / E23Q20 — distinção mantida:** E13Q23 trata da excepção de transporte no banco dianteiro; E23Q20 avalia o uso de sistema de retenção homologado e adequado. A Q23 do Exame 13 foi juridicamente esclarecida: o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013 fixa a regra geral do banco traseiro; o art. 87.º, n.º 5, al. b), do Código da Estrada prevê a excepção limitada quando o automóvel não dispõe de banco traseiro ou de cintos nesse banco.
-- **E14Q11 / E24Q9 — distinção executada:** E14Q11 avalia o efeito dos problemas de sono na atenção e vigilância; E24Q9 avalia a aptidão para conduzir.
-- **E14Q19 / E29Q1 — distinção executada:** E14Q19 avalia os limites de reboque com carta B (art. 127.º, n.º 1); E29Q1 mantém a identificação dos automóveis ligeiros abrangidos pela categoria B.
-- **E14Q9 — correcção de segurança:** a recomendação antiga de elevar a perna foi substituída por pressão directa sobre a ferida e pedido de ajuda, conforme orientações actuais de primeiros socorros para hemorragia externa intensa.
-- **E5Q23 / E32Q20 — distinção executada:** E5Q23 avalia a verificação de aproximação de veículo ferroviário quando não há barreiras/sinalização; E32Q20 avalia a obrigação de parar quando as barreiras estão atravessadas ou em movimento (art. 67.º, n.º 2).
-- **E12Q13 / E48Q8 — falso positivo confirmado:** a primeira pergunta avalia a visibilidade do triângulo a 100 m; a segunda avalia a distância mínima de colocação dos dois sinais (30 m, à frente e atrás). As regras são complementares, mas distintas (art. 91.º, n.os 2 e 3).
-- **E25Q20 — reformulada:** agora avalia a cedência de passagem a peões que já iniciaram a travessia da via de destino quando o condutor vira à direita (art. 39.º, n.º 1, al. f). O CI deixou de a assinalar como candidata de duplicação com as perguntas sobre posição ou segurança geral da viragem.
-- **CI Validar exames run 47107512256 — SUCCESS:** 116 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 116 duplicações confirmadas. O relatório detecta apenas um par cruzado E12Q13/E48Q8, classificado acima como falso positivo. Não há perguntas integralmente iguais.
+- **E13Q3 / E39Q19:** E13Q3 avalia a sinalização antecipada ao entrar numa estrada a partir de acesso particular (art. 23.º, n.º 1); E39Q19 mantém a cedência de passagem ao sair de parque/caminho particular (art. 39.º, n.º 1, al. a). Competências distintas.
+- **E13Q14 / E22Q5:** E13Q14 avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta.
+- **E13Q23 / E23Q20:** E13Q23 trata da excepção limitada de transporte de criança no banco dianteiro; E23Q20 avalia o sistema de retenção homologado e adequado. A Q23 está fundamentada na regra geral do banco traseiro e na excepção do art. 87.º, n.º 5, al. b), do Código da Estrada.
+- **E14Q11 / E24Q9:** E14Q11 avalia o efeito dos problemas de sono na atenção; E24Q9 avalia a aptidão para conduzir.
+- **E14Q19 / E29Q1:** E14Q19 avalia os limites de reboque com carta B (art. 127.º, n.º 1); E29Q1 identifica os automóveis ligeiros abrangidos pela categoria B.
+- **E14Q9:** correcção de segurança para pressão directa sobre hemorragia externa intensa e pedido de ajuda, segundo orientações actuais de primeiros socorros.
+- **E5Q23 / E32Q20:** E5Q23 avalia a verificação de aproximação de veículo ferroviário sem barreiras; E32Q20 avalia a obrigação de parar quando as barreiras estão atravessadas ou em movimento (art. 67.º, n.º 2).
+- **E17Q17 / E23Q5 — distinção executada:** E17Q17 mantém os limites de automóveis ligeiros (60/120 km/h); E23Q5 passou a avaliar os limites dos motociclos simples (50/90 km/h), art. 33.º, n.º 1.
+- **E23Q7 / E25Q8 — distinção executada:** E23Q7 passou a avaliar a resposta a nível do líquido de travões abaixo da marca MIN; E25Q8 mantém a manutenção e substituição periódica segundo o fabricante.
+- **E12Q12 / E25Q21 — falso positivo:** E12Q12 avalia os primeiros socorros perante pessoa inconsciente; E25Q21 avalia o reconhecimento/definição do estado de inconsciência. Não são a mesma pergunta.
+- **E12Q13 / E48Q8 — falso positivo:** visibilidade do triângulo a 100 m vs distância mínima de colocação dos sinais de 30 m à frente e atrás (art. 91.º, n.os 2 e 3).
+- **E17Q16 / E25Q19:** continuam pendentes de validação de sinais/gestos de operador de obras, adiados para o final da Fase 2; não alterar imagens agora.
+- **CI Validar exames run 47108048564 — SUCCESS:** 111 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 111 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
 - Nenhuma imagem ou sinal foi alterado nesta revisão. A integração/redistribuição de sinais permanece adiada para o final da Fase 2.
