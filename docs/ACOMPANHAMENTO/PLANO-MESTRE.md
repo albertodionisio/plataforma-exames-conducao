@@ -101,7 +101,7 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 - A implementação registada cobre Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada e ordem aleatória por tentativa.
 - **Como executar:** testar no Preview contas/planos Free, Básico e Completo; confirmar acesso ao Exame 25/26/51, retoma após reload, nova tentativa, revisão e preservação de respostas. Testar também o catálogo e a rota directa.
-- **Alerta CI:** a execução `46276241018` no commit `17887fe40118e2ae3093832d347077fd32f09f3b` falhou em `scripts/testar-fluxo.js:276`: o teste esperava iniciar o Exame 42 após login, mas a aplicação devolveu o ecrã de exame bloqueado. A falha ainda não foi classificada como defeito de código ou de preparação do teste; investigar dentro da tarefa que detém os ficheiros de acesso/fluxo. Não alterar `app.js` enquanto a reserva FE-015 estiver activa.
+- **CI actualizado:** `Validar exames` run `47093182183` terminou SUCCESS no commit `61ff051870cf70e499cf7a581913d0e4017656f2`. Os testes automatizados de assinaturas e fluxo cobrem Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada, ordem aleatória por tentativa, persistência, retoma, revisão e nova tentativa. Esta evidência confirma a validação automatizada; não substitui a confirmação visual/interactiva do proprietário no Preview.
 - **Critério de saída:** validação visual/funcional do proprietário e CI actualizado, sem falhas relevantes por resolver.
 
 ### Etapa 2.8 — Concluir leitor interno dos Sinais (GER-031)
