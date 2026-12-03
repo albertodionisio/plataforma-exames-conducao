@@ -130,11 +130,11 @@ window.EXAMES[48] = [
     "imagem": null,
     "opcoes": [
       "Deitado no pavimento, apontado para os veículos que se aproximam.",
-      "Na vertical, em relação ao pavimento e ao eixo da faixa de rodagem.",
       "Inclinado para o passeio, para reduzir a resistência ao vento.",
+      "Na vertical, alinhado com o pavimento e o eixo da faixa.",
       "Na horizontal, junto ao veículo, sem orientação específica."
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "O sinal de pré-sinalização deve ser colocado verticalmente em relação ao pavimento e ao eixo da faixa de rodagem, para ser reconhecido pelos condutores que se aproximam."
   },
   {
