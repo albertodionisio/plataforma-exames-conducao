@@ -55,7 +55,7 @@ window.EXAMES[44] = [
     "imagem": null,
     "opcoes": [
       "Sempre que o passageiro tenha pressa ou esteja acompanhado por uma criança.",
-      "Nas excepções previstas para o condutor, o banco dianteiro e os transportes colectivos.",
+      "Para o condutor, os passageiros do banco dianteiro e os transportes colectivos.",
       "Quando a estrada está vazia e o veículo tem mais de cinco lugares.",
       "Sempre que o veículo esteja estacionado fora das localidades."
     ],
@@ -216,7 +216,7 @@ window.EXAMES[44] = [
     "numero": 15,
     "tema": "Entrada de gado na via pública",
     "dificuldade": "média",
-    "enunciado": "Antes de introduzir gado numa via pública, que cuidados deve tomar o condutor dos animais?",
+    "enunciado": "Antes de levar um grupo de animais para uma estrada aberta ao trânsito, que cuidados deve tomar o condutor para assinalar a entrada?",
     "imagem": null,
     "opcoes": [
       "Assinalar a entrada e usar caminhos destinados a esse fim.",
@@ -280,7 +280,7 @@ window.EXAMES[44] = [
     "imagem": null,
     "opcoes": [
       "Sim, se o percurso for curto e sem inclinações.",
-      "Não; a carga não pode exceder a capacidade do animal.",
+      "Não; respeitar a capacidade física do animal.",
       "Sim, desde que a carga esteja coberta e amarrada.",
       "Só é proibido quando o animal demonstra cansaço."
     ],
@@ -297,7 +297,7 @@ window.EXAMES[44] = [
       "Sim, se a carga estiver amarrada e o condutor usar os espelhos.",
       "Sim, desde que não ultrapasse a largura dos espelhos retrovisores.",
       "Só é proibido em auto-estradas e vias reservadas.",
-      "Não; a carga não pode ultrapassar o contorno nem tapar luzes ou matrícula."
+      "Não; deve respeitar o contorno e não tapar luzes ou matrícula."
     ],
     "correta": 3,
     "explicacao": "Nos veículos de passageiros ou mistos, a carga não deve ultrapassar os contornos do veículo nem prejudicar a sinalização, a iluminação ou a matrícula."
