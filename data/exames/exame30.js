@@ -113,19 +113,19 @@ window.EXAMES[30] = [
     "numero": 7,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Com o fim de ter uma boa capacidade de manobra e garantir o bom funcionamento dos sistemas de segurança do veículo, o condutor deve regular o assento...",
+    "enunciado": "Qual é a posição correcta do tronco do condutor durante a condução?",
     "imagem": {
       "src": "public/exames/exame30/exame30_7.jpg",
       "descricao": "Imagem original da pergunta 7 do Exame 30"
     },
     "opcoes": [
-      "Por forma a ficar muito próximo do volante, com as pernas e braços encolhidos.",
-      "Por forma a que as pernas e braços fiquem ligeiramente flectidos.",
-      "Por forma a ficar longe do volante, com as pernas e braços esticados.",
-      "Por forma a ficar com os braços e pernas completamente esticados."
+      "Inclinado para a frente, sem contacto com o encosto.",
+      "Com as costas apoiadas no encosto e o tronco estável, mantendo alcance confortável dos comandos.",
+      "Com o banco muito reclinado, para reduzir a fadiga.",
+      "Apenas com as mãos no volante, independentemente da posição das costas."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Por forma a que as pernas e braços fiquem ligeiramente flectidos. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O tronco deve permanecer apoiado no encosto, numa posição estável que permita alcançar os comandos sem esforço excessivo. Esta pergunta avalia a postura do tronco, enquanto E22Q10 avalia a flexão dos braços e pernas."
   },
   {
     "numero": 8,
