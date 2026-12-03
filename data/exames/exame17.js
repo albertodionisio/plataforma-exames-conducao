@@ -383,19 +383,19 @@ window.EXAMES[17] = [
     "numero": 22,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "O condutor que pretenda mudar de direcção para a esquerda deve:",
+    "enunciado": "Ao pretender mudar de direcção para a esquerda, quando deve o condutor accionar o indicador de mudança de direcção?",
     "imagem": {
       "descricao": "Pessoa em cadeira de rodas junto à passagem de peões, com um automóvel parado.",
       "src": "public/exames/exame17/exame17_22.jpg"
     },
     "opcoes": [
-      "Aproximar-se, com a necessária antecedência, da margem direita da faixa de rodagem e efectuar a manobra no trajecto mais curto.",
-      "Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais longo.",
-      "Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais curto.",
-      "Aproximar-se, com a necessária antecedência, do eixo da via e efectuar a manobra no trajecto mais curto."
+      "Só depois de iniciar a mudança de direcção.",
+      "Só depois de iniciar a mudança de direcção.",
+      "Apenas quando existirem veículos atrás.",
+      "Com a devida antecedência, antes de iniciar a manobra."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais curto. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O condutor deve indicar a intenção de mudar de direcção com a devida antecedência, antes de iniciar a manobra, para que os outros utentes possam adaptar a sua condução (art. 23.º, n.º 1)."
   },
   {
     "numero": 23,
