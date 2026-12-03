@@ -47,6 +47,11 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Actualizar o registo de progresso desta tarefa para indicar que esta instrução foi recebida e que o plano foi alinhado. Não alterar tarefas ou ficheiros reservados a outras sessões.
 
 
+
+**Actualização 03-12-2026:** Q1 teve a alternativa correcta encurtada sem alterar o sentido; Q4 foi reformulada para avaliar o factor humano sem afirmação estatística; Q11 passou a situação prática e deixou de usar «Segundo o Código da Estrada». Auditor de estilo no CI run 47100910919: 0 artigos, 0 «Segundo o Código», 0 respostas correctas como única mais longa, 10 enunciados curtos. O CI completo passou.
+
+**Pendências reais:** a DADOS-086 ainda classifica candidatos semânticos entre E2 e E3/E4. Na Q13, o ficheiro G13 representa uma área reservada a táxis, enquanto a alternativa está escrita como «parque de estacionamento para táxis»; confirmar a distinção no PDF oficial e só alterar imagem/sinal na etapa final de sinais. Não repetir a integração das 25 imagens, que já estão presentes.
+
 ## DADOS-002 — Exame 3 (grátis)
 - Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-11-13 — ficheiros: data/exames/exame3.js, docs/referencias-exames/exame3-mapeamento.md, public/exames/exame3/ (imagens), data/exames/PENDENTE.md — último sinal: 2026-11-13 — transferência autorizada expressamente pelo dono nesta sessão.
 - Nota (Claude-DADOS005, 2026-11-14): por ordem do dono, `data/exames/exame3.js` foi ligado em `index.html` (validador 0 problemas; abre no navegador sem erros). Falta apenas o mapa `docs/referencias-exames/exame3-mapeamento.md` e a revisão de duplicados com os Exames 2 e 4.
