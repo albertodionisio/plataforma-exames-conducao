@@ -101,8 +101,8 @@ window.EXAMES[16] = [
       "src": "public/exames/exame16/exame16_6.jpg"
     },
     "opcoes": [
-      "A presença constante de peões, ciclistas e veículos a entrar ou sair da via.",
       "A ausência de cruzamentos e de mudanças de direcção.",
+      "A presença de peões, ciclistas e veículos a entrar ou sair da via.",
       "A possibilidade de manter sempre a velocidade máxima permitida.",
       "A inexistência de veículos estacionados junto à faixa de rodagem."
     ],
