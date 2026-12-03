@@ -221,19 +221,19 @@ window.EXAMES[21] = [
     "numero": 13,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Pode ter consequências num acidente o facto de não levar o cinto de segurança bem colocado?",
+    "enunciado": "Como deve ser colocado o cinto de segurança de três pontos?",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 21",
       "src": "public/exames/exame21/exame21_13.jpg"
     },
     "opcoes": [
-      "Não, se o veículo estiver equipado com airbag.",
-      "Não, o cinto é sempre eficaz.",
-      "Sim, porque pode provocar ferimentos graves.",
-      "Sim, por isso o uso não é obrigatório"
+      "Faixa diagonal por baixo do braço e inferior sobre o abdómen.",
+      "Faixa diagonal atrás das costas e inferior sobre as ancas.",
+      "Faixa inferior ajustada sobre as ancas e diagonal sobre o peito e ombro.",
+      "Faixa inferior sobre o abdómen e diagonal junto ao pescoço."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sim, porque pode provocar ferimentos graves. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A faixa inferior deve ficar ajustada sobre as ancas, e a diagonal deve atravessar o peito e apoiar-se no ombro. O cinto não deve passar por baixo do braço, atrás das costas ou sobre o pescoço."
   },
   {
     "numero": 14,
