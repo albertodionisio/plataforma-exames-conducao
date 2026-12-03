@@ -45,11 +45,11 @@
 | 25 | O que indica o sinal? | O que indica o sinal da imagem? | C | B | imagens/exame1/exame1_25.jpg | public/sinais/N34-via-com-portagem.png | Regulamento de Sinais de Trânsito — sinal N34 (via com portagem). |
 
 ## Pendências da revisão
-1. Confirmar juridicamente cada resposta face ao Código da Estrada e ao Regulamento de Sinais de Trânsito; não assumir que a chave do APK está correcta.
+1. Confirmar a fundamentação legal das respostas já mapeadas e fechar apenas as referências ainda incertas, em especial a marca rodoviária da Q7.
 2. Rever a coerência entre enunciado, alternativa correcta e explicação.
 3. Classificar as 13 perguntas sem imagem no código e confirmar a correspondência das 12 imagens existentes com o recurso original.
 4. Comparar as competências com os restantes 50 exames e registar duplicações reais, repetições semânticas e falsos positivos.
-5. Actualizar a coluna «Base legal» pergunta a pergunta após verificação documental; não inventar artigos.
+5. Concluir a revisão pedagógica e semântica das perguntas e comparar duplicações com os restantes exames em DADOS-086.
 
 **Nota:** as colunas de chave e imagem são uma comparação estrutural com o extracto e o código actuais. A validação pedagógica, jurídica, semântica e visual continua em curso na revisão global dos 51 exames.
 
@@ -59,5 +59,7 @@
 - As respostas foram confrontadas com a publicação do Código da Estrada no INATRO (Decreto-Lei n.º 1/2011) e com o Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), nas referências indicadas na tabela.
 - Confirmadas expressamente no Código: Q5 (art. 41.º, n.º 4), Q8 (art. 146.º, al. a), Q9 (art. 28.º), Q12 (art. 17.º, n.º 1), Q13 (art. 72.º, n.º 2, al. c), Q18 (art. 151.º, n.º 2), Q19 (arts. 104.º e 106.º), Q20 (art. 56.º, n.º 3, al. a), Q22 (art. 44.º, n.º 1, al. e), Q23 (art. 33.º, n.º 1) e Q24 (art. 11.º, n.º 1).
 - Q3 e Q11 são explicações de segurança rodoviária geral, não proibições legais específicas. Q7 exige confirmar a correspondência exacta da marca rodoviária no PDF oficial.
-- A chave de Q14 foi mantida na opção D porque o sinal N21 proíbe a paragem de veículos que transportam substâncias perigosas; a chave antiga do APK não correspondia à imagem. As referências de sinais ficam sujeitas à validação visual no final da Fase 2.
+- A comparação por texto das 25 respostas correctas do APK com as actuais não encontrou divergência semântica; as letras diferentes resultam da reordenação das alternativas. Q14 mantém a mesma resposta textual do APK (sinal N21). As referências dos sinais foram identificadas no Regulamento, mas a correspondência visual exacta fica sujeita à validação no final da Fase 2.
 - A revisão de linguagem, situações práticas e duplicações continua em curso. Este mapa não autoriza qualquer alteração às imagens ou sinais nesta etapa.
+
+- Verificação adicional da chave (03-12-2026): os 25 textos correctos do APK foram comparados com os 25 textos correctos actuais; as diferenças são de redacção equivalente ou de posição da alternativa, não foram encontrados erros de chave nesta comparação.
