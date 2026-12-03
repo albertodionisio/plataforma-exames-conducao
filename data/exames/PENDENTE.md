@@ -356,7 +356,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-039 — Exame 38 (conteúdo original)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — correcção de chave Q16 e reconciliação de sobreposição com E32Q22; sem alteração de imagens.
 - Foco temático prioritário: Passagem de peões e convivência com utilizadores vulneráveis.
 - Pedido: criar um exame original de 25 perguntas sobre o foco indicado, fundamentado em legislação moçambicana vigente e fontes oficiais verificáveis.
 - Onde mexer: `data/exames/exame38.js` e `docs/referencias-exames/exame38-mapeamento.md`.
@@ -367,7 +367,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-066 — Reformular o Exame 39 (situações, sem artigos)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — resolver E39Q18/E39Q20 no âmbito DADOS-085; preservar os campos de imagem reservados a DADOS-080.
 - Parcial (2026-11-29 21:33 UTC+02): as 25 perguntas e explicações foram reformuladas e publicadas no commit `a7f63466e00be36a78b2339960c85e8fb07e44f5`; pré-auditoria estática e CI/Preview aprovados. Falta executar o auditor oficial `node scripts/auditar-estilo.js 39`, coordenar as imagens da DADOS-080 e resolver a revisão de sobreposições E33Q4/E39Q18 e E33Q13/E39Q20. Retomar após a integração de sinais.
 - Pedido: reescrever as 25 perguntas e explicações do Exame 39 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame39.js` e `docs/referencias-exames/exame39-mapeamento.md`.
@@ -441,7 +441,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-075 — Reformular o Exame 48 (situações, sem artigos)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — eliminar sobreposições E48Q2/E10Q3 e E48Q9/E16Q1 no âmbito DADOS-085; preservar imagens.
 - Pedido: reescrever as 25 perguntas e explicações do Exame 48 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame48.js` e `docs/referencias-exames/exame48-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 48`.
@@ -450,7 +450,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-076 — Reformular o Exame 49 (situações, sem artigos)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — eliminar sobreposição E49Q2/E8Q6 no âmbito DADOS-085; preservar imagens.
 - Pedido: reescrever as 25 perguntas e explicações do Exame 49 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame49.js` e `docs/referencias-exames/exame49-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 49`.
