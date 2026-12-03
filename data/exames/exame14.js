@@ -100,7 +100,7 @@ window.EXAMES[14] = [
         "Efectuar através da aceleração e travagem do veículo",
         "Efectuar através do sistema de direcção",
         "Efectuar através da utilização exclusiva do pedal de travão.",
-        "Efectuar através da definição da sua velocidade e da sua trajectória"
+        "Definir a velocidade e a trajectória do veículo"
       ],
     "correta": 3,
     "explicacao": "O controlo dinâmico do veículo envolve definir e manter a velocidade e a trajectória adequadas à situação de circulação.",
@@ -118,7 +118,7 @@ window.EXAMES[14] = [
         "Entroncamento transversal à esquerda",
         "entroncamento colateral à esquerda",
         "Estrada convergente",
-        "Entroncamento em forma de y ou bifurcação"
+        "Entroncamento em Y ou bifurcação"
       ],
     "correta": 3,
     "explicacao": "O sinal representa um entroncamento em forma de Y ou bifurcação. O condutor deve antecipar a divisão dos fluxos de trânsito.",
@@ -151,7 +151,7 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "Num acidente, uma pessoa apresenta hemorragia externa intensa numa perna. Qual deve ser a primeira medida de socorro?",
     "opcoes": [
-      "Aplicar pressão directa sobre a ferida com um pano ou penso e pedir ajuda de emergência.",
+      "Comprimir a ferida directamente e pedir ajuda.",
       "Aplicar pomada e pedir à vítima que caminhe.",
       "Fazer sempre um torniquete, mesmo sem formação.",
       "Elevar a perna sem comprimir a ferida."
@@ -189,7 +189,7 @@ window.EXAMES[14] = [
     "opcoes": [
       "Melhoram a concentração durante viagens longas.",
       "Não alteram a capacidade de atenção.",
-      "Podem reduzir a atenção e aumentar o risco de acidente.",
+      "Reduzem a atenção e a vigilância.",
       "Só provocam cansaço depois de terminar a viagem."
     ],
     "correta": 2,
@@ -208,7 +208,7 @@ window.EXAMES[14] = [
         "Trânsito proibido a peões, animais e veículos automóveis",
         "Trânsito proibido a animais e veículos não automóveis",
         "Trânsito proibido apenas a veículos pesados.",
-        "Trânsito proibido a peões, animais e veículos não automóveis"
+        "Proibido a peões, animais e veículos não automóveis"
       ],
     "correta": 3,
     "explicacao": "O sinal apresentado proíbe o trânsito a peões, animais e veículos não automóveis. Os utentes devem respeitar a restrição indicada.",
@@ -243,8 +243,8 @@ window.EXAMES[14] = [
     "opcoes": [
         "Sim, já que não prejudica o exercício da condução com segurança",
         "Sim, mas apenas para mensagens de texto",
-        "Não, é sempre proibido ao condutor utilizar aparelhos radiotelefónicos",
-        "Apenas se for dotado de um auricular ou de microfone com sistema de alta voz, cuja utilização não implique um manuseamento continuado"
+        "Não, a utilização de qualquer aparelho é sempre proibida, mesmo em mãos-livres.",
+        "Apenas com auricular ou microfone de alta voz, sem manuseamento continuado."
       ],
     "correta": 3,
     "explicacao": "A utilização de aparelhos radiotelefónicos durante a marcha só é permitida nas condições indicadas, sem manuseamento continuado do aparelho.",
@@ -331,8 +331,8 @@ window.EXAMES[14] = [
     "dificuldade": "fácil",
     "enunciado": "Um condutor com carta da categoria B pretende rebocar um atrelado. Em que condições pode fazê-lo?",
     "opcoes": [
-      "Com qualquer reboque, desde que o automóvel tenha potência suficiente.",
-      "Com reboque até 750 kg, ou acima disso se cumprir os limites legais de tara e peso bruto do conjunto.",
+      "Com qualquer reboque, desde que o automóvel tenha potência suficiente e travões adequados.",
+      "Até 750 kg; acima disso, respeitando a tara do automóvel e 3 500 kg do conjunto.",
       "Apenas com reboques destinados ao transporte de mercadorias.",
       "Com qualquer peso, desde que a viagem seja dentro da localidade."
     ],
@@ -405,7 +405,7 @@ window.EXAMES[14] = [
     "opcoes": [
       "O embaciamento dos vidros e consequente aumento da visibilidade para o exterior",
       "Ser mais fácil limpar os vidros já que estes estão molhados",
-      "O embaciamento dos vidros e consequente a diminuição da visibilidade para o exterior",
+      "Embaciamento dos vidros e redução da visibilidade para o exterior",
       "O embaciamento dos vidros e consequente melhoria da visibilidade."
     ],
     "correta": 2,
@@ -424,7 +424,7 @@ window.EXAMES[14] = [
       "Sim, normalmente fazem uma avaliação incorrecta dos riscos",
       "Sim, devido à falta de reflexos",
       "Sim, a sua visão é mais reduzida",
-      "Não"
+      "Não, porque a idade não influencia a avaliação dos riscos."
     ],
     "correta": 0,
     "explicacao": "A opção indicada associa o maior risco rodoviário entre jovens a uma avaliação incorrecta dos perigos e das situações de trânsito.",
