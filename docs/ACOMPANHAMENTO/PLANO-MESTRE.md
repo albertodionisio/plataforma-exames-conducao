@@ -27,9 +27,21 @@
 
 ---
 
+## Reconciliação documental — PDF recebido em 03/12/2026
+
+O PDF foi incorporado como contexto complementar, não como substituto dos registos operacionais do GitHub. A sequência geral coincide com as oito fases. Foram preservadas estas distinções:
+
+- 51 exames e 1.275 perguntas existentes não significam aprovação pedagógica/jurídica global.
+- Firebase/ePay implementados e testados em Sandbox não significam regras Firestore reais publicadas nem pagamentos Live activos.
+- PR #3 continua sem merge; `main` e produção permanecem protegidas por autorização expressa.
+- O APK, a auditoria técnica global, a preparação comercial e o lançamento continuam como fases próprias, posteriores à conclusão dos conteúdos e funcionalidades.
+- A prioridade do PDF — conteúdos, validações/documentação, consolidação Sandbox, APK, auditoria global, preparação comercial/lançamento — é compatível com este plano; a ordem imediata é concluir a reconciliação FE-001 e depois avançar nas validações e revisões da Fase 2.
+
 # Fase 1 — Responsividade e experiência Web
 
 **Objectivo:** entregar uma única versão Web que se adapte automaticamente ao tamanho e à orientação do ecrã.
+
+> **Reconciliação com o PDF «ESTRADA-JB — Estado actual do projecto» (15 capturas, 03/12/2026):** a confirmação do proprietário cobre a observação da Web num telemóvel em vertical e horizontal. Não equivale, por si só, à matriz completa de larguras 320/360/390/600 px e à inspecção de todos os componentes enumerados na tarefa. A implementação e a adaptação horizontal estão documentadas; a conclusão formal continua condicionada à evidência de CI/Preview e à confirmação dos critérios detalhados. O selector manual de orientação permanece exclusivo da futura APK. O PDF é fonte complementar de contexto; os estados, reservas e critérios do GitHub prevalecem quando mais recentes ou específicos.
 
 ### Etapa 1.1 — Encerramento formal da FE-001
 **Estado: EM VALIDAÇÃO DOCUMENTAL**
@@ -80,10 +92,12 @@
 ### Etapa 2.5 — Rever qualidade e originalidade dos Exames 1–51
 **Estado: POR FAZER / EM CURSO nas tarefas individuais**
 
-- Rever os enunciados para que sejam situações claras do quotidiano; explicações pedagógicas sem artigos; quatro alternativas plausíveis; uma resposta correcta; posições equilibradas; imagens correspondentes.
-- Começar pela versão actual dos exames após DADOS-084. A análise anterior ao novo embaralhamento não substitui a revisão da versão actual.
-- **Como executar:** seguir `docs/GUIA-PERGUNTAS.md`; confirmar respostas no Código da Estrada e Regulamento de Sinais oficiais; executar `node scripts/validar-exames.js` e `node scripts/auditar-estilo.js N`; ler perguntas como candidato; actualizar mapa de rastreabilidade; comparar duplicações entre exames.
-- **Atenção:** respeitar cada reserva em `data/exames/PENDENTE.md`. DADOS-034 e DADOS-079 estão reservadas a outras sessões; não assumir tarefas antigas sem autorização.
+- A estrutura de 51 exames × 25 perguntas está confirmada; isso não certifica a qualidade pedagógica nem a validade jurídica de todas as respostas.
+- **Exames 1–30:** concluir a auditoria de sinais/imagens DADOS-079; resolver correspondências com o APK e duplicações; rever juridicamente as respostas ainda sem validação independente; confirmar integração e funcionamento das tarefas antigas ainda abertas.
+- **Exames 31–51:** rever enunciados para situações reais do quotidiano, sem perguntas de memorização de artigos; fundamentar respostas no Código da Estrada de Moçambique; rever alternativas e explicações; eliminar perguntas repetidas ou demasiado semelhantes; confirmar imagens/sinais; executar auditor oficial de estilo e validador. O Exame 31 é exemplo explícito de conteúdo que não deve ser aprovado apenas por conter 25 perguntas.
+- **Tarefas já identificadas no PDF, a reconciliar com os registos actuais sem duplicar IDs:** DADOS-034 (Exame 33), DADOS-066 (Exame 39), DADOS-067 a DADOS-078 (reformulações 40–51), DADOS-079 (sinais 1–30), DADOS-080 (sinais 36/37/39), DADOS-082 (sinais 39/40/41/42/47), DADOS-058 (duplicações 40–51) e DADOS-065 (Exame 38). Os estados detalhados e as reservas actuais em `data/exames/PENDENTE.md` prevalecem sobre a fotografia do PDF.
+- **Como executar:** começar pela versão actual dos exames após DADOS-084; seguir `docs/GUIA-PERGUNTAS.md`; confirmar respostas no Código da Estrada e Regulamento de Sinais oficiais; executar `node scripts/validar-exames.js` e `node scripts/auditar-estilo.js N`; ler perguntas como candidato; actualizar mapa de rastreabilidade; comparar duplicações entre exames.
+- **Atenção:** respeitar cada reserva em `data/exames/PENDENTE.md`. DADOS-034 e DADOS-079 estão reservadas a outras sessões; não assumir tarefas antigas sem autorização. Coordenar as sobreposições Exame 33/39 antes de fechar auditorias globais.
 - **Critério de saída por exame:** 25 perguntas, quatro alternativas, uma resposta correcta fundamentada, explicações adequadas, imagens correctas, auditorias aprovadas, teste funcional e registo de conclusão.
 
 ### Etapa 2.6 — Resolver pendências antigas e duplicações
