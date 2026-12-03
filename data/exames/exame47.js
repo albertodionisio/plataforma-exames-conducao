@@ -401,7 +401,7 @@ window.EXAMES[47] = [
       "Aumentar a velocidade máxima permitida durante os trabalhos.",
       "Autorizar o estacionamento de veículos particulares junto à obra.",
       "Indicar a proximidade de uma passagem de nível antes da obra.",
-      "A75 baliza; A76 orienta com seta luminosa."
+      "A75: atrelado de balizamento; A76: seta luminosa."
     ],
     "explicacao": "O A75 é um atrelado de balizamento que assinala a posição e uma mudança brusca de direcção; o A76 é uma seta luminosa usada para orientar a circulação.",
     "correta": 3
