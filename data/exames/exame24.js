@@ -347,19 +347,19 @@ window.EXAMES[24] = [
     "numero": 20,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Quem exceder mais de 3o Km/h de velocidade (automóveis ligeiros e motociclos) os limites, fora das localidades é punido:",
+    "enunciado": "Fora das localidades, um condutor de automóvel ligeiro excede o limite de velocidade em 20 km/h. Como é classificada a contravenção?",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 24",
       "src": "public/exames/exame24/exame24_20.jpg"
     },
     "opcoes": [
-      "Com multa de 2.000,00 Mt e contravenção leve.",
-      "Com multa de 1.000,00 Mt e contravenção média.",
-      "Com multa de 1.000,00 Mt e contravenção leve.",
-      "Com multa de 1.000,00 Mt e contravenção grave."
+      "Leve.",
+      "Média.",
+      "Grave.",
+      "Não constitui contravenção."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Com multa de 1.000,00 Mt e contravenção leve. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "correta": 0,
+    "explicacao": "Para automóveis ligeiros e motociclos, fora das localidades, um excesso até 30 km/h é classificado como contravenção leve. Os escalões superiores recebem classificação mais grave."
   },
   {
     "numero": 21,
