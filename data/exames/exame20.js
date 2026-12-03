@@ -83,13 +83,13 @@ window.EXAMES[20] = [
       "src": "public/exames/exame20/exame20_5.jpg"
     },
     "opcoes": [
-      "Não podem ser afinados ou reparados na via pública.",
-      "Podem ser afinados ou reparados na via pública.",
-      "Podem ser afinados ou reparados na via pública só durante a noite.",
-      "Podem ser afinados ou reparados na via pública só durante o dia."
+      "Advertir os outros utentes de um perigo ou evitar um acidente.",
+      "Cumprimentar outros condutores e chamar a atenção de peões.",
+      "Apresentar impaciência perante filas de trânsito.",
+      "Indicar que o condutor pretende estacionar."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Não podem ser afinados ou reparados na via pública. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Os sinais sonoros devem ser usados apenas quando necessários para advertir os outros utentes de um perigo ou evitar um acidente, não como forma de saudação ou impaciência (art. 27.º, n.º 1)."
   },
   {
     "numero": 6,
