@@ -7,6 +7,7 @@ const vm = require("node:vm");
 const appSource = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
 assert.ok(appSource.includes("window.EXAMES_DISTRIBUIDOS"), "A aplicação deve usar a distribuição global das 1.275 perguntas.");
 assert.ok(appSource.includes("ordem:estado.ordem"), "A ordem das perguntas deve ficar persistida na tentativa.");
+assert.ok(appSource.includes('var planoNecessario = n > 25 ? "Completo" : "Básico ou Completo";'), "O catálogo deve indicar o tipo de plano exigido pelo intervalo do exame.");
 
 (async function main() {
   class FakeApp {
