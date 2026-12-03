@@ -4,6 +4,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: condução defensiva
 
 ## Fonte primária
 - Código da Estrada da República de Moçambique, republicação disponibilizada pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf
+- Recomendação de segurança para Q2: INATRO, «Mensagem sobre Segurança Rodoviária», publicada em 20-05-2020: https://www.inatro.gov.mz/?p=894. A pergunta avalia a decisão preventiva de não conduzir depois de consumir álcool; não repete o limiar legal já abordado noutro exame.
 - Diploma de aprovação: Decreto-Lei n.º 1/2011, de 23 de Março; legislação do INATRO: https://www.inatro.gov.mz/?page_id=701
 - Artigos usados: 20.º, 22.º, 24.º, 26.º, 28.º–32.º, 60.º, 61.º, 63.º, 78.º, 79.º, 87.º e 89.º.
 
