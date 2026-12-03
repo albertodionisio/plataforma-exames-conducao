@@ -84,11 +84,11 @@ window.EXAMES[16] = [
     },
     "opcoes": [
       "Um casaco de cor escura.",
-      "Um colete reflector de alta visibilidade.",
       "Uma faixa de tecido sem elementos reflectores.",
+      "Um colete reflector de alta visibilidade.",
       "Nenhum equipamento, se for de dia."
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "O condutor deve vestir o colete reflector antes de sair do veículo para colocar o triângulo ou realizar outras operações na via, aumentando a sua visibilidade. O equipamento obrigatório do automóvel é tratado separadamente em E11Q5."
   },
   {
