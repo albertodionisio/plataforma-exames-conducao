@@ -48,3 +48,16 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 ## Sinais de melhor qualidade (2026-11-15, Claude-DADOS005)
 
 Perguntas 4 (E65) e 16 (J40): imagem do APK (~440 px, com contorno desfocado e ruído) substituída pelo sinal vectorial do `original/referencia/sinais.pdf`, desenhado a 600 ppp e guardado em `public/sinais/` com o código no nome. Desenho confirmado igual ao do APK.
+
+
+## Revisão pedagógica e jurídica — 03-12-2026
+
+- As perguntas 1–2, 4–12 e 14–25 foram contextualizadas e as explicações reescritas em linguagem clara; as perguntas 3 e 13 permanecem em análise e não devem ser consideradas fechadas.
+- A distribuição das respostas foi equilibrada para A=6/B=6/C=6/D=7. A comparação automática indica zero artigos e zero fórmulas «Segundo o Código» nas explicações; a única resposta correcta ainda identificada como a mais longa é a Q13, cuja categoria está ausente na própria origem APK.
+- Q10 foi ajustada para reflectir a regra geral de não circular a par e a excepção em pista especial, desde que não haja perigo nem embaraço ao trânsito (Código da Estrada, art. 93.º, n.º 1, al. e)).
+- Q11 foi reformulada sem afirmação estatística absoluta sobre jovens; a explicação centra-se na inexperiência e na avaliação dos riscos.
+- Q12 esclarece que os veículos que já circulam na auto-estrada têm prioridade sobre os que entram pelos ramais de acesso (Código da Estrada, art. 73.º, n.º 2).
+- Q14 mantém a definição de ultrapassagem (Código da Estrada, art. 43.º, n.º 1). Q20 mantém a posição para virar à direita, aproximando-se previamente do eixo da via (Código da Estrada, art. 45.º, n.º 2). Q22 exige capacete aprovado, ajustado e apertado (Código da Estrada, art. 87.º, n.º 2). Q25 explica os limites das prerrogativas de veículos em missão urgente (Código da Estrada, art. 65.º).
+- Q3 permanece pendente: o significado da marca longitudinal e a acção associada à resposta «abrandar» necessitam de confirmação no Regulamento de Sinais de Trânsito. Não inventar a interpretação.
+- Q13 permanece pendente: o enunciado original omite a categoria da carta; a imagem da carta não permite inferir a categoria. Não preencher por suposição; aguardar decisão do proprietário.
+- A integração das imagens no código e no catálogo não deve ser repetida. A validação visual final de sinais/imagens fica para o fim da Fase 2. A classificação de duplicações continua na DADOS-086.
