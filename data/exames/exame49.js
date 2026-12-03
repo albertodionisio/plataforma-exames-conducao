@@ -85,7 +85,7 @@ window.EXAMES[49] = [
     "imagem": null,
     "opcoes": [
       "Permitir que o motorista conduza sem pausas quando a viagem é urgente.",
-      "Definir períodos de condução e descanso e, se necessário, dois condutores.",
+      "Fixar tempos de condução e descanso e, se necessário, dois condutores.",
       "Substituir todos os períodos de descanso por paragens para abastecimento.",
       "Fixar apenas uma pausa semanal, independentemente da duração da viagem."
     ],
@@ -114,7 +114,7 @@ window.EXAMES[49] = [
     "enunciado": "Um condutor instala no automóvel um aparelho que detecta radares ou interfere com instrumentos de fiscalização. A instalação é permitida?",
     "imagem": null,
     "opcoes": [
-      "Não; a instalação e utilização desses dispositivos são proibidas.",
+      "Não; estes dispositivos são proibidos.",
       "Sim, se o aparelho estiver desligado durante a condução.",
       "Sim, desde que o veículo pertença a uma empresa de transporte.",
       "É permitido apenas em auto-estradas e fora das localidades."
@@ -130,7 +130,7 @@ window.EXAMES[49] = [
     "imagem": null,
     "opcoes": [
       "Apenas uma advertência verbal, sem apreensão do equipamento.",
-      "Multa e perda do dispositivo, com remoção ou apreensão nos termos legais.",
+      "Multa e apreensão do dispositivo.",
       "A substituição obrigatória do veículo por outro modelo.",
       "A renovação automática da carta após a entrega do aparelho."
     ],
@@ -192,10 +192,10 @@ window.EXAMES[49] = [
     "numero": 13,
     "tema": "Utilização da via de aceleração",
     "dificuldade": "média",
-    "enunciado": "Ao entrar numa auto-estrada por uma via de aceleração, como deve proceder o condutor?",
+    "enunciado": "Um condutor chega a um acesso de auto-estrada e encontra uma via de aceleração. Como deve utilizá-la para entrar no trânsito com segurança?",
     "imagem": null,
     "opcoes": [
-      "Usar a via de aceleração e ajustar a velocidade para entrar com segurança.",
+      "Usar a via de aceleração e ajustar a velocidade.",
       "Parar no início da via, mesmo quando não existe trânsito à frente.",
       "Entrar directamente na via mais à esquerda, sem adaptar a velocidade.",
       "Obrigar os veículos que já circulam a reduzir para lhe dar passagem."
@@ -211,7 +211,7 @@ window.EXAMES[49] = [
     "imagem": null,
     "opcoes": [
       "Mudar para a berma no último momento e travar bruscamente.",
-      "Preparar a saída com antecedência e entrar na via de desaceleração logo que possível.",
+      "Entrar na via de desaceleração logo que possível.",
       "Parar na faixa de rodagem antes de alcançar a saída.",
       "Manter-se na via principal até passar a saída e inverter a marcha."
     ],
@@ -222,7 +222,7 @@ window.EXAMES[49] = [
     "numero": 15,
     "tema": "Auscultadores durante a marcha",
     "dificuldade": "média",
-    "enunciado": "Durante a marcha, um condutor usa auscultadores para ouvir música. É permitido?",
+    "enunciado": "Durante uma viagem, um condutor coloca auscultadores para ouvir música enquanto o veículo está em movimento. Essa utilização é permitida?",
     "imagem": null,
     "opcoes": [
       "Sim, se o volume for baixo e permitir ouvir parte do trânsito.",
@@ -240,7 +240,7 @@ window.EXAMES[49] = [
     "enunciado": "Um condutor pretende manusear continuamente o telemóvel enquanto o veículo está em marcha. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Não o manusear; só são permitidos sistemas sem manuseamento contínuo.",
+      "Não manusear o telemóvel durante a marcha.",
       "Usá-lo apenas quando circula abaixo de 30 km/h.",
       "Manuseá-lo se mantiver uma mão no volante e outra no telefone.",
       "Utilizá-lo apenas em cruzamentos sem sinalização luminosa."
@@ -252,7 +252,7 @@ window.EXAMES[49] = [
     "numero": 17,
     "tema": "Uso do cinto de segurança",
     "dificuldade": "média",
-    "enunciado": "Num automóvel equipado com cintos de segurança, quem deve utilizá-los?",
+    "enunciado": "Num automóvel equipado com cintos de segurança, o condutor transporta três passageiros. Quem deve colocar o cinto antes de iniciar a marcha?",
     "imagem": null,
     "opcoes": [
       "Apenas o condutor e o passageiro da frente.",
@@ -271,7 +271,7 @@ window.EXAMES[49] = [
     "imagem": null,
     "opcoes": [
       "Só o condutor deve usar capacete, se o passageiro for adulto.",
-      "Condutor e passageiro devem usar capacete aprovado, ajustado e apertado.",
+      "Ambos devem usar capacete aprovado e bem ajustado.",
       "O capacete é necessário apenas fora das localidades.",
       "O passageiro pode levar o capacete na mão durante o trajecto."
     ],
@@ -282,7 +282,7 @@ window.EXAMES[49] = [
     "numero": 19,
     "tema": "Sistema de retenção para crianças",
     "dificuldade": "média",
-    "enunciado": "Uma criança de oito anos viaja num automóvel equipado com cintos. Como deve ser protegida?",
+    "enunciado": "Uma família transporta uma criança de oito anos num automóvel equipado com cintos. Que sistema deve instalar para a proteger?",
     "imagem": null,
     "opcoes": [
       "Apenas com o cinto normal de adulto, independentemente da altura.",
@@ -297,7 +297,7 @@ window.EXAMES[49] = [
     "numero": 20,
     "tema": "Lugar da criança no automóvel",
     "dificuldade": "média",
-    "enunciado": "Uma criança com menos de 12 anos é transportada num automóvel. Onde deve viajar em regra?",
+    "enunciado": "Uma criança com menos de 12 anos viaja num automóvel com a família. Em que banco deve ser transportada, em regra?",
     "imagem": null,
     "opcoes": [
       "No banco traseiro, salvo as excepções previstas.",
@@ -331,7 +331,7 @@ window.EXAMES[49] = [
     "imagem": null,
     "opcoes": [
       "Manter sempre a menor velocidade possível, mesmo que bloqueie a via.",
-      "Evitar uma lentidão que cause embaraço injustificado, sem ultrapassar os limites.",
+      "Evitar lentidão que cause embaraço injustificado.",
       "Circular pela berma para permitir que os outros ultrapassem em qualquer local.",
       "Acelerar acima do limite para desfazer rapidamente a fila."
     ],
@@ -377,7 +377,7 @@ window.EXAMES[49] = [
     "opcoes": [
       "Sempre que o condutor prefira não usar a buzina, independentemente das condições.",
       "Apenas quando o veículo está parado numa berma iluminada.",
-      "Com baixa visibilidade por condições ambientais e faróis intermitentes sem encandear.",
+      "Com pouca visibilidade, usando os faróis intermitentemente sem encandear.",
       "Só em auto-estradas, mantendo os máximos permanentemente ligados. "
     ],
     "correta": 2,
