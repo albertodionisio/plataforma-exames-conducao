@@ -4,6 +4,8 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 
 ## Resumo
 
+**Reconciliação de imagens (03-12-2026):** o extracto APK contém 25/25 imagens, sem imagens assinaladas como em branco. O código ESTRADA associa actualmente 11; 14 referências de imagem da origem ainda não estão associadas. A presença de imagem na origem não significa que todas sejam indispensáveis para responder, mas a correspondência deve ser classificada no fecho de sinais/imagens da Fase 2. Não integrar nesta etapa.
+
 | Ponto | Resultado |
 |---|---|
 | Perguntas | 25, na ordem do APK |
