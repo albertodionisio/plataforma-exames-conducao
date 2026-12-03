@@ -3,7 +3,7 @@
   // DEF-002: carregar a preferência de aparência antes de desenhar a aplicação.
   try{var temaInicial=localStorage.getItem("estrada.tema")==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",temaInicial);document.documentElement.style.colorScheme=temaInicial;}catch(e){document.documentElement.setAttribute("data-theme","light");}
   window.addEventListener("storage",function(e){if(e.key==="estrada.tema"){var tema=e.newValue==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",tema);document.documentElement.style.colorScheme=tema;}});
-  var A = window.APP || {}, EX = window.EXAMES || {};
+  var A = window.APP || {}, EX = window.EXAMES_DISTRIBUIDOS || window.EXAMES || {};
   var app = document.getElementById("app");
   var estado = null, timer = null;
   var firebaseApp = null, firebaseAuth = null, firestoreDb = null;
@@ -478,11 +478,26 @@
       // Mantém-se intacto para não apagar dados que não conseguimos interpretar.
     }
   }
+  function ordemNatural(total) {
+    var ordem = [];
+    for (var i = 0; i < total; i++) ordem.push(i);
+    return ordem;
+  }
+  function ordemValida(ordem, total) {
+    if (!Array.isArray(ordem) || ordem.length !== total) return false;
+    var vistos = Object.create(null);
+    for (var i = 0; i < ordem.length; i++) {
+      var indice = ordem[i];
+      if (!Number.isInteger(indice) || indice < 0 || indice >= total || vistos[indice]) return false;
+      vistos[indice] = true;
+    }
+    return true;
+  }
   function guardarEstadoExame() {
     if (!estado || estado.res) return;
     try {
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
-        versao:1, n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp
+        versao:1, n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp, ordem:estado.ordem
       }));
     } catch (e) {
       // A tentativa continua a funcionar mesmo se o navegador bloquear o armazenamento.
@@ -504,6 +519,9 @@
           !Number.isInteger(salvo.i) || salvo.i < 0 || salvo.i >= Q.length ||
           !Number.isFinite(salvo.fim) || !salvo.resp || typeof salvo.resp !== "object" ||
           Array.isArray(salvo.resp)) return { invalido:true };
+      var ordem = Object.prototype.hasOwnProperty.call(salvo, "ordem") ? salvo.ordem.slice() : ordemNatural(Q.length);
+      if (!ordemValida(ordem, Q.length)) return { invalido:true };
+      var perguntas = ordem.map(function (indice) { return Q[indice]; });
       var resp = {};
       Object.keys(salvo.resp).forEach(function (k) {
         var indicePergunta = Number(k), alternativa = salvo.resp[k];
@@ -513,7 +531,7 @@
         }
         resp[indicePergunta] = alternativa;
       });
-      return { n:Number(n), Q:Q, i:salvo.i, fim:salvo.fim, resp:resp, res:null };
+      return { n:Number(n), Q:perguntas, ordem:ordem, i:salvo.i, fim:salvo.fim, resp:resp, res:null };
     } catch (e) {
       return { invalido:true };
     }
@@ -524,7 +542,10 @@
       var salvo = JSON.parse(sessionStorage.getItem("ultima") || "null");
       if (!salvo || !salvo.res || !Array.isArray(EX[salvo.n]) ||
           EX[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
-      estado = { n:salvo.n, Q:EX[salvo.n], i:0, fim:Date.now(), resp:{}, res:salvo.res };
+      var base = EX[salvo.n];
+      var ordem = Array.isArray(salvo.ordem) ? salvo.ordem.slice() : ordemNatural(base.length);
+      if (!ordemValida(ordem, base.length)) return false;
+      estado = { n:salvo.n, Q:ordem.map(function (indice) { return base[indice]; }), ordem:ordem, i:0, fim:Date.now(), resp:{}, res:salvo.res };
       return true;
     } catch (e) { return false; }
   }
@@ -603,7 +624,9 @@
     if (recuperado) {
       estado = recuperado;
     } else {
-      estado = { n:n, Q:Q, i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
+      var ordem = ordemNatural(Q.length);
+      estado = { n:n, Q:ordem.map(function (indice) { return Q[indice]; }), ordem:ordem,
+        i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
     }
     if (restante() <= 0) {
       terminar("tempo");
@@ -676,7 +699,7 @@
     guardar({ n:estado.n, certas:certas, total:estado.Q.length, nota:estado.res.nota });
     try {
       sessionStorage.setItem("ultima", JSON.stringify({
-        n:estado.n, respostas:estado.res.respostas, res:estado.res
+        n:estado.n, respostas:estado.res.respostas, res:estado.res, ordem:estado.ordem
       }));
     } catch (e) {}
     location.hash = "#/resultado";
