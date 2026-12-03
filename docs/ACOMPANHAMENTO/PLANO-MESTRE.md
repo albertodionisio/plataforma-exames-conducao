@@ -45,88 +45,57 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 # Fase 2 — Exames, perguntas, imagens e conteúdo pedagógico
 
-**Objectivo:** tornar o catálogo de 51 exames coerente, juridicamente fundamentado, claro para o candidato e visualmente correcto.
+**Objectivo:** assegurar que os 51 exames são correctos, coerentes, juridicamente fundamentados e integrados num fluxo de avaliação fiável.
 
-### Etapa 2.1 — Validar a redistribuição das 1.275 perguntas (DADOS-084)
-**Estado: EM VALIDAÇÃO DO PROPRIETÁRIO**
+## Autorização actual do proprietário — 03-12-2026
 
-- A redistribuição determinística v2 está implementada: 51 × 25 = 1.275, com manifesto reversível, 807 perguntas com imagem e 468 sem imagem (confirmado no CI do commit `cbfc2af`, run `47092488058`), quotas equilibradas e compatibilidade com tentativas antigas.
-- CI registado como aprovado nos runs 46702621588 e 46702621658; o Preview READY registado no documento é o commit 11c7cb4. Consultar sempre o deployment mais recente antes de testar.
-- **Como executar:** abrir o Preview actual; percorrer o catálogo e abrir exames de diferentes números, incluindo 1, 31 e 51; confirmar que cada exame tem 25 perguntas, que imagens pertencem à pergunta certa, que a ordem não muda durante uma tentativa, que reload/retoma preserva progresso e que uma nova tentativa gera nova ordem; testar submissão e revisão.
-- **Critério de saída:** testes técnicos e validação visual/funcional do proprietário registados; actualizar estado e retirar DADOS-084 das pendências apenas quando todos os critérios estiverem cumpridos.
+O proprietário autorizou a execução de **três tarefas**, nesta ordem:
 
-### Etapa 2.2 — Validar a integração de sinais oficiais (DADOS-082)
-**Estado: EM VALIDAÇÃO DO PROPRIETÁRIO**
+1. Revisão pedagógica, jurídica e de duplicação dos 51 exames.
+2. Reconciliação das tarefas antigas e do conteúdo.
+3. Validação dos planos, tentativas e fluxo completo dos exames.
 
-- Integração e CI foram concluídos para os Exames 39, 40, 41, 42 e 47; houve também quatro correcções pedagógicas confrontadas com o PDF oficial.
-- **Como executar:** no Preview actual, abrir as perguntas afectadas, comparar sinal, enunciado e alternativas com o PDF oficial; verificar carregamento, nitidez, proporções e correspondência; não alterar perguntas fora do âmbito autorizado.
-- **Critério de saída:** confirmação visual/funcional registada pelo proprietário e evidência remota actualizada.
+A integração e redistribuição de sinais/imagens foi expressamente adiada para a parte final da Fase 2. Não executar agora DADOS-079, DADOS-080 ou DADOS-082, nem alterar campos de imagem/sinal durante estas três tarefas. A redistribuição global das 1.275 perguntas (DADOS-084) já está implementada e não deve ser confundida com a integração de sinais.
 
-### Etapa 2.3 — Resolver integração de sinais dos Exames 36, 37 e 39 (DADOS-080)
-**Estado: EM CURSO — reserva ChatGPT-ESTRADA-6**
+## Tarefa 2.1 — Revisão pedagógica, jurídica e de duplicação dos 51 exames
 
-- A integração de 14 campos de imagem, três mapas e nove imagens foi portada para a branch; CI passou no registo anterior.
-- **Como executar:** verificar novamente os ficheiros e o CI no HEAD actual; confirmar visualmente as imagens no Preview; esclarecer a correspondência de J109 na pergunta 11 do Exame 37 e G66 na pergunta 20; executar o auditor oficial do Exame 39; só depois encerrar.
-- **Critério de saída:** correspondências oficiais confirmadas, auditoria oficial aprovada, imagens visíveis, mapa actualizado e confirmação funcional.
-- Não assumir que a frase anterior do proprietário confirmou automaticamente as duas imagens.
+**Estado: EM CURSO — revisão integral por lotes.**
 
-### Etapa 2.4 — Concluir auditoria de sinais dos Exames 1–30 (DADOS-079)
-**Estado: EM CURSO — reserva de outra sessão**
+- Rever enunciado, competência avaliada, alternativas, chave correcta e explicação das 1.275 perguntas; confrontar as respostas legais com o Código da Estrada e os regulamentos aplicáveis.
+- As perguntas devem apresentar situações claras do quotidiano; as explicações ensinam o que fazer e porquê, sem artigos no texto apresentado ao candidato. A fundamentação legal fica nos mapas de rastreabilidade.
+- Distinguir duplicação exacta, repetição semântica da mesma competência e falsos positivos por pontuação, acentuação, imagens ou sinais diferentes. Não tratar os candidatos do auditor como duplicações confirmadas.
+- **Concluídas nesta sessão:** DADOS-069 (Exame 42), DADOS-070 (Exame 43) e DADOS-074 (Exame 47). Os três exames foram reformulados, os mapas actualizados e as validações do CI passaram.
+- **DADOS-086 — Exames 1–30:** a primeira passagem aos 17 grupos de maior confiança identificou 14 grupos de duplicação, 2 falsos positivos e a questão juridicamente defeituosa E23Q3, já corrigida. Foram corrigidos dois grupos da primeira passagem (prevenção de acidentes e seguro obrigatório). Foram também diferenciados três pares exactos identificados na leitura dos ficheiros: E10Q19/E20Q1, E18Q11/E19Q25 e E19Q16/E25Q6. O CI mais recente, run 47098853660, detectou 169 candidatos semânticos ainda por classificar e zero perguntas integralmente iguais; zero candidatos envolvem os Exames 31–51.
+- **Restante trabalho:** concluir a classificação dos 169 candidatos; resolver os grupos confirmados restantes; rever juridicamente as respostas dos exames ainda não auditados; actualizar os mapas e o relatório de duplicações à medida que cada lote é concluído.
+- Não alterar imagens/sinais nesta tarefa. Preservar a rastreabilidade ao APK nos Exames 1–30 e a identidade das perguntas.
 
-- **Como executar quando autorizado:** respeitar a reserva existente; verificar cada pergunta que depende de sinal isolado contra o PDF oficial; substituir apenas correspondências exactas; preservar fotografias, esquemas e placas compostas quando o contexto for essencial; actualizar mapas e validar caminhos.
-- **Critério de saída:** cada sinal confirmado ou mantido com justificação; CI e auditoria aprovados.
-- A reserva está antiga. Não assumir nem editar sem autorização expressa do proprietário.
+## Tarefa 2.2 — Reconciliação das tarefas antigas e do conteúdo
 
-### Etapa 2.5 — Rever qualidade e originalidade dos Exames 1–51
-**Estado: POR FAZER / EM CURSO nas tarefas individuais**
+**Estado: EM CURSO.**
 
-- A estrutura de 51 exames × 25 perguntas está confirmada; isso não certifica a qualidade pedagógica nem a validade jurídica de todas as respostas.
-- **Exames 1–30:** rever juridicamente as respostas e resolver duplicações, preservando a correspondência com o APK. A auditoria e integração de sinais/imagens DADOS-079 ficam adiadas para o final da Fase 2.
-- **Exames 31–51:** rever enunciados, respostas, alternativas e explicações; fundamentar as respostas no Código da Estrada de Moçambique; eliminar perguntas repetidas ou demasiado semelhantes; executar auditor oficial de estilo e validador. Não alterar imagens nem integrar sinais nesta etapa. O Exame 31 é exemplo explícito de conteúdo que não deve ser aprovado apenas por conter 25 perguntas.
-- **Tarefas de conteúdo e duplicações:** DADOS-034 (Exame 33), DADOS-067 a DADOS-078 (reformulações 40–51), DADOS-058 (duplicações 40–51), DADOS-065 (Exame 38) e DADOS-086 (classificação manual dos candidatos APK 1–30). DADOS-062, DADOS-066, DADOS-067, DADOS-068, DADOS-071, DADOS-072, DADOS-073, DADOS-075, DADOS-076, DADOS-077, DADOS-078, DADOS-085 e GER-031 já foram concluídas e documentadas.
-- **Tarefas de sinais adiadas:** DADOS-079 (sinais 1–30), DADOS-080 (sinais 36/37/39) e DADOS-082 (sinais 39/40/41/42/47) só serão retomadas no final da Fase 2, por decisão do proprietário em 03-12-2026. A redistribuição global das perguntas DADOS-084 já está implementada; não confundir com integração de sinais.
-- **DADOS-067 — Exame 40 concluído em 03-12-2026:** 25 situações reformuladas, explicações sem artigos, distribuição A=7/B=6/C=6/D=6 e auditor de estilo sem alertas. Foram preservadas as 20 associações de imagem oficiais que já existiam antes da reformulação; cinco perguntas continuam sem imagem. Não foi feita nova integração ou redistribuição de sinais. CI `Validar exames` run `47093649822` SUCCESS.
-- **DADOS-068 — Exame 41 concluído em 03-12-2026:** 25 situações reformuladas, explicações sem artigos, distribuição A=6/B=6/C=7/D=6; 23 imagens preservadas e duas perguntas sem imagem. Auditor de estilo sem alertas (0 artigos, 0 enunciados curtos, 4 respostas correctas com maior comprimento único). Mapa actualizado, incluindo a correcção da marca R11 na pergunta 21. CI `Validar exames` run `47094300241` SUCCESS.
-- **DADOS-066 — Exame 39 concluído em 03-12-2026:** 25 situações práticas, explicações sem artigos; Q18 avalia a cedência dos velocípedes e Q20 a prioridade aos veículos sobre carris. Mapa actualizado, 12 imagens preservadas e auditor de estilo dentro dos limites (0 artigos, 0 curtas, 6 correctas mais longas). CI `Validar exames` run `47096661380` SUCCESS.
-- **DADOS-072 — Exame 45 concluído em 03-12-2026:** 25 situações reformuladas, explicações sem artigos, distribuição A=6/B=6/C=7/D=6; auditor de estilo sem alertas (2 respostas correctas são a alternativa mais longa, abaixo do limite 6). Temas e ordem preservados; mapa de rastreabilidade actualizado. CI `Validar exames` run `47096661380` SUCCESS.
-- **DADOS-073 — Exame 46 concluído em 03-12-2026:** 25 situações de classificação de veículos; corrigida Q3 para automóvel pesado (peso bruto 3 700 kg). Respostas A=6/B=6/C=6/D=7; auditor de estilo sem alertas. CI `Validar exames` run `47097536373` SUCCESS.
-- **DADOS-077 — Exame 50 concluído em 03-12-2026:** 25 situações de contravenções e procedimentos, explicações sem artigos; respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas. CI `Validar exames` run `47097536373` SUCCESS.
-- **DADOS-078 — Exame 51 concluído em 03-12-2026:** 25 situações de condução, temas desalinhados corrigidos e mapa de Q8/Q9/Q13/Q15 completado; respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas após correcção do falso positivo «artigos». CI `Validar exames` run `47097536373` SUCCESS.
-- **DADOS-071 — Exame 44 concluído em 03-12-2026:** 25 situações reformuladas, explicações sem artigos, distribuição A=6/B=7/C=6/D=6; corrigida a chave da Q15, que apontava para uma alternativa incorrecta. Auditor de estilo sem alertas; mapa actualizado e imagens preservadas. CI `Validar exames` run `47096194546` SUCCESS.
-- **DADOS-076 — Exame 49 concluído em 03-12-2026:** 25 situações reformuladas, explicações sem artigos, distribuição A=7/B=6/C=6/D=6; auditor de estilo sem alertas. Q2 avalia a decisão segura de não conduzir após consumir álcool e Q14 a proibição de marcha-atrás/inversão na auto-estrada. Imagens preservadas e mapa actualizado. CI `Validar exames` run `47096194546` SUCCESS.
-- **DADOS-086 — Classificação manual dos 182 candidatos nos Exames 1–30:** EM CURSO; primeira passagem aos 17 grupos de maior confiança: 14 grupos de duplicação confirmados, 2 falsos positivos por imagens/gestos diferentes e 1 erro jurídico corrigido em E23Q3. Restantes candidatos por classificar; preservar a correspondência com o APK e não alterar imagens/sinais nesta etapa.
-- **DADOS-075 — Exame 48 concluído em 03-12-2026:** 25 situações reformuladas, explicações sem artigos, distribuição A=7/B=6/C=6/D=6; auditor de estilo sem alertas. Q2 trata da reparação de avaria simples necessária à marcha, Q3 da permanência de pessoas fora da faixa, Q8 da distância de colocação e Q9 da orientação vertical do triângulo. Mapa actualizado. CI `Validar exames` run `47096194546` SUCCESS.
-- **Auditoria transversal concluída para 31–51 (DADOS-085):** o CI `Validar exames` run `47096661380` encontrou zero candidatos lexicais restantes nos Exames 31–51 após a classificação manual e as correcções. O mesmo relatório identificou 182 candidatos concentrados nos Exames 1–30 do APK; não são 182 duplicações confirmadas e passam para classificação manual em DADOS-086, preservando a origem e as imagens. O auditor de estilo do run `47097536373` assinala os Exames 2, 5, 12, 14, 16, 20, 26, 28–30, 42 e 47; os Exames 39, 40, 41, 43, 44, 45, 46, 48, 49, 50 e 51 passaram sem alertas.
-- **Como executar:** começar pela versão actual dos exames após DADOS-084; seguir `docs/GUIA-PERGUNTAS.md`; confirmar respostas no Código da Estrada oficial; executar `node scripts/validar-exames.js` e `node scripts/auditar-estilo.js N`; ler perguntas como candidato; actualizar mapas de rastreabilidade; comparar duplicações entre exames. Não alterar imagens/sinais nesta etapa.
-- **Atenção:** respeitar cada reserva em `data/exames/PENDENTE.md`. DADOS-034 e DADOS-079 estão reservadas a outras sessões; DADOS-080 está reservada aos campos de imagem dos Exames 36/37/39, que não devem ser sobrescritos durante correcções de texto. Não assumir tarefas antigas sem autorização. Coordenar as sobreposições Exame 33/39 antes de fechar auditorias globais.
-- **Critério de saída por exame:** 25 perguntas, quatro alternativas, uma resposta correcta fundamentada, explicações adequadas, imagens correctas, auditorias aprovadas, teste funcional e registo de conclusão.
+- Comparar cada entrada de data/exames/PENDENTE.md, PENDENTE.md e HISTORICO.md com os ficheiros reais, mapas, carregamento em index.html, imagens existentes, CI e estado actual da tarefa.
+- Classificar cada tarefa antiga como concluída, parcialmente concluída, obsoleta/duplicada, ainda necessária ou reservada a outra sessão. Corrigir estados e instruções desactualizados; retirar de PENDENTE apenas tarefas comprovadamente concluídas e registar o fecho em HISTORICO.
+- Não apagar reservas válidas nem declarar imagens visualmente confirmadas apenas porque o caminho existe no código.
+- DADOS-069, DADOS-070 e DADOS-074 já foram removidas de PENDENTE e registadas em HISTORICO após CI aprovado. DADOS-086 permanece activa até os candidatos serem classificados e as correcções concluídas.
+- DADOS-079, DADOS-080 e DADOS-082 permanecem adiadas para o final da Fase 2, por decisão do proprietário.
 
-### Etapa 2.6 — Resolver pendências antigas e duplicações
-**Estado: POR FAZER / depende da reconciliação das tarefas existentes**
+## Tarefa 2.3 — Validação dos planos, tentativas e fluxo completo dos exames (FE-015)
 
-- Rever IDs e parciais de `data/exames/PENDENTE.md`, incluindo DADOS-001/002, DADOS-006, DADOS-034, DADOS-069 a DADOS-079 e outras entradas ainda activas. DADOS-062 e DADOS-067 foram retiradas após CI aprovado; GER-031 foi retirada após confirmação do proprietário.
-- Distinguir tarefas já incorporadas no código de tarefas realmente concluídas; comparar commits e ficheiros antes de alterar estados.
-- **Inventário reconciliado em 03-12-2026:** 51 ficheiros de exame e 51 scripts carregados em `index.html`; 50 mapas de rastreabilidade (falta o do Exame 1). Exames 8–30, excepto o Exame 5, têm 25 referências de imagem cada; Exame 1 tem 12/25 e Exame 5 tem 11/25. As notas antigas DADOS-009 a DADOS-031 foram actualizadas quanto à presença no código, sem declarar validação visual. Exames 3 e 5 receberam notas específicas sobre o mapa e as imagens; o Exame 1 permanece com mapa em falta.
-- Tratar sobreposições identificadas entre Exame 33 e Exame 39 apenas com coordenação das sessões que detêm as reservas.
-- **DADOS-085 — Auditoria transversal 31–51 concluída em 03-12-2026:** sobreposições confirmadas eliminadas ou justificadas como competências distintas; zero candidatos lexicais restantes no CI `47096661380`; mapas E31/E32/E35/E38/E39/E48/E49 actualizados. Exames 1–30 e Exame 33 reservado não foram alterados. Os 182 candidatos do bloco APK passaram para DADOS-086.
-- **Critério de saída:** cada ID tem estado verdadeiro; tarefas concluídas removidas e documentadas; tarefas não concluídas mantêm instruções claras e reserva válida.
+**Estado: VALIDAÇÃO AUTOMATIZADA APROVADA; confirmação visual do proprietário pendente.**
 
-### Etapa 2.7 — Validar planos, tentativas e fluxo completo de exame (FE-015)
-**Estado: EM VALIDAÇÃO DO PROPRIETÁRIO**
+- Planos: Free desbloqueia Exames 1–3; Básicos, 1–25; Semanal Completo e Mensal Completo, 1–51. Compatibilidade com assinaturas antigas que registam exams: 50 deve ser preservada.
+- Tentativas: cada nova tentativa gera uma ordem aleatória independente; a associação entre pergunta, imagem, alternativas, resposta correcta e resposta do candidato permanece intacta. Reload/retoma conserva ordem, progresso, respostas e prazo; a revisão pós-submissão respeita a ordem apresentada.
+- CI Validar exames run 47098853660 SUCCESS: testar-fluxo.js confirmou acesso 1–51, compatibilidade legada, ordem aleatória, retoma e revisão; testar-assinaturas.js confirmou os limites e estados dos planos; o validador verificou os 51 ficheiros sem problemas.
+- Falta a confirmação visual/interactiva do proprietário no Preview actualizado. Não foi realizado teste manual de navegador nesta execução.
+- Não alterar preços, duração, período de carência, credenciais, pagamentos Live, regras Firebase publicadas ou produção sem autorização expressa.
 
-- A implementação registada cobre Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada e ordem aleatória por tentativa.
-- **Como executar:** testar no Preview contas/planos Free, Básico e Completo; confirmar acesso ao Exame 25/26/51, retoma após reload, nova tentativa, revisão e preservação de respostas. Testar também o catálogo e a rota directa.
-- **CI actualizado:** `Validar exames` run `47097288464` terminou SUCCESS no commit `1c7733eeb8ba7e323d7a388ac7786f3c4d3ecdb0`. Os testes automatizados de assinaturas e fluxo cobrem Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada, ordem aleatória por tentativa, persistência, retoma, revisão e nova tentativa. Esta evidência confirma a validação automatizada; não substitui a confirmação visual/interactiva do proprietário no Preview.
-- **Critério de saída:** validação visual/funcional do proprietário e CI actualizado, sem falhas relevantes por resolver.
+## Parte final da Fase 2 — Integração e redistribuição de sinais
 
-### Etapa 2.8 — Leitores internos dos documentos (GER-031)
-**Estado: CONCLUÍDA — confirmação do proprietário em 2026-12-03**
+**Estado: ADIADA, por decisão do proprietário em 03-12-2026.**
 
-- O proprietário confirmou que os leitores internos dos Sinais de Trânsito e do Código da Estrada já tinham sido validados anteriormente.
-- A confirmação foi registada em `HISTORICO.md` e `docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md`; GER-031 foi retirada de `PENDENTE.md`.
-- Esta conclusão não inclui integração ou redistribuição de sinais nas perguntas dos exames, que fica adiada para o final da Fase 2.
-
----
+- Retomar apenas depois de concluídas as três tarefas acima.
+- Abrange DADOS-079 (sinais dos Exames 1–30), DADOS-080 (Exames 36/37/39) e DADOS-082 (Exames 39/40/41/42/47), respeitando reservas, mapas, correspondência exacta com o PDF oficial e validação visual.
+- Não confundir esta etapa com DADOS-084: a redistribuição global das 1.275 perguntas já está implementada e validada por CI.
 
 # Fase 3 — Firebase, contas, dados e pagamentos
 
