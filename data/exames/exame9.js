@@ -57,17 +57,17 @@ window.EXAMES[9] = [
   },
   {
     "numero": 4,
-    "tema": "Prevenção rodoviária",
+    "tema": "Prevenção geral de acidentes",
     "dificuldade": "fácil",
-    "enunciado": "São evitáveis os acidentes de viação?",
+    "enunciado": "Um condutor inicia uma viagem numa estrada molhada e com trânsito intenso. Para reduzir a probabilidade de um acidente, que atitude deve adoptar durante a condução?",
     "opcoes": [
-      "Não, porque os acidentes ocorrem por acaso.",
-      "Sim, mas só se o estado das estradas melhorar.",
-      "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
-      "Sim, excepto os causados pelo mau estado dos pneus."
+      "Manter sempre a velocidade máxima permitida para reduzir o tempo de exposição ao risco.",
+      "Confiar na experiência e manter a mesma condução, mesmo quando as condições mudam.",
+      "Adaptar a velocidade e a atenção às condições da via, do veículo e do clima.",
+      "Acelerar quando o trânsito abranda para evitar ficar próximo de outros veículos."
     ],
     "correta": 2,
-    "explicacao": "Os acidentes não são inevitáveis em todos os casos. A condução prudente, o respeito pelas regras e a prevenção ajudam a evitar acidentes e a reduzir as suas consequências.",
+    "explicacao": "A prevenção de acidentes depende de adaptar a condução às condições reais da estrada, do veículo, do tempo e do trânsito. O condutor deve manter atenção e margem de segurança, ajustando a velocidade sempre que necessário.",
     "imagem": {
       "descricao": "Imagem original da pergunta 4 do Exame 9",
       "src": "public/exames/exame9/exame9_4.jpg"
