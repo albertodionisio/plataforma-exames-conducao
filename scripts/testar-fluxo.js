@@ -4,6 +4,9 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
+const appSource = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
+assert.ok(appSource.includes("window.EXAMES_DISTRIBUIDOS"), "A aplicação deve usar a distribuição global das 1.275 perguntas.");
+assert.ok(appSource.includes("ordem:estado.ordem"), "A ordem das perguntas deve ficar persistida na tentativa.");
 
 (async function main() {
   class FakeApp {
