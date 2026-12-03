@@ -73,7 +73,7 @@ window.EXAMES[47] = [
     "opcoes": [
       "A isenção total de responsabilidade do adjudicatário.",
       "A cobrança dos custos da sinalização aos condutores.",
-      "Penalidades por incumprimento das regras de sinalização.",
+      "Penalidades em caso de incumprimento.",
       "A retirada dos sinais permanentes durante toda a obra."
     ],
     "correta": 2,
@@ -116,10 +116,10 @@ window.EXAMES[47] = [
     "enunciado": "Um autocarro utiliza o local de paragem próprio, situado na zona regulada por sinalização temporária. Como se aplica a regra?",
     "imagem": null,
     "opcoes": [
-      "O transporte colectivo também fica sempre impedido de entrar.",
-      "Só pode parar se desligar a sinalização luminosa da obra.",
-      "Pode estacionar durante todo o dia sem qualquer limite.",
-      "Pode usar os locais próprios de paragem previstos para passageiros."
+      "O transporte colectivo fica sempre impedido de entrar.",
+      "Só pode parar se desligar os sinais luminosos.",
+      "Pode estacionar sem limite de tempo.",
+      "Pode parar nos locais próprios de paragem."
     ],
     "correta": 3,
     "explicacao": "O transporte colectivo de passageiros pode usar os locais de paragem próprios situados na zona regulada. Esta é uma excepção específica, não uma autorização para estacionar em qualquer ponto da obra."
@@ -208,7 +208,7 @@ window.EXAMES[47] = [
     "opcoes": [
       "Com uma luz branca na matrícula e uma buzina especial.",
       "Com uma bandeira azul colocada na dianteira.",
-      "Placas retro-reflectoras e faróis amarelos no tejadilho.",
+      "Placas retro-reflectoras e faróis amarelos.",
       "Apenas com os quatro indicadores de direcção ligados."
     ],
     "correta": 2,
@@ -237,7 +237,7 @@ window.EXAMES[47] = [
     "imagem": null,
     "opcoes": [
       "Não tem valor obrigatório por ser temporário.",
-      "Mantém o significado e o valor do sinal correspondente.",
+      "Mantém o mesmo valor do sinal correspondente.",
       "Só vale quando um agente o confirma verbalmente.",
       "Serve apenas como recomendação sem efeito regulamentar."
     ],
@@ -310,7 +310,7 @@ window.EXAMES[47] = [
     "opcoes": [
       "Servem de iluminação permanente para a via.",
       "Substituem o colete reflectivo dos trabalhadores.",
-      "Delimitam e canalizam o trânsito na zona de obras.",
+      "Canalizam o trânsito na zona de obras.",
       "Indicam a velocidade mínima obrigatória da estrada."
     ],
     "correta": 2,
@@ -329,7 +329,7 @@ window.EXAMES[47] = [
       "A largura máxima da faixa de rodagem.",
       "A distância até ao posto de combustível.",
       "A obrigação de parar em todos os cruzamentos.",
-      "Indica a altura livre limitada no troço à frente."
+      "Indica a altura livre limitada."
     ],
     "correta": 3,
     "explicacao": "O pórtico A70 é usado na pré-sinalização e informa que a altura livre disponível está limitada."
@@ -382,7 +382,7 @@ window.EXAMES[47] = [
     "opcoes": [
       "É um equipamento de medição da pressão dos pneus.",
       "É um dispositivo para transportar trabalhadores.",
-      "É um dispositivo complementar de sinalização temporária.",
+      "É um dispositivo complementar de sinalização.",
       "Substitui os documentos de identificação do veículo."
     ],
     "correta": 2,
@@ -401,7 +401,7 @@ window.EXAMES[47] = [
       "Aumentar a velocidade máxima permitida durante os trabalhos.",
       "Autorizar o estacionamento de veículos particulares junto à obra.",
       "Indicar a proximidade de uma passagem de nível antes da obra.",
-      "A75 baliza a mudança de direcção; A76 orienta com seta luminosa."
+      "A75 baliza; A76 orienta com seta luminosa."
     ],
     "explicacao": "O A75 é um atrelado de balizamento que assinala a posição e uma mudança brusca de direcção; o A76 é uma seta luminosa usada para orientar a circulação.",
     "correta": 3
