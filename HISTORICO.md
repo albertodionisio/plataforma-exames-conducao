@@ -413,3 +413,12 @@
 - Mapa actualizado: Q17 inclui a restrição de uso das luzes de nevoeiro e Q18 corresponde à regra do art. 97.º, n.º 2.
 - Distribuição A=7/B=6/C=6/D=6; auditor de estilo no CI: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 0 enunciados curtos.
 - Evidência: GitHub Actions [Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS; validador dos 51 exames sem problemas. O Preview READY conhecido no branch já contém o Exame 43 revisto; não foi feito teste visual novo nesta execução.
+
+
+## 2026-12-03 — Reconciliação documental — Mapa do Exame 1 criado
+
+- Criado docs/referencias-exames/exame1-mapeamento.md, com rastreabilidade das 25 perguntas entre o extracto APK e o código ESTRADA, chaves e imagens actuais.
+- Confirmadas referências legais no Código da Estrada para Q5, Q8, Q9, Q12, Q13, Q18–Q20 e Q22–Q24; referências aos sinais A17, G11, E1, N21, D16, H4, E47 e N34 ficam registadas no Regulamento de Sinais de Trânsito.
+- Q7 mantém correspondência exacta da marca de lomba por confirmar no PDF oficial. As 13 perguntas sem imagem no código ficam assinaladas para reconciliação; as 12 associações existentes foram preservadas.
+- Inventário actualizado: 51 ficheiros de exame e 51 mapas. Nenhuma imagem ou sinal foi alterado; a integração/redistribuição de sinais continua adiada para o final da Fase 2.
+- Evidência: CI Validar exames run 47099273424 SUCCESS no commit b0e68c3.
