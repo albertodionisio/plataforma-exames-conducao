@@ -94,17 +94,21 @@ for (let i = 0; i < perguntas.length; i++) {
   for (let j = i + 1; j < perguntas.length; j++) {
     const a = perguntas[i], b = perguntas[j];
     if (a.ref.split("Q")[0] === b.ref.split("Q")[0]) continue;
+    const palavrasEnunciado = tokens(a.enunciado).size;
+    const palavrasEnunciadoB = tokens(b.enunciado).size;
     const enunciado = jaccard(a.enunciado, b.enunciado);
     const combinado = jaccard(a.enunciado + " " + a.opcoes, b.enunciado + " " + b.opcoes);
-    const score = enunciado * 0.75 + combinado * 0.25;
-    if (score >= 0.58 && enunciado >= 0.38) {
+    const score = enunciado * 0.65 + combinado * 0.35;
+    const enunciadoInformativo = palavrasEnunciado >= 4 && palavrasEnunciadoB >= 4;
+    if ((enunciadoInformativo && score >= 0.62 && enunciado >= 0.42) ||
+        combinado >= 0.72) {
       candidatos.push({ a, b, enunciado, combinado, score });
     }
   }
 }
 candidatos.sort((a, b) => b.score - a.score);
 
-console.log("\nCANDIDATOS A REVISÃO SEMÂNTICA (não são duplicações confirmadas): " + candidatos.length);
+console.log("\nCANDIDATOS A REVISÃO SEMÂNTICA (não são duplicações confirmadas; modelos genéricos de pergunta sobre sinais são filtrados): " + candidatos.length);
 for (const p of candidatos.slice(0, 250)) {
   console.log("- " + p.a.ref + " <> " + p.b.ref +
     " | score=" + p.score.toFixed(3) +
