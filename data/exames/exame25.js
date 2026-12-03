@@ -347,19 +347,19 @@ window.EXAMES[25] = [
     "numero": 20,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Numa estrada com dois sentidos, um condutor pretende virar à direita num cruzamento. Como deve posicionar o veículo antes da manobra?",
+    "enunciado": "Um condutor já se posicionou para virar à direita num cruzamento. Antes de iniciar a manobra, o que deve confirmar?",
     "imagem": {
       "descricao": "Fotografia de uma estrada com trânsito",
       "src": "public/exames/exame25/exame25_20.jpg"
     },
     "opcoes": [
-      "Chegar-se o mais possível para a esquerda.",
-      "Aproximar-se com a devida antecedência do eixo da via.",
-      "Efectuar a manobra de modo a dar a direita à parte central do cruzamento ou entroncamento.",
-      "Aproxima-se com a necessária antecedência do limite direito da faixa de rodagem."
+      "Confirmar que a manobra pode ser feita sem perigo ou embaraço para o trânsito.",
+      "Avançar logo que o indicador de direcção comece a piscar.",
+      "Esperar que os veículos atrás lhe concedam prioridade.",
+      "Entrar na via contrária para completar a curva mais aberta."
     ],
-    "correta": 1,
-    "explicacao": "Para virar à direita numa estrada com dois sentidos, o condutor deve aproximar-se com antecedência do eixo da via e efectuar a manobra deixando à sua esquerda a parte central do cruzamento ou entroncamento."
+    "correta": 0,
+    "explicacao": "Antes de iniciar a mudança de direcção, o condutor deve confirmar que a manobra não cria perigo nem embaraço para o restante trânsito. Sinalizar a intenção não lhe dá prioridade."
   },
   {
     "numero": 21,
