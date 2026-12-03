@@ -104,7 +104,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 9 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-011 — Exame 10
-- Estado: EM CURSO — revisão pedagógica/jurídica realizada; CI e validação visual final pendentes.
+- Estado: EM CURSO — revisão pedagógica/jurídica e CI concluídos; validação visual final e classificação de duplicações pendentes.
 - Conteúdo: data/exames/exame10.js tem 25 perguntas e quatro alternativas preenchidas; docs/referencias-exames/exame10-mapeamento.md actualizado.
 - Reconciliação factual (03-12-2026): as 25 associações imagem.src já existem no código e o script do exame está carregado em index.html. As antigas notas «imagens pendentes» e «não integrado» estão superadas quanto à presença no código; a correspondência visual dos sinais continua para o final da Fase 2.
 - Revisão pedagógica: os 25 enunciados foram contextualizados e as explicações reescritas sem artigos no texto do candidato. Distribuição A=6/B=6/C=6/D=7; zero artigos, zero «Segundo o Código» e zero respostas correctas como únicas mais longas no cálculo local.
