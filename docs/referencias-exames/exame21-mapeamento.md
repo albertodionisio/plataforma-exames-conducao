@@ -11,7 +11,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | Nº | Tema | Enunciado de origem | Chave APK | Imagem de origem | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
 | 1 | Sinalização e regras da via | Ao ligar as luzes, se no painel aparecer o símbolo do farol, com a cor azul, indica que: | A | imagens/exame21/exame21_1.jpg | Pendente | Distrator criado para completar opção vazia. |
-| 2 | Sinalização e regras da via | Quando existe dificuldade na recolha de informação, a velocidade: | B | imagens/exame21/exame21_2.jpg | Pendente | Distrator criado para completar opção vazia. |
+| 2 | Adaptação da velocidade à chuva | Quando a faixa de rodagem está molhada pela chuva, como deve o condutor adaptar a velocidade? | B | imagens/exame21/exame21_2.jpg | Revista | Reduzir a velocidade e aumentar a distância de segurança; distingue-se da dificuldade de recolha de informação em E17Q3. |
 | 3 | Comportamento, prevenção e segurança | Para que aconteçam graves acidentes de trânsito, a fadiga é um dos factores que mais contribuem, sobretudo: | B | imagens/exame21/exame21_3.jpg | Pendente | Quatro alternativas na fonte. |
 | 4 | Circulação e manobras | Nesta situação, posso ultrapassar? | C | imagens/exame21/exame21_4.jpg | Pendente | Quatro alternativas na fonte. |
 | 5 | Comportamento, prevenção e segurança | O condutor dum ciclomotor, pode levar o capacete mal ajustado e apertado? | A | imagens/exame21/exame21_5.jpg | Pendente | Quatro alternativas na fonte. |
@@ -47,3 +47,5 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 DADOS-079 (2026-11-22): a imagem G11 foi substituída pelo recorte vectorial do PDF oficial, página 35, a 600 DPI; corresponde ao sinal de área reservada para automóveis ligeiros.
+
+**Actualização 03-12-2026:** E21Q2 passou a avaliar a adaptação da condução à faixa molhada, diferenciando-se da redução de velocidade por dificuldade na recolha de informação em E17Q3. Imagem preservada.
