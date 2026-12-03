@@ -302,16 +302,16 @@ window.EXAMES[32] = [
     "numero": 20,
     "tema": "Passagens de nível",
     "dificuldade": "difícil",
-    "enunciado": "Uma passagem de nível não tem cancelas nem qualquer sinalização. Antes de a atravessar, o condutor só pode avançar:",
+    "enunciado": "Ao aproximar-se de uma passagem de nível, o condutor vê a barreira começar a descer. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Se vir que outros veículos já estão a atravessar.",
-      "Depois de se certificar de que não se aproxima nenhum veículo ferroviário.",
-      "Se tiver passado um comboio há poucos minutos, porque o seguinte demora.",
-      "Se tiver prioridade pela regra do veículo que se apresenta pela direita."
+      "Acelerar para atravessar antes de a barreira fechar.",
+      "Parar e aguardar até a barreira abrir e a passagem ficar segura.",
+      "Avançar se não vir um comboio naquele momento.",
+      "Desviar-se pela faixa contrária para contornar a barreira."
     ],
     "correta": 1,
-    "explicacao": "Se a passagem de nível não tem protecção nem sinalização, o condutor só pode iniciar a travessia depois de se certificar de que não se aproxima nenhum veículo ferroviário. Ver outros condutores atravessar não garante que seja seguro."
+    "explicacao": "O condutor não deve entrar na passagem de nível enquanto os meios de protecção estiverem atravessados na via ou em movimento. Deve parar e aguardar que a passagem fique livre e segura."
   },
   {
     "numero": 21,
