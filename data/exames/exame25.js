@@ -101,13 +101,13 @@ window.EXAMES[25] = [
       "src": "public/exames/exame25/exame25_6.jpg"
     },
     "opcoes": [
-      "Aumenta a atenção do condutor.",
-      "A condução torna-se perigosa.",
-      "Aumenta a segurança.",
-      "O condutor relaxa-se e conduz melhor."
+      "Abrir a janela e continuar sem fazer uma pausa.",
+      "Aumentar o volume do rádio para se manter desperto.",
+      "Parar num local seguro e descansar antes de retomar a viagem.",
+      "Acelerar para chegar mais depressa ao destino."
     ],
-    "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. A condução torna-se perigosa. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "correta": 2,
+    "explicacao": "Bocejar e perder a concentração são sinais de fadiga. O condutor deve interromper a viagem num local seguro e descansar; abrir a janela ou aumentar o rádio não substitui o repouso."
   },
   {
     "numero": 7,
