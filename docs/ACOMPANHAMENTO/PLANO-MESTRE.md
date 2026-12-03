@@ -48,8 +48,11 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 - Já confirmado pelo proprietário: visualização em telemóvel na vertical e na horizontal.
 - A implementação responsiva está registada em `PENDENTE.md`: ecrãs estreitos, imagens flexíveis, tabelas com scroll interno, cartões de planos, alvos de toque, foco visível e disposição horizontal do exame com imagem.
-- Falta reconciliar os critérios detalhados da FE-001 com a evidência que existe, actualizar `docs/auditorias/interface-movel.md` se necessário e encerrar formalmente a tarefa.
-- **Como executar:** consultar CI e Preview da branch; rever a auditoria móvel e os critérios da FE-001; não voltar a alterar CSS se a validação não revelar defeitos; retirar FE-001 de `PENDENTE.md` e registar conclusão em `HISTORICO.md` e neste histórico de acompanhamento, no mesmo commit.
+- A verificação estática de `styles.css` passou: estrutura CSS equilibrada, viewport, foco visível, alvos de toque, breakpoints 600/360 px, imagens flexíveis, tabelas com scroll interno, orientação horizontal e redução de movimento confirmados. Nenhuma lacuna de CSS foi comprovada; não foi introduzida alteração visual desnecessária.
+- Preview Vercel actual: **READY**, deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`; alias estável `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`.
+- CI Firebase no commit `a018a65b`: SUCCESS, run `47084092860`. O workflow `Validar exames` não foi executado por este commit documental; a última falha conhecida, run `46276241018`, foi executada sobre `origin/main` e falhou no fluxo de acesso ao Exame 42, assunto da FE-015, não numa regra CSS.
+- **Única evidência ainda em falta:** inspecção visual/interactiva da matriz 320, 360, 390 e 600 px e dos componentes enumerados na auditoria (cabeçalho/menu, catálogo, pergunta com imagem, alternativas, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal). A confirmação já existente em telemóvel vertical/horizontal não será repetida.
+- **Como executar:** obter a confirmação visual da matriz em Preview; se não houver defeitos, retirar FE-001 de `PENDENTE.md` e registar a conclusão em `HISTORICO.md` e neste histórico de acompanhamento, no mesmo commit.
 - **Critério de saída:** critérios documentados e confirmados, sem defeitos bloqueadores; FE-001 removida das pendências e conclusão registada.
 - **Fora desta fase:** selector manual Automático/Vertical/Horizontal, reservado à futura APK.
 
@@ -300,7 +303,7 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 ## Próxima acção recomendada
 
-**FE-001 — concluir a matriz de validação e o encerramento documental.** A observação geral em telemóvel vertical e horizontal já foi confirmada pelo proprietário e registada; não repetir essa verificação. Falta confirmar apenas os pontos ainda sem evidência na matriz da auditoria (larguras 320/360/390/600 px e componentes indicados), consultar CI/Preview do estado actual e, se não houver defeitos, fechar FE-001 nos registos. A seguir, avançar pela prioridade de conteúdos do PDF e pelas validações do Preview: DADOS-080/082/084, GER-031 e FE-015, respeitando reservas e sem reabrir implementações já feitas.
+**FE-001 — validação visual final da matriz.** A implementação, a verificação estática e o Preview READY estão confirmados; a observação geral em telemóvel vertical/horizontal já foi validada pelo proprietário. Falta somente confirmar a matriz detalhada de larguras/componentes registada na auditoria. Não há alteração de CSS pendente sem defeito comprovado. Depois dessa confirmação, encerrar FE-001 nos registos e avançar para as validações da Fase 2, respeitando as reservas existentes.
 
 ## Regra de manutenção deste plano
 
