@@ -53,3 +53,6 @@ Conteúdo adaptado das 25 perguntas de `original/extraido/exame16.json`. As 25 i
 DADOS-079 (2026-11-22): a pergunta 23 passou a usar a versão vectorial extraída directamente do PDF oficial a 600 DPI para o sinal F13. Correspondência visual confirmada; a pergunta e as respostas foram preservadas.
 
 **Actualização 03-12-2026:** E16Q6 reformulada para avaliar a antecipação de peões, ciclistas e veículos a entrar/sair da via, distinguindo-se da caracterização geral da intensidade de trânsito em E11Q21. Chave B mantida; imagem preservada.
+
+
+**Actualização 03-12-2026:** E16Q5 passou a avaliar o uso do colete reflector antes de sair do veículo para colocar o triângulo; E11Q5 mantém o equipamento obrigatório que o automóvel deve transportar. Chave C e imagem preservadas.
