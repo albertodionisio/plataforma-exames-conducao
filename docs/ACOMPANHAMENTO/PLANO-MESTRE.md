@@ -9,7 +9,7 @@
 ## Como uma sessão nova deve retomar
 
 1. Abrir o repositório e confirmar a branch `feat/firebase-full-migration` e o último commit directamente no GitHub.
-2. Ler primeiro `INSTRUCOES.md`, depois `docs/ACOMPANHAMENTO/README.md), este plano, `docs/ESTADO-ATUAL.md`, `PENDENTE.md`, `data/exames/PENDENTE.md` e o fim de `HISTORICO.md`. Ler também `REGRAS.md`, `docs/GUIA-PERGUNTAS.md` e `docs/firebase/README.md` quando o trabalho tocar nessas áreas.
+2. Ler primeiro `INSTRUCOES.md`, depois `docs/ACOMPANHAMENTO/README.md`, este plano, `docs/ESTADO-ATUAL.md`, `PENDENTE.md`, `data/exames/PENDENTE.md` e o fim de `HISTORICO.md`. Ler também `REGRAS.md`, `docs/GUIA-PERGUNTAS.md` e `docs/firebase/README.md` quando o trabalho tocar nessas áreas.
 3. Consultar o histórico deste acompanhamento para não repetir trabalho e confirmar os commits referidos.
 4. Escolher apenas uma tarefa livre nos ficheiros `PENDENTE.md`. Respeitar reservas `EM CURSO`; tarefa parada há mais de 24 horas só pode ser assumida com autorização do proprietário.
 5. Antes de editar, reservar a tarefa no GitHub e confirmar a reserva remotamente. Trabalhar em blocos pequenos, testar e publicar.
@@ -299,7 +299,7 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 ## Próxima acção recomendada
 
-**FE-001 — encerramento documental da responsividade Web.** A validação visual em vertical e horizontal já foi confirmada pelo proprietário; falta reconciliar a evidência e fechar a documentação. Depois, avançar para as validações no Preview (GER-031, DADOS-082, DADOS-084 e FE-015), sem reabrir implementação que já está feita.
+**FE-001 — concluir a matriz de validação e o encerramento documental.** A observação geral em telemóvel vertical e horizontal já foi confirmada pelo proprietário e registada; não repetir essa verificação. Falta confirmar apenas os pontos ainda sem evidência na matriz da auditoria (larguras 320/360/390/600 px e componentes indicados), consultar CI/Preview do estado actual e, se não houver defeitos, fechar FE-001 nos registos. A seguir, avançar pela prioridade de conteúdos do PDF e pelas validações do Preview: DADOS-080/082/084, GER-031 e FE-015, respeitando reservas e sem reabrir implementações já feitas.
 
 ## Regra de manutenção deste plano
 
