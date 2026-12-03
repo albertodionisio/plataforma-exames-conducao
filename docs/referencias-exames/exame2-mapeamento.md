@@ -92,3 +92,9 @@ As perguntas 2 (F13, p. 31), 8 (E3, p. 26), 9 (sinal combinado de 120 km/h duran
 - Q11 passou a apresentar uma situação de classificação de veículo, removendo a fórmula «Segundo o Código da Estrada» do enunciado; a definição legal e a referência ao art. 109.º, n.º 1, al. a), permanecem no mapa.
 - A alternativa correcta da Q1 foi encurtada sem perder a regra de facilitar a passagem do veículo prioritário; a explicação conserva a regra completa.
 - A distribuição de respostas mantém-se A=7/B=6/C=6/D=6. A validação CI da revisão aguarda conclusão.
+
+
+## Revisão visual pendente — 03-12-2026
+
+- A Q13 utiliza actualmente o ficheiro G13. A imagem representa uma área reservada a táxis (veículo com identificação de táxi e letra R), enquanto a alternativa correcta está redigida como «parque de estacionamento para táxis». A distinção entre área reservada/paragem e parque de estacionamento deve ser confrontada com o PDF oficial antes de alterar imagem ou alternativa.
+- Não foi alterado o sinal nesta etapa, por decisão do proprietário de adiar a integração/redistribuição de sinais para o final da Fase 2.
