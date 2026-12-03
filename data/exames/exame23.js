@@ -335,7 +335,7 @@ window.EXAMES[23] = [
       "src": "public/exames/exame23/exame23_19.jpg"
     },
     "opcoes": [
-      "Acelerar para impedir que o outro veículo entre à sua frente.",
+      "Acelerar para impedir que o outro veículo entre à sua frente e manter a velocidade até ele desistir da manobra.",
       "Desviar-se o mais possível para a esquerda e não aumentar a velocidade até ser ultrapassado.",
       "Manter a velocidade e deslocar-se para o centro da faixa para proteger a posição.",
       "Mudar de faixa e iniciar também uma ultrapassagem antes de o outro concluir."
