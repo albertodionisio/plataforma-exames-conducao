@@ -1,3 +1,13 @@
+## Revisões adicionais — Exames 16, 20, 21, 24, 26 e 30 — VALIDADAS POR CI (2026-12-03)
+
+- E16Q5: uso do colete reflector antes de sair para colocar o triângulo, distinto do equipamento que o veículo deve transportar em E11Q5.
+- E20Q18: limite de 100 km/h fora das localidades para automóveis ligeiros de passageiros com reboque (art. 33.º, n.º 1), distinto de E15Q24.
+- E21Q2: redução de velocidade e aumento da distância de segurança em faixa molhada, distinto de E17Q3.
+- E24Q25: correcção jurídica para «a menos de 5 metros das passagens», conforme art. 50.º, n.º 1, al. d). E26Q18: proibição nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f).
+- E26Q3: idade mínima de 18 anos para categoria B (art. 130.º, n.º 2, al. b), distinta da sanção por conduzir sem habilitação em E20Q10.
+- E30Q9: automóvel ligeiro da categoria B — peso bruto até 3 500 kg e lotação até nove lugares, incluindo o condutor (arts. 109.º e 127.º), distinto das regras de reboque em E22Q7.
+- Imagens e ordem original das alternativas preservadas. CI `Validar exames` run `47110788332` SUCCESS; 84 candidatos semânticos permanecem, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+
 ## Revisões adicionais de duplicações — Exames 16, 17, 20, 22, 23, 29 e 30 — VALIDADAS POR CI (2026-12-03)
 
 - E16Q6: atenção a peões, ciclistas e veículos a entrar/sair em contexto urbano, distinta da intensidade de trânsito em E11Q21.
@@ -7,7 +17,7 @@
 - E23Q9: condução geral em nevoeiro, distinta da utilização de máximos em E21Q19.
 - E29Q20: cedência a veículo prioritário (art. 66.º, n.º 1); E29Q23: imobilização segura ao abandonar o veículo (art. 49.º, n.º 5); E29Q25: momento/segurança de entrada e saída (arts. 54.º e 55.º).
 - E30Q8: distância de travagem, distinta do campo visual/fadiga em E9Q16. E30Q17: locais onde a marcha-atrás é proibida (art. 48.º, n.º 4), distinta da forma de executar a manobra em E19Q8.
-- Ordem original das alternativas e chaves do APK preservadas; imagens preservadas. CI `Validar exames` run `47110093562` SUCCESS; 93 candidatos semânticos permanecem, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+- Ordem original das alternativas e chaves do APK preservadas; imagens preservadas. CI `Validar exames` run `47110788332` SUCCESS; 93 candidatos semânticos permanecem, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
 
 ## DADOS-025 / DADOS-028 — Diferenciação de duplicações nos Exames 24 e 27 — EM CURSO (2026-12-03)
 
@@ -15,14 +25,14 @@
 - E24Q16 passou a testar peso bruto (tara + carga transportável), enquanto E19Q3 mantém tara (peso do veículo em vazio).
 - E27Q9 passou a testar a função suplementar do airbag; E22Q23 mantém o risco de usar airbag sem cinto.
 - E24 e E27 mantiveram a ordem original das alternativas e as chaves do APK; mapas actualizados e imagens preservadas.
-- CI `Validar exames` run `47110093562` SUCCESS: 106 candidatos semânticos E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+- CI `Validar exames` run `47110788332` SUCCESS: 106 candidatos semânticos E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
 
 ## DADOS-024 — Revisão de duplicações no Exame 23 — EM CURSO (2026-12-03)
 
 - E23Q5 foi reformulada para avaliar limites de motociclos simples (50 km/h dentro e 90 km/h fora das localidades), diferenciando-se dos limites de automóveis ligeiros em E17Q17 (art. 33.º, n.º 1).
 - E23Q7 foi reformulada para avaliar a resposta a nível de líquido de travões abaixo da marca MIN, diferenciando-se da manutenção e substituição periódica do fluido em E25Q8.
 - Imagens preservadas; mapa actualizado; distribuição das respostas correctas A=6/B=8/C=4/D=7.
-- CI `Validar exames` run `47110093562` SUCCESS; auditoria de duplicações reduziu a lista a 111 candidatos semânticos em E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
+- CI `Validar exames` run `47110788332` SUCCESS; auditoria de duplicações reduziu a lista a 111 candidatos semânticos em E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8.
 
 ## DADOS-013 — Complemento pedagógico do Exame 12 — EM CURSO (2026-12-03)
 
@@ -32,7 +42,7 @@
 
 ## FE-015 — Validação automatizada dos planos, tentativas e fluxo completo — VALIDADA POR CI (2026-12-03)
 
-- CI `Validar exames` run `47110093562` SUCCESS.
+- CI `Validar exames` run `47110788332` SUCCESS.
 - Testes confirmaram Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada `exams: 50`, embaralhamento independente por tentativa, persistência de ordem/respostas/progresso/prazo, retoma, revisão pós-submissão e nova ordem na tentativa seguinte.
 - Também passaram validador oficial, auditoria de estilo, identificação de duplicações, testes da barra inferior/PDFs e build Netlify.
 - A confirmação visual/interactiva pelo proprietário continua pendente: o último Preview READY disponível é o commit antigo `c92670c`, não o código validado. Não declarar FE-015 integralmente encerrada até existir Preview actualizado e confirmação manual.
@@ -45,7 +55,7 @@
 - **Exame 32:** E32Q20 reformulada para avaliar a obrigação de parar quando as barreiras da passagem de nível estão atravessadas ou em movimento (art. 67.º, n.º 2), diferenciando-a da passagem sem barreiras em E5Q23.
 - **Exame 13 (DADOS-014):** Q3 passou a avaliar a sinalização antecipada da manobra (art. 23.º, n.º 1), distinguindo-a da cedência de passagem em E39Q19. Q14 mantém a distinção entre planeamento de pausas e resposta imediata à fadiga em E22Q5.
 - Mapas actualizados em `docs/referencias-exames/exame14-mapeamento.md`, `exame25-mapeamento.md`, `exame32-mapeamento.md` e `exame13-mapeamento.md`. Nenhuma imagem ou sinal foi alterado.
-- CI `Validar exames` run `47110093562` SUCCESS após as últimas reformulações de E13Q3 e E25Q20. Sintaxe, validador oficial, auditoria de estilo, auditoria de duplicações, fluxo de planos/tentativas, PDFs e build Netlify passaram.
+- CI `Validar exames` run `47110788332` SUCCESS após as últimas reformulações de E13Q3 e E25Q20. Sintaxe, validador oficial, auditoria de estilo, auditoria de duplicações, fluxo de planos/tentativas, PDFs e build Netlify passaram.
 - Tarefas DADOS-014, DADOS-015, DADOS-026 e DADOS-086 permanecem abertas; a integração/redistribuição de sinais fica para o final da Fase 2.
 
 ## DADOS-014 — Revisão pedagógica e jurídica parcial do Exame 13 — EM CURSO (2026-12-03)
@@ -56,7 +66,7 @@
 - Referências legais registadas no mapa E13. Q23 foi esclarecida: o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013 estabelece a regra geral do banco traseiro; o art. 87.º, n.º 5, al. b), do Código da Estrada prevê a excepção limitada quando o automóvel não dispõe de banco traseiro ou de cintos nesse banco.
 - Sinais/marcas não foram alterados; a validação visual fica para o final da Fase 2.
 - Código: `data/exames/exame13.js`; mapa: `docs/referencias-exames/exame13-mapeamento.md`; relatório: `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
-- Commits de trabalho: `c92670c`, `9405853`, `5f5a5cf`, `ba86d09`, `03b6400`, `eb967e9`. CI `Validar exames` run `47110093562` SUCCESS após as alterações da Q23. A tarefa permanece aberta apenas para a revisão restante e a validação visual dos sinais adiada.
+- Commits de trabalho: `c92670c`, `9405853`, `5f5a5cf`, `ba86d09`, `03b6400`, `eb967e9`. CI `Validar exames` run `47110788332` SUCCESS após as alterações da Q23. A tarefa permanece aberta apenas para a revisão restante e a validação visual dos sinais adiada.
 
 ## DADOS-073 — Revisão pedagógica e jurídica do Exame 46 — CONCLUÍDA (2026-12-03)
 
