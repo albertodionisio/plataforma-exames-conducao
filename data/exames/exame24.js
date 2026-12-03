@@ -185,19 +185,19 @@ window.EXAMES[24] = [
     "numero": 11,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "O condutor do veículo amarelo ao mudar de direcção para a direita, a quem deve ceder a passagem?",
+    "enunciado": "Para mudar de direcção à direita, como deve o condutor posicionar o veículo antes da manobra?",
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 24",
       "src": "public/exames/exame24/exame24_11.jpg"
     },
     "opcoes": [
-      "Apenas aos condutores que se apresentem pela direita.",
-      "Aos que circulam em sentido contrário e pretendam seguir em frente ou mudar de direcção para a esquerda.",
-      "A todos os condutores que circulem pela via transversal.",
-      "Só os condutores que circulam em sentido contrário e sigam em frente"
+      "Aproximar-se da margem esquerda e executar a manobra no trajecto mais curto.",
+      "Aproximar-se, com a devida antecedência, da margem direita e efectuar a manobra no trajecto mais curto.",
+      "Aproximar-se do eixo da via e executar a manobra no trajecto mais longo.",
+      "Manter-se no centro da faixa e ocupar a via contrária."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Aos que circulam em sentido contrário e pretendam seguir em frente ou mudar de direcção para a esquerda. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Para mudar de direcção à direita, o condutor deve aproximar-se, com a necessária antecedência, da margem direita da faixa de rodagem e efectuar a manobra no trajecto mais curto (art. 45.º, n.º 1)."
   },
   {
     "numero": 12,
