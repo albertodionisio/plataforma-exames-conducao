@@ -10,7 +10,6 @@ on:
       - 'public/ajuda/**'
       - 'docs/GUIA-NOMENCLATURA.md'
       - 'scripts/testar-definicoes.js'
-      - 'scripts/build-netlify.js'
       - '.github/workflows/testar-definicoes.yml'
   pull_request:
     paths:
@@ -19,7 +18,6 @@ on:
       - 'public/ajuda/**'
       - 'docs/GUIA-NOMENCLATURA.md'
       - 'scripts/testar-definicoes.js'
-      - 'scripts/build-netlify.js'
       - '.github/workflows/testar-definicoes.yml'
   workflow_dispatch:
 
@@ -42,13 +40,5 @@ jobs:
           node --check public/ajuda/ajuda.js
       - name: Testar estrutura e navegação
         run: node scripts/testar-definicoes.js
-      - name: Construir publicação
-        run: node scripts/build-netlify.js
-      - name: Confirmar inclusão dos ficheiros na publicação
-        run: |
-          test -f dist/public/definicoes/index.html
-          test -f dist/public/definicoes/definicoes.css
-          test -f dist/public/definicoes/definicoes.js
-          test -f dist/public/ajuda/index.html
-          test -f dist/public/ajuda/ajuda.css
-          test -f dist/public/ajuda/ajuda.js
+      - name: Validar configuração de alojamento Vercel
+        run: node -e "JSON.parse(require('fs').readFileSync('vercel.json', 'utf8'))"
