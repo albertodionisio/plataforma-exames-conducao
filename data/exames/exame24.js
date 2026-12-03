@@ -445,10 +445,10 @@ window.EXAMES[24] = [
     "opcoes": [
       "A menos de 50 metros de cruzamentos ou entroncamentos.",
       "A menos de 25 metros para um e outro lado dos cruzamentos ou entroncamentos.",
-      "A menos de 5 metros antes das passagens assinaladas para a travessia de peões e velocípedes.",
+      "A menos de 5 metros das passagens assinaladas para a travessia de peões e velocípedes.",
       "Na faixa de rodagem, em qualquer caso."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. A menos de 5 metros antes das passagens assinaladas para a travessia de peões e velocípedes. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O Código da Estrada proíbe parar ou estacionar a menos de 5 metros das passagens assinaladas para a travessia de peões e velocípedes (art. 50.º, n.º 1, al. d). A distância conta-se em relação à passagem, não apenas antes dela."
   }
 ];
