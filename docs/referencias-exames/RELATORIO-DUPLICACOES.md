@@ -115,19 +115,16 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 **Estado:** primeira passagem concluída apenas para os 17 grupos de maior confiança. Quatro dos 14 grupos de duplicação confirmados já foram reformulados; os outros 10 aguardam correcção. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086, preservando a origem APK e sem alterar imagens/sinais nesta etapa.
 
 
-## Revisão complementar — 03-12-2026 (após CI 47102707698)
+## Revisão complementar — 03-12-2026 (CI 47106982545)
 
-- **E13Q14 / E22Q5 — distinção executada:** E13Q14 passou a avaliar o planeamento de pausas regulares numa viagem longa; E22Q5 continua a avaliar a resposta quando o condutor já sente fadiga/sono. As competências são relacionadas, mas os momentos de decisão são diferentes. Mapa E13 actualizado.
-- **E13Q23 / E23Q20 — distinção mantida:** E13Q23 trata da excepção de transporte no banco dianteiro; E23Q20 passou a avaliar o uso de sistema de retenção homologado e adequado. A Q23 do Exame 13 continua juridicamente pendente pela divergência entre o art. 87.º, n.º 5, al. b), do Código da Estrada e o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013.
-- **E5Q23 / E32Q20 — duplicação semântica resolvida:** E5Q23 mantém a confirmação de que não se aproxima veículo ferroviário numa passagem sem barreiras nem sinalização; E32Q20 passou a avaliar a obrigação de parar quando as barreiras estão atravessadas ou em movimento (art. 67.º, n.º 2).
-- **E12Q13 / E48Q8 — distintas:** E12Q13 pergunta a distância a que o triângulo deve ficar visível (100 m); E48Q8 pergunta a distância mínima de colocação dos dois sinais (30 m, à frente e atrás). Não alterar.
-- **E25Q20 / E33Q14 — distinção executada:** E33Q14 mantém a posição de aproximação ao eixo da via antes de virar à direita; E25Q20 passou a testar a verificação de segurança antes de iniciar a manobra (art. 45.º, n.º 4). O ficheiro reservado E33 não foi alterado.
-- O relatório de CI continua a ser uma triagem lexical: os 124 candidatos dos Exames 1–30 não são 124 duplicações confirmadas. Os três pares cruzados do run 47102707698 foram classificados e os dois duplicados foram diferenciados. A revisão humana tem de considerar enunciado, opções, chave, explicação, competência e origem.
-
-
-### Correcções dos pares cruzados — 03-12-2026
-
-- **E32Q20:** passou a testar a obrigação de parar quando as barreiras da passagem de nível começam a descer; base legal art. 67.º, n.º 2. E5Q23 mantém a verificação de aproximação de veículo ferroviário quando não há barreiras nem sinalização. Mapa E32 actualizado.
-- **E25Q20:** passou a testar a verificação de que uma mudança de direcção não cria perigo ou embaraço ao trânsito (art. 45.º, n.º 4), enquanto E33Q14 mantém a posição de aproximação ao eixo da via (art. 45.º, n.º 2). O Exame 33 reservado não foi alterado. Mapa E25 actualizado.
-- **E12Q13 / E48Q8:** mantidas distintas. A primeira avalia a visibilidade do triângulo a 100 m; a segunda avalia a distância mínima de colocação dos dois sinais (30 m, à frente e atrás), conforme art. 91.º, n.os 2 e 3.
-- **E13Q14 / E22Q5:** E13Q14 agora avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta. Mapa E13 actualizado.
+- **E13Q3 / E39Q19 — distinção executada:** E13Q3 avalia a sinalização antecipada ao entrar numa estrada a partir de acesso particular (art. 23.º, n.º 1); E39Q19 mantém a cedência de passagem ao sair de parque/caminho particular (art. 39.º, n.º 1, al. a). Não são a mesma competência.
+- **E13Q14 / E22Q5 — distinção executada:** E13Q14 avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta.
+- **E13Q23 / E23Q20 — distinção mantida:** E13Q23 trata da excepção de transporte no banco dianteiro; E23Q20 avalia o uso de sistema de retenção homologado e adequado. A Q23 do Exame 13 continua juridicamente pendente pela divergência entre o art. 87.º, n.º 5, al. b), do Código da Estrada e o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013.
+- **E14Q11 / E24Q9 — distinção executada:** E14Q11 avalia o efeito dos problemas de sono na atenção e vigilância; E24Q9 avalia a aptidão para conduzir.
+- **E14Q19 / E29Q1 — distinção executada:** E14Q19 avalia os limites de reboque com carta B (art. 127.º, n.º 1); E29Q1 mantém a identificação dos automóveis ligeiros abrangidos pela categoria B.
+- **E14Q9 — correcção de segurança:** a recomendação antiga de elevar a perna foi substituída por pressão directa sobre a ferida e pedido de ajuda, conforme orientações actuais de primeiros socorros para hemorragia externa intensa.
+- **E5Q23 / E32Q20 — distinção executada:** E5Q23 avalia a verificação de aproximação de veículo ferroviário quando não há barreiras/sinalização; E32Q20 avalia a obrigação de parar quando as barreiras estão atravessadas ou em movimento (art. 67.º, n.º 2).
+- **E12Q13 / E48Q8 — falso positivo confirmado:** a primeira pergunta avalia a visibilidade do triângulo a 100 m; a segunda avalia a distância mínima de colocação dos dois sinais (30 m, à frente e atrás). As regras são complementares, mas distintas (art. 91.º, n.os 2 e 3).
+- **E25Q20 — reformulada:** agora avalia a cedência de passagem a peões que já iniciaram a travessia da via de destino quando o condutor vira à direita (art. 39.º, n.º 1, al. f). O CI deixou de a assinalar como candidata de duplicação com as perguntas sobre posição ou segurança geral da viragem.
+- **CI Validar exames run 47106982545 — SUCCESS:** 116 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 116 duplicações confirmadas. O relatório detecta apenas um par cruzado E12Q13/E48Q8, classificado acima como falso positivo. Não há perguntas integralmente iguais.
+- Nenhuma imagem ou sinal foi alterado nesta revisão. A integração/redistribuição de sinais permanece adiada para o final da Fase 2.
