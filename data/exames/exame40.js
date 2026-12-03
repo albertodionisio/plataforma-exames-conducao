@@ -67,7 +67,7 @@ window.EXAMES[40] = [
     "tema": "E1 — trânsito proibido",
     "dificuldade": "média",
     "enunciado": "Um condutor chega a uma rua onde um sinal proíbe o trânsito nos dois sentidos. Pode entrar se circular devagar e não encontrar veículos?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E1 — trânsito proibido em ambos os sentidos","src":"public/sinais/E1-sinal-pdf-600dpi.png"},
     "opcoes": [
       "Não. O trânsito está proibido nos dois sentidos.",
       "Sim, desde que entre com cuidado e saia pela mesma rua.",
@@ -82,7 +82,7 @@ window.EXAMES[40] = [
     "tema": "E2 — sentido proibido",
     "dificuldade": "média",
     "enunciado": "Um condutor encontra um sinal que proíbe a entrada no sentido em que está orientado. Que decisão deve tomar?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E2 — sentido proibido","src":"public/sinais/E2-sentido-proibido-600dpi.png"},
     "opcoes": [
       "Entrar apenas para deixar um passageiro.",
       "Não entrar pelo sentido proibido.",
@@ -97,7 +97,7 @@ window.EXAMES[40] = [
     "tema": "E8 — proibição de ultrapassar",
     "dificuldade": "média",
     "enunciado": "Numa estrada, um condutor aproxima-se de um sinal que proíbe a ultrapassagem e encontra um automóvel lento à sua frente. Que deve fazer?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E8 — proibição de ultrapassar","src":"public/sinais/E8-proibicao-ultrapassar-600dpi.png"},
     "opcoes": [
       "Ultrapassar se tiver boa visibilidade.",
       "Ultrapassar apenas pela direita.",
@@ -112,7 +112,7 @@ window.EXAMES[40] = [
     "tema": "E12 — limite indicado pelo sinal",
     "dificuldade": "média",
     "enunciado": "Numa estrada, um sinal indica o limite máximo de 80 km/h. O condutor segue a 70 km/h, mas a chuva reduz a aderência. Como deve proceder?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E12 — proibição de exceder 80 km/h","src":"public/sinais/E12-sinal-pdf-600dpi.png"},
     "opcoes": [
       "Acelerar até 80 km/h, porque esse é o valor obrigatório.",
       "Manter pelo menos 80 km/h para não prejudicar o trânsito.",
@@ -127,7 +127,7 @@ window.EXAMES[40] = [
     "tema": "E26 — proibição de voltar à esquerda",
     "dificuldade": "média",
     "enunciado": "Antes de uma intersecção, um condutor encontra um sinal que proíbe virar à esquerda e pretende entrar numa rua desse lado. Que deve fazer?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E26 — proibição de voltar à esquerda","src":"public/sinais/E26-proibicao-voltar-esquerda-600dpi.png"},
     "opcoes": [
       "Virar à esquerda se sinalizar com antecedência.",
       "Virar à esquerda apenas se não houver peões.",
@@ -142,7 +142,7 @@ window.EXAMES[40] = [
     "tema": "E27 — proibição de voltar à direita",
     "dificuldade": "média",
     "enunciado": "Ao aproximar-se de uma intersecção, um condutor vê um sinal que proíbe virar à direita, mas o destino fica desse lado. Qual é a conduta correcta?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E27 — proibição de voltar à direita","src":"public/sinais/E27-proibicao-voltar-direita-600dpi.png"},
     "opcoes": [
       "Não mudar de direcção para a direita nessa intersecção.",
       "Virar à direita se não houver veículos a aproximar-se.",
@@ -157,7 +157,7 @@ window.EXAMES[40] = [
     "tema": "E28 — inversão do sentido de marcha",
     "dificuldade": "média",
     "enunciado": "Um condutor pretende fazer uma inversão do sentido de marcha e encontra um sinal que proíbe essa manobra no local. Que deve fazer?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E28 — proibição de inversão de marcha","src":"public/sinais/E28-proibicao-inversao-noite-600dpi.png"},
     "opcoes": [
       "Inverter a marcha se a estrada estiver livre.",
       "Fazer a manobra apenas em marcha lenta.",
@@ -172,7 +172,7 @@ window.EXAMES[40] = [
     "tema": "E23 — restrição de altura",
     "dificuldade": "média",
     "enunciado": "Um camião com 4,50 m de altura aproxima-se de uma passagem onde o sinal indica uma altura máxima de 4,42 m. Qual é a decisão segura?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal E23 — restrição de altura de 4,42 m","src":"public/sinais/E23-restricao-altura-4-42m-600dpi.png"},
     "opcoes": [
       "Avançar devagar, porque a diferença é pequena.",
       "Não entrar: o camião excede a altura permitida.",
@@ -187,7 +187,7 @@ window.EXAMES[40] = [
     "tema": "E50/E51 — estacionamento e paragem",
     "dificuldade": "média",
     "enunciado": "Um condutor compara dois locais: num está um sinal que proíbe estacionar e noutro um sinal que proíbe parar e estacionar. Qual é a diferença entre as indicações?",
-    "imagem": null,
+    "imagem": {"descricao":"Comparação dos sinais E50 e E51 — estacionamento proibido e paragem/estacionamento proibidos","src":"public/sinais/E50-E51-estacionamento-paragem-proibidos-600dpi.png"},
     "opcoes": [
       "O E50 proíbe parar e o E51 proíbe apenas estacionar.",
       "Ambos permitem parar, mas proíbem deixar o veículo estacionado.",
@@ -217,7 +217,7 @@ window.EXAMES[40] = [
     "tema": "F3 — contornar obstáculo à esquerda",
     "dificuldade": "média",
     "enunciado": "Uma ilha de trânsito está acompanhada por um sinal que indica que o obstáculo deve ser contornado pela esquerda. Por que lado deve o condutor passar?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F3 — contornar obstáculo à esquerda","src":"public/sinais/F3-contornar-obstaculo-esquerda-600dpi.png"},
     "opcoes": [
       "Pelo lado direito, se houver espaço suficiente.",
       "Por qualquer dos lados, conforme o trânsito.",
@@ -232,7 +232,7 @@ window.EXAMES[40] = [
     "tema": "F4 — contornar obstáculo à direita",
     "dificuldade": "média",
     "enunciado": "Ao aproximar-se de uma ilha de trânsito, um condutor encontra um sinal que determina que o obstáculo seja contornado pela direita. Como deve proceder?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F4 — contornar obstáculo à direita","src":"public/sinais/F4-contornar-obstaculo-direita-600dpi.png"},
     "opcoes": [
       "Pelo lado esquerdo, por ser o lado do volante.",
       "Pelo lado direito.",
@@ -247,7 +247,7 @@ window.EXAMES[40] = [
     "tema": "F5/F6 — sentido obrigatório",
     "dificuldade": "média",
     "enunciado": "Numa intersecção, um sinal apresenta uma seta dirigida para a esquerda. Que percurso deve seguir o condutor?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F5 — sentido obrigatório para a esquerda","src":"public/sinais/F5-sentido-obrigatorio-esquerda-600dpi.png"},
     "opcoes": [
       "Seguir em frente e virar à esquerda na rua seguinte.",
       "Escolher entre virar à esquerda ou à direita.",
@@ -262,7 +262,7 @@ window.EXAMES[40] = [
     "tema": "F7 — seguir em frente",
     "dificuldade": "média",
     "enunciado": "Ao chegar a uma intersecção, um condutor encontra um sinal que determina a continuação em frente, mas pretende virar à direita. Qual é a conduta correcta?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F7 — sentido obrigatório para a frente","src":"public/sinais/F7-sentido-obrigatorio-frente-600dpi.png"},
     "opcoes": [
       "Seguir em frente, porque o sinal impõe esse sentido.",
       "Virar à direita se usar o indicador de direcção.",
@@ -277,7 +277,7 @@ window.EXAMES[40] = [
     "tema": "F10 — sentidos obrigatórios possíveis",
     "dificuldade": "média",
     "enunciado": "Ao aproximar-se de uma bifurcação, um condutor encontra um sinal com duas setas em direcções diferentes. O que pode fazer?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F10 — sentidos obrigatórios possíveis","src":"public/sinais/F10-sentidos-obrigatorios-possiveis-600dpi.png"},
     "opcoes": [
       "Seguir obrigatoriamente pelas duas direcções ao mesmo tempo.",
       "Escolher qualquer saída, mesmo que não esteja indicada.",
@@ -292,7 +292,7 @@ window.EXAMES[40] = [
     "tema": "F11 — pista obrigatória para peões",
     "dificuldade": "média",
     "enunciado": "Uma pessoa a pé encontra uma pista própria assinalada para peões. Onde deve continuar a caminhar?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F11 — pista obrigatória para peões","src":"public/sinais/F11-pista-obrigatoria-peoes-600dpi.png"},
     "opcoes": [
       "Na faixa de rodagem, junto aos automóveis.",
       "Na pista especialmente destinada aos peões.",
@@ -307,7 +307,7 @@ window.EXAMES[40] = [
     "tema": "F12 — pista obrigatória para velocípedes",
     "dificuldade": "média",
     "enunciado": "Um ciclista circula numa zona onde existe uma pista própria assinalada para velocípedes. Que deve fazer?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F12 — pista obrigatória para velocípedes","src":"public/sinais/F12-pista-obrigatoria-velocipedes-600dpi.png"},
     "opcoes": [
       "Usar a pista destinada aos velocípedes.",
       "Circular pelo passeio destinado aos peões.",
@@ -322,7 +322,7 @@ window.EXAMES[40] = [
     "tema": "F13 — pista para peões e velocípedes",
     "dificuldade": "média",
     "enunciado": "Um peão e um ciclista encontram uma pista própria assinalada para ambos. Que utilização prevê esta indicação?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F13 — pista obrigatória para peões e velocípedes","src":"public/sinais/F13-sinal-pdf-600dpi.png"},
     "opcoes": [
       "A pista destina-se apenas a automóveis ligeiros.",
       "A pista é exclusiva para peões, sendo proibida a circulação de bicicletas.",
@@ -337,7 +337,7 @@ window.EXAMES[40] = [
     "tema": "F17 — sentido giratório obrigatório",
     "dificuldade": "média",
     "enunciado": "Ao chegar a uma intersecção, um condutor encontra setas que indicam circulação em movimento giratório obrigatório. Como deve proceder?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F17 — sentido obrigatório giratório","src":"public/sinais/F17-sentido-giratorio-obrigatorio-600dpi.png"},
     "opcoes": [
       "Atravessar a intersecção em linha recta, sem seguir as setas.",
       "Inverter o sentido de marcha antes de entrar.",
@@ -352,7 +352,7 @@ window.EXAMES[40] = [
     "tema": "E54/E55 — estacionamento condicionado",
     "dificuldade": "média",
     "enunciado": "Um condutor encontra um sinal de estacionamento condicionado acompanhado de um painel com condições específicas. O que deve verificar antes de deixar o veículo?",
-    "imagem": null,
+    "imagem": {"descricao":"Comparação dos sinais E54 e E55 — estacionamento condicionado","src":"public/sinais/E54-E55-estacionamento-condicionado-600dpi.png"},
     "opcoes": [
       "Apenas se existe espaço livre, ignorando o painel.",
       "As condições indicadas no sinal e no painel complementar.",
@@ -367,7 +367,7 @@ window.EXAMES[40] = [
     "tema": "F14 — via obrigatória para substâncias perigosas",
     "dificuldade": "média",
     "enunciado": "Um veículo transporta substâncias perigosas e aproxima-se de um troço onde existe uma via obrigatória destinada a esse transporte. Que percurso deve seguir?",
-    "imagem": null,
+    "imagem": {"descricao":"Sinal F14 — via obrigatória para veículos que transportam substâncias perigosas","src":"public/sinais/F14-via-obrigatoria-substancias-perigosas-600dpi.png"},
     "opcoes": [
       "Usar a via reservada a esse transporte.",
       "A pista destinada aos peões e velocípedes.",
