@@ -1,3 +1,9 @@
+## DADOS-062 — Equilíbrio da extensão das alternativas do Exame 1 — CONCLUÍDA (2026-12-03)
+
+- Foram reformuladas 17 alternativas apenas na linguagem, preservando enunciados, respostas correctas, índices, sentido jurídico, explicações, imagens e ordem das perguntas.
+- Auditoria de estilo no CI `Validar exames` run `47093649822` SUCCESS: nenhuma resposta correcta é a única alternativa mais longa no Exame 1; as posições e o conteúdo foram preservados.
+- A tarefa foi retirada de `data/exames/PENDENTE.md`. O mapa do Exame 1 e as associações de imagens que ainda carecem de reconciliação pertencem à revisão global de conteúdo/sinais, não a esta tarefa de extensão das alternativas.
+
 ## DADOS-067 — Reformulação pedagógica do Exame 40 — CONCLUÍDA (2026-12-03)
 
 - As 25 perguntas foram reescritas como situações de condução e as explicações passaram a ensinar o comportamento sem citar artigos ou diplomas. As referências legais e a competência avaliada por pergunta permanecem no mapa de rastreabilidade.
