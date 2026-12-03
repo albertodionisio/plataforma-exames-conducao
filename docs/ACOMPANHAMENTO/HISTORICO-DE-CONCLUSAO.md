@@ -120,6 +120,14 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 - Auditor de estilo: 0 artigos, 0 «Segundo o Código», 6 respostas correctas como única alternativa mais longa (limite 6), 0 enunciados curtos; distribuição A=5/B=7/C=7/D=6.
 - Evidência: GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS; auditoria transversal sem candidatos restantes entre os Exames 31–51.
 
+
+### 2026-12-03 — Fase 2 / Etapa 2.5 — DADOS-085 — Auditoria transversal 31–51 — CONCLUÍDA
+
+- A comparação semântica manual e as correcções eliminaram as sobreposições confirmadas nos exames novos; o Exame 33 reservado e os Exames 1–30 do APK não foram alterados.
+- Foram revistas as questões E31Q16; E32Q5/Q7/Q15/Q17/Q22; E35Q5; E38Q16; E39Q18/Q20; E48Q2/Q9; E49Q14. E49Q2 foi mantida por avaliar uma competência diferente do limite legal de álcool.
+- Mapas E31, E32, E35, E38, E39, E48 e E49 actualizados; imagens e sinais não foram integrados nem redistribuídos.
+- CI [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS: zero candidatos lexicais restantes entre os Exames 31–51. Os 182 candidatos concentrados nos Exames 1–30 não são duplicações confirmadas e foram separados para classificação manual em DADOS-086.
+
 ## Registos adicionados após 2026-12-03
 
 As próximas entradas devem ser acrescentadas no topo desta secção, com data, fase/etapa, ID da tarefa, sessão, commit e evidência de validação. Exemplo:
