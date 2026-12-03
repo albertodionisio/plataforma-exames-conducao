@@ -188,7 +188,7 @@ window.EXAMES[13] = [
     "enunciado": "Um automóvel transporta pessoas nos bancos da frente e da retaguarda. Quem deve usar o cinto de segurança?",
     "opcoes": [
       "Apenas o condutor.",
-      "O condutor e todos os passageiros, tanto à frente como atrás.",
+      "O condutor e todos os passageiros.",
       "Apenas os passageiros dos bancos dianteiros.",
       "Apenas os passageiros dos bancos traseiros."
     ],
@@ -243,7 +243,7 @@ window.EXAMES[13] = [
     "opcoes": [
         "Aumentar o volume do rádio para manter a atenção.",
         "Abrir a janela e continuar sem parar.",
-        "Fazer pausas regulares em locais seguros para descansar.",
+        "Fazer pausas regulares para descansar.",
         "Beber álcool para relaxar durante a viagem."
       ],
     "correta": 2,
@@ -315,7 +315,7 @@ window.EXAMES[13] = [
     "opcoes": [
       "Às Delegações Provinciais do INATTER.",
       "À ANE.",
-      "Aos corpos Administrativos ou aos Conselhos Municipais.",
+      "Aos corpos administrativos ou conselhos municipais.",
       "À Policia de trânsito."
     ],
     "correta": 2,
@@ -333,7 +333,7 @@ window.EXAMES[13] = [
     "opcoes": [
       "Aumenta a atenção e melhora a percepção lateral.",
       "Melhora a avaliação das velocidades.",
-      "Pode reduzir o campo de visão e prejudicar a percepção.",
+      "Pode estreitar o campo visual.",
       "Melhora a avaliação das distâncias."
     ],
     "correta": 2,
@@ -350,7 +350,7 @@ window.EXAMES[13] = [
     "enunciado": "Durante o dia, um veículo avaria e fica imobilizado na faixa de rodagem, sem ser visível a 100 metros. Onde devem ser colocados os sinais de pré-sinalização?",
     "opcoes": [
       "À frente e a retaguarda do veículo, a uma distância de 10 metros.",
-      "À frente e a retaguarda do veículo, a uma distância não inferior a 30 metros.",
+      "À frente e atrás, a pelo menos 30 metros.",
       "Só um pela retaguarda do veículo, a uma distância de 50 metros.",
       "Não é necessário colocá-lo nesta situação."
     ],
@@ -367,7 +367,7 @@ window.EXAMES[13] = [
     "dificuldade": "fácil",
     "enunciado": "Numa estrada sem passeio nem berma utilizável, os peões precisam de circular pela faixa de rodagem. Como devem proceder?",
     "opcoes": [
-      "Podem circular com prudência, o mais próximo possível do limite da via e pelo lado direito, salvo se isso comprometer a segurança.",
+      "Com prudência, junto ao limite e pelo lado direito, salvo risco.",
       "Podem ocupar o centro da faixa de rodagem, desde que caminhem devagar.",
       "Devem circular sempre pelo lado esquerdo, mesmo quando isso comprometa a segurança.",
       "Só podem entrar na faixa de rodagem para atravessar."
@@ -404,7 +404,7 @@ window.EXAMES[13] = [
     "enunciado": "É permitido que uma criança de 6 anos viaje no banco da frente de um automóvel?",
     "opcoes": [
       "Não, em nenhum caso.",
-      "Sim, se não tiver bancos ou cintos de segurança na retaguarda.",
+      "Sim, se não houver banco traseiro ou cintos atrás.",
       "Sim, mesmo que não utilize cinto de segurança.",
       "Sim, sempre que utilize o cinto de segurança"
     ],
