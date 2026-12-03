@@ -2,14 +2,14 @@
 
 **Data:** 03-12-2026  
 **Âmbito:** 51 exames × 25 perguntas = 1.275 perguntas.  
-**Evidência CI:** GitHub Actions `Validar exames`, run `47097536373`, SUCCESS.
+**Evidência CI mais recente:** GitHub Actions `Validar exames`, run `47108691969`, SUCCESS. O run `47097536373` é a linha de base inicial.
 
 ## Resultado automatizado
 
 - A comparação de perguntas completas (enunciado e quatro alternativas) não encontrou grupos de texto bruto integralmente iguais.
-- O comparador de semelhança encontrou **182 pares/candidatos** para revisão humana. Muitos pertencem aos Exames 1–30, provenientes do APK de referência; vários têm similaridade normalizada de 1,000 e diferem apenas em pontuação, acentuação ou pequenas alterações de redacção.
+- O primeiro CI encontrou **182 pares/candidatos** para revisão humana; o CI mais recente reduziu a lista para **106 candidatos**. Muitos pertencem aos Exames 1–30, provenientes do APK de referência; vários têm similaridade normalizada de 1,000 e diferem apenas em pontuação, acentuação ou pequenas alterações de redacção.
 - Depois das correcções de conteúdo nos Exames 31–51, o auditor encontrou **zero candidatos lexicais envolvendo os Exames 31–51**.
-- Estes resultados não provam ausência de duplicações semânticas. Perguntas com redacção diferente podem avaliar exactamente a mesma competência; os 132 candidatos mais recentes não devem ser tratados automaticamente como duplicações confirmadas.
+- Estes resultados não provam ausência de duplicações semânticas. Perguntas com redacção diferente podem avaliar exactamente a mesma competência; os 106 candidatos actuais não devem ser tratados automaticamente como duplicações confirmadas.
 
 ## Sobreposições revistas nos Exames 31–51
 
@@ -45,12 +45,12 @@ A auditoria continua a assinalar, entre outros, os seguintes grupos que exigem d
 - E17Q16 e E25Q19 — gesto de paragem do operador de obras; duplicação confirmada, adiada para o fecho de sinais/imagens.
 - E17Q17 e E23Q5 — limites de velocidade; resolvido (automóveis ligeiros 60/120 vs motociclos simples 50/90).
 - E19Q3 e E24Q16 — tara/peso bruto; resolvido (tara = peso em vazio vs peso bruto = tara + carga transportável).
-- E20Q19 e E23Q3 — definição de estacionamento.
+- E20Q19 e E23Q3 — falso positivo: E20Q19 define estacionamento; E23Q3 avalia o posicionamento do veículo ao estacionar.
 - E22Q7 e E24Q14 — reboque na categoria B; resolvido (reboque até 750 kg vs condições quando excede 750 kg).
 - E22Q23 e E27Q9 — airbag/cinto; resolvido (risco de utilização sem cinto vs função suplementar do airbag).
 - E23Q7 e E25Q8 — fluido dos travões; resolvido (nível abaixo de MIN vs manutenção/substituição periódica).
-- E26Q11 e E28Q9 — sinais do agente regulador de trânsito.
-- E29Q2 e E30Q5 — identificação de sinal de trânsito.
+- E26Q11 e E28Q9 — falso positivo: imagens/gestos do agente regulador diferentes.
+- E29Q2 e E30Q5 — falso positivo: sinais de trânsito diferentes.
 
 ## Classificação manual e correcções confirmadas — 03-12-2026
 
@@ -112,7 +112,7 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 
 - **Clusters de transporte de crianças:** E12Q10 mantém a regra geral para crianças com menos de 3 anos no banco dianteiro; E23Q23 passou a testar especificamente o airbag frontal activo com cadeira virada para a retaguarda. E13Q23 mantém a regra de colocação de criança de 6 anos no banco dianteiro quando se verifica a excepção legal; E23Q20 passou a testar a obrigação de manter um sistema de retenção homologado e adequado. As quatro imagens originais foram preservadas; mapa E23 actualizado.
 
-**Estado:** primeira passagem concluída apenas para os 17 grupos de maior confiança. Quatro dos 14 grupos de duplicação confirmados já foram reformulados; os outros 10 aguardam correcção. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086, preservando a origem APK e sem alterar imagens/sinais nesta etapa.
+**Estado:** primeira passagem concluída para os 17 grupos de maior confiança. Após reclassificação, existem 13 grupos de duplicação real: 12 já diferenciados por reformulação e 1 grupo de sinais (E17Q16/E25Q19) adiado para o final da Fase 2. Três pares são falsos positivos e um erro jurídico (E23Q3) foi corrigido. Dos 182 candidatos iniciais, 106 continuam sinalizados pelo CI e aguardam classificação manual em DADOS-086; não são duplicações confirmadas.
 
 
 ## Revisão complementar — 03-12-2026 (CI 47108691969)
@@ -132,5 +132,5 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 - **E12Q12 / E25Q21 — falso positivo:** E12Q12 avalia os primeiros socorros perante pessoa inconsciente; E25Q21 avalia o reconhecimento/definição do estado de inconsciência. Não são a mesma pergunta.
 - **E12Q13 / E48Q8 — falso positivo:** visibilidade do triângulo a 100 m vs distância mínima de colocação dos sinais de 30 m à frente e atrás (art. 91.º, n.os 2 e 3).
 - **E17Q16 / E25Q19:** continuam pendentes de validação de sinais/gestos de operador de obras, adiados para o final da Fase 2; não alterar imagens agora.
-- **CI Validar exames run 47108691969 — SUCCESS:** 106 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 111 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
+- **CI Validar exames run 47108691969 — SUCCESS:** 106 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 106 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
 - Nenhuma imagem ou sinal foi alterado nesta revisão. A integração/redistribuição de sinais permanece adiada para o final da Fase 2.
