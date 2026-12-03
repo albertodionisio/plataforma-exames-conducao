@@ -5,7 +5,7 @@ window.EXAMES[20] = [
     "numero": 1,
     "tema": "Álcool, substâncias e comportamento",
     "dificuldade": "média",
-    "enunciado": "Fumar enquanto conduz...",
+    "enunciado": "Um condutor procura acender um cigarro enquanto segue na via. Qual é a decisão mais segura?",
     "imagem": {
       "descricao": "Imagem original da pergunta 1 do Exame 20",
       "src": "public/exames/exame20/exame20_1.jpg"
