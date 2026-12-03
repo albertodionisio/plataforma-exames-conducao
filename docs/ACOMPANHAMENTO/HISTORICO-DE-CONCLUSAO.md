@@ -1,3 +1,10 @@
+## DADOS-067 — Exame 40 reformulado — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram convertidas em situações de condução, sem artigos no texto apresentado ao candidato; o mapa mantém a rastreabilidade normativa.
+- Respostas correctas: A=7/B=6/C=6/D=6; auditor de estilo reportou zero artigos, zero «Segundo o Código», zero respostas correctas como única alternativa mais longa e zero enunciados curtos.
+- As imagens permaneceram inalteradas; a integração de sinais continua adiada para o final da Fase 2.
+- CI `Validar exames` run `47093649822` SUCCESS; a conclusão de DADOS-067 não encerra a revisão de duplicações de todos os 51 exames.
+
 # Histórico de conclusão — ESTRADA-JB
 
 Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e validadas. Não é uma lista de tarefas abertas. Uma etapa só entra aqui quando existe evidência verificável e, quando exigido, confirmação do proprietário.
