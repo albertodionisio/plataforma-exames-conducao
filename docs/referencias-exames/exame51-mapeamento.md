@@ -72,3 +72,9 @@ Extraídas de `original/referencia/sinais.pdf`, a 600 ppp e sem a legenda (a leg
 | 24 | M2 Paragem obrigatória (Quadro XII) | 52 | `public/sinais/M2-paragem-obrigatoria-pdf.png` |
 
 Os recortes listados são um registo histórico da extracção de sinais; não estão ligados às perguntas da versão actual. Após a revisão de duplicações, as referências visuais antigas das perguntas 2, 14, 16, 19 e 24 foram removidas; todas as perguntas actuais usam `imagem: null`.
+
+## Revisão pedagógica — 03-12-2026
+
+- As 25 perguntas e explicações foram reformuladas como situações de condução; artigos e referências normativas permanecem apenas neste mapa.
+- Corrigidos temas desalinhados e completada a rastreabilidade das Q8, Q9, Q13 e Q15.
+- Distribuição das respostas correctas: A=7/B=6/C=6/D=6; auditor local sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos.
