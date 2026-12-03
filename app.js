@@ -604,7 +604,8 @@
       return;
     }
     if (!temAcesso(n)) {
-      app.innerHTML = "<h1>Exame " + n + "</h1><div class='card'><p>Este exame está bloqueado e exige um plano Básico ou Completo.</p>" +
+      var planoNecessario = n > 25 ? "Completo" : "Básico ou Completo";
+      app.innerHTML = "<h1>Exame " + n + "</h1><div class='card'><p>Este exame está bloqueado e exige um plano " + planoNecessario + ".</p>" +
         "<p><a class='btn' href='#/planos'>Consultar planos</a> <a class='btn sec' href='#/exames'>Voltar aos exames</a></p></div>";
       return;
     }
