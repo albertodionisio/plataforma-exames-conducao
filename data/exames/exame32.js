@@ -63,18 +63,18 @@ window.EXAMES[32] = [
   },
   {
     "numero": 5,
-    "tema": "Paragem em auto-estrada",
+    "tema": "Saída de auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Depois de falhar a saída, um condutor decide parar na berma da auto-estrada para consultar o mapa. Pode fazê-lo?",
+    "enunciado": "Depois de percorrer uma auto-estrada, um condutor pretende sair na próxima saída e vê uma via de desaceleração. Como deve preparar a manobra?",
     "imagem": null,
     "opcoes": [
-      "Sim, se ligar os quatro indicadores de mudança de direcção.",
-      "Sim, se permanecer fora da faixa de rodagem por poucos minutos.",
-      "Não; só pode parar ou estacionar nos locais especialmente destinados a esse fim.",
-      "Sim, desde que não impeça a entrada de outros veículos."
+      "Parar na faixa principal e esperar que a saída fique livre.",
+      "Mudar para a faixa de saída apenas no último momento, sem sinalizar e sem verificar os veículos atrás.",
+      "Ocupar com antecedência a via mais à esquerda e entrar na via de desaceleração logo que possível.",
+      "Usar a berma como via de saída quando houver trânsito intenso."
     ],
     "correta": 2,
-    "explicacao": "Nas auto-estradas, é proibido parar ou estacionar, mesmo fora das faixas de rodagem, salvo nos locais especialmente destinados a esse fim. O condutor deve continuar até uma área de serviço ou outro local autorizado."
+    "explicacao": "Para sair de uma auto-estrada, o condutor deve preparar a manobra com antecedência, ocupar a via mais à esquerda e entrar na via de desaceleração logo que possível. Não deve sair directamente pela berma."
   },
   {
     "numero": 6,
@@ -95,16 +95,16 @@ window.EXAMES[32] = [
     "numero": 7,
     "tema": "Prioridade em intersecção não sinalizada",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento sem sinais de prioridade, dois veículos aproximam-se ao mesmo tempo. Um deles apresenta-se pela direita do outro. Quem deve passar primeiro?",
+    "enunciado": "Num cruzamento sem semáforos nem sinais de prioridade, um condutor aproxima-se ao mesmo tempo que outro veículo surge pela sua direita. Quem deve passar primeiro?",
     "imagem": null,
     "opcoes": [
-      "O veículo que circular a maior velocidade.",
-      "O veículo que tiver maior dimensão.",
-      "O condutor que buzinar primeiro.",
-      "O condutor que se apresenta pela direita."
+      "O veículo que se apresenta pela esquerda, por estar mais perto da saída.",
+      "O veículo de maiores dimensões, porque precisa de mais espaço para atravessar.",
+      "O condutor que buzinar primeiro, mesmo que não tenha prioridade de passagem.",
+      "O veículo que vem da direita, se a passagem estiver livre."
     ],
     "correta": 3,
-    "explicacao": "Nas intersecções não sinalizadas, a prioridade pertence aos condutores que se apresentam pela direita, depois de tomadas as precauções necessárias. A velocidade ou a dimensão dos veículos não altera essa regra."
+    "explicacao": "Num cruzamento sem sinalização especial, a prioridade pertence ao veículo que se apresenta pela direita. Quem tem prioridade deve continuar com prudência, e os outros devem abrandar ou parar para lhe permitir a passagem."
   },
   {
     "numero": 8,
@@ -221,16 +221,16 @@ window.EXAMES[32] = [
     "numero": 15,
     "tema": "Veículo prioritário perante sinal vermelho",
     "dificuldade": "média",
-    "enunciado": "Uma ambulância em serviço urgente aproxima-se de um semáforo vermelho, com os sinais sonoros e luminosos activos. O que deve fazer o condutor?",
+    "enunciado": "Uma ambulância em serviço urgente aproxima-se de um semáforo vermelho com sirene e luzes ligadas. O que deve fazer o condutor da ambulância antes de atravessar?",
     "imagem": null,
     "opcoes": [
-      "Suspender a marcha e só avançar depois de tomar as precauções necessárias.",
-      "Avançar sem reduzir, porque tem prioridade de passagem.",
-      "Aguardar sempre que o semáforo fique verde, sem poder prosseguir antes.",
-      "Desligar os sinais de emergência e atravessar sem parar."
+      "Imobilizar-se primeiro e só prosseguir depois de verificar que a travessia é segura.",
+      "Atravessar sem reduzir, porque os sinais de emergência anulam o semáforo.",
+      "Desligar a sirene e aguardar sempre que o semáforo fique verde.",
+      "Avançar imediatamente se não houver outros veículos visíveis."
     ],
     "correta": 0,
-    "explicacao": "Mesmo em serviço urgente, o condutor de um veículo prioritário não pode pôr os outros utentes em perigo. Deve suspender a marcha perante o vermelho e só prosseguir depois de tomar as devidas precauções."
+    "explicacao": "Mesmo em missão urgente, o condutor deve suspender a marcha perante o sinal vermelho. Só pode prosseguir depois de tomar as precauções necessárias para não pôr os outros utentes em perigo."
   },
   {
     "numero": 16,
@@ -333,18 +333,18 @@ window.EXAMES[32] = [
   },
   {
     "numero": 22,
-    "tema": "Peões",
+    "tema": "Atravessamento seguro da faixa pelo peão",
     "dificuldade": "média",
-    "enunciado": "Junto a uma passagem de peões sem semáforo nem agente, um peão já começou a atravessar. O condutor deve:",
+    "enunciado": "Um peão pretende atravessar uma estrada fora de uma passagem marcada. Antes de entrar na faixa de rodagem, que deve verificar para evitar um acidente?",
     "imagem": null,
     "opcoes": [
-      "Manter a velocidade e buzinar, porque o peão deve esperar que a via fique livre para ele.",
-      "Abrandar ligeiramente e passar antes do peão, se tiver espaço livre para o fazer.",
-      "Parar só se o peão fizer sinal com a mão a pedir passagem ao condutor.",
-      "Reduzir a velocidade e parar, para deixar passar os peões que iniciaram a travessia."
+      "Se o passeio do outro lado está livre, mesmo sem observar os veículos.",
+      "Se consegue atravessar rapidamente, sem avaliar a distância dos veículos.",
+      "Se os veículos atrás dele estão a circular com velocidade constante.",
+      "Se a distância e a velocidade dos veículos permitem atravessar sem perigo."
     ],
     "correta": 3,
-    "explicacao": "Numa passagem para peões em que a circulação não está regulada por semáforo nem por agente, o condutor deve reduzir a velocidade e parar para deixar passar os peões que já iniciaram a travessia. Não é preciso que o peão peça passagem."
+    "explicacao": "Antes de atravessar, o peão deve observar a distância a que os veículos se encontram e a velocidade a que circulam. Só deve iniciar a travessia quando puder fazê-la sem risco e deve concluí-la sem demora."
   },
   {
     "numero": 23,
