@@ -395,7 +395,7 @@ window.EXAMES[5] = [
     "numero": 25,
     "tema": "Sinais sonoros",
     "dificuldade": "média",
-    "enunciado": "Ao conduzir dentro de uma localidade, o condutor pretende avisar outro veículo com o sinal sonoro. Em que situação é permitido utilizá-lo?",
+    "enunciado": "Na localidade, um condutor encontra o sinal E25, que termina a proibição de sinais sonoros. Em que situação pode utilizar a buzina?",
     "imagem": {
       "descricao": "Sinal E25 «Fim de proibição de sinais sonoros» (ilustra o tema, como no exame original)",
       "src": "public/sinais/E25-fim-proibicao-sinais-sonoros.png"
