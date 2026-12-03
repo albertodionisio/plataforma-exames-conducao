@@ -95,19 +95,19 @@ window.EXAMES[16] = [
     "numero": 6,
     "tema": "Características da condução urbana",
     "dificuldade": "fácil",
-    "enunciado": "A condução urbana caracteriza-se essencialmente por quê?",
+    "enunciado": "Na condução urbana, que situação exige especial atenção do condutor?",
     "imagem": {
       "descricao": "Trânsito intenso numa rua urbana com vários veículos e peões.",
       "src": "public/exames/exame16/exame16_6.jpg"
     },
     "opcoes": [
-      "Pela abundância de sinais luminosos.",
-      "Pela grande intensidade de trânsito.",
-      "Pela ausência de regras de trânsito.",
-      "Pela pouca presença de peões."
+      "A presença constante de peões, ciclistas e veículos a entrar ou sair da via.",
+      "A ausência de cruzamentos e de mudanças de direcção.",
+      "A possibilidade de manter sempre a velocidade máxima permitida.",
+      "A inexistência de veículos estacionados junto à faixa de rodagem."
     ],
     "correta": 1,
-    "explicacao": "Nas localidades existe normalmente maior concentração de veículos, cruzamentos, peões, paragens e mudanças de direcção. O condutor precisa de observar continuamente o ambiente e adaptar a velocidade."
+    "explicacao": "Na condução urbana, o condutor deve antecipar a presença de peões, ciclistas, veículos estacionados e entradas/saídas de vias, mantendo atenção e velocidade adequadas."
   },
   {
     "numero": 7,
