@@ -437,18 +437,18 @@ window.EXAMES[29] = [
     "numero": 25,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Sempre que o veículo esteja parado ou estacionado do lado esquerdo da faixa de rodagem...",
+    "enunciado": "Quando podem os passageiros entrar ou sair de um veículo?",
     "imagem": {
       "src": "public/exames/exame29/exame29_25.jpg",
       "descricao": "Imagem original da pergunta 25 do Exame 29"
     },
     "opcoes": [
-      "Os passageiros devem entrar e sair pelo lado direito do veículo.",
-      "Os passageiros não podem sair do veículo.",
-      "Os passageiros devem entrar e sair pelo lado esquerdo do veículo.",
-      "O condutor deve entrar e sair pelo lado esquerdo do veículo."
+      "Enquanto o veículo ainda circula a baixa velocidade.",
+      "Sempre que o veículo esteja parado em fila de trânsito, mesmo sem segurança.",
+      "Depois de o veículo estar completamente parado e quando a abertura da porta não constitua perigo.",
+      "Apenas depois de o motor ser desligado, independentemente do local."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Os passageiros devem entrar e sair pelo lado esquerdo do veículo. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "É proibido entrar ou sair antes de o veículo estar completamente parado (art. 54.º, n.º 1). O condutor e os passageiros também devem confirmar que abrir a porta ou sair não constitui perigo para si nem para os outros utentes (art. 55.º, n.º 5)."
   }
 ];
