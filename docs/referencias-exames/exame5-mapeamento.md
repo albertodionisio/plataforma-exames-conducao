@@ -211,12 +211,13 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 ### Pergunta 17 — Segurança rodoviária
 
 - **APK:** «A maioria dos acidentes de trânsito são devidos...» (exame5, pergunta 17).
+- **Enunciado ESTRADA (revisto):** «Entre os factores que podem contribuir para acidentes, qual está directamente ligado ao comportamento do condutor?»
 - **Imagem no APK:** Fotografia: camioneta vermelha danificada (exame5_17.jpg).
 - **Imagem no ESTRADA:** Não usada: ilustrativa.
 - **Resposta certa no APK:** A) Às pessoas.
-- **Resposta certa no ESTRADA:** B) Às pessoas (factor humano).
+- **Resposta certa no ESTRADA:** B) Ao comportamento do condutor (factor humano).
 - **Alternativas:** as 4 do APK, com adaptação leve.
-- **Base:** Não consta do Código. Afirmação geral do original (factor humano).
+- **Base:** Não consta do Código. Conceito geral de segurança rodoviária; o enunciado foi ajustado para não fazer uma afirmação estatística sem fonte.
 - **Também no APK:** a mesma pergunta e resposta aparecem no exame 28 do APK. Quem fizer esse exame deve evitar repeti-la.
 
 ### Pergunta 18 — Carta de condução
