@@ -60,3 +60,37 @@ A auditoria continua a assinalar, entre outros, os seguintes grupos que exigem d
 4. Não alterar integração de sinais/imagens nesta etapa; DADOS-079, DADOS-080 e DADOS-082 continuam adiadas para o final da Fase 2.
 
 **Estado:** auditoria automatizada concluída; reconciliação semântica manual dos candidatos dos Exames 1–30 em curso.
+
+
+## Classificação manual — primeira passagem nos candidatos APK (03-12-2026)
+
+Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo relatório. A semelhança lexical foi confirmada comparando enunciado, alternativas, chave, explicação e, quando aplicável, imagem.
+
+### Duplicações confirmadas
+
+- **Prevenção de acidentes:** E9Q4, E12Q2, E27Q4 e E23Q19 — mesmo enunciado e mesma competência.
+- **Seguro obrigatório de responsabilidade civil:** E10Q11, E23Q6 e E24Q13 — mesma obrigação e mesma resposta.
+- **Transporte de criança com menos de 3 anos no banco dianteiro:** E12Q10 e E23Q23 — mesma regra.
+- **Definição de inconsciência:** E12Q12 e E25Q21 — mesma definição.
+- **Fadiga e sono na condução:** E13Q14 e E22Q5 — mesma competência.
+- **Transporte de criança de 6 anos no banco dianteiro:** E13Q23 e E23Q20 — mesma regra.
+- **Problemas de sono e aptidão para conduzir:** E14Q11 e E24Q9 — mesma competência.
+- **Veículos abrangidos pela categoria B:** E14Q19 e E29Q1 — mesma definição.
+- **Sinal de paragem dado por operador de obras:** E17Q16 e E25Q19 — mesmo cenário e gesto representado nas imagens.
+- **Limites gerais de velocidade:** E17Q17 e E23Q5 — mesmo conteúdo e valores.
+- **Definição de tara:** E19Q3 e E24Q16 — mesma definição.
+- **Conjunto ligeiro com reboque na categoria B:** E22Q7 e E24Q14 — mesma regra.
+- **Airbag sem cinto de segurança:** E22Q23 e E27Q9 — mesma advertência.
+- **Verificação do nível do líquido dos travões:** E23Q7 e E25Q8 — mesma pergunta e competência.
+
+### Falsos positivos e distinções
+
+- **E26Q11 / E28Q9:** não são duplicações. As imagens mostram gestos diferentes do agente regulador e as respostas correspondem a movimentos distintos do trânsito.
+- **E29Q2 / E30Q5:** não são duplicações. As imagens representam sinais diferentes: E51 (paragem e estacionamento proibidos) e estacionamento proibido, respectivamente.
+- **E20Q19 / E23Q3:** tratavam do mesmo domínio, mas E23Q3 tinha uma chave juridicamente incorrecta e nenhuma alternativa correcta. Foi reformulada para avaliar o posicionamento do veículo ao estacionar dentro das localidades, mantendo a imagem de origem. A regra aplicável está no artigo 49.º, n.º 4; E20Q19 mantém a definição de estacionamento.
+
+### Correcção executada
+
+- **E23Q3:** substituída a pergunta de definição defeituosa por uma situação prática sobre estacionar junto ao limite esquerdo da faixa, paralelamente e no sentido da marcha. A imagem original foi preservada; o mapa foi actualizado. Esta correcção não altera o conteúdo original arquivado do APK.
+
+**Estado:** primeira passagem concluída apenas para estes 17 grupos. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086. Os grupos confirmados ainda precisam de plano de substituição/reformulação, preservando a origem APK e evitando mexer em imagens/sinais nesta etapa.
