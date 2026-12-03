@@ -60,7 +60,11 @@ for (const ficheiro of ficheiros) {
       ref: "E" + numero + "Q" + (i + 1),
       enunciado: String(q.enunciado || ""),
       opcoes: Array.isArray(q.opcoes) ? q.opcoes.join(" ") : "",
-      tema: String(q.tema || "")
+      tema: String(q.tema || ""),
+      correcta: Array.isArray(q.opcoes) ? String(q.opcoes[q.correta] || "") : "",
+      imagem: q.imagem && typeof q.imagem === "object"
+        ? String(q.imagem.descricao || q.imagem.src || "")
+        : String(q.imagem || "")
     }));
   } catch (e) {
     problemas.push(ficheiro + ": " + e.message);
@@ -119,5 +123,25 @@ for (const p of candidatos.slice(0, 250)) {
 }
 if (candidatos.length > 250) {
   console.log("... " + (candidatos.length - 250) + " candidatos adicionais omitidos; aumentar o limite para inspecção.");
+}
+
+const novos = candidatos.filter(p => {
+  const exameA = Number(p.a.ref.match(/^E(\\d+)/)[1]);
+  const exameB = Number(p.b.ref.match(/^E(\\d+)/)[1]);
+  return exameA >= 31 || exameB >= 31;
+});
+console.log("\\nCANDIDATOS ENVOLVENDO EXAMES 31–51 (prioridade para revisão humana): " + novos.length);
+for (const p of novos.slice(0, 250)) {
+  console.log("- " + p.a.ref + " <> " + p.b.ref +
+    " | score=" + p.score.toFixed(3) +
+    " | enunciado=" + p.enunciado.toFixed(3) +
+    " | texto+opções=" + p.combinado.toFixed(3));
+  console.log("  A [" + p.a.tema + "] " + p.a.enunciado);
+  console.log("  B [" + p.b.tema + "] " + p.b.enunciado);
+  console.log("  Correctas: A=" + p.a.correcta + " | B=" + p.b.correcta);
+  if (p.a.imagem || p.b.imagem) console.log("  Imagens: A=" + p.a.imagem + " | B=" + p.b.imagem);
+}
+if (novos.length > 250) {
+  console.log("... " + (novos.length - 250) + " candidatos adicionais envolvendo 31–51 omitidos.");
 }
 console.log("\nNOTA: a semelhança lexical serve apenas para triagem. A decisão final exige comparar a regra, o cenário, as alternativas e a competência avaliada.");
