@@ -40,10 +40,10 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: sinalização horizo
 
 ## Distribuição das respostas correctas
 
-- A: 7
-- B: 7
-- C: 6
-- D: 5
+- A: 6
+- B: 6
+- C: 7
+- D: 6
 
 As posições não seguem sequência cíclica. As alternativas foram construídas para que a resposta correcta não seja sistematicamente a mais longa.
 
@@ -72,13 +72,15 @@ As marcas O, P e R foram recortadas do PDF oficial `original/referencia/sinais.p
 
 As perguntas foram confrontadas com o Regulamento de Sinais de Trânsito aprovado pelo Decreto n.º 51/2009 e publicado no Boletim da República, especialmente os arts. 40.º a 45.º e os quadros XIV a XVII. Não foram incluídas coimas nem dimensões métricas não necessárias à competência avaliada.
 
+**Actualidade legislativa (03-12-2026):** a aprovação noticiada de uma autorização legislativa para rever o Código da Estrada não corresponde, por si só, à publicação e entrada em vigor de um novo Código. A página de legislação do INATRO continua a listar o Decreto-Lei n.º 1/2011; a versão vigente e eventuais diplomas posteriores devem ser confirmados no Boletim da República antes do lançamento.
+
 ## Originalidade e validação
 
-A comparação cruzada identificou também que a antiga pergunta 21 sobre a caixa amarela R2 repetia a regra de não bloquear cruzamentos já avaliada no Exame 42. Foi substituída pela marca R10 — verificação obrigatória, descrita no art. 45.º do Regulamento. As perguntas 23–25 já tinham sido substituídas para remover sobreposições com o Exame 39 e entre marcas. A comparação com os Exames 2–30 será feita quando forem incorporados a partir do aplicativo original.
+A comparação cruzada identificou também que a antiga pergunta 21 sobre a caixa amarela R2 repetia a regra de não bloquear cruzamentos já avaliada no Exame 42. Foi substituída pela marca R11 — verificação obrigatória, descrita no art. 45.º do Regulamento; R10 corresponde à redução de filas de trânsito. As perguntas 23–25 já tinham sido substituídas para remover sobreposições com o Exame 39 e entre marcas. Os 51 ficheiros de exame estão actualmente presentes na branch. A comparação textual e semântica entre todos os exames está em curso; os resultados automáticos são apenas pistas e devem ser confirmados pela regra, cenário, alternativas, imagem e competência avaliada.
 
 - 25 perguntas, quatro alternativas não vazias, índice correcto válido e explicação por pergunta.
 - Distribuição: A=7, B=7, C=6, D=5.
-- Todas as imagens são `null`.
+- 23 perguntas têm imagens de marcas rodoviárias associadas; as perguntas 1 e 2 mantêm `imagem: null`. A reformulação pedagógica preservou os campos de imagem.
 - Validação estrutural interna aprovada.
 - Validador oficial e GitHub Actions: aprovado no run 43467822724 (sintaxe JavaScript, teste de assinaturas e validador oficial).
 - Teste funcional em navegador adiado para a verificação conjunta depois do Exame 51.
