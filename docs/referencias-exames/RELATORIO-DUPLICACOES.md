@@ -52,6 +52,20 @@ A auditoria continua a assinalar, entre outros, os seguintes grupos que exigem d
 - E26Q11 e E28Q9 — sinais do agente regulador de trânsito.
 - E29Q2 e E30Q5 — identificação de sinal de trânsito.
 
+## Classificação manual e correcções confirmadas — 03-12-2026
+
+A revisão manual dos três grupos com enunciado e quatro alternativas integralmente iguais confirmou duplicação real nos três pares. Foram diferenciadas as perguntas secundárias, mantendo a competência de segurança rodoviária e a rastreabilidade ao APK:
+
+| Par | Decisão | Alteração |
+|---|---|---|
+| E10Q19 / E20Q1 | Duplicação real da pergunta sobre fumar durante a condução. | E20Q1 passou a apresentar a decisão segura perante a intenção de acender um cigarro: parar num local permitido e seguro antes de o fazer. |
+| E18Q11 / E19Q25 | Duplicação real da pergunta sobre a actuação numa curva. | E19Q25 passou a avaliar a razão para adaptar a velocidade antes de uma curva com piso molhado: preservar aderência e controlo. |
+| E19Q16 / E25Q6 | Duplicação real da pergunta sobre conduzir muito tempo sem descansar. | E25Q6 passou a avaliar a decisão perante sinais de fadiga: parar em local seguro e descansar. |
+
+Os mapas E19, E20 e E25 foram actualizados com os novos enunciados e chaves. A revisão não alterou imagens nem integração de sinais.
+
+**Correcção jurídica adicional:** E10Q18 tinha a resposta B («o condutor que chega primeiro»), incompatível com o art. 39.º, n.º 1, al. d), do Código da Estrada. A chave foi corrigida para C («o condutor que circula dentro da rotunda») e a explicação foi reescrita. O mapa do Exame 10 regista a correcção.
+
 ## Trabalho ainda necessário
 
 1. Rever manualmente os 182 candidatos, começando pelos pares com similaridade normalizada de 1,000.
