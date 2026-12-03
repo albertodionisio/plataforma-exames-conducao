@@ -227,10 +227,10 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_13.jpg"
     },
     "opcoes": [
-      "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças.",
-      "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites.",
+      "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças após a colisão.",
+      "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites e independentemente da apólice.",
       "Os danos pessoais e materiais causados a terceiros, dentro dos limites legais da cobertura.",
-      "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente."
+      "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente e sem prova de responsabilidade."
     ],
     "correta": 2,
     "explicacao": "A cobertura obrigatória protege terceiros lesados pelos danos pessoais e materiais causados pelo veículo segurado. Danos próprios e protecção dos ocupantes podem depender de coberturas facultativas contratadas à parte."
