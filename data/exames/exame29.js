@@ -293,7 +293,7 @@ window.EXAMES[29] = [
     "numero": 17,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Qual é o comportamento correcto para ajudar em caso de acidente?",
+    "enunciado": "Após um acidente, em que situação pode o socorrista mover uma vítima ferida?",
     "imagem": {
       "src": "public/exames/exame29/exame29_17.jpg",
       "descricao": "Imagem original da pergunta 17 do Exame 29"
