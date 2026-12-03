@@ -346,3 +346,15 @@ Os recortes foram feitos a 300 dpi a partir das páginas do PDF, sem a legenda e
 ### Actualização DADOS-079 — recortes a 600 DPI (2026-11-21)
 
 As perguntas 3 (D79), 9 (E12) e 12 (G62) passaram a utilizar os recortes vectoriais `*-sinal-pdf-600dpi.png`, extraídos directamente do PDF oficial. As imagens anteriores foram comparadas visualmente com os novos recortes: os três representam exactamente os mesmos sinais; a substituição melhora a resolução sem alterar o conteúdo visual nem o significado das perguntas. Não foram alterados enunciados, alternativas, respostas ou explicações.
+
+
+## Revisão pedagógica e jurídica — 03-12-2026
+
+- As 25 perguntas foram contextualizadas em situações de condução, observação de sinais ou decisões de segurança. As 25 explicações foram reescritas em linguagem clara, sem citações de artigos no texto apresentado ao candidato; as referências legais permanecem neste mapa.
+- Bases legais verificadas: Q4 (Código da Estrada, arts. 60.º–61.º); Q5 (art. 29.º, n.º 2); Q10 (art. 87.º, n.º 1, e art. 146.º); Q11 (art. 38.º, n.º 1); Q13 (art. 147.º, n.º 1, al. c)); Q16 (art. 44.º, n.os 2–3); Q18 (art. 127.º, n.º 15); Q20 (art. 17.º, n.º 1); Q22 (art. 29.º, n.º 1); Q23 (art. 67.º, n.º 3); Q25 (art. 24.º, n.º 3).
+- Q1 (pressão dos pneus), Q6 (dever moral), Q7 (primeiros socorros), Q15 (fadiga/calor) e Q17 (factor humano) são recomendações ou conceitos gerais, não regras específicas do Código. A Q17 foi reformulada para não apresentar uma afirmação estatística de «maioria» sem fonte de dados.
+- A distribuição das respostas mantém-se A=6/B=6/C=7/D=6. As alternativas foram ajustadas para evitar que a correcta seja a única mais longa.
+- As 11 imagens existentes foram preservadas. As 14 fotografias ilustrativas do APK que não estão associadas no ESTRADA continuam registadas no mapa; não foram adicionadas ou removidas imagens nesta tarefa.
+- A imagem E25 da Q25 foi mantida conforme o APK; o mapa continua a assinalar que a sua relação visual com a pergunta sobre uso do sinal sonoro deve ser confirmada na etapa final de sinais. Nenhum sinal foi integrado ou redistribuído nesta revisão.
+- Duplicações conhecidas no APK (por exemplo, perguntas também presentes no Exame 28) permanecem em classificação global na DADOS-086; não se presume que a repetição de origem esteja resolvida apenas por pequenas diferenças de redacção.
+- A validação estrutural e o teste ponta a ponta anteriores passaram em CI (run 46249638759); os novos enunciados e explicações aguardam o próximo CI. A confirmação visual no Preview Android continua pendente.
