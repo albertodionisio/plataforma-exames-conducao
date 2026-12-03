@@ -288,18 +288,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 18,
-    "tema": "Peões no acesso a propriedades",
+    "tema": "Peões no passeio junto a uma entrada",
     "dificuldade": "difícil",
-    "enunciado": "Ao sair de um parque de estacionamento, um condutor tem de atravessar o passeio e encontra um peão a caminhar nesse local. O que deve fazer antes de entrar na estrada?",
+    "enunciado": "Um condutor aguarda para atravessar um passeio e entrar numa estrada. Um peão aproxima-se a pé pelo mesmo passeio. Como deve proceder o condutor para não o colocar em perigo?",
     "imagem": null,
     "opcoes": [
-      "Avançar devagar, porque o passeio não faz parte da faixa de rodagem.",
-      "Buzinar para o peão acelerar e libertar a entrada do parque.",
+      "Avançar lentamente, porque o passeio não faz parte da faixa de rodagem.",
+      "Buzinar para o peão acelerar e libertar a entrada.",
       "Aproximar-se até ao limite do passeio e avançar se o peão não olhar.",
       "Parar e deixar o peão passar antes de atravessar o passeio e entrar na estrada."
     ],
     "correta": 3,
-    "explicacao": "Ao sair de um parque ou propriedade, o condutor deve atravessar o passeio sem colocar os peões em perigo. Deve parar e deixar passar quem circula a pé; só depois pode entrar na via quando houver espaço seguro."
+    "explicacao": "Ao atravessar um passeio para entrar na via, o condutor deve dar passagem ao peão que nele circula. Deve aguardar até o peão passar e só depois avançar, sem o obrigar a desviar-se ou a parar."
   },
   {
     "numero": 19,
