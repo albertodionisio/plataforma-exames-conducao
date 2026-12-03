@@ -52,8 +52,8 @@ window.EXAMES[26] = [
       "21 anos.",
       "25 anos."
     ],
-    "correta": 1,
-    "explicacao": "A idade mínima para obter carta de condução da categoria B é 18 anos, conforme o artigo 130.º, n.º 2, alínea b), do Código da Estrada."
+    "correta": 0,
+    "explicacao": "A subcategoria A1 pode ser obtida a partir dos 16 anos. A idade mínima depende da categoria de condução pretendida."
   },
   {
     "numero": 4,
