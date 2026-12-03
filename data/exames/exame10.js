@@ -26,9 +26,9 @@ window.EXAMES[10] = [
     "enunciado": "Antes de iniciar uma viagem, o condutor verifica as luzes e os faróis do veículo. Por que deve fazer essa verificação com frequência?",
     "opcoes": [
       "Sim, mudando todos os fusíveis.",
-      "Sim, para confirmar o funcionamento e a regulação dos faróis.",
       "Não, é suficiente a revisão numa oficina quando surge uma avaria.",
-      "Não, porque a inspecção periódica obrigatória é suficiente para verificar o sistema."
+      "Não, porque a inspecção periódica obrigatória é suficiente para verificar o sistema.",
+      "Sim, para confirmar o funcionamento e a regulação dos faróis."
     ],
     "correta": 3,
     "explicacao": "A verificação regular permite detectar lâmpadas fundidas e faróis mal regulados. Assim, o condutor consegue ver a via e ser visto pelos outros utentes.",
@@ -135,8 +135,8 @@ window.EXAMES[10] = [
     "opcoes": [
       "Um pedaço de pau curto amarrado em torno de um membro.",
       "Um pedaço de papel onde se regista a parte do corpo que foi apertada.",
-      "Uma faixa própria para comprimir um membro e controlar uma hemorragia grave.",
-      "Uma tira larga de pano amarrada firmemente em torno de um membro."
+      "Uma peça de madeira utilizada para apertar o membro.",
+      "Uma faixa própria para comprimir um membro e controlar uma hemorragia grave."
     ],
     "correta": 3,
     "explicacao": "O torniquete é uma faixa própria usada para comprimir um membro e controlar uma hemorragia grave. A aplicação exige formação e deve ser reservada a situações em que o controlo da hemorragia o justifique; não se deve improvisar com cordões ou materiais estreitos.",
@@ -419,12 +419,12 @@ window.EXAMES[10] = [
     "numero": 24,
     "tema": "Mudança de direcção",
     "dificuldade": "média",
-    "enunciado": "Fora das localidades, que velocidade máxima devem respeitar os condutores de motociclos simples?",
+    "enunciado": "Numa intersecção, o condutor pretende virar à direita, mas não consegue garantir que a manobra será feita sem perigo. O que deve fazer?",
     "opcoes": [
       "Sim, desde que o assinale com a devida antecedência.",
       "Sim, porque não há nenhuma sinalização que impeça.",
       "Sim, mesmo que a manobra obrigue outros utentes a travar bruscamente.",
-      "Não, porque não é possível assegurar-se a manobra pode ser realizada sem perigo."
+      "Não, até conseguir efectuar a manobra em segurança."
     ],
     "correta": 3,
     "explicacao": "Fora das localidades, os motociclos simples não devem exceder 90 km/h, salvo se existir um limite inferior devidamente sinalizado.",
