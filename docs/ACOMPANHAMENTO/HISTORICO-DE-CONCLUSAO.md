@@ -1,0 +1,48 @@
+# Histórico de conclusão — ESTRADA-JB
+
+Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e validadas. Não é uma lista de tarefas abertas. Uma etapa só entra aqui quando existe evidência verificável e, quando exigido, confirmação do proprietário.
+
+## Registos de base importados para continuidade
+
+> Estes registos resumem entregas anteriores consultadas no GitHub e na memória de trabalho. Quando um registo histórico mais antigo tiver evidência incompleta, a limitação fica explícita. Não transforma tarefas ainda abertas em concluídas.
+
+### Base funcional e de infraestrutura
+
+- **BE-002 — Migração Firebase e backend ePay — CONCLUÍDA NA BRANCH (não é lançamento em produção).** Firebase Authentication, perfil mínimo Firestore, backend Vercel Functions, ePay Sandbox, callback assinado, associação da subscrição ao UID e testes de Emulator/Sandbox foram implementados. Regras Firebase reais ainda não publicadas; pagamentos Live não activados. Referência operacional: `docs/ESTADO-ATUAL.md` (deve ser actualizado para o HEAD actual).
+- **FE-014 — Coerência dos cartões e acções de subscrição — CONCLUÍDA (2026-11-27).** Registo já existente em `HISTORICO.md`.
+- **DADOS-058 — Auditoria de duplicações nos Exames 40–51 — CONCLUÍDA (2026-11-29) no âmbito definido.** O histórico de origem indica Exame 51 revisto e 11 perguntas substituídas; duplicações 31–39 ficaram fora desse âmbito.
+- **DADOS-065 — Reformulação do Exame 38 — CONCLUÍDA (2026-11-29).** Registo existente em `HISTORICO.md`.
+
+### Experiência Web e documentos — estado de validação
+
+- **FE-001 — Responsividade Web — validação visual do proprietário confirmada; encerramento documental ainda pendente.** O proprietário confirmou que verificou a versão Web no telemóvel em vertical e horizontal e que estava correcta. Não declarar a tarefa formalmente concluída até reconciliar os critérios detalhados e actualizar `PENDENTE.md`, auditoria e histórico.
+- **GER-031 — Leitor interno dos Sinais — implementação técnica feita; validação do proprietário pendente.** A solução WebP progressiva substituiu a dependência principal do PDF.js para apresentação no telemóvel; falta confirmação no Android Preview.
+
+### Exames, sinais e distribuição — entregas técnicas em validação
+
+- **DADOS-080 — Integração de imagens dos Exames 36, 37 e 39 — implementação portada para a branch.** Commit de integração anteriormente registado: `fe1161ff961fcf45a15f813fcbac01ea9c4eeb21`; CI histórico aprovado. Permanecem confirmação visual e confirmação das correspondências J109/G66, bem como auditoria oficial do Exame 39. Não concluída.
+- **DADOS-082 — Auditoria transversal e integração de sinais oficiais — implementação e CI registados como concluídos; validação visual/funcional do proprietário pendente.** Exames 39, 40, 41, 42 e 47; correcções confrontadas com PDF oficial; compatibilidade com tentativas antigas. Runs registados: 46702621588 e 46702621658. Não concluída até validação do proprietário.
+- **DADOS-084 — Redistribuição determinística das 1.275 perguntas — implementação e CI registados; validação do proprietário pendente.** 51 exames × 25 perguntas, 1.275 origens únicas, quotas de imagens equilibradas e compatibilidade de tentativas antigas. Runs registados: 46702621588 e 46702621658. Não concluída até validação do proprietário.
+- **FE-015 — Planos completos 1–51 e ordem aleatória por tentativa — implementação e CI anteriores aprovados; validação visual/funcional do proprietário pendente.** Free 1–3, Básicos 1–25, Completos 1–51; persistência da ordem e revisão. Não concluída.
+- **DADOS-066 — Reformulação do Exame 39 — texto reformulado e publicado parcialmente; auditor oficial e sobreposições com Exame 33 ainda por resolver.** Não concluída.
+- **DADOS-079 — Auditoria de sinais dos Exames 1–30 — trabalho parcial histórico; reserva pertence a outra sessão.** Não concluída; requer autorização do proprietário para eventual transferência.
+- **DADOS-034 — Exame 33 — tarefa reservada a outra sessão e com sinal antigo.** Não assumir sem autorização do proprietário; há sobreposições a coordenar com Exame 39.
+
+### GitHub, CI e Preview — fotografia da consulta de 2026-12-03
+
+- Branch de trabalho: `feat/firebase-full-migration`.
+- Commit consultado antes da criação deste acompanhamento: `e6469b15b6baeff3de1dda4392ca2ac17f42a456`.
+- Preview Vercel para esse commit: **READY**, deployment `dpl_HT3KAEDrzwzNBCFuFxh3n7Xm36Lh`; alias estável da branch: `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`.
+- GitHub Actions: `Validar integração Firebase` SUCCESS no commit `e6469b15`; `Validar exames` SUCCESS no commit anterior `95e10375`. Confirmar sempre os runs do HEAD antes de declarar o estado actual.
+- PR #3: aberta, draft, não merged; a consulta indicou `mergeable_state: dirty`, 939 commits e 361 ficheiros alterados. Exige reconciliação e revisão; não fazer merge sem autorização.
+- `main` não foi alterada por este acompanhamento; nenhuma publicação de produção foi efectuada.
+
+## Registos adicionados após 2026-12-03
+
+As próximas entradas devem ser acrescentadas no topo desta secção, com data, fase/etapa, ID da tarefa, sessão, commit e evidência de validação. Exemplo:
+
+`### 2026-12-04 — Fase 1 / Etapa 1.1 — FE-001 — CONCLUÍDA`
+
+- O que foi concluído:
+- Evidência: commit, CI, Preview, teste ou confirmação do proprietário.
+- Documentos/IDs actualizados:
