@@ -12,7 +12,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: semáforos, sinais d
 
 | Nº | Tema | Competência avaliada | Base legal |
 |---:|---|---|---|
-| 1 | Hierarquia das ordens do agente | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Código da Estrada, art. 14.º, n.º 3; Regulamento, art. 8.º |
+| 1 | Fiscalização dos sinais | Identificar uma entidade competente para fiscalizar os sinais de trânsito. | Regulamento, art. 6.º |
 | 2 | Braço direito levantado verticalmente | Paragem do trânsito que vem de frente | Regulamento, art. 9.º, al. a) |
 | 3 | Braço esquerdo estendido para o lado | Paragem do trânsito que vem da retaguarda | Regulamento, art. 9.º, al. b) |
 | 4 | Paragem à frente e atrás | Realização simultânea dos sinais de paragem da frente e da retaguarda | Regulamento, art. 9.º, al. c) |
@@ -23,20 +23,20 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: semáforos, sinais d
 | 9 | Luz amarela fixa | Proibição de entrar, salvo impossibilidade de parar em segurança | Regulamento, art. 17.º, n.º 1, al. b) |
 | 10 | Amarela quando não é possível parar em segurança | Excepção quando o veículo já está muito próximo | Regulamento, art. 17.º, n.º 1, al. b) |
 | 11 | Luz verde | Autorização de passagem, respeitando a proibição de bloquear o cruzamento | Regulamento, art. 17.º, n.º 1, al. c) |
-| 12 | Cruzamento bloqueado com verde | Não entrar se for previsível ficar imobilizado e impedir a passagem | Regulamento, art. 17.º, n.º 1, al. c) |
-| 13 | Seta verde | Acesso autorizado na direcção indicada | Regulamento, art. 17.º, n.º 2, al. a) |
-| 14 | Cruz vermelha de Santo André | Acesso ou passagem interditos | Regulamento, art. 17.º, n.º 2, al. b) |
-| 15 | Seta amarela oblíqua | Acesso ou passagem condicionados | Regulamento, art. 17.º, n.º 2, al. c) |
-| 16 | Seta vermelha para a esquerda | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Art. 17.º, n.º 4 |
-| 17 | Seta verde associada a vermelho | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Art. 18.º, n.º 5 |
-| 18 | Amarelo intermitente | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Art. 18.º, n.º 1 |
-| 19 | Vermelho intermitente | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Art. 18.º, n.º 2 |
-| 20 | Luz vermelha para peões | Proibição de iniciar a travessia | Regulamento, art. 19.º, al. a) |
-| 21 | Luz verde intermitente para peões | Aviso de que está iminente o aparecimento da luz vermelha | Regulamento, art. 19.º, al. b) |
-| 22 | Colocação do semáforo | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Art. 20.º, n.º 2 |
-| 23 | Repetição do semáforo | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Art. 20.º, n.º 3 |
-| 24 | Hierarquia da sinalização temporária | Sinais temporários prevalecem sobre semáforos permanentes | Regulamento, art. 8.º, n.º 2 |
-| 25 | Sinal luminoso fora de serviço | Interpretar a ordem, o sinal luminoso ou a hierarquia aplicável. | Ver explicação da pergunta |
+| 12 | Altura dos semáforos junto à via | Reconhecer a altura regulamentar do limite inferior do semáforo lateral. | Regulamento, art. 20.º, n.º 8 |
+| 13 | Seta verde | Passagem autorizada no sentido indicado pela seta. | Regulamento, art. 17.º, n.º 2, al. a), e n.º 3 |
+| 14 | Cruz vermelha de Santo André | Acesso ou passagem interditos no sentido regulado. | Regulamento, art. 17.º, n.º 2, al. b) |
+| 15 | Seta amarela oblíqua | Acesso ou passagem condicionados na direcção indicada. | Regulamento, art. 17.º, n.º 2, al. c) |
+| 16 | Seta vermelha para a esquerda | Paragem antes da zona protegida para quem pretende seguir na direcção da seta. | Regulamento, art. 17.º, n.º 4 |
+| 17 | Seta verde intermitente | Prosseguir apenas na direcção indicada, em simultâneo com o vermelho da direcção oposta. | Regulamento, art. 18.º, n.º 5 |
+| 18 | Amarelo intermitente | Passagem com especial prudência e respeito pelas regras de prioridade. | Regulamento, art. 18.º, n.º 1 |
+| 19 | Vermelho intermitente | Paragem obrigatória para dar prioridade aos peões que atravessam. | Regulamento, art. 18.º, n.º 2 |
+| 20 | Luz vermelha para peões | Proibição de iniciar a travessia da faixa de rodagem. | Regulamento, art. 19.º, al. a) |
+| 21 | Luz verde intermitente para peões | Aviso de que está iminente o aparecimento da luz vermelha. | Regulamento, art. 19.º, al. b) |
+| 22 | Colocação do semáforo | Colocação, em regra, do lado esquerdo da via no sentido a que respeita. | Regulamento, art. 20.º, n.º 2 |
+| 23 | Repetição do semáforo | Repetição à direita ou por cima da faixa quando o sinal à esquerda não é visível a tempo. | Regulamento, art. 20.º, n.º 3 |
+| 24 | Raquetas e bandeirolas A64 | Interpretar as faces verde e vermelha como sentido autorizado e não autorizado. | Regulamento, art. 13.º, n.º 4, al. a) |
+| 25 | Semáforo fora de serviço | Reduzir a velocidade, observar a sinalização restante e aplicar as regras de prioridade. | Código da Estrada, arts. 22.º, 38.º e 39.º |
 
 ## Distribuição das respostas correctas
 
@@ -49,7 +49,7 @@ As posições não seguem sequência cíclica deliberada. As alternativas foram 
 
 ## Imagens
 
-A pergunta 24 foi ilustrada com a imagem oficial A64 (raqueta e bandeirola de sinalização), extraída do PDF `original/referencia/sinais.pdf`, página 6, e reutiliza o recorte já existente `public/sinais/temp-A64-raquetas-e-bandeirola.png`. As restantes perguntas descrevem gestos e sinais luminosos de forma contextual; não foi associado um pictograma genérico quando este não representa exactamente o estado luminoso ou o gesto descrito.
+A pergunta 24 usa a imagem oficial A64 (raqueta e bandeirola de sinalização), extraída do PDF `original/referencia/sinais.pdf`, página 6, e reutiliza `public/sinais/temp-A64-raquetas-e-bandeirola.png`. As restantes perguntas são apresentadas em texto contextual, sem pictogramas genéricos que possam induzir uma interpretação errada.
 
 ## Revisão normativa e limitações
 
@@ -57,11 +57,19 @@ As perguntas foram confrontadas com o Código da Estrada aprovado pelo Decreto-L
 
 ## Originalidade e validação
 
-A auditoria cruzada identificou repetições nas antigas perguntas 1 (hierarquia das ordens dos agentes, já testada nos Exames 31 e 39), 12 (não entrar num cruzamento bloqueado, já testada nos Exames 32 e 33) e 24 (hierarquia da sinalização temporária, já testada no Exame 32). Foram substituídas por fiscalização dos sinais (art. 6.º), altura regulamentar dos semáforos (art. 20.º, n.º 8) e raquetas/bandeirolas A64 (art. 13.º, n.º 4, al. a)). A comparação com os Exames 2–30 será feita quando forem incorporados a partir do aplicativo original.
+A auditoria cruzada identificou repetições nas antigas perguntas 1 (hierarquia das ordens dos agentes, já testada nos Exames 31 e 39), 12 (não entrar num cruzamento bloqueado, já testada nos Exames 32 e 33) e 24 (hierarquia da sinalização temporária, já testada no Exame 32). Foram substituídas por fiscalização dos sinais (art. 6.º), altura regulamentar dos semáforos (art. 20.º, n.º 8) e raquetas/bandeirolas A64 (art. 13.º, n.º 4, al. a)). A comparação semântica com os Exames 1–30 está integrada na DADOS-086; a classificação dos candidatos continua em curso.
 
 - 25 perguntas, quatro alternativas não vazias, índice correcto válido e explicação por pergunta.
 - Distribuição: A=7, B=7, C=6, D=5.
-- Todas as imagens são `null`.
+- A pergunta 24 tem imagem A64; as restantes perguntas não têm imagem associada.
 - Validação estrutural interna aprovada.
 - Validador oficial e GitHub Actions: aprovado no run 43468215687 (sintaxe JavaScript, teste de assinaturas e validador oficial).
 - Teste funcional em navegador adiado para a verificação conjunta depois do Exame 51.
+
+
+## Revisão pedagógica e jurídica (03-12-2026)
+
+- As 25 perguntas foram contextualizadas como situações de circulação ou observação de sinalização; as 25 explicações foram reescritas em linguagem clara, sem citações de artigos no texto apresentado ao candidato.
+- As bases legais permanecem neste mapa e foram confrontadas com o Código da Estrada (Decreto-Lei n.º 1/2011) e o Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), incluindo os arts. 6.º, 9.º, 13.º, 17.º–20.º.
+- A distribuição das respostas correctas mantém-se A=7, B=7, C=6, D=5; as alternativas foram ajustadas para que a correcta não seja a única mais longa.
+- CI e auditor pedagógico serão confirmados após os commits de revisão. A confirmação visual continua reservada ao proprietário.
