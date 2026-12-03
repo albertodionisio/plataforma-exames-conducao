@@ -77,19 +77,19 @@ window.EXAMES[23] = [
     "numero": 5,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h):",
+    "enunciado": "Quais são os limites gerais de velocidade para motociclos simples, dentro e fora das localidades (em km/h)?",
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 23",
       "src": "public/exames/exame23/exame23_5.jpg"
     },
     "opcoes": [
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 60, fora das localidades 120.",
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 50, fora das localidades 120.",
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 60, fora das localidades 100.",
-      "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 50, fora das localidades 100."
+      "Motociclos simples: 50 dentro das localidades e 90 fora.",
+      "Motociclos simples: 60 dentro das localidades e 100 fora.",
+      "Motociclos simples: 50 dentro das localidades e 120 fora.",
+      "Motociclos simples: 60 dentro das localidades e 90 fora."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 60, fora das localidades 120. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Para motociclos simples, o limite geral é de 50 km/h dentro das localidades e 90 km/h fora delas, nos termos da tabela do artigo 33.º, n.º 1, do Código da Estrada."
   },
   {
     "numero": 6,
@@ -113,19 +113,19 @@ window.EXAMES[23] = [
     "numero": 7,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "É necessário verificar o nível do liquido de travão com frequência?",
+    "enunciado": "Durante uma verificação, o nível do líquido dos travões está abaixo da marca MIN. O que deve fazer o condutor?",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 23",
       "src": "public/exames/exame23/exame23_7.jpg"
     },
     "opcoes": [
-      "Sim e deve ser substituído dentro do período indicado pelo fabricante.",
-      "Sim, mas não precisa de ser substituído.",
-      "Não, porque não se desgasta com o uso.",
-      "Sim, para juntar óleo do motor em caso de necessidade"
+      "Mandar verificar o sistema e não continuar a circular sem confirmar que os travões estão seguros.",
+      "Completar com óleo do motor e continuar a viagem.",
+      "Ignorar o nível baixo se o pedal ainda responder.",
+      "Adicionar qualquer líquido disponível e verificar mais tarde."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Sim e deve ser substituído dentro do período indicado pelo fabricante. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Um nível abaixo da marca MIN pode indicar fuga ou desgaste. É necessário verificar a causa e garantir que o sistema de travagem está seguro antes de continuar a circular; nunca se deve adicionar óleo do motor ou um líquido qualquer."
   },
   {
     "numero": 8,
