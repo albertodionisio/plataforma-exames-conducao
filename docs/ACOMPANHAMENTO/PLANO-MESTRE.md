@@ -76,7 +76,7 @@ A integração e redistribuição de sinais/imagens foi expressamente adiada par
 - Comparar cada entrada de data/exames/PENDENTE.md, PENDENTE.md e HISTORICO.md com os ficheiros reais, mapas, carregamento em index.html, imagens existentes, CI e estado actual da tarefa.
 - Classificar cada tarefa antiga como concluída, parcialmente concluída, obsoleta/duplicada, ainda necessária ou reservada a outra sessão. Corrigir estados e instruções desactualizados; retirar de PENDENTE apenas tarefas comprovadamente concluídas e registar o fecho em HISTORICO.
 - Não apagar reservas válidas nem declarar imagens visualmente confirmadas apenas porque o caminho existe no código.
-- DADOS-069, DADOS-070 e DADOS-074 já foram removidas de PENDENTE e registadas em HISTORICO após CI aprovado. DADOS-086 permanece activa até os candidatos serem classificados e as correcções concluídas.
+- DADOS-069, DADOS-070 e DADOS-074 já foram removidas de PENDENTE e registadas em HISTORICO após CI aprovado. O mapa de rastreabilidade do Exame 1 foi criado; o inventário passou a 51/51 mapas, com 13 imagens ainda sem associação no código e Q7 a aguardar confirmação exacta da marca de lomba. DADOS-086 permanece activa até os candidatos serem classificados e as correcções concluídas.
 - DADOS-079, DADOS-080 e DADOS-082 permanecem adiadas para o final da Fase 2, por decisão do proprietário.
 
 ## Tarefa 2.3 — Validação dos planos, tentativas e fluxo completo dos exames (FE-015)
