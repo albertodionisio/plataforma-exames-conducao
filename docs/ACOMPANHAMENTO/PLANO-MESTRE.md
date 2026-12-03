@@ -93,7 +93,7 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 ### Etapa 2.6 — Resolver pendências antigas e duplicações
 **Estado: POR FAZER / depende da reconciliação das tarefas existentes**
 
-- Rever IDs e parciais de `data/exames/PENDENTE.md`, incluindo DADOS-001/002, DADOS-006, DADOS-034, DADOS-062, DADOS-066 a DADOS-079 e outras entradas ainda activas.
+- Rever IDs e parciais de `data/exames/PENDENTE.md`, incluindo DADOS-001/002, DADOS-006, DADOS-034, DADOS-066 a DADOS-079 e outras entradas ainda activas. DADOS-062 e DADOS-067 foram retiradas após CI aprovado; GER-031 foi retirada após confirmação do proprietário.
 - Distinguir tarefas já incorporadas no código de tarefas realmente concluídas; comparar commits e ficheiros antes de alterar estados.
 - Tratar sobreposições identificadas entre Exame 33 e Exame 39 apenas com coordenação das sessões que detêm as reservas.
 - **Critério de saída:** cada ID tem estado verdadeiro; tarefas concluídas removidas e documentadas; tarefas não concluídas mantêm instruções claras e reserva válida.
