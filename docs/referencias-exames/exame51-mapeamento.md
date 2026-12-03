@@ -17,14 +17,14 @@ Conteúdo original do ESTRADA, não extraído do APK. Exame integrador avançado
 | 5 | Controlo do motociclo | Reconhecer a proibição de conduzir com as mãos fora do guiador, salvo para sinalizar manobra. | Art. 93.º, n.º 1, al. a) |
 | 6 | Transporte de carga em veículos de duas rodas | Reconhecer que a carga só pode ser transportada em atrelado ou caixa de carga. | Art. 95.º, n.º 1 |
 | 7 | Reboque em pista de velocípedes | Identificar a proibição de usar pistas destinadas a velocípedes quando o velocípede atrela reboque. | Art. 77.º, n.º 3 |
-| 8 | Criança em motociclo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 94.º, n.º 1 |
-| 9 | Objectos transportados em motociclo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 95.º, n.º 2 |
+| 8 | Transporte de crianças em motociclos | Aplicar a proibição de transportar passageiros com menos de sete anos, salvo a excepção legal da caixa rígida. | Art. 94.º, n.º 1 |
+| 9 | Objectos transportados em motociclos | Impedir o transporte de objectos que prejudiquem a condução ou constituam perigo para a segurança. | Art. 95.º, n.º 2 |
 | 10 | Carta de condutor profissional | Identificar a habilitação exigida para a prestação de serviços remunerados de transporte. | Art. 88.º, n.º 1 |
 | 11 | Direito à contraprova de álcool | Reconhecer o dever de notificar o resultado positivo e o direito de requerer contraprova imediata. | Art. 82.º, n.º 2 |
 | 12 | Visibilidade do condutor e carga | Reconhecer que a disposição da carga não pode reduzir a visibilidade do condutor. | Art. 56.º, n.º 3, al. c) |
-| 13 | Carga e estabilidade | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Ver explicação da pergunta |
+| 13 | Carga e estabilidade | Distribuir e acondicionar a carga para assegurar o equilíbrio do veículo, parado ou em marcha. | Art. 56.º, n.º 3, al. b) |
 | 14 | Acesso a garagem por corredor reservado | Reconhecer a excepção que permite utilizar um corredor reservado para aceder a garagens, propriedades ou locais de estacionamento. | Art. 76.º, n.º 2 |
-| 15 | Ordem do agente e semáforo | Resolver uma situação integrada com prioridade, segurança, sinalização ou dever legal. | Art. 14.º, n.º 3 |
+| 15 | Ordem do agente e semáforo | Cumprir a ordem do agente regulador mesmo quando contraria o sinal luminoso. | Art. 14.º, n.º 3 |
 | 16 | Mudança de velocidade na passagem de nível | Identificar a proibição de engrenar outra velocidade durante o atravessamento de uma passagem de nível. | Art. 67.º, n.º 4 |
 | 17 | Impedimento temporário de conduzir | Aplicar o período de impedimento após resultado positivo e a excepção de prova requerida pelo condutor. | Art. 83.º, n.º 1 |
 | 18 | Suspeita de alteração do teste | Reconhecer que o agente pode determinar exame médico quando suspeite de meios que alterem momentaneamente o resultado. | Art. 82.º, n.º 7 |
