@@ -104,12 +104,12 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 - **CI actualizado:** `Validar exames` run `47093182183` terminou SUCCESS no commit `61ff051870cf70e499cf7a581913d0e4017656f2`. Os testes automatizados de assinaturas e fluxo cobrem Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada, ordem aleatória por tentativa, persistência, retoma, revisão e nova tentativa. Esta evidência confirma a validação automatizada; não substitui a confirmação visual/interactiva do proprietário no Preview.
 - **Critério de saída:** validação visual/funcional do proprietário e CI actualizado, sem falhas relevantes por resolver.
 
-### Etapa 2.8 — Concluir leitor interno dos Sinais (GER-031)
-**Estado: EM VALIDAÇÃO DO PROPRIETÁRIO**
+### Etapa 2.8 — Leitores internos dos documentos (GER-031)
+**Estado: CONCLUÍDA — confirmação do proprietário em 2026-12-03**
 
-- O leitor foi alterado para apresentar páginas WebP carregadas progressivamente, mantendo download do PDF original.
-- **Como executar:** no Preview, abrir Código da Estrada e Sinais no Android; percorrer páginas, testar voltar/avançar, zoom se disponível e download; confirmar que não fica em branco nem demora excessivamente.
-- **Critério de saída:** confirmação do proprietário registada e testes de documentos aprovados.
+- O proprietário confirmou que os leitores internos dos Sinais de Trânsito e do Código da Estrada já tinham sido validados anteriormente.
+- A confirmação foi registada em `HISTORICO.md` e `docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md`; GER-031 foi retirada de `PENDENTE.md`.
+- Esta conclusão não inclui integração ou redistribuição de sinais nas perguntas dos exames, que fica adiada para o final da Fase 2.
 
 ---
 
