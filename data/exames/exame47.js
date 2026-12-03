@@ -392,7 +392,7 @@ window.EXAMES[47] = [
     "numero": 25,
     "tema": "Atrelado de balizamento A75 e seta luminosa A76",
     "dificuldade": "média",
-    "enunciado": "Uma obra utiliza o atrelado de balizamento e a seta luminosa da imagem. Qual é a função regulamentar associada a estes dispositivos?",
+    "enunciado": "Ao consultar a sinalização de uma zona de obras, um condutor encontra as referências A75 e A76. A que dispositivos correspondem?",
     "imagem": {
       "descricao": "Atrelado de balizamento com luzes e sinais, e seta luminosa feita de luzes amarelas",
       "src": "public/sinais/temp-A75-A76-atrelado-e-seta-luminosa.png"
