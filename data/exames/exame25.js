@@ -347,19 +347,19 @@ window.EXAMES[25] = [
     "numero": 20,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Numa via de sentido único, um condutor pretende virar à direita. De que posição deve aproximar-se com antecedência?",
+    "enunciado": "Ao virar à direita num cruzamento, o condutor encontra peões que já iniciaram a travessia da via para onde pretende entrar. O que deve fazer?",
     "imagem": {
       "descricao": "Fotografia de uma estrada com trânsito",
       "src": "public/exames/exame25/exame25_20.jpg"
     },
     "opcoes": [
-        "Aproximar-se do limite esquerdo da faixa de rodagem e fazer a curva mais aberta.",
-        "Aproximar-se, quando possível, do limite direito e efectuar a manobra pelo trajecto mais curto.",
-        "Manter-se no centro da faixa até concluir a manobra.",
-        "Usar a faixa contrária para reduzir o raio da curva."
+        "Avançar, porque os peões devem aguardar que o veículo passe.",
+        "Ceder passagem aos peões que já iniciaram a travessia.",
+        "Buzinar para que os peões acelerem a travessia.",
+        "Virar antes de os peões alcançarem a via de destino."
       ],
     "correta": 1,
-    "explicacao": "Numa via de sentido único, quem pretende mudar de direcção para a direita deve aproximar-se, com a necessária antecedência e quando possível, do limite direito da faixa de rodagem e efectuar a manobra pelo trajecto mais curto."
+    "explicacao": "Ao mudar de direcção, o condutor deve ceder passagem aos peões que já tenham iniciado a travessia da faixa de rodagem da via em que pretende entrar (art. 39.º, n.º 1, al. f))."
   },
   {
     "numero": 21,
