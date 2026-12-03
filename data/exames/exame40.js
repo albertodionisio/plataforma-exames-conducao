@@ -113,16 +113,16 @@ window.EXAMES[40] = [
     "numero": 8,
     "tema": "E12 — limite indicado pelo sinal",
     "dificuldade": "média",
-    "enunciado": "Um sinal E12 apresenta o número 60. Qual é a obrigação do condutor?",
+    "enunciado": "Numa estrada, um sinal de limite máximo apresenta o número 80. O condutor segue a 70 km/h, mas a chuva reduz a aderência. Como deve proceder?",
     "imagem": null,
     "opcoes": [
-      "Circular exactamente a 60 km/h, mesmo quando as condições não o permitem.",
-      "Circular sempre a pelo menos 60 km/h.",
-      "Ignorar o número se não houver fiscalização.",
-      "Não exceder 60 km/h, respeitando também a necessidade de adaptar a velocidade às condições."
+      "Acelerar até 80 km/h, porque esse é o valor obrigatório.",
+      "Manter pelo menos 80 km/h para não prejudicar o trânsito.",
+      "Circular exactamente a 80 km/h, independentemente da chuva.",
+      "Até 80 km/h, reduzindo se necessário."
     ],
     "correta": 3,
-    "explicacao": "O E12 proíbe circular a velocidade superior à indicada no sinal. A velocidade deve ainda ser adequada às condições da via e do trânsito. (Art. 27.º, n.º 6, E12; Código da Estrada, art. 32.º)."
+    "explicacao": "O sinal estabelece a velocidade máxima indicada, não uma velocidade que o condutor tenha de atingir. A chuva pode exigir uma velocidade inferior para manter o controlo do veículo."
   },
   {
     "numero": 9,
@@ -173,16 +173,16 @@ window.EXAMES[40] = [
     "numero": 12,
     "tema": "E23 — restrição de altura",
     "dificuldade": "média",
-    "enunciado": "Um sinal E23 apresenta uma altura máxima de 3,5 m. Um veículo com altura total de 3,8 m aproxima-se. O condutor deve:",
+    "enunciado": "Um camião com 4,50 m de altura aproxima-se de uma passagem onde o sinal indica uma altura máxima de 4,42 m. Qual é a decisão segura?",
     "imagem": null,
     "opcoes": [
-      "Avançar devagar e medir a altura no local.",
+      "Avançar devagar, porque a diferença é pequena.",
+      "Não entrar: o camião excede a altura permitida.",
       "Passar se não transportar carga.",
-      "Seguir atrás de um veículo mais baixo.",
-      "Não entrar, pois o veículo excede a altura indicada."
+      "Seguir outro veículo para confirmar se existe espaço."
     ],
-    "correta": 3,
-    "explicacao": "O E23 proíbe o acesso a veículos cuja altura total seja superior à indicada no sinal. (Art. 27.º, n.º 6, descrição do sinal E23)."
+    "correta": 1,
+    "explicacao": "O sinal impede a passagem de veículos cuja altura total exceda a indicada. Como o camião tem 4,50 m e o limite é 4,42 m, não deve entrar."
   },
   {
     "numero": 13,
