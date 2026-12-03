@@ -288,18 +288,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 18,
-    "tema": "Paragem obrigatória em todas as vias",
+    "tema": "Cedência de passagem dos velocípedes",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento, todas as vias estão reguladas por sinais de paragem obrigatória. Dois veículos chegam de direcções diferentes. Como se determina quem passa primeiro?",
+    "enunciado": "Num cruzamento, um ciclista aproxima-se ao mesmo tempo que um automóvel que já circula na via pública. O automóvel não está a sair de um parque nem de uma propriedade particular. Quem deve ceder passagem?",
     "imagem": null,
     "opcoes": [
-      "Pelo veículo que se apresenta pela direita, em qualquer circunstância.",
-      "Pelo veículo de maior dimensão, por oferecer maior risco.",
-      "Pelo veículo cujo condutor buzinar primeiro.",
-      "Pela ordem sucessiva de chegada dos veículos."
+      "O automóvel, porque deve proteger sempre o ciclista, independentemente da situação.",
+      "O veículo que chegar primeiro, sem considerar a categoria de cada um.",
+      "O condutor do automóvel, se o ciclista buzinar antes de entrar.",
+      "O ciclista deve ceder passagem ao veículo a motor."
     ],
     "correta": 3,
-    "explicacao": "Quando todas as vias de um cruzamento têm sinais de paragem obrigatória, a prioridade é determinada pela ordem sucessiva de chegada. Cada condutor deve parar e avançar com prudência quando lhe couber a vez."
+    "explicacao": "Em regra, o condutor de um velocípede deve ceder passagem aos veículos a motor. A excepção ocorre quando o veículo a motor sai de um parque de estacionamento, zona de abastecimento ou propriedade particular."
   },
   {
     "numero": 19,
