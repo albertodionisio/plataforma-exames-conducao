@@ -172,6 +172,8 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 16.
 
+**Actualização 03-12-2026:** E16Q5 passou a avaliar o uso do colete reflector antes de colocar o triângulo, diferenciando-se da lista de equipamento obrigatório em E11Q5; E16Q6 mantém a atenção a peões/ciclistas no trânsito urbano. Imagens preservadas; CI pendente.
+
 ## DADOS-018 — Exame 17
 - Estado: EM CURSO — conteúdo, mapa, imagens e integração presentes; revisão pedagógica/jurídica, duplicações e validação visual final pendentes.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame17.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame17/` para `public/exames/exame17/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
@@ -224,6 +226,8 @@ CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 17.
 
 CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 20.
 
+**Actualização 03-12-2026:** E20Q18 passou a avaliar o limite fora das localidades para automóveis ligeiros de passageiros com reboque (100 km/h), diferenciando-se de E15Q24 (60 km/h dentro das localidades). Imagem preservada; CI pendente.
+
 ## DADOS-022 — Exame 21
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame21.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame21/` para `public/exames/exame21/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
@@ -235,6 +239,8 @@ CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 20.
 - Publicação parcial por ordem do dono (2026-11-14): `data/exames/exame21.js` e `docs/referencias-exames/exame21-mapeamento.md` publicados; 25 perguntas e quatro alternativas por pergunta. Imagens deliberadamente não incluídas (`imagem: null`), aguardando a outra sessão. Chave mantida conforme extracção do APK, sem revisão jurídica independente. Integração na aplicação e teste no navegador não realizados.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 21 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
+**Actualização 03-12-2026:** E21Q2 passou a avaliar a redução da velocidade e o aumento da distância de segurança em faixa molhada, diferenciando-se da dificuldade de recolha de informação em E17Q3. Imagem preservada; CI pendente.
+
 ## DADOS-023 — Exame 22
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Publicação: `data/exames/exame22.js` e `docs/referencias-exames/exame22-mapeamento.md` — 25 perguntas; quatro alternativas por pergunta; explicações incluídas. 11 perguntas tinham alternativa D vazia e receberam distratores. Imagens pendentes; não integrado nem testado no navegador. Chave mantida conforme extracção do APK, sem revisão jurídica independente.
@@ -275,6 +281,8 @@ CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 23.
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 24 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 **Actualização 03-12-2026 — duplicações:** E24Q14 agora avalia o limite da categoria B quando o reboque excede 750 kg (art. 127.º, n.º 1), distinguindo-se de E22Q7 (até 750 kg). E24Q16 passou a avaliar peso bruto (tara + carga transportável), distinguindo-se de E19Q3 (tara). Ordem original das alternativas e chave do APK preservadas; imagens preservadas.
 
+**Actualização 03-12-2026 — correcção jurídica:** E24Q25 passa a dizer «a menos de 5 metros das passagens», conforme art. 50.º, n.º 1, al. d), e não apenas «antes» da passagem. E24Q14/Q16 continuam a distinguir reboque acima de 750 kg e peso bruto.
+
 ## DADOS-026 — Exame 25
 - Estado: CONTEÚDO E IMAGENS PRESENTES NO CÓDIGO — revisão pedagógica/jurídica parcial; validação visual e dúvidas de origem pendentes.
 - Publicação: `data/exames/exame25.js` e `docs/referencias-exames/exame25-mapeamento.md` — 25 perguntas; quatro alternativas por pergunta; explicações incluídas. 9 perguntas tinham alternativa D vazia e receberam distratores. Imagens pendentes; não integrado nem testado no navegador. Chave mantida conforme extracção do APK, sem revisão jurídica independente.
@@ -304,6 +312,8 @@ CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 23.
 - Cuidados: não substituir por perguntas genéricas ou inventadas. Não repetir perguntas dos exames anteriores. Não usar correcção imediata. Não alterar ficheiros partilhados reservados por outra tarefa. Confirmar no APK que o Exame 26 existe e contém as 25 perguntas antes de iniciar; se a fonte não permitir confirmar, registar a limitação e consultar o dono. Trabalhar pela sequência dos exames e comparar com os exames anteriores já concluídos.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 26 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
+**Actualização 03-12-2026:** E26Q3 passou a avaliar a idade mínima de 18 anos para a categoria B (art. 130.º, n.º 2, al. b)), diferenciando-se da sanção por conduzir sem habilitação em E20Q10. E26Q18 passou a avaliar a proibição de parar/estacionar nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f)), diferenciando-se da distância às passagens em E24Q25. Imagens preservadas; CI pendente.
+
 ## DADOS-028 — Exame 27
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Publicação: `data/exames/exame27.js` e `docs/referencias-exames/exame27-mapeamento.md` — 25 perguntas, quatro alternativas e explicações. 14 perguntas tinham a alternativa D vazia na fonte e receberam distratores identificados no mapa. Imagens originais copiadas e associadas às 25 perguntas; integração no catálogo publicada; teste de fluxo automatizado aprovado; falta teste num navegador real e concluir a validação global, actualmente bloqueada pelas imagens ausentes do Exame 16. Chave preservada conforme extracção do APK, sem revisão jurídica independente.
@@ -353,6 +363,8 @@ CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 29.
 **Actualização 03-12-2026:** E30Q8 passou a avaliar o aumento da distância de travagem com a velocidade, diferenciando-se do campo visual/fadiga em E9Q16. E30Q17 passou a avaliar os locais onde a marcha-atrás é proibida (art. 48.º, n.º 4), diferenciando-se da forma de executar a manobra em E19Q8. Imagens preservadas; CI pendente.
 
 CI `Validar exames` run `47110093562` SUCCESS após as alterações ao Exame 30.
+
+**Actualização 03-12-2026:** E30Q9 passou a avaliar peso bruto até 3 500 kg e lotação até nove lugares para automóveis ligeiros abrangidos pela categoria B (arts. 109.º e 127.º), diferenciando-se das condições de reboque em E22Q7. Imagem preservada; CI pendente.
 
 ## Programa de conteúdo original — Exames 31 a 50
 
