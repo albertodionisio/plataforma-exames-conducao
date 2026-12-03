@@ -113,19 +113,19 @@ window.EXAMES[19] = [
     "numero": 7,
     "tema": "Veículos, ocupantes e carga",
     "dificuldade": "média",
-    "enunciado": "Nos veículos de mercadorias, a carga deve ser disposta de modo que:",
+    "enunciado": "Ao acondicionar a carga num veículo de mercadorias, que condição deve ser assegurada?",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 19",
       "src": "public/exames/exame19/exame19_7.jpg"
     },
     "opcoes": [
-      "O principal pesado fique sobre o eixo da retaguarda.",
-      "Seja assegurado o equilíbrio do veículo, parado ou em movimento.",
-      "Fique livre o maior espaço possível à retaguarda da caixa de carga.",
-      "É uma medida facultativa, sem influência na segurança."
+      "A carga pode oscilar, desde que não ultrapasse a altura do veículo.",
+      "A carga deve ficar segura, sem cair ou oscilar perigosamente e sem reduzir a visibilidade do condutor.",
+      "A carga deve ficar concentrada no eixo traseiro, mesmo que desequilibre o veículo.",
+      "A carga pode tapar os dispositivos de iluminação, desde que esteja bem amarrada."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Seja assegurado o equilíbrio do veículo, parado ou em movimento. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A carga deve ser acondicionada para não cair nem oscilar perigosamente e não reduzir a visibilidade do condutor (art. 56.º, n.º 3, als. b) e c)). O equilíbrio do veículo é avaliado separadamente em E1Q20."
   },
   {
     "numero": 8,
