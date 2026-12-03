@@ -24,6 +24,7 @@ window.APP = {
   // Os exames pagos permanecem bloqueados sem uma subscrição válida.
   modoTesteAcessoPago: false,
   examesAbertosTeste: [],
+  // As novas tentativas guardam a versão da distribuição global (data/exames/distribuicao-global.js).
   planos: [
     { nome: "Free", preco: "0 MT", validade: "Sem limite", exames: "3 fixos", anuncios: "Sim", suporte: "Normal" },
     { nome: "Semanal Básico", preco: "50 MT", validade: "7 dias", exames: "25", anuncios: "Reduzida", suporte: "Normal" },
