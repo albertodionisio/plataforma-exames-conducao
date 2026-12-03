@@ -1,3 +1,9 @@
+## DADOS-062 — Exame 1: equilíbrio das alternativas — CONCLUÍDA (2026-12-03)
+
+- 17 alternativas reformuladas apenas na linguagem; enunciados, chaves, índices correctos, explicações, imagens e ordem preservados.
+- Auditor de estilo no CI `Validar exames` run `47093649822` SUCCESS: nenhuma resposta correcta é a única alternativa mais longa.
+- O mapa de rastreabilidade do Exame 1 e a auditoria das imagens permanecem assuntos separados da DADOS-062.
+
 ## DADOS-067 — Exame 40 reformulado — CONCLUÍDA (2026-12-03)
 
 - As 25 perguntas e explicações foram convertidas em situações de condução, sem artigos no texto apresentado ao candidato; o mapa mantém a rastreabilidade normativa.
