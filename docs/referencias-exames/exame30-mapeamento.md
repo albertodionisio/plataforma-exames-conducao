@@ -17,7 +17,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame30/` e associada
 | 5 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame30/exame30_5.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. Aviso de repetição na extracção. |
 | 6 | Sinalização e regras da via | As luzes de travagem dos automóveis tem a cor: | C | imagens/exame30/exame30_6.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 7 | Veículos, ocupantes e deveres do condutor | Com o fim de ter uma boa capacidade de manobra e garantir o bom funcionamento dos sistemas de segurança do veículo, o condutor deve regular o assento... | B | imagens/exame30/exame30_7.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 8 | Comportamento, prevenção e segurança | A medida que aumenta a velocidade... | B | imagens/exame30/exame30_8.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 8 | Distância de travagem | À medida que a velocidade aumenta, o que acontece à distância de travagem? | B | imagens/exame30/exame30_8.jpg | Revista | A distância necessária para imobilizar o veículo aumenta; diferencia-se da redução do campo visual e fadiga em E9Q16. |
 | 9 | Veículos, ocupantes e deveres do condutor | Pode conduzir um automóvel ligeiro com reboque a carta de condução da categoria B? | A | imagens/exame30/exame30_9.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 10 | Comportamento, prevenção e segurança | Se o condutor sofre de uma doença, o que deve fazer para reduzir o risco de ter um acidente? | A | imagens/exame30/exame30_10.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 11 | Comportamento, prevenção e segurança | O que deve fazer o condutor quando um velocípede segue no mesmo sentido de trânsito | A | imagens/exame30/exame30_11.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
@@ -49,3 +49,5 @@ Pergunta 2 (F54); a pergunta 1 (carro de frente) mantém a imagem do APK por nã
 
 
 DADOS-079 (2026-11-22): a pergunta 1 passou a usar o recorte vectorial do sinal E5 directamente do PDF oficial, em substituição da fotografia de baixa resolução. Correspondência confirmada visualmente; conteúdo da pergunta mantido.
+
+**Actualização 03-12-2026:** E30Q8 passou a avaliar o aumento da distância de travagem com a velocidade, diferenciando-se de E9Q16. Imagem preservada.
