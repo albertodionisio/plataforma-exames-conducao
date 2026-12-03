@@ -28,7 +28,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 16 | Comportamento, prevenção e segurança | O agente regulador de trânsito que apareça na fotografia, manda: | C | imagens/exame23/exame23_16.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 17 | Circulação e manobras | Se pretende inverter o sentido de marcha, deve ter em conta... | B | imagens/exame23/exame23_17.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 18 | Comportamento, prevenção e segurança | Em cada situação, a decisão que tomo: | D | imagens/exame23/exame23_18.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 19 | Circulação e manobras | São evitáveis os acidentes de viação? | B | imagens/exame23/exame23_19.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 19 | Facilitar a ultrapassagem | Ao ser ultrapassado, o condutor deve desviar-se o mais possível para a esquerda e não aumentar a velocidade | B | imagens/exame23/exame23_19.jpg | Pendente | Reformulada; art. 43.º, n.º 6. Imagem original preservada. |
 | 20 | Circulação e manobras | É permitido que uma criança de 6 anos viaje no banco de frente de um automóvel? | B | imagens/exame23/exame23_20.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 21 | Comportamento, prevenção e segurança | A distância de segurança é um factor a considerar: | C | imagens/exame23/exame23_21.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 22 | Veículos, ocupantes e deveres do condutor | Uma mulher grávida, é obrigada a usar o cinto de segurança? | D | imagens/exame23/exame23_22.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
