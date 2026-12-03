@@ -23,9 +23,9 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 11 | Circulação e manobras | O condutor do veículo amarelo ao mudar de direcção para a direita, a quem deve ceder a passagem? | B | imagens/exame24/exame24_11.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 12 | Comportamento, prevenção e segurança | Muitas tarefas que são necessárias à condução, exigem que o condutor retire os olhos da estrada: | B | imagens/exame24/exame24_12.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 13 | Cobertura do seguro de responsabilidade civil | Identificar que a cobertura obrigatória indemniza danos pessoais e materiais causados a terceiros | C | imagens/exame24/exame24_13.jpg | Pendente | Reformulada; Lei n.º 2/2003 e Decreto n.º 47/2005; Brochura do ISSM sobre Seguro Automóvel. Imagem original preservada. |
-| 14 | Veículos, ocupantes e deveres do condutor | Pode conduzir um automóvel ligeiro com reboque com a carta de condução da categoria B? | B | imagens/exame24/exame24_14.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 14 | Limites de reboque na categoria B acima de 750 kg | Um condutor com carta B pretende rebocar um atrelado com peso bruto superior a 750 kg. Em que condições pode fazê-lo? | B | imagens/exame24/exame24_14.jpg | Revista | Art. 127.º, n.º 1 — peso bruto do reboque não superior à tara do automóvel e peso bruto do conjunto até 3 500 kg. E22Q7 mantém a regra para reboques até 750 kg. |
 | 15 | Comportamento, prevenção e segurança | Uma das partes importantes para praticar uma condução defensiva é: | A | imagens/exame24/exame24_15.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 16 | Veículos, ocupantes e deveres do condutor | A definição de tara é: | A | imagens/exame24/exame24_16.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 16 | Definição de peso bruto | Segundo o Código da Estrada, o peso bruto de um veículo corresponde a quê? | A | imagens/exame24/exame24_16.jpg | Revista | Glossário, al. x): soma da tara e da carga que o veículo pode transportar. E19Q3 mantém a definição de tara (peso do veículo em vazio). |
 | 17 | Sinalização e regras da via | O que indica o sinal? | C | `public/sinais/A19-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A19 de congestionamento de tráfego, extraído do PDF oficial; substitui a fotografia de baixa resolução. |
 | 18 | Sinalização e regras da via | O significado deste sinal é: | B | `public/sinais/A46-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A46 de passagem de peões, página 5 do PDF oficial; substitui a imagem de baixa resolução. |
 | 19 | Comportamento, prevenção e segurança | A força centrípeta e centrífuga: | C | imagens/exame24/exame24_19.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -49,3 +49,10 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 ## Auditoria de qualidade dos sinais (DADOS-079, 2026-11-21)
 
 - Pergunta 17: a fotografia mostrava o sinal A19 de congestionamento de tráfego. Substituída pela imagem isolada de alta qualidade extraída do PDF oficial.
+
+
+## Revisão de duplicações — 03-12-2026
+
+- E24Q14 passou a testar os limites de reboque com carta B quando o reboque excede 750 kg (art. 127.º, n.º 1); E22Q7 mantém a regra simples para reboques até 750 kg.
+- E24Q16 passou a testar o peso bruto (tara + carga transportável, glossário al. x)); E19Q3 mantém a definição de tara (peso do veículo em vazio).
+- Distribuição das respostas correctas A=6/B=6/C=6/D=7; imagem original preservada.
