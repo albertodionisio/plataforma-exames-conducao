@@ -58,6 +58,21 @@ O selector no cabeçalho com as opções Automático, Vertical e Horizontal fica
 - Layout horizontal com altura dinâmica do viewport, imagem ampla na coluna esquerda e enunciado/alternativas/controlos ajustados na coluna direita, sem scroll vertical da página; comportamento vertical explicitamente reposto para `position: static`.
 - Alterações restritas a `styles.css` e a este relatório.
 
+
+### Verificação técnica adicional — 03/12/2026
+
+Foi feita uma verificação estática da versão de `styles.css` presente na branch:
+
+- Ficheiro: `styles.css`, blob `c33cd5dab787f1d6c92e697d726f8b7823aecbc4`, 837 linhas.
+- Chavetas, parênteses, comentários e cadeias de texto equilibrados.
+- Meta viewport confirmada em `index.html`.
+- Confirmados os seletores de foco visível, alvos de toque mínimos de 44 px, breakpoints de 600 px e 360 px, imagens flexíveis com `object-fit: contain`, tabelas com scroll interno, regras de orientação horizontal e respeito por `prefers-reduced-motion`.
+- Resultado da verificação estática: todos os controlos acima passaram.
+
+O Preview Vercel da branch foi consultado em 03/12/2026 e está **READY**, deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`. URL estável: https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app
+
+**Limite mantido:** a verificação estática e o estado READY não substituem a matriz visual em navegador. A confirmação anterior do proprietário cobre um telemóvel em vertical e horizontal, mas não identifica as larguras exactas nem todos os componentes. Continuam por confirmar 320, 360, 390 e 600 px, incluindo cabeçalho/menu, catálogo, pergunta com imagem, alternativas, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal. Não foi feita alteração visual nesta etapa porque a verificação não identificou uma lacuna comprovada.
+
 ## Validação e limites
 Os testes automatizados do repositório e a construção Preview serão usados para detectar regressões gerais. As regras CSS podem ser verificadas estaticamente, mas isso não substitui uma inspecção visual num navegador real em cada largura/orientação. A validação final pelo proprietário deve confirmar 320, 360, 390 e 600 px, vertical e horizontal, incluindo Início, catálogo, pergunta com imagem, alternativas, cabeçalho/menu, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal da página.
 
