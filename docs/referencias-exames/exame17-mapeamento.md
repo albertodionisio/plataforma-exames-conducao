@@ -31,7 +31,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 19 | Veículos, ocupantes e carga | Deve ajustar o banco e o volante para: | C | imagens/exame17/exame17_19.jpg | Associada: fotografia do APK | Foi criado um distrator para completar a quarta opção. |
 | 20 | Sinalização e regras da via | O significado deste sinal é: | B | imagens/exame17/exame17_20.jpg | Associada: sinal do PDF (A50, pág. 5) | Quatro alternativas existentes na fonte. |
 | 21 | Veículos, ocupantes e carga | Para ter a posição mais correcta, o condutor deve ter em conta: | A | imagens/exame17/exame17_21.jpg | Associada: fotografia do APK | Foi criado um distrator para completar a quarta opção. |
-| 22 | Circulação, velocidade e manobras | O condutor que pretenda mudar de direcção para a esquerda deve: | C | imagens/exame17/exame17_22.jpg | Associada: fotografia do APK | Quatro alternativas existentes na fonte. |
+| 22 | Cedência de passagem a peão | Ao aproximar-se de passagem para peões onde pessoa em cadeira de rodas iniciou a travessia, como deve proceder? | C | imagens/exame17/exame17_22.jpg | Associada: fotografia do APK | Art. 39.º, n.º 1, al. f). Imagem corresponde ao peão em cadeira de rodas; pergunta diferenciada da posição para virar à esquerda em E9Q15. |
 | 23 | Sinalização e regras da via | O significado deste sinal é: | B | imagens/exame17/exame17_23.jpg | Associada: sinal do PDF (sem código, pág. 15) | Quatro alternativas existentes na fonte. |
 | 24 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame17/exame17_24.jpg | Associada: sinal do PDF (F50, pág. 34) | Quatro alternativas existentes na fonte. |
 | 25 | Sinalização e regras da via | O significado deste sinal é: | B | imagens/exame17/exame17_25.jpg | Associada: sinal do PDF (A9, pág. 3) | Quatro alternativas existentes na fonte. |
@@ -65,3 +65,5 @@ As imagens das perguntas 2 (G13 — Área reservada para táxis, PDF p. 35) e 12
 
 As perguntas 17 (A50 — animais, PDF p. 5), 24 (F50 — pistas obrigatórias para peões e velocípedes, PDF p. 31) e 25 (A9 — paragem obrigatória em pré-sinalização, PDF p. 21) também passaram a usar recortes vectoriais oficiais a 600 DPI, confirmados visualmente. Não houve alterações ao conteúdo das perguntas ou às respostas.
 A pergunta 23 (painel de estacionamento para veículos de alta tonelagem, PDF p. 14, objecto vectorial 23) foi também actualizada para o recorte oficial a 600 DPI. O painel com o número 12 usado no Exame 7 foi preservado, pois é uma variante diferente e não corresponde a este recorte.
+
+**Actualização 03-12-2026:** E17Q22 passou a avaliar a cedência de passagem a peão que iniciou a travessia, alinhando o enunciado com a imagem original e diferenciando-se da posição para virar à esquerda em E9Q15.
