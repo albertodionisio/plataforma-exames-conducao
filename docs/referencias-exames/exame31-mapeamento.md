@@ -5,6 +5,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: regras gerais de circ
 ## Fonte e vigência
 
 - **Fonte:** Código da Estrada de Moçambique, texto do PDF `assets/codigodeestrada.pdf` (incluído no APK de referência em `original/`). Cada referência abaixo indica artigo, número e página do PDF (numeração do ficheiro PDF, 86 páginas).
+- **Nota da revisão de Q16:** a situação de piso molhado foi fundamentada nos arts. 29.º, n.º 1, e 32.º, n.º 1, al. h), sem criar uma obrigação de travagem brusca; a velocidade deve ser ajustada à aderência e às condições reais da via.
 - **Diploma e ano:** o PDF não traz o cabeçalho do diploma. O Código da Estrada foi aprovado em 2011 (Lusa, 16-06-2026, <https://www.noticiasaominuto.com/mundo/3006053/mocambique-reve-codigo-de-estrada-e-preve-carta-por-pontos>). **Por confirmar:** número do diploma no Boletim da República.
 - **Vigência:** segundo essa notícia, a 16-06-2026 o Governo tinha só aprovado uma proposta de lei de autorização para **rever** o Código; o texto de 2011 mantinha-se em vigor. **Por confirmar** antes do lançamento que não foi publicada entretanto uma versão nova.
 
