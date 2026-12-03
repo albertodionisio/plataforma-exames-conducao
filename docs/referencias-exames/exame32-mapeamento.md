@@ -49,7 +49,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: prioridade de passage
 | 14 | Veículos prioritários | difícil | Saber o que um veículo prioritário tem de fazer perante o vermelho | art. 15.º, n.º 2 (com art. 65.º, n.º 2) | 5 e 27 | situação prática | `public/sinais/temp-semaforo-tres-luzes.png` |
 | 15 | Veículo prioritário perante sinal vermelho | média | Suspender a marcha perante o vermelho e só prosseguir após precauções | art. 15.º, n.º 2 | 5 | situação prática | nenhuma |
 | 16 | Veículos prioritários | difícil | Saber a regra da berma na auto-estrada ao dar passagem a veículo de urgência | art. 66.º, n.º 3 (com art. 39.º, n.º 2) | 27 e 14 | situação prática | nenhuma |
-| 17 | Cruzamentos | média | Não entrar em cruzamento se for previsível ficar parado lá dentro | art. 38.º, n.º 5 (com art. 69.º, n.º 1) | 14 e 28 | situação prática | `public/sinais/temp-semaforo-tres-luzes.png` |
+| 17 | Ordens dos agentes reguladores | média | Cumprir a ordem do agente mesmo quando contraria o semáforo | art. 14.º, n.º 3 | 5 | situação prática | nenhuma |
 | 18 | Passagens de nível | média | Não imobilizar o veículo sobre a passagem de nível | art. 67.º, n.º 1 | 27 | situação prática | nenhuma |
 | 19 | Passagens de nível | média | Não entrar com as protecções atravessadas ou em movimento | art. 67.º, n.º 2 | 27 | situação prática | `public/sinais/D67-cancela-pdf.png` |
 | 20 | Passagens de nível | difícil | Atravessar passagem sem protecção nem sinalização só depois de verificar | art. 67.º, n.º 3 | 27 | situação prática | nenhuma |
