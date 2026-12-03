@@ -55,8 +55,15 @@ Conteúdo elaborado a partir de `original/extraido/exame12.json`. Revisão pedag
 - Q13: o triângulo deve ficar visível a pelo menos 100 m e ser colocado a distância não inferior a 30 m, à frente e à retaguarda, quando aplicável (art. 91.º, n.º 3).
 - Q14: moderar a velocidade dentro das localidades, especialmente nas vias marginadas por edificações (art. 28.º).
 - Q17: não iniciar ultrapassagem sem confirmar que o condutor à frente não sinalizou a intenção de ultrapassar um terceiro (art. 43.º, n.º 4).
-- Q23: utilizar médios ou máximos conforme as condições, sem encandear outros utentes (arts. 60.º–61.º). Q24: motociclos simples fora das localidades, limite geral de 90 km/h (art. 33.º, n.º 1, tabela). Q25: condutor e passageiros de automóveis devem usar cintos e acessórios de segurança (art. 87.º, n.º 1).
+- Q23: utilizar médios ou máximos conforme as condições, sem encandear outros utentes (arts. 60.º–61.º). Q24: motociclos simples fora das localidades, limite geral de 90 km/h (art. 33.º, n.º 1, tabela). Q25: a grávida deve usar o cinto; a faixa inferior fica abaixo do abdómen, sobre as ancas, e a diagonal passa entre os seios e sobre o ombro (art. 87.º, n.º 1; orientação de segurança clínica HealthLink BC e AAFP).
 - Q3 (travões desiguais), Q12 (inconsciência), Q18 (virtudes), Q20 (sono diurno) e Q21 (verificação do óleo) são conhecimentos técnicos, de primeiros socorros ou de ética; não foram apresentados como artigos legais.
 - Q4, Q8, Q9, Q15, Q16, Q19 e Q22 dependem da correspondência exacta dos sinais/marcas representados; as imagens foram preservadas e a validação visual final fica para a etapa de sinais.
 - A classificação de duplicações continua na DADOS-086. Nenhuma imagem ou sinal foi alterado nesta revisão.
 - CI Validar exames run 47102608918 em execução; registar o resultado final após conclusão.
+
+
+## Actualização pedagógica — Q25 (03-12-2026)
+
+- A resposta foi especificada: faixa inferior sob o abdómen, ajustada às ancas, e faixa diagonal entre os seios e sobre o ombro. A formulação anterior «com o cinto bem colocado» era demasiado vaga para uma pergunta de exame.
+- Fontes de segurança: HealthLink BC, *Pregnancy and Seat Belt Use* (https://www.healthlinkbc.ca/healthwise/pregnancy-and-seat-belt-use); AAFP, *Trauma in Pregnancy: Assessment, Management, and Prevention* (https://www.aafp.org/pubs/afp/issues/2014/1115/p717.html).
+- A chave B foi mantida; distribuição A=6/B=6/C=6/D=7; imagem preservada.
