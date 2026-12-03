@@ -205,18 +205,18 @@ window.EXAMES[49] = [
   },
   {
     "numero": 14,
-    "tema": "Proibição de marcha atrás na auto-estrada",
+    "tema": "Marcha-atrás e inversão do sentido em auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Um condutor passa a saída pretendida numa auto-estrada e percebe que já não consegue sair em segurança. Qual é a decisão correcta para continuar a viagem?",
+    "enunciado": "Um condutor passa a saída da auto-estrada e pensa fazer marcha-atrás na berma para regressar. Pode fazê-lo?",
     "imagem": null,
     "opcoes": [
-      "Parar na berma e recuar lentamente até à saída anterior.",
-      "Continuar até à próxima saída, sem fazer marcha atrás nem inverter o sentido.",
-      "Inverter o sentido de marcha na faixa da direita, se não houver trânsito.",
-      "Atravessar o separador central para regressar à saída."
+      "Sim, se acender as luzes de perigo e não houver trânsito.",
+      "Não; a marcha-atrás e a inversão do sentido são proibidas.",
+      "Sim, desde que a distância até à saída seja curta.",
+      "É permitido apenas durante o dia e fora das horas de ponta."
     ],
     "correta": 1,
-    "explicacao": "Se passar a saída, o condutor deve continuar até à próxima. Nas auto-estradas é proibido fazer marcha atrás ou inverter o sentido de marcha, porque essas manobras criam perigo grave para todos os utentes."
+    "explicacao": "Nas auto-estradas e nos acessos devidamente sinalizados, é proibido inverter o sentido de marcha ou fazer marcha-atrás. O condutor deve prosseguir até uma saída permitida."
   },
   {
     "numero": 15,
