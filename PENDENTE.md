@@ -4,6 +4,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
+## GER-023 — Cache individual e partilhada da aplicação
+- Estado: INTEGRADA NA MAIN — Service Worker, gestor de cache, políticas Vercel e testes automatizados integrados; CI da main em validação e teste funcional no navegador real pendente.
+- Âmbito: manter tentativas e preferências no armazenamento local; cachear apenas recursos estáticos da própria origem; actualizar e remover versões antigas.
+- Protecção de dados: excluir API, Firebase/Auth/Firestore, pagamentos, callbacks, webhooks, pedidos com Authorization, URLs com parâmetros, respostas com Set-Cookie/Cache-Control: no-store e origens externas.
+- Limites: cache local ao perfil do navegador; não sincroniza dados pessoais entre dispositivos e não substitui cópia de segurança.
+
 ## GER-025 — Estabilizar o Google Login nos Preview deployments Vercel
 - Estado: EM CURSO — ChatGPT-ESTRADA-GOOGLE1 — 2026-11-20 — ficheiros: config.js, app.js, scripts/testar-firebase.js, PENDENTE.md, HISTORICO.md — último sinal: 2026-11-20
 - Pedido: corrigir o fluxo de Google Login nos Preview deployments, evitando dependência de URLs temporários por commit.
@@ -121,12 +127,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Parcial: ajustes responsivos e de foco publicados em `styles.css`; relatório parcial em `docs/auditorias/interface-movel.md`. Falta validar visualmente no navegador nas larguras indicadas no relatório.
 
 
-## FE-005 — Publicação web no Netlify dos Exames 31–51
-- Estado: EM CURSO — ChatGPT-6 — 2026-11-13 — ficheiros: netlify.toml, scripts/build-netlify.js, .github/workflows/validar-exames.yml, README.md — último sinal: preparação do build de publicação
-- Pedido: disponibilizar a versão web da aplicação no Netlify, com os Exames 31–51 acessíveis durante a fase de testes, para o dono validar através do endereço gratuito do site.
-- Pronto quando: build estático gera `dist/` com a aplicação e os 21 exames; APK original e documentação interna ficam fora do site; CI valida o build; Netlify publica a partir da branch principal; URL pública abre correctamente e o dono consegue iniciar os Exames 31–51.
-- Cuidados: não declarar o site publicado sem confirmar um deploy bem-sucedido e abrir o URL real. Pagamentos, contas e assinaturas continuam inactivos e não devem ser apresentados como funcionais. O acesso 31–51 é temporário para testes e deve ser revisto antes da abertura comercial.
-- Parcial: `netlify.toml` e `scripts/build-netlify.js` criados; configuração de testes temporários alargada de 31–40 para 31–51; teste de fluxo verifica que todos os 21 exames abrem; build de publicação exclui o APK original e documentação interna. CI aprovado no run 43494538991 (validação estrutural, fluxo dos Exames 31–51 e build Netlify). Falta apenas concluir o primeiro deploy no painel Netlify, confirmar o URL público e fazer a validação visual pelo dono.
+## FE-005 — Publicação web no Netlify dos Exames 31–51 (SUPERADA)
+- Estado: SUPERADA — o proprietário abandonou Netlify e definiu Vercel como plataforma de alojamento e publicação.
+- Nota: manter os registos antigos apenas como histórico. Não reactivar `netlify.toml`, builds Netlify ou deployments Netlify. A configuração activa está em `vercel.json`.
 
 ## FE-011 — Integrar Exames 26–30 no catálogo e associar imagens
 - Estado: EM CURSO — ChatGPT-ESTRADA-9 — 2026-11-14 18:50 UTC+02 — ficheiros: index.html, app.js, data/exames/exame26.js a exame30.js, docs/referencias-exames/exame26-mapeamento.md a exame30-mapeamento.md, public/exames/exame26/ a exame30/, scripts de validação/teste, HISTORICO.md, data/exames/PENDENTE.md — último sinal: 2026-11-14 19:00 UTC+02
