@@ -292,3 +292,12 @@
 - Preview Vercel READY antes do encerramento: deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`; alias estável da branch preservado. Não houve alteração à `main`, merge ou publicação de produção.
 - A falha E2E do Exame 42 no run `46276241018` foi executada sobre `origin/main` e não é evidência de defeito responsivo. O diagnóstico do acesso ao Exame 42 fica separado na FE-015, sem alterar ficheiros reservados.
 - Documentação da auditoria actualizada; FE-001 removida de `PENDENTE.md`; conclusão registada neste histórico e no plano mestre.
+
+
+## 2026-12-03 — DADOS-068 — Exame 41 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações em situações práticas, sem referências a artigos ou fórmulas como «Segundo o Código».
+- Preservadas as 23 imagens existentes; as perguntas 1 e 2 continuam sem imagem. Nenhuma integração ou redistribuição de sinais foi feita.
+- Distribuição das respostas correctas: A=6, B=6, C=7, D=6. Auditor de estilo: 0 referências a artigos, 0 enunciados curtos, 4 respostas correctas com maior comprimento único (limite 6).
+- Mapa de rastreabilidade actualizado: distribuição, imagens, comparação entre exames e correcção da marca R11 na pergunta 21.
+- Evidência: commit `421e7a88fdc4`; GitHub Actions [Validar exames run 47094300241](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47094300241) SUCCESS.
