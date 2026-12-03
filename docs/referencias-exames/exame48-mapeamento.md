@@ -18,7 +18,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: acidentes, dever de 
 | 6 | Triângulo durante o dia | Usar o sinal quando o veículo ou a carga não forem visíveis a 100 m | Art. 91.º, n.º 2, al. a) |
 | 7 | Triângulo durante a noite | Usar o sinal durante a noite, salvo se a iluminação permitir reconhecimento fácil a 100 m | Art. 91.º, n.º 2, al. b) |
 | 8 | Distância de colocação do triângulo | Colocar o sinal a pelo menos 30 m, à frente e à retaguarda | Art. 91.º, n.º 3 |
-| 9 | Visibilidade do triângulo | Garantir que o sinal seja visível a pelo menos 100 m | Art. 91.º, n.º 3 |
+| 9 | Orientação vertical do triângulo | Colocar o sinal na vertical em relação ao pavimento e ao eixo da faixa de rodagem | Art. 91.º, n.º 3 |
 | 10 | Colete reflectivo | Usar o colete ao colocar o sinal, reparar o veículo ou remover carga | Art. 91.º, n.º 5 |
 | 11 | Sinalização sem triângulo na localidade | Usar simultaneamente todas as luzes indicadoras de mudança de direcção quando a colocação não for viável | Art. 91.º, n.º 2, al. c) |
 | 12 | Identificação após acidente | Fornecer identificação do condutor e proprietário, seguradora e número da apólice | Art. 92.º, n.º 1 |
@@ -48,7 +48,7 @@ As posições não seguem sequência cíclica; a resposta correcta não é siste
 Todas as perguntas usam `imagem: null`. Os cenários de procedimento são apresentados por texto; não foram associados elementos gráficos não necessários.
 
 ## Revisão normativa e limitações
-As perguntas foram confrontadas com a republicação do Código da Estrada disponibilizada pelo INATRO, em especial os arts. 85.º, 90.º–92.º, 147.º e 151.º–155.º. A Q2 foi reformulada para testar a excepção legal à reparação de veículos na via pública (art. 147.º, al. e), em vez de repetir o procedimento geral de sinalização de avaria. A Q9 distingue a distância mínima de colocação do triângulo (30 m) da distância de visibilidade (100 m), ambas previstas no art. 91.º, n.º 3. As obrigações de assistência, identificação, preservação do local e espera pela autoridade em caso de mortos ou feridos foram descritas sem acrescentar procedimentos clínicos ou de emergência não previstos no Código. O uso do triângulo respeita os pressupostos legais e a distância mínima de 30 m, com visibilidade de pelo menos 100 m, nos termos do art. 91.º.
+As perguntas foram confrontadas com a republicação do Código da Estrada disponibilizada pelo INATRO, em especial os arts. 85.º, 90.º–92.º, 147.º e 151.º–155.º. A Q2 foi reformulada para testar a excepção legal à reparação de veículos na via pública (art. 147.º, al. e), em vez de repetir o procedimento geral de sinalização de avaria. A Q8 avalia a distância mínima de colocação (30 m) e a visibilidade mínima (100 m); a Q9 avalia a orientação vertical do sinal, também prevista no art. 91.º, n.º 3. As obrigações de assistência, identificação, preservação do local e espera pela autoridade em caso de mortos ou feridos foram descritas sem acrescentar procedimentos clínicos ou de emergência não previstos no Código. O uso do triângulo respeita os pressupostos legais e a distância mínima de 30 m, com visibilidade de pelo menos 100 m, nos termos do art. 91.º.
 
 Esta revisão não substitui formação de primeiros socorros, orientação das autoridades ou parecer jurídico. Em situação real, deve-se contactar os serviços de emergência e evitar agravar o risco.
 
