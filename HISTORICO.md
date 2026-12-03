@@ -1,3 +1,23 @@
+## DADOS-073 — Revisão pedagógica e jurídica do Exame 46 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram contextualizadas como situações de classificação e utilização de veículos; artigos mantidos no mapa, não no texto do candidato.
+- Corrigida a Q3: um veículo com peso bruto de 3 700 kg é automóvel pesado, mesmo com lotação reduzida.
+- Respostas A=6/B=6/C=6/D=7; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Mapa actualizado.
+- CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-077 — Revisão pedagógica e jurídica do Exame 50 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de contravenções, sanções e procedimentos; artigos mantidos no mapa, não no texto do candidato.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Mapa e conteúdo preservados sem imagens.
+- CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-078 — Revisão pedagógica e jurídica do Exame 51 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Corrigidos temas desalinhados e completada a rastreabilidade das Q8, Q9, Q13 e Q15; sem alteração de imagens.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Corrigido falso positivo do auditor que contava «artigos» como citação jurídica.
+- CI `Validar exames` run `47097536373` SUCCESS.
+
 ## DADOS-071 — Revisão pedagógica e jurídica do Exame 44 — CONCLUÍDA (2026-12-03)
 
 - As 25 perguntas e explicações foram reformuladas como situações de condução, sem artigos nem citações do Código no texto apresentado ao candidato; as referências permanecem no mapa.
