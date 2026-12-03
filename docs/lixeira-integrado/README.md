@@ -23,6 +23,10 @@ Estado de todos os itens: **AGUARDA AUDITORIA FINAL** (nada foi apagado; as bran
 | `teste-acesso-claude` | — | `d80da6f` | 2026-11-13 | 7 | — | Histórico antigo sem ligação à main (primeira versão do site, 7–13/11). Sem patch. |
 | `teste-acesso-claude-2` | — | `94382fc` | 2026-11-09 | 1 | [teste-acesso-claude-2.patch](patches/teste-acesso-claude-2.patch) | Teste de permissão de escrita. |
 
+## Versões superadas
+
+Cópia completa dos ficheiros das branches cujo trabalho foi **superado** por uma versão melhor na `main`: ver [superadas/README.md](superadas/README.md).
+
 ## Pull requests
 
 | PR | Estado | Nota |

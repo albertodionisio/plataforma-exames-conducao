@@ -1,0 +1,32 @@
+# Segredos e configuração local
+.firebaserc
+.firebase/
+*firebase-adminsdk*.json
+*-service-account*.json
+service-account*.json
+firebase-adminsdk-*.json
+.env
+.env.*
+!.env.example
+
+# Dependências e builds
+node_modules/
+dist/
+build/
+android/app/build/
+android/**/*.apk
+!original/*.apk
+*.aab
+*.keystore
+*.jks
+
+# Dados do banco de perguntas (adicionar só quando o repositório for privado)
+dados-privados/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc

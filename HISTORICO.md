@@ -1,3 +1,7 @@
+## Versões superadas guardadas — CONCLUÍDA (2026-12-04)
+
+- `docs/lixeira-integrado/superadas/`: cópia dos ficheiros de `feat/firebase-firestore-foundation`, `feat/cache-dupla-estrada` e `docs/reconciliacao-estado-2026-12-03`, para consulta na auditoria final. Não é código activo.
+
 ## Documento de contexto para a próxima sessão — CONCLUÍDA (2026-12-04)
 
 - `docs/CONTEXTO-PARA-PROXIMA-SESSAO-2026-12-04.md`: o problema das branches/PRs, a intenção do dono (actualizar a `main` a partir delas, sem criar novas), o que já foi feito, o que não repetir e as decisões ainda por escrever (ordem/numeração dos exames).
