@@ -126,11 +126,11 @@ if (candidatos.length > 250) {
 }
 
 const novos = candidatos.filter(p => {
-  const exameA = Number(p.a.ref.match(/^E(\\d+)/)[1]);
-  const exameB = Number(p.b.ref.match(/^E(\\d+)/)[1]);
+  const exameA = Number(p.a.ref.match(/^E(\d+)/)[1]);
+  const exameB = Number(p.b.ref.match(/^E(\d+)/)[1]);
   return exameA >= 31 || exameB >= 31;
 });
-console.log("\\nCANDIDATOS ENVOLVENDO EXAMES 31–51 (prioridade para revisão humana): " + novos.length);
+console.log("\nCANDIDATOS ENVOLVENDO EXAMES 31–51 (prioridade para revisão humana): " + novos.length);
 for (const p of novos.slice(0, 250)) {
   console.log("- " + p.a.ref + " <> " + p.b.ref +
     " | score=" + p.score.toFixed(3) +
