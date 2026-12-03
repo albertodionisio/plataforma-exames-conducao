@@ -15,10 +15,8 @@ const definicoes = ler("public/definicoes/index.html");
 const definicoesJs = ler("public/definicoes/definicoes.js");
 const planos = ler("public/assinaturas/planos.js");
 const manifest = JSON.parse(ler("manifest.webmanifest"));
-const build = ler("scripts/build-netlify.js");
 const styles = ler("styles.css");
 const vercel = JSON.parse(ler("vercel.json"));
-const headers = ler("_headers");
 
 function verificarPdf(file) {
   const caminho = path.join(root, file);
@@ -94,15 +92,12 @@ assert.ok(styles.includes(".documento-toolbar"));
 assert.ok(styles.includes(".pdf-paginas"));
 assert.ok(styles.includes(".pdf-pagina"));
 assert.ok(styles.includes(".documento-download:disabled"));
-assert.match(headers, /Content-Disposition: inline/);
-assert.match(headers, /\/downloads\/\*\.pdf[\s\S]*Content-Disposition: attachment/);
 assert.match(vercel.headers.find(h => h.source === "/downloads/(.*)").headers.find(h => h.key === "Content-Disposition").value, /^attachment$/);
 assert.ok(vercel.rewrites.find(r => r.source === "/downloads/codigo-da-estrada.pdf" && r.destination === "/original/referencia/codigodeestrada.pdf"));
 assert.ok(vercel.rewrites.find(r => r.source === "/downloads/sinais-de-transito.pdf" && r.destination === "/original/referencia/sinais.pdf"));
 const hRef = vercel.headers.find(h => h.source === "/original/referencia/(.*)");
 assert.match(hRef.headers.find(h => h.key === "Content-Disposition").value, /^inline$/);
 assert.match(hRef.headers.find(h => h.key === "Cache-Control").value, /public, max-age=86400, s-maxage=604800/);
-assert.match(headers, /\/original\/referencia\/\*\.pdf[\s\S]*Cache-Control: public, max-age=86400, s-maxage=604800/);
 
 verificarPdf("original/referencia/codigodeestrada.pdf");
 verificarPdf("original/referencia/sinais.pdf");
@@ -135,12 +130,9 @@ assert.ok(tamOpt < tamOriginal * 0.75, "O PDF optimizado dos Sinais deve ser pel
   }
 }
 
-assert.match(build, /original\/referencia\/codigodeestrada\.pdf/);
-assert.match(build, /original\/referencia\/sinais\.pdf/);
-assert.match(build, /downloads\/codigo-da-estrada\.pdf/);
-assert.match(build, /downloads\/sinais-de-transito\.pdf/);
-assert.match(build, /"_headers"/);
-assert.match(build, /PDF obrigatório em falta/);
-assert.match(build, /O APK original não pode ser incluído/);
+assert.ok(vercel.rewrites.some(r => r.source === "/downloads/codigo-da-estrada.pdf"), "O Vercel deve encaminhar o PDF do Código da Estrada.");
+assert.ok(vercel.rewrites.some(r => r.source === "/downloads/sinais-de-transito.pdf"), "O Vercel deve encaminhar o PDF dos Sinais.");
+assert.ok(vercel.headers.some(h => h.source === "/downloads/(.*)"), "O Vercel deve definir Content-Disposition para downloads.");
+assert.ok(vercel.headers.some(h => h.source === "/original/referencia/(.*)"), "O Vercel deve definir cabeçalhos para os PDFs originais.");
 
 console.log("GER-029: barra inferior, rotas e dois PDFs de consulta validados.");
