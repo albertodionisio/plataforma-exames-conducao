@@ -347,19 +347,19 @@ window.EXAMES[25] = [
     "numero": 20,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Um condutor já se posicionou para virar à direita num cruzamento. Antes de iniciar a manobra, o que deve confirmar?",
+    "enunciado": "Num cruzamento, um condutor pretende virar à direita e encontra um veículo em sentido contrário que segue em frente. A quem deve ceder passagem?",
     "imagem": {
       "descricao": "Fotografia de uma estrada com trânsito",
       "src": "public/exames/exame25/exame25_20.jpg"
     },
     "opcoes": [
-        "Avançar logo que o indicador de direcção comece a piscar.",
-        "Confirmar que a manobra pode ser feita sem perigo ou embaraço para o trânsito.",
-        "Esperar que os veículos atrás lhe concedam prioridade.",
-        "Entrar na via contrária para completar a curva mais aberta."
+        "Ao veículo que pretende virar à direita, por estar a mudar de via.",
+        "Ao veículo que vem em sentido contrário e segue em frente.",
+        "Aos veículos que se aproximam pela direita, independentemente do sentido.",
+        "A ninguém, porque quem vira à direita tem sempre prioridade."
       ],
     "correta": 1,
-    "explicacao": "Antes de iniciar a mudança de direcção, o condutor deve confirmar que a manobra não cria perigo nem embaraço para o restante trânsito. Sinalizar a intenção não lhe dá prioridade."
+    "explicacao": "Quem pretende virar à direita deve ceder passagem aos veículos que, na mesma via, vêm em sentido contrário e seguem em frente ou viram à esquerda."
   },
   {
     "numero": 21,
