@@ -1,7 +1,4 @@
-// Exame 38 — 25 perguntas originais do ESTRADA.
-// Foco: passagem de peões e convivência com utilizadores vulneráveis.
-// Base legal: Código da Estrada de Moçambique, arts. 22.º, 32.º, 102.º–107.º.
-// Rastreabilidade: docs/referencias-exames/exame38-mapeamento.md.
+// Exame 38 — revisão de duplicações e precisão jurídica.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[38] = [
   {
@@ -231,18 +228,18 @@ window.EXAMES[38] = [
   },
   {
     "numero": 16,
-    "tema": "Passagem sem semáforo nem agente",
+    "tema": "Peões ao mudar de direcção",
     "dificuldade": "média",
-    "enunciado": "Um condutor aproxima-se de uma passadeira sem semáforo nem agente e vê um peão a atravessar. O que deve fazer?",
+    "enunciado": "Um condutor vai virar à direita para uma rua onde um peão está a atravessar a faixa de rodagem, embora não exista passadeira. O que deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Manter a velocidade e só parar se o peão chegar ao centro.",
-      "Abranda e pára para deixar passar quem já atravessa.",
-      "Parar sempre a 20 metros, mesmo sem peões.",
-      "Acelerar para passar primeiro."
+      "Manter a velocidade, porque sem passadeira o peão não tem prioridade.",
+      "Reduzir a velocidade e, se necessário, parar para deixar o peão passar.",
+      "Buzinar e continuar, porque o peão deve aguardar.",
+      "Parar apenas se existir um agente a regular o trânsito."
     ],
-    "correta": 2,
-    "explicacao": "Sem semáforo ou agente a regular o local, o condutor deve aproximar-se devagar e parar para deixar passar quem já iniciou a travessia."
+    "correta": 1,
+    "explicacao": "Ao mudar de direcção, mesmo que não exista passagem assinalada, o condutor deve reduzir a velocidade e, se necessário, parar para deixar passar os peões que estejam a atravessar a via em que vai entrar."
   },
   {
     "numero": 17,
