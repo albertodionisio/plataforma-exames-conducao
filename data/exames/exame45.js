@@ -1,7 +1,5 @@
-// Exame 45 — 25 perguntas originais do ESTRADA.
-// Foco: deveres do condutor, documentos e condições do veículo.
-// Base legal: Código da Estrada (arts. 16.º, 117.º–120.º, 122.º, 125.º–127.º, 132.º–135.º, 157.º e 159.º–161.º).
-// Rastreabilidade: docs/referencias-exames/exame45-mapeamento.md.
+// Exame 45 — revisão pedagógica e jurídica.
+// A fundamentação normativa permanece no mapa de rastreabilidade.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[45] = [
   {
@@ -44,7 +42,7 @@ window.EXAMES[45] = [
       "Se o veículo é ligeiro, tem seguro e possui inspecção válida.",
       "Se o proprietário autoriza a viagem e entrega os documentos do veículo.",
       "Se o trajecto é curto e pode ser feito por estradas secundárias.",
-      "Se a categoria necessária e a validade correspondente constam do seu título."
+      "Se a categoria e a validade constarem do título."
     ],
     "correta": 3,
     "explicacao": "O título só habilita para as categorias e períodos de validade nele registados. A autorização do proprietário ou a experiência do condutor não substituem a categoria exigida."
@@ -224,7 +222,7 @@ window.EXAMES[45] = [
       "É permitido se o acessório melhorar a aparência, a potência e o conforto.",
       "É permitido quando o proprietário autoriza a instalação por escrito.",
       "Só é proibido em auto-estradas e durante a noite.",
-      "Não; o veículo não deve circular com sistemas ou componentes não aprovados."
+      "Não; os componentes devem ser aprovados."
     ],
     "correta": 3,
     "explicacao": "Os veículos devem manter os sistemas, componentes e acessórios aprovados. Uma melhoria estética ou técnica não autoriza a utilização de equipamento que não tenha sido aprovado."
