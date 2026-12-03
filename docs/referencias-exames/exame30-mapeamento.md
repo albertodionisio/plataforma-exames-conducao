@@ -16,7 +16,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame30/` e associada
 | 4 | Sinalização e regras da via | Durante a noite, quando deve o condutor utilizar as luzes de cruzamento? | C | imagens/exame30/exame30_4.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 5 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame30/exame30_5.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. Aviso de repetição na extracção. |
 | 6 | Sinalização e regras da via | As luzes de travagem dos automóveis tem a cor: | C | imagens/exame30/exame30_6.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 7 | Veículos, ocupantes e deveres do condutor | Com o fim de ter uma boa capacidade de manobra e garantir o bom funcionamento dos sistemas de segurança do veículo, o condutor deve regular o assento... | B | imagens/exame30/exame30_7.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
+| 7 | Postura do tronco durante a condução | Qual é a posição correcta do tronco do condutor durante a condução? | B | imagens/exame30/exame30_7.jpg | Revista | Costas apoiadas no encosto e tronco estável; distingue-se do ajuste dos braços e pernas em E22Q10. |
 | 8 | Distância de travagem | À medida que a velocidade aumenta, o que acontece à distância de travagem? | B | imagens/exame30/exame30_8.jpg | Revista | A distância necessária para imobilizar o veículo aumenta; diferencia-se da redução do campo visual e fadiga em E9Q16. |
 | 9 | Características dos automóveis ligeiros na categoria B | Que características definem um automóvel ligeiro que pode ser conduzido com carta da categoria B? | A | imagens/exame30/exame30_9.jpg | Revista | Peso bruto até 3 500 kg e lotação até nove lugares, incluindo o condutor (arts. 109.º, n.º 1, al. a), e 127.º, n.º 1). Distingue-se dos limites de reboque em E22Q7. |
 | 10 | Comportamento, prevenção e segurança | Se o condutor sofre de uma doença, o que deve fazer para reduzir o risco de ter um acidente? | A | imagens/exame30/exame30_10.jpg | Copiada e associada | Alternativas da fonte preservadas. |
@@ -57,3 +57,6 @@ DADOS-079 (2026-11-22): a pergunta 1 passou a usar o recorte vectorial do sinal 
 
 
 **Actualização 03-12-2026:** E30Q9 passou a avaliar as características de peso e lotação dos automóveis ligeiros abrangidos pela categoria B (arts. 109.º e 127.º), diferenciando-se das condições de reboque em E22Q7. Imagem preservada.
+
+
+**Actualização 03-12-2026:** E30Q7 passou a avaliar a postura do tronco, diferenciando-se do ajuste do assento para flexão de braços e pernas em E22Q10. Imagem preservada.
