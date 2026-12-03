@@ -38,7 +38,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: regras gerais de circ
 | 11 | Cruzamentos e rotundas | fácil | Adotar comportamento prudente na aproximação de intersecções | art. 22.º, n.º 3 | 7 | situação prática | nenhuma |
 | 12 | Sinalização da manobra | média | Saber em que manobras é obrigatório sinalizar | art. 23.º, n.º 1 | 8 | regra | nenhuma |
 | 13 | Sinalização da manobra | fácil | Cessar o sinal depois da manobra | art. 23.º, n.º 2 | 8 | regra | nenhuma |
-| 14 | Hierarquia da sinalização | média | Conhecer a hierarquia entre agentes, sinais e regras de trânsito | art. 14.º, n.º 3 | 5 | situação prática | nenhuma |
+| 14 | Sinalização temporária em zona de obras | Obedecer às prescrições temporárias que modificam o regime normal da via | Art. 14.º, n.º 2, al. a) | 5 | situação prática | nenhuma |
 | 15 | Velocidade | média | Adaptar a velocidade às circunstâncias | art. 29.º, n.º 1 | 10 | situação prática | nenhuma |
 | 16 | Distância de segurança | média | Manter distância suficiente para evitar colisão em caso de paragem ou redução súbita do veículo da frente | art. 20.º, n.º 1 | 10 | situação prática | nenhuma |
 | 17 | Velocidade | média | Reconhecer o que torna a velocidade excessiva | art. 30.º, n.º 1 | 10 | regra | nenhuma |
