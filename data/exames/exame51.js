@@ -134,7 +134,7 @@ window.EXAMES[51] = [
     "opcoes": [
       "Continuar se o passageiro segurar a extremidade da peça.",
       "Prender a peça apenas de um lado, mesmo que altere o equilíbrio.",
-      "Não transportar objectos que prejudiquem a condução ou criem perigo.",
+      "Não transportar objectos que prejudiquem a condução.",
       "Circular lentamente, ainda que o objecto impeça a manobra segura."
     ],
     "correta": 2,
