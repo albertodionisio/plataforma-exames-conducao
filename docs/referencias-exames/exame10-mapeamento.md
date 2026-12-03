@@ -61,4 +61,4 @@ Conteúdo elaborado a partir de `original/extraido/exame10.json`. Revisão pedag
 - Q8 (torniquete) é conteúdo de primeiros socorros, não uma regra do Código. A explicação recomenda dispositivo próprio e aplicação apenas em hemorragia grave, por pessoa com formação; não improvisar com cordões.
 - Q16 (responsabilidade moral) e Q19 (distracção ao fumar) são conceitos gerais de segurança/ética, não artigos específicos.
 - Q21 depende da leitura visual da linha na imagem; a resposta «Não» foi preservada, mas a correspondência da marcação deve ser confirmada na etapa visual final.
-- CI Validar exames após as alterações aguarda conclusão. Nenhuma imagem ou sinal foi alterado nesta revisão.
+- CI Validar exames run 47102121386 SUCCESS após as alterações. Nenhuma imagem ou sinal foi alterado nesta revisão.
