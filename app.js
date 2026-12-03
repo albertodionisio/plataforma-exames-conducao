@@ -546,7 +546,7 @@
       var salvo = JSON.parse(sessionStorage.getItem("ultima") || "null");
       if (!salvo || !salvo.res || !Array.isArray(EX[salvo.n]) ||
           EX[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
-      var versao = Number(salvo.versao) === 2 ? 2 : 1;
+      var versao = Number(salvo.versao) === 1 ? 1 : 2;
       var base = versao === 2 ? window.EXAMES && window.EXAMES[salvo.n] : EX[salvo.n];
       if (!Array.isArray(base)) return false;
       var ordem = Array.isArray(salvo.ordem) ? salvo.ordem.slice() : ordemNatural(base.length);
