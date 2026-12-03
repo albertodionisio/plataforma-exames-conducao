@@ -65,12 +65,12 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_4.jpg"
     },
     "opcoes": [
-      "Conduzir com maior velocidade.",
-      "Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente.",
-      "Só é importante dentro das localidades para ver os peões que se propõem a atravessar a via e também toda a sinalização envolvente.",
-      "Que o condutor observe apenas o veículo que segue à sua frente."
-    ],
-    "correta": 1,
+        "Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente.",
+        "Conduzir com maior velocidade.",
+        "Só é importante dentro das localidades para ver os peões que se propõem a atravessar a via e também toda a sinalização envolvente.",
+        "Que o condutor observe apenas o veículo que segue à sua frente."
+      ],
+    "correta": 0,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
@@ -101,12 +101,12 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_6.jpg"
     },
     "opcoes": [
-      "Sinalizar a situação utilizando os máximos e médios alternadamente.",
-      "Ligar as luzes de perigo para avistar os outros utentes da via.",
-      "Ligar as luzes de presença para avisar aos outro utentes da via.",
-      "Desligar todas as luzes e continuar a marcha normalmente."
-    ],
-    "correta": 1,
+        "Sinalizar a situação utilizando os máximos e médios alternadamente.",
+        "Desligar todas as luzes e continuar a marcha normalmente.",
+        "Ligar as luzes de presença para avisar aos outro utentes da via.",
+        "Ligar as luzes de perigo para avistar os outros utentes da via."
+      ],
+    "correta": 3,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ligar as luzes de perigo para avistar os outros utentes da via. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
@@ -119,12 +119,12 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_7.jpg"
     },
     "opcoes": [
-      "Não ultrapassar os 30 km em zonas urbanas.",
-      "Ajustar a velocidade e a trajectória de forma a evitar acidentes.",
-      "Não efectuar manobras que possam colocar em perigo, independentemente dos outros condutores.",
-      "Circular sempre a 40 km/h para evitar ser surpreendido por algum perigo."
-    ],
-    "correta": 1,
+        "Não ultrapassar os 30 km em zonas urbanas.",
+        "Circular sempre a 40 km/h para evitar ser surpreendido por algum perigo.",
+        "Não efectuar manobras que possam colocar em perigo, independentemente dos outros condutores.",
+        "Ajustar a velocidade e a trajectória de forma a evitar acidentes."
+      ],
+    "correta": 3,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ajustar a velocidade e a trajectória de forma a evitar acidentes. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
@@ -137,12 +137,12 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_8.jpg"
     },
     "opcoes": [
-      "O poder que o Homem tem de dominar a ciência e a técnica.",
-      "A condução de veículos automóveis por longos períodos de tempo.",
-      "O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento.",
-      "A faculdade de num cruzamento não sinalizado, avançar sem observar a regra de prioridade."
-    ],
-    "correta": 2,
+        "O poder que o Homem tem de dominar a ciência e a técnica.",
+        "A condução de veículos automóveis por longos períodos de tempo.",
+        "A faculdade de num cruzamento não sinalizado, avançar sem observar a regra de prioridade.",
+        "O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
@@ -155,12 +155,12 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_9.jpg"
     },
     "opcoes": [
-      "É aconselhável tomar bastante substâncias estimulantes para ficar acordado.",
-      "Deve dormir mais horas para conduzir.",
-      "Não se encontra em perfeitas condições para conduzir.",
-      "O seu estado não tem influência na condução"
-    ],
-    "correta": 2,
+        "É aconselhável tomar bastante substâncias estimulantes para ficar acordado.",
+        "Deve dormir mais horas para conduzir.",
+        "O seu estado não tem influência na condução",
+        "Não se encontra em perfeitas condições para conduzir."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Não se encontra em perfeitas condições para conduzir. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
@@ -209,12 +209,12 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_12.jpg"
     },
     "opcoes": [
-      "Errado.",
-      "Certo.",
-      "Depende do clima.",
-      "Certo, em todas as situações e sem necessidade de observar a via."
-    ],
-    "correta": 1,
+        "Errado.",
+        "Certo, em todas as situações e sem necessidade de observar a via.",
+        "Depende do clima.",
+        "Certo."
+      ],
+    "correta": 3,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Certo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
@@ -227,31 +227,31 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_13.jpg"
     },
     "opcoes": [
-      "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças após a colisão.",
-      "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites e independentemente da apólice.",
-      "Os danos pessoais e materiais causados a terceiros, dentro dos limites legais da cobertura.",
-      "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente e sem prova de responsabilidade."
-    ],
-    "correta": 2,
+        "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças após a colisão.",
+        "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites e independentemente da apólice.",
+        "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente e sem prova de responsabilidade.",
+        "Os danos pessoais e materiais causados a terceiros, dentro dos limites legais da cobertura."
+      ],
+    "correta": 3,
     "explicacao": "A cobertura obrigatória protege terceiros lesados pelos danos pessoais e materiais causados pelo veículo segurado. Danos próprios e protecção dos ocupantes podem depender de coberturas facultativas contratadas à parte."
   },
   {
     "numero": 14,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Pode conduzir um automóvel ligeiro com reboque com a carta de condução da categoria B?",
+    "enunciado": "Um condutor com carta B pretende rebocar um atrelado com peso bruto superior a 750 kg. Em que condições pode fazê-lo?",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 24",
       "src": "public/exames/exame24/exame24_14.jpg"
     },
     "opcoes": [
-      "Não, é necessária a da categoria C1E.",
-      "Sim, desde que o peso bruto do reboque não exceda 750 kg.",
-      "Sim, desde que o peso bruto do reboque não exceda 3500 kg.",
-      "Não é necessária a da categoria G."
+      "Nunca; a categoria B só permite reboques até 750 kg.",
+      "Se o reboque não exceder a tara do automóvel e o conjunto não exceder 3 500 kg.",
+      "Se o reboque tiver peso bruto até 3 500 kg, independentemente do peso do automóvel.",
+      "Se o condutor possuir categoria C1E, mesmo que não respeite o peso do conjunto."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, desde que o peso bruto do reboque não exceda 750 kg. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando o reboque excede 750 kg, a categoria B só permite o conjunto se o peso bruto do reboque não ultrapassar a tara do automóvel e a soma dos pesos brutos do automóvel e do reboque não exceder 3 500 kg (art. 127.º, n.º 1)."
   },
   {
     "numero": 15,
@@ -275,19 +275,19 @@ window.EXAMES[24] = [
     "numero": 16,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "A definição de tara é:",
+    "enunciado": "Segundo o Código da Estrada, o peso bruto de um veículo corresponde a quê?",
     "imagem": {
       "descricao": "Imagem original da pergunta 16 do Exame 24",
       "src": "public/exames/exame24/exame24_16.jpg"
     },
     "opcoes": [
-      "Peso do veículo em vazio.",
-      "Peso do veículo com carga.",
-      "Peso da carga que o veículo transporta.",
-      "Peso do veículo mais o condutor."
+      "À soma da tara e da carga que o veículo pode transportar.",
+      "Ao peso do veículo em vazio.",
+      "Ao peso da carga que o veículo transporta.",
+      "Ao peso do veículo mais o condutor."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Peso do veículo em vazio. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O peso bruto corresponde à soma da tara e da carga que o veículo pode transportar, conforme a definição do Código da Estrada."
   },
   {
     "numero": 17,
@@ -335,12 +335,12 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_19.jpg"
     },
     "opcoes": [
-      "São forças que actuam no mesmo sentido e se acumulam uma à outra.",
-      "Só depende do raio da trajectória não tendo a velocidade nenhuma influência.",
-      "São forças que actuam em sentido contrário uma em relação à outra.",
-      "São forças que só ocorrem quando o veículo vai em linha recta."
-    ],
-    "correta": 2,
+        "São forças que actuam no mesmo sentido e se acumulam uma à outra.",
+        "Só depende do raio da trajectória não tendo a velocidade nenhuma influência.",
+        "São forças que só ocorrem quando o veículo vai em linha recta.",
+        "São forças que actuam em sentido contrário uma em relação à outra."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. São forças que actuam em sentido contrário uma em relação à outra. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
