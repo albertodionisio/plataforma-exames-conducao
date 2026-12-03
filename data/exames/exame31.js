@@ -228,18 +228,18 @@ window.EXAMES[31] = [
   },
   {
     "numero": 16,
-    "tema": "Distância de segurança",
+    "tema": "Velocidade em curva com piso molhado",
     "dificuldade": "média",
-    "enunciado": "Num trânsito intenso, o veículo que segue à frente abranda de repente. Que distância deve manter o condutor para conseguir reagir e parar sem o atingir?",
+    "enunciado": "Ao aproximar-se de uma curva fechada numa estrada molhada, o condutor percebe que a aderência é menor. Como deve adaptar a condução antes de entrar na curva?",
     "imagem": null,
     "opcoes": [
-      "Manter distância suficiente para parar sem atingir o veículo da frente.",
-      "Circular muito perto para evitar que outro veículo entre na fila.",
-      "Manter apenas a distância de um carro, qualquer que seja a velocidade.",
-      "Aproximar-se até ao limite da travagem, se os travões forem novos."
+      "Reduzir a velocidade antes da curva e conduzir suavemente.",
+      "Aumentar a velocidade para atravessar a curva antes de perder aderência.",
+      "Manter a velocidade e travar bruscamente já dentro da curva.",
+      "Desligar o motor e deixar o veículo rolar pela curva."
     ],
     "correta": 0,
-    "explicacao": "A distância de segurança deve permitir reagir e imobilizar o veículo sem colisão se o que segue à frente abrandar ou parar. Deve aumentar quando a velocidade, a carga ou as condições da via o exigirem."
+    "explicacao": "Em piso molhado, a aderência diminui e o veículo pode derrapar. O condutor deve reduzir a velocidade antes da curva, manter uma trajectória suave e evitar travagens ou mudanças bruscas de direcção."
   },
   {
     "numero": 17,
