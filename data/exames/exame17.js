@@ -390,9 +390,9 @@ window.EXAMES[17] = [
     },
     "opcoes": [
       "Só depois de iniciar a mudança de direcção.",
-      "Só depois de iniciar a mudança de direcção.",
       "Apenas quando existirem veículos atrás.",
-      "Com a devida antecedência, antes de iniciar a manobra."
+      "Com a devida antecedência, antes de iniciar a manobra.",
+      "Não é necessário sinalizar quando a via está livre."
     ],
     "correta": 2,
     "explicacao": "O condutor deve indicar a intenção de mudar de direcção com a devida antecedência, antes de iniciar a manobra, para que os outros utentes possam adaptar a sua condução (art. 23.º, n.º 1)."
