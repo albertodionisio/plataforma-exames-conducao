@@ -63,18 +63,18 @@ window.EXAMES[35] = [
   },
   {
     "numero": 5,
-    "tema": "Sinalização da mudança de direcção",
+    "tema": "Mudança de direcção à esquerda",
     "dificuldade": "média",
-    "enunciado": "Ao aproximar-se de um cruzamento, o condutor pretende virar à direita. Quando deve accionar o indicador de direcção?",
+    "enunciado": "Numa estrada de dois sentidos, um condutor aproxima-se de um cruzamento e pretende virar à esquerda. De que lado da faixa deve posicionar-se antes de iniciar a manobra?",
     "imagem": null,
     "opcoes": [
-      "Com a devida antecedência, mantendo o sinal durante a manobra.",
-      "Só depois de começar a virar, para não confundir os outros.",
-      "Apenas se houver veículos a circular atrás de si.",
-      "Depois de terminar a mudança de direcção."
+      "Aproximar-se da margem esquerda e completar a manobra pelo trajecto mais curto.",
+      "Aproximar-se do eixo da via e deixar o centro do cruzamento à sua esquerda.",
+      "Encostar-se à berma direita e atravessar a faixa apenas no último momento.",
+      "Circular pelo sentido contrário e fazer uma curva mais larga para entrar na nova via."
     ],
     "correta": 0,
-    "explicacao": "O condutor deve indicar a mudança de direcção com a devida antecedência e manter a sinalização durante a manobra. Deve desligar o indicador logo que a manobra esteja concluída."
+    "explicacao": "Para virar à esquerda, o condutor deve aproximar-se com antecedência da margem esquerda da faixa de rodagem e completar a manobra pelo trajecto mais curto, sem criar perigo ou embaraço ao restante trânsito."
   },
   {
     "numero": 6,
