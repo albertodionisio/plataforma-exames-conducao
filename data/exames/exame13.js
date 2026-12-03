@@ -7,12 +7,12 @@ window.EXAMES[13] = [
     "dificuldade": "média",
     "enunciado": "A marca rodoviária de cor amarela, indica:",
     "opcoes": [
-      "Obriga todos os veículos a parar no cruzamento.",
-      "Reforça a negra que impede a imobilização de veículos no centro da intersecção.",
-      "Proíbe todos os veículos de parar antes do cruzamento.",
-      "Obriga todos os veículos a ceder passagem no cruzamento."
-    ],
-    "correta": 1,
+            "Obriga todos os veículos a parar no cruzamento.",
+            "Obriga todos os veículos a ceder passagem no cruzamento.",
+            "Proíbe todos os veículos de parar antes do cruzamento.",
+            "Reforça a negra que impede a imobilização de veículos no centro da intersecção."
+      ],
+    "correta": 3,
     "explicacao": "A marca amarela reforça a marca que impede a imobilização de veículos no centro da intersecção. O condutor não deve bloquear o cruzamento.",
     "imagem": {
       "descricao": "Imagem original da pergunta 1 do Exame 13",
@@ -25,12 +25,12 @@ window.EXAMES[13] = [
     "dificuldade": "média",
     "enunciado": "Durante uma chuva intensa, o piso fica molhado. Que efeito isso pode ter na travagem do veículo?",
     "opcoes": [
-      "Diminui sempre a distância necessária para parar.",
-      "Não altera a aderência dos pneus.",
-      "Pode aumentar a distância necessária para parar.",
-      "Aumenta a taxa de álcool no sangue."
-    ],
-    "correta": 2,
+            "Diminui sempre a distância necessária para parar.",
+            "Não altera a aderência dos pneus.",
+            "Aumenta a taxa de álcool no sangue.",
+            "Pode aumentar a distância necessária para parar."
+      ],
+    "correta": 3,
     "explicacao": "Com chuva, a aderência dos pneus pode diminuir e a distância de travagem aumentar. O condutor deve moderar a velocidade e deixar maior distância de segurança."
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 13",
@@ -79,12 +79,12 @@ window.EXAMES[13] = [
     "dificuldade": "média",
     "enunciado": "Ao circular num túnel e cruzar-se com um veículo em sentido contrário, que luzes deve utilizar para não o encandear?",
     "opcoes": [
-      "Manter as luzes de estrada (máximos) ligadas.",
-      "Utilizar as luzes de cruzamento (médios).",
-      "Apagar todas as luzes para evitar reflexos.",
-      "Utilizar apenas as luzes de presença."
-    ],
-    "correta": 1,
+            "Manter as luzes de estrada (máximos) ligadas.",
+            "Utilizar apenas as luzes de presença.",
+            "Apagar todas as luzes para evitar reflexos.",
+            "Utilizar as luzes de cruzamento (médios)."
+      ],
+    "correta": 3,
     "explicacao": "Ao cruzar-se com outro veículo, o condutor deve utilizar as luzes de cruzamento para não encandear quem vem em sentido contrário."
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 13",
@@ -97,12 +97,12 @@ window.EXAMES[13] = [
     "dificuldade": "fácil",
     "enunciado": "É sempre proibido inverter o sentido de marcha nos túneis?",
     "opcoes": [
-      "Sim, quando a visibilidade for reduzida.",
-      "Sim, se o túnel for de um só sentido.",
-      "Sim, em todos os túneis.",
-      "Não, quando o túnel tiver iluminação artificial."
-    ],
-    "correta": 2,
+            "Sim, quando a visibilidade for reduzida.",
+            "Sim, se o túnel for de um só sentido.",
+            "Não, quando o túnel tiver iluminação artificial.",
+            "Sim, em todos os túneis."
+      ],
+    "correta": 3,
     "explicacao": "A inversão do sentido de marcha é proibida nos túneis. O condutor deve continuar até encontrar um local onde a manobra seja permitida e segura.",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 13",
@@ -115,12 +115,12 @@ window.EXAMES[13] = [
     "dificuldade": "média",
     "enunciado": "Para os condutores de transporte de serviço público ou de carga perigosa, quando em exercício, a taxa de álcool deve ser de:",
     "opcoes": [
-      "0.3 mg/l.",
-      "0.6 mg/l.",
-      "0.0 mg/l.",
-      "0,2 mg/l."
-    ],
-    "correta": 2,
+            "0.3 mg/l.",
+            "0.6 mg/l.",
+            "0,2 mg/l.",
+            "0.0 mg/l."
+      ],
+    "correta": 3,
     "explicacao": "Para os condutores de transporte público ou de carga perigosa em serviço, a resposta indicada na fonte é uma taxa de álcool de 0,0 mg/l.",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 13",
@@ -151,12 +151,12 @@ window.EXAMES[13] = [
     "dificuldade": "média",
     "enunciado": "Quais os procedimentos que o condutor deve adoptar antes de iniciar uma ultrapassagem?",
     "opcoes": [
-      "Deve observar apenas o espelho retrovisor esquerdo.",
-      "Deve certificar-se de que a pode fazer sem perigo e sinalizar a manobra aos outros condutores.",
-      "Deve exceder os limites de velocidade estabelecidos para poder terminar rapidamente a manobra.",
-      "Apenas deve sinalizar a intenção, já que as luzes indicadoras de direcção lhe dão prioridade para realizar a manobra."
-    ],
-    "correta": 1,
+            "Deve observar apenas o espelho retrovisor esquerdo.",
+            "Apenas deve sinalizar a intenção, já que as luzes indicadoras de direcção lhe dão prioridade para realizar a manobra.",
+            "Deve exceder os limites de velocidade estabelecidos para poder terminar rapidamente a manobra.",
+            "Deve certificar-se de que a pode fazer sem perigo e sinalizar a manobra aos outros condutores."
+      ],
+    "correta": 3,
     "explicacao": "Antes de ultrapassar, o condutor deve verificar se existe espaço e visibilidade suficientes, confirmar que não há perigo e sinalizar a manobra.",
     "imagem": {
       "descricao": "Imagem original da pergunta 9 do Exame 13",
@@ -223,12 +223,12 @@ window.EXAMES[13] = [
     "dificuldade": "média",
     "enunciado": "Fora de uma localidade, um condutor precisa de parar e estacionar. Onde deve imobilizar o veículo?",
     "opcoes": [
-      "Só nos locais especialmente destinados para esse efeito e pela forma indicada.",
-      "Nas faixas de rodagem, sendo possível fazê-lo fora delas.",
-      "Fora das faixas de rodagem.",
-      "Na via de trânsito de esquerda."
-    ],
-    "correta": 2,
+            "Fora das faixas de rodagem.",
+            "Nas faixas de rodagem, sendo possível fazê-lo fora delas.",
+            "Só nos locais especialmente destinados para esse efeito e pela forma indicada.",
+            "Na via de trânsito de esquerda."
+      ],
+    "correta": 0,
     "explicacao": "Fora das localidades, deve parar ou estacionar fora da faixa de rodagem. Se isso não for possível, deve ficar o mais próximo possível da margem esquerda, paralelamente e no sentido da marcha."
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 13",
