@@ -347,19 +347,19 @@ window.EXAMES[25] = [
     "numero": 20,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Num cruzamento, um condutor pretende virar à direita e encontra um veículo em sentido contrário que segue em frente. A quem deve ceder passagem?",
+    "enunciado": "Numa via de sentido único, um condutor pretende virar à direita. De que posição deve aproximar-se com antecedência?",
     "imagem": {
       "descricao": "Fotografia de uma estrada com trânsito",
       "src": "public/exames/exame25/exame25_20.jpg"
     },
     "opcoes": [
-        "Ao veículo que pretende virar à direita, por estar a mudar de via.",
-        "Ao veículo que vem em sentido contrário e segue em frente.",
-        "Aos veículos que se aproximam pela direita, independentemente do sentido.",
-        "A ninguém, porque quem vira à direita tem sempre prioridade."
+        "Aproximar-se do limite esquerdo da faixa de rodagem e fazer a curva mais aberta.",
+        "Aproximar-se, quando possível, do limite direito e efectuar a manobra pelo trajecto mais curto.",
+        "Manter-se no centro da faixa até concluir a manobra.",
+        "Usar a faixa contrária para reduzir o raio da curva."
       ],
     "correta": 1,
-    "explicacao": "Quem pretende virar à direita deve ceder passagem aos veículos que, na mesma via, vêm em sentido contrário e seguem em frente ou viram à esquerda."
+    "explicacao": "Numa via de sentido único, quem pretende mudar de direcção para a direita deve aproximar-se, com a necessária antecedência e quando possível, do limite direito da faixa de rodagem e efectuar a manobra pelo trajecto mais curto."
   },
   {
     "numero": 21,
