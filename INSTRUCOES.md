@@ -4,6 +4,17 @@ Ponto de partida para qualquer sessão (pessoa ou IA: Claude, Codex, ChatGPT, Pe
 O dono (Borja) só precisa de enviar o **link do repositório**. Este ficheiro existe para que **nenhuma tarefa seja feita duas vezes**
 e para que cada sessão saiba **o que já foi feito, o que está em curso e o que falta**.
 
+## REGRA FIXA DE INTEGRAÇÃO — só a `main` (decisão do dono, 04/12/2026)
+
+**Todo o trabalho vai directamente para a `main`.** Não se criam branches, não se abrem pull requests e não existe «preview».
+O endereço verdadeiro é o único que existe: cada alteração aprovada muda esse estado.
+
+- **Proibido:** criar branches (`feat/`, `fix/`, `work/`, `test/` ou qualquer outra), abrir pull requests, fazer merge entre branches, publicar versões «preview».
+- **Como trabalhar:** `git pull --rebase` na `main`, alteração pequena, validação, `git push` directo para a `main`. Se o push for recusado, voltar a fazer `git pull --rebase` e repetir.
+- **Porquê:** as branches acumularam tarefas repetidas e conflitos, e deixou de ser possível saber qual versão era a válida.
+- **Se o ambiente só permitir criar branch:** parar e avisar o dono; não contornar.
+- Esta regra **prevalece** sobre qualquer plano, tarefa ou documento anterior que mande usar branch, pull request ou preview.
+
 | Ficheiro | O que tem | Quando ler |
 |---|---|---|
 | `INSTRUCOES.md` (este) | Protocolo de trabalho entre sessões | Sempre, primeiro |\n| `docs/ESTADO-ATUAL.md` | Estado consolidado do código, testes, Preview, validações e bloqueios | Sempre, logo depois deste ficheiro |
