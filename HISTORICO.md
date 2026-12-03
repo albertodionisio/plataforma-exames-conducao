@@ -262,3 +262,13 @@
 - `scripts/testar-distribuicao-global.js` foi reforçado para exigir imagem em todas as perguntas com código explícito de sinal/marca e confirmar que todos os caminhos de imagem existem. A CI final foi accionada pela actualização de `data/exames/PENDENTE.md`.
 
 - **GER-032 — Plano mestre e histórico contínuo das oito fases — CONCLUÍDA (2026-12-03, ChatGPT-6).** Criada a pasta `docs/ACOMPANHAMENTO/` com roteiro vivo das oito fases, histórico permanente e instruções de continuidade entre sessões. O plano distingue implementação, validação do proprietário, bloqueios e autorização; define como retirar etapas concluídas sem apagar a memória do projecto. Publicado na branch `feat/firebase-full-migration`; ver commit desta actualização e leitura remota dos três ficheiros.
+
+
+## FE-001 — Responsividade Web — CONCLUÍDA (2026-12-03)
+
+- Âmbito concluído: adaptação automática da versão Web a dimensões e orientação do ecrã; ecrãs estreitos, menu/cabeçalho, catálogo, cartões de planos, imagens flexíveis, tabelas com scroll interno, alvos de toque, foco visível, PDFs e disposição do exame com imagem em orientação horizontal.
+- Confirmação do proprietário: em 03/12/2026 confirmou que as restantes verificações visuais e funcionais da responsividade já estão comprovadas e não precisam de ser repetidas. O teste do Exame 42 será feito separadamente por ser uma questão do fluxo de acesso/planos, fora do âmbito FE-001.
+- Verificação estática de `styles.css`: estrutura CSS equilibrada; viewport; foco visível; alvos de toque mínimos de 44 px; breakpoints 600/360 px; imagens flexíveis; tabelas com scroll interno; orientação horizontal; `prefers-reduced-motion` — todos aprovados.
+- Preview Vercel READY antes do encerramento: deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`; alias estável da branch preservado. Não houve alteração à `main`, merge ou publicação de produção.
+- A falha E2E do Exame 42 no run `46276241018` foi executada sobre `origin/main` e não é evidência de defeito responsivo. O diagnóstico do acesso ao Exame 42 fica separado na FE-015, sem alterar ficheiros reservados.
+- Documentação da auditoria actualizada; FE-001 removida de `PENDENTE.md`; conclusão registada neste histórico e no plano mestre.
