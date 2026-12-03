@@ -26,7 +26,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame29/` e associada
 | 14 | Veículos, ocupantes e deveres do condutor | Que veículos consideram-se prioritários? | A | imagens/exame29/exame29_14.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 15 | Circulação e manobras | A luz indicadora de mudança de direcção à direita accionada ao iniciar uma ultrapassagem, só deve ser desligada... | A | imagens/exame29/exame29_15.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 16 | Sinalização e regras da via | O agente regulador de trânsito da fotografia manda: | A | imagens/exame29/exame29_16.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 17 | Comportamento, prevenção e segurança | Qual é o comportamento correcto para ajudar em caso de acidente? | C | imagens/exame29/exame29_17.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 17 | Protecção da vítima após acidente | Após um acidente, em que situação pode o socorrista mover uma vítima ferida? | C | imagens/exame29/exame29_17.jpg | Revista | Não mover sem necessidade; apenas perante perigo iminente ou para cuidados vitais. Distingue-se da protecção do local em E18Q7. |
 | 18 | Circulação e manobras | Pode transpor um condutor a linha existente no eixo da via? | C | imagens/exame29/exame29_18.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 19 | Veículos, ocupantes e deveres do condutor | A finalidade dos sistemas de segurança activa e passiva dos veículos, é: | B | imagens/exame29/exame29_19.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 20 | Cedência a veículos em serviço de urgência | Quando se aproxima um veículo prioritário devidamente assinalado, o que deve fazer o condutor? | C | imagens/exame29/exame29_20.jpg | Revista | Facilitar a passagem com segurança (art. 66.º, n.º 1); diferencia-se da recolha de informação pela audição em E9Q5. |
@@ -52,3 +52,6 @@ Perguntas 4 (F55), 22 (A69) e 24 (A48): imagem do APK (~440 px, com contorno des
 
 
 **Actualização 03-12-2026:** E29Q20 passou a avaliar a cedência de passagem a veículos em serviço de urgência (art. 66.º, n.º 1), distinguindo-se da importância da audição na recolha de informação em E9Q5. Imagem preservada.
+
+
+**Actualização 03-12-2026:** E29Q17 passou a avaliar quando é seguro movimentar uma vítima ferida, diferenciando-se da protecção do local do acidente em E18Q7. Imagem preservada.
