@@ -97,12 +97,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O controle dinâmico do veículo é uma das tarefas da condução e é...",
     "opcoes": [
-      "Efectuar através da aceleração e travagem do veículo",
-      "Efectuar através do sistema de direcção",
-      "Efectuar através da definição da sua velocidade e da sua trajectória",
-      "Efectuar através da utilização exclusiva do pedal de travão."
-    ],
-    "correta": 2,
+        "Efectuar através da aceleração e travagem do veículo",
+        "Efectuar através do sistema de direcção",
+        "Efectuar através da utilização exclusiva do pedal de travão.",
+        "Efectuar através da definição da sua velocidade e da sua trajectória"
+      ],
+    "correta": 3,
     "explicacao": "O controlo dinâmico do veículo envolve definir e manter a velocidade e a trajectória adequadas à situação de circulação.",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 14",
@@ -115,12 +115,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O significado deste sinal é:",
     "opcoes": [
-      "Entroncamento transversal à esquerda",
-      "entroncamento colateral à esquerda",
-      "Entroncamento em forma de y ou bifurcação",
-      "Estrada convergente"
-    ],
-    "correta": 2,
+        "Entroncamento transversal à esquerda",
+        "entroncamento colateral à esquerda",
+        "Estrada convergente",
+        "Entroncamento em forma de y ou bifurcação"
+      ],
+    "correta": 3,
     "explicacao": "O sinal representa um entroncamento em forma de Y ou bifurcação. O condutor deve antecipar a divisão dos fluxos de trânsito.",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 14",
@@ -205,12 +205,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O que indica o sinal?",
     "opcoes": [
-      "Trânsito proibido a peões, animais e veículos automóveis",
-      "Trânsito proibido a animais e veículos não automóveis",
-      "Trânsito proibido a peões, animais e veículos não automóveis",
-      "Trânsito proibido apenas a veículos pesados."
-    ],
-    "correta": 2,
+        "Trânsito proibido a peões, animais e veículos automóveis",
+        "Trânsito proibido a animais e veículos não automóveis",
+        "Trânsito proibido apenas a veículos pesados.",
+        "Trânsito proibido a peões, animais e veículos não automóveis"
+      ],
+    "correta": 3,
     "explicacao": "O sinal apresentado proíbe o trânsito a peões, animais e veículos não automóveis. Os utentes devem respeitar a restrição indicada.",
     "imagem": {
       "descricao": "Imagem original da pergunta 12 do Exame 14",
@@ -223,12 +223,12 @@ window.EXAMES[14] = [
     "dificuldade": "fácil",
     "enunciado": "Os acidentes devido ao sono acontecem...",
     "opcoes": [
-      "Somente quando o condutor fica a dormir profundamente",
-      "Sempre de noite",
-      "Também antes do condutor adormecer",
-      "Quando o condutor é inexperiente"
-    ],
-    "correta": 2,
+        "Somente quando o condutor fica a dormir profundamente",
+        "Sempre de noite",
+        "Quando o condutor é inexperiente",
+        "Também antes do condutor adormecer"
+      ],
+    "correta": 3,
     "explicacao": "Os acidentes relacionados com o sono podem ocorrer antes de o condutor adormecer completamente, quando a atenção e a vigilância já estão diminuídas.",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 14",
@@ -241,12 +241,12 @@ window.EXAMES[14] = [
     "dificuldade": "média",
     "enunciado": "O condutor, pode utilizar aparelhos radiotelefónicos durante a marcha do veículo?",
     "opcoes": [
-      "Sim, já que não prejudica o exercício da condução com segurança",
-      "Sim, mas apenas para mensagens de texto",
-      "Apenas se for dotado de um auricular ou de microfone com sistema de alta voz, cuja utilização não implique um manuseamento continuado",
-      "Não, é sempre proibido ao condutor utilizar aparelhos radiotelefónicos"
-    ],
-    "correta": 2,
+        "Sim, já que não prejudica o exercício da condução com segurança",
+        "Sim, mas apenas para mensagens de texto",
+        "Não, é sempre proibido ao condutor utilizar aparelhos radiotelefónicos",
+        "Apenas se for dotado de um auricular ou de microfone com sistema de alta voz, cuja utilização não implique um manuseamento continuado"
+      ],
+    "correta": 3,
     "explicacao": "A utilização de aparelhos radiotelefónicos durante a marcha só é permitida nas condições indicadas, sem manuseamento continuado do aparelho.",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 14",
@@ -277,12 +277,12 @@ window.EXAMES[14] = [
     "dificuldade": "fácil",
     "enunciado": "O que indica o sinal complementar de perigo",
     "opcoes": [
-      "Baia direccional para a direita",
-      "Baia indicadora de direcção à direita",
-      "Baia direccional para a esquerda",
-      "Baia direccional para a frente."
-    ],
-    "correta": 1,
+        "Baia direccional para a direita",
+        "Baia direccional para a frente.",
+        "Baia direccional para a esquerda",
+        "Baia indicadora de direcção à direita"
+      ],
+    "correta": 3,
     "explicacao": "O sinal complementar apresentado indica uma baia indicadora de direcção à direita. O condutor deve orientar-se pela indicação visual.",
     "imagem": {
       "descricao": "Imagem original da pergunta 16 do Exame 14",
@@ -313,12 +313,12 @@ window.EXAMES[14] = [
     "dificuldade": "fácil",
     "enunciado": "O sinal indica:",
     "opcoes": [
-      "Estacionamento limitado",
-      "Estacionamento proibido",
-      "Estacionamento condicionado",
-      "Paragem obrigatória."
-    ],
-    "correta": 2,
+        "Estacionamento limitado",
+        "Estacionamento proibido",
+        "Paragem obrigatória.",
+        "Estacionamento condicionado"
+      ],
+    "correta": 3,
     "explicacao": "O sinal indica estacionamento condicionado. O condutor deve observar as condições e limitações associadas à sinalização.",
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 14",
