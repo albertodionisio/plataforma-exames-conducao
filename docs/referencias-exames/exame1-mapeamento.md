@@ -11,7 +11,7 @@
 ## Estado factual no código
 - Ficheiro ESTRADA: data/exames/exame1.js (25 perguntas).
 - A aplicação carrega o exame pelo catálogo.
-- O ficheiro actual tem associações de imagem em 12 das 25 perguntas; as restantes 13 têm imagem nula. A ausência no código não prova que a imagem original não deva ser usada: comparar cada pergunta com o extracto APK e classificar a imagem como fotografia, sinal, esquema ou sem imagem.
+- O ficheiro actual tem associações de imagem em 12 das 25 perguntas; as restantes 13 têm imagem nula. O extracto original `original/extraido/exame1.json` contém imagem em 25/25 perguntas, sem imagens assinaladas como em branco. Portanto, as 13 perguntas sem `imagem.src` no código correspondem a imagens de origem ainda não associadas; classificar cada uma no fecho de sinais/imagens, sem integrar agora.
 - A integração/redistribuição de sinais e imagens permanece adiada para o final da Fase 2. Este mapa não altera imagens.
 
 ## Mapa das 25 perguntas
