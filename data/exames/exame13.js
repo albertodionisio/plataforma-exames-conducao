@@ -31,7 +31,7 @@ window.EXAMES[13] = [
             "Pode aumentar a distância necessária para parar."
       ],
     "correta": 3,
-    "explicacao": "Com chuva, a aderência dos pneus pode diminuir e a distância de travagem aumentar. O condutor deve moderar a velocidade e deixar maior distância de segurança."
+    "explicacao": "Com chuva, a aderência dos pneus pode diminuir e a distância de travagem aumentar. O condutor deve moderar a velocidade e deixar maior distância de segurança.",
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 13",
       "src": "public/exames/exame13/exame13_2.jpg"
@@ -49,7 +49,7 @@ window.EXAMES[13] = [
       "Ceder passagem apenas aos veículos que se aproximem pela direita."
     ],
     "correta": 0,
-    "explicacao": "Quem sai de um caminho particular deve ceder passagem aos veículos que já circulam na estrada. Só deve entrar quando puder fazê-lo sem perigo ou embaraço."
+    "explicacao": "Quem sai de um caminho particular deve ceder passagem aos veículos que já circulam na estrada. Só deve entrar quando puder fazê-lo sem perigo ou embaraço.",
     "imagem": {
       "descricao": "Imagem original da pergunta 3 do Exame 13",
       "src": "public/exames/exame13/exame13_3.jpg"
@@ -85,7 +85,7 @@ window.EXAMES[13] = [
             "Utilizar as luzes de cruzamento (médios)."
       ],
     "correta": 3,
-    "explicacao": "Ao cruzar-se com outro veículo, o condutor deve utilizar as luzes de cruzamento para não encandear quem vem em sentido contrário."
+    "explicacao": "Ao cruzar-se com outro veículo, o condutor deve utilizar as luzes de cruzamento para não encandear quem vem em sentido contrário.",
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 13",
       "src": "public/exames/exame13/exame13_5.jpg"
@@ -139,7 +139,7 @@ window.EXAMES[13] = [
       "Condução prioritária, porque circula com velocidade reduzida."
     ],
     "correta": 0,
-    "explicacao": "A condução defensiva exige antecipar perigos e adaptar a velocidade e a atenção às condições da via e aos outros utentes."
+    "explicacao": "A condução defensiva exige antecipar perigos e adaptar a velocidade e a atenção às condições da via e aos outros utentes.",
     "imagem": {
       "descricao": "Imagem original da pergunta 8 do Exame 13",
       "src": "public/exames/exame13/exame13_8.jpg"
@@ -193,7 +193,7 @@ window.EXAMES[13] = [
       "Apenas os passageiros dos bancos traseiros."
     ],
     "correta": 1,
-    "explicacao": "O cinto é obrigatório para o condutor e para todos os passageiros transportados em automóveis, incluindo os que seguem nos bancos traseiros."
+    "explicacao": "O cinto é obrigatório para o condutor e para todos os passageiros transportados em automóveis, incluindo os que seguem nos bancos traseiros.",
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 13",
       "src": "public/exames/exame13/exame13_11.jpg"
@@ -229,7 +229,7 @@ window.EXAMES[13] = [
             "Na via de trânsito de esquerda."
       ],
     "correta": 0,
-    "explicacao": "Fora das localidades, deve parar ou estacionar fora da faixa de rodagem. Se isso não for possível, deve ficar o mais próximo possível da margem esquerda, paralelamente e no sentido da marcha."
+    "explicacao": "Fora das localidades, deve parar ou estacionar fora da faixa de rodagem. Se isso não for possível, deve ficar o mais próximo possível da margem esquerda, paralelamente e no sentido da marcha.",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 13",
       "src": "public/exames/exame13/exame13_13.jpg"
@@ -247,7 +247,7 @@ window.EXAMES[13] = [
       "Beber álcool para relaxar durante a viagem."
     ],
     "correta": 0,
-    "explicacao": "Planear pausas regulares permite interromper a condução antes de a fadiga se acumular. Abrir a janela ou aumentar o rádio não substitui o descanso."
+    "explicacao": "Planear pausas regulares permite interromper a condução antes de a fadiga se acumular. Abrir a janela ou aumentar o rádio não substitui o descanso.",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 13",
       "src": "public/exames/exame13/exame13_14.jpg"
@@ -319,7 +319,7 @@ window.EXAMES[13] = [
       "À Policia de trânsito."
     ],
     "correta": 2,
-    "explicacao": "A regulamentação local do trânsito compete aos corpos administrativos ou aos conselhos municipais, através de posturas de trânsito."
+    "explicacao": "A regulamentação local do trânsito compete aos corpos administrativos ou aos conselhos municipais, através de posturas de trânsito.",
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 13",
       "src": "public/exames/exame13/exame13_18.jpg"
@@ -337,7 +337,7 @@ window.EXAMES[13] = [
       "Melhora a avaliação das distâncias."
     ],
     "correta": 2,
-    "explicacao": "O álcool prejudica a percepção e pode estreitar o campo visual, dificultando a detecção de pessoas e veículos nas zonas laterais."
+    "explicacao": "O álcool prejudica a percepção e pode estreitar o campo visual, dificultando a detecção de pessoas e veículos nas zonas laterais.",
     "imagem": {
       "descricao": "Imagem original da pergunta 19 do Exame 13",
       "src": "public/exames/exame13/exame13_19.jpg"
@@ -355,7 +355,7 @@ window.EXAMES[13] = [
       "Não é necessário colocá-lo nesta situação."
     ],
     "correta": 1,
-    "explicacao": "Nesta situação, devem ser usados os dois sinais: um à frente e outro à retaguarda, cada um a pelo menos 30 metros do veículo e visível a 100 metros."
+    "explicacao": "Nesta situação, devem ser usados os dois sinais: um à frente e outro à retaguarda, cada um a pelo menos 30 metros do veículo e visível a 100 metros.",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 13",
       "src": "public/exames/exame13/exame13_20.jpg"
@@ -373,7 +373,7 @@ window.EXAMES[13] = [
       "Só podem entrar na faixa de rodagem para atravessar."
     ],
     "correta": 0,
-    "explicacao": "Na falta de passeio ou de berma utilizável, os peões podem circular pela faixa com prudência, o mais próximo possível do limite e pelo lado direito, salvo se isso comprometer a sua segurança."
+    "explicacao": "Na falta de passeio ou de berma utilizável, os peões podem circular pela faixa com prudência, o mais próximo possível do limite e pelo lado direito, salvo se isso comprometer a sua segurança.",
     "imagem": {
       "descricao": "Imagem original da pergunta 21 do Exame 13",
       "src": "public/exames/exame13/exame13_21.jpg"
