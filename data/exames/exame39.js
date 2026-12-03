@@ -1,7 +1,4 @@
-// Exame 39 — 25 perguntas originais do ESTRADA.
-// Foco: sinalização vertical de perigo e cedência de passagem.
-// Base legal: Código da Estrada (arts. 14.º, 38.º e 39.º) e Regulamento de Sinais de Trânsito (arts. 24.º, 36.º e 37.º).
-// Rastreabilidade: docs/referencias-exames/exame39-mapeamento.md.
+// Exame 39 — revisão de duplicações e precisão jurídica.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[39] = [
   {
@@ -105,7 +102,10 @@ window.EXAMES[39] = [
     "tema": "Excepções à forma triangular",
     "dificuldade": "difícil",
     "enunciado": "Durante a condução, encontra um sinal de perigo que não tem a forma triangular habitual. Que formas especiais deve reconhecer nos sinais D75 a D79?",
-    "imagem": {"descricao":"Sinais D75 a D79 de aproximação e passagem de nível","src":"public/sinais/D75-D79-passagem-nivel-600dpi.png"},
+    "imagem": {
+      "descricao": "Sinais D75 a D79 de aproximação e passagem de nível",
+      "src": "public/sinais/D75-D79-passagem-nivel-600dpi.png"
+    },
     "opcoes": [
       "Os sinais de perigo de passagem de nível são sempre quadrados.",
       "Todos os sinais de perigo de obras são circulares.",
@@ -243,7 +243,10 @@ window.EXAMES[39] = [
     "tema": "Sinal de paragem e segurança",
     "dificuldade": "média",
     "enunciado": "Depois de parar perante o sinal M2, observa os dois sentidos da via transversal e confirma que estão livres. Em que momento pode avançar?",
-    "imagem": {"descricao":"Sinal M2 — paragem obrigatória","src":"public/sinais/M2-paragem-obrigatoria-pdf.png"},
+    "imagem": {
+      "descricao": "Sinal M2 — paragem obrigatória",
+      "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
+    },
     "opcoes": [
       "Avançar sem observar os outros sentidos.",
       "Aguardar obrigatoriamente cinco minutos.",
@@ -315,18 +318,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 20,
-    "tema": "Mudança de direcção à direita",
+    "tema": "Cedência de passagem na rotunda",
     "dificuldade": "difícil",
-    "enunciado": "Num cruzamento, pretende virar à direita enquanto um veículo que vem em sentido contrário segue em frente. Qual dos condutores deve ceder passagem?",
+    "enunciado": "Ao aproximar-se de uma rotunda, um condutor encontra veículos a circular no interior. Quem deve ceder passagem?",
     "imagem": null,
     "opcoes": [
-      "O condutor que pretende virar à direita.",
-      "O veículo que segue em frente.",
-      "O veículo que circula mais devagar.",
-      "O veículo que chegou primeiro, em qualquer situação."
+      "O condutor que pretende entrar na rotunda.",
+      "O veículo que já circula na rotunda, porque vai sair.",
+      "O veículo de maior dimensão, independentemente da posição.",
+      "O condutor que chegou primeiro à aproximação da rotunda."
     ],
     "correta": 0,
-    "explicacao": "Quem pretende virar à direita deve ceder passagem ao veículo que vem em sentido contrário e segue em frente ou vira à esquerda. Aguarde até poder completar a manobra sem cortar a trajectória desse veículo."
+    "explicacao": "O condutor que entra numa rotunda deve ceder passagem aos veículos que já circulam no seu interior. Deve aguardar por uma oportunidade segura antes de entrar."
   },
   {
     "numero": 21,
