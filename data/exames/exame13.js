@@ -10,7 +10,7 @@ window.EXAMES[13] = [
             "Obriga todos os veículos a parar no cruzamento.",
             "Obriga todos os veículos a ceder passagem no cruzamento.",
             "Proíbe todos os veículos de parar antes do cruzamento.",
-            "Reforça a negra que impede a imobilização de veículos no centro da intersecção."
+            "Reforça a marca que proíbe bloquear a intersecção."
       ],
     "correta": 3,
     "explicacao": "A marca amarela reforça a marca que impede a imobilização de veículos no centro da intersecção. O condutor não deve bloquear o cruzamento.",
@@ -313,10 +313,10 @@ window.EXAMES[13] = [
     "dificuldade": "média",
     "enunciado": "Numa localidade, a quem compete regulamentar o trânsito por meio de posturas locais?",
     "opcoes": [
-      "Às Delegações Provinciais do INATTER.",
-      "À ANE.",
+      "Às delegações provinciais da autoridade rodoviária.",
+      "À Administração Nacional de Estradas, em todas as localidades.",
       "Aos corpos administrativos ou conselhos municipais.",
-      "À Policia de trânsito."
+      "À Polícia de Trânsito, por decisão dos seus agentes."
     ],
     "correta": 2,
     "explicacao": "A regulamentação local do trânsito compete aos corpos administrativos ou aos conselhos municipais, através de posturas de trânsito.",
@@ -404,7 +404,7 @@ window.EXAMES[13] = [
     "enunciado": "É permitido que uma criança de 6 anos viaje no banco da frente de um automóvel?",
     "opcoes": [
       "Não, em nenhum caso.",
-      "Sim, se não houver banco traseiro ou cintos atrás.",
+      "Sim, se não houver banco ou cintos atrás.",
       "Sim, mesmo que não utilize cinto de segurança.",
       "Sim, sempre que utilize o cinto de segurança"
     ],
