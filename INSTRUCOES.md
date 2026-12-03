@@ -7,6 +7,7 @@ e para que cada sessão saiba **o que já foi feito, o que está em curso e o qu
 | Ficheiro | O que tem | Quando ler |
 |---|---|---|
 | `INSTRUCOES.md` (este) | Protocolo de trabalho entre sessões | Sempre, primeiro |\n| `docs/ESTADO-ATUAL.md` | Estado consolidado do código, testes, Preview, validações e bloqueios | Sempre, logo depois deste ficheiro |
+| `docs/ACOMPANHAMENTO/README.md`, `PLANO-MESTRE.md` e `HISTORICO-DE-CONCLUSAO.md` | Roteiro vivo das oito fases e continuidade entre sessões; o plano contém só o que falta e o histórico preserva o que foi concluído | Sempre, depois de `docs/ESTADO-ATUAL.md` |
 | `PENDENTE.md` (raiz) e `data/exames/PENDENTE.md` | **O que falta** e **o que está em curso**, com ID | Sempre, antes de escolher trabalho |
 | `HISTORICO.md` | **O que já foi feito** (não é instrução) | Antes de criar uma tarefa nova, para ver se já existe |
 | `REGRAS.md` | Regras de negócio, decisões do dono (não reabrir) e regras do repositório | Antes de mexer em preços, planos, nota ou segredos |
@@ -121,3 +122,12 @@ A prioridade definida pelo dono é concluir o produto ESTRADA e lançá-lo. Toda
 **Regra de ritmo:** não transformar melhorias não críticas, ajustes cosméticos ou auditorias globais antecipadas em bloqueios ao avanço. Registe-os para a fase de auditoria e prossiga para a próxima tarefa disponível. Isto não dispensa testes mínimos por entrega nem a correcção imediata de erros factuais, falhas de segurança, perda de dados ou regressões graves.
 
 Cada sessão deve proteger o trabalho já concluído, fazer verificações proporcionais para não o quebrar e indicar honestamente o que está implementado, integrado, testado, apenas preparado ou efectivamente activo. Não declarar o projecto concluído antes dos 50 exames, das funcionalidades obrigatórias, da auditoria global e dos requisitos de lançamento estarem tratados.
+
+## Plano mestre e continuidade entre sessões
+
+- Depois de ler `docs/ESTADO-ATUAL.md`, todas as sessões devem ler `docs/ACOMPANHAMENTO/README.md`, `PLANO-MESTRE.md` e `HISTORICO-DE-CONCLUSAO.md`.
+- `PLANO-MESTRE.md` é a lista transversal viva das oito fases e contém apenas etapas ainda por executar ou validar. Não voltar a listar etapas concluídas.
+- Quando uma etapa for concluída e validada, removê-la do plano e registá-la em `HISTORICO-DE-CONCLUSAO.md`, com evidência verificável. O histórico nunca é apagado.
+- `PENDENTE.md` e `data/exames/PENDENTE.md` continuam a ser a fonte de IDs, reservas, ficheiros protegidos e instruções detalhadas. O plano mestre não substitui o protocolo de reserva.
+- Após cada entrega, actualizar também `docs/ESTADO-ATUAL.md` quando os factos operacionais mudarem. Confirmar todas as alterações directamente no GitHub antes de informar o proprietário.
+
