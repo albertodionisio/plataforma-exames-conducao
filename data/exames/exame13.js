@@ -241,12 +241,12 @@ window.EXAMES[13] = [
     "dificuldade": "fácil",
     "enunciado": "Numa viagem longa, como deve o condutor organizar as pausas para reduzir o risco de fadiga?",
     "opcoes": [
-      "Fazer pausas regulares em locais seguros para descansar.",
-      "Abrir a janela e continuar sem parar.",
-      "Aumentar o volume do rádio para manter a atenção.",
-      "Beber álcool para relaxar durante a viagem."
-    ],
-    "correta": 0,
+        "Aumentar o volume do rádio para manter a atenção.",
+        "Abrir a janela e continuar sem parar.",
+        "Fazer pausas regulares em locais seguros para descansar.",
+        "Beber álcool para relaxar durante a viagem."
+      ],
+    "correta": 2,
     "explicacao": "Planear pausas regulares permite interromper a condução antes de a fadiga se acumular. Abrir a janela ou aumentar o rádio não substitui o descanso.",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 13",
