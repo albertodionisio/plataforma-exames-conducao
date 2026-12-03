@@ -318,8 +318,8 @@ window.EXAMES[10] = [
       "O condutor que circula dentro da rotunda.",
       "O condutor que circule com uma velocidade mais elevada."
     ],
-    "correta": 1,
-    "explicacao": "A resposta indicada na fonte é a opção B. A pergunta testa a prioridade de passagem numa rotunda; a imagem e a chave extraída devem ser preservadas para referência nesta fase.",
+    "correta": 2,
+    "explicacao": "Ao entrar numa rotunda, o condutor deve ceder passagem aos veículos que já circulam nela. A ordem de chegada não substitui esta regra; avance apenas quando houver espaço seguro.",
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 10",
       "src": "public/exames/exame10/exame10_18.jpg"
