@@ -11,7 +11,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: acidentes, dever de 
 | Nº | Tema | Competência avaliada | Base legal |
 |---:|---|---|---|
 | 1 | Imobilização por avaria | Retirar o veículo da faixa de rodagem e promover a sua rápida remoção | Art. 90.º, n.º 1 |
-| 2 | Avaria das luzes em auto-estrada | Imobilizar o veículo fora da faixa de rodagem quando as luzes avariam e não é seguro prosseguir | Art. 62.º, n.º 3 |
+| 2 | Reparação de avaria simples | Reparar apenas quando for indispensável à remoção ou ao prosseguimento da marcha em avaria de fácil reparação | Art. 90.º, n.º 3 |
 | 3 | Pessoas fora das operações | Permanecer fora da faixa de rodagem quando não participam na sinalização, remoção ou reparação | Art. 90.º, n.º 4 |
 | 4 | Avaria das luzes em auto-estrada | Imobilizar imediatamente o veículo fora da faixa de rodagem | Art. 62.º, n.º 3 |
 | 5 | Equipamento de pré-sinalização | Equipar o veículo, em regra, com dois sinais retrorreflectores e um colete | Art. 91.º, n.º 1 |
