@@ -1,3 +1,15 @@
+## DADOS-075 — Exame 48 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações convertidas em situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Duplicações E48Q2/E10Q3 e E48Q9/E16Q1 resolvidas; Q2/Q3 fundamentadas nos arts. 90.º, n.ºs 3 e 4; Q8/Q9 distinguem distância e orientação do triângulo.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas; imagens preservadas. CI `Validar exames` run `47096002648` SUCCESS.
+
+## DADOS-076 — Exame 49 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa, não no texto do candidato.
+- Q2 substituída por decisão preventiva após consumo de álcool; Q14 substituída por proibição de marcha-atrás/inversão em auto-estrada para eliminar duplicações.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas; imagens preservadas. CI `Validar exames` run `47096002648` SUCCESS.
+
 ## DADOS-062 — Exame 1: equilíbrio das alternativas — CONCLUÍDA (2026-12-03)
 
 - 17 alternativas reformuladas apenas na linguagem; enunciados, chaves, índices correctos, explicações, imagens e ordem preservados.
