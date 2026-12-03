@@ -29,7 +29,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 17 | Sinalização e regras da via | Num automóvel, as luzes mínimas e as de presença, devem estar colocadas: | A | imagens/exame25/exame25_17.jpg | Associada | Foi criado um distrator para completar a quarta alternativa. |
 | 18 | Sinalização e regras da via | O que indica o sinal? | C | `public/sinais/E19-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E19 de trânsito proibido a veículos de peso por eixo superior a 2 t, página 27 do PDF oficial, recorte vectorial a 600 DPI. |
 | 19 | Sinalização e regras da via | O sinal realizado pelo operador da obra, indica: | C | imagens/exame25/exame25_19.jpg | Associada | Quatro alternativas disponíveis na fonte. |
-| 20 | Circulação e manobras | Nas estradas com dois sentidos de circulação, que devem fazer os condutores que pretendam mudar de direcção para a direita? | B | imagens/exame25/exame25_20.jpg | Associada | Quatro alternativas disponíveis na fonte. |
+| 20 | Segurança na mudança de direcção | Um condutor já se posicionou para virar à direita. O que deve confirmar antes de iniciar a manobra? | A | imagens/exame25/exame25_20.jpg | Associada | Reformulada para avaliar a segurança da manobra (art. 45.º, n.º 4), evitando repetir a posição de aproximação ao eixo da via em E33Q14. |
 | 21 | Comportamento, prevenção e segurança | O que se entende por inconsciência? | A | imagens/exame25/exame25_21.jpg | Associada | Quatro alternativas disponíveis na fonte. |
 | 22 | Veículos, ocupantes e deveres do condutor | O condutor num ciclomotor, pode levar o capacete mal ajustado e apertado? | A | imagens/exame25/exame25_22.jpg | Associada | Quatro alternativas disponíveis na fonte. |
 | 23 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame25/exame25_23.jpg | Associada | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
@@ -61,3 +61,8 @@ Perguntas 4 (E65) e 16 (J40): imagem do APK (~440 px, com contorno desfocado e r
 - Q3 permanece pendente: o significado da marca longitudinal e a acção associada à resposta «abrandar» necessitam de confirmação no Regulamento de Sinais de Trânsito. Não inventar a interpretação.
 - Q13 permanece pendente: o enunciado original omite a categoria da carta; a imagem da carta não permite inferir a categoria. Não preencher por suposição; aguardar decisão do proprietário.
 - A integração das imagens no código e no catálogo não deve ser repetida. A validação visual final de sinais/imagens fica para o fim da Fase 2. A classificação de duplicações continua na DADOS-086.
+
+
+## Revisão de duplicações — 03-12-2026
+
+- E25Q20 foi reformulada para avaliar a verificação de segurança antes de iniciar a mudança de direcção (art. 45.º, n.º 4). A pergunta já não testa a aproximação ao eixo da via, que permanece em E33Q14. A imagem original foi preservada.
