@@ -23,10 +23,10 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 11 | Sinalização e regras da via | O significado deste sinal é: | B | imagens/exame22/exame22_11.jpg | Pendente | Quatro alternativas disponíveis na fonte. Enunciado repetido assinalado na extracção. |
 | 12 | Circulação e manobras | Nas vias públicas, os peões devem transitar... | A | imagens/exame22/exame22_12.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 13 | Comportamento, prevenção e segurança | A linha transversal descontínua, é uma | C | imagens/exame22/exame22_13.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
-| 14 | Comportamento, prevenção e segurança | Nesta situação, se não for possível efectuar o cruzamento com segurança, como deve proceder o condutor? | B | imagens/exame22/exame22_14.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 14 | Cedência de passagem perante obstáculo | Quando a via está parcialmente obstruída e dois veículos circulam em sentidos opostos, quem deve ceder passagem? | B | imagens/exame22/exame22_14.jpg | Revista | O condutor que tem de contornar o obstáculo deve reduzir a velocidade ou parar (art. 41.º, n.º 3); E18Q23 mantém a regra geral de cruzamento sem segurança. |
 | 15 | Sinalização e regras da via | Que deve fazer o condutor perante a marca rodoviária de cor branca? | C | imagens/exame22/exame22_15.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 16 | Comportamento, prevenção e segurança | As ordens dos agentes reguladores do trânsito, prevalecem sobre os sinais luminosos: | B | imagens/exame22/exame22_16.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 17 | Comportamento, prevenção e segurança | É necessário regular e ajustar o encosto de cabeça para a altura dos ocupantes | A | imagens/exame22/exame22_17.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 17 | Ajuste do encosto de cabeça | Qual é a posição correcta do encosto de cabeça para proteger o ocupante? | A | imagens/exame22/exame22_17.jpg | Revista | A parte superior deve ficar aproximadamente ao nível do topo da cabeça e próxima da nuca; E20Q8 mantém a necessidade de o ajustar. |
 | 18 | Sinalização e regras da via | O significado deste sinal é: | C | imagens/exame22/exame22_18.jpg | Pendente | Quatro alternativas disponíveis na fonte. Enunciado repetido assinalado na extracção. |
 | 19 | Comportamento, prevenção e segurança | Os sinais sonoros devem ser: | C | imagens/exame22/exame22_19.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 20 | Comportamento, prevenção e segurança | Para ter mais segurança, os peões devem... | B | imagens/exame22/exame22_20.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
@@ -49,3 +49,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 ## Auditoria de qualidade dos sinais (DADOS-079, 2026-11-21)
 
 - Pergunta 2: a fotografia mostrava o sinal G62 (área reservada para veículos de emergência). Substituída pela imagem isolada de alta qualidade extraída do PDF oficial.
+
+
+**Actualização 03-12-2026:** E22Q14 passou a testar quem cede passagem perante obstáculo (art. 41.º, n.º 3); E22Q17 passou a avaliar a posição correcta do encosto de cabeça, distinguindo-se da necessidade de ajuste em E20Q8. Imagens preservadas.
