@@ -26,7 +26,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame30/` e associada
 | 14 | Circulação e manobras | Onde é proibido realizar ultrapassagem? | C | imagens/exame30/exame30_14.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 15 | Circulação e manobras | Entende-se por cruzamento de veículos: | C | imagens/exame30/exame30_15.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 16 | Comportamento, prevenção e segurança | As ordens dos agentes reguladores de trânsito, prevalecem sobre os sinais luminosos: | C | imagens/exame30/exame30_16.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 17 | Comportamento, prevenção e segurança | A marcha atrás, é uma manobra que deve ser efectuada... | B | imagens/exame30/exame30_17.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 17 | Proibição de marcha-atrás | Em que locais é proibido efectuar a manobra de marcha-atrás? | B | imagens/exame30/exame30_17.jpg | Revista | Proibida em curvas/cruzamentos de visibilidade reduzida, pontes, passagens de nível, túneis e auto-estradas (art. 48.º, n.º 4); E19Q8 mantém como executar a manobra. |
 | 18 | Circulação e manobras | É a via pública um espaço destinado ao trânsito de peões? | B | imagens/exame30/exame30_18.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 19 | Sinalização e regras da via | O que indica o sinal? | A | imagens/exame30/exame30_19.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. Aviso de repetição na extracção. |
 | 20 | Circulação e manobras | Dentro das localidades, em vias com mais de uma via de transito no mesmo sentido, o condutor deve utilizar... | B | imagens/exame30/exame30_20.jpg | Copiada e associada | Alternativas da fonte preservadas. |
@@ -51,3 +51,6 @@ Pergunta 2 (F54); a pergunta 1 (carro de frente) mantém a imagem do APK por nã
 DADOS-079 (2026-11-22): a pergunta 1 passou a usar o recorte vectorial do sinal E5 directamente do PDF oficial, em substituição da fotografia de baixa resolução. Correspondência confirmada visualmente; conteúdo da pergunta mantido.
 
 **Actualização 03-12-2026:** E30Q8 passou a avaliar o aumento da distância de travagem com a velocidade, diferenciando-se de E9Q16. Imagem preservada.
+
+
+**Actualização 03-12-2026:** E30Q17 passou a testar os locais onde a marcha-atrás é proibida (art. 48.º, n.º 4), diferenciando-se da forma de executar a manobra em E19Q8. Imagem preservada.
