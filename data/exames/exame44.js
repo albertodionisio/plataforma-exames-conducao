@@ -1,172 +1,171 @@
-// Exame 44 — 25 perguntas originais do ESTRADA.
-// Base legal: Código da Estrada de Moçambique, arts. 56.º, 90.º, 91.º, 100.º, 102.º, 103.º e 105.º.
-// Rastreabilidade: docs/referencias-exames/exame44-mapeamento.md.
+// Exame 44 — revisão pedagógica e jurídica.
+// A rastreabilidade normativa permanece no mapa do exame.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[44] = [
   {
     "numero": 1,
-    "tema": "Imobilização e operações com passageiros/carga",
+    "tema": "Paragem antes das operações",
     "dificuldade": "média",
-    "enunciado": "Um autocarro ainda está em movimento muito lento junto à paragem. O condutor pode abrir as portas para iniciar a saída dos passageiros?",
+    "enunciado": "Um autocarro ainda se desloca lentamente junto à paragem e um passageiro tenta abrir a porta. O condutor pode permitir a saída?",
     "imagem": null,
     "opcoes": [
-      "Sim, se o veículo estiver quase parado.",
-      "Sim, desde que o passageiro salte para o passeio.",
-      "Não. A entrada, saída, carga, descarga e abertura de portas só podem ocorrer com o veículo completamente parado.",
-      "Sim, se o condutor activar as luzes de perigo."
+      "Sim, se a velocidade for quase nula e o passageiro estiver atento.",
+      "Sim, desde que o passageiro saia pelo lado do passeio.",
+      "Não; a entrada e a saída só ocorrem com o veículo completamente parado.",
+      "Só é proibido abrir as portas quando o veículo circula em auto-estrada."
     ],
     "correta": 2,
-    "explicacao": "É proibido entrar ou sair, carregar, descarregar ou abrir as portas dos veículos sem que estejam completamente parados. (Art. 54.º, n.º 1)."
+    "explicacao": "As portas só devem ser abertas e as operações de entrada, saída, carga ou descarga só devem começar quando o veículo estiver completamente parado."
   },
   {
     "numero": 2,
-    "tema": "Rapidez nas operações de entrada e saída",
+    "tema": "Rapidez das operações",
     "dificuldade": "média",
-    "enunciado": "Um veículo está correctamente estacionado e os passageiros podem entrar sem pisar a faixa de rodagem. Como devem decorrer as operações de entrada e saída?",
+    "enunciado": "Um autocarro está parado num local permitido e os passageiros entram sem pisar a faixa de rodagem. Como devem decorrer as operações?",
     "imagem": null,
     "opcoes": [
-      "Devem ser feitas o mais rapidamente possível; a excepção depende de o veículo estar devidamente estacionado e de os passageiros não saírem para a faixa de rodagem.",
-      "Podem prolongar-se sem limite, mesmo que o veículo esteja a obstruir o trânsito.",
-      "Devem ser feitas sempre pelo lado da faixa de rodagem.",
-      "Só podem ocorrer com autorização de um agente."
+      "Rapidamente, salvo se estiver bem estacionado e os passageiros não usarem a faixa.",
+      "Podem demorar o tempo que for necessário, mesmo que o veículo obstrua o trânsito e os passageiros ocupem a faixa.",
+      "Devem ser feitas pelo lado da faixa de rodagem, para reduzir a distância até ao passeio.",
+      "Só podem começar depois de um agente autorizar cada passageiro."
     ],
     "correta": 0,
-    "explicacao": "A entrada e saída de passageiros e as operações de carga ou descarga devem fazer-se o mais rapidamente possível, salvo se o veículo estiver devidamente estacionado e os passageiros não saírem para a faixa de rodagem. (Art. 54.º, n.º 2)."
+    "explicacao": "As operações devem decorrer com rapidez. A excepção aplica-se quando o veículo está devidamente estacionado e os passageiros não saem para a faixa de rodagem."
   },
   {
     "numero": 3,
-    "tema": "Lado de entrada e saída dos passageiros",
+    "tema": "Lado de entrada e saída",
     "dificuldade": "média",
-    "enunciado": "Um automóvel está parado junto ao limite direito da faixa de rodagem. Por que lado devem, em regra, entrar ou sair os passageiros?",
+    "enunciado": "Um automóvel está estacionado junto ao passeio direito. Por que lado devem entrar ou sair os passageiros, em regra?",
     "imagem": null,
     "opcoes": [
-      "Pelo lado mais próximo do eixo da via.",
-      "Por qualquer lado, desde que abram a porta rapidamente.",
+      "Pelo lado do eixo da via, para evitar o passeio.",
       "Pelo lado esquerdo, independentemente da posição do veículo.",
-      "Pelo lado correspondente à posição em que o veículo se encontra parado ou estacionado em relação à faixa de rodagem."
+      "Por qualquer lado, desde que a porta seja aberta rapidamente.",
+      "Pelo lado mais próximo da margem onde o veículo está parado."
     ],
     "correta": 3,
-    "explicacao": "Os passageiros devem entrar e sair pelo lado esquerdo ou direito do veículo, consoante este esteja parado ou estacionado à esquerda ou à direita da faixa de rodagem. (Art. 55.º, n.º 1)."
+    "explicacao": "Os passageiros devem utilizar o lado do veículo que corresponde à posição em que este se encontra parado ou estacionado em relação à faixa de rodagem."
   },
   {
     "numero": 4,
     "tema": "Excepções ao lado de entrada e saída",
     "dificuldade": "média",
-    "enunciado": "Em que situação o Código prevê excepções à regra geral sobre o lado de entrada e saída dos passageiros?",
+    "enunciado": "Um condutor utiliza um automóvel com volante à direita e outro veículo tem passageiros no banco da frente. Em que situações existem excepções à regra geral de entrada e saída?",
     "imagem": null,
     "opcoes": [
-      "Sempre que o passageiro tenha pressa.",
-      "Nos casos do condutor em automóvel com volante à direita, dos passageiros do banco da frente em automóvel com volante à esquerda e das situações locais previstas para transportes colectivos.",
-      "Quando a estrada estiver vazia.",
-      "Sempre que o veículo tenha mais de cinco lugares."
+      "Sempre que o passageiro tenha pressa ou esteja acompanhado por uma criança.",
+      "Nas excepções previstas para o condutor, o banco dianteiro e os transportes colectivos.",
+      "Quando a estrada está vazia e o veículo tem mais de cinco lugares.",
+      "Sempre que o veículo esteja estacionado fora das localidades."
     ],
     "correta": 1,
-    "explicacao": "O artigo 55.º, n.º 2, prevê excepções para a entrada e saída do condutor em automóveis com volante à direita, dos passageiros do banco da frente em automóveis com volante à esquerda e para situações previstas em regulamentos locais de transporte colectivo."
+    "explicacao": "Existem excepções específicas para o condutor de automóvel com volante à direita, para passageiros do banco da frente em automóveis com volante à esquerda e para situações locais previstas para transportes colectivos."
   },
   {
     "numero": 5,
-    "tema": "Lotação e segurança dos passageiros",
+    "tema": "Lotação e segurança",
     "dificuldade": "média",
-    "enunciado": "Um veículo tem cinco lugares homologados, mas o condutor pretende transportar sete pessoas numa viagem curta. O que determina o Código?",
+    "enunciado": "Um veículo homologado para cinco ocupantes pretende transportar sete pessoas numa viagem curta. O que deve fazer o condutor?",
     "imagem": null,
     "opcoes": [
-      "É permitido se todos usarem cinto de segurança.",
-      "É proibido exceder a lotação ou transportar passageiros de modo a comprometer a segurança.",
-      "É permitido dentro das localidades.",
+      "Pode levar os passageiros extra se todos usarem cinto de segurança.",
+      "Não; a lotação não pode ser excedida nem a segurança comprometida.",
+      "Pode fazê-lo dentro das localidades, desde que circule devagar.",
       "É permitido se os passageiros adicionais forem crianças."
     ],
     "correta": 1,
-    "explicacao": "É proibido transportar passageiros em número que exceda a lotação do veículo ou de modo a comprometer a sua segurança ou a segurança da condução. (Art. 55.º, n.º 3)."
+    "explicacao": "O veículo não pode transportar mais pessoas do que a lotação autorizada, nem passageiros de modo que comprometa a segurança."
   },
   {
     "numero": 6,
-    "tema": "Transporte fora dos assentos",
+    "tema": "Passageiros fora dos assentos",
     "dificuldade": "média",
-    "enunciado": "Um passageiro pretende viajar sentado sobre a carga na caixa de uma viatura. Qual é a regra geral?",
+    "enunciado": "Um passageiro pretende viajar sentado sobre a carga na caixa aberta de uma carrinha. É permitido?",
     "imagem": null,
     "opcoes": [
-      "É permitido em estradas rurais.",
-      "É permitido se a viagem for curta.",
-      "É permitido quando a carga estiver amarrada.",
-      "É proibido transportar passageiros fora dos assentos, salvo condições excepcionais definidas em regulamento."
+      "Sim, se a viagem for curta e o passageiro se segurar à estrutura.",
+      "Sim, desde que a carga esteja bem amarrada.",
+      "É permitido em estradas rurais, mas não dentro das localidades.",
+      "Não, salvo condições excepcionais regulamentadas."
     ],
     "correta": 3,
-    "explicacao": "É igualmente proibido o transporte de passageiros fora dos assentos, salvo em condições excepcionais a definir em regulamento. (Art. 55.º, n.º 4)."
+    "explicacao": "O transporte de passageiros fora dos assentos é proibido, salvo condições excepcionais que estejam devidamente regulamentadas."
   },
   {
     "numero": 7,
     "tema": "Abertura de portas e saída segura",
     "dificuldade": "média",
-    "enunciado": "Depois de estacionar, um passageiro abre a porta sem verificar se se aproxima uma motocicleta. Qual é a regra aplicável?",
+    "enunciado": "Depois de estacionar, um passageiro prepara-se para abrir a porta sem verificar se se aproxima uma motocicleta. O que deve fazer primeiro?",
     "imagem": null,
     "opcoes": [
-      "Antes de abrir a porta, deixá-la aberta ou sair, deve certificar-se de que não cria perigo para si nem para os outros utentes.",
-      "A responsabilidade é sempre do motociclista.",
-      "A porta pode ser aberta desde que o veículo esteja parado.",
-      "A regra só se aplica ao condutor."
+      "Confirmar que abrir a porta ou sair não cria perigo.",
+      "Abrir rapidamente, porque o veículo já está parado.",
+      "Deixar a porta aberta para obrigar os outros veículos a abrandar.",
+      "Verificar apenas se existe espaço para o passageiro colocar os pés."
     ],
     "correta": 0,
-    "explicacao": "O condutor e os passageiros não devem abrir a porta, deixá-la aberta ou sair do veículo sem antes se certificarem de que isso não constitui perigo para eles e para outros utentes da via. (Art. 55.º, n.º 5)."
+    "explicacao": "Antes de abrir uma porta, deixá-la aberta ou sair do veículo, o condutor e os passageiros devem confirmar que não criam perigo para si nem para os outros utentes."
   },
   {
     "numero": 8,
     "tema": "Local de carga e descarga",
     "dificuldade": "média",
-    "enunciado": "Um veículo está parado junto ao passeio para descarregar mercadoria. Por onde deve, em regra, ser feita a operação?",
+    "enunciado": "Um trabalhador descarrega mercadoria de um veículo parado junto ao passeio. Por onde deve fazer a operação, em regra?",
     "imagem": null,
     "opcoes": [
-      "Pelo lado mais próximo do centro da via.",
-      "Pelo tejadilho do veículo.",
-      "Pela retaguarda ou pelo lado da margem da faixa de rodagem junto da qual o veículo está parado ou estacionado.",
+      "Pelo lado mais próximo do centro da faixa de rodagem.",
+      "Pelo tejadilho, para não ocupar o passeio.",
+      "Pela retaguarda ou pelo lado junto à margem da via.",
       "Por qualquer lado, mesmo que a carga atravesse a faixa."
     ],
     "correta": 2,
-    "explicacao": "A carga e descarga devem ser feitas pela retaguarda ou pelo lado da margem da faixa de rodagem junto da qual o veículo esteja parado ou estacionado. (Art. 56.º, n.º 1)."
+    "explicacao": "A carga e a descarga devem ser feitas pela retaguarda ou pelo lado da margem da faixa de rodagem junto da qual o veículo está parado ou estacionado."
   },
   {
     "numero": 9,
     "tema": "Carga perigosa ou que danifica a via",
     "dificuldade": "média",
-    "enunciado": "Um veículo transporta uma carga que pode cair e danificar equipamentos da estrada. O trânsito nessas condições é permitido?",
+    "enunciado": "Um camião transporta mercadoria mal acondicionada, que pode cair e danificar equipamentos da estrada. Pode circular assim?",
     "imagem": null,
     "opcoes": [
-      "Sim, se o condutor circular lentamente.",
-      "Sim, se houver outro veículo a escoltar.",
-      "Não. É proibido transitar com carga que constitua perigo ou embaraço para outros utentes ou possa danificar a via e as suas instalações.",
-      "Só é proibido durante a noite."
+      "Sim, se o condutor circular lentamente e usar as luzes de perigo.",
+      "Sim, desde que outro veículo acompanhe o camião.",
+      "Não; a carga não pode causar perigo, embaraço ou danos.",
+      "Só é proibido durante a noite ou dentro das localidades."
     ],
     "correta": 2,
-    "explicacao": "É proibido o trânsito de veículos ou animais carregados por forma que possam constituir perigo ou embaraço para os outros utentes da via ou danificar pavimentos, instalações, obras de arte e imóveis marginais. (Art. 56.º, n.º 2)."
+    "explicacao": "A carga não pode criar perigo ou embaraço para os outros utentes, nem danificar o pavimento, as instalações ou os imóveis junto à via."
   },
   {
     "numero": 10,
     "tema": "Equilíbrio da carga",
     "dificuldade": "média",
-    "enunciado": "Ao distribuir mercadoria por uma viatura, que condição deve o condutor assegurar?",
+    "enunciado": "Antes de iniciar a viagem, o condutor distribui a mercadoria pela caixa do veículo. O que deve garantir para manter a estabilidade?",
     "imagem": null,
     "opcoes": [
-      "Que a maior parte do peso fique sempre de um único lado.",
-      "Que o equilíbrio do veículo fique devidamente assegurado, parado ou em marcha.",
-      "Que a carga fique solta para se adaptar às curvas.",
-      "Que a carga fique concentrada na parte traseira."
+      "Que todo o peso fique concentrado na parte traseira.",
+      "O equilíbrio do veículo, parado ou em marcha.",
+      "Que a carga fique solta para se ajustar às curvas.",
+      "Que o lado esquerdo suporte sempre mais peso do que o direito."
     ],
     "correta": 1,
-    "explicacao": "Na disposição da carga, deve assegurar-se o equilíbrio do veículo, quer esteja parado quer em marcha. (Art. 56.º, n.º 3, al. a)."
+    "explicacao": "A distribuição da carga deve manter o equilíbrio do veículo, tanto quando está parado como durante a marcha."
   },
   {
     "numero": 11,
     "tema": "Fixação e estabilidade da carga",
     "dificuldade": "média",
-    "enunciado": "Durante a viagem, uma carga começa a oscilar e a projectar pequenos detritos para a estrada. Qual é a avaliação correcta?",
+    "enunciado": "Durante a viagem, uma carga começa a oscilar e a lançar pequenos detritos para a estrada. Como deve estar acondicionada?",
     "imagem": null,
     "opcoes": [
-      "É permitido se o veículo não ultrapassar o limite de velocidade.",
-      "É permitido em estradas fora das localidades.",
-      "Só é proibido quando a carga cai completamente.",
-      "A carga deve ser disposta de modo a não cair, oscilar perigosamente nem projectar detritos na via pública."
+      "Pode oscilar se o veículo circular abaixo do limite de velocidade.",
+      "Pode projectar detritos se a estrada estiver fora da localidade.",
+      "Basta prender a parte superior, mesmo que a carga se desloque lateralmente.",
+      "Sem cair, oscilar perigosamente ou projectar detritos."
     ],
     "correta": 3,
-    "explicacao": "A carga não pode cair sobre a via nem oscilar de forma perigosa ou incómoda, nem provocar a projecção de detritos na via pública. (Art. 56.º, n.º 3, al. b)."
+    "explicacao": "A carga deve estar acondicionada para não cair, oscilar de forma perigosa ou incómoda, nem projectar detritos para a via pública."
   },
   {
     "numero": 12,
@@ -175,207 +174,207 @@ window.EXAMES[44] = [
     "enunciado": "Uma carga empilhada tapa parte do campo de visão do condutor. Pode o veículo iniciar a marcha?",
     "imagem": null,
     "opcoes": [
-      "Não. A disposição da carga não pode reduzir a visibilidade do condutor.",
-      "Sim, se o condutor usar os espelhos retrovisores.",
-      "Sim, desde que circule apenas em linha recta.",
-      "Sim, se outro ocupante indicar o caminho."
+      "Não; a carga não pode reduzir a visibilidade.",
+      "Sim, se o condutor utilizar os espelhos retrovisores.",
+      "Sim, desde que um passageiro indique o caminho.",
+      "Só é proibido quando a carga tapa o pára-brisas por completo."
     ],
     "correta": 0,
-    "explicacao": "A disposição da carga deve garantir que esta não reduz a visibilidade do condutor. (Art. 56.º, n.º 3, al. c)."
+    "explicacao": "A disposição da carga deve preservar a visibilidade necessária para o condutor controlar o veículo e observar a via."
   },
   {
     "numero": 13,
     "tema": "Controlo de animais na via",
     "dificuldade": "fácil",
-    "enunciado": "Uma pessoa conduz animais ao longo de uma estrada. Que dever deve cumprir para proteger os restantes utentes?",
+    "enunciado": "Uma pessoa conduz animais ao longo de uma estrada com trânsito. Que deve assegurar para proteger os restantes utentes?",
     "imagem": null,
     "opcoes": [
-      "Deixar os animais escolherem livremente o percurso.",
-      "Manter sempre o domínio sobre a marcha dos animais e evitar que criem impedimento ou perigo para o trânsito.",
-      "Permitir que os animais ocupem toda a faixa de rodagem.",
-      "Conduzir os animais sem qualquer atenção ao trânsito."
+      "Deixar os animais escolherem livremente o percurso, desde que avancem juntos.",
+      "Manter o controlo dos animais e evitar perigo para o trânsito.",
+      "Permitir que ocupem toda a faixa de rodagem para serem vistos.",
+      "Conduzi-los sem atenção aos veículos que se aproximam."
     ],
     "correta": 1,
-    "explicacao": "Os condutores de animais ou de veículos de tracção animal devem manter o domínio sobre a sua marcha e evitar impedimento ou perigo para o trânsito. (Art. 100.º, n.º 1)."
+    "explicacao": "Quem conduz animais deve manter o domínio sobre a sua marcha e evitar que criem impedimento ou perigo para os outros utentes da via."
   },
   {
     "numero": 14,
     "tema": "Animais em pontes, túneis e passagens de nível",
     "dificuldade": "média",
-    "enunciado": "Ao conduzir animais por uma ponte, túnel ou passagem de nível, que andamento devem seguir?",
+    "enunciado": "Um tratador conduz animais por uma ponte, túnel ou passagem de nível. Que andamento deve manter durante a travessia?",
     "imagem": null,
     "opcoes": [
       "A trote, para reduzir o tempo de atravessamento.",
       "A galope, para não interromper o trânsito.",
       "A passo.",
-      "Em corrida, desde que o condutor os acompanhe."
+      "Em corrida, desde que o tratador acompanhe os animais."
     ],
     "correta": 2,
-    "explicacao": "Nas pontes, túneis e passagens de nível, os condutores devem fazer seguir a passo os animais, estejam ou não atrelados. (Art. 100.º, n.º 2)."
+    "explicacao": "Nas pontes, túneis e passagens de nível, os animais devem seguir a passo, estejam ou não atrelados."
   },
   {
     "numero": 15,
     "tema": "Entrada de gado na via pública",
     "dificuldade": "média",
-    "enunciado": "Antes de introduzir gado numa via pública, que cuidado específico deve ter o respectivo condutor?",
+    "enunciado": "Antes de introduzir gado numa via pública, que cuidados deve tomar o condutor dos animais?",
     "imagem": null,
     "opcoes": [
-      "Entrar pela faixa de rodagem mais movimentada para ser visto.",
+      "Assinalar a entrada e usar caminhos destinados a esse fim.",
+      "Entrar pela faixa mais movimentada para ser visto pelos condutores.",
       "Deixar os animais entrar sem aviso, se estiverem habituados à estrada.",
-      "Utilizar qualquer abertura na vedação, mesmo que não seja destinada ao acesso.",
-      "Assinalar devidamente a entrada e utilizar caminhos ou serventias destinados a esse fim."
+      "Utilizar qualquer abertura na vedação, mesmo que não seja destinada ao acesso."
     ],
     "correta": 0,
-    "explicacao": "A entrada de gado na via pública deve ser devidamente assinalada pelo respectivo condutor e fazer-se por caminhos ou serventias destinados a esse fim. (Art. 100.º, n.º 3)."
+    "explicacao": "A entrada de gado na via pública deve ser devidamente assinalada e feita por caminhos ou serventias destinados a esse fim."
   },
   {
     "numero": 16,
     "tema": "Iluminação de animais em grupo",
     "dificuldade": "média",
-    "enunciado": "Quando seja obrigatória a utilização de dispositivos de sinalização luminosa, que iluminação devem utilizar os condutores de animais em grupo ou de veículos de tracção animal?",
+    "enunciado": "À noite, um grupo de animais circula na via e é obrigatória a sinalização luminosa. Que dispositivo deve usar o condutor?",
     "imagem": null,
     "opcoes": [
-      "Uma luz vermelha apontada para o chão.",
-      "Uma luz azul intermitente na parte traseira.",
-      "Duas luzes brancas colocadas no lado esquerdo.",
-      "Uma lanterna de luz branca, visível em ambos os sentidos de trânsito."
+      "Uma luz vermelha apontada para o chão, atrás do último animal.",
+      "Uma luz azul intermitente, colocada na parte dianteira.",
+      "Duas luzes brancas colocadas apenas do lado esquerdo.",
+      "Uma lanterna branca visível nos dois sentidos."
     ],
     "correta": 3,
-    "explicacao": "Quando for obrigatória a sinalização luminosa, os condutores de veículos de tracção animal ou de animais em grupo devem utilizar uma lanterna de luz branca, visível nos dois sentidos de trânsito. (Art. 100.º, n.º 4)."
+    "explicacao": "Quando a sinalização luminosa é obrigatória, os condutores de animais em grupo ou de veículos de tracção animal devem utilizar uma lanterna de luz branca visível nos dois sentidos."
   },
   {
     "numero": 17,
     "tema": "Animais soltos na via pública",
     "dificuldade": "fácil",
-    "enunciado": "Um proprietário deixa os seus animais vaguearem livremente numa estrada, criando risco para os veículos. Como é avaliada essa conduta?",
+    "enunciado": "Um proprietário deixa os seus animais vaguearem numa estrada e eles obrigam os veículos a desviar. Como é avaliada essa conduta?",
     "imagem": null,
     "opcoes": [
-      "É proibida, porque não se podem deixar animais vaguear na via pública de modo a impedir ou fazer perigar o trânsito.",
-      "É permitida quando a estrada atravessa uma zona rural.",
-      "É permitida durante o dia, desde que os animais sejam conhecidos.",
-      "É permitida se os animais estiverem a uma distância de 100 metros."
+      "Não; animais soltos não podem pôr o trânsito em perigo.",
+      "É permitido em estradas rurais, mesmo que os animais ocupem a faixa.",
+      "É permitido durante o dia, desde que os animais sejam conhecidos.",
+      "É permitido se os animais estiverem a menos de 100 metros do proprietário."
     ],
     "correta": 0,
-    "explicacao": "O proprietário não pode deixar os animais vaguearem na via pública de forma a impedir ou fazer perigar o trânsito. (Art. 100.º, n.º 5)."
+    "explicacao": "Os animais não podem ser deixados a vaguear na via pública de forma a impedir ou fazer perigar o trânsito."
   },
   {
     "numero": 18,
     "tema": "Carga sem contacto com o pavimento",
     "dificuldade": "média",
-    "enunciado": "Um condutor transporta uma peça comprida que fica a arrastar no pavimento. Qual é a regra?",
+    "enunciado": "Durante o transporte, uma peça comprida começa a tocar no pavimento. Pode o condutor continuar a viagem assim?",
     "imagem": null,
     "opcoes": [
-      "É permitido se a peça estiver presa ao veículo.",
-      "É permitido apenas durante o dia.",
-      "A carga não pode arrastar pelo pavimento.",
-      "É permitido quando a estrada estiver vazia."
+      "Sim, se a peça estiver presa ao veículo e não fizer ruído.",
+      "Sim, desde que a viagem seja curta e a estrada esteja vazia.",
+      "Não; a carga não pode arrastar no pavimento.",
+      "É permitido quando o veículo circula abaixo de 30 km/h."
     ],
     "correta": 2,
-    "explicacao": "Na disposição da carga, deve assegurar-se que esta não arraste pelo pavimento. (Art. 56.º, n.º 3, al. d)."
+    "explicacao": "A carga deve ser disposta de modo a não arrastar pelo pavimento durante a circulação."
   },
   {
     "numero": 19,
     "tema": "Capacidade dos animais de carga",
     "dificuldade": "média",
-    "enunciado": "Um animal de tracção transporta uma carga superior à sua capacidade física. Como deve ser avaliada a situação?",
+    "enunciado": "Uma carroça transporta uma carga superior à capacidade física do animal de tracção. É permitido?",
     "imagem": null,
     "opcoes": [
-      "É permitida se o percurso for curto.",
-      "É proibido exceder a capacidade dos animais.",
-      "Só é permitido para cavalos.",
-      "É permitida se a carga estiver coberta."
+      "Sim, se o percurso for curto e sem inclinações.",
+      "Não; a carga não pode exceder a capacidade do animal.",
+      "Sim, desde que a carga esteja coberta e amarrada.",
+      "Só é proibido quando o animal demonstra cansaço."
     ],
     "correta": 1,
-    "explicacao": "Na disposição da carga transportada por animais, não pode ser excedida a capacidade dos próprios animais. (Art. 56.º, n.º 3, al. e)."
+    "explicacao": "A carga transportada por animais não pode exceder a capacidade física dos próprios animais."
   },
   {
     "numero": 20,
     "tema": "Carga em veículos de passageiros ou mistos",
     "dificuldade": "média",
-    "enunciado": "Uma viatura de passageiros transporta volumes que ultrapassam o contorno do veículo e tapam a matrícula e as luzes traseiras. Pode circular assim?",
+    "enunciado": "Uma viatura de passageiros leva volumes que ultrapassam o contorno e tapam a matrícula e as luzes traseiras. Pode circular?",
     "imagem": null,
     "opcoes": [
-      "Sim, se a carga estiver amarrada.",
-      "Sim, desde que não ultrapasse a largura dos espelhos.",
-      "Só é proibido em auto-estradas.",
-      "Não. A carga não pode ultrapassar os contornos do veículo nem prejudicar a sinalização, iluminação ou matrícula."
+      "Sim, se a carga estiver amarrada e o condutor usar os espelhos.",
+      "Sim, desde que não ultrapasse a largura dos espelhos retrovisores.",
+      "Só é proibido em auto-estradas e vias reservadas.",
+      "Não; a carga não pode ultrapassar o contorno nem tapar luzes ou matrícula."
     ],
     "correta": 3,
-    "explicacao": "Nos veículos de passageiros ou mistos, a carga não deve ultrapassar os contornos envolventes do veículo nem prejudicar a indicação dos dispositivos de sinalização, iluminação e matrícula. (Art. 56.º, n.º 3, al. g)."
+    "explicacao": "Nos veículos de passageiros ou mistos, a carga não deve ultrapassar os contornos do veículo nem prejudicar a sinalização, a iluminação ou a matrícula."
   },
   {
     "numero": 21,
     "tema": "Dimensões da carga em veículos de mercadorias",
     "dificuldade": "média",
-    "enunciado": "Um camião transporta mercadoria que ultrapassa o comprimento e a largura da caixa. Qual é a regra geral?",
+    "enunciado": "Um camião transporta mercadorias numa caixa aberta. Que limites gerais deve respeitar quanto ao comprimento e à largura da carga?",
     "imagem": null,
     "opcoes": [
-      "A carga deve respeitar os limites de comprimento e largura da caixa, salvo condições excepcionais fixadas em regulamento.",
-      "Pode ultrapassar livremente se estiver amarrada.",
-      "Só a altura é limitada.",
-      "O condutor decide se a carga é segura."
+      "Respeitar os limites da caixa, salvo excepção regulamentar.",
+      "Pode ultrapassar livremente se a carga estiver bem amarrada.",
+      "Só a altura é limitada; comprimento e largura não têm restrições.",
+      "O condutor decide se a carga é segura, sem limites definidos."
     ],
     "correta": 0,
-    "explicacao": "Nos veículos destinados ao transporte de mercadorias, a carga deve conter-se nos limites de comprimento e largura da caixa, salvo condições excepcionais fixadas em regulamento. (Art. 56.º, n.º 3, al. h)."
+    "explicacao": "Nos veículos destinados ao transporte de mercadorias, a carga deve ficar dentro dos limites de comprimento e largura da caixa, salvo condições excepcionais regulamentadas."
   },
   {
     "numero": 22,
     "tema": "Mercadorias a granel",
     "dificuldade": "média",
-    "enunciado": "Um camião transporta areia a granel. Até que altura pode a carga ser colocada, segundo a regra geral?",
+    "enunciado": "Um camião transporta areia a granel e a carga ultrapassa o topo dos taipais. Pode seguir viagem?",
     "imagem": null,
     "opcoes": [
-      "Pode ultrapassar os taipais se estiver húmida.",
+      "Pode ultrapassar se estiver húmida e compactada.",
       "Pode ficar acima dos taipais quando a viagem for curta.",
-      "Não pode exceder a altura definida pelo bordo superior dos taipais ou dispositivos análogos.",
-      "Pode ultrapassar os taipais se circular de noite."
+      "Não; a carga não pode exceder o bordo dos taipais.",
+      "É permitido durante a noite, desde que o camião use luzes de perigo."
     ],
     "correta": 2,
-    "explicacao": "Tratando-se de mercadorias a granel, a carga não pode exceder a altura definida pelo bordo superior dos taipais ou dispositivos análogos. (Art. 56.º, n.º 3, al. i)."
+    "explicacao": "As mercadorias a granel não podem exceder a altura definida pelo bordo superior dos taipais ou dispositivos semelhantes."
   },
   {
     "numero": 23,
     "tema": "Veículos com peso ou dimensões excessivos",
     "dificuldade": "média",
-    "enunciado": "Um veículo excede os limites regulamentares de peso ou dimensões. Pode circular livremente numa via pública?",
+    "enunciado": "Um veículo excede os limites regulamentares de peso ou dimensões. Pode circular numa via pública sem documento especial?",
     "imagem": null,
     "opcoes": [
-      "Sim, desde que circule com escolta.",
-      "Não, salvo se tiver autorização especial.",
-      "Sim, quando a viagem for inferior a 10 km.",
+      "Sim, se circular com escolta policial, mesmo sem autorização.",
+      "Não, salvo autorização especial.",
+      "Sim, quando a viagem for inferior a dez quilómetros.",
       "Sim, desde que o condutor tenha carta profissional."
     ],
     "correta": 1,
-    "explicacao": "Salvo autorização especial, não podem transitar nas vias públicas veículos cujos pesos ou dimensões excedam os limites fixados em regulamento. (Art. 57.º)."
+    "explicacao": "Os veículos que excedem os limites regulamentares de peso ou dimensões só podem circular quando disponham da autorização especial aplicável."
   },
   {
     "numero": 24,
-    "tema": "Autorização especial de trânsito para carga anormal",
+    "tema": "Autorização especial de trânsito",
     "dificuldade": "difícil",
-    "enunciado": "Uma empresa pretende fazer circular um veículo com excesso de peso ou dimensões. A quem deve dirigir o pedido de autorização especial de trânsito, segundo o procedimento actualmente publicado?",
+    "enunciado": "Uma empresa precisa transportar uma carga indivisível acima dos limites legais. A quem deve dirigir o pedido e que deve apresentar?",
     "imagem": null,
     "opcoes": [
-      "A qualquer agente de fiscalização que esteja no local.",
+      "A qualquer agente de fiscalização que esteja no local, sem documentos adicionais.",
       "Ao Conselho Municipal, mesmo quando o percurso inclui estradas nacionais.",
-      "À empresa que vendeu o veículo, para emitir uma declaração.",
-      "Ao INATRO, IP, seguindo o regulamento de autorização especial e apresentando os documentos e pareceres exigidos."
+      "À empresa que vendeu o veículo, para emitir uma declaração de transporte.",
+      "Ao INATRO, IP, com os documentos e pareceres exigidos."
     ],
     "correta": 3,
-    "explicacao": "O Código prevê autorização especial para veículos com peso ou dimensões superiores aos limites legais (art. 58.º). O procedimento actualmente publicado pelo INATRO orienta o pedido ao Presidente do Conselho de Administração do INATRO, com documentação do veículo, rota e parecer da ANE, nos termos do Diploma Ministerial n.º 30/2018 e da organização institucional actual."
+    "explicacao": "O pedido deve seguir o procedimento actual de autorização especial, com a documentação do veículo, da carga e do percurso, bem como os pareceres exigidos pelas entidades competentes."
   },
   {
     "numero": 25,
     "tema": "Altura da carga",
     "dificuldade": "média",
-    "enunciado": "Um veículo transporta uma carga que ultrapassa a altura normal da caixa. Qual é a altura máxima permitida pelo Código da Estrada, medida a partir do solo?",
+    "enunciado": "Um veículo transporta uma carga que eleva a altura total acima do limite. Qual é a altura máxima permitida, medida a partir do solo?",
     "imagem": null,
     "opcoes": [
-      "Uma altura máxima de 3 metros, medida a partir do pavimento.",
-      "A carga não pode exceder 4,3 metros de altura, medidos a partir do solo.",
-      "Uma altura máxima de 5 metros, desde que esteja presa.",
-      "Não existe limite de altura se a carga estiver devidamente amarrada."
+      "Uma altura máxima de três metros, medida a partir do pavimento.",
+      "Até 4,3 metros, medidos desde o solo.",
+      "Até cinco metros, desde que a carga esteja amarrada.",
+      "Não existe limite de altura quando o veículo circula fora das localidades. "
     ],
     "correta": 1,
-    "explicacao": "Na disposição da carga, o Código determina que não seja excedida a altura de 4,3 metros, medida a partir do solo. (Art. 56.º, n.º 3, alínea f)."
+    "explicacao": "A altura total da carga não pode exceder 4,3 metros, medidos a partir do solo."
   }
 ];
