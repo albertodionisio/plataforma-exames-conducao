@@ -34,7 +34,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 22 | Veículos, ocupantes e carga | A definição de tractor é: | B | imagens/exame19/exame19_22.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 23 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/E50-sinal-pdf-600dpi.png` | CONFIRMADO COM DIVERGÊNCIA | A imagem corresponde visualmente ao sinal E50 (estacionamento proibido), página 29 do PDF oficial. O mapa da extracção indica B («Estacionamento proibido»), mas o JS actual marca A («Paragem e estacionamento proibidos», correspondente a E51). Não alterei a resposta; a divergência fica registada para revisão de conteúdo. |
 | 24 | Comportamento e segurança do condutor | A condução em dias de chuva provoca um aumento do risco de acidente, por causa de factores como: | A | imagens/exame19/exame19_24.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 25 | Circulação, velocidade e manobras | Como deve actuar o condutor quando tem que fazer uma curva? | C | imagens/exame19/exame19_25.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 25 | Circulação, velocidade e manobras | Ao aproximar-se de uma curva com piso molhado, por que deve o condutor adaptar a velocidade antes de entrar? | C | imagens/exame19/exame19_25.jpg | Pendente | Reformulada para testar a razão da adaptação da velocidade, evitando a repetição exacta com E18Q11; Código da Estrada, art. 32.º, n.º 1, al. b). |
 
 ## Estado da publicação
 
