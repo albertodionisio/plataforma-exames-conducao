@@ -49,13 +49,12 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 ## Autorização actual do proprietário — 03-12-2026
 
-O proprietário autorizou a execução de **três tarefas**, nesta ordem:
+O proprietário definiu como trabalho imediato **duas tarefas**, nesta ordem:
 
-1. Revisão pedagógica, jurídica e de duplicação dos 51 exames.
-2. Reconciliação das tarefas antigas e do conteúdo.
-3. Validação dos planos, tentativas e fluxo completo dos exames.
+1. Validação dos planos, tentativas e fluxo completo dos exames (FE-015).
+2. Reconciliação das tarefas antigas de conteúdo.
 
-A integração e redistribuição de sinais/imagens foi expressamente adiada para a parte final da Fase 2. Não executar agora DADOS-079, DADOS-080 ou DADOS-082, nem alterar campos de imagem/sinal durante estas três tarefas. A redistribuição global das 1.275 perguntas (DADOS-084) já está implementada e não deve ser confundida com a integração de sinais.
+A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos 51 exames não são frentes activas nesta sequência; preservar apenas correcções e decisões já registadas, sem abrir uma nova revisão geral. A integração e redistribuição de sinais/imagens foi expressamente adiada para a parte final da Fase 2. Não executar agora DADOS-079, DADOS-080 ou DADOS-082, nem alterar campos de imagem/sinal durante estas duas tarefas. A redistribuição global das 1.275 perguntas (DADOS-084) já está implementada e não deve ser confundida com a integração de sinais.
 
 ## Tarefa 2.1 — Revisão pedagógica, jurídica e de duplicação dos 51 exames
 
@@ -71,7 +70,11 @@ A integração e redistribuição de sinais/imagens foi expressamente adiada par
 
 ## Tarefa 2.2 — Reconciliação das tarefas antigas e do conteúdo
 
-**Estado: EM CURSO.**
+**Estado: AUDITORIA DOCUMENTAL REALIZADA; actualização individual de entradas pendente quando as reservas forem libertadas.**
+
+- Relatório desta passagem: `docs/ACOMPANHAMENTO/RECONCILIACAO-TAREFAS-ANTIGAS.md`.
+- Foram identificadas notas superadas (mapas/scripts já presentes), dúvidas específicas ainda abertas, referências contraditórias e tarefas adiadas/reservadas. Não foram alterados dados dos exames.
+- A limpeza de cada entrada em `data/exames/PENDENTE.md` deve respeitar as reservas activas; não remover tarefas nem reservas por inferência.
 
 - Comparar cada entrada de data/exames/PENDENTE.md, PENDENTE.md e HISTORICO.md com os ficheiros reais, mapas, carregamento em index.html, imagens existentes, CI e estado actual da tarefa.
 - Classificar cada tarefa antiga como concluída, parcialmente concluída, obsoleta/duplicada, ainda necessária ou reservada a outra sessão. Corrigir estados e instruções desactualizados; retirar de PENDENTE apenas tarefas comprovadamente concluídas e registar o fecho em HISTORICO.
