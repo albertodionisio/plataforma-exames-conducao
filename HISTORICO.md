@@ -1,3 +1,7 @@
+## Documento de contexto para a próxima sessão — CONCLUÍDA (2026-12-04)
+
+- `docs/CONTEXTO-PARA-PROXIMA-SESSAO-2026-12-04.md`: o problema das branches/PRs, a intenção do dono (actualizar a `main` a partir delas, sem criar novas), o que já foi feito, o que não repetir e as decisões ainda por escrever (ordem/numeração dos exames).
+
 ## Lixeira de integrados criada — CONCLUÍDA (2026-12-04)
 
 - `docs/lixeira-integrado/` regista 15 branches e as 10 PRs que já estão na `main` ou foram superadas, com cópia do conteúdo em `patches/`. Estado: aguarda auditoria final; nenhuma branch foi apagada.
