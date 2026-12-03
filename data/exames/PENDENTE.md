@@ -376,7 +376,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
 
-
+- Revisão de duplicações (03-12-2026): Q18 foi reformulada para testar a ordem de chegada num cruzamento com paragem obrigatória em todas as vias; Q20 testa a cedência de passagem na entrada da rotunda. O mapa acompanha as duas perguntas. Estas alterações removem as sobreposições anteriormente assinaladas com E4Q8 e E33Q13. Nenhum campo de imagem foi alterado; a integração de sinais/imagens de DADOS-080 continua adiada para o final da Fase 2.
 ## DADOS-069 — Reformular o Exame 42 (situações, sem artigos)
 - Estado: LIVRE
 - Pedido: reescrever as 25 perguntas e explicações do Exame 42 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
