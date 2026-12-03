@@ -11,7 +11,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: condução defensiva
 | Nº | Tema | Competência avaliada | Base legal |
 |---:|---|---|---|
 | 1 | Velocidade adequada | Prevenir risco e adaptar a condução às condições reais. | Art. 29.º, n.º 1 |
-| 2 | Espaço livre visível | Prevenir risco e adaptar a condução às condições reais. | Art. 30.º, n.º 1 |
+| 2 | Decisão segura após consumir álcool | Não conduzir depois de consumir álcool; escolher outro meio de transporte | INATRO — Mensagem de Segurança Rodoviária, 20-05-2020 |
 | 3 | Uso moderado dos sinais sonoros | Reconhecer que os sinais sonoros devem ser breves e moderados e não podem servir de protesto. | Art. 24.º, n.º 1 |
 | 4 | Distância lateral | Prevenir risco e adaptar a condução às condições reais. | Art. 20.º, n.º 2 |
 | 5 | Chuva e pavimento molhado | Prevenir risco e adaptar a condução às condições reais. | Ver explicação da pergunta |
