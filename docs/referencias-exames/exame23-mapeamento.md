@@ -18,7 +18,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 6 | Comprovativo de seguro obrigatório | Durante uma fiscalização, que documento comprova que a apólice de responsabilidade civil está em vigor? | D | imagens/exame23/exame23_6.jpg | Pendente | Reformulada; art. 157.º do Código da Estrada e Decreto n.º 47/2005. Imagem original preservada. |
 | 7 | Segurança do sistema de travagem | Nível do líquido dos travões abaixo da marca MIN | A | imagens/exame23/exame23_7.jpg | Revista | Reformulada para avaliar a decisão perante nível baixo; verificar a causa e garantir a segurança antes de continuar. Distingue-se da manutenção periódica/substituição do fluido em E25Q8. |
 | 8 | Comportamento, prevenção e segurança | Para os condutores de transporte de serviço público ou de carga perigosa, quando em exercício, a taxa de álcool deve ser de: | B | imagens/exame23/exame23_8.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
-| 9 | Sinalização e regras da via | Em especial à noite, com nevoeiro (cacimba), as luzes de estrada? | A | imagens/exame23/exame23_9.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 9 | Condução em nevoeiro | Ao circular com nevoeiro intenso, que atitude deve adoptar o condutor? | A | imagens/exame23/exame23_9.jpg | Revista | Reduzir velocidade, aumentar distância de segurança e usar luzes adequadas, evitando máximos (art. 61.º, n.º 1). Diferencia-se da pergunta específica sobre luzes de estrada em E21Q19. |
 | 10 | Sinalização e regras da via | O que indica o sinal? | A | imagens/exame23/exame23_10.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
 | 11 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame23/exame23_11.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
 | 12 | Comportamento, prevenção e segurança | A distância de reacção é influenciada: | D | imagens/exame23/exame23_12.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -51,3 +51,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 - E23Q5 foi reformulada para os limites dos motociclos simples (50 km/h dentro e 90 km/h fora das localidades, art. 33.º, n.º 1), enquanto E17Q17 mantém os limites dos automóveis ligeiros de passageiros/mistos (60/120 km/h).
 - E23Q7 foi reformulada para a decisão perante nível de fluido de travões abaixo da marca MIN; E25Q8 mantém a verificação periódica e substituição segundo o fabricante. Imagens originais preservadas.
 - Distribuição das respostas correctas mantém-se A=6/B=8/C=4/D=7; não foram alteradas imagens.
+
+
+**Actualização 03-12-2026:** E23Q9 reformulada para avaliar o comportamento geral em nevoeiro, mantendo E21Q19 como pergunta específica sobre a utilização de máximos. Imagem preservada.
