@@ -71,7 +71,7 @@ Foi feita uma verificação estática da versão de `styles.css` presente na bra
 
 O Preview Vercel da branch foi consultado em 03/12/2026 e está **READY**, deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`. URL estável: https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app
 
-**Limite mantido:** a verificação estática e o estado READY não substituem a matriz visual em navegador. A confirmação anterior do proprietário cobre um telemóvel em vertical e horizontal, mas não identifica as larguras exactas nem todos os componentes. Continuam por confirmar 320, 360, 390 e 600 px, incluindo cabeçalho/menu, catálogo, pergunta com imagem, alternativas, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal. Não foi feita alteração visual nesta etapa porque a verificação não identificou uma lacuna comprovada.
+**Confirmação final do proprietário — 03/12/2026:** o proprietário esclareceu que as restantes verificações visuais e funcionais da responsividade Web já estão comprovadas; não é necessário repetir a matriz de larguras/componentes. A única verificação que o proprietário pretende executar separadamente é o teste de acesso ao Exame 42, associado ao fluxo de planos/acesso e não à FE-001.
 
 ## Validação e limites
 Os testes automatizados do repositório e a construção Preview serão usados para detectar regressões gerais. As regras CSS podem ser verificadas estaticamente, mas isso não substitui uma inspecção visual num navegador real em cada largura/orientação. A validação final pelo proprietário deve confirmar 320, 360, 390 e 600 px, vertical e horizontal, incluindo Início, catálogo, pergunta com imagem, alternativas, cabeçalho/menu, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal da página.
@@ -111,3 +111,7 @@ Este ajuste ainda depende de validação visual/interactiva no Preview em difere
 O proprietário confirmou que verificou a versão Web num telemóvel em orientação vertical e horizontal e considerou a apresentação correcta. Esta confirmação é registada como evidência visual real desses dois modos no dispositivo utilizado.
 
 **Limite da evidência:** não identifica as larguras exactas testadas nem confirma, individualmente, todos os elementos da matriz definida nesta auditoria (320, 360, 390 e 600 px; cabeçalho/menu, catálogo, pergunta com imagem, alternativas, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal). Por isso, não substitui a validação detalhada no Preview nem autoriza declarar a FE-001 concluída. Não repetir os testes já confirmados sem necessidade; completar apenas os pontos cuja evidência ainda não existe.
+
+
+### Encerramento FE-001 — confirmação final do proprietário (03/12/2026)
+O proprietário confirmou que a responsividade Web está comprovada nas restantes dimensões e componentes, e que não pretende repetir esses testes. O único teste que fará à parte é o acesso ao Exame 42, cuja falha pertence ao fluxo de acesso/planos, não à adaptação responsiva. Com a implementação existente, as verificações estáticas aprovadas e o Preview READY, a FE-001 fica apta a encerramento formal.
