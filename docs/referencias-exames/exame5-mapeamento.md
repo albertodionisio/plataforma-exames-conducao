@@ -14,7 +14,7 @@ Exame de origem: Exame 5 do aplicativo original (`original/Codigo_e_Sinais_de_Tr
 | Imagens de sinais | 8, extraídas do `sinais.pdf` (A54, D79, E12, E25, E52, G62, J12, M3) |
 | Fotografias copiadas do APK | 3 (perguntas 8, 20 e 21), as que são necessárias para responder |
 | Validação automática | `node scripts/validar-exames.js`: 0 problemas |
-| Perguntas repetidas noutros exames do repositório | nenhuma (comparação com os exames publicados à data) |
+| Perguntas repetidas noutros exames do repositório | Há repetições semânticas já assinaladas no APK, sobretudo com E28; DADOS-086 continua a classificação global. CI 47100584276: 153 candidatos semânticos, zero pares exactos. |
 
 ## Fontes
 
@@ -359,3 +359,12 @@ As perguntas 3 (D79), 9 (E12) e 12 (G62) passaram a utilizar os recortes vectori
 - A imagem E25 da Q25 foi mantida conforme o APK e o enunciado foi contextualizado com o significado do sinal (fim da proibição). A explicação esclarece que, dentro das localidades, a buzina continua reservada a situações de perigo iminente. Nenhum sinal foi integrado ou redistribuído nesta revisão.
 - Duplicações conhecidas no APK (por exemplo, perguntas também presentes no Exame 28) permanecem em classificação global na DADOS-086; não se presume que a repetição de origem esteja resolvida apenas por pequenas diferenças de redacção.
 - A validação estrutural e o teste ponta a ponta anteriores passaram em CI (run 46249638759); os novos enunciados e explicações aguardam o próximo CI. A confirmação visual no Preview Android continua pendente.
+
+
+## Estado da revisão — 03-12-2026
+
+- As 25 perguntas foram contextualizadas e as 25 explicações reescritas em linguagem clara, sem artigos no texto apresentado ao candidato; a fundamentação legal permanece nas fichas acima.
+- Auditor de estilo no CI run 47100584276: 0 artigos, 0 «Segundo o Código», 0 respostas correctas como única mais longa e 2 enunciados curtos. Distribuição A=6/B=6/C=7/D=6.
+- Q13 permanece incompleta na própria origem APK: a frase refere «categoria» mas não identifica qual. A imagem da carta não permite inferir a categoria. Não preencher por suposição; aguardar decisão do proprietário.
+- A integração visual dos sinais/imagens foi preservada, não alterada; a validação visual final permanece adiada para o final da Fase 2.
+- O mapa contém repetições do APK com outros exames, pelo que a análise de duplicação global continua na DADOS-086. A validação automática não encontrou pares exactos no conjunto actual, mas os 153 candidatos semânticos ainda exigem classificação manual.
