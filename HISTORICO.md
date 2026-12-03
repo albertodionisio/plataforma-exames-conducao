@@ -1,3 +1,9 @@
+## GER-031 — Leitores internos dos documentos — CONCLUÍDA (2026-12-03)
+
+- Confirmação do proprietário: os leitores internos dos **Sinais de Trânsito** e do **Código da Estrada** já tinham sido validados anteriormente.
+- A pendência antiga sobre o leitor dos Sinais foi retirada de `PENDENTE.md`; não se repetem testes já confirmados pelo proprietário.
+- Esta conclusão refere-se apenas aos leitores dos documentos. A integração/redistribuição de sinais nas perguntas dos exames continua adiada para o final da Fase 2.
+
 # HISTÓRICO — o que já foi feito
 
 - FE-012 — CONCLUÍDA — auditoria ChatGPT (2026-11-27): confirmada a navegação pública do catálogo e a exigência de autenticação ao seleccionar um exame. `app.js` guarda o número do exame em `localStorage`, encaminha o visitante para `#/entrar` e, após autenticação Firebase e carregamento da subscrição, retoma exactamente `#/exame/{n}`. Cancelamento limpa a selecção pendente. `scripts/testar-fluxo.js` cobre catálogo público, redireccionamento, preservação do Exame 42, cancelamento, Google, registo/login por email, retoma e logout. CI `Validar exames` run 45949323808 — SUCCESS. O proprietário confirmou manualmente no Preview o percurso completo. Sem merge ou deploy de produção.
