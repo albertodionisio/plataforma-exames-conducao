@@ -37,6 +37,14 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 - PR #3: aberta, draft, não merged; a consulta indicou `mergeable_state: dirty`, 939 commits e 361 ficheiros alterados. Exige reconciliação e revisão; não fazer merge sem autorização.
 - `main` não foi alterada por este acompanhamento; nenhuma publicação de produção foi efectuada.
 
+## Registos adicionados em 2026-12-03
+
+### 2026-12-03 — Fase 1 / Etapa 1.1 — FE-001 — CONCLUÍDA
+
+- **O que foi concluído:** responsividade da versão Web, incluindo adaptação a ecrãs estreitos e orientação vertical/horizontal, layout de exame com imagem, imagens flexíveis, tabelas, cartões, controlos de toque e foco.
+- **Evidência:** confirmação final do proprietário em 03/12/2026 de que as restantes verificações visuais/funcionais já estão comprovadas; verificação estática CSS aprovada; Preview Vercel READY no deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH` (commit `a018a65b`). A falha do Exame 42 foi separada da responsividade e será testada pelo proprietário no fluxo de acesso/planos.
+- **Documentos/IDs actualizados:** FE-001 removida de `PENDENTE.md`; auditoria `docs/auditorias/interface-movel.md` actualizada; conclusão registada em `HISTORICO.md`; etapa 1.1 retirada do plano activo. Sem alterações a `main`, merge ou produção.
+
 ## Registos adicionados após 2026-12-03
 
 As próximas entradas devem ser acrescentadas no topo desta secção, com data, fase/etapa, ID da tarefa, sessão, commit e evidência de validação. Exemplo:
