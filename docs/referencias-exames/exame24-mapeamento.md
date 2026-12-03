@@ -20,7 +20,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 8 | Comportamento, prevenção e segurança | Que entende-se por liberdade? | C | imagens/exame24/exame24_8.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 9 | Comportamento, prevenção e segurança | O condutor deve ter atenção que, se tem problemas de sono... | C | imagens/exame24/exame24_9.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 10 | Sinalização e regras da via | O que indica o sinal? | A | `public/sinais/E51-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E51 de paragem e estacionamento proibidos, página 29 do PDF oficial; substitui a fotografia de baixa resolução. |
-| 11 | Circulação e manobras | O condutor do veículo amarelo ao mudar de direcção para a direita, a quem deve ceder a passagem? | B | imagens/exame24/exame24_11.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 11 | Posicionamento para virar à direita | Para mudar de direcção à direita, como deve o condutor posicionar o veículo antes da manobra? | B | imagens/exame24/exame24_11.jpg | Revista | Aproximar-se com antecedência da margem direita e efectuar a manobra no trajecto mais curto (art. 45.º, n.º 1); diferencia-se da cedência a veículos em sentido contrário em E11Q6. |
 | 12 | Comportamento, prevenção e segurança | Muitas tarefas que são necessárias à condução, exigem que o condutor retire os olhos da estrada: | B | imagens/exame24/exame24_12.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 13 | Cobertura do seguro de responsabilidade civil | Identificar que a cobertura obrigatória indemniza danos pessoais e materiais causados a terceiros | C | imagens/exame24/exame24_13.jpg | Pendente | Reformulada; Lei n.º 2/2003 e Decreto n.º 47/2005; Brochura do ISSM sobre Seguro Automóvel. Imagem original preservada. |
 | 14 | Limites de reboque na categoria B acima de 750 kg | Um condutor com carta B pretende rebocar um atrelado com peso bruto superior a 750 kg. Em que condições pode fazê-lo? | B | imagens/exame24/exame24_14.jpg | Revista | Art. 127.º, n.º 1 — peso bruto do reboque não superior à tara do automóvel e peso bruto do conjunto até 3 500 kg. E22Q7 mantém a regra para reboques até 750 kg. |
@@ -59,3 +59,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 **Correcção jurídica (03-12-2026):** E24Q25 foi ajustada para a redacção exacta do art. 50.º, n.º 1, al. d): é proibido parar ou estacionar a menos de 5 metros das passagens assinaladas, não apenas antes delas.
+
+
+**Actualização 03-12-2026:** E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), diferenciando-se da prioridade a veículos em sentido contrário em E11Q6. Imagem preservada.
