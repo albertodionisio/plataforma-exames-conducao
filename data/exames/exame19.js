@@ -437,7 +437,7 @@ window.EXAMES[19] = [
     "numero": 25,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "Como deve actuar o condutor quando tem que fazer uma curva?",
+    "enunciado": "Ao aproximar-se de uma curva com piso molhado, por que deve o condutor adaptar a velocidade antes de entrar?",
     "imagem": {
       "descricao": "Imagem original da pergunta 25 do Exame 19",
       "src": "public/exames/exame19/exame19_25.jpg"
