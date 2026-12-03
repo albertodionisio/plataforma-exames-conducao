@@ -6,6 +6,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 > **Todos os exames seguem `docs/GUIA-PERGUNTAS.md`:** perguntas em forma de situação, explicações sem artigos (só no mapa), alternativas equilibradas. Verificar com `node scripts/auditar-estilo.js N`.
 
 > **Reconciliação factual da branch (03-12-2026; inventário de ficheiros, não validação visual):** existem 51 ficheiros de exame e `index.html` carrega os 51; existem 50 mapas de rastreabilidade, faltando `docs/referencias-exames/exame1-mapeamento.md`. Os campos `imagem.src` estão preenchidos em 25/25 perguntas dos Exames 2–4 e 6–30, 12/25 no Exame 1 e 11/25 no Exame 5. Estes números descrevem apenas as associações presentes no código: as 13 perguntas sem imagem no Exame 1 e as 14 no Exame 5 devem ser comparadas com o APK/mapa antes de serem classificadas como lacunas. As entradas antigas DADOS-009 a DADOS-031 que ainda dizem «imagens pendentes» precisam de ser reconciliadas com os ficheiros actuais, sem apagar reservas nem declarar correspondências visuais validadas.
+> **Decisão do proprietário (03-12-2026):** a redistribuição global das 1.275 perguntas (DADOS-084) já está implementada; não a confundir com a integração de sinais/imagens nos exames. A integração/redistribuição de sinais fica adiada para o final da Fase 2. Não executar agora DADOS-079, DADOS-080 ou DADOS-082, nem alterar imagens/sinais nos exames durante as três tarefas imediatas.
 
 
 ## Referência comum para a criação dos exames
