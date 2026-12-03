@@ -11,7 +11,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: acidentes, dever de 
 | Nº | Tema | Competência avaliada | Base legal |
 |---:|---|---|---|
 | 1 | Imobilização por avaria | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 90.º, n.º 1 |
-| 2 | Sinalizar veículo imobilizado | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 90.º, n.º 2 |
+| 2 | Reparação de veículo imobilizado | Aplicar a excepção legal à reparação de veículo na via pública | Art. 147.º, al. e) |
 | 3 | Reparação na via pública | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 90.º, n.º 3 |
 | 4 | Pessoas fora da operação | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 90.º, n.º 4 |
 | 5 | Equipamento obrigatório | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 91.º, n.º 1 |
