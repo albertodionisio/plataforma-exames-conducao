@@ -2,7 +2,7 @@
 
 - As 25 perguntas foram reescritas como situações de condução e as explicações passaram a ensinar o comportamento sem citar artigos ou diplomas. As referências legais e a competência avaliada por pergunta permanecem no mapa de rastreabilidade.
 - Distribuição das respostas correctas: A=7, B=6, C=6, D=6. Nenhuma resposta correcta é a única alternativa mais longa; os 25 enunciados têm situação contextual e não contêm citações legais.
-- Os campos de imagem foram mantidos inalterados (`null`), respeitando a decisão de deixar a integração/redistribuição de sinais para o final da Fase 2.
+- Foram preservadas as 20 associações de imagem oficiais que já existiam antes da reformulação; as cinco perguntas sem imagem mantiveram `imagem: null`. Não foi feita nova integração nem redistribuição de sinais, respeitando a decisão do proprietário de deixar essa tarefa para o final da Fase 2.
 - GitHub Actions `Validar exames` run `47093649822` SUCCESS no commit `b04b4d811163dd09f71d20b66dfc5506a94ccfb6`: redistribuição global, assinaturas, fluxo completo, validador oficial, auditoria de estilo, auditoria de duplicações, documentos e build passaram.
 - A comparação semântica com os restantes exames continua integrada na auditoria global; a conclusão desta tarefa não declara concluída a revisão de duplicações dos 51 exames.
 
