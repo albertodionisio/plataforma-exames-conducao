@@ -10,6 +10,7 @@ assert.ok(appSource.includes("ordem:estado.ordem"), "A ordem das perguntas deve 
 assert.ok(appSource.includes('var planoNecessario = n > 25 ? "Completo" : "Básico ou Completo";'), "O catálogo deve indicar o tipo de plano exigido pelo intervalo do exame.");
 assert.ok(appSource.includes('versao === 2 ? window.EXAMES && window.EXAMES[n] : Q'), "Tentativas anteriores à distribuição devem continuar ligadas ao banco original.");
 assert.ok(appSource.includes("Number(salvo.versao) === 1 ? 1 : 2"), "Resultados antigos sem versão devem continuar a usar o banco original.");
+assert.ok(appSource.includes("window.EXAMES_POR_ORIGEM_LEGADO"), "Tentativas DADOS-082 v3 devem reconstruir o banco original por origem.");
 
 (async function main() {
   class FakeApp {
