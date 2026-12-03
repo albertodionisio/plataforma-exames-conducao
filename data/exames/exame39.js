@@ -288,18 +288,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 18,
-    "tema": "Cedência ao sair de parque de estacionamento",
+    "tema": "Peões no acesso a propriedades",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor sai de um parque de estacionamento para entrar numa estrada onde já circulam outros veículos. Quem deve ceder passagem antes de entrar na via pública?",
+    "enunciado": "Ao sair de um parque de estacionamento, um condutor tem de atravessar o passeio e encontra um peão a caminhar nesse local. O que deve fazer antes de entrar na estrada?",
     "imagem": null,
     "opcoes": [
-      "O veículo que já circula na estrada, porque tem de reduzir a velocidade.",
-      "O veículo que se aproxima pela esquerda, mesmo que já circule na via pública.",
-      "O veículo que estiver mais próximo da saída do parque, independentemente do sentido.",
-      "O condutor que sai do parque de estacionamento, antes de entrar na via pública."
+      "Avançar devagar, porque o passeio não faz parte da faixa de rodagem.",
+      "Buzinar para o peão acelerar e libertar a entrada do parque.",
+      "Aproximar-se até ao limite do passeio e avançar se o peão não olhar.",
+      "Parar e deixar o peão passar antes de atravessar o passeio e entrar na estrada."
     ],
     "correta": 3,
-    "explicacao": "Quem sai de um parque de estacionamento, posto de abastecimento, prédio ou caminho particular deve deixar passar os veículos que já circulam na via. Só deve entrar quando puder fazê-lo em segurança."
+    "explicacao": "Ao sair de um parque ou propriedade, o condutor deve atravessar o passeio sem colocar os peões em perigo. Deve parar e deixar passar quem circula a pé; só depois pode entrar na via quando houver espaço seguro."
   },
   {
     "numero": 19,
