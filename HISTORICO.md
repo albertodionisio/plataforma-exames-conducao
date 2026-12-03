@@ -1,3 +1,18 @@
+## DADOS-075 — Revisão pedagógica, jurídica e de duplicações do Exame 48 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reescritas como situações de condução, sem artigos no texto apresentado ao candidato; a fundamentação permanece no mapa de rastreabilidade.
+- Corrigida a sobreposição de Q2 com E10Q3 e de Q9 com E16Q1: Q2 avalia a excepção de reparação simples necessária à marcha; Q9 avalia a orientação vertical do triângulo, enquanto Q8 trata da distância de colocação.
+- Corrigidas as referências de Q2/Q3 para os arts. 90.º, n.ºs 3 e 4; mapa completo actualizado. Campos de imagem preservados.
+- Respostas correctas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos.
+- CI `Validar exames` run `47096002648` SUCCESS; auditoria de duplicações: zero perguntas completas exactamente iguais e zero candidatos lexicais entre Exames 31–51.
+
+## DADOS-076 — Revisão pedagógica, jurídica e de duplicações do Exame 49 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de condução, sem artigos no texto apresentado ao candidato; a fundamentação permanece no mapa.
+- Q2 passou a avaliar a decisão segura de não conduzir depois de consumir álcool, evitando repetir o limiar legal do Exame 8. Q14 passou a testar a proibição de marcha-atrás/inversão em auto-estrada, evitando repetir a saída pela via de desaceleração.
+- Respostas correctas A=7/B=6/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Campos de imagem preservados.
+- CI `Validar exames` run `47096002648` SUCCESS; auditoria de duplicações: zero perguntas completas exactamente iguais e zero candidatos lexicais entre Exames 31–51.
+
 ## DADOS-062 — Equilíbrio da extensão das alternativas do Exame 1 — CONCLUÍDA (2026-12-03)
 
 - Foram reformuladas 17 alternativas apenas na linguagem, preservando enunciados, respostas correctas, índices, sentido jurídico, explicações, imagens e ordem das perguntas.
