@@ -39,7 +39,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: prioridade de passage
 | 4 | Sinalização e prioridade | média | Saber que a sinalização especial prevalece sobre a regra geral | art. 38.º, n.º 4 (com art. 14.º, n.º 1) | 14 e 5 | situação prática | nenhuma |
 | 5 | Paragem em auto-estrada | média | Não parar ou estacionar fora dos locais especialmente destinados | art. 72.º, n.º 2, al. b) | — | situação prática | nenhuma |
 | 6 | Cedência de passagem | fácil | Ceder passagem ao sair de parque, bomba de combustível, prédio ou caminho particular | art. 39.º, n.º 1, al. a) | 14 | situação prática | nenhuma |
-| 7 | Cedência de passagem | difícil | Ceder passagem ao virar à direita perante quem vem em sentido contrário | art. 39.º, n.º 1, al. c) | 14 | situação prática | nenhuma |
+| 7 | Prioridade em intersecção não sinalizada | média | Dar prioridade ao veículo que se apresenta pela direita | art. 38.º, n.º 3, al. a) | 13 | situação prática | nenhuma |
 | 8 | Rotundas | média | Ceder passagem ao entrar numa rotunda | art. 39.º, n.º 1, al. d) | 14 | situação prática | nenhuma |
 | 9 | Cruzamentos com paragem obrigatória | média | Aplicar a ordem de chegada quando há stop em todas as direcções | art. 39.º, n.º 3 | 14 | situação prática | `public/sinais/M2-paragem-obrigatoria-pdf.png` |
 | 10 | Cedência de passagem | média | Saber quem cede perante os veículos a motor | art. 40.º, n.º 2 (com art. 39.º, n.º 1, al. a) e e)) | 15 e 14 | regra | nenhuma |
