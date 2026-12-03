@@ -32,9 +32,9 @@ As 25 imagens originais foram copiadas para `public/exames/exame29/` e associada
 | 20 | Comportamento, prevenção e segurança | Na tarefa da condução, em que momento é a audição um sentido muito importante? | C | imagens/exame29/exame29_20.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 21 | Comportamento, prevenção e segurança | Entende-se por cidadania: | A | imagens/exame29/exame29_21.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 22 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame29/exame29_22.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. Aviso de repetição na extracção. |
-| 23 | Circulação e manobras | Nesta via de sentido duplo, onde deve estacionar se não existem locais destinados para este fim? | C | imagens/exame29/exame29_23.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 23 | Segurança ao estacionar | Ao estacionar e abandonar o veículo, que precaução deve tomar o condutor? | C | imagens/exame29/exame29_23.jpg | Revista | Tomar precauções para evitar que o veículo se ponha em movimento (art. 49.º, n.º 5); diferencia-se do posicionamento em via de sentido duplo em E9Q2. |
 | 24 | Sinalização e regras da via | o que indica o sinal? | A | imagens/exame29/exame29_24.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 25 | Veículos, ocupantes e deveres do condutor | Sempre que o veículo esteja parado ou estacionado do lado esquerdo da faixa de rodagem... | C | imagens/exame29/exame29_25.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 25 | Entrada e saída de passageiros | Quando podem os passageiros entrar ou sair de um veículo? | C | imagens/exame29/exame29_25.jpg | Revista | O veículo deve estar completamente parado e a porta não pode criar perigo (arts. 54.º, n.º 1, e 55.º, n.º 5); diferencia-se do lado de entrada/saída em E14Q8. |
 
 ## Estado
 
@@ -46,3 +46,6 @@ As 25 imagens originais foram copiadas para `public/exames/exame29/` e associada
 ## Sinais de melhor qualidade (2026-11-15, Claude-DADOS005)
 
 Perguntas 4 (F55), 22 (A69) e 24 (A48): imagem do APK (~440 px, com contorno desfocado e ruído) substituída pelo sinal vectorial do `original/referencia/sinais.pdf`, desenhado a 600 ppp e guardado em `public/sinais/` com o código no nome. Desenho confirmado igual ao do APK.
+
+
+**Actualização 03-12-2026:** E29Q23 passou a avaliar a imobilização segura ao abandonar o veículo (art. 49.º, n.º 5); E29Q25 passou a avaliar o momento e a segurança de entrada/saída (arts. 54.º e 55.º). Imagens preservadas.
