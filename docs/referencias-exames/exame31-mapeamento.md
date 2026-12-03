@@ -40,7 +40,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: regras gerais de circ
 | 13 | Sinalização da manobra | fácil | Cessar o sinal depois da manobra | art. 23.º, n.º 2 | 8 | regra | nenhuma |
 | 14 | Sinalização temporária em zona de obras | Obedecer às prescrições temporárias que modificam o regime normal da via | Art. 14.º, n.º 2, al. a) | 5 | situação prática | nenhuma |
 | 15 | Velocidade | média | Adaptar a velocidade às circunstâncias | art. 29.º, n.º 1 | 10 | situação prática | nenhuma |
-| 16 | Distância de segurança | média | Manter distância suficiente para evitar colisão em caso de paragem ou redução súbita do veículo da frente | art. 20.º, n.º 1 | 10 | situação prática | nenhuma |
+| 16 | Velocidade em curva com piso molhado | média | Reduzir a velocidade antes da curva e evitar travagens ou mudanças bruscas de direcção | arts. 29.º, n.º 1 e 32.º, n.º 1, al. h) | 10 | situação prática | nenhuma |
 | 17 | Velocidade | média | Reconhecer o que torna a velocidade excessiva | art. 30.º, n.º 1 | 10 | regra | nenhuma |
 | 18 | Velocidade | média | Evitar a marcha lenta injustificada | art. 31.º, n.º 1 | 10 | situação prática | nenhuma |
 | 19 | Velocidade | fácil | Identificar locais que exigem velocidade especialmente moderada | art. 32.º, n.º 1, al. i) | 10 | regra | nenhuma |
