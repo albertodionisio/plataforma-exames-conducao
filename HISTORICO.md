@@ -1,3 +1,10 @@
+## DADOS-071 — Revisão pedagógica e jurídica do Exame 44 — CONCLUÍDA (2026-12-03)
+
+- As 25 perguntas e explicações foram reformuladas como situações de condução, sem artigos nem citações do Código no texto apresentado ao candidato; as referências permanecem no mapa.
+- Corrigida a chave da Q15: a resposta correcta é a opção que exige assinalar a entrada de gado e utilizar caminhos ou serventias destinados a esse fim.
+- Respostas correctas A=6/B=7/C=6/D=6; auditor de estilo sem artigos, citações, respostas correctas como única alternativa mais longa ou enunciados curtos. Imagens preservadas.
+- CI `Validar exames` run `47096194546` SUCCESS; auditoria de duplicações: zero perguntas completas exactamente iguais e zero candidatos lexicais entre Exames 31–51.
+
 ## DADOS-075 — Revisão pedagógica, jurídica e de duplicações do Exame 48 — CONCLUÍDA (2026-12-03)
 
 - As 25 perguntas e explicações foram reescritas como situações de condução, sem artigos no texto apresentado ao candidato; a fundamentação permanece no mapa de rastreabilidade.
