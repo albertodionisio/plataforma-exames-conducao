@@ -96,6 +96,7 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 - Rever IDs e parciais de `data/exames/PENDENTE.md`, incluindo DADOS-001/002, DADOS-006, DADOS-034, DADOS-066 a DADOS-079 e outras entradas ainda activas. DADOS-062 e DADOS-067 foram retiradas após CI aprovado; GER-031 foi retirada após confirmação do proprietário.
 - Distinguir tarefas já incorporadas no código de tarefas realmente concluídas; comparar commits e ficheiros antes de alterar estados.
+- **Inventário reconciliado em 03-12-2026:** 51 ficheiros de exame e 51 scripts carregados em `index.html`; 50 mapas de rastreabilidade (falta o do Exame 1). Exames 8–30, excepto o Exame 5, têm 25 referências de imagem cada; Exame 1 tem 12/25 e Exame 5 tem 11/25. As notas antigas DADOS-009 a DADOS-031 foram actualizadas quanto à presença no código, sem declarar validação visual. Exames 3 e 5 receberam notas específicas sobre o mapa e as imagens; o Exame 1 permanece com mapa em falta.
 - Tratar sobreposições identificadas entre Exame 33 e Exame 39 apenas com coordenação das sessões que detêm as reservas.
 - **Critério de saída:** cada ID tem estado verdadeiro; tarefas concluídas removidas e documentadas; tarefas não concluídas mantêm instruções claras e reserva válida.
 
