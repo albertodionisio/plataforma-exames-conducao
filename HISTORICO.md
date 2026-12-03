@@ -1,3 +1,10 @@
+## FE-015 — Preview actualizado para validação manual — READY (2026-12-03)
+
+- Vercel deployment `dpl_Fcj56huWwG9XkqZ3wYFUSjd7iTy7` está READY, commit de deployment `d89547d280b2b83cfb247fbd600e1e0c1c2e9161`.
+- Alias estável da branch `plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app` confirmado na lista de aliases do deployment; corresponde ao domínio autorizado já registado em `docs/firebase/README.md`.
+- O HTML da aplicação respondeu HTTP 200 e inclui os 51 scripts de exames, `distribuicao-global.js`, `planos.js` e Firebase Auth/Firestore. Isto confirma entrega do HTML e referências, não execução interactiva no browser.
+- A validação automatizada FE-015 passou no CI `47110788332`. A validação visual/interactiva manual continua pendente do proprietário no alias estável. Não houve alteração de domínios Firebase nem publicação em produção.
+
 ## Revisões adicionais — Exames 16, 20, 21, 24, 26 e 30 — VALIDADAS POR CI (2026-12-03)
 
 - E16Q5: uso do colete reflector antes de sair para colocar o triângulo, distinto do equipamento que o veículo deve transportar em E11Q5.
