@@ -1,7 +1,4 @@
-// Exame 49 — 25 perguntas originais do ESTRADA.
-// Foco: condução defensiva, responsabilidade do condutor e circulação em auto-estrada.
-// Base legal: Código da Estrada, arts. 72.º–74.º, 78.º–89.º.
-// Rastreabilidade: docs/referencias-exames/exame49-mapeamento.md.
+// Exame 49 — revisão de duplicações e precisão jurídica.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[49] = [
   {
@@ -21,18 +18,18 @@ window.EXAMES[49] = [
   },
   {
     "numero": 2,
-    "tema": "Taxa de álcool que caracteriza influência",
+    "tema": "Decisão segura após consumir álcool",
     "dificuldade": "média",
-    "enunciado": "Segundo o Código da Estrada, a partir de que taxa de álcool no ar expirado um condutor é considerado sob influência de álcool, em termos gerais?",
+    "enunciado": "Um condutor bebeu álcool durante uma refeição e sente-se em condições de conduzir. Qual é a decisão mais segura?",
     "imagem": null,
     "opcoes": [
-      "0,1 mg/l.",
-      "0,2 mg/l.",
-      "0,3 mg/l.",
-      "0,5 mg/l."
+      "Beber café e aguardar alguns minutos antes de conduzir.",
+      "Conduzir devagar por ruas com pouco trânsito.",
+      "Não conduzir e escolher outro meio de transporte.",
+      "Conduzir apenas se o percurso for curto."
     ],
     "correta": 2,
-    "explicacao": "Considera-se sob influência de álcool o condutor que apresente taxa igual ou superior a 0,3 mg/l no teste de ar expirado ou 0,6 mg/l no teste sanguíneo. (Art. 81.º, n.º 3)."
+    "explicacao": "O álcool pode afectar a atenção, a avaliação do risco e o tempo de reacção, mesmo quando a pessoa sente que está bem. A recomendação de segurança rodoviária é simples: se beber, não conduza."
   },
   {
     "numero": 3,
