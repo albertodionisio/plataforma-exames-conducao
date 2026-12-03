@@ -347,19 +347,19 @@ window.EXAMES[29] = [
     "numero": 20,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Na tarefa da condução, em que momento é a audição um sentido muito importante?",
+    "enunciado": "Quando se aproxima um veículo prioritário devidamente assinalado, o que deve fazer o condutor?",
     "imagem": {
       "src": "public/exames/exame29/exame29_20.jpg",
       "descricao": "Imagem original da pergunta 20 do Exame 29"
     },
     "opcoes": [
-      "Na decisão.",
-      "No tratamento da informação.",
-      "Na recolha da informação.",
-      "Na execução da manobra."
+      "Aumentar a velocidade para sair da frente.",
+      "Seguir atrás do veículo prioritário.",
+      "Facilitar-lhe a passagem, adoptando medidas seguras e sem criar perigo.",
+      "Parar imediatamente no meio da faixa de rodagem."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Na recolha da informação. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O condutor deve facilitar a passagem do veículo prioritário devidamente assinalado, adoptando uma manobra segura, sem criar perigo para os restantes utentes."
   },
   {
     "numero": 21,
