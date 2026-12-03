@@ -55,7 +55,7 @@ window.EXAMES[44] = [
     "imagem": null,
     "opcoes": [
       "Sempre que o passageiro tenha pressa ou esteja acompanhado por uma criança.",
-      "Para o condutor, os passageiros do banco dianteiro e os transportes colectivos.",
+      "Para o condutor, o banco dianteiro e os transportes colectivos.",
       "Quando a estrada está vazia e o veículo tem mais de cinco lugares.",
       "Sempre que o veículo esteja estacionado fora das localidades."
     ],
