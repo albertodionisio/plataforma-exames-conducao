@@ -43,9 +43,9 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 ## Distribuição das respostas correctas
 
 - A: 6
-- B: 6
-- C: 7
-- D: 6
+- B: 8
+- C: 6
+- D: 5
 
 As posições não seguem sequência cíclica deliberada. As alternativas foram redigidas para evitar que a resposta correcta seja sistematicamente a mais longa.
 
@@ -55,6 +55,8 @@ As perguntas foram confrontadas com os artigos indicados no PDF disponibilizado 
 
 A aprovação da autorização legislativa é relatada por fontes jornalísticas; essas notícias não foram usadas para criar regras de trânsito. Esta revisão documental não equivale a parecer jurídico profissional.
 
+
+**Correcção de chave (03-12-2026):** na auditoria jurídica das perguntas 8 e 9, verificou-se que a alternativa assinalada como correcta contradizia a explicação e o artigo 103.º do Código. Na Q8, a resposta correcta é «Junto ao limite da faixa de rodagem» (n.º 2); na Q9, é «Pelo lado mais seguro, ainda que não seja o direito» (n.º 3, excepção quando circular pela direita comprometer a segurança). Foram corrigidos apenas os índices das respostas (`2 → 1` e `3 → 1`); enunciados, alternativas e explicações foram preservados. A nova distribuição é A=6/B=8/C=6/D=5.
 ## Originalidade e limitações
 
 As perguntas foram redigidas de forma original a partir das normas citadas. A comparação textual e por semelhança foi refeita com o Exame 1 e todos os Exames 31–51 publicados. Foram identificadas sobreposições com o bloco de peões do Exame 44: perguntas 1, 2, 6, 8 e 9 (circulação de peões em passeios/faixa, fila única e posição na faixa) e pergunta 25 (iluminação de cortejo). Como o Exame 38 é o exame dedicado a passagens de peões e utilizadores vulneráveis, estas perguntas permanecem aqui; a duplicação será eliminada pela substituição do bloco redundante do Exame 44 quando a tarefa DADOS-045 for revista. Os Exames 2–30 serão comparados quando forem incorporados a partir do aplicativo original.
@@ -64,7 +66,7 @@ Não foram introduzidas multas, dimensões, distâncias ou procedimentos não co
 ## Validação técnica e limites
 
 - Estrutura: 25 perguntas, quatro alternativas não vazias, índice correcto entre 0 e 3 e explicação por pergunta.
-- Distribuição: A=6, B=8, C=7, D=4.
+- Distribuição: A=6, B=8, C=6, D=5.
 - O validador oficial `node scripts/validar-exames.js` deve ser confirmado pelo GitHub Actions após publicação.
 - Não foi executado teste interactivo em navegador nesta sessão; a confirmação visual e funcional fica para o dono.
 
