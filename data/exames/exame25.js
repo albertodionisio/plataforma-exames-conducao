@@ -444,11 +444,11 @@ window.EXAMES[25] = [
     },
     "opcoes": [
       "Não.",
-      "Sim, mesmo sem missão urgente, desde que esteja identificado e use os sinais especiais.",
       "Sim, em missão urgente, respeitando os agentes e sem criar perigo.",
+      "Sim, mesmo sem missão urgente, desde que esteja identificado e use os sinais especiais.",
       "Sim, excepto a prioridade de passagem nas intersecções."
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "Os veículos prioritários podem deixar de observar certas regras e sinais quando seguem devidamente assinalados numa missão urgente e a missão o exige. Devem sempre respeitar as ordens dos agentes e não podem pôr em perigo os outros utentes."
   }
 ];
