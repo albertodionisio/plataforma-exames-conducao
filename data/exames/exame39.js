@@ -318,18 +318,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 20,
-    "tema": "Cedência de passagem na entrada de rotunda",
+    "tema": "Prioridade aos veículos que circulam sobre carris",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor aproxima-se de uma rotunda e observa vários veículos a circular no seu interior. Que deve fazer antes de entrar para não obrigar os outros a travar?",
+    "enunciado": "Numa intersecção atravessada por uma linha ferroviária, um condutor aproxima-se ao mesmo tempo que um comboio se desloca sobre os carris. Quem deve passar primeiro?",
     "imagem": null,
     "opcoes": [
-      "Ceder passagem aos veículos que já circulam no interior da rotunda.",
-      "Entrar primeiro, porque quem chega à entrada tem sempre prioridade.",
-      "Acelerar para ocupar a primeira saída antes dos outros veículos.",
-      "Parar apenas se um veículo que já circula buzinar."
+      "O automóvel, porque já se encontra na faixa de rodagem.",
+      "O comboio, porque os veículos que circulam sobre carris têm prioridade.",
+      "O veículo que se apresentar pela direita, independentemente do tipo.",
+      "O automóvel, se estiver a virar à direita."
     ],
-    "correta": 0,
-    "explicacao": "Ao aproximar-se de uma rotunda, o condutor deve deixar passar os veículos que já circulam no seu interior. Só deve entrar quando houver espaço seguro, sem obrigar os outros a travar ou desviar-se."
+    "correta": 1,
+    "explicacao": "Nos cruzamentos, entroncamentos e rotundas, os condutores devem ceder passagem aos veículos que se deslocam sobre carris. O condutor deve aguardar até poder atravessar sem perigo."
   },
   {
     "numero": 21,
