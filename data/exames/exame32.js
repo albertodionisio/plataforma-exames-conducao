@@ -249,21 +249,21 @@ window.EXAMES[32] = [
   },
   {
     "numero": 17,
-    "tema": "Ordens dos agentes reguladores",
+    "tema": "Prudência ao aproximar-se de intersecções",
     "dificuldade": "média",
-    "enunciado": "Num cruzamento, o semáforo está verde, mas um agente regulador faz sinal para parar. O que deve fazer o condutor?",
+    "enunciado": "Num cruzamento com visibilidade limitada, um condutor aproxima-se de peões e veículos que podem atravessar a sua trajectória. Como deve proceder para evitar um conflito?",
     "imagem": {
       "descricao": "Semáforo de três luzes: vermelha em cima, amarela ao meio e verde em baixo",
       "src": "public/sinais/temp-semaforo-tres-luzes.png"
     },
     "opcoes": [
-      "Avançar, porque a luz verde prevalece sobre o agente.",
-      "Abrandar e avançar se não houver peões.",
-      "Buzinar e atravessar com cuidado.",
-      "Obedecer ao agente e parar, mesmo com a luz verde."
+      "Manter a velocidade habitual, porque os outros utentes devem esperar.",
+      "Acelerar para atravessar antes que os outros veículos se aproximem.",
+      "Olhar apenas para a esquerda, porque o trânsito circula pela esquerda.",
+      "Reduzir a velocidade e aproximar-se com prudência, preparado para parar se necessário."
     ],
     "correta": 3,
-    "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre os sinais luminosos e sobre as regras gerais. O condutor deve cumprir o sinal de paragem dado pelo agente."
+    "explicacao": "Ao aproximar-se de uma intersecção, o condutor deve circular a velocidade moderada e estar preparado para parar, se necessário, para dar passagem a peões e a veículos com prioridade."
   },
   {
     "numero": 18,
