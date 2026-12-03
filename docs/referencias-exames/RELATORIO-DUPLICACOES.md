@@ -9,7 +9,7 @@
 - A comparação de perguntas completas (enunciado e quatro alternativas) não encontrou grupos de texto bruto integralmente iguais.
 - O comparador de semelhança encontrou **182 pares/candidatos** para revisão humana. Muitos pertencem aos Exames 1–30, provenientes do APK de referência; vários têm similaridade normalizada de 1,000 e diferem apenas em pontuação, acentuação ou pequenas alterações de redacção.
 - Depois das correcções de conteúdo nos Exames 31–51, o auditor encontrou **zero candidatos lexicais envolvendo os Exames 31–51**.
-- Estes resultados não provam ausência de duplicações semânticas. Perguntas com redacção diferente podem avaliar exactamente a mesma competência; os 182 candidatos não devem ser tratados automaticamente como 182 duplicações confirmadas.
+- Estes resultados não provam ausência de duplicações semânticas. Perguntas com redacção diferente podem avaliar exactamente a mesma competência; os 169 candidatos não devem ser tratados automaticamente como 182 duplicações confirmadas.
 
 ## Sobreposições revistas nos Exames 31–51
 
@@ -68,12 +68,12 @@ Os mapas E19, E20 e E25 foram actualizados com os novos enunciados e chaves. A r
 
 ## Trabalho ainda necessário
 
-1. Rever manualmente os 182 candidatos, começando pelos pares com similaridade normalizada de 1,000.
+1. Rever manualmente os 169 candidatos ainda sinalizados pelo CI, começando pelos pares com similaridade normalizada de 1,000.
 2. Decidir quais são duplicações reais e quais são apenas perguntas sobre a mesma matéria com competências distintas.
 3. Quando houver duplicação real, manter uma pergunta de referência e reformular a outra, preservando a origem APK e actualizando o mapa de rastreabilidade.
 4. Não alterar integração de sinais/imagens nesta etapa; DADOS-079, DADOS-080 e DADOS-082 continuam adiadas para o final da Fase 2.
 
-**Estado:** auditoria automatizada concluída; reconciliação semântica manual dos candidatos dos Exames 1–30 em curso.
+**Estado:** auditoria automatizada concluída; no CI run 47098853660 restam 169 candidatos semânticos dos Exames 1–30, zero perguntas integralmente iguais e zero candidatos nos Exames 31–51; reconciliação manual em curso.
 
 
 ## Classificação manual — primeira passagem nos candidatos APK (03-12-2026)
