@@ -55,4 +55,4 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 - E24Q14 passou a testar os limites de reboque com carta B quando o reboque excede 750 kg (art. 127.º, n.º 1); E22Q7 mantém a regra simples para reboques até 750 kg.
 - E24Q16 passou a testar o peso bruto (tara + carga transportável, glossário al. x)); E19Q3 mantém a definição de tara (peso do veículo em vazio).
-- Distribuição das respostas correctas A=6/B=6/C=6/D=7; imagem original preservada.
+- Ordem original das alternativas e chave do APK preservadas; imagem original preservada.
