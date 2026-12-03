@@ -29,7 +29,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 17 | Sinalização e regras da via | O que indica o sinal? | C | `public/sinais/A19-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A19 de congestionamento de tráfego, extraído do PDF oficial; substitui a fotografia de baixa resolução. |
 | 18 | Sinalização e regras da via | O significado deste sinal é: | B | `public/sinais/A46-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A46 de passagem de peões, página 5 do PDF oficial; substitui a imagem de baixa resolução. |
 | 19 | Comportamento, prevenção e segurança | A força centrípeta e centrífuga: | C | imagens/exame24/exame24_19.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 20 | Comportamento, prevenção e segurança | Quem exceder mais de 3o Km/h de velocidade (automóveis ligeiros e motociclos) os limites, fora das localidades é punido: | C | imagens/exame24/exame24_20.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
+| 20 | Contravenções por excesso de velocidade | Num automóvel ligeiro fora das localidades, classificar um excesso de 20 km/h sobre o limite. | A | `public/exames/exame24/exame24_20.jpg` | CI pendente | Art. 33.º, n.º 2, quadro «Fora das localidades», automóvel ligeiro/motociclo: excesso até 30 km/h = contravenção leve. Corrige a chave/ambiguidade do APK; sem valores de coima no texto do candidato. |
 | 21 | Comportamento, prevenção e segurança | Como pode definir derrapagem? | A | imagens/exame24/exame24_21.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 22 | Sinalização e regras da via | O que indica o sinal de interesse turístico? | B | imagens/exame24/exame24_22.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 23 | Circulação e manobras | Durante as ultrapassagens, a força do ar provocada pelos veículos pesados: | B | imagens/exame24/exame24_23.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -62,3 +62,8 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 **Actualização 03-12-2026:** E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), diferenciando-se da prioridade a veículos em sentido contrário em E11Q6. Imagem preservada.
+
+
+### Correcção jurídica de E24Q20 — 03-12-2026
+
+A formulação anterior dizia «mais de 30 km/h», mas mantinha como correcta a contravenção leve. O quadro do artigo 33.º, n.º 2, para automóvel ligeiro fora das localidades classifica o excesso até 30 km/h como leve e o escalão de 30–60 km/h como médio. A pergunta foi delimitada a um excesso de 20 km/h, sem valores de coima, e a chave passou para A («Leve»). A imagem original foi preservada; a validação CI desta alteração fica pendente.
