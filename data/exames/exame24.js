@@ -219,21 +219,21 @@ window.EXAMES[24] = [
   },
   {
     "numero": 13,
-    "tema": "Circulação e manobras",
+    "tema": "Cobertura do seguro de responsabilidade civil",
     "dificuldade": "média",
-    "enunciado": "Que veículos devem ter o seguro de responsabilidade civil para transitar na via pública?",
+    "enunciado": "Depois de uma colisão, o proprietário do veículo causador tem seguro obrigatório de responsabilidade civil automóvel. Que tipo de prejuízo se destina a indemnizar a cobertura obrigatória?",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 24",
       "src": "public/exames/exame24/exame24_13.jpg"
     },
     "opcoes": [
-      "Todos os veículos.",
-      "Só os ciclomotores.",
-      "Os veículos a motor.",
-      "Apenas os veículos automóveis"
+      "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças.",
+      "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites.",
+      "Os danos pessoais e materiais causados a terceiros, dentro dos limites legais da cobertura.",
+      "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Os veículos a motor. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A cobertura obrigatória protege terceiros lesados pelos danos pessoais e materiais causados pelo veículo segurado. Danos próprios e protecção dos ocupantes podem depender de coberturas facultativas contratadas à parte."
   },
   {
     "numero": 14,
