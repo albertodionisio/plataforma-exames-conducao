@@ -32,7 +32,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: sinalização vertic
 | 17 | Ordem de agente de trânsito | Obedecer à ordem do agente regulador, mesmo quando difere do sinal. | Código da Estrada, art. 14.º, n.º 3 |
 | 18 | Paragem obrigatória em todas as vias | Determinar a prioridade pela ordem sucessiva de chegada. | Código da Estrada, art. 39.º, n.º 3 |
 | 19 | Saída de propriedade privada | Ceder passagem ao sair de parque, zona de abastecimento, prédio ou caminho particular. | Código da Estrada, art. 39.º, n.º 1, al. a) |
-| 20 | Mudança de direcção à direita | Ceder passagem ao trânsito em sentido contrário que segue em frente ou vira à esquerda. | Código da Estrada, art. 39.º, n.º 1, al. c) |
+| 20 | Cedência de passagem na rotunda | Ceder passagem aos veículos que já circulam no interior da rotunda | Código da Estrada, art. 39.º, n.º 1, al. d) |
 | 21 | M11 — paragem obrigatória | Aplicar a excepção de viragem à esquerda e ceder passagem a peões e veículos à direita. | Regulamento, art. 37.º, n.º 2 |
 | 22 | M7/M8 — paragem e avance | Parar antes da zona protegida e avançar sob coordenação do operador da obra. | Regulamento, art. 37.º, n.º 2 |
 | 23 | Velocípedes e tracção animal | Aplicar a obrigação de cedência dos velocípedes sem motor, veículos de tracção animal e animais, incluindo a ressalva relativa a quem sai de local privado. | Código da Estrada, art. 39.º, n.º 1, al. e); art. 40.º, n.º 2 |
