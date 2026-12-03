@@ -525,7 +525,8 @@
         if (!Array.isArray(salvo.origens) || salvo.origens.length !== Q.length) return { invalido:true };
         origens = salvo.origens.slice();
         var bancoLegado = window.EXAMES_POR_ORIGEM_LEGADO || {};
-        base = origens.map(function (id) { return bancoLegado[id]; });
+        var bancoActual = window.EXAMES_POR_ORIGEM || {};
+        base = origens.map(function (id) { return bancoLegado[id] || bancoActual[id]; });
         if (base.some(function (pergunta) { return !pergunta; })) return { invalido:true };
       } else {
         base = versao === 2 ? window.EXAMES && window.EXAMES[n] : Q;
@@ -563,7 +564,8 @@
         if (!Array.isArray(salvo.origens)) return false;
         origens = salvo.origens.slice();
         var bancoLegado = window.EXAMES_POR_ORIGEM_LEGADO || {};
-        base = origens.map(function (id) { return bancoLegado[id]; });
+        var bancoActual = window.EXAMES_POR_ORIGEM || {};
+        base = origens.map(function (id) { return bancoLegado[id] || bancoActual[id]; });
         if (base.some(function (pergunta) { return !pergunta; })) return false;
       } else {
         base = versao === 2 ? window.EXAMES && window.EXAMES[salvo.n] : EX[salvo.n];

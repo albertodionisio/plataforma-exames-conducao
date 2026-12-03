@@ -11,6 +11,7 @@ assert.ok(appSource.includes('var planoNecessario = n > 25 ? "Completo" : "Bási
 assert.ok(appSource.includes('versao === 2 ? window.EXAMES && window.EXAMES[n] : Q'), "Tentativas anteriores à distribuição devem continuar ligadas ao banco original.");
 assert.ok(appSource.includes("if (versao !== 1 && versao !== 2 && versao !== 3) versao = 2;"), "Resultados antigos sem versão devem continuar a usar o banco original.");
 assert.ok(appSource.includes("window.EXAMES_POR_ORIGEM_LEGADO"), "Tentativas DADOS-082 v3 devem reconstruir o banco original por origem.");
+assert.ok(appSource.includes("bancoLegado[id] || bancoActual[id]"), "Perguntas sem versão antiga específica devem usar o mapeamento de origem disponível.");
 
 (async function main() {
   class FakeApp {
