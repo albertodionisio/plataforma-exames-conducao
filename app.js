@@ -497,7 +497,7 @@
     if (!estado || estado.res) return;
     try {
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
-        versao:estado.versao || 1, origem:estado.origem || "distribuida", n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp, ordem:estado.ordem
+        versao:estado.versao || 1, origem:estado.origem || "distribuida", origens:estado.origens || null, n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp, ordem:estado.ordem
       }));
     } catch (e) {
       // A tentativa continua a funcionar mesmo se o navegador bloquear o armazenamento.
@@ -516,11 +516,20 @@
     try {
       var salvo = JSON.parse(bruto);
       var versao = Number(salvo && salvo.versao);
-      if (!salvo || (versao !== 1 && versao !== 2) || Number(salvo.n) !== Number(n) ||
+      if (!salvo || (versao !== 1 && versao !== 2 && versao !== 3) || Number(salvo.n) !== Number(n) ||
           !Number.isInteger(salvo.i) || salvo.i < 0 || salvo.i >= Q.length ||
           !Number.isFinite(salvo.fim) || !salvo.resp || typeof salvo.resp !== "object" ||
           Array.isArray(salvo.resp)) return { invalido:true };
-      var base = versao === 2 ? window.EXAMES && window.EXAMES[n] : Q;
+      var origens = null, base;
+      if (versao === 3) {
+        if (!Array.isArray(salvo.origens) || salvo.origens.length !== Q.length) return { invalido:true };
+        origens = salvo.origens.slice();
+        var bancoLegado = window.EXAMES_POR_ORIGEM_LEGADO || {};
+        base = origens.map(function (id) { return bancoLegado[id]; });
+        if (base.some(function (pergunta) { return !pergunta; })) return { invalido:true };
+      } else {
+        base = versao === 2 ? window.EXAMES && window.EXAMES[n] : Q;
+      }
       if (!Array.isArray(base) || base.length !== Q.length) return { invalido:true };
       var ordem = Object.prototype.hasOwnProperty.call(salvo, "ordem") ? salvo.ordem.slice() : ordemNatural(base.length);
       if (!ordemValida(ordem, base.length)) return { invalido:true };
@@ -534,8 +543,9 @@
         }
         resp[indicePergunta] = alternativa;
       });
-      return { n:Number(n), Q:perguntas, ordem:ordem, versao:versao,
-        origem:versao === 2 ? "original" : "distribuida", i:salvo.i, fim:salvo.fim, resp:resp, res:null };
+      return { n:Number(n), Q:perguntas, ordem:ordem, versao:versao, origens:origens,
+        origem:versao === 3 ? "legado" : (versao === 2 ? "original" : "distribuida"),
+        i:salvo.i, fim:salvo.fim, resp:resp, res:null };
     } catch (e) {
       return { invalido:true };
     }
@@ -546,13 +556,24 @@
       var salvo = JSON.parse(sessionStorage.getItem("ultima") || "null");
       if (!salvo || !salvo.res || !Array.isArray(EX[salvo.n]) ||
           EX[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
-      var versao = Number(salvo.versao) === 1 ? 1 : 2;
-      var base = versao === 2 ? window.EXAMES && window.EXAMES[salvo.n] : EX[salvo.n];
+      var versao = Number(salvo.versao);
+      if (versao !== 1 && versao !== 2 && versao !== 3) versao = 2;
+      var origens = null, base;
+      if (versao === 3) {
+        if (!Array.isArray(salvo.origens)) return false;
+        origens = salvo.origens.slice();
+        var bancoLegado = window.EXAMES_POR_ORIGEM_LEGADO || {};
+        base = origens.map(function (id) { return bancoLegado[id]; });
+        if (base.some(function (pergunta) { return !pergunta; })) return false;
+      } else {
+        base = versao === 2 ? window.EXAMES && window.EXAMES[salvo.n] : EX[salvo.n];
+      }
       if (!Array.isArray(base)) return false;
       var ordem = Array.isArray(salvo.ordem) ? salvo.ordem.slice() : ordemNatural(base.length);
       if (!ordemValida(ordem, base.length)) return false;
       estado = { n:salvo.n, Q:ordem.map(function (indice) { return base[indice]; }), ordem:ordem,
-        versao:versao, origem:versao === 2 ? "original" : "distribuida", i:0, fim:Date.now(), resp:{}, res:salvo.res };
+        versao:versao, origens:origens, origem:versao === 3 ? "legado" : (versao === 2 ? "original" : "distribuida"),
+        i:0, fim:Date.now(), resp:{}, res:salvo.res };
       return true;
     } catch (e) { return false; }
   }
@@ -708,7 +729,7 @@
     try {
       sessionStorage.setItem("ultima", JSON.stringify({
         n:estado.n, respostas:estado.res.respostas, res:estado.res, ordem:estado.ordem,
-        versao:estado.versao || 1, origem:estado.origem || "distribuida"
+        versao:estado.versao || 1, origem:estado.origem || "distribuida", origens:estado.origens || null
       }));
     } catch (e) {}
     location.hash = "#/resultado";
