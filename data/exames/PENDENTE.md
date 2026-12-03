@@ -372,7 +372,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-067 — Reformular o Exame 40 (situações, sem artigos)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 11:05:18 UTC — ficheiros: data/exames/exame40.js, docs/referencias-exames/exame40-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-12-03 11:05:18 UTC
 - Pedido: reescrever as 25 perguntas e explicações do Exame 40 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame40.js` e `docs/referencias-exames/exame40-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 40`.
