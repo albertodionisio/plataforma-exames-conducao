@@ -68,12 +68,12 @@ Os mapas E19, E20 e E25 foram actualizados com os novos enunciados e chaves. A r
 
 ## Trabalho ainda necessário
 
-1. Rever manualmente os 124 candidatos dos Exames 1–30 ainda sinalizados pelo CI, começando pelos pares com similaridade normalizada de 1,000; classificar separadamente os três pares cruzados com os Exames 31–51.
+1. Rever manualmente os 106 candidatos dos Exames 1–30 ainda sinalizados pelo CI, começando pelos pares com similaridade normalizada de 1,000; manter separado o falso positivo cruzado E12Q13/E48Q8.
 2. Decidir quais são duplicações reais e quais são apenas perguntas sobre a mesma matéria com competências distintas.
 3. Quando houver duplicação real, manter uma pergunta de referência e reformular a outra, preservando a origem APK e actualizando o mapa de rastreabilidade.
 4. Não alterar integração de sinais/imagens nesta etapa; DADOS-079, DADOS-080 e DADOS-082 continuam adiadas para o final da Fase 2.
 
-**Estado actualizado (CI run 47102707698):** restam 124 candidatos semânticos nos Exames 1–30; foram identificados 3 pares cruzados envolvendo os Exames 31–51. Não há perguntas integralmente iguais. A reconciliação manual continua em curso.
+**Estado actualizado (CI run 47108691969):** restam 106 candidatos semânticos nos Exames 1–30; não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 foi classificado como falso positivo. A reconciliação manual continua em curso.
 
 
 ## Classificação manual — primeira passagem nos candidatos APK (03-12-2026)
@@ -115,7 +115,7 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 **Estado:** primeira passagem concluída apenas para os 17 grupos de maior confiança. Quatro dos 14 grupos de duplicação confirmados já foram reformulados; os outros 10 aguardam correcção. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086, preservando a origem APK e sem alterar imagens/sinais nesta etapa.
 
 
-## Revisão complementar — 03-12-2026 (CI 47108048564)
+## Revisão complementar — 03-12-2026 (CI 47108691969)
 
 - **E13Q3 / E39Q19:** E13Q3 avalia a sinalização antecipada ao entrar numa estrada a partir de acesso particular (art. 23.º, n.º 1); E39Q19 mantém a cedência de passagem ao sair de parque/caminho particular (art. 39.º, n.º 1, al. a). Competências distintas.
 - **E13Q14 / E22Q5:** E13Q14 avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta.
@@ -126,8 +126,11 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 - **E5Q23 / E32Q20:** E5Q23 avalia a verificação de aproximação de veículo ferroviário sem barreiras; E32Q20 avalia a obrigação de parar quando as barreiras estão atravessadas ou em movimento (art. 67.º, n.º 2).
 - **E17Q17 / E23Q5 — distinção executada:** E17Q17 mantém os limites de automóveis ligeiros (60/120 km/h); E23Q5 passou a avaliar os limites dos motociclos simples (50/90 km/h), art. 33.º, n.º 1.
 - **E23Q7 / E25Q8 — distinção executada:** E23Q7 passou a avaliar a resposta a nível do líquido de travões abaixo da marca MIN; E25Q8 mantém a manutenção e substituição periódica segundo o fabricante.
+- **E19Q3 / E24Q16 — distinção executada:** E19Q3 mantém a definição de tara (peso do veículo em vazio); E24Q16 passou a avaliar o peso bruto (soma da tara e da carga transportável), glossário, al. x).
+- **E22Q7 / E24Q14 — distinção executada:** E22Q7 avalia o limite de reboque até 750 kg; E24Q14 avalia a excepção acima de 750 kg, sujeita à tara do automóvel e ao limite de 3 500 kg do conjunto (art. 127.º, n.º 1).
+- **E22Q23 / E27Q9 — distinção executada:** E22Q23 avalia o risco de usar airbag sem cinto; E27Q9 avalia a função suplementar do airbag em conjunto com o cinto.
 - **E12Q12 / E25Q21 — falso positivo:** E12Q12 avalia os primeiros socorros perante pessoa inconsciente; E25Q21 avalia o reconhecimento/definição do estado de inconsciência. Não são a mesma pergunta.
 - **E12Q13 / E48Q8 — falso positivo:** visibilidade do triângulo a 100 m vs distância mínima de colocação dos sinais de 30 m à frente e atrás (art. 91.º, n.os 2 e 3).
 - **E17Q16 / E25Q19:** continuam pendentes de validação de sinais/gestos de operador de obras, adiados para o final da Fase 2; não alterar imagens agora.
-- **CI Validar exames run 47108048564 — SUCCESS:** 111 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 111 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
+- **CI Validar exames run 47108691969 — SUCCESS:** 106 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 111 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
 - Nenhuma imagem ou sinal foi alterado nesta revisão. A integração/redistribuição de sinais permanece adiada para o final da Fase 2.
