@@ -266,7 +266,7 @@ window.EXAMES[5] = [
     "enunciado": "Entre os factores que podem contribuir para acidentes, qual está directamente ligado ao comportamento do condutor?",
     "imagem": null,
     "opcoes": [
-      "Ao estado de conservação dos veículos.",
+      "Às condições meteorológicas e ao estado de conservação da via.",
       "Ao comportamento do condutor (factor humano).",
       "Ao estado das estradas.",
       "Às condições meteorológicas."
