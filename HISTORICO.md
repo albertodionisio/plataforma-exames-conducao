@@ -1,6 +1,6 @@
 ## FE-015 — Validação automatizada dos planos, tentativas e fluxo completo — VALIDADA POR CI (2026-12-03)
 
-- CI `Validar exames` run `47106982545` SUCCESS.
+- CI `Validar exames` run `47107512256` SUCCESS.
 - Testes confirmaram Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada `exams: 50`, embaralhamento independente por tentativa, persistência de ordem/respostas/progresso/prazo, retoma, revisão pós-submissão e nova ordem na tentativa seguinte.
 - Também passaram validador oficial, auditoria de estilo, identificação de duplicações, testes da barra inferior/PDFs e build Netlify.
 - A confirmação visual/interactiva pelo proprietário continua pendente: o último Preview READY disponível é o commit antigo `c92670c`, não o código validado. Não declarar FE-015 integralmente encerrada até existir Preview actualizado e confirmação manual.
@@ -13,7 +13,7 @@
 - **Exame 32:** E32Q20 reformulada para avaliar a obrigação de parar quando as barreiras da passagem de nível estão atravessadas ou em movimento (art. 67.º, n.º 2), diferenciando-a da passagem sem barreiras em E5Q23.
 - **Exame 13 (DADOS-014):** Q3 passou a avaliar a sinalização antecipada da manobra (art. 23.º, n.º 1), distinguindo-a da cedência de passagem em E39Q19. Q14 mantém a distinção entre planeamento de pausas e resposta imediata à fadiga em E22Q5.
 - Mapas actualizados em `docs/referencias-exames/exame14-mapeamento.md`, `exame25-mapeamento.md`, `exame32-mapeamento.md` e `exame13-mapeamento.md`. Nenhuma imagem ou sinal foi alterado.
-- CI `Validar exames` run `47106982545` SUCCESS após as últimas reformulações de E13Q3 e E25Q20. Sintaxe, validador oficial, auditoria de estilo, auditoria de duplicações, fluxo de planos/tentativas, PDFs e build Netlify passaram.
+- CI `Validar exames` run `47107512256` SUCCESS após as últimas reformulações de E13Q3 e E25Q20. Sintaxe, validador oficial, auditoria de estilo, auditoria de duplicações, fluxo de planos/tentativas, PDFs e build Netlify passaram.
 - Tarefas DADOS-014, DADOS-015, DADOS-026 e DADOS-086 permanecem abertas; a integração/redistribuição de sinais fica para o final da Fase 2.
 
 ## DADOS-014 — Revisão pedagógica e jurídica parcial do Exame 13 — EM CURSO (2026-12-03)
@@ -24,7 +24,7 @@
 - Referências legais registadas no mapa E13. Q23 foi esclarecida: o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013 estabelece a regra geral do banco traseiro; o art. 87.º, n.º 5, al. b), do Código da Estrada prevê a excepção limitada quando o automóvel não dispõe de banco traseiro ou de cintos nesse banco.
 - Sinais/marcas não foram alterados; a validação visual fica para o final da Fase 2.
 - Código: `data/exames/exame13.js`; mapa: `docs/referencias-exames/exame13-mapeamento.md`; relatório: `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
-- Commits de trabalho: `c92670c`, `9405853`, `5f5a5cf`, `ba86d09`, `03b6400`, `eb967e9`. CI após estas alterações ainda por confirmar. A tarefa permanece aberta.
+- Commits de trabalho: `c92670c`, `9405853`, `5f5a5cf`, `ba86d09`, `03b6400`, `eb967e9`. CI `Validar exames` run `47107512256` SUCCESS após as alterações da Q23. A tarefa permanece aberta apenas para a revisão restante e a validação visual dos sinais adiada.
 
 ## DADOS-073 — Revisão pedagógica e jurídica do Exame 46 — CONCLUÍDA (2026-12-03)
 
