@@ -1,45 +1,60 @@
 # Exame 14 — mapa de rastreabilidade (DADOS-015)
 
-Conteúdo elaborado a partir de `original/extraido/exame14.json`. Por decisão do responsável do projecto, a revisão legal foi dispensada nesta fase. As respostas correctas seguem a chave extraída do APK e não representam validação jurídica independente.
+**Origem:** `original/extraido/exame14.json` (APK de referência). Não foi aberto nem descodificado o APK nesta revisão.
 
-## Estado
-- 25 perguntas estruturadas, quatro alternativas preenchidas e explicações incluídas.
-- Alternativa D vazia na extracção: perguntas 1, 6, 9, 10, 12, 16, 17, 18, 20 e 23; foram acrescentados distratores.
-- Imagens adiadas para etapa posterior; ainda não associadas no JavaScript.
-- O exame não foi ligado à aplicação.
+## Estado actual — 03-12-2026
+- 25 perguntas, quatro alternativas e uma resposta correcta por pergunta.
+- 25 referências de imagem presentes no código e script do exame carregado em `index.html`; os caminhos passaram a verificação estrutural do CI. A correspondência visual não foi validada nesta etapa.
+- Distribuição das respostas correctas: **A=6, B=6, C=6, D=7**.
+- Quatro perguntas ainda apresentam a resposta correcta como única alternativa mais longa (Q8, Q16, Q18 e Q25); dentro do limite de estilo actualmente definido (máximo 6).
+- Revisão pedagógica e jurídica parcial realizada. A Q5 tem enunciado incompleto na origem e continua sem ser completada por suposição.
+- Os sinais/marcas das Q1, Q3, Q7, Q10, Q12, Q16, Q18 e Q25 ficam por validar visualmente no fecho de sinais da Fase 2. Nenhuma imagem foi alterada.
 
-## Respostas
+## Revisão de duplicações
+- **E14Q11 / E24Q9:** E14Q11 passou a avaliar o efeito dos problemas de sono na atenção e vigilância; E24Q9 mantém a conclusão de que o condutor com problemas de sono não está em condições adequadas para conduzir. Competências relacionadas, mas distintas.
+- **E14Q19 / E29Q1:** E14Q19 passou a avaliar as condições de reboque com carta B; E29Q1 mantém a identificação dos veículos ligeiros abrangidos pela categoria B. Competências distintas.
+- A revisão de duplicações não alterou imagens nem sinais.
 
-| Nº | Resposta APK | Resposta ESTRADA | Nota |
-|---:|:---:|:---:|---|
-| 1 | C | C | Distrator D acrescentado. |
-| 2 | C | C | Chave mantida. |
-| 3 | A | A | Chave mantida. |
-| 4 | B | B | Chave mantida. |
-| 5 | B | B | Chave mantida. |
-| 6 | C | C | Distrator D acrescentado. |
-| 7 | C | C | Chave mantida. |
-| 8 | B | B | Chave mantida. |
-| 9 | C | C | Distrator D acrescentado. |
-| 10 | A | A | Distrator D acrescentado. |
-| 11 | A | A | Chave mantida. |
-| 12 | C | C | Distrator D acrescentado. |
-| 13 | C | C | Chave mantida. |
-| 14 | C | C | Chave mantida. |
-| 15 | A | A | Chave mantida. |
-| 16 | B | B | Distrator D acrescentado. |
-| 17 | C | C | Distrator D acrescentado. |
-| 18 | C | C | Distrator D acrescentado. |
-| 19 | B | B | Chave mantida. |
-| 20 | C | C | Distrator D acrescentado. |
-| 21 | A | A | Chave mantida. |
-| 22 | B | B | Chave mantida. |
-| 23 | C | C | Distrator D acrescentado. |
-| 24 | A | A | Chave mantida. |
-| 25 | B | B | Chave mantida. |
+## Rastreabilidade legal e pedagógica
 
-## Notas
-- A pergunta 5 apresenta enunciado incompleto na extracção («A capacidade de o condutor»); foi mantido sem completar por suposição e assinalado na explicação.
-- A chave do APK foi mantida sem revisão jurídica independente, conforme orientação do responsável.
-- Não foram acrescentados artigos nem valores de coimas.
-- Fonte: `original/extraido/exame14.json`; imagens originais previstas em `original/extraido/imagens/exame14/`.
+| Nº | Tema / competência | Resposta ESTRADA | Base legal / fonte | Estado |
+|---:|---|:---:|---|---|
+| 1 | Berma baixa à direita | C | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+| 2 | Idade mínima para transportar passageiro em motociclo | C | Código da Estrada, art. 94.º, n.º 1 — proibição abaixo de 7 anos, com excepção prevista no próprio artigo | Revisão jurídica concluída |
+| 3 | Sinal de máquinas | A | Regulamento de Sinais de Trânsito — código/designação por confirmar | Pendente de validação visual |
+| 4 | Substituição de sinais sonoros por luminosos à noite, dentro das localidades | B | Código da Estrada, art. 27.º, n.º 2 | Revisão jurídica concluída |
+| 5 | Enunciado incompleto sobre capacidade do condutor | B | A fonte APK não contém a pergunta completa; não inferir a competência | Pendente de decisão |
+| 6 | Controlo dinâmico do veículo | D | Princípio de controlo da velocidade e trajectória; sem artigo específico citado | Revisão pedagógica concluída |
+| 7 | Sinal de entroncamento em Y/bifurcação | D | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+| 8 | Entrada e saída de passageiros pelo lado correspondente ao estacionamento | B | Código da Estrada, art. 55.º, n.º 1 | Revisão jurídica concluída |
+| 9 | Primeiros socorros perante hemorragia externa intensa | A | IFRC, *International First Aid, Resuscitation and Education Guidelines 2025*; AHA/Red Cross, *2024 First Aid Guidelines* — pressão directa e pedido de ajuda; torniquete em hemorragia grave não controlada por pressão directa | Correcção de segurança concluída |
+| 10 | Sinal de ponte estreita | A | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+| 11 | Efeito de problemas de sono na atenção e vigilância | C | Código da Estrada, arts. 16.º, n.º 2, e 29.º — dever de conduzir sem prejudicar a segurança e ajustar a condução ao estado físico/psicológico | Revisão pedagógica concluída |
+| 12 | Sinal de proibição a peões, animais e veículos não automóveis | D | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+| 13 | Risco de acidente antes de adormecer completamente | C | Segurança rodoviária e fadiga; sem artigo específico citado | Revisão pedagógica concluída |
+| 14 | Uso de aparelhos radiotelefónicos durante a marcha | D | Código da Estrada, art. 89.º, n.º 2 — excepção para auricular/microfone mãos-livres sem manuseamento continuado | Revisão jurídica concluída |
+| 15 | Definição de inversão do sentido da marcha | A | Código da Estrada, glossário, definição de «inversão do sentido da marcha»; art. 47.º para restrições à manobra | Revisão jurídica concluída |
+| 16 | Baia indicadora de direcção à direita | D | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+| 17 | Responsabilidade moral | C | Conceito de ética e responsabilidade pessoal; sem artigo rodoviário específico | Revisão pedagógica concluída |
+| 18 | Sinal de estacionamento condicionado | D | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+| 19 | Condições de reboque com carta B | B | Código da Estrada, art. 127.º, n.º 1 — limites de peso bruto do reboque e do conjunto | Revisão jurídica concluída |
+| 20 | Condução defensiva | C | Princípios de prevenção e antecipação de riscos; sem artigo específico citado | Revisão pedagógica concluída |
+| 21 | Carga mal acondicionada e visibilidade | A | Código da Estrada, art. 56.º, n.º 3, al. c) | Revisão jurídica concluída |
+| 22 | Entrada e saída de passageiros pelo lado permitido | B | Código da Estrada, art. 55.º, n.º 1 | Revisão jurídica concluída |
+| 23 | Embaciamento dos vidros em condições de nevoeiro | C | Fenómeno de visibilidade; Código da Estrada, art. 61.º, n.º 1, para uso de luzes em visibilidade insuficiente | Revisão pedagógica concluída |
+| 24 | Avaliação de riscos por condutores jovens | A | Educação e segurança rodoviária; sem artigo específico citado | Revisão pedagógica concluída |
+| 25 | Pré-sinalização de itinerário em intersecção de nível | B | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+
+## Alterações pedagógicas e jurídicas — 03-12-2026
+- Q9 corrigida: a orientação antiga de elevar a perna foi substituída por pressão directa sobre a ferida e pedido de ajuda. A recomendação antiga não corresponde às orientações actuais de primeiros socorros para hemorragia externa intensa.
+- Q11 diferenciada de E24Q9: agora avalia o efeito dos problemas de sono na atenção e vigilância.
+- Q19 diferenciada de E29Q1: agora avalia as condições legais de reboque com carta B, mantendo E29Q1 como identificação dos veículos ligeiros da categoria B.
+- Distribuição equilibrada A=6/B=6/C=6/D=7; quatro respostas correctas como alternativa única mais longa, abaixo do limite de seis.
+- Não foram alterados os campos de imagem.
+
+## Fontes
+- INATRO, *Código da Estrada da República de Moçambique*: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf
+- IFRC, *International First Aid, Resuscitation and Education Guidelines 2025*: https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid%2C%20Resuscitation%20and%20Education%20Guidelines%202025.pdf
+- American Heart Association / American Red Cross, *2024 First Aid Guidelines*: https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+
+**Nota:** o Exame 14 permanece aberto até a Q5 ser esclarecida e os sinais das perguntas assinaladas serem visualmente confirmados no fecho da Fase 2.
