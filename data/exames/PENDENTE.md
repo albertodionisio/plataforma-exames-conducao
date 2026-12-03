@@ -315,6 +315,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 
 **Actualização 03-12-2026 — duplicações:** E25Q20 foi reformulada para testar a cedência de passagem a peões que já iniciaram a travessia da via de destino quando o condutor vira à direita (art. 39.º, n.º 1, al. f)); distingue-se das perguntas sobre posição e segurança geral da mudança de direcção. Imagem preservada; mapa actualizado. CI de exames run 47108691969 SUCCESS. A revisão completa do Exame 25 continua aberta.
 
+**Actualização 03-12-2026 — E25Q13:** enunciado incompleto corrigido para identificar expressamente a categoria B; chave C mantida e base legal registada (art. 130.º, n.º 2, al. b.). CI após esta alteração pendente.
 ## DADOS-027 — Exame 26
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Publicação: `data/exames/exame26.js` e `docs/referencias-exames/exame26-mapeamento.md` — 25 perguntas, quatro alternativas e explicações. 15 perguntas tinham a alternativa D vazia na fonte e receberam distratores identificados no mapa. Imagens originais copiadas e associadas às 25 perguntas; integração no catálogo publicada; teste de fluxo automatizado aprovado; falta teste num navegador real e concluir a validação global, actualmente bloqueada pelas imagens ausentes do Exame 16. Chave preservada conforme extracção do APK, sem revisão jurídica independente.
@@ -329,6 +330,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 
 **Actualização 03-12-2026:** E26Q1 passou a avaliar a redução da velocidade numa curva de visibilidade reduzida, diferenciando-se da dificuldade geral de recolha de informação em E17Q3. Imagem preservada; CI pendente.
 
+**Actualização 03-12-2026 — E26Q3:** duplicação com E25Q13 resolvida, passando a avaliar a idade mínima da subcategoria A1 (16 anos; art. 130.º, n.º 2, al. a.); chave A e imagem preservada. CI após esta alteração pendente.
 ## DADOS-028 — Exame 27
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Publicação: `data/exames/exame27.js` e `docs/referencias-exames/exame27-mapeamento.md` — 25 perguntas, quatro alternativas e explicações. 14 perguntas tinham a alternativa D vazia na fonte e receberam distratores identificados no mapa. Imagens originais copiadas e associadas às 25 perguntas; integração no catálogo publicada; teste de fluxo automatizado aprovado; falta teste num navegador real e concluir a validação global, actualmente bloqueada pelas imagens ausentes do Exame 16. Chave preservada conforme extracção do APK, sem revisão jurídica independente.
