@@ -124,18 +124,18 @@ window.EXAMES[48] = [
   },
   {
     "numero": 9,
-    "tema": "Visibilidade do triângulo",
+    "tema": "Orientação vertical do triângulo",
     "dificuldade": "média",
-    "enunciado": "Numa estrada, o condutor coloca o sinal de pré-sinalização depois de uma avaria. A que distância deve o sinal poder ser visto?",
+    "enunciado": "Depois de uma avaria, o condutor coloca o triângulo de pré-sinalização. Como deve posicioná-lo em relação ao pavimento e ao eixo da faixa de rodagem?",
     "imagem": null,
     "opcoes": [
-      "A pelo menos 10 metros, mesmo que fique escondido por uma curva.",
-      "A pelo menos 30 metros, independentemente da visibilidade.",
-      "A pelo menos 100 metros.",
-      "A pelo menos 50 metros, apenas durante o dia."
+      "Deitado no pavimento, apontado para os veículos que se aproximam.",
+      "Na vertical, em relação ao pavimento e ao eixo da faixa de rodagem.",
+      "Inclinado para o passeio, para reduzir a resistência ao vento.",
+      "Na horizontal, junto ao veículo, sem orientação específica."
     ],
-    "correta": 2,
-    "explicacao": "Além da distância mínima de colocação, o sinal deve ficar bem visível a pelo menos 100 metros."
+    "correta": 1,
+    "explicacao": "O sinal de pré-sinalização deve ser colocado verticalmente em relação ao pavimento e ao eixo da faixa de rodagem, para ser reconhecido pelos condutores que se aproximam."
   },
   {
     "numero": 10,
@@ -336,7 +336,7 @@ window.EXAMES[48] = [
     "numero": 23,
     "tema": "Elementos do auto de acidente",
     "dificuldade": "média",
-    "enunciado": "A autoridade elabora o auto de um acidente. Que elementos devem constar do registo?",
+    "enunciado": "Depois de um acidente, a autoridade recolhe os dados para elaborar o auto. Que informações devem constar desse registo?",
     "imagem": null,
     "opcoes": [
       "Apenas o nome de quem chamou a polícia e a estimativa dos custos de reparação do veículo.",
