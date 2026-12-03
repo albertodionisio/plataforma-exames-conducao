@@ -77,19 +77,19 @@ window.EXAMES[16] = [
     "numero": 5,
     "tema": "Equipamento obrigatório de segurança",
     "dificuldade": "média",
-    "enunciado": "Os automóveis ligeiros de passageiros devem estar equipados com sinais de pré-sinalização de perigo?",
+    "enunciado": "Depois de uma avaria na via pública, que equipamento deve o condutor vestir antes de colocar o triângulo de pré-sinalização?",
     "imagem": {
       "descricao": "Equipamento de segurança de um automóvel, incluindo triângulo e colete reflector.",
       "src": "public/exames/exame16/exame16_5.jpg"
     },
     "opcoes": [
-      "Sim, com um colete reflector e um triângulo de pré-sinalização de perigo.",
-      "Não, esse equipamento só é necessário nos veículos pesados.",
-      "Sim, com dois triângulos e um colete reflector.",
-      "Sim, apenas com dois triângulos de pré-sinalização de perigo."
+      "Um casaco de cor escura.",
+      "Um colete reflector de alta visibilidade.",
+      "Uma faixa de tecido sem elementos reflectores.",
+      "Nenhum equipamento, se for de dia."
     ],
-    "correta": 2,
-    "explicacao": "O equipamento de segurança permite sinalizar uma imobilização ou avaria e tornar o condutor mais visível quando precisa de sair do veículo. Mantém-se aqui a resposta indicada na fonte original."
+    "correta": 1,
+    "explicacao": "O condutor deve vestir o colete reflector antes de sair do veículo para colocar o triângulo ou realizar outras operações na via, aumentando a sua visibilidade. O equipamento obrigatório do automóvel é tratado separadamente em E11Q5."
   },
   {
     "numero": 6,
