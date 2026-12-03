@@ -89,3 +89,10 @@ Este ajuste ainda depende de validação visual/interactiva no Preview em difere
 - O espaço libertado é devolvido à área principal; em horizontal, o conteúdo ganha altura útil para as alternativas. Em vertical, o fluxo original do exame mantém-se, sem a barra inferior a ocupar espaço.
 - Nas páginas de catálogo, início, planos, definições e resultado, a barra inferior permanece visível.
 - A alteração é apenas visual/CSS: não altera cronómetro, respostas, navegação entre perguntas, submissão nem avaliação.
+
+
+## Reconciliação da confirmação do proprietário — 03/12/2026
+
+O proprietário confirmou que verificou a versão Web num telemóvel em orientação vertical e horizontal e considerou a apresentação correcta. Esta confirmação é registada como evidência visual real desses dois modos no dispositivo utilizado.
+
+**Limite da evidência:** não identifica as larguras exactas testadas nem confirma, individualmente, todos os elementos da matriz definida nesta auditoria (320, 360, 390 e 600 px; cabeçalho/menu, catálogo, pergunta com imagem, alternativas, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal). Por isso, não substitui a validação detalhada no Preview nem autoriza declarar a FE-001 concluída. Não repetir os testes já confirmados sem necessidade; completar apenas os pontos cuja evidência ainda não existe.
