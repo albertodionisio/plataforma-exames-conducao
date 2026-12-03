@@ -43,21 +43,6 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 > **Reconciliação com o PDF «ESTRADA-JB — Estado actual do projecto» (15 capturas, 03/12/2026):** a confirmação do proprietário cobre a observação da Web num telemóvel em vertical e horizontal. Não equivale, por si só, à matriz completa de larguras 320/360/390/600 px e à inspecção de todos os componentes enumerados na tarefa. A implementação e a adaptação horizontal estão documentadas; a conclusão formal continua condicionada à evidência de CI/Preview e à confirmação dos critérios detalhados. O selector manual de orientação permanece exclusivo da futura APK. O PDF é fonte complementar de contexto; os estados, reservas e critérios do GitHub prevalecem quando mais recentes ou específicos.
 
-### Etapa 1.1 — Encerramento formal da FE-001
-**Estado: EM VALIDAÇÃO DOCUMENTAL**
-
-- Já confirmado pelo proprietário: visualização em telemóvel na vertical e na horizontal.
-- A implementação responsiva está registada em `PENDENTE.md`: ecrãs estreitos, imagens flexíveis, tabelas com scroll interno, cartões de planos, alvos de toque, foco visível e disposição horizontal do exame com imagem.
-- A verificação estática de `styles.css` passou: estrutura CSS equilibrada, viewport, foco visível, alvos de toque, breakpoints 600/360 px, imagens flexíveis, tabelas com scroll interno, orientação horizontal e redução de movimento confirmados. Nenhuma lacuna de CSS foi comprovada; não foi introduzida alteração visual desnecessária.
-- Preview Vercel actual: **READY**, deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`; alias estável `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`.
-- CI Firebase no commit `a018a65b`: SUCCESS, run `47084092860`. O workflow `Validar exames` não foi executado por este commit documental; a última falha conhecida, run `46276241018`, foi executada sobre `origin/main` e falhou no fluxo de acesso ao Exame 42, assunto da FE-015, não numa regra CSS.
-- **Única evidência ainda em falta:** inspecção visual/interactiva da matriz 320, 360, 390 e 600 px e dos componentes enumerados na auditoria (cabeçalho/menu, catálogo, pergunta com imagem, alternativas, conta, planos, PDFs, zoom, foco e ausência de scroll horizontal). A confirmação já existente em telemóvel vertical/horizontal não será repetida.
-- **Como executar:** obter a confirmação visual da matriz em Preview; se não houver defeitos, retirar FE-001 de `PENDENTE.md` e registar a conclusão em `HISTORICO.md` e neste histórico de acompanhamento, no mesmo commit.
-- **Critério de saída:** critérios documentados e confirmados, sem defeitos bloqueadores; FE-001 removida das pendências e conclusão registada.
-- **Fora desta fase:** selector manual Automático/Vertical/Horizontal, reservado à futura APK.
-
----
-
 # Fase 2 — Exames, perguntas, imagens e conteúdo pedagógico
 
 **Objectivo:** tornar o catálogo de 51 exames coerente, juridicamente fundamentado, claro para o candidato e visualmente correcto.
@@ -303,7 +288,7 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 ## Próxima acção recomendada
 
-**FE-001 — validação visual final da matriz.** A implementação, a verificação estática e o Preview READY estão confirmados; a observação geral em telemóvel vertical/horizontal já foi validada pelo proprietário. Falta somente confirmar a matriz detalhada de larguras/componentes registada na auditoria. Não há alteração de CSS pendente sem defeito comprovado. Depois dessa confirmação, encerrar FE-001 nos registos e avançar para as validações da Fase 2, respeitando as reservas existentes.
+**Fase 2 — continuar a validação dos exames e sinais.** A FE-001 — Responsividade Web foi concluída e removida das pendências em 03/12/2026. O teste do Exame 42 será realizado separadamente pelo proprietário para apurar a falha de acesso/planos (FE-015); não reabrir a responsividade por causa desse teste. Prosseguir com as tarefas de conteúdo e validação respeitando as reservas existentes.
 
 ## Regra de manutenção deste plano
 
