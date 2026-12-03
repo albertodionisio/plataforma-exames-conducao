@@ -1,382 +1,380 @@
-// Exame 46 — 25 perguntas originais do ESTRADA.
-// Foco: classificação de veículos, reboques e conjuntos de veículos.
-// Base legal: Código da Estrada de Moçambique, arts. 108.º–116.º.
-// Rastreabilidade: docs/referencias-exames/exame46-mapeamento.md.
+// Exame 46 — revisão pedagógica e jurídica de classificações e definições.
+// A fundamentação normativa permanece no mapa de rastreabilidade.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[46] = [
   {
     "numero": 1,
-    "tema": "Conceito de automóvel",
+    "tema": "Automóvel",
     "dificuldade": "fácil",
-    "enunciado": "Segundo o Código da Estrada, qual conjunto de características corresponde à definição de automóvel?",
+    "enunciado": "Um veículo com motor foi concebido para circular na via pública e transportar pessoas ou mercadorias. Que designação geral recebe?",
     "imagem": null,
     "opcoes": [
-      "Veículo com motor, pelo menos quatro rodas, tara superior a 550 kg e velocidade máxima de construção superior a 25 km/h, destinado a circular na via pública sem carris.",
-      "Veículo com duas rodas, movido exclusivamente por pedais.",
-      "Qualquer máquina agrícola, mesmo sem motor.",
-      "Veículo que só pode circular sobre carris."
+      "Motociclo, mesmo que tenha quatro rodas.",
+      "Máquina industrial, independentemente da finalidade.",
+      "Automóvel.",
+      "Reboque, por circular na via pública."
     ],
     "correta": 2,
-    "explicacao": "Art. 108.º: a definição legal considera o motor, o número de rodas, a tara, a velocidade de construção e a destinação à circulação rodoviária."
+    "explicacao": "É um veículo com motor destinado ao transporte rodoviário de pessoas ou mercadorias, dentro da definição geral de automóvel."
   },
   {
     "numero": 2,
     "tema": "Automóvel ligeiro",
     "dificuldade": "fácil",
-    "enunciado": "Um automóvel tem peso bruto de 3 200 kg e lotação de nove lugares, incluindo o condutor. Como é classificado quanto à classe?",
+    "enunciado": "Um automóvel tem peso bruto de 3 200 kg e lotação de nove lugares, incluindo o condutor. Como é classificado?",
     "imagem": null,
     "opcoes": [
       "Automóvel ligeiro.",
-      "Automóvel pesado, por ter mais de cinco lugares.",
-      "Veículo especial, independentemente da utilização.",
-      "Tractor, por transportar pessoas."
+      "Automóvel pesado, por transportar mais de cinco pessoas.",
+      "Automóvel misto, por ter nove lugares.",
+      "Veículo especial, por exceder três toneladas."
     ],
     "correta": 0,
-    "explicacao": "Art. 109.º, n.º 1, al. a): é ligeiro o veículo com peso bruto até 3 500 kg e lotação não superior a nove lugares, incluindo o condutor."
+    "explicacao": "A classificação como ligeiro depende do peso bruto e da lotação máxima prevista para essa classe."
   },
   {
     "numero": 3,
     "tema": "Automóvel pesado",
     "dificuldade": "fácil",
-    "enunciado": "Um veículo tem peso bruto de 3 700 kg, embora transporte apenas quatro pessoas. Como é classificado?",
+    "enunciado": "Um veículo tem peso bruto de 3 700 kg e transporta apenas quatro pessoas. Como deve ser classificado?",
     "imagem": null,
     "opcoes": [
-      "Ligeiro, porque transporta menos de nove pessoas.",
-      "Misto, por transportar pessoas e mercadorias.",
-      "Pesado, porque o peso bruto excede 3 500 kg.",
-      "Especial, por não transportar passageiros."
+      "Automóvel ligeiro, porque transporta menos de nove pessoas.",
+      "Automóvel especial, porque não transporta carga.",
+      "Automóvel misto, por ter peso superior a três toneladas.",
+      "Automóvel pesado."
     ],
     "correta": 3,
-    "explicacao": "Art. 109.º, n.º 1, al. b): é pesado o automóvel com peso bruto superior a 3 500 kg ou lotação superior a nove lugares, incluindo o condutor."
+    "explicacao": "O peso bruto superior a 3 500 kg determina a classificação como automóvel pesado, mesmo que a lotação seja reduzida."
   },
   {
     "numero": 4,
-    "tema": "Tipos de automóveis pela utilização",
+    "tema": "Automóvel misto",
     "dificuldade": "fácil",
-    "enunciado": "Um veículo foi concebido para transportar, alternadamente ou em simultâneo, pessoas e carga. Qual é o seu tipo?",
+    "enunciado": "Uma viatura foi concebida para transportar pessoas e mercadorias, alternadamente ou em simultâneo. Qual é a sua classificação?",
     "imagem": null,
     "opcoes": [
-      "Automóvel de passageiros.",
+      "Automóvel ligeiro, apenas por ter bancos para passageiros.",
       "Automóvel misto.",
-      "Automóvel tractor.",
-      "Automóvel especial."
+      "Automóvel especial, por poder transportar carga.",
+      "Automóvel pesado, independentemente do peso bruto."
     ],
     "correta": 1,
-    "explicacao": "Art. 109.º, n.º 2, al. c): os veículos mistos destinam-se ao transporte alternado ou simultâneo de pessoas e carga."
+    "explicacao": "O automóvel misto é concebido para o transporte alternado ou simultâneo de pessoas e carga."
   },
   {
     "numero": 5,
-    "tema": "Veículo especial",
+    "tema": "Automóvel especial",
     "dificuldade": "média",
-    "enunciado": "Uma viatura foi concebida para desempenhar uma função específica diferente do transporte normal de passageiros ou de carga. Como é classificada?",
+    "enunciado": "Uma viatura foi construída para desempenhar uma função específica diferente do transporte normal de passageiros ou mercadorias. Como é classificada?",
     "imagem": null,
     "opcoes": [
-      "Automóvel misto.",
-      "Automóvel de mercadorias.",
+      "Automóvel misto, porque pode transportar ferramentas.",
+      "Automóvel ligeiro, se tiver menos de nove lugares.",
       "Automóvel especial.",
-      "Automóvel ligeiro por definição."
+      "Automóvel pesado, se circular em estrada nacional."
     ],
     "correta": 2,
-    "explicacao": "Art. 109.º, n.º 2, al. e): são especiais os veículos destinados a uma função específica diferente do transporte normal de passageiros ou carga."
+    "explicacao": "A classificação especial decorre da função específica para que o veículo foi construído."
   },
   {
     "numero": 6,
     "tema": "Veículo tractor",
     "dificuldade": "média",
-    "enunciado": "Na classificação dos automóveis segundo a utilização, o que caracteriza um tractor?",
+    "enunciado": "Uma máquina motorizada foi construída para puxar alfaias e desenvolver esforço de tracção, sem transportar carga útil. Como se classifica?",
     "imagem": null,
     "opcoes": [
-      "Veículo destinado exclusivamente ao transporte de passageiros.",
-      "Veículo construído para desenvolver esforço de tracção, sem comportar carga útil.",
-      "Veículo com duas rodas accionado por pedais.",
-      "Veículo que circula obrigatoriamente sobre carris."
+      "Veículo concebido principalmente para transportar passageiros.",
+      "Veículo destinado a desenvolver esforço de tracção.",
+      "Veículo de carga com caixa fechada para mercadorias.",
+      "Veículo destinado apenas a rebocar automóveis avariados."
     ],
     "correta": 1,
-    "explicacao": "Art. 109.º, n.º 2, al. d): os tractores são construídos para desenvolver esforço de tracção e não comportam carga útil."
+    "explicacao": "O tractor é construído essencialmente para desenvolver esforço de tracção, não para transportar carga útil."
   },
   {
     "numero": 7,
-    "tema": "Definição de motociclo",
+    "tema": "Motociclo",
     "dificuldade": "média",
-    "enunciado": "Um veículo de duas rodas tem motor de combustão com cilindrada de 80 cm³. Qual é a classificação indicada pelo Código, considerando a cilindrada?",
+    "enunciado": "Um veículo de duas rodas tem motor de combustão com cilindrada de 80 cm³. Como se classifica?",
     "imagem": null,
     "opcoes": [
-      "Ciclomotor, porque tem duas rodas.",
-      "Velocípede com motor.",
-      "Tractor agrícola.",
-      "Motociclo, porque a cilindrada é superior a 50 cm³."
+      "Ciclomotor, porque tem apenas duas rodas.",
+      "Triciclo, por ter motor de combustão.",
+      "Quadriciclo, por poder transportar duas pessoas.",
+      "Motociclo."
     ],
     "correta": 3,
-    "explicacao": "Art. 110.º, n.º 1: é motociclo o veículo com duas, três ou quatro rodas e motor de cilindrada superior a 50 cm³, ou que exceda 45 km/h por construção."
+    "explicacao": "A cilindrada superior a 50 cm³ enquadra o veículo de duas rodas na categoria de motociclo."
   },
   {
     "numero": 8,
-    "tema": "Definição de ciclomotor",
+    "tema": "Ciclomotor",
     "dificuldade": "média",
     "enunciado": "Um veículo de duas rodas tem velocidade máxima de construção de 40 km/h e motor de combustão de 49 cm³. Como se enquadra?",
     "imagem": null,
     "opcoes": [
       "Ciclomotor.",
-      "Motociclo.",
-      "Automóvel ligeiro.",
-      "Triciclo."
+      "Motociclo, por ter motor de combustão.",
+      "Triciclo, por circular em via pública.",
+      "Velocípede sem motor auxiliar."
     ],
     "correta": 0,
-    "explicacao": "Art. 110.º, n.º 2: o ciclomotor de duas rodas não excede 45 km/h por construção e tem motor de combustão com cilindrada não superior a 50 cm³, ou motor eléctrico dentro do limite legal."
+    "explicacao": "Um veículo de duas rodas que respeita os limites de cilindrada e velocidade definidos para esta categoria é um ciclomotor."
   },
   {
     "numero": 9,
-    "tema": "Definição de triciclo",
+    "tema": "Triciclo",
     "dificuldade": "média",
-    "enunciado": "Qual das descrições corresponde a um triciclo motorizado nos termos do Código?",
+    "enunciado": "Um veículo tem três rodas dispostas simetricamente e ultrapassa os limites de cilindrada ou velocidade próprios de um ciclomotor. Qual é a designação adequada?",
     "imagem": null,
     "opcoes": [
-      "Veículo de quatro rodas com tara até 550 kg.",
-      "Veículo de duas rodas accionado por pedais.",
-      "Veículo de três rodas dispostas simetricamente, com motor acima de 50 cm³ ou velocidade de construção superior a 45 km/h.",
-      "Veículo agrícola de um só eixo."
+      "Ciclomotor de duas rodas.",
+      "Quadriciclo, por ter motor de combustão.",
+      "Triciclo.",
+      "Motociclo, mesmo que tenha três rodas."
     ],
     "correta": 2,
-    "explicacao": "Art. 110.º, n.º 3: o triciclo tem três rodas dispostas simetricamente e motor/velocidade acima dos limiares previstos."
+    "explicacao": "O triciclo é um veículo de três rodas dispostas simetricamente, com características que ultrapassam os limites definidos para ciclomotores."
   },
   {
     "numero": 10,
-    "tema": "Definição de quadriciclo",
+    "tema": "Quadriciclo",
     "dificuldade": "fácil",
-    "enunciado": "Um veículo tem quatro rodas e tara de 520 kg. Que designação consta do Código, sem prejuízo das regras de enquadramento regulamentar?",
+    "enunciado": "Um veículo tem quatro rodas e tara de 520 kg. Qual é a sua designação geral?",
     "imagem": null,
     "opcoes": [
-      "Motociclo de duas rodas.",
-      "Ciclomotor de três rodas.",
-      "Automóvel pesado.",
+      "Triciclo, porque tem menos de 550 kg.",
+      "Ciclomotor, por ser de pequena dimensão.",
+      "Automóvel pesado, por ter quatro rodas.",
       "Quadriciclo."
     ],
     "correta": 3,
-    "explicacao": "Art. 110.º, n.º 4: quadriciclo é o veículo dotado de quatro rodas cuja tara não exceda 550 kg."
+    "explicacao": "Um veículo de quatro rodas dentro do limite de massa definido para esta categoria é classificado como quadriciclo."
   },
   {
     "numero": 11,
-    "tema": "Veículo de quatro rodas até 550 kg",
+    "tema": "Características dos quadriciclos",
     "dificuldade": "média",
-    "enunciado": "Um veículo de quatro rodas tem tara inferior a 550 kg. A sua inclusão na categoria de motociclo ou ciclomotor depende de quê?",
+    "enunciado": "Uma oficina compara dois quadriciclos com características diferentes. Que elementos técnicos podem determinar o respectivo enquadramento?",
     "imagem": null,
     "opcoes": [
-      "Apenas da cor e do formato da carroçaria.",
-      "Das suas características, nomeadamente cilindrada e velocidade máxima de construção, nos termos regulamentares.",
-      "Da idade do proprietário.",
-      "Da quantidade de passageiros transportados numa viagem."
+      "Apenas a cor e o número de portas do veículo.",
+      "As características técnicas e os limites regulamentares.",
+      "Somente o número de passageiros transportados.",
+      "A marca comercial, sem considerar a massa ou a potência."
     ],
     "correta": 1,
-    "explicacao": "Art. 110.º, n.º 5: o enquadramento depende das características, nomeadamente cilindrada e velocidade máxima em patamar e por construção, nos termos fixados em regulamento."
+    "explicacao": "O enquadramento dos quadriciclos depende das características técnicas, incluindo massa, potência e velocidade máxima de construção."
   },
   {
     "numero": 12,
     "tema": "Tractor agrícola ou florestal",
     "dificuldade": "fácil",
-    "enunciado": "Qual é a finalidade principal de um tractor agrícola ou florestal, segundo a definição legal?",
+    "enunciado": "Uma exploração utiliza um tractor para puxar alfaias e executar trabalhos no campo ou na floresta. Qual é a sua finalidade principal?",
     "imagem": null,
     "opcoes": [
-      "Transportar passageiros em serviço público.",
-      "Circular sobre carris em explorações agrícolas.",
-      "Desenvolver esforços de tracção em trabalhos predominantemente agrícolas ou florestais.",
-      "Transportar mercadorias perigosas em qualquer estrada."
+      "Transportar passageiros em serviço colectivo.",
+      "Levar mercadorias em caixa fechada por longas distâncias.",
+      "Desenvolver tracção em trabalhos agrícolas ou florestais.",
+      "Rebocar exclusivamente veículos avariados."
     ],
     "correta": 2,
-    "explicacao": "Art. 111.º, n.º 1: o tractor agrícola ou florestal é construído para desenvolver esforços de tracção e destina-se predominantemente a trabalhos agrícolas."
+    "explicacao": "O tractor agrícola ou florestal destina-se principalmente a desenvolver esforços de tracção em trabalhos dessa natureza."
   },
   {
     "numero": 13,
     "tema": "Máquina agrícola ou florestal",
     "dificuldade": "média",
-    "enunciado": "Uma máquina com motor e dois eixos destina-se à execução de trabalhos agrícolas. Como é classificada quanto ao peso?",
+    "enunciado": "Uma máquina com motor e dois eixos é utilizada na execução de trabalhos agrícolas. Como é classificada?",
     "imagem": null,
     "opcoes": [
-      "Como ligeira ou pesada consoante a tara ou o peso bruto exceda ou não 3 500 kg.",
-      "Sempre como automóvel ligeiro.",
-      "Sempre como tractor pesado, independentemente do peso.",
-      "Como velocípede com motor."
+      "Máquina agrícola ou florestal, segundo o peso aplicável.",
+      "Tractor agrícola, independentemente da sua construção.",
+      "Automóvel misto, por transportar ferramentas.",
+      "Máquina industrial, mesmo quando concebida para trabalhos agrícolas."
     ],
     "correta": 0,
-    "explicacao": "Art. 111.º, n.º 2: a máquina agrícola ou florestal é considerada pesada ou ligeira consoante a tara ou o peso bruto exceda ou não 3 500 kg."
+    "explicacao": "As máquinas agrícolas ou florestais são classificadas de acordo com a sua construção e com os limites de peso previstos."
   },
   {
     "numero": 14,
     "tema": "Motocultivador",
     "dificuldade": "média",
-    "enunciado": "Qual é a característica essencial de um motocultivador na definição do Código?",
+    "enunciado": "Um agricultor utiliza um veículo de um só eixo para trabalhos agrícolas ligeiros, podendo conduzi-lo a pé ou com um atrelado. Que veículo é?",
     "imagem": null,
     "opcoes": [
-      "Veículo de quatro eixos para transporte colectivo.",
-      "Veículo de um só eixo destinado a trabalhos agrícolas ligeiros, que pode ser dirigido por um condutor a pé ou em semi-reboque ou retrotrem atrelado.",
-      "Veículo sobre carris para uso industrial.",
-      "Automóvel pesado com caixa fechada."
+      "Tractocarro, por ter caixa de carga.",
+      "Motocultivador.",
+      "Tractor agrícola de dois eixos.",
+      "Máquina industrial de três rodas."
     ],
     "correta": 1,
-    "explicacao": "Art. 111.º, n.º 3: o motocultivador tem um só eixo, destina-se a trabalhos agrícolas ligeiros e pode ser dirigido a pé ou com semi-reboque/retrotrem atrelado."
+    "explicacao": "O motocultivador é um veículo de um só eixo destinado a trabalhos agrícolas ligeiros, podendo ser dirigido por um condutor a pé ou com atrelado."
   },
   {
     "numero": 15,
     "tema": "Tractocarro",
     "dificuldade": "média",
-    "enunciado": "Uma viatura agrícola tem motor, dois eixos e caixa de carga para produtos agrícolas, com peso bruto de 3 200 kg. Qual é a designação legal correspondente?",
+    "enunciado": "Uma viatura agrícola tem motor, dois eixos e caixa de carga para produtos agrícolas, com peso bruto de 3 200 kg. Qual é a designação legal?",
     "imagem": null,
     "opcoes": [
-      "Máquina industrial.",
-      "Motocultivador.",
-      "Semi-reboque agrícola.",
+      "Motocultivador, por ser usado na agricultura.",
+      "Reboque agrícola, por transportar produtos.",
+      "Máquina industrial, por ter dois eixos.",
       "Tractocarro."
     ],
     "correta": 3,
-    "explicacao": "Art. 111.º, n.º 4: tractocarro é veículo de dois ou mais eixos, com caixa de carga para produtos agrícolas ou florestais e peso bruto até 3 500 kg."
+    "explicacao": "O tractocarro é um veículo agrícola motorizado com dois eixos e caixa de carga, dentro dos limites definidos para esta categoria."
   },
   {
     "numero": 16,
     "tema": "Veículo sobre carris",
     "dificuldade": "fácil",
-    "enunciado": "Como define o Código um veículo sobre carris?",
+    "enunciado": "Um veículo desloca-se sobre carris e pode utilizar um sistema de propulsão diferente do eléctrico. Como é classificado?",
     "imagem": null,
     "opcoes": [
-      "Veículo com motor e quatro rodas, destinado a circular em estrada.",
-      "Veículo agrícola que utiliza pneus especiais.",
-      "Veículo que, independentemente do sistema de propulsão, se desloca sobre carris.",
-      "Qualquer reboque de mercadorias."
+      "Veículo de tracção animal, por não usar pneus.",
+      "Automóvel pesado, por circular em via pública.",
+      "Veículo que se desloca sobre carris.",
+      "Reboque, por depender de uma via própria."
     ],
     "correta": 2,
-    "explicacao": "Art. 112.º, n.º 1: veículo sobre carris é aquele que, independentemente do sistema de propulsão, se desloca sobre carris."
+    "explicacao": "A característica essencial é a deslocação sobre carris, independentemente do sistema de propulsão."
   },
   {
     "numero": 17,
     "tema": "Máquina industrial",
     "dificuldade": "média",
-    "enunciado": "Uma máquina com motor e dois eixos destina-se a obras ou trabalhos industriais e só ocasionalmente circula na via pública. Como é classificada?",
+    "enunciado": "Uma máquina com motor e dois eixos foi concebida para obras e trabalhos industriais, circulando apenas ocasionalmente na via pública. Como se classifica?",
     "imagem": null,
     "opcoes": [
       "Máquina industrial.",
-      "Máquina agrícola, obrigatoriamente.",
-      "Veículo de passageiros.",
-      "Ciclomotor."
+      "Máquina agrícola, por ter motor e dois eixos.",
+      "Automóvel misto, por poder levar ferramentas.",
+      "Tractor agrícola, mesmo sem finalidade agrícola."
     ],
     "correta": 0,
-    "explicacao": "Art. 112.º, n.º 2: máquina industrial é veículo motorizado de dois ou mais eixos destinado a obras ou trabalhos industriais e que só eventualmente transita na via pública."
+    "explicacao": "A máquina industrial é construída para trabalhos industriais ou de obras, podendo circular ocasionalmente na via pública."
   },
   {
     "numero": 18,
-    "tema": "Definição de reboque",
+    "tema": "Reboque",
     "dificuldade": "fácil",
-    "enunciado": "Um veículo foi concebido para circular atrelado a outro veículo. Qual é a sua designação?",
+    "enunciado": "Um veículo foi construído para circular atrelado a outro veículo e não possui propulsão própria. Qual é a sua designação?",
     "imagem": null,
     "opcoes": [
-      "Semi-reboque, em todos os casos.",
+      "Semi-reboque, mesmo que não assente no veículo tractor.",
       "Reboque.",
-      "Tractor agrícola.",
-      "Veículo único articulado."
+      "Tractocarro, por transportar mercadorias.",
+      "Motocultivador, por ser rebocado."
     ],
     "correta": 1,
-    "explicacao": "Art. 113.º, n.º 1: reboque é o veículo destinado a transitar atrelado a outro veículo."
+    "explicacao": "O reboque é um veículo destinado a ser atrelado a um veículo a motor."
   },
   {
     "numero": 19,
-    "tema": "Definição de semi-reboque",
+    "tema": "Semi-reboque",
     "dificuldade": "média",
-    "enunciado": "O que distingue um semi-reboque de um reboque comum, segundo o Código?",
+    "enunciado": "Um veículo de carga está atrelado a um tractor e a parte dianteira do seu peso é suportada pelo veículo tractor. Como se designa?",
     "imagem": null,
     "opcoes": [
-      "É sempre puxado por um motociclo.",
-      "Circula sem qualquer ligação a outro veículo.",
-      "Transporta exclusivamente passageiros.",
-      "É atrelado a um veículo a motor e assenta a parte da frente, distribuindo o peso sobre este."
+      "Reboque, porque todo o peso assenta nos próprios eixos.",
+      "Automóvel articulado, por transportar carga.",
+      "Tractocarro, por ter uma caixa de carga.",
+      "Semi-reboque."
     ],
     "correta": 3,
-    "explicacao": "Art. 113.º, n.º 2: o semi-reboque destina-se a transitar atrelado a um veículo a motor, assentando a parte da frente e distribuindo o peso sobre este."
+    "explicacao": "O semi-reboque é atrelado a um veículo a motor e assenta parcialmente sobre este, transmitindo-lhe parte do seu peso."
   },
   {
     "numero": 20,
     "tema": "Limite geral de reboques",
     "dificuldade": "média",
-    "enunciado": "Em regra, quantos reboques podem ser atrelados a cada veículo a motor?",
+    "enunciado": "Um condutor pretende atrelar dois reboques ao mesmo automóvel para transportar mais mercadoria. Qual é a regra geral?",
     "imagem": null,
     "opcoes": [
-      "Não mais de um, ressalvadas as excepções previstas no Código.",
-      "Dois reboques em qualquer situação.",
-      "Três reboques, se a estrada for larga.",
-      "Um número ilimitado, desde que tenham travões."
+      "Um, salvo as excepções regulamentadas.",
+      "Dois, desde que tenham o mesmo comprimento.",
+      "Três, se o automóvel tiver potência suficiente.",
+      "Não existe limite quando a carga está bem distribuída."
     ],
     "correta": 0,
-    "explicacao": "Art. 113.º, n.º 6: a cada veículo a motor não pode ser atrelado mais de um reboque, excepto os veículos denominados interlinks, que podem atrelar dois semi-reboques."
+    "explicacao": "Em regra, cada veículo a motor só pode atrelar um reboque, sem prejuízo das excepções previstas."
   },
   {
     "numero": 21,
-    "tema": "Excepções para comboios turísticos e tractores",
+    "tema": "Excepções ao limite de reboques",
     "dificuldade": "difícil",
-    "enunciado": "Em que situações o Código admite excepções à regra geral de um único reboque?",
+    "enunciado": "Uma empresa organiza um comboio turístico e uma exploração utiliza um tractor agrícola com atrelados. Em que situações podem existir excepções ao limite geral?",
     "imagem": null,
     "opcoes": [
-      "Em qualquer automóvel ligeiro particular.",
-      "Em comboios turísticos e, nos termos de regulamento local, em tractores agrícolas ou florestais.",
-      "Sempre que o condutor tenha carta de categoria B.",
-      "Apenas em auto-estradas."
+      "Todos os automóveis de passageiros, se circularem fora das localidades.",
+      "Comboios turísticos e alguns tractores agrícolas ou florestais.",
+      "Qualquer camião que tenha travões em todos os reboques.",
+      "Apenas motociclos com cilindrada superior a 125 cm³."
     ],
     "correta": 1,
-    "explicacao": "Art. 113.º, n.º 7: há excepção para reboques em comboios turísticos e, nos termos a fixar em regulamento local, para reboques em tractores agrícolas ou florestais."
+    "explicacao": "As excepções abrangem comboios turísticos e, nos termos de regulamentação local, certos tractores agrícolas ou florestais."
   },
   {
     "numero": 22,
-    "tema": "Reboques no transporte público",
+    "tema": "Reboque em transporte público",
     "dificuldade": "média",
-    "enunciado": "Um operador pretende utilizar reboque num veículo de transporte público de passageiros. Qual é a condição legal?",
+    "enunciado": "Uma empresa de transporte público pretende utilizar um reboque num veículo de passageiros. Em que condição pode fazê-lo?",
     "imagem": null,
     "opcoes": [
-      "É sempre proibido, sem excepção.",
-      "É permitido apenas dentro das localidades, sem regras próprias.",
-      "Basta autorização verbal do proprietário.",
-      "A utilização depende de regulamento próprio."
+      "Sempre que o reboque tenha menos de dois eixos.",
+      "Nunca, mesmo que exista regulamentação específica.",
+      "Sempre que os passageiros concordem com a utilização.",
+      "Só quando houver regulamento próprio."
     ],
     "correta": 3,
-    "explicacao": "Art. 113.º, n.º 8: o uso de reboques em transporte público de passageiros é autorizado em regulamento próprio."
+    "explicacao": "A utilização de reboques em veículos de transporte público depende de regulamentação própria."
   },
   {
     "numero": 23,
-    "tema": "Veículo único articulado",
+    "tema": "Veículo articulado",
     "dificuldade": "difícil",
-    "enunciado": "Um automóvel pesado é formado por dois segmentos rígidos permanentemente ligados por uma secção articulada que permite a comunicação entre ambos. Como é considerado?",
+    "enunciado": "Um automóvel pesado é formado por dois segmentos rígidos ligados permanentemente por uma secção articulada que permite a comunicação entre ambos. Como é considerado?",
     "imagem": null,
     "opcoes": [
-      "Veículo único.",
-      "Conjunto de veículos independentes, sem qualquer equiparação.",
-      "Reboque agrícola.",
-      "Máquina industrial."
+      "É considerado um veículo único.",
+      "É considerado sempre dois veículos independentes.",
+      "É classificado como reboque e tractor separados.",
+      "É considerado um comboio turístico."
     ],
     "correta": 0,
-    "explicacao": "Art. 114.º, n.º 1, al. a): o automóvel pesado com dois segmentos rígidos permanentemente ligados por secção articulada é considerado veículo único."
+    "explicacao": "O veículo articulado descrito é considerado um único veículo para efeitos da classificação rodoviária."
   },
   {
     "numero": 24,
-    "tema": "Velocípede e velocípede com motor",
+    "tema": "Velocípede com motor auxiliar",
     "dificuldade": "média",
-    "enunciado": "Qual descrição corresponde ao velocípede com motor equiparado a velocípede pelo Código?",
+    "enunciado": "Um ciclista utiliza um velocípede com motor eléctrico auxiliar de 0,25 kW. A assistência diminui com a velocidade e termina aos 25 km/h. Como é enquadrado?",
     "imagem": null,
     "opcoes": [
-      "Veículo com motor de combustão de 125 cm³ e velocidade de 90 km/h.",
-      "Motociclo com pedais decorativos.",
-      "Velocípede com motor auxiliar eléctrico até 0,25 kW, cuja assistência diminui com a velocidade e cessa aos 25 km/h ou quando o ciclista deixa de pedalar.",
-      "Automóvel ligeiro com motor eléctrico."
+      "Motociclo eléctrico, por possuir motor auxiliar.",
+      "Ciclomotor, mesmo sem ultrapassar os limites de assistência.",
+      "Velocípede com motor auxiliar dentro dos limites legais.",
+      "Quadriciclo, por ter propulsão eléctrica."
     ],
     "correta": 2,
-    "explicacao": "Art. 115.º, n.ºs 1 a 3: o velocípede é accionado pelo esforço do condutor por pedais ou dispositivos análogos; o velocípede com motor auxiliar eléctrico até 0,25 kW, com assistência progressivamente reduzida e interrompida aos 25 km/h ou quando deixa de pedalar, é equiparado a velocípede."
+    "explicacao": "O velocípede com motor auxiliar mantém essa classificação quando a potência e o funcionamento da assistência respeitam os limites previstos."
   },
   {
     "numero": 25,
-    "tema": "Atrelado e carro lateral em veículos de duas rodas",
+    "tema": "Reboque e carro lateral em veículos de duas rodas",
     "dificuldade": "média",
-    "enunciado": "Qual das situações é expressamente admitida pelo artigo 116.º?",
+    "enunciado": "Um motociclista pretende transportar carga num pequeno reboque e outro quer instalar um carro lateral para passageiro. Que combinações são admitidas?",
     "imagem": null,
     "opcoes": [
-      "Qualquer motociclo pode rebocar dois reboques de passageiros.",
-      "Um ciclomotor pode acoplar um carro lateral para quatro pessoas.",
-      "Um velocípede pode rebocar um atrelado sem limite de eixos.",
-      "Motociclos, ciclomotores e velocípedes podem atrelar à retaguarda um reboque de um eixo para carga; motociclos acima de 125 cm³ podem acoplar carro lateral para um passageiro."
+      "Qualquer reboque de dois eixos e carro lateral em todos os ciclomotores.",
+      "Reboque para passageiros e carro lateral apenas em velocípedes.",
+      "Nenhum reboque ou carro lateral pode ser utilizado em veículos de duas rodas. ",
+      "Reboque de um eixo para carga; carro lateral em motociclos acima de 125 cm³."
     ],
     "correta": 3,
-    "explicacao": "Art. 116.º, n.ºs 1 e 2: os veículos de duas rodas indicados podem atrelar um reboque de um eixo para carga; motociclos de cilindrada superior a 125 cm³ podem acoplar carro lateral destinado a um passageiro."
+    "explicacao": "A lei admite reboque de um eixo para carga em certas categorias de duas rodas e carro lateral para passageiro nos motociclos com cilindrada superior ao limite previsto."
   }
 ];
