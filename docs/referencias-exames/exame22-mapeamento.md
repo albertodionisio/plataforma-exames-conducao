@@ -29,7 +29,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 17 | Ajuste do encosto de cabeça | Qual é a posição correcta do encosto de cabeça para proteger o ocupante? | A | imagens/exame22/exame22_17.jpg | Revista | A parte superior deve ficar aproximadamente ao nível do topo da cabeça e próxima da nuca; E20Q8 mantém a necessidade de o ajustar. |
 | 18 | Sinalização e regras da via | O significado deste sinal é: | C | imagens/exame22/exame22_18.jpg | Pendente | Quatro alternativas disponíveis na fonte. Enunciado repetido assinalado na extracção. |
 | 19 | Comportamento, prevenção e segurança | Os sinais sonoros devem ser: | C | imagens/exame22/exame22_19.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 20 | Comportamento, prevenção e segurança | Para ter mais segurança, os peões devem... | B | imagens/exame22/exame22_20.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
+| 20 | Circulação de peões em fila única | Quando transitam na faixa de rodagem, em que circunstâncias os peões devem caminhar numa única fila? | B | imagens/exame22/exame22_20.jpg | Revista | Desde o anoitecer até ao amanhecer e quando a visibilidade ou intensidade do trânsito o aconselhem (art. 102.º, n.º 4); diferencia-se do lado de circulação em E18Q20. |
 | 21 | Sinalização e regras da via | O que indica a marca rodoviária? | B | imagens/exame22/exame22_21.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 22 | Sinalização e regras da via | Ao ligar as luzes, se no painel aparecer o símbolo do farol de cor verde, significa que estão ligadas: | B | imagens/exame22/exame22_22.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 23 | Veículos, ocupantes e deveres do condutor | Se os ocupantes do veículo não utilizarem o cinto de segurança, o airbag é eficaz? | A | imagens/exame22/exame22_23.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -52,3 +52,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 **Actualização 03-12-2026:** E22Q14 passou a testar quem cede passagem perante obstáculo (art. 41.º, n.º 3); E22Q17 passou a avaliar a posição correcta do encosto de cabeça, distinguindo-se da necessidade de ajuste em E20Q8. Imagens preservadas.
+
+
+**Actualização 03-12-2026:** E22Q20 passou a avaliar a obrigação de caminhar numa única fila em condições de pouca visibilidade/intensidade de trânsito (art. 102.º, n.º 4), distinta do lado de circulação em E18Q20. Imagem preservada.
