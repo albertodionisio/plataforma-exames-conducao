@@ -157,3 +157,12 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 - **E17Q17 / E20Q4 / E20Q20:** falsos positivos por categorias de veículos diferentes (ligeiros de passageiros/mistos, pesados de passageiros e ligeiros de mercadorias com reboque); não são a mesma regra.
 - **CI Validar exames run 47111948567 — SUCCESS:** 80 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 106 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
 - Nenhuma imagem ou sinal foi alterado nesta revisão. A integração/redistribuição de sinais permanece adiada para o final da Fase 2.
+
+
+## Reconciliação com o CI do HEAD bbcc5b5 — 03-12-2026
+
+- O HEAD da branch é `bbcc5b5fb0535c5c62d05a96a95fb598eb6a4ffb`; o workflow `Validar exames` run `47112747125` terminou SUCCESS.
+- Nesse run, o auditor leu 51 ficheiros e 1.275 perguntas, encontrou zero grupos com enunciado e quatro alternativas exactamente iguais e emitiu **71 pares candidatos** à revisão semântica. O único candidato que envolve os Exames 31–51 é E12Q13/E48Q8, já classificado como falso positivo por testar valores legais diferentes.
+- **71 não significa 71 casos ainda por resolver.** A lista automática inclui pares já diferenciados ou classificados manualmente. A contagem de pendências reais deve ser obtida reconciliando os 71 pares actuais, um a um, com as decisões documentadas acima; não se deve manter a contagem antiga de 80 nem a contagem intermédia de 106 como se fossem actuais.
+- A auditoria estrutural do mesmo run validou 51 ficheiros e 0 problemas. O auditor de estilo continua a produzir indicadores de triagem (referências normativas no texto, enunciados curtos e comprimento das alternativas); estes indicadores não substituem a leitura pedagógica e jurídica de cada pergunta.
+- Não foram alteradas imagens nem sinais nesta reconciliação. DADOS-079, DADOS-080 e a validação visual de DADOS-082 continuam adiadas para o final da Fase 2.
