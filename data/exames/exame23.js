@@ -131,19 +131,19 @@ window.EXAMES[23] = [
     "numero": 8,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Para os condutores de transporte de serviço público ou de carga perigosa, quando em exercício, a taxa de álcool deve ser de:",
+    "enunciado": "A partir de que taxa de álcool no ar expirado um condutor é considerado sob influência de álcool?",
     "imagem": {
       "descricao": "Imagem original da pergunta 8 do Exame 23",
       "src": "public/exames/exame23/exame23_8.jpg"
     },
     "opcoes": [
-      "0,3 mg/l.",
       "0,0 mg/l.",
+      "0,3 mg/l.",
       "0,6 mg/l.",
-      "É sempre permitido, desde que a via esteja livre."
+      "0,5 mg/l."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. 0,0 mg/l. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Considera-se sob influência de álcool o condutor que apresente uma taxa igual ou superior a 0,3 mg/l no teste de ar expirado (art. 81.º, n.º 3). Para condutores de transporte público ou de carga perigosa em serviço, o limite é 0,0 mg/l (art. 81.º, n.º 4), matéria avaliada em E13Q7."
   },
   {
     "numero": 9,
