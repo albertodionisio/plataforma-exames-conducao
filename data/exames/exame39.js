@@ -1,4 +1,4 @@
-// Exame 39 — revisão de duplicações e precisão jurídica.
+// Exame 39 — conteúdo e fundamentação normativa.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[39] = [
   {
@@ -288,18 +288,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 18,
-    "tema": "Peões no passeio junto a uma entrada",
+    "tema": "Paragem obrigatória em todas as vias",
     "dificuldade": "difícil",
-    "enunciado": "Um condutor aguarda para atravessar um passeio e entrar numa estrada. Um peão aproxima-se a pé pelo mesmo passeio. Como deve proceder o condutor para não o colocar em perigo?",
+    "enunciado": "Num cruzamento, todas as vias estão reguladas por sinais de paragem obrigatória. Dois veículos chegam de direcções diferentes. Como se determina quem passa primeiro?",
     "imagem": null,
     "opcoes": [
-      "Avançar lentamente, porque o passeio não faz parte da faixa de rodagem.",
-      "Buzinar para o peão acelerar e libertar a entrada.",
-      "Aproximar-se até ao limite do passeio e avançar se o peão não olhar.",
-      "Parar e deixar o peão passar antes de atravessar o passeio e entrar na estrada."
+      "Pelo veículo que se apresenta pela direita, em qualquer circunstância.",
+      "Pelo veículo de maior dimensão, por oferecer maior risco.",
+      "Pelo veículo cujo condutor buzinar primeiro.",
+      "Pela ordem sucessiva de chegada dos veículos."
     ],
     "correta": 3,
-    "explicacao": "Ao atravessar um passeio para entrar na via, o condutor deve dar passagem ao peão que nele circula. Deve aguardar até o peão passar e só depois avançar, sem o obrigar a desviar-se ou a parar."
+    "explicacao": "Quando todas as vias de um cruzamento têm sinais de paragem obrigatória, a prioridade é determinada pela ordem sucessiva de chegada. Cada condutor deve parar e avançar com prudência quando lhe couber a vez."
   },
   {
     "numero": 19,
