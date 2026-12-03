@@ -489,6 +489,14 @@
     for (var i = 0; i < total; i++) ordem.push(i);
     return ordem;
   }
+  function ordemAleatoria(total) {
+    var ordem = ordemNatural(total);
+    for (var i = ordem.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = ordem[i]; ordem[i] = ordem[j]; ordem[j] = tmp;
+    }
+    return ordem;
+  }
   function ordemValida(ordem, total) {
     if (!Array.isArray(ordem) || ordem.length !== total) return false;
     var vistos = Object.create(null);
@@ -503,7 +511,7 @@
     if (!estado || estado.res) return;
     try {
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
-        versao:estado.versao || 1, origem:estado.origem || "distribuida", origens:estado.origens || null, n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp, ordem:estado.ordem
+        versao:estado.versao || 1, versaoDistribuicao:estado.versaoDistribuicao || null, origem:estado.origem || "distribuida", origens:estado.origens || null, n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp, ordem:estado.ordem
       }));
     } catch (e) {
       // A tentativa continua a funcionar mesmo se o navegador bloquear o armazenamento.
@@ -522,12 +530,18 @@
     try {
       var salvo = JSON.parse(bruto);
       var versao = Number(salvo && salvo.versao);
-      if (!salvo || (versao !== 1 && versao !== 2 && versao !== 3) || Number(salvo.n) !== Number(n) ||
+      if (!salvo || (versao !== 1 && versao !== 2 && versao !== 3 && versao !== 4) || Number(salvo.n) !== Number(n) ||
           !Number.isInteger(salvo.i) || salvo.i < 0 || salvo.i >= Q.length ||
           !Number.isFinite(salvo.fim) || !salvo.resp || typeof salvo.resp !== "object" ||
           Array.isArray(salvo.resp)) return { invalido:true };
       var origens = null, base;
-      if (versao === 3) {
+      if (versao === 4) {
+        var meta = window.EXAMES_DISTRIBUICAO_META || {};
+        if (!Array.isArray(salvo.origens) || salvo.origens.length !== Q.length ||
+            Number(salvo.versaoDistribuicao) !== Number(meta.versao)) return { invalido:true };
+        origens = salvo.origens.slice();
+        base = Q;
+      } else if (versao === 3) {
         if (!Array.isArray(salvo.origens) || salvo.origens.length !== Q.length) return { invalido:true };
         origens = salvo.origens.slice();
         var bancoLegado = window.EXAMES_POR_ORIGEM_LEGADO || {};
@@ -550,7 +564,8 @@
         }
         resp[indicePergunta] = alternativa;
       });
-      return { n:Number(n), Q:perguntas, ordem:ordem, versao:versao, origens:origens,
+      return { n:Number(n), Q:perguntas, ordem:ordem, versao:versao,
+        versaoDistribuicao:versao === 4 ? Number(salvo.versaoDistribuicao) : null, origens:origens,
         origem:versao === 3 ? "legado" : (versao === 2 ? "original" : "distribuida"),
         i:salvo.i, fim:salvo.fim, resp:resp, res:null };
     } catch (e) {
@@ -564,9 +579,16 @@
       if (!salvo || !salvo.res || !Array.isArray(EX[salvo.n]) ||
           EX[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
       var versao = Number(salvo.versao);
-      if (versao !== 1 && versao !== 2 && versao !== 3) versao = 2;
-      var origens = null, base;
-      if (versao === 3) {
+      if (versao !== 1 && versao !== 2 && versao !== 3 && versao !== 4) versao = 2;
+      var origens = null, base, versaoDistribuicao = null;
+      if (versao === 4) {
+        var meta = window.EXAMES_DISTRIBUICAO_META || {};
+        if (!Array.isArray(salvo.origens) || salvo.origens.length !== EX[salvo.n].length ||
+            Number(salvo.versaoDistribuicao) !== Number(meta.versao)) return false;
+        origens = salvo.origens.slice();
+        versaoDistribuicao = Number(salvo.versaoDistribuicao);
+        base = EX[salvo.n];
+      } else if (versao === 3) {
         if (!Array.isArray(salvo.origens)) return false;
         origens = salvo.origens.slice();
         var bancoLegado = window.EXAMES_POR_ORIGEM_LEGADO || {};
@@ -580,7 +602,8 @@
       var ordem = Array.isArray(salvo.ordem) ? salvo.ordem.slice() : ordemNatural(base.length);
       if (!ordemValida(ordem, base.length)) return false;
       estado = { n:salvo.n, Q:ordem.map(function (indice) { return base[indice]; }), ordem:ordem,
-        versao:versao, origens:origens, origem:versao === 3 ? "legado" : (versao === 2 ? "original" : "distribuida"),
+        versao:versao, versaoDistribuicao:versaoDistribuicao, origens:origens,
+        origem:versao === 3 ? "legado" : (versao === 2 ? "original" : "distribuida"),
         i:0, fim:Date.now(), resp:{}, res:salvo.res };
       return true;
     } catch (e) { return false; }
@@ -661,9 +684,16 @@
     if (recuperado) {
       estado = recuperado;
     } else {
-      var ordem = ordemNatural(Q.length);
+      var metaDistribuicao = window.EXAMES_DISTRIBUICAO_META || {};
+      var origens = window.EXAMES_DISTRIBUIDOS_ORIGENS && window.EXAMES_DISTRIBUIDOS_ORIGENS[n];
+      if (!Array.isArray(origens) || origens.length !== Q.length || !Number(metaDistribuicao.versao)) {
+        app.innerHTML = "<h1>Exame " + n + "</h1><div class='card'><p>Não foi possível validar a distribuição das perguntas deste exame.</p></div>";
+        return;
+      }
+      var ordem = ordemAleatoria(Q.length);
       estado = { n:n, Q:ordem.map(function (indice) { return Q[indice]; }), ordem:ordem,
-        versao:1, origem:"distribuida", i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
+        versao:4, versaoDistribuicao:Number(metaDistribuicao.versao), origens:origens.slice(),
+        origem:"distribuida", i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
     }
     if (restante() <= 0) {
       terminar("tempo");
@@ -737,7 +767,8 @@
     try {
       sessionStorage.setItem("ultima", JSON.stringify({
         n:estado.n, respostas:estado.res.respostas, res:estado.res, ordem:estado.ordem,
-        versao:estado.versao || 1, origem:estado.origem || "distribuida", origens:estado.origens || null
+        versao:estado.versao || 1, versaoDistribuicao:estado.versaoDistribuicao || null,
+        origem:estado.origem || "distribuida", origens:estado.origens || null
       }));
     } catch (e) {}
     location.hash = "#/resultado";
