@@ -1,3 +1,9 @@
+## DADOS-013 — Complemento pedagógico do Exame 12 — EM CURSO (2026-12-03)
+
+- Q25 especificada: a grávida deve usar a faixa inferior sob o abdómen, ajustada às ancas, e a diagonal entre os seios e sobre o ombro. A resposta anterior «com o cinto bem colocado» era vaga.
+- Base legal geral: Código da Estrada, art. 87.º, n.º 1. Orientação de segurança: HealthLink BC e AAFP. Chave B mantida; distribuição A=6/B=6/C=6/D=7; imagem preservada.
+- Código: `data/exames/exame12.js`; mapa: `docs/referencias-exames/exame12-mapeamento.md`. CI após esta alteração ainda em execução.
+
 ## FE-015 — Validação automatizada dos planos, tentativas e fluxo completo — VALIDADA POR CI (2026-12-03)
 
 - CI `Validar exames` run `47107512256` SUCCESS.
