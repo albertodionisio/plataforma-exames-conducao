@@ -172,7 +172,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 16.
 
-**Actualização 03-12-2026:** E16Q5 passou a avaliar o uso do colete reflector antes de colocar o triângulo, diferenciando-se da lista de equipamento obrigatório em E11Q5; E16Q6 mantém a atenção a peões/ciclistas no trânsito urbano. Imagens preservadas; CI pendente.
+**Actualização 03-12-2026:** E16Q5 passou a avaliar o uso do colete reflector antes de colocar o triângulo, diferenciando-se da lista de equipamento obrigatório em E11Q5; E16Q6 mantém a atenção a peões/ciclistas no trânsito urbano. Imagens preservadas; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-018 — Exame 17
 - Estado: EM CURSO — conteúdo, mapa, imagens e integração presentes; revisão pedagógica/jurídica, duplicações e validação visual final pendentes.
@@ -185,7 +185,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 16.
 - Publicação parcial por ordem do dono (2026-11-14): `data/exames/exame17.js` e `docs/referencias-exames/exame17-mapeamento.md` publicados; 25 perguntas e quatro alternativas por pergunta. Imagens deliberadamente não incluídas (`imagem: null`), aguardando a outra sessão. Chave mantida conforme extracção do APK, sem revisão jurídica independente. Integração na aplicação e teste no navegador não realizados.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 17 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
-**Actualização 03-12-2026:** E17Q22 reformulada para avaliar cedência de passagem a pessoa em cadeira de rodas que iniciou a travessia numa passagem para peões (art. 39.º, n.º 1, al. f), alinhando o enunciado com a imagem original e diferenciando-se da posição para virar à esquerda em E9Q15. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E17Q22 reformulada para avaliar cedência de passagem a pessoa em cadeira de rodas que iniciou a travessia numa passagem para peões (art. 39.º, n.º 1, al. f), alinhando o enunciado com a imagem original e diferenciando-se da posição para virar à esquerda em E9Q15. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 17.
 
@@ -222,11 +222,11 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 17.
 - Publicação parcial por ordem do dono (2026-11-14): `data/exames/exame20.js` e `docs/referencias-exames/exame20-mapeamento.md` publicados; 25 perguntas e quatro alternativas por pergunta. Imagens deliberadamente não incluídas (`imagem: null`), aguardando a outra sessão. Chave mantida conforme extracção do APK, sem revisão jurídica independente. Integração na aplicação e teste no navegador não realizados.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 20 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
-**Actualização 03-12-2026:** E20Q5 passou a avaliar a finalidade dos sinais sonoros (art. 27.º, n.º 1), diferenciando-se da manutenção/reparação em E9Q22. E20Q22 passou a avaliar a reacção segura ao vento lateral, diferenciando-se do efeito do vento em E9Q11. Imagens preservadas; CI pendente.
+**Actualização 03-12-2026:** E20Q5 passou a avaliar a finalidade dos sinais sonoros (art. 27.º, n.º 1), diferenciando-se da manutenção/reparação em E9Q22. E20Q22 passou a avaliar a reacção segura ao vento lateral, diferenciando-se do efeito do vento em E9Q11. Imagens preservadas; CI `Validar exames` run `47111948567` SUCCESS.
 
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 20.
 
-**Actualização 03-12-2026:** E20Q18 passou a avaliar o limite fora das localidades para automóveis ligeiros de passageiros com reboque (100 km/h), diferenciando-se de E15Q24 (60 km/h dentro das localidades). Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E20Q18 passou a avaliar o limite fora das localidades para automóveis ligeiros de passageiros com reboque (100 km/h), diferenciando-se de E15Q24 (60 km/h dentro das localidades). Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-022 — Exame 21
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
@@ -239,9 +239,9 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 20.
 - Publicação parcial por ordem do dono (2026-11-14): `data/exames/exame21.js` e `docs/referencias-exames/exame21-mapeamento.md` publicados; 25 perguntas e quatro alternativas por pergunta. Imagens deliberadamente não incluídas (`imagem: null`), aguardando a outra sessão. Chave mantida conforme extracção do APK, sem revisão jurídica independente. Integração na aplicação e teste no navegador não realizados.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 21 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
-**Actualização 03-12-2026:** E21Q2 passou a avaliar a redução da velocidade e o aumento da distância de segurança em faixa molhada, diferenciando-se da dificuldade de recolha de informação em E17Q3. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E21Q2 passou a avaliar a redução da velocidade e o aumento da distância de segurança em faixa molhada, diferenciando-se da dificuldade de recolha de informação em E17Q3. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
-**Actualização 03-12-2026:** E21Q13 passou a avaliar a colocação correcta do cinto de três pontos (faixa inferior nas ancas e diagonal no peito/ombro), diferenciando-se das consequências do uso incorrecto em E13Q12. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E21Q13 passou a avaliar a colocação correcta do cinto de três pontos (faixa inferior nas ancas e diagonal no peito/ombro), diferenciando-se das consequências do uso incorrecto em E13Q12. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-023 — Exame 22
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
@@ -267,7 +267,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 20.
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 23 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 **Actualização 03-12-2026 — duplicações:** E23Q5 passou a avaliar limites dos motociclos simples (50/90 km/h), distinguindo-se dos limites dos automóveis ligeiros em E17Q17. E23Q7 passou a avaliar a resposta a nível do líquido de travões abaixo de MIN, distinguindo-se da manutenção/substituição periódica em E25Q8. Imagens preservadas; mapa actualizado. CI `Validar exames` run `47108691969` SUCCESS após estas alterações.
 
-**Actualização 03-12-2026:** E23Q9 passou a avaliar a condução geral em nevoeiro (reduzir velocidade, aumentar distância e usar luzes adequadas), diferenciando-se da pergunta específica sobre máximos em E21Q19. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E23Q9 passou a avaliar a condução geral em nevoeiro (reduzir velocidade, aumentar distância e usar luzes adequadas), diferenciando-se da pergunta específica sobre máximos em E21Q19. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 
@@ -285,7 +285,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 
 **Actualização 03-12-2026 — correcção jurídica:** E24Q25 passa a dizer «a menos de 5 metros das passagens», conforme art. 50.º, n.º 1, al. d), e não apenas «antes» da passagem. E24Q14/Q16 continuam a distinguir reboque acima de 750 kg e peso bruto.
 
-**Actualização 03-12-2026:** E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), diferenciando-se da cedência a veículos em sentido contrário em E11Q6. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), diferenciando-se da cedência a veículos em sentido contrário em E11Q6. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-026 — Exame 25
 - Estado: CONTEÚDO E IMAGENS PRESENTES NO CÓDIGO — revisão pedagógica/jurídica parcial; validação visual e dúvidas de origem pendentes.
@@ -316,7 +316,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 - Cuidados: não substituir por perguntas genéricas ou inventadas. Não repetir perguntas dos exames anteriores. Não usar correcção imediata. Não alterar ficheiros partilhados reservados por outra tarefa. Confirmar no APK que o Exame 26 existe e contém as 25 perguntas antes de iniciar; se a fonte não permitir confirmar, registar a limitação e consultar o dono. Trabalhar pela sequência dos exames e comparar com os exames anteriores já concluídos.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 26 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
-**Actualização 03-12-2026:** E26Q3 passou a avaliar a idade mínima de 18 anos para a categoria B (art. 130.º, n.º 2, al. b)), diferenciando-se da sanção por conduzir sem habilitação em E20Q10. E26Q18 passou a avaliar a proibição de parar/estacionar nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f)), diferenciando-se da distância às passagens em E24Q25. Imagens preservadas; CI pendente.
+**Actualização 03-12-2026:** E26Q3 passou a avaliar a idade mínima de 18 anos para a categoria B (art. 130.º, n.º 2, al. b)), diferenciando-se da sanção por conduzir sem habilitação em E20Q10. E26Q18 passou a avaliar a proibição de parar/estacionar nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f)), diferenciando-se da distância às passagens em E24Q25. Imagens preservadas; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-028 — Exame 27
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
@@ -350,11 +350,11 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 - Cuidados: não substituir por perguntas genéricas ou inventadas. Não repetir perguntas dos exames anteriores. Não usar correcção imediata. Não alterar ficheiros partilhados reservados por outra tarefa. Confirmar no APK que o Exame 29 existe e contém as 25 perguntas antes de iniciar; se a fonte não permitir confirmar, registar a limitação e consultar o dono. Trabalhar pela sequência dos exames e comparar com os exames anteriores já concluídos.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 29 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
-**Actualização 03-12-2026:** E29Q20 passou a avaliar a cedência de passagem a veículo prioritário (art. 66.º, n.º 1), E29Q23 a imobilização segura ao abandonar o veículo (art. 49.º, n.º 5) e E29Q25 o momento/segurança de entrada e saída (arts. 54.º e 55.º). Diferenciam-se de E9Q5, E9Q2 e E14Q8. Imagens preservadas; CI pendente.
+**Actualização 03-12-2026:** E29Q20 passou a avaliar a cedência de passagem a veículo prioritário (art. 66.º, n.º 1), E29Q23 a imobilização segura ao abandonar o veículo (art. 49.º, n.º 5) e E29Q25 o momento/segurança de entrada e saída (arts. 54.º e 55.º). Diferenciam-se de E9Q5, E9Q2 e E14Q8. Imagens preservadas; CI `Validar exames` run `47111948567` SUCCESS.
 
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 29.
 
-**Actualização 03-12-2026:** E29Q17 passou a avaliar quando é seguro movimentar uma vítima ferida (perigo iminente/cuidados vitais), diferenciando-se da protecção do local do acidente em E18Q7. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E29Q17 passou a avaliar quando é seguro movimentar uma vítima ferida (perigo iminente/cuidados vitais), diferenciando-se da protecção do local do acidente em E18Q7. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-031 — Exame 30
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
@@ -366,13 +366,13 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 29.
 - Cuidados: não substituir por perguntas genéricas ou inventadas. Não repetir perguntas dos exames anteriores. Não usar correcção imediata. Não alterar ficheiros partilhados reservados por outra tarefa. Confirmar no APK que o Exame 30 existe e contém as 25 perguntas antes de iniciar; se a fonte não permitir confirmar, registar a limitação e consultar o dono. Trabalhar pela sequência dos exames e comparar com os exames anteriores já concluídos.
 
 
-**Actualização 03-12-2026:** E30Q8 passou a avaliar o aumento da distância de travagem com a velocidade, diferenciando-se do campo visual/fadiga em E9Q16. E30Q17 passou a avaliar os locais onde a marcha-atrás é proibida (art. 48.º, n.º 4), diferenciando-se da forma de executar a manobra em E19Q8. Imagens preservadas; CI pendente.
+**Actualização 03-12-2026:** E30Q8 passou a avaliar o aumento da distância de travagem com a velocidade, diferenciando-se do campo visual/fadiga em E9Q16. E30Q17 passou a avaliar os locais onde a marcha-atrás é proibida (art. 48.º, n.º 4), diferenciando-se da forma de executar a manobra em E19Q8. Imagens preservadas; CI `Validar exames` run `47111948567` SUCCESS.
 
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 
-**Actualização 03-12-2026:** E30Q9 passou a avaliar peso bruto até 3 500 kg e lotação até nove lugares para automóveis ligeiros abrangidos pela categoria B (arts. 109.º e 127.º), diferenciando-se das condições de reboque em E22Q7. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E30Q9 passou a avaliar peso bruto até 3 500 kg e lotação até nove lugares para automóveis ligeiros abrangidos pela categoria B (arts. 109.º e 127.º), diferenciando-se das condições de reboque em E22Q7. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
-**Actualização 03-12-2026:** E30Q7 passou a avaliar a postura do tronco com as costas apoiadas, diferenciando-se do ajuste dos braços e pernas em E22Q10. Imagem preservada; CI pendente.
+**Actualização 03-12-2026:** E30Q7 passou a avaliar a postura do tronco com as costas apoiadas, diferenciando-se do ajuste dos braços e pernas em E22Q10. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## Programa de conteúdo original — Exames 31 a 50
 
@@ -516,13 +516,14 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 ## DADOS-086 — Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK)
 - Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — ficheiros: `docs/referencias-exames/RELATORIO-DUPLICACOES.md`, `scripts/auditar-duplicacoes-exames.js`, `data/exames/exame1.js` a `exame30.js`, mapas de rastreabilidade correspondentes, `data/exames/PENDENTE.md` e `HISTORICO.md`.
 - Autorização: revisão pedagógica, jurídica e de duplicações dos 51 exames expressamente autorizada pelo proprietário em 2026-12-03.
-- CI mais recente: `Validar exames` run `47110788332` SUCCESS. Restam **84 candidatos semânticos** para classificação manual nos Exames 1–30; zero perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 foi classificado como falso positivo (visibilidade do triângulo a 100 m vs distância mínima de colocação de 30 m).
-- Os 84 candidatos são sinais para revisão humana, não 93 duplicações confirmadas. Cada decisão compara enunciado, alternativas, chave, explicação, imagem/sinal e competência jurídica.
+- CI mais recente: `Validar exames` run `47111948567` SUCCESS. Restam **80 candidatos semânticos** para classificação manual nos Exames 1–30; zero perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 foi classificado como falso positivo (visibilidade do triângulo a 100 m vs distância mínima de colocação de 30 m).
+- Os 80 candidatos são sinais para revisão humana, não 93 duplicações confirmadas. Cada decisão compara enunciado, alternativas, chave, explicação, imagem/sinal e competência jurídica.
 - Primeira passagem aos 17 pares/grupos de maior confiança: **13 grupos de duplicação real**, **3 falsos positivos** e **1 erro jurídico** (E23Q3, já corrigido). Doze grupos de duplicação real já foram diferenciados; um grupo de sinais (E17Q16/E25Q19) fica adiado para o final da Fase 2.
 - Diferenciações adicionais já executadas: E9Q15/E17Q22 (posição para virar vs cedência a peão), E9Q16/E30Q8 (campo visual/fadiga vs distância de travagem), E9Q22/E20Q5 (manutenção vs finalidade dos sinais sonoros), E11Q21/E16Q6 (intensidade do trânsito vs atenção urbana), E14Q8/E29Q25 (lado de entrada/saída vs segurança da porta), E21Q19/E23Q9 (máximos no nevoeiro vs condução em nevoeiro), E9Q2/E29Q23 (posição ao estacionar vs imobilização segura), E9Q11/E20Q22 (efeito vs reacção ao vento), E18Q23/E22Q14 (cruzamento vs obstáculo), E20Q8/E22Q17 (necessidade vs posição do encosto), E19Q8/E30Q17 (execução vs proibição da marcha-atrás) e E9Q5/E29Q20 (audição vs cedência a veículo prioritário).
 - Diferenciações adicionais após o último CI: E11Q5/E16Q5 (equipamento transportado vs colete vestido), E15Q24/E20Q18 (velocidade em localidade vs com reboque fora), E17Q3/E21Q2 (dificuldade de recolha vs piso molhado), E20Q10/E26Q3 (conduzir sem habilitação vs idade mínima B), E22Q7/E30Q9 (reboque vs características de automóvel ligeiro) e E24Q25/E26Q18 (distância a passagens vs passeio). E17Q17/E20Q4/E20Q20 são categorias de veículos distintas, não duplicação.
+- Diferenciações adicionais após o último CI: E18Q7/E29Q17 (protecção do local vs movimentação da vítima), E22Q10/E30Q7 (ajuste de membros vs postura do tronco), E13Q12/E21Q13 (consequências do cinto mal colocado vs colocação correcta) e E11Q6/E24Q11 (cedência de passagem vs posicionamento para virar à direita).
 - Falsos positivos classificados: E12Q12/E25Q21 (primeiros socorros vs definição de inconsciência), E26Q11/E28Q9 (gestos diferentes do agente) e E29Q2/E30Q5 (sinais diferentes). O par cruzado E12Q13/E48Q8 também é falso positivo por testar distâncias legais diferentes.
 - Restrições: preservar a rastreabilidade ao APK e a ordem original das alternativas; não alterar imagens ou sinais; não executar integração/redistribuição de sinais, adiada para o final da Fase 2.
-- Pronto quando todos os 84 candidatos do CI mais recente tiverem classificação fundamentada; duplicações reais corrigidas ou documentadas; mapas e histórico actualizados; validador, auditor de estilo e CI aprovados.
+- Pronto quando todos os 80 candidatos do CI mais recente tiverem classificação fundamentada; duplicações reais corrigidas ou documentadas; mapas e histórico actualizados; validador, auditor de estilo e CI aprovados.
 
 Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evidências detalhadas.
