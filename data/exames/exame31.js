@@ -1,4 +1,4 @@
-// Exame 31 — revisão de duplicações e precisão jurídica.
+// Exame 31 — conteúdo de situações de condução.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[31] = [
   {
@@ -198,18 +198,18 @@ window.EXAMES[31] = [
   },
   {
     "numero": 14,
-    "tema": "Hierarquia da sinalização",
+    "tema": "Sinalização temporária em zona de obras",
     "dificuldade": "média",
-    "enunciado": "Num cruzamento, o semáforo está vermelho para o condutor, mas um agente regulador do trânsito faz-lhe sinal para avançar. O condutor deve:",
+    "enunciado": "Ao aproximar-se de uma zona de obras, um condutor encontra sinais temporários que impõem um limite diferente do sinal permanente instalado na via. Qual deve seguir?",
     "imagem": null,
     "opcoes": [
-      "Esperar pelo verde, porque o semáforo prevalece sobre as ordens do agente regulador.",
-      "Esperar pelo verde, a menos que outros condutores já estejam a avançar no cruzamento.",
-      "Obedecer ao agente, pois as suas ordens prevalecem sobre os sinais e sobre as regras.",
-      "Avançar apenas se o agente repetir a ordem em voz alta ou apitar duas vezes."
+      "O sinal permanente, porque permanece instalado por mais tempo.",
+      "A marca rodoviária, independentemente da sinalização temporária.",
+      "A sinalização temporária, que prevalece sobre a permanente.",
+      "A indicação que permita circular mais depressa, se não houver trânsito."
     ],
     "correta": 2,
-    "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições dos sinais e sobre as regras de trânsito. Por isso, o condutor obedece ao agente, mesmo que o semáforo mostre outra indicação."
+    "explicacao": "As prescrições temporárias que modificam o regime normal de utilização da via prevalecem sobre os restantes sinais. O condutor deve respeitar a sinalização temporária da zona de obras."
   },
   {
     "numero": 15,
