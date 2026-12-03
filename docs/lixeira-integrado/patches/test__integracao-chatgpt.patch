@@ -1,0 +1,11 @@
+diff --git a/docs/teste-integracao-chatgpt.md b/docs/teste-integracao-chatgpt.md
+new file mode 100644
+index 0000000..d7e7a87
+--- /dev/null
++++ b/docs/teste-integracao-chatgpt.md
+@@ -0,0 +1,5 @@
++# Teste de integração
++
++Este ficheiro temporário confirma que a integração consegue criar um ficheiro e registar um commit no GitHub.
++
++Não altera o código funcional da plataforma.

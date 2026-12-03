@@ -1,3 +1,7 @@
+## Lixeira de integrados criada — CONCLUÍDA (2026-12-04)
+
+- `docs/lixeira-integrado/` regista 15 branches e as 10 PRs que já estão na `main` ou foram superadas, com cópia do conteúdo em `patches/`. Estado: aguarda auditoria final; nenhuma branch foi apagada.
+
 ## Exame 31 — ilustrações contextuais nas perguntas 7, 10, 21, 22 e 24 — CONCLUÍDA (2026-12-04)
 
 - Cinco ilustrações SVG (`public/cenas/exame31-pergunta-*.svg`) ligadas por `imagem` em `data/exames/exame31.js`; mapa em `docs/referencias-exames/exame31-mapeamento.md`. Rotunda desenhada com circulação à esquerda (sentido horário) e viragem à esquerda correcta. Enunciados, alternativas, respostas e explicações não foram alterados; a pergunta 14 manteve o sinal oficial já existente.

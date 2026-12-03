@@ -14,6 +14,7 @@ O endereço verdadeiro é o único que existe: cada alteração aprovada muda es
 - **Porquê:** as branches acumularam tarefas repetidas e conflitos, e deixou de ser possível saber qual versão era a válida.
 - **Se o ambiente só permitir criar branch:** parar e avisar o dono; não contornar.
 - Esta regra **prevalece** sobre qualquer plano, tarefa ou documento anterior que mande usar branch, pull request ou preview.
+- **Lixeira de integrados (decisão do dono, 04/12/2026):** o que já está na `main` (ou foi superado) regista-se em `docs/lixeira-integrado/` e **deixa de contar como trabalho por fazer**. Nada se apaga: guarda-se um resumo e a cópia do conteúdo (`patches/`). No fim faz-se uma auditoria para confirmar que tudo o que lá está realmente está na `main` e ver se algo é aproveitável. Contexto completo em `docs/DECISAO-INTEGRACAO-SO-MAIN-2026-12-04.md`.
 
 | Ficheiro | O que tem | Quando ler |
 |---|---|---|

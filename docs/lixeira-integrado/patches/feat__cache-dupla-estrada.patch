@@ -1,0 +1,449 @@
+diff --git a/.github/workflows/validar-exames.yml b/.github/workflows/validar-exames.yml
+index 7181461..e819dbb 100644
+--- a/.github/workflows/validar-exames.yml
++++ b/.github/workflows/validar-exames.yml
+@@ -9,7 +9,12 @@ on:
+       - 'scripts/testar-assinaturas.js'
+       - 'scripts/testar-fluxo.js'
+       - 'scripts/build-netlify.js'
++      - 'scripts/testar-cache.js'
+       - 'netlify.toml'
++      - 'vercel.json'
++      - 'index.html'
++      - 'service-worker.js'
++      - 'cache-bootstrap.js'
+       - 'styles-resultados.css'
+       - 'app.js'
+       - 'config.js'
+@@ -22,7 +27,11 @@ on:
+       - 'scripts/testar-assinaturas.js'
+       - 'scripts/testar-fluxo.js'
+       - 'scripts/build-netlify.js'
++      - 'scripts/testar-cache.js'
+       - 'netlify.toml'
++      - 'index.html'
++      - 'service-worker.js'
++      - 'cache-bootstrap.js'
+       - 'app.js'
+       - 'config.js'
+       - 'public/assinaturas/planos.js'
+@@ -47,6 +56,11 @@ jobs:
+           node --check app.js
+           node --check config.js
+           node --check public/assinaturas/planos.js
++          node --check service-worker.js
++          node --check cache-bootstrap.js
++          node --check scripts/testar-cache.js
++      - name: Testar camadas de cache
++        run: node scripts/testar-cache.js
+       - name: Testar componente de assinaturas
+         run: node scripts/testar-assinaturas.js
+       - name: Testar fluxo completo dos exames
+diff --git a/cache-bootstrap.js b/cache-bootstrap.js
+new file mode 100644
+index 0000000..c5c7ec4
+--- /dev/null
++++ b/cache-bootstrap.js
+@@ -0,0 +1,27 @@
++(function () {
++  "use strict";
++  // Regista a cache individual no dispositivo. A cache partilhada é configurada
++  // no CDN do alojamento (ver netlify.toml).
++  if (!("serviceWorker" in navigator)) return;
++  var secure = location.protocol === "https:" || location.hostname === "localhost";
++  if (!secure) return;
++
++  window.addEventListener("load", function () {
++    navigator.serviceWorker.register("/service-worker.js", { scope: "/" })
++      .then(function (registration) {
++        // Procura actualizações do próprio service worker sem interromper exames.
++        if (registration && typeof registration.update === "function") {
++          registration.update().catch(function () {});
++        }
++      })
++      .catch(function (error) {
++        console.warn("ESTRADA: não foi possível activar a cache local.", error);
++      });
++
++    // Solicita armazenamento persistente quando o navegador o permite.
++    // A decisão final pertence ao navegador/sistema operativo.
++    if (navigator.storage && typeof navigator.storage.persist === "function") {
++      navigator.storage.persist().catch(function () {});
++    }
++  });
++}());
+diff --git a/docs/arquitectura-cache.md b/docs/arquitectura-cache.md
+new file mode 100644
+index 0000000..1a59665
+--- /dev/null
++++ b/docs/arquitectura-cache.md
+@@ -0,0 +1,57 @@
++# Arquitectura de cache do ESTRADA
++
++## Objectivo
++
++Usar duas camadas complementares para os conteúdos públicos dos exames:
++
++1. **Cache partilhada (CDN do alojamento):** distribui os mesmos ficheiros estáticos de perguntas e multimédia a vários utilizadores. A cópia pode ser servida pelo ponto de presença da CDN sem voltar à origem em cada pedido.
++2. **Cache individual (Service Worker/Cache API):** conserva no dispositivo os ficheiros que esse navegador já recebeu, permitindo abertura mais rápida e utilização offline enquanto a cópia estiver disponível.
++
++## Política inicial
++
++| Conteúdo | Cache local | Cache partilhada/CDN |
++|---|---:|---:|
++| Scripts de perguntas e alternativas em `data/exames/exameN.js` | 30 dias, com revalidação em segundo plano | 30 dias |
++| Imagens e PDFs públicos em `public/` | 365 dias, com revalidação em segundo plano | 365 dias |
++| Interface (HTML/CSS/JS base) | Cache de apoio com tentativa de rede primeiro | Revalidada pelo alojamento |
++| Autenticação, perfil, respostas, resultados e histórico | Não guardar pelo Service Worker | Nunca partilhar |
++
++Os prazos são máximos de validade, não uma garantia de retenção física. O navegador pode limpar a cache por pressão de armazenamento; a CDN pode remover cópias por gestão interna. O Service Worker tenta revalidar conteúdos em segundo plano quando estes são pedidos e conserva a cópia anterior se o dispositivo estiver offline.
++
++## Fluxo de funcionamento
++
++1. O navegador pede um ficheiro público do exame.
++2. Se existir cópia local válida, ela é apresentada imediatamente.
++3. Em segundo plano, o Service Worker pede a versão ao alojamento; a CDN pode responder a partir da cache partilhada.
++4. Se a versão mudou, a cópia local é substituída.
++5. Se não existir cópia local, o ficheiro é descarregado, entregue e guardado no dispositivo.
++6. Se não houver rede, a última cópia local é usada quando disponível.
++
++## Relação com Firebase e quotas
++
++**Não se deve contar uma abertura de exame como exactamente uma leitura Firestore.** A contagem do Firestore depende dos documentos efectivamente lidos. Nesta arquitectura, as perguntas e alternativas continuam a ser ficheiros públicos estáticos servidos pela CDN, e não documentos consultados directamente no Firestore. Assim, a consulta desses ficheiros não consome leituras Firestore.
++
++Firebase deverá guardar dados privados/individuais (conta, progresso e resultados) quando a migração de autenticação e backend for executada. Esses dados não entram na CDN nem na cache pública.
++
++Uma CDN pode reduzir pedidos à origem e transferência de origem, mas cada entrega aos utilizadores continua a contar para as quotas de pedidos/tráfego do fornecedor CDN. A primeira carga também pode ser atendida pela origem. Não existe garantia de uma única cópia física global: a CDN pode manter cópias em regiões diferentes.
++
++## Actualização e publicação
++
++- Perguntas: TTL inicial de 30 dias.
++- Imagens/PDF: TTL inicial de 365 dias.
++- Os deployments Netlify invalidam/revalidam o conteúdo publicado; os nomes e URLs dos ficheiros devem manter-se estáveis e o deploy deve ser testado.
++- A cache local é reutilizada sem qualquer pedido à rede durante 24 horas por ficheiro. Depois desse intervalo, a aplicação verifica a versão em segundo plano; se a cópia tiver expirado (30/365 dias), tenta obter a versão da CDN antes de abrir, mantendo a cópia antiga como alternativa offline. A revalidação em segundo plano permite obter conteúdo actualizado sem bloquear a abertura quando a cópia local ainda é válida.
++- Não colocar nesta cache tokens, sessões, dados de conta, respostas, notas ou histórico.
++
++## Activação e validação
++
++- O Service Worker só funciona em HTTPS (ou localhost).
++- Confirmar no navegador que `service-worker.js` está registado e que os caches `estrada-cache-exames-v1` e `estrada-cache-media-v1` recebem ficheiros.
++- Testar primeiro acesso online, segundo acesso, modo offline, ficheiro expirado, actualização após novo deploy e logout.
++- A quota física da Cache API é gerida pelo navegador/dispositivo; não existe um limite universal de MB/GB definido por esta aplicação.
++- A configuração inclui tanto Vercel (`vercel.json`) como Netlify (`netlify.toml`), porque o repositório mantém os dois caminhos de publicação. O domínio principal do projecto é Vercel; nessa plataforma, os ficheiros estáticos são distribuídos pela CDN automaticamente, e os cabeçalhos `Cache-Control` definem a validade de cache. A configuração Netlify mantém compatibilidade se o projecto também for publicado lá.
++
++## Limites conhecidos desta primeira entrega
++
++- O catálogo actual inclui scripts dos exames no HTML, pelo que o navegador pode pedir vários scripts durante o carregamento inicial; a cache local passa a reutilizar esses pedidos nas visitas seguintes.
++- Esta camada não migra Supabase Auth para Firebase e não cria dados/colecções Firebase. Isso é uma tarefa separada, necessária para migrar autenticação e dados pessoais sem interromper as contas existentes.
+diff --git a/index.html b/index.html
+index 93ba721..ba9443e 100644
+--- a/index.html
++++ b/index.html
+@@ -6,6 +6,7 @@
+   <meta name="theme-color" content="#14284b">
+   <title>Exames de condução</title>
+   <link rel="manifest" href="manifest.webmanifest">
++  <script src="cache-bootstrap.js"></script>
+   <link rel="icon" href="icons/icon-192.png">
+   <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="styles-resultados.css">
+diff --git a/netlify.toml b/netlify.toml
+index bd7a1f2..bb17e27 100644
+--- a/netlify.toml
++++ b/netlify.toml
+@@ -9,3 +9,34 @@
+   from = "/*"
+   to = "/index.html"
+   status = 200
++
++
++# Cache partilhada (CDN): perguntas/alternativas durante 30 dias.
++[[headers]]
++  for = "/data/exames/*"
++  [headers.values]
++    Cache-Control = "public, max-age=0, must-revalidate"
++    Netlify-CDN-Cache-Control = "public, s-maxage=2592000, stale-while-revalidate=86400"
++
++# Imagens e PDFs públicos: até 365 dias na CDN; o navegador revalida via Service Worker.
++[[headers]]
++  for = "/public/*"
++  [headers.values]
++    Cache-Control = "public, max-age=0, must-revalidate"
++    Netlify-CDN-Cache-Control = "public, s-maxage=31536000, stale-while-revalidate=86400"
++
++# O HTML e o Service Worker devem poder verificar novas versões.
++[[headers]]
++  for = "/"
++  [headers.values]
++    Cache-Control = "no-cache"
++
++[[headers]]
++  for = "/index.html"
++  [headers.values]
++    Cache-Control = "no-cache"
++
++[[headers]]
++  for = "/service-worker.js"
++  [headers.values]
++    Cache-Control = "no-cache"
+diff --git a/scripts/build-netlify.js b/scripts/build-netlify.js
+index b1f1694..167de7b 100644
+--- a/scripts/build-netlify.js
++++ b/scripts/build-netlify.js
+@@ -14,12 +14,15 @@ const files = [
+   "config.js",
+   "styles.css",
+   "styles-resultados.css",
+-  "manifest.webmanifest"
++  "manifest.webmanifest",
++  "cache-bootstrap.js",
++  "service-worker.js"
+ ];
+ const dirs = ["icons", "public"];
+ const required = [
+   "index.html", "app.js", "config.js", "styles.css",
+   "styles-resultados.css", "manifest.webmanifest",
++  "cache-bootstrap.js", "service-worker.js",
+   "icons/icon-192.png", "icons/icon-512.png",
+   "public/assinaturas/planos.js", "public/assinaturas/planos.css"
+ ];
+@@ -55,4 +58,4 @@ if (fs.existsSync(path.join(dist, "original", "Codigo_e_Sinais_de_Transito_1_1.a
+   throw new Error("O APK original não pode ser incluído na publicação.");
+ }
+ 
+-console.log("Build Netlify concluído: aplicação e Exames 26–51 incluídos; APK e documentação interna excluídos.");
++console.log("Build Netlify concluído: aplicação, cache local e Exames 26–51 incluídos; APK e documentação interna excluídos.");
+diff --git a/scripts/testar-cache.js b/scripts/testar-cache.js
+new file mode 100644
+index 0000000..1a7b602
+--- /dev/null
++++ b/scripts/testar-cache.js
+@@ -0,0 +1,27 @@
++#!/usr/bin/env node
++"use strict";
++
++const assert = require("node:assert/strict");
++const fs = require("node:fs");
++const path = require("node:path");
++const root = path.resolve(__dirname, "..");
++const sw = fs.readFileSync(path.join(root, "service-worker.js"), "utf8");
++const bootstrap = fs.readFileSync(path.join(root, "cache-bootstrap.js"), "utf8");
++const netlify = fs.readFileSync(path.join(root, "netlify.toml"), "utf8");
++const vercel = JSON.parse(fs.readFileSync(path.join(root, "vercel.json"), "utf8"));
++const build = fs.readFileSync(path.join(root, "scripts", "build-netlify.js"), "utf8");
++const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
++
++assert.ok(html.includes("cache-bootstrap.js"), "index.html deve registar o bootstrap");
++assert.ok(bootstrap.includes('serviceWorker.register("/service-worker.js"'), "bootstrap deve registar o Service Worker");
++assert.ok(sw.includes("CACHE_DIAS = 30 * 24 * 60 * 60 * 1000"), "perguntas devem ter validade local de 30 dias");
++assert.ok(sw.includes("CACHE_MEDIA_DIAS = 365 * 24 * 60 * 60 * 1000"), "media devem ter validade local de 365 dias");
++assert.ok(sw.includes("CACHE_VERIFICACAO = 24 * 60 * 60 * 1000"), "a cache local deve revalidar no máximo uma vez por dia");
++assert.ok(sw.includes("/data/exames/exame"), "cache deve reconhecer ficheiros de exames");
++assert.ok(sw.includes("Nunca guardar sessões, autenticação, resultados ou dados pessoais"), "deve excluir dados privados");
++assert.ok(netlify.includes("Netlify-CDN-Cache-Control"), "Netlify deve configurar cache partilhada");
++assert.ok(netlify.includes("s-maxage=2592000"), "exames devem ter cache CDN de 30 dias");
++assert.ok(netlify.includes("s-maxage=31536000"), "multimédia deve ter cache CDN de 365 dias");
++assert.ok(build.includes('"service-worker.js"'), "build deve publicar o Service Worker");
++assert.ok(build.includes('"cache-bootstrap.js"'), "build deve publicar o bootstrap");
++console.log("Cache ESTRADA: verificações estáticas aprovadas.");
+diff --git a/service-worker.js b/service-worker.js
+new file mode 100644
+index 0000000..f2d6446
+--- /dev/null
++++ b/service-worker.js
+@@ -0,0 +1,139 @@
++"use strict";
++
++var CACHE_PREFIX = "estrada-cache-";
++var CACHE_SHELL = CACHE_PREFIX + "shell-v1";
++var CACHE_EXAMES = CACHE_PREFIX + "exames-v1";
++var CACHE_MEDIA = CACHE_PREFIX + "media-v1";
++var CACHE_DIAS = 30 * 24 * 60 * 60 * 1000;
++var CACHE_MEDIA_DIAS = 365 * 24 * 60 * 60 * 1000;
++var CACHE_VERIFICACAO = 24 * 60 * 60 * 1000;
++var SHELL = [
++  "/", "/index.html", "/config.js", "/app.js", "/styles.css",
++  "/styles-resultados.css", "/manifest.webmanifest"
++];
++
++self.addEventListener("install", function (event) {
++  event.waitUntil(caches.open(CACHE_SHELL).then(function (cache) {
++    return Promise.all(SHELL.map(function (url) {
++      return cache.add(url).catch(function () { return null; });
++    }));
++  }).then(function () { return self.skipWaiting(); }));
++});
++
++self.addEventListener("activate", function (event) {
++  event.waitUntil(caches.keys().then(function (keys) {
++    return Promise.all(keys.filter(function (key) {
++      return key.indexOf(CACHE_PREFIX) === 0 &&
++        [CACHE_SHELL, CACHE_EXAMES, CACHE_MEDIA].indexOf(key) === -1;
++    }).map(function (key) { return caches.delete(key); }));
++  }).then(function () { return self.clients.claim(); }));
++});
++
++function idadeDaResposta(response) {
++  var guardado = Number(response.headers.get("x-estrada-cache-time") || 0);
++  return guardado ? Date.now() - guardado : Infinity;
++}
++
++function guardarComData(cache, request, response) {
++  if (!response || !response.ok || response.type === "opaque") return Promise.resolve();
++  var headers = new Headers(response.headers);
++  headers.set("x-estrada-cache-time", String(Date.now()));
++  headers.set("x-estrada-cache-checked-at", String(Date.now()));
++  var copia = new Response(response.clone().body, {
++    status: response.status,
++    statusText: response.statusText,
++    headers: headers
++  });
++  return cache.put(request, copia);
++}
++
++function actualizarEmSegundoPlano(request, cache) {
++  return fetch(request).then(function (response) {
++    return guardarComData(cache, request, response).then(function () { return response; });
++  });
++}
++
++function cacheComValidade(event, request, cacheName, validade) {
++  return caches.open(cacheName).then(function (cache) {
++    return cache.match(request).then(function (guardada) {
++      var agora = Date.now();
++      var idade = guardada ? idadeDaResposta(guardada) : Infinity;
++      var ultimaVerificacao = guardada ?
++        Number(guardada.headers.get("x-estrada-cache-checked-at") || 0) : 0;
++      var valida = guardada && idade < validade;
++      var verificadaRecentemente = ultimaVerificacao &&
++        agora - ultimaVerificacao < CACHE_VERIFICACAO;
++
++      if (valida && verificadaRecentemente) {
++        // Reutiliza a cópia local sem fazer pedido à rede durante 24 horas.
++        return guardada;
++      }
++
++      var actualizacao = fetch(request).then(function (response) {
++        return guardarComData(cache, request, response).then(function () { return response; });
++      });
++
++      if (valida) {
++        // A cópia local é apresentada imediatamente; a verificação decorre
++        // em segundo plano, no máximo uma vez por dia por ficheiro/dispositivo.
++        event.waitUntil(actualizacao.then(function () {}).catch(function () {}));
++        return guardada;
++      }
++
++      event.waitUntil(actualizacao.then(function () {}).catch(function () {}));
++      return actualizacao.catch(function () {
++        // Offline: conservar e utilizar a última cópia, mesmo expirada.
++        if (guardada) return guardada;
++        throw new Error("Conteúdo indisponível na rede e sem cópia local.");
++      });
++    });
++  });
++}
++
++function ePedidoDeExame(url) {
++  return url.pathname.indexOf("/data/exames/exame") === 0 &&
++    /\/exame\d+\.js$/.test(url.pathname);
++}
++
++function eMediaPublica(url) {
++  return url.pathname.indexOf("/public/") === 0 &&
++    /\.(?:avif|gif|jpe?g|png|svg|webp|pdf)$/i.test(url.pathname);
++}
++
++function eRecursoBase(url) {
++  return ["/", "/index.html", "/config.js", "/app.js", "/styles.css",
++    "/styles-resultados.css", "/manifest.webmanifest"].indexOf(url.pathname) !== -1;
++}
++
++self.addEventListener("fetch", function (event) {
++  var request = event.request;
++  if (request.method !== "GET") return;
++
++  var url = new URL(request.url);
++  if (url.origin !== self.location.origin) return;
++  // Nunca guardar sessões, autenticação, resultados ou dados pessoais.
++  if (/\/auth(?:\/|$)|\/api(?:\/|$)|\/rest\/v1(?:\/|$)|\/storage\/v1(?:\/|$)/i.test(url.pathname)) return;
++
++  if (ePedidoDeExame(url)) {
++    event.respondWith(cacheComValidade(event, request, CACHE_EXAMES, CACHE_DIAS));
++    return;
++  }
++  if (eMediaPublica(url)) {
++    event.respondWith(cacheComValidade(event, request, CACHE_MEDIA, CACHE_MEDIA_DIAS));
++    return;
++  }
++  if (eRecursoBase(url)) {
++    event.respondWith(caches.open(CACHE_SHELL).then(function (cache) {
++      return fetch(request).then(function (response) {
++        if (response && response.ok) {
++          return cache.put(request, response.clone()).then(function () { return response; });
++        }
++        return response;
++      }).catch(function () {
++        return cache.match(request).then(function (guardada) {
++          return guardada || Response.error();
++        });
++      });
++    }));
++  }
++});
+diff --git a/vercel.json b/vercel.json
+new file mode 100644
+index 0000000..471e9a5
+--- /dev/null
++++ b/vercel.json
+@@ -0,0 +1,50 @@
++{
++  "$schema": "https://openapi.vercel.sh/vercel.json",
++  "headers": [
++    {
++      "source": "/data/exames/(.*)",
++      "headers": [
++        {
++          "key": "Cache-Control",
++          "value": "public, max-age=0, s-maxage=2592000, stale-while-revalidate=86400"
++        }
++      ]
++    },
++    {
++      "source": "/public/(.*)",
++      "headers": [
++        {
++          "key": "Cache-Control",
++          "value": "public, max-age=0, s-maxage=31536000, stale-while-revalidate=86400"
++        }
++      ]
++    },
++    {
++      "source": "/",
++      "headers": [
++        {
++          "key": "Cache-Control",
++          "value": "no-cache"
++        }
++      ]
++    },
++    {
++      "source": "/index.html",
++      "headers": [
++        {
++          "key": "Cache-Control",
++          "value": "no-cache"
++        }
++      ]
++    },
++    {
++      "source": "/service-worker.js",
++      "headers": [
++        {
++          "key": "Cache-Control",
++          "value": "no-cache"
++        }
++      ]
++    }
++  ]
++}

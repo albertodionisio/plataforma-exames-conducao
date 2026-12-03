@@ -1,0 +1,120 @@
+diff --git a/data/exames/exame31.js b/data/exames/exame31.js
+index ad9bf62..8f2eaa2 100644
+--- a/data/exames/exame31.js
++++ b/data/exames/exame31.js
+@@ -97,7 +97,7 @@ window.EXAMES[31] = [
+   "tema": "Condução defensiva",
+   "dificuldade": "média",
+   "enunciado": "Numa estrada molhada pela chuva, o condutor segue atrás de um camião. Que distância deve manter em relação a ele?",
+-  "imagem": null,
++  "imagem": {"descricao":"Estrada molhada com um camião à frente e um automóvel a manter distância","src":"public/cenas/exame31-pergunta-07-chuva-distancia.svg"},
+   "opcoes": [
+    "A mesma que mantém com o piso seco, porque a distância não depende do estado da estrada.",
+    "A suficiente para evitar acidente se o camião parar ou abrandar de repente.",
+@@ -142,7 +142,7 @@ window.EXAMES[31] = [
+   "tema": "Cruzamentos e rotundas",
+   "dificuldade": "média",
+   "enunciado": "Ao circular numa rotunda, o condutor deve fazê-lo de modo que a parte central da rotunda fique:",
+-  "imagem": null,
++  "imagem": {"descricao":"Vista superior de uma rotunda com veículos a circular à volta da ilha central","src":"public/cenas/exame31-pergunta-10-rotunda.svg"},
+   "opcoes": [
+    "Do seu lado esquerdo.",
+    "Do lado que for mais conveniente ao condutor, em cada momento.",
+@@ -310,7 +310,7 @@ window.EXAMES[31] = [
+   "tema": "Cruzamento de veículos",
+   "dificuldade": "difícil",
+   "enunciado": "Um carro avariado ocupa parte da faixa do condutor. Para o contornar, este terá de invadir parcialmente a faixa contrária, onde vem outro veículo. O que deve fazer?",
+-  "imagem": null,
++  "imagem": {"descricao":"Carro avariado ocupa parte da faixa e outro veículo aproxima-se em sentido contrário","src":"public/cenas/exame31-pergunta-21-obstaculo.svg"},
+   "opcoes": [
+    "Reduzir a velocidade ou parar, dando passagem ao veículo que vem em sentido contrário.",
+    "Contornar o obstáculo, porque é o outro condutor que tem de parar para o deixar passar.",
+@@ -325,7 +325,7 @@ window.EXAMES[31] = [
+   "tema": "Cruzamento de veículos",
+   "dificuldade": "difícil",
+   "enunciado": "Um camião com carga, de 9 metros de comprimento no total, aproxima-se de uma ponte estreita onde o cruzamento com outros veículos não é seguro. O condutor deve:",
+-  "imagem": null,
++  "imagem": {"descricao":"Camião e automóvel aproximam-se de uma ponte estreita onde o cruzamento é difícil","src":"public/cenas/exame31-pergunta-22-ponte-estreita.svg"},
+   "opcoes": [
+    "Entrar primeiro na ponte, porque os veículos maiores têm sempre prioridade.",
+    "Diminuir a velocidade ou parar, para facilitar o cruzamento com os outros.",
+@@ -355,7 +355,7 @@ window.EXAMES[31] = [
+   "tema": "Mudança de direção",
+   "dificuldade": "média",
+   "enunciado": "Para virar à esquerda num cruzamento, o condutor deve aproximar-se, com a devida antecedência:",
+-  "imagem": null,
++  "imagem": {"descricao":"Vista superior de um cruzamento e um veículo a preparar-se para virar à esquerda","src":"public/cenas/exame31-pergunta-24-virar-esquerda.svg"},
+   "opcoes": [
+    "Do eixo da via, e fazer a manobra pelo trajeto mais longo.",
+    "Da margem direita da faixa de rodagem, para ter melhor visibilidade.",
+diff --git a/docs/referencias-exames/exame31-mapeamento.md b/docs/referencias-exames/exame31-mapeamento.md
+index ea80d7c..646e013 100644
+--- a/docs/referencias-exames/exame31-mapeamento.md
++++ b/docs/referencias-exames/exame31-mapeamento.md
+@@ -30,10 +30,10 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: regras gerais de circ
+ | 4 | Posição na via | média | Escolher a via de trânsito em estradas com várias vias no mesmo sentido | art. 18.º, n.º 1 | 6 | regra | nenhuma |
+ | 5 | Posição na via | média | Distinguir a regra de utilização das vias dentro das localidades | art. 18.º, n.º 2 | 6 | regra | nenhuma |
+ | 6 | Manobras | fácil | Sinalizar e tomar precauções ao iniciar ou retomar a marcha | art. 19.º, n.º 1 | 6 | situação prática | nenhuma |
+-| 7 | Condução defensiva | média | Manter distância de segurança adaptada às condições da via | art. 20.º, n.º 1 | 7 | situação prática | nenhuma |
++| 7 | Condução defensiva | média | Manter distância de segurança adaptada às condições da via | art. 20.º, n.º 1 | 7 | situação prática | `public/cenas/exame31-pergunta-07-chuva-distancia.svg` |
+ | 8 | Posição na via | média | Manter distância lateral de segurança em relação a outros veículos | art. 20.º, n.º 2 | 7 | situação prática | nenhuma |
+ | 9 | Posição na via | difícil | Conhecer a única situação em que se atravessa a berma ou o passeio | art. 21.º, n.º 1 | 7 | regra | nenhuma |
+-| 10 | Cruzamentos e rotundas | média | Saber como se circula numa rotunda | art. 22.º, n.º 1 (com o art. 17.º, n.º 1) | 7 | regra | nenhuma |
++| 10 | Cruzamentos e rotundas | média | Saber como se circula numa rotunda | art. 22.º, n.º 1 (com o art. 17.º, n.º 1) | 7 | regra | `public/cenas/exame31-pergunta-10-rotunda.svg` |
+ | 11 | Cruzamentos e rotundas | fácil | Adotar comportamento prudente na aproximação de intersecções | art. 22.º, n.º 3 | 7 | situação prática | nenhuma |
+ | 12 | Sinalização da manobra | média | Saber em que manobras é obrigatório sinalizar | art. 23.º, n.º 1 | 8 | regra | nenhuma |
+ | 13 | Sinalização da manobra | fácil | Cessar o sinal depois da manobra | art. 23.º, n.º 2 | 8 | regra | nenhuma |
+@@ -44,10 +44,10 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: regras gerais de circ
+ | 18 | Velocidade | média | Evitar a marcha lenta injustificada | art. 31.º, n.º 1 | 10 | situação prática | nenhuma |
+ | 19 | Velocidade | fácil | Identificar locais que exigem velocidade especialmente moderada | art. 32.º, n.º 1, al. i) | 10 | regra | nenhuma |
+ | 20 | Veículos pesados | média | Conhecer a regra de condução de pesados em descidas | art. 32.º, n.º 2 | 10 | regra | nenhuma |
+-| 21 | Cruzamento de veículos | difícil | Dar passagem ao contornar um obstáculo na via | art. 41.º, n.º 3 | 15 | situação prática | nenhuma |
+-| 22 | Cruzamento de veículos | difícil | Facilitar o cruzamento com veículos de grandes dimensões | art. 41.º, n.º 6 | 15 | situação prática | nenhuma |
++| 21 | Cruzamento de veículos | difícil | Dar passagem ao contornar um obstáculo na via | art. 41.º, n.º 3 | 15 | situação prática | `public/cenas/exame31-pergunta-21-obstaculo.svg` |
++| 22 | Cruzamento de veículos | difícil | Facilitar o cruzamento com veículos de grandes dimensões | art. 41.º, n.º 6 | 15 | situação prática | `public/cenas/exame31-pergunta-22-ponte-estreita.svg` |
+ | 23 | Manobras | média | Suspender uma manobra quando ela se torna perigosa | art. 42.º | 16 | regra | nenhuma |
+-| 24 | Mudança de direção | média | Posicionar o veículo para virar à esquerda | art. 46.º, n.º 1 (com o art. 45.º, n.º 4) | 18 | regra | nenhuma |
++| 24 | Mudança de direção | média | Posicionar o veículo para virar à esquerda | art. 46.º, n.º 1 (com o art. 45.º, n.º 4) | 18 | regra | `public/cenas/exame31-pergunta-24-virar-esquerda.svg` |
+ | 25 | Manobras | média | Saber onde a marcha-atrás é proibida | art. 48.º, n.os 2 e 4 | 18 | regra | nenhuma |
+ 
+ ## Resposta correcta por posição
+diff --git a/public/cenas/exame31-pergunta-07-chuva-distancia.svg b/public/cenas/exame31-pergunta-07-chuva-distancia.svg
+new file mode 100644
+index 0000000..3a30755
+--- /dev/null
++++ b/public/cenas/exame31-pergunta-07-chuva-distancia.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc"><title id="title">Chuva e distância de segurança</title><desc id="desc">Ilustração educativa de uma situação rodoviária, sem texto de resposta.</desc><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9eaf3"/><stop offset="1" stop-color="#f6f9fb"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#596570"/><stop offset="1" stop-color="#303943"/></linearGradient></defs><rect width="960" height="540" rx="26" fill="url(#sky)"/><circle cx="830" cy="78" r="34" fill="#f4c96b" opacity=".75"/><path d="M0 340 Q180 300 330 345 T650 340 T960 330 V540 H0Z" fill="#b8d2b4"/><path d="M220 300 L740 300 L900 540 H60Z" fill="url(#road)" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><g><path d="M480 318 V360 M480 390 V432 M480 460 V500" stroke="#f5f2d6" stroke-width="8" stroke-linecap="round"/></g><g><g stroke="#5b8da8" stroke-width="4" stroke-linecap="round" opacity=".7"><path d="M170 110 l-18 34 M220 140 l-18 34 M290 95 l-18 34 M680 125 l-18 34 M740 95 l-18 34 M800 140 l-18 34"/></g><g transform="translate(510 350) rotate(0) scale(0.9)"><rect x="-92" y="-30" width="118" height="60" rx="7" fill="#e4a34a" stroke="#58452e" stroke-width="4"/><rect x="26" y="-24" width="60" height="54" rx="8" fill="#d6e9f2" stroke="#28434f" stroke-width="4"/><path d="M40 -21 H68 L80 -5 H40Z" fill="#8bb9ce"/><circle cx="-60" cy="32" r="13" fill="#232a31"/><circle cx="0" cy="32" r="13" fill="#232a31"/><circle cx="61" cy="32" r="13" fill="#232a31"/></g><g transform="translate(510 460) rotate(0) scale(0.85)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#2475a8" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><path d="M590 404 V426 M580 416 L590 428 L600 416" stroke="#f4d16e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="#fff" opacity=".9"><rect x="32" y="32" width="8" height="8" rx="4"/><rect x="48" y="32" width="8" height="8" rx="4"/></g></svg>
+\ No newline at end of file
+diff --git a/public/cenas/exame31-pergunta-10-rotunda.svg b/public/cenas/exame31-pergunta-10-rotunda.svg
+new file mode 100644
+index 0000000..5a950d2
+--- /dev/null
++++ b/public/cenas/exame31-pergunta-10-rotunda.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc"><title id="title">Circulação numa rotunda</title><desc id="desc">Vista superior de uma rotunda com veículos e setas de circulação, sem texto de resposta.</desc><rect width="960" height="540" rx="26" fill="#e4eff2"/><path d="M0 214 H960 V326 H0Z M400 0 V540 H512 V0Z" fill="#525e68"/><path d="M0 270 H960 M456 0 V540" stroke="#f5f1d8" stroke-width="5" stroke-dasharray="24 18"/><circle cx="456" cy="270" r="164" fill="#596570" stroke="#f8f7ed" stroke-width="6"/><circle cx="456" cy="270" r="104" fill="#a9caa5" stroke="#f8f7ed" stroke-width="5"/><circle cx="456" cy="270" r="70" fill="#8db486"/><path d="M350 170 Q456 100 563 170" fill="none" stroke="#f7d778" stroke-width="9" stroke-linecap="round"/><path d="M550 155 L566 172 L543 175" fill="#f7d778"/><path d="M560 365 Q456 438 352 365" fill="none" stroke="#f7d778" stroke-width="9" stroke-linecap="round"/><path d="M366 382 L349 364 L372 360" fill="#f7d778"/><g transform="translate(456 112) rotate(90) scale(0.55)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#2475a8" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><g transform="translate(616 270) rotate(180) scale(0.55)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#d97757" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><g transform="translate(456 430) rotate(90) scale(0.55)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#e4a34a" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><g transform="translate(296 270) rotate(0) scale(0.55)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#347f68" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><g fill="#fff" opacity=".9"><path d="M80 240 l30 30 -30 30 v-18 H45 v-24 h35Z"/><path d="M650 240 l30 30 -30 30 v-18 H615 v-24 h35Z"/></g></svg>
+\ No newline at end of file
+diff --git a/public/cenas/exame31-pergunta-21-obstaculo.svg b/public/cenas/exame31-pergunta-21-obstaculo.svg
+new file mode 100644
+index 0000000..d4997f2
+--- /dev/null
++++ b/public/cenas/exame31-pergunta-21-obstaculo.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc"><title id="title">Obstáculo e veículo em sentido contrário</title><desc id="desc">Ilustração educativa de uma situação rodoviária, sem texto de resposta.</desc><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9eaf3"/><stop offset="1" stop-color="#f6f9fb"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#596570"/><stop offset="1" stop-color="#303943"/></linearGradient></defs><rect width="960" height="540" rx="26" fill="url(#sky)"/><circle cx="830" cy="78" r="34" fill="#f4c96b" opacity=".75"/><path d="M0 340 Q180 300 330 345 T650 340 T960 330 V540 H0Z" fill="#b8d2b4"/><path d="M170 0 H790 L960 540 H0Z" fill="url(#road)" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><g><path d="M480 0 L480 540" stroke="#f5f1d8" stroke-width="7" stroke-dasharray="26 22"/></g><g><g transform="translate(340 250) rotate(90) scale(0.95)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#8a969d" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><g transform="translate(610 110) rotate(90) scale(0.68)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#d97757" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><g transform="translate(600 420) rotate(270) scale(0.68)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#2475a8" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><path d="M330 330 Q360 365 400 375" fill="none" stroke="#f4d16e" stroke-width="7" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M390 359 L403 377 L380 379" fill="#f4d16e"/></g><g fill="#fff" opacity=".9"><rect x="32" y="32" width="8" height="8" rx="4"/><rect x="48" y="32" width="8" height="8" rx="4"/></g></svg>
+\ No newline at end of file
+diff --git a/public/cenas/exame31-pergunta-22-ponte-estreita.svg b/public/cenas/exame31-pergunta-22-ponte-estreita.svg
+new file mode 100644
+index 0000000..afe45d1
+--- /dev/null
++++ b/public/cenas/exame31-pergunta-22-ponte-estreita.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc"><title id="title">Camião numa ponte estreita</title><desc id="desc">Ilustração educativa de uma situação rodoviária, sem texto de resposta.</desc><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9eaf3"/><stop offset="1" stop-color="#f6f9fb"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#596570"/><stop offset="1" stop-color="#303943"/></linearGradient></defs><rect width="960" height="540" rx="26" fill="url(#sky)"/><circle cx="830" cy="78" r="34" fill="#f4c96b" opacity=".75"/><path d="M0 340 Q180 300 330 345 T650 340 T960 330 V540 H0Z" fill="#b8d2b4"/><path d="M300 0 H660 L720 540 H240Z" fill="url(#road)" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><g><path d="M480 0 L480 540" stroke="#f5f1d8" stroke-width="6" stroke-dasharray="20 18"/><path d="M280 40 L230 500 M680 40 L730 500" stroke="#d8e1e5" stroke-width="12"/></g><g><path d="M220 130 L740 130 M230 160 L730 160 M240 190 L720 190" stroke="#6e7b85" stroke-width="8"/><path d="M210 100 L750 100" stroke="#d2dde1" stroke-width="10"/><g transform="translate(425 330) rotate(90) scale(0.85)"><rect x="-92" y="-30" width="118" height="60" rx="7" fill="#e4a34a" stroke="#58452e" stroke-width="4"/><rect x="26" y="-24" width="60" height="54" rx="8" fill="#d6e9f2" stroke="#28434f" stroke-width="4"/><path d="M40 -21 H68 L80 -5 H40Z" fill="#8bb9ce"/><circle cx="-60" cy="32" r="13" fill="#232a31"/><circle cx="0" cy="32" r="13" fill="#232a31"/><circle cx="61" cy="32" r="13" fill="#232a31"/></g><g transform="translate(560 70) rotate(90) scale(0.55)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#2475a8" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g></g><g fill="#fff" opacity=".9"><rect x="32" y="32" width="8" height="8" rx="4"/><rect x="48" y="32" width="8" height="8" rx="4"/></g></svg>
+\ No newline at end of file
+diff --git a/public/cenas/exame31-pergunta-24-virar-esquerda.svg b/public/cenas/exame31-pergunta-24-virar-esquerda.svg
+new file mode 100644
+index 0000000..196e586
+--- /dev/null
++++ b/public/cenas/exame31-pergunta-24-virar-esquerda.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc"><title id="title">Mudança de direção num cruzamento</title><desc id="desc">Vista superior de um cruzamento e um veículo a preparar-se para virar à esquerda, sem texto de resposta.</desc><rect width="960" height="540" rx="26" fill="#dfece2"/><path d="M0 185 H960 V355 H0Z M390 0 H570 V540 H390Z" fill="#525e68"/><path d="M0 270 H390 M570 270 H960 M480 0 V185 M480 355 V540" stroke="#f5f1d8" stroke-width="5" stroke-dasharray="22 17"/><path d="M480 460 V340 Q480 270 410 270 H330" fill="none" stroke="#f4d16e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 10"/><path d="M350 250 L325 270 L350 290" fill="none" stroke="#f4d16e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(480 430) rotate(90) scale(0.68)"><rect x="-49" y="-25" width="98" height="50" rx="13" fill="#2475a8" stroke="#183848" stroke-width="4"/><path d="M-28 -20 L-16 -36 H18 L32 -20Z" fill="#cce7f4" stroke="#183848" stroke-width="3"/><rect x="-34" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="14" y="-18" width="20" height="36" rx="4" fill="#d9eef7"/><rect x="-54" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="-17" width="9" height="14" rx="3" fill="#252d33"/><rect x="-54" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="45" y="5" width="9" height="14" rx="3" fill="#252d33"/><rect x="-41" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/><rect x="32" y="-21" width="9" height="8" rx="2" fill="#fff1b0"/></g><g fill="#fff" opacity=".85"><path d="M80 240 l28 30 -28 30 v-18 H45 v-24 h35Z"/><path d="M850 240 l28 30 -28 30 v-18 H815 v-24 h35Z"/></g></svg>
+\ No newline at end of file
