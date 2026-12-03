@@ -29,7 +29,7 @@ Conteúdo elaborado a partir de `original/extraido/exame10.json`. Por decisão d
 | 15 | C | C | Distrator D acrescentado. |
 | 16 | B | B | Distrator D acrescentado. |
 | 17 | A | A | Distrator D acrescentado. |
-| 18 | B | B | Chave mantida. |
+| 18 | B | C | Chave do APK corrigida após revisão jurídica: a entrada na rotunda deve ceder passagem aos veículos que já circulam nela (Código da Estrada, art. 39.º, n.º 1, al. d). |
 | 19 | C | C | Chave mantida. |
 | 20 | B | B | Distrator D acrescentado. |
 | 21 | B | B | Chave mantida. |
@@ -40,6 +40,6 @@ Conteúdo elaborado a partir de `original/extraido/exame10.json`. Por decisão d
 
 ## Notas de conteúdo
 - As perguntas 1, 15, 17, 20, 22 e 23 têm avisos de enunciado repetido na extracção. A pergunta 23 foi distinguida da 22 pela explicação e pelo tema indicado na fonte.
-- A resposta da pergunta 18 foi mantida conforme a chave do APK, sem revisão legal nesta fase.
+- **Q18 — correcção jurídica (03-12-2026):** a chave do APK indicava B («O condutor que chega primeiro»), mas o art. 39.º, n.º 1, al. d), determina que os condutores que entram numa rotunda devem ceder passagem. A resposta correcta passou para C («O condutor que circula dentro da rotunda»). O enunciado, as alternativas e a imagem foram preservados; a explicação foi reescrita para ensinar a regra.
 - Não foram acrescentados artigos nem valores de coimas.
 - Fonte: `original/extraido/exame10.json`; imagens originais previstas em `original/extraido/imagens/exame10/`.
