@@ -311,7 +311,7 @@ window.EXAMES[20] = [
     "numero": 18,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "Qual é a velocidade instantânea que não devem exceder os automóveis ligeiros de passageiros e mistos dentro das localidades?",
+    "enunciado": "Fora das localidades, qual é o limite geral de velocidade para automóveis ligeiros de passageiros que circulem com reboque?",
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 20",
       "src": "public/exames/exame20/exame20_18.jpg"
