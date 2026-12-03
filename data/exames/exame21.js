@@ -23,19 +23,19 @@ window.EXAMES[21] = [
     "numero": 2,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "Quando existe dificuldade na recolha de informação, a velocidade:",
+    "enunciado": "Quando a faixa de rodagem está molhada pela chuva, como deve o condutor adaptar a velocidade?",
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 21",
       "src": "public/exames/exame21/exame21_2.jpg"
     },
     "opcoes": [
-      "Deve aumentar.",
-      "Deve diminuir.",
-      "Deve manter-se, desde que as luzes do veículo estejam ligadas.",
-      "Manter a manobra sem considerar as condições de segurança."
+      "Deve manter a velocidade máxima permitida.",
+      "Deve reduzir a velocidade e aumentar a distância de segurança.",
+      "Deve travar bruscamente sempre que encontrar água.",
+      "Deve aproximar-se do veículo da frente para seguir as suas marcas."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Deve diminuir. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Com a faixa molhada, a aderência diminui e a distância de travagem pode aumentar. O condutor deve reduzir a velocidade e aumentar a distância de segurança."
   },
   {
     "numero": 3,
