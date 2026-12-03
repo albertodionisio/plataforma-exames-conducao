@@ -25,7 +25,7 @@ window.EXAMES[42] = [
     "imagem": null,
     "opcoes": [
       "Acelerar para atravessar o cruzamento.",
-      "Paragem do trânsito que vem de frente.",
+      "Paragem do trânsito da frente.",
       "Avançar apenas para virar à esquerda.",
       "Paragem dos peões."
     ],
@@ -41,7 +41,7 @@ window.EXAMES[42] = [
     "opcoes": [
       "Avançar para a frente.",
       "Aproximar-se do passeio.",
-      "Paragem do trânsito da retaguarda.",
+      "Paragem do trânsito de trás.",
       "Virar obrigatoriamente à esquerda."
     ],
     "correta": 2,
@@ -101,7 +101,7 @@ window.EXAMES[42] = [
     "opcoes": [
       "Braço direito levantado, com a palma virada para a frente.",
       "Braço esquerdo estendido para baixo.",
-      "Braço esquerdo levantado, antebraço movido para a direita.",
+      "Braço esquerdo levantado, movendo o antebraço à direita.",
       "Ambos os braços estendidos horizontalmente."
     ],
     "correta": 2,
@@ -159,7 +159,7 @@ window.EXAMES[42] = [
     "enunciado": "O semáforo apresenta luz verde. Isso significa que o condutor:",
     "imagem": null,
     "opcoes": [
-      "Entrar sem bloquear o cruzamento e respeitar os restantes utentes.",
+      "Entrar apenas se não bloquear o cruzamento.",
       "Tem prioridade absoluta e pode avançar sem observar o trânsito.",
       "Pode ignorar peões e outros utentes.",
       "Deve parar até o semáforo mudar."
@@ -221,7 +221,7 @@ window.EXAMES[42] = [
     "opcoes": [
       "Passagem condicionada na direcção indicada.",
       "Passagem livre sem qualquer precaução.",
-      "Obrigação de inverter o sentido de marcha.",
+      "Obrigação de inverter imediatamente o sentido de marcha.",
       "Proibição permanente de circular na via."
     ],
     "correta": 0,
