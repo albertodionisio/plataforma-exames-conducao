@@ -376,26 +376,26 @@ window.EXAMES[21] = [
       "Antes de mudar de via de trânsito.",
       "Só depois de percorrer uma distância de 500 metros."
     ],
-    "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Quando termine de mudar de via de trânsito. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "correta": 2,
+    "explicacao": "A luz indicadora deve ser accionada antes de iniciar a mudança de via, com antecedência suficiente para avisar os outros utentes (art. 23.º, n.º 1). A opção A descreve o momento de desligar o indicador, não o de o ligar."
   },
   {
     "numero": 22,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Quais são os princípios gerais de socorrismo?",
+    "enunciado": "Ao alertar os serviços de emergência após um acidente, que informação deve ser transmitida?",
     "imagem": {
       "descricao": "Imagem original da pergunta 22 do Exame 21",
       "src": "public/exames/exame21/exame21_22.jpg"
     },
     "opcoes": [
-      "Prevenir, alertar e socorrer.",
-      "Prevenir, socorrer e evacuar.",
-      "Prevenir, observar e socorrer.",
-      "Prosseguir a marcha sem sinalizar nem proteger o local."
+      "Local exacto, tipo de acidente, número e estado das vítimas e perigos existentes.",
+      "Apenas o nome do condutor envolvido.",
+      "Somente a matrícula do veículo, sem indicar o local.",
+      "A opinião pessoal sobre quem causou o acidente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Prevenir, alertar e socorrer. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Ao alertar os serviços de emergência, deve comunicar com clareza a localização, o tipo de ocorrência, o número e estado das vítimas e os perigos existentes, seguindo as instruções recebidas."
   },
   {
     "numero": 23,
