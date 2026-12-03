@@ -377,15 +377,6 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
 
 
-## DADOS-068 — Reformular o Exame 41 (situações, sem artigos)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — ficheiros: data/exames/exame41.js, docs/referencias-exames/exame41-mapeamento.md, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-12-03
-- Pedido: reescrever as 25 perguntas e explicações do Exame 41 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
-- Onde mexer: `data/exames/exame41.js` e `docs/referencias-exames/exame41-mapeamento.md`.
-- Medir antes e depois: `node scripts/auditar-estilo.js 41`.
-- Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
-- Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
-
-
 ## DADOS-069 — Reformular o Exame 42 (situações, sem artigos)
 - Estado: LIVRE
 - Pedido: reescrever as 25 perguntas e explicações do Exame 42 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
