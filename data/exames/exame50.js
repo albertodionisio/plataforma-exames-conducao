@@ -27,7 +27,7 @@ window.EXAMES[50] = [
       "Apenas as regras internas da seguradora do veículo.",
       "O regulamento municipal, em qualquer circunstância.",
       "As regras escolhidas livremente pelo agente fiscalizador.",
-      "O regime geral das infracções, sem afastar a legislação rodoviária aplicável."
+      "O regime geral das infracções, subsidiariamente."
     ],
     "correta": 3,
     "explicacao": "As contravenções são reguladas pela legislação rodoviária aplicável e, quando necessário, pelo regime geral das infracções."
@@ -42,7 +42,7 @@ window.EXAMES[50] = [
       "Apenas como contravenção, em qualquer situação.",
       "Somente com uma advertência verbal.",
       "Apenas com a sanção administrativa mais baixa.",
-      "A título de crime, sem prejuízo da sanção contravencional."
+      "A título de crime."
     ],
     "correta": 3,
     "explicacao": "Quando o mesmo facto constitui crime e contravenção, a punição é feita a título de crime, sem afastar a sanção prevista para a contravenção."
@@ -237,7 +237,7 @@ window.EXAMES[50] = [
       "Um ano.",
       "Dois anos.",
       "Cinco anos.",
-      "Três anos."
+      "Quatro anos."
     ],
     "correta": 2,
     "explicacao": "Após a cassação, não pode ser concedido novo título de condução de veículos a motor durante cinco anos."
@@ -295,7 +295,7 @@ window.EXAMES[50] = [
     "imagem": null,
     "opcoes": [
       "Sempre ao proprietário, sem qualquer excepção.",
-      "Ao titular do documento do veículo, nos termos legais.",
+      "Ao titular do documento do veículo.",
       "Exclusivamente à autoridade que fiscalizou o veículo.",
       "Apenas à seguradora do veículo."
     ],
@@ -326,7 +326,7 @@ window.EXAMES[50] = [
     "opcoes": [
       "Para permitir a venda do veículo.",
       "Para actualizar a morada do titular.",
-      "Para cumprir a cassação, proibição ou inibição.",
+      "Para cumprir a sanção aplicada.",
       "Para transferir a propriedade do automóvel."
     ],
     "correta": 2,
@@ -369,7 +369,7 @@ window.EXAMES[50] = [
     "enunciado": "Uma autoridade prepara uma decisão que aplica multa e sanção acessória a um condutor. Que elementos essenciais deve incluir?",
     "imagem": null,
     "opcoes": [
-      "Apenas o valor da multa e a matrícula do veículo.",
+      "Apenas o valor da multa, a matrícula e a data da infracção, sem indicar os factos nem as provas.",
       "Identificação, factos, provas, normas, sanções e custas.",
       "Somente a assinatura do agente autuante.",
       "Apenas a data e o local da infracção."
