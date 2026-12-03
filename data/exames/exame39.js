@@ -288,18 +288,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 18,
-    "tema": "Paragem obrigatória em todas as vias",
+    "tema": "Cedência ao sair de parque de estacionamento",
     "dificuldade": "difícil",
-    "enunciado": "Vários condutores chegam quase ao mesmo tempo a um cruzamento onde todas as entradas têm sinal de paragem obrigatória. Como se determina a ordem de passagem?",
+    "enunciado": "Um condutor sai de um parque de estacionamento para entrar numa estrada onde já circulam outros veículos. Quem deve ceder passagem antes de entrar na via pública?",
     "imagem": null,
     "opcoes": [
-      "Pela dimensão dos veículos.",
-      "Pela velocidade com que chegaram.",
-      "Pela preferência do veículo que vem da esquerda.",
-      "Pela ordem sucessiva de chegada."
+      "O veículo que já circula na estrada, porque tem de reduzir a velocidade.",
+      "O veículo que se aproxima pela esquerda, mesmo que já circule na via pública.",
+      "O veículo que estiver mais próximo da saída do parque, independentemente do sentido.",
+      "O condutor que sai do parque de estacionamento, antes de entrar na via pública."
     ],
     "correta": 3,
-    "explicacao": "Quando todas as vias têm sinal de paragem obrigatória, a passagem é feita pela ordem sucessiva de chegada dos veículos. Não avance apenas por considerar que chegou primeiro; confirme a sequência e a segurança."
+    "explicacao": "Quem sai de um parque de estacionamento, posto de abastecimento, prédio ou caminho particular deve deixar passar os veículos que já circulam na via. Só deve entrar quando puder fazê-lo em segurança."
   },
   {
     "numero": 19,
@@ -318,18 +318,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 20,
-    "tema": "Cedência de passagem na rotunda",
+    "tema": "Cedência de passagem na entrada de rotunda",
     "dificuldade": "difícil",
-    "enunciado": "Ao aproximar-se de uma rotunda, um condutor encontra veículos a circular no interior. Quem deve ceder passagem?",
+    "enunciado": "Um condutor aproxima-se de uma rotunda e observa vários veículos a circular no seu interior. Que deve fazer antes de entrar para não obrigar os outros a travar?",
     "imagem": null,
     "opcoes": [
-      "O condutor que pretende entrar na rotunda.",
-      "O veículo que já circula na rotunda, porque vai sair.",
-      "O veículo de maior dimensão, independentemente da posição.",
-      "O condutor que chegou primeiro à aproximação da rotunda."
+      "Ceder passagem aos veículos que já circulam no interior da rotunda.",
+      "Entrar primeiro, porque quem chega à entrada tem sempre prioridade.",
+      "Acelerar para ocupar a primeira saída antes dos outros veículos.",
+      "Parar apenas se um veículo que já circula buzinar."
     ],
     "correta": 0,
-    "explicacao": "O condutor que entra numa rotunda deve ceder passagem aos veículos que já circulam no seu interior. Deve aguardar por uma oportunidade segura antes de entrar."
+    "explicacao": "Ao aproximar-se de uma rotunda, o condutor deve deixar passar os veículos que já circulam no seu interior. Só deve entrar quando houver espaço seguro, sem obrigar os outros a travar ou desviar-se."
   },
   {
     "numero": 21,
