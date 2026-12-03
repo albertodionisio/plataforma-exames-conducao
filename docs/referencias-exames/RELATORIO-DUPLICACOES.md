@@ -2,7 +2,7 @@
 
 **Data:** 03-12-2026  
 **Âmbito:** 51 exames × 25 perguntas = 1.275 perguntas.  
-**Evidência CI:** GitHub Actions `Validar exames`, run `47096194546`, SUCCESS.
+**Evidência CI:** GitHub Actions `Validar exames`, run `47097536373`, SUCCESS.
 
 ## Resultado automatizado
 
