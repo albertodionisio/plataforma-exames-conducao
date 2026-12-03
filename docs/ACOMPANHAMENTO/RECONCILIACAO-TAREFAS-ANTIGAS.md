@@ -64,3 +64,31 @@ A reconciliação documental identificou quatro situações:
 5. Manter DADOS-086 em curso até a lista actual de candidatos estar reconciliada par a par com o relatório.
 
 **Conclusão:** a auditoria identificou e documentou as divergências, mas não removeu em massa tarefas antigas. A actualização individual de entradas que ainda tenham reservas activas deve ocorrer quando as respectivas sessões as libertarem ou quando o proprietário autorizar expressamente a alteração. Nenhum conteúdo de exame foi modificado nesta reconciliação.
+
+
+## Segunda passagem — verificação individual e limites de edição (03-12-2026)
+
+### Evidências adicionais verificadas
+
+- **DADOS-019 / Exame 18:** `data/exames/exame18.js` existe e declara `window.EXAMES[18]`; o mapa `docs/referencias-exames/exame18-mapeamento.md` identifica explicitamente DADOS-019 e Exame 18. A nota de estado que diz «`exame25.js` ligado em `index.html`» é incompatível com o próprio título da tarefa e com o mapa. A referência a `exame25.js` deve ser tratada como erro de transcrição, não como prova de que o Exame 18 foi carregado. A confirmação do carregamento no catálogo deve ser feita separadamente; esta auditoria não altera o ficheiro de integração.
+- **DADOS-025 / Exame 24:** o registo antigo «imagens e integração pendentes» está desactualizado. A auditoria estrutural anterior confirmou 25 associações de imagem para o Exame 24; isso corrige a descrição de ausência de associações, mas não confirma a qualidade/correspondência visual. Manter essa validação para a etapa final de sinais.
+- **DADOS-084:** o estado «EM VALIDAÇÃO» com último sinal de 01-12 não reflecte os resultados CI registados no próprio bloco: 1.275 origens únicas, 25 perguntas por exame, determinismo, quotas e compatibilidade de tentativas antigas. A implementação e a validação automatizada estão concluídas segundo essa evidência; não confundir com a recuperação da sequência original do APK nem com a validação visual.
+- **DADOS-001:** o registo já inclui uma instrução explícita para não alterar tarefas/ficheiros reservados por outras sessões. As 25 imagens do Exame 2 estão presentes; a questão G13/Q13 e a classificação semântica continuam separadas. Não reabrir a integração das imagens.
+- **DADOS-002:** o próprio registo contém reconciliação de 03-12 a confirmar mapa existente, 25 perguntas e 25 imagens; a antiga nota «falta o mapa» está superada. As dúvidas de duplicação permanecem no âmbito DADOS-086.
+- **DADOS-006:** 11/25 imagens associadas; as outras 14 referências de origem não devem ser apresentadas como 14 imagens já integradas. A associação/correspondência foi expressamente adiada para o final da Fase 2.
+- **DADOS-013 a DADOS-015 e DADOS-019 a DADOS-030:** os apontamentos mais recentes incluem várias alterações de perguntas, mas algumas linhas ainda dizem CI pendente apesar de haver registo posterior do run 47111948567 SUCCESS para alterações específicas. Não marcar o exame inteiro como concluído por isso: actualizar apenas a evidência do CI por alteração e manter dúvidas concretas (por exemplo E14Q5, E21Q21, E23Q8, E24Q20, E26Q1) até confirmação da respectiva execução no run indicado.
+
+### Bloqueio de edição identificado
+
+A entrada **DADOS-086** declara expressamente como ficheiros reservados `data/exames/PENDENTE.md` e `HISTORICO.md`, além dos 30 ficheiros de exames, mapas e relatório/script de duplicações. Por isso, apesar de a reconciliação ter identificado correcções concretas, esta sessão não pode editar agora o ficheiro `data/exames/PENDENTE.md` nem `HISTORICO.md` sem violar a reserva activa. Não foram removidas tarefas, alteradas reservas nem reescritos estados nesse ficheiro.
+
+### Alterações exactas a aplicar quando DADOS-086 libertar os ficheiros
+
+1. DADOS-019: corrigir a nota que menciona `exame25.js`; o ficheiro e mapa correspondentes são do Exame 18. Só afirmar que está ligado no catálogo depois de confirmar a inclusão efectiva de `exame18.js` em `index.html`.
+2. DADOS-025: substituir «imagens e integração pendentes» por «25 associações de imagem presentes no código; validação visual adiada para o final da Fase 2».
+3. DADOS-084: actualizar para «implementação e CI automatizado concluídos; confirmação visual/funcional do proprietário pendente, se aplicável». Preservar a ressalva de que a redistribuição determinística não prova a sequência histórica original do APK.
+4. DADOS-001 e DADOS-002: retirar apenas notas ultrapassadas sobre imagens/mapa em falta, preservando as reservas e as dúvidas específicas de conteúdo/sinais.
+5. DADOS-013 a DADOS-030: substituir estados genéricos por critérios concretos e referências de CI que efectivamente cobrem a última alteração; não inferir conclusão integral de um exame a partir de um teste estrutural.
+6. Não alterar DADOS-034, DADOS-039, DADOS-079, DADOS-080, DADOS-082 ou DADOS-086 nesta limpeza; as reservas/adiamentos continuam vigentes.
+
+**Resultado desta passagem:** reconciliação individual mais precisa e lista exacta de correcções preparada. A actualização física do registo de tarefas antigas permanece bloqueada pela reserva explícita DADOS-086; não foi simulada como concluída.
