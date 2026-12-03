@@ -16,7 +16,7 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 ### Experiência Web e documentos — estado de validação
 
 - **FE-001 — Responsividade Web — validação visual do proprietário confirmada; encerramento documental ainda pendente.** O proprietário confirmou que verificou a versão Web no telemóvel em vertical e horizontal e que estava correcta. Não declarar a tarefa formalmente concluída até reconciliar os critérios detalhados e actualizar `PENDENTE.md`, auditoria e histórico.
-- **GER-031 — Leitor interno dos Sinais — implementação técnica feita; validação do proprietário pendente.** A solução WebP progressiva substituiu a dependência principal do PDF.js para apresentação no telemóvel; falta confirmação no Android Preview.
+- **GER-031 — Leitores internos dos Sinais e do Código da Estrada — CONCLUÍDA (2026-12-03).** O proprietário confirmou que ambos os leitores já tinham sido validados anteriormente. A pendência foi retirada de `PENDENTE.md`. Esta conclusão não inclui a integração/redistribuição de sinais nas perguntas dos exames, que permanece adiada para o final da Fase 2.
 
 ### Exames, sinais e distribuição — entregas técnicas em validação
 
