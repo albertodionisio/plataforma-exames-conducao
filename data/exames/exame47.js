@@ -374,7 +374,7 @@ window.EXAMES[47] = [
     "numero": 24,
     "tema": "Robot A74",
     "dificuldade": "média",
-    "enunciado": "O Regulamento inclui o robot da imagem entre os dispositivos complementares de sinalização temporária. Em que contexto deve ser entendido?",
+    "enunciado": "Durante os trabalhos na via, a equipa instala o robot A74 da imagem. Como deve o condutor interpretar esse dispositivo?",
     "imagem": {
       "descricao": "Robot de sinalização: figura com capa amarela a segurar um disco vermelho",
       "src": "public/sinais/temp-A74-robot.png"
