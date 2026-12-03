@@ -149,19 +149,19 @@ window.EXAMES[30] = [
     "numero": 9,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Pode conduzir um automóvel ligeiro com reboque a carta de condução da categoria B?",
+    "enunciado": "Que características definem um automóvel ligeiro que pode ser conduzido com carta da categoria B?",
     "imagem": {
       "src": "public/exames/exame30/exame30_9.jpg",
       "descricao": "Imagem original da pergunta 9 do Exame 30"
     },
     "opcoes": [
-      "Sim, desde que o peso bruto do reboque não exceda 750kg.",
-      "Não, é necessária a da categoria C1E.",
-      "Sim, desde que o peso bruto do reboque não exceda 3500kg.",
-      "Não, é necessária a da categoria G."
+      "Peso bruto até 3 500 kg e lotação não superior a nove lugares, incluindo o condutor.",
+      "Peso bruto superior a 3 500 kg, independentemente da lotação.",
+      "Peso bruto até 3 500 kg e lotação superior a nove lugares.",
+      "Peso bruto até 4 500 kg e lotação não superior a nove lugares."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Sim, desde que o peso bruto do reboque não exceda 750kg. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Os automóveis ligeiros têm peso bruto até 3 500 kg e lotação não superior a nove lugares, incluindo o condutor (art. 109.º, n.º 1, al. a)). A carta B habilita a conduzir automóveis ligeiros (art. 127.º, n.º 1)."
   },
   {
     "numero": 10,
