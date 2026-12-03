@@ -17,7 +17,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 5 | Velocidade de motociclos simples | Limites gerais dentro e fora das localidades | A | imagens/exame23/exame23_5.jpg | Revista | Art. 33.º, n.º 1 — 50 km/h dentro e 90 km/h fora das localidades. Reformulada para não repetir os limites dos automóveis ligeiros em E17Q17. |
 | 6 | Comprovativo de seguro obrigatório | Durante uma fiscalização, que documento comprova que a apólice de responsabilidade civil está em vigor? | D | imagens/exame23/exame23_6.jpg | Pendente | Reformulada; art. 157.º do Código da Estrada e Decreto n.º 47/2005. Imagem original preservada. |
 | 7 | Segurança do sistema de travagem | Nível do líquido dos travões abaixo da marca MIN | A | imagens/exame23/exame23_7.jpg | Revista | Reformulada para avaliar a decisão perante nível baixo; verificar a causa e garantir a segurança antes de continuar. Distingue-se da manutenção periódica/substituição do fluido em E25Q8. |
-| 8 | Comportamento, prevenção e segurança | Para os condutores de transporte de serviço público ou de carga perigosa, quando em exercício, a taxa de álcool deve ser de: | B | imagens/exame23/exame23_8.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
+| 8 | Limite de álcool para condutores em geral | A partir de que taxa de álcool no ar expirado um condutor é considerado sob influência de álcool? | B | imagens/exame23/exame23_8.jpg | Revista | 0,3 mg/l no ar expirado (art. 81.º, n.º 3); os condutores profissionais em serviço têm limite 0,0 mg/l (art. 81.º, n.º 4), em E13Q7. |
 | 9 | Condução em nevoeiro | Ao circular com nevoeiro intenso, que atitude deve adoptar o condutor? | A | imagens/exame23/exame23_9.jpg | Revista | Reduzir velocidade, aumentar distância de segurança e usar luzes adequadas, evitando máximos (art. 61.º, n.º 1). Diferencia-se da pergunta específica sobre luzes de estrada em E21Q19. |
 | 10 | Sinalização e regras da via | O que indica o sinal? | A | imagens/exame23/exame23_10.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
 | 11 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame23/exame23_11.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. Enunciado repetido assinalado na extracção. |
@@ -54,3 +54,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 **Actualização 03-12-2026:** E23Q9 reformulada para avaliar o comportamento geral em nevoeiro, mantendo E21Q19 como pergunta específica sobre a utilização de máximos. Imagem preservada.
+
+
+**Actualização 03-12-2026:** E23Q8 passou a avaliar o limite geral de 0,3 mg/l (art. 81.º, n.º 3), distinguindo-se do limite de 0,0 mg/l dos condutores profissionais em E13Q7.
