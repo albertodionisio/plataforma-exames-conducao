@@ -55,7 +55,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: prioridade de passage
 | 19 | Passagens de nível | média | Não entrar com as protecções atravessadas ou em movimento | art. 67.º, n.º 2 | 27 | situação prática | `public/sinais/D67-cancela-pdf.png` |
 | 20 | Passagens de nível | difícil | Atravessar passagem sem protecção nem sinalização só depois de verificar | art. 67.º, n.º 3 | 27 | situação prática | nenhuma |
 | 21 | Peões | média | Deixar passar peões que já iniciaram a travessia, com o sinal verde | art. 106.º, n.º 2 | 42 | situação prática | `public/sinais/temp-semaforo-tres-luzes.png` |
-| 22 | Peões | média | Parar para peões numa passagem não regulada | art. 106.º, n.º 3 | 42 | situação prática | nenhuma |
+| 22 | Atravessamento seguro da faixa pelo peão | média | Verificar a distância e a velocidade dos veículos antes de iniciar a travessia | art. 104.º, n.º 1 | 41 | situação prática | nenhuma |
 | 23 | Peões | média | Reduzir ou parar para peões ao mudar de direcção | art. 106.º, n.º 4 (com art. 39.º, n.º 1, al. f)) | 43 e 14 | situação prática | nenhuma |
 | 24 | Peões | média | Dar prioridade a peão com deficiência visual e bengala | art. 106.º, n.º 1 (com art. 39.º, n.º 1, al. g)) | 42 e 14 | situação prática | nenhuma |
 | 25 | Hierarquia da sinalização | difícil | Saber que a sinalização temporária prevalece sobre os sinais verticais | art. 14.º, n.os 1 e 2 | 5 | situação prática | nenhuma |
