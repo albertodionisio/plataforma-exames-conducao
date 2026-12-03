@@ -18,7 +18,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: acidentes, dever de 
 | 6 | Triângulo durante o dia | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Ver explicação da pergunta |
 | 7 | Triângulo à noite | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Ver explicação da pergunta |
 | 8 | Distância do triângulo | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 91.º, n.º 3 |
-| 9 | Visibilidade do triângulo | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 91.º, n.º 3 |
+| 9 | Distância de colocação do triângulo | Colocar o sinal de pré-sinalização a pelo menos 30 m, à frente e à retaguarda | Art. 91.º, n.º 3 |
 | 10 | Colete reflectivo | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 91.º, n.º 5 |
 | 11 | Impossibilidade de colocar triângulo | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Ver explicação da pergunta |
 | 12 | Identificação após acidente | Aplicar o procedimento de segurança, identificação, assistência ou comunicação após acidente. | Art. 92.º, n.º 1 |
