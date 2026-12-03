@@ -1,0 +1,54 @@
+# Exame 1 — mapa de rastreabilidade
+
+**Estado:** mapa inicial de rastreabilidade criado em 03-12-2026 durante a reconciliação de tarefas. Não constitui certificação jurídica nem validação visual das imagens.
+
+## Fonte de origem
+- APK: Codigo_e_Sinais_de_Transito_1_1.apk
+- Dados extraídos: original/extraido/exame1.json
+- SHA-256 do APK registado no extracto: 95d90835006bb68cdc6ed6093ef9a0a843d0632ed81810aa7722ab46dabc1da2
+- O extracto contém 25 perguntas, na ordem original do Exame 1.
+
+## Estado factual no código
+- Ficheiro ESTRADA: data/exames/exame1.js (25 perguntas).
+- A aplicação carrega o exame pelo catálogo.
+- O ficheiro actual tem associações de imagem em 12 das 25 perguntas; as restantes 13 têm imagem nula. A ausência no código não prova que a imagem original não deva ser usada: comparar cada pergunta com o extracto APK e classificar a imagem como fotografia, sinal, esquema ou sem imagem.
+- A integração/redistribuição de sinais e imagens permanece adiada para o final da Fase 2. Este mapa não altera imagens.
+
+## Mapa das 25 perguntas
+
+| Nº | Enunciado original APK | Enunciado ESTRADA | Chave APK | Chave ESTRADA | Imagem original APK | Imagem actual ESTRADA | Base legal |
+|---:|---|---|:---:|:---:|---|---|---|
+| 1 | O sinal indica: | Observe o sinal. O que deve o condutor esperar mais à frente? | B | D | imagens/exame1/exame1_1.jpg | public/sinais/A17-controlo-policial-por-pirilampos.svg | A validar |
+| 2 | Os automóveis classificam-se em:  | Os automóveis classificam-se em: | A | A | imagens/exame1/exame1_2.jpg | public/cenas/pergunta-02-rua-ligeiros-e-camiao.jpg | A validar |
+| 3 | É aconselhável viajar à noite para evitar a fadiga? | Para evitar a fadiga numa viagem, é aconselhável viajar de noite? | A | A | imagens/exame1/exame1_3.jpg | public/cenas/pergunta-03-estrada-de-noite.jpg | A validar |
+| 4 | O que indica o sinal de informação? | O que indica o sinal da imagem? | A | C | imagens/exame1/exame1_4.jpg | public/sinais/G11-sinal-pdf-600dpi.png | A validar |
+| 5 | Que veículo deve retroceder para dar passagem ao outro, numa passagem estreita sem sinalização onde não seja possível efectuar o cruzamento? | Numa passagem estreita sem sinalização, onde dois veículos não conseguem cruzar-se, qual deles deve recuar para dar passagem ao outro? | C | D | imagens/exame1/exame1_5.jpg | Sem imagem no código | A validar |
+| 6 | Deve utilizar-se as luzes de perigo... | Quando se devem usar as luzes de perigo (os quatro piscas)? | C | C | imagens/exame1/exame1_6.jpg | Sem imagem no código | A validar |
+| 7 | O que indica a marca rodoviária branca? | Observe as faixas pintadas na estrada. O que indicam? | C | C | imagens/exame1/exame1_7.jpg | public/cenas/pergunta-07-lomba-com-faixas.jpg | A validar |
+| 8 | Atirar do veículo ou abandonar na via objectos ou substâncias, constitui contravenção: | Atirar objetos ou substâncias do veículo, ou abandoná-los na via, constitui que tipo de contravenção? | C | A | imagens/exame1/exame1_8.jpg | Sem imagem no código | A validar |
+| 9 | Entende-se por visibilidade reduzida ou insuficiente, quando o condutor não possa avistar a faixa de rodagem em toda a sua largura numa extensão de:? | Há visibilidade reduzida quando o condutor não consegue avistar a faixa de rodagem, em toda a sua largura, numa extensão de pelo menos: | A | B | imagens/exame1/exame1_9.jpg | Sem imagem no código | A validar |
+| 10 | O que indica o sinal? | O que indica o sinal da imagem? | B | C | imagens/exame1/exame1_10.jpg | public/sinais/E1-sinal-pdf-600dpi.png | A validar |
+| 11 | Uma das consequências de aumentar a velocidade, é que... | Uma das consequências de aumentar a velocidade é que: | B | B | imagens/exame1/exame1_11.jpg | Sem imagem no código | A validar |
+| 12 | O trânsito de veículos ou de animais é feito... | Em Moçambique, o trânsito de veículos e de animais faz-se: | C | C | imagens/exame1/exame1_12.jpg | Sem imagem no código | A validar |
+| 13 | Numa auto-estrada, pode-se inverter o sentido de marcha? | Numa autoestrada, pode inverter-se o sentido de marcha? | B | A | imagens/exame1/exame1_13.jpg | Sem imagem no código | A validar |
+| 14 | O que indica o sinal | O que indica o sinal da imagem? | A | D | imagens/exame1/exame1_14.jpg | public/sinais/N21-paragem-proibida-substancias-perigosas.png | A validar |
+| 15 | Que comunica o condutor aos outros utentes da via? | O condutor da imagem estende o braço pela janela e move-o para cima e para baixo, com a palma da mão virada para baixo. O que comunica aos outros utentes? | C | D | imagens/exame1/exame1_15.jpg | public/cenas/pergunta-15-braco-do-condutor.jpg | A validar |
+| 16 | O que indica o sinal? | O que indica o sinal de perigo da imagem? | B | A | imagens/exame1/exame1_16.jpg | public/sinais/D16-ponte-movel.png | A validar |
+| 17 | O que indica o sinal? | O que indica o sinal da imagem? | A | A | imagens/exame1/exame1_17.jpg | public/sinais/H4-pre-advertencia-direccao-de-saida.png | A validar |
+| 18 | Considera-se morte por acidente de viação: | Considera-se morte por acidente de viação: | A | D | imagens/exame1/exame1_18.jpg | Sem imagem no código | A validar |
+| 19 | Os peões, para atravessar a faixa de rodagem... | Os peões, para atravessar a faixa de rodagem: | D | C | imagens/exame1/exame1_19.jpg | Sem imagem no código | A validar |
+| 20 | Nos veículos de mercadorias, a carga deve ser dispostas de modo a que: | Nos veículos de mercadorias, a carga deve ser disposta de modo a: | C | B | imagens/exame1/exame1_20.jpg | Sem imagem no código | A validar |
+| 21 | O que indica o sinal? | O que indica o sinal da imagem? | B | C | imagens/exame1/exame1_21.jpg | public/sinais/E47-sinal-pdf-600dpi.png | A validar |
+| 22 | É proibido ultrapassar: | É proibido ultrapassar: | D | A | imagens/exame1/exame1_22.jpg | Sem imagem no código | A validar |
+| 23 | Os automóveis pesados de passageiros, fora das localidades, não devem exceder a velocidade instantânea de:? | Fora das localidades, os automóveis pesados de passageiros não devem exceder a velocidade de: | C | A | imagens/exame1/exame1_23.jpg | Sem imagem no código | A validar |
+| 24 | Todos os condutores de veículos ou animais são obrigados a... | Todos os condutores de veículos ou de animais são obrigados a: | C | A | imagens/exame1/exame1_24.jpg | Sem imagem no código | A validar |
+| 25 | O que indica o sinal? | O que indica o sinal da imagem? | C | B | imagens/exame1/exame1_25.jpg | public/sinais/N34-via-com-portagem.png | A validar |
+
+## Pendências da revisão
+1. Confirmar juridicamente cada resposta face ao Código da Estrada e ao Regulamento de Sinais de Trânsito; não assumir que a chave do APK está correcta.
+2. Rever a coerência entre enunciado, alternativa correcta e explicação.
+3. Classificar as 13 perguntas sem imagem no código e confirmar a correspondência das 12 imagens existentes com o recurso original.
+4. Comparar as competências com os restantes 50 exames e registar duplicações reais, repetições semânticas e falsos positivos.
+5. Actualizar a coluna «Base legal» pergunta a pergunta após verificação documental; não inventar artigos.
+
+**Nota:** as colunas de chave e imagem são uma comparação estrutural com o extracto e o código actuais. A validação pedagógica, jurídica, semântica e visual continua em curso na revisão global dos 51 exames.
