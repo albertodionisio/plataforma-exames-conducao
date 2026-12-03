@@ -149,15 +149,15 @@ window.EXAMES[14] = [
     "numero": 9,
     "tema": "Primeiros socorros",
     "dificuldade": "média",
-    "enunciado": "Que deve fazer perante um ferido que tenha uma forte hemorragia na perna?",
+    "enunciado": "Num acidente, uma pessoa apresenta hemorragia externa intensa numa perna. Qual deve ser a primeira medida de socorro?",
     "opcoes": [
-      "Pôr pomada na ferida",
-      "Deve sempre fazer um torniquete na perna lesionada",
-      "Cobrir a ferida e levantar-lhe a perna para conduzir a hemorragia",
-      "Dar água à vítima e pedir-lhe que caminhe."
+      "Aplicar pressão directa sobre a ferida com um pano ou penso e pedir ajuda de emergência.",
+      "Aplicar pomada e pedir à vítima que caminhe.",
+      "Fazer sempre um torniquete, mesmo sem formação.",
+      "Elevar a perna sem comprimir a ferida."
     ],
-    "correta": 2,
-    "explicacao": "Perante uma hemorragia forte na perna, a opção indicada é cobrir a ferida e elevar a perna, sem improvisar procedimentos que possam agravar a lesão.",
+    "correta": 0,
+    "explicacao": "A primeira medida é exercer pressão directa sobre a ferida para controlar a hemorragia e activar ajuda de emergência. Um torniquete só deve ser considerado em hemorragia grave de um membro que não se controla com pressão directa, de acordo com a formação e os recursos disponíveis.",
     "imagem": {
       "descricao": "Imagem original da pergunta 9 do Exame 14",
       "src": "public/exames/exame14/exame14_9.jpg"
@@ -185,15 +185,15 @@ window.EXAMES[14] = [
     "numero": 11,
     "tema": "Sono e condução",
     "dificuldade": "fácil",
-    "enunciado": "O condutor deve ter atenção que, se tem problemas de sono...?",
+    "enunciado": "Um condutor tem problemas de sono frequentes. Que efeito podem ter na condução?",
     "opcoes": [
-      "Não se encontra em perfeitas condições para conduzir",
-      "É aconselhável tomar bastante substâncias estimulantes para ficar acordado",
-      "Deve dormir mais horas para conduzir",
-      "O seu estado não tem influência na condução"
+      "Melhoram a concentração durante viagens longas.",
+      "Não alteram a capacidade de atenção.",
+      "Podem reduzir a atenção e aumentar o risco de acidente.",
+      "Só provocam cansaço depois de terminar a viagem."
     ],
-    "correta": 0,
-    "explicacao": "Problemas de sono significam que o condutor não se encontra em condições ideais para conduzir. Deve descansar antes de prosseguir.",
+    "correta": 2,
+    "explicacao": "Os problemas de sono podem diminuir a atenção e a vigilância, atrasar as reacções e aumentar o risco de acidente. O condutor deve assegurar que está apto antes de conduzir.",
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 14",
       "src": "public/exames/exame14/exame14_11.jpg"
@@ -329,15 +329,15 @@ window.EXAMES[14] = [
     "numero": 19,
     "tema": "Categorias de carta de condução",
     "dificuldade": "fácil",
-    "enunciado": "Que veículos podem conduzir as pessoas que só possuam a carta de condução da categoria B?",
+    "enunciado": "Um condutor com carta da categoria B pretende rebocar um atrelado. Em que condições pode fazê-lo?",
     "opcoes": [
-      "Todos",
-      "Automóveis ligeiros",
-      "Automóveis pesados de mercadorias ou de passageiros",
-      "Motociclos com ou sem carro"
+      "Com qualquer reboque, desde que o automóvel tenha potência suficiente.",
+      "Com reboque até 750 kg, ou acima disso se cumprir os limites legais de tara e peso bruto do conjunto.",
+      "Apenas com reboques destinados ao transporte de mercadorias.",
+      "Com qualquer peso, desde que a viagem seja dentro da localidade."
     ],
     "correta": 1,
-    "explicacao": "A carta de condução da categoria B permite conduzir automóveis ligeiros, nos termos indicados na pergunta.",
+    "explicacao": "A categoria B permite reboque até 750 kg de peso bruto. Se o reboque exceder 750 kg, o seu peso bruto não pode ser superior à tara do automóvel e o peso bruto do conjunto não pode exceder 3 500 kg.",
     "imagem": {
       "descricao": "Imagem original da pergunta 19 do Exame 14",
       "src": "public/exames/exame14/exame14_19.jpg"
