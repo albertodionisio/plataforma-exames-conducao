@@ -272,7 +272,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 **Reconciliação:** as 25 imagens já estão associadas no código e o exame está carregado no catálogo. A antiga pendência de integração está obsoleta; não repetir a integração. A validação visual final de sinais/imagens fica adiada para o final da Fase 2.
 
-**Actualização 03-12-2026 — duplicações:** E25Q20 foi reformulada para testar a posição de aproximação à direita e o trajecto mais curto numa via de sentido único (art. 45.º, n.º 3); distingue-se da aproximação ao eixo em via de dois sentidos (E33Q14), da cedência a veículos em sentido contrário (E33Q13) e da segurança geral da manobra (E35Q22). Imagem preservada; mapa actualizado. A revisão completa do Exame 25 continua aberta.
+**Actualização 03-12-2026 — duplicações:** E25Q20 foi reformulada para testar a cedência de passagem a peões que já iniciaram a travessia da via de destino quando o condutor vira à direita (art. 39.º, n.º 1, al. f)); distingue-se das perguntas sobre posição e segurança geral da mudança de direcção. Imagem preservada; mapa actualizado. A revisão completa do Exame 25 continua aberta.
 
 ## DADOS-027 — Exame 26
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
