@@ -29,7 +29,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 13 | Ausência de passagem próxima | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.ºs 1 e 3 |
 | 14 | Paragem na faixa | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 4 |
 | 15 | Peão já iniciou a travessia | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 2 |
-| 16 | Passagem sem semáforo nem agente | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 3 |
+| 16 | Peões ao mudar de direcção | Ceder passagem aos peões que atravessam a via em que o condutor vai entrar | Art. 106.º, n.º 4 |
 | 17 | Mudança de direcção e peões | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 4 |
 | 18 | Peão com deficiência visual | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 1 |
 | 19 | Aproximação de passagem pedonal | Aplicar a regra legal ao cenário descrito. | Art. 32.º, n.º 1, al. i) |
