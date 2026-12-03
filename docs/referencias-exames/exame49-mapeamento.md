@@ -49,7 +49,7 @@ As posições não seguem sequência cíclica e a resposta correcta não é sist
 Todas as perguntas usam `imagem: null`. Os cenários são descritos por texto e não exigem imagens.
 
 ## Revisão normativa e limitações
-As perguntas foram confrontadas com o Código da Estrada disponibilizado pelo INATRO. Os limites numéricos de velocidade não foram repetidos para evitar depender de quadros que podem ser alterados por sinalização ou regulamentação específica. As perguntas 3 e 22–25 foram reformuladas para reduzir a sobreposição directa com o Exame 36, acrescentando regras sobre sinais sonoros, marcha lenta, ruído, emissões e substituição de sinais sonoros por luminosos. A definição de visibilidade reduzida de 50 m consta do art. 28.º; o uso de luzes, acessórios de segurança e aparelhos foi limitado ao texto dos arts. 60.º, 61.º, 87.º e 89.º.
+Em 03-12-2026, as 25 perguntas e explicações foram reformuladas como situações de condução, sem artigos ou citações de diplomas no texto apresentado ao candidato; a rastreabilidade normativa permanece neste mapa. A Q2 foi alterada para avaliar a decisão segura de não conduzir depois de consumir álcool, usando a recomendação pública do INATRO, e deixou de repetir o limiar legal abordado no Exame 8. As restantes perguntas mantêm as referências legais específicas indicadas na tabela.
 
 Esta revisão não substitui formação prática nem parecer jurídico. Em situação real, a condução deve ser adaptada à segurança e às instruções das autoridades.
 
