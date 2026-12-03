@@ -451,9 +451,15 @@
     var fim = subscriptionData.graceUntil || subscriptionData.endsAt;
     var inicioMs = inicio && typeof inicio.toMillis === "function" ? inicio.toMillis() : Date.parse(inicio);
     var fimMs = fim && typeof fim.toMillis === "function" ? fim.toMillis() : Date.parse(fim);
-    return Number.isFinite(fimMs) && fimMs > Date.now() &&
-      (!Number.isFinite(inicioMs) || inicioMs <= Date.now()) &&
-      Number(subscriptionData.exams || 0) >= Number(n);
+    if (!Number.isFinite(fimMs) || fimMs <= Date.now() ||
+        (Number.isFinite(inicioMs) && inicioMs > Date.now())) return false;
+    var limiteExames = Number(subscriptionData.exams || 0);
+    if (subscriptionData.planCode === "monthly_full" || subscriptionData.planCode === "weekly_full") {
+      limiteExames = Math.max(limiteExames, 51);
+    } else if (subscriptionData.planCode === "monthly_basic" || subscriptionData.planCode === "weekly_basic") {
+      limiteExames = Math.max(limiteExames, 25);
+    }
+    return limiteExames >= Number(n);
   }
   function pararRelogio() {
     if (timer !== null) { clearInterval(timer); timer = null; }

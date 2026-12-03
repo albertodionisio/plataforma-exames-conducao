@@ -12,6 +12,7 @@ assert.ok(appSource.includes('versao === 2 ? window.EXAMES && window.EXAMES[n] :
 assert.ok(appSource.includes("if (versao !== 1 && versao !== 2 && versao !== 3) versao = 2;"), "Resultados antigos sem versão devem continuar a usar o banco original.");
 assert.ok(appSource.includes("window.EXAMES_POR_ORIGEM_LEGADO"), "Tentativas DADOS-082 v3 devem reconstruir o banco original por origem.");
 assert.ok(appSource.includes("bancoLegado[id] || bancoActual[id]"), "Perguntas sem versão antiga específica devem usar o mapeamento de origem disponível.");
+assert.ok(appSource.includes('limiteExames = Math.max(limiteExames, 51);'), "Planos completos antigos devem manter acesso ao Exame 51.");
 
 (async function main() {
   class FakeApp {
