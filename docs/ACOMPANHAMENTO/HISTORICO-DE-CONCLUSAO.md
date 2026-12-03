@@ -1,3 +1,18 @@
+## DADOS-073 — Exame 46 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas contextualizadas; artigos mantidos no mapa. Corrigida a classificação do veículo de 3 700 kg para automóvel pesado.
+- Respostas A=6/B=6/C=6/D=7; auditor de estilo sem alertas. CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-077 — Exame 50 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de contravenções e procedimentos; artigos mantidos no mapa.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas. CI `Validar exames` run `47097536373` SUCCESS.
+
+## DADOS-078 — Exame 51 — CONCLUÍDA (2026-12-03)
+
+- 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa. Temas desalinhados e rastreabilidade das Q8, Q9, Q13 e Q15 corrigidos.
+- Respostas A=7/B=6/C=6/D=6; auditor de estilo sem alertas; falso positivo de «artigos» corrigido no auditor. CI `Validar exames` run `47097536373` SUCCESS.
+
 ## DADOS-071 — Exame 44 — CONCLUÍDA (2026-12-03)
 
 - 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa, não no texto do candidato.
