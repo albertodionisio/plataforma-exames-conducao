@@ -30,7 +30,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 18 | Veículos, ocupantes e deveres do condutor | O condutor, quando muda de direcção, tem que ceder passagem aos peões que estejam a atravessar a faixa de rodagem? | C | imagens/exame21/exame21_18.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 19 | Sinalização e regras da via | Em especial, à noite, com nevoeiro (cacimba), as luzes de estrada: | C | imagens/exame21/exame21_19.jpg | Pendente | Quatro alternativas na fonte. |
 | 20 | Sinalização e regras da via | Em condição de nevoeiro (cacimba), a velocidade segura a que circula: | B | imagens/exame21/exame21_20.jpg | Pendente | Quatro alternativas na fonte. |
-| 21 | Circulação e manobras | A luz indicadora de mudança de direcção à direita accionada ao iniciar uma ultrapassagem, só deve ser ligada... | A | imagens/exame21/exame21_21.jpg | Pendente | Quatro alternativas na fonte. |
+| 21 | Sinalização da manobra de ultrapassagem | Ao iniciar uma ultrapassagem, quando deve ser accionado o indicador de mudança de direcção à direita? | C | imagens/exame21/exame21_21.jpg | Revista | Deve ser accionado antes de mudar de via, com antecedência suficiente (art. 23.º, n.º 1); E29Q15 pergunta quando deve ser desligado. Correcção da chave original. |
 | 22 | Comportamento, prevenção e segurança | Quais são os princípios gerais de socorrismo? | A | imagens/exame21/exame21_22.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 23 | Comportamento, prevenção e segurança | Num acidente há feridos muito graves. Que deve fazer se não sabe como ajudar? | B | imagens/exame21/exame21_23.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 24 | Sinalização e regras da via | A definição de passeio é? | C | imagens/exame21/exame21_24.jpg | Pendente | Quatro alternativas na fonte. |
@@ -52,3 +52,6 @@ DADOS-079 (2026-11-22): a imagem G11 foi substituída pelo recorte vectorial do 
 
 
 **Actualização 03-12-2026:** E21Q13 passou a avaliar a colocação correcta do cinto de três pontos, diferenciando-se das consequências do uso incorrecto em E13Q12. Imagem preservada.
+
+
+**Correcção jurídica (03-12-2026):** E21Q21 tinha a chave incorrecta: «ligada» corresponde a antes de mudar de via (opção C), não a quando termina a mudança. E29Q15 mantém a pergunta sobre quando desligar o indicador.
