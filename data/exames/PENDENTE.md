@@ -293,6 +293,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 
 **Actualização 03-12-2026 — correcção jurídica:** E24Q25 passa a dizer «a menos de 5 metros das passagens», conforme art. 50.º, n.º 1, al. d), e não apenas «antes» da passagem. E24Q14/Q16 continuam a distinguir reboque acima de 750 kg e peso bruto.
 
+**Actualização 03-12-2026 — correcção jurídica E24Q20:** o enunciado foi delimitado a excesso de 20 km/h fora das localidades; a chave passou para «Leve», conforme art. 33.º, n.º 2. Foram retirados os valores de coima do texto do candidato e preservada a imagem. CI após esta alteração pendente.
 **Actualização 03-12-2026:** E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), diferenciando-se da cedência a veículos em sentido contrário em E11Q6. Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-026 — Exame 25
