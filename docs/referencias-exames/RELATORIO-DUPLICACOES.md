@@ -34,21 +34,21 @@ As perguntas dos Exames 33 e 39 foram mantidas separadas quando pertenciam a com
 
 A auditoria continua a assinalar, entre outros, os seguintes grupos que exigem decisão:
 
-- E9Q4, E12Q2, E27Q4 e E23Q19 — evitabilidade dos acidentes de viação.
-- E10Q11, E23Q6 e E24Q13 — seguro obrigatório de responsabilidade civil.
-- E12Q10 e E23Q23 — criança com menos de três anos no banco dianteiro.
-- E12Q12 e E25Q21 — definição de inconsciência.
-- E13Q14 e E22Q5 — fadiga e sono na condução.
-- E13Q23 e E23Q20 — criança de seis anos no banco dianteiro.
-- E14Q11 e E24Q9 — problemas de sono do condutor.
-- E14Q19 e E29Q1 — veículos abrangidos pela categoria B.
-- E17Q16 e E25Q19 — sinalização feita pelo operador de obras.
-- E17Q17 e E23Q5 — limites de velocidade.
-- E19Q3 e E24Q16 — definição de tara.
+- E9Q4, E12Q2, E27Q4 e E23Q19 — prevenção de acidentes; resolvido por competências diferenciadas.
+- E10Q11, E23Q6 e E24Q13 — seguro obrigatório; resolvido por obrigação, comprovativo de apólice e cobertura.
+- E12Q10 e E23Q23 — transporte de criança com menos de três anos; resolvido (regra geral vs airbag frontal activo).
+- E12Q12 e E25Q21 — falso positivo: primeiros socorros perante pessoa inconsciente vs definição/reconhecimento de inconsciência.
+- E13Q14 e E22Q5 — fadiga; resolvido (planeamento preventivo de pausas vs resposta à fadiga já sentida).
+- E13Q23 e E23Q20 — transporte de criança de seis anos; resolvido (excepção limitada do banco dianteiro vs sistema de retenção adequado).
+- E14Q11 e E24Q9 — sono; resolvido (efeito na atenção vs aptidão para conduzir).
+- E14Q19 e E29Q1 — categoria B; resolvido (condições de reboque vs identificação dos automóveis ligeiros).
+- E17Q16 e E25Q19 — gesto de paragem do operador de obras; duplicação confirmada, adiada para o fecho de sinais/imagens.
+- E17Q17 e E23Q5 — limites de velocidade; resolvido (automóveis ligeiros 60/120 vs motociclos simples 50/90).
+- E19Q3 e E24Q16 — tara/peso bruto; resolvido (tara = peso em vazio vs peso bruto = tara + carga transportável).
 - E20Q19 e E23Q3 — definição de estacionamento.
-- E22Q7 e E24Q14 — condução de automóvel ligeiro com reboque pela categoria B.
-- E22Q23 e E27Q9 — eficácia do airbag sem cinto de segurança.
-- E23Q7 e E25Q8 — verificação do nível do líquido dos travões.
+- E22Q7 e E24Q14 — reboque na categoria B; resolvido (reboque até 750 kg vs condições quando excede 750 kg).
+- E22Q23 e E27Q9 — airbag/cinto; resolvido (risco de utilização sem cinto vs função suplementar do airbag).
+- E23Q7 e E25Q8 — fluido dos travões; resolvido (nível abaixo de MIN vs manutenção/substituição periódica).
 - E26Q11 e E28Q9 — sinais do agente regulador de trânsito.
 - E29Q2 e E30Q5 — identificação de sinal de trânsito.
 
@@ -78,14 +78,14 @@ Os mapas E19, E20 e E25 foram actualizados com os novos enunciados e chaves. A r
 
 ## Classificação manual — primeira passagem nos candidatos APK (03-12-2026)
 
-Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo relatório. A semelhança lexical foi confirmada comparando enunciado, alternativas, chave, explicação e, quando aplicável, imagem.
+Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo relatório. Após revisão, 13 grupos foram classificados como duplicações reais (12 diferenciados por reformulação e 1 grupo de sinais adiado), 3 pares foram classificados como falsos positivos e 1 erro jurídico foi corrigido. A semelhança lexical foi confirmada comparando enunciado, alternativas, chave, explicação e, quando aplicável, imagem.
 
 ### Duplicações confirmadas
 
 - **Prevenção de acidentes:** E9Q4, E12Q2, E27Q4 e E23Q19 — mesmo enunciado e mesma competência.
 - **Seguro obrigatório de responsabilidade civil:** E10Q11, E23Q6 e E24Q13 — mesma obrigação e mesma resposta.
 - **Transporte de criança com menos de 3 anos no banco dianteiro:** E12Q10 e E23Q23 — mesma regra.
-- **Definição de inconsciência:** E12Q12 e E25Q21 — mesma definição.
+- **Definição de inconsciência — falso positivo:** E12Q12 avalia o que fazer perante vítima inconsciente; E25Q21 avalia o conceito/estado de inconsciência. Não são a mesma competência.
 - **Fadiga e sono na condução:** E13Q14 e E22Q5 — mesma competência.
 - **Transporte de criança de 6 anos no banco dianteiro:** E13Q23 e E23Q20 — mesma regra.
 - **Problemas de sono e aptidão para conduzir:** E14Q11 e E24Q9 — mesma competência.
