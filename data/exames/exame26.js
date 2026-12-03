@@ -41,7 +41,7 @@ window.EXAMES[26] = [
     "numero": 3,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Qual é a idade mínima legal para obter a carta de condução da categoria B?",
+    "enunciado": "Qual é a idade mínima legal para obter a carta de condução da subcategoria A1?",
     "imagem": {
       "src": "public/exames/exame26/exame26_3.jpg",
       "descricao": "Imagem original da pergunta 3 do Exame 26"
