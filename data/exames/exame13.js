@@ -23,15 +23,15 @@ window.EXAMES[13] = [
     "numero": 2,
     "tema": "Condições atmosféricas",
     "dificuldade": "média",
-    "enunciado": "Conduzir em condições atmosféricas adversas:",
+    "enunciado": "Durante uma chuva intensa, o piso fica molhado. Que efeito isso pode ter na travagem do veículo?",
     "opcoes": [
-      "Afecta a taxa de alcoolemia.",
-      "Reduz a fadiga.",
-      "Afecta a distância de travagem.",
-      "Reduz a distância de travagem em piso molhado."
+      "Diminui sempre a distância necessária para parar.",
+      "Não altera a aderência dos pneus.",
+      "Pode aumentar a distância necessária para parar.",
+      "Aumenta a taxa de álcool no sangue."
     ],
     "correta": 2,
-    "explicacao": "As condições atmosféricas adversas, como chuva ou nevoeiro, podem alterar a aderência e aumentar a distância necessária para travar.",
+    "explicacao": "Com chuva, a aderência dos pneus pode diminuir e a distância de travagem aumentar. O condutor deve moderar a velocidade e deixar maior distância de segurança."
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 13",
       "src": "public/exames/exame13/exame13_2.jpg"
@@ -41,15 +41,15 @@ window.EXAMES[13] = [
     "numero": 3,
     "tema": "Cedência de passagem",
     "dificuldade": "fácil",
-    "enunciado": "Sempre que saia de um caminho particular, o condutor deve:",
+    "enunciado": "Ao sair de um caminho particular para entrar numa estrada, como deve proceder o condutor?",
     "opcoes": [
-      "Ceder a passagem a todos e quaisquer veículos.",
-      "Ceder a passagem apenas aos veículos à motor.",
-      "Avançar porque tem prioridade.",
+      "Ceder passagem aos veículos que já circulam na estrada.",
+      "Ceder passagem apenas aos veículos motorizados.",
+      "Avançar primeiro, porque vem de um caminho particular.",
       "Ceder passagem apenas aos veículos que se aproximem pela direita."
     ],
     "correta": 0,
-    "explicacao": "Ao sair de um caminho particular, o condutor deve ceder passagem aos veículos que circulam na via pública.",
+    "explicacao": "Quem sai de um caminho particular deve ceder passagem aos veículos que já circulam na estrada. Só deve entrar quando puder fazê-lo sem perigo ou embaraço."
     "imagem": {
       "descricao": "Imagem original da pergunta 3 do Exame 13",
       "src": "public/exames/exame13/exame13_3.jpg"
@@ -77,15 +77,15 @@ window.EXAMES[13] = [
     "numero": 5,
     "tema": "Iluminação em túneis",
     "dificuldade": "média",
-    "enunciado": "Nos túneis, que luzes devem utilizar os veículos?",
+    "enunciado": "Ao circular num túnel e cruzar-se com um veículo em sentido contrário, que luzes deve utilizar para não o encandear?",
     "opcoes": [
-      "De presença.",
-      "De cruzamento, se existe a possibilidade de encandear os condutores que circulem em sentido contrario.",
-      "De estrada, se existe a possibilidade de encandear os condutores que circulem em sentido contrario.",
-      "De máximos em todos os túneis, independentemente do trânsito."
+      "Manter as luzes de estrada (máximos) ligadas.",
+      "Utilizar as luzes de cruzamento (médios).",
+      "Apagar todas as luzes para evitar reflexos.",
+      "Utilizar apenas as luzes de presença."
     ],
     "correta": 1,
-    "explicacao": "Nos túneis, devem ser utilizadas luzes de cruzamento quando há possibilidade de encandear os condutores que circulam em sentido contrário.",
+    "explicacao": "Ao cruzar-se com outro veículo, o condutor deve utilizar as luzes de cruzamento para não encandear quem vem em sentido contrário."
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 13",
       "src": "public/exames/exame13/exame13_5.jpg"
@@ -131,15 +131,15 @@ window.EXAMES[13] = [
     "numero": 8,
     "tema": "Condução defensiva",
     "dificuldade": "fácil",
-    "enunciado": "A condução defensiva é...",
+    "enunciado": "Ao aproximar-se de uma zona com peões e visibilidade limitada, um condutor reduz a velocidade e observa o que pode acontecer à sua volta. Que princípio está a aplicar?",
     "opcoes": [
-      "A forma ponderada como o individuo conduz um veículo automóvel, de modo a evitar acidentes.",
-      "A circulação de veículos e animais na via pública.",
-      "A movimentação e imobilização de veículos, pessoas e animais nas vias de comunicação rodoviária.",
-      "A forma mais rápida de conduzir para chegar ao destino."
+      "Condução defensiva, porque antecipa riscos e adapta a condução.",
+      "Condução agressiva, porque reduz a velocidade antes de uma zona movimentada.",
+      "Condução económica, porque observa os peões.",
+      "Condução prioritária, porque circula com velocidade reduzida."
     ],
     "correta": 0,
-    "explicacao": "A condução defensiva consiste numa forma ponderada de conduzir, antecipando perigos e adoptando comportamentos destinados a evitar acidentes.",
+    "explicacao": "A condução defensiva exige antecipar perigos e adaptar a velocidade e a atenção às condições da via e aos outros utentes."
     "imagem": {
       "descricao": "Imagem original da pergunta 8 do Exame 13",
       "src": "public/exames/exame13/exame13_8.jpg"
@@ -185,15 +185,15 @@ window.EXAMES[13] = [
     "numero": 11,
     "tema": "Cinto de segurança",
     "dificuldade": "fácil",
-    "enunciado": "Devem utilizar os cintos de segurança os passageiros que viajam no veículo?",
+    "enunciado": "Um automóvel transporta pessoas nos bancos da frente e da retaguarda. Quem deve usar o cinto de segurança?",
     "opcoes": [
-      "Não, só é obrigatório para o condutor.",
-      "Sim, tanto os que ocupem o banco de frente como o da retaguarda.",
-      "Só fora das localidades.",
-      "Só os que ocupem o banco da frente."
+      "Apenas o condutor.",
+      "O condutor e todos os passageiros, tanto à frente como atrás.",
+      "Apenas os passageiros dos bancos dianteiros.",
+      "Apenas os passageiros dos bancos traseiros."
     ],
     "correta": 1,
-    "explicacao": "Os passageiros devem utilizar cintos de segurança tanto nos lugares dianteiros como nos lugares traseiros.",
+    "explicacao": "O cinto é obrigatório para o condutor e para todos os passageiros transportados em automóveis, incluindo os que seguem nos bancos traseiros."
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 13",
       "src": "public/exames/exame13/exame13_11.jpg"
@@ -221,7 +221,7 @@ window.EXAMES[13] = [
     "numero": 13,
     "tema": "Paragem e estacionamento",
     "dificuldade": "média",
-    "enunciado": "Fora das localidades, a paragem e estacionamento devem fazer-se:",
+    "enunciado": "Fora de uma localidade, um condutor precisa de parar e estacionar. Onde deve imobilizar o veículo?",
     "opcoes": [
       "Só nos locais especialmente destinados para esse efeito e pela forma indicada.",
       "Nas faixas de rodagem, sendo possível fazê-lo fora delas.",
@@ -229,7 +229,7 @@ window.EXAMES[13] = [
       "Na via de trânsito de esquerda."
     ],
     "correta": 2,
-    "explicacao": "Fora das localidades, a paragem e o estacionamento devem ser feitos fora das faixas de rodagem, sempre que possível e em condições de segurança.",
+    "explicacao": "Fora das localidades, deve parar ou estacionar fora da faixa de rodagem. Se isso não for possível, deve ficar o mais próximo possível da margem esquerda, paralelamente e no sentido da marcha."
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 13",
       "src": "public/exames/exame13/exame13_13.jpg"
@@ -239,15 +239,15 @@ window.EXAMES[13] = [
     "numero": 14,
     "tema": "Fadiga e sono",
     "dificuldade": "fácil",
-    "enunciado": "Para combater a fadiga e o sono, o melhor remédio é:",
+    "enunciado": "Numa viagem longa, como deve o condutor organizar as pausas para reduzir o risco de fadiga?",
     "opcoes": [
-      "Conduzir com o banco inclinado para trás.",
-      "Fechar todas as janelas.",
-      "Parar de conduzir, descansar e, se necessário, dormir um pouco.",
-      "Tomar uma bebida com álcool."
+      "Fazer pausas regulares em locais seguros para descansar.",
+      "Abrir a janela e continuar sem parar.",
+      "Aumentar o volume do rádio para manter a atenção.",
+      "Beber álcool para relaxar durante a viagem."
     ],
-    "correta": 2,
-    "explicacao": "A melhor forma de combater a fadiga e o sono é interromper a condução, descansar e, se necessário, dormir antes de retomar a viagem.",
+    "correta": 0,
+    "explicacao": "Planear pausas regulares permite interromper a condução antes de a fadiga se acumular. Abrir a janela ou aumentar o rádio não substitui o descanso."
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 13",
       "src": "public/exames/exame13/exame13_14.jpg"
@@ -260,9 +260,9 @@ window.EXAMES[13] = [
     "enunciado": "O que indica o sinal?",
     "opcoes": [
       "Obrigação de circular à velocidade mínima de 80 km/h na fila à direita.",
-      "Obrigação de circulação à velocidade mínima de 80 km/h na fila central.",
-      "Obrigação de circulação à velocidade mínima de 80 km/h na à esquerda.",
-      "Obrigação de circular à velocidade mínima de 80 km/h na fila à esquerda."
+      "Obrigação de circular à velocidade mínima de 80 km/h na fila central.",
+      "Obrigação de circular à velocidade mínima de 80 km/h na fila à esquerda.",
+      "Obrigação de circular à velocidade mínima de 80 km/h em todas as filas."
     ],
     "correta": 0,
     "explicacao": "O sinal indica obrigação de circular à velocidade mínima de 80 km/h na fila da direita.",
@@ -278,9 +278,9 @@ window.EXAMES[13] = [
     "enunciado": "O que indica o sinal?",
     "opcoes": [
       "Fim da estrada alcatroada.",
-      "Inicio da estrada alcatroada.",
+      "Início da estrada alcatroada.",
       "Visibilidade reduzida.",
-      "Início da estrada alcatroada."
+      "Início de estrada de terra batida."
     ],
     "correta": 0,
     "explicacao": "O sinal apresentado indica o fim da estrada alcatroada. O condutor deve preparar-se para uma alteração das condições do piso.",
@@ -296,7 +296,7 @@ window.EXAMES[13] = [
     "enunciado": "O que indica o sinal?",
     "opcoes": [
       "Via obrigatória para veículos de mercadorias.",
-      ".Via obrigatória para automóveis pesados",
+      "Via obrigatória para automóveis pesados.",
       "Via obrigatória para autocarros.",
       "Via obrigatória para veículos ligeiros de passageiros."
     ],
@@ -311,7 +311,7 @@ window.EXAMES[13] = [
     "numero": 18,
     "tema": "Regulamentação do trânsito",
     "dificuldade": "média",
-    "enunciado": "A regulamentação do trânsito no interior das localidades, complete...",
+    "enunciado": "Numa localidade, a quem compete regulamentar o trânsito por meio de posturas locais?",
     "opcoes": [
       "Às Delegações Provinciais do INATTER.",
       "À ANE.",
@@ -319,7 +319,7 @@ window.EXAMES[13] = [
       "À Policia de trânsito."
     ],
     "correta": 2,
-    "explicacao": "A regulamentação do trânsito no interior das localidades compete aos corpos administrativos ou conselhos municipais, conforme a resposta da fonte.",
+    "explicacao": "A regulamentação local do trânsito compete aos corpos administrativos ou aos conselhos municipais, através de posturas de trânsito."
     "imagem": {
       "descricao": "Imagem original da pergunta 18 do Exame 13",
       "src": "public/exames/exame13/exame13_18.jpg"
@@ -329,15 +329,15 @@ window.EXAMES[13] = [
     "numero": 19,
     "tema": "Álcool e percepção",
     "dificuldade": "média",
-    "enunciado": "Como o álcool afecta tarefa de conduzir?",
+    "enunciado": "Durante a condução, de que forma o consumo de álcool pode afectar a visão do condutor?",
     "opcoes": [
-      "Aumentar a atenção do condutor, assim que as distracções são reduzidas.",
-      "Melhora a apreciação das velocidades.",
-      "Reduz o campo de visão do condutor.",
-      "Melhora a apreciação das distâncias."
+      "Aumenta a atenção e melhora a percepção lateral.",
+      "Melhora a avaliação das velocidades.",
+      "Pode reduzir o campo de visão e prejudicar a percepção.",
+      "Melhora a avaliação das distâncias."
     ],
     "correta": 2,
-    "explicacao": "O álcool pode reduzir o campo de visão do condutor e prejudicar a percepção do ambiente rodoviário.",
+    "explicacao": "O álcool prejudica a percepção e pode estreitar o campo visual, dificultando a detecção de pessoas e veículos nas zonas laterais."
     "imagem": {
       "descricao": "Imagem original da pergunta 19 do Exame 13",
       "src": "public/exames/exame13/exame13_19.jpg"
@@ -347,7 +347,7 @@ window.EXAMES[13] = [
     "numero": 20,
     "tema": "Pré-sinalização de perigo",
     "dificuldade": "média",
-    "enunciado": "Como deve colocar os sinais de pré-sinalização de perigo, se o veículo avaria fica imobilizado numa local onde não é visível a 100 metros de distância?",
+    "enunciado": "Durante o dia, um veículo avaria e fica imobilizado na faixa de rodagem, sem ser visível a 100 metros. Onde devem ser colocados os sinais de pré-sinalização?",
     "opcoes": [
       "À frente e a retaguarda do veículo, a uma distância de 10 metros.",
       "À frente e a retaguarda do veículo, a uma distância não inferior a 30 metros.",
@@ -355,7 +355,7 @@ window.EXAMES[13] = [
       "Não é necessário colocá-lo nesta situação."
     ],
     "correta": 1,
-    "explicacao": "Quando o veículo avariado não é visível a 100 metros, os sinais de pré-sinalização devem ser colocados à frente e à retaguarda, a uma distância não inferior a 30 metros, segundo a resposta indicada.",
+    "explicacao": "Nesta situação, devem ser usados os dois sinais: um à frente e outro à retaguarda, cada um a pelo menos 30 metros do veículo e visível a 100 metros."
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 13",
       "src": "public/exames/exame13/exame13_20.jpg"
@@ -365,15 +365,15 @@ window.EXAMES[13] = [
     "numero": 21,
     "tema": "Circulação de peões",
     "dificuldade": "fácil",
-    "enunciado": "Os peões podem transitar pela faixa de rodagem nesta estrada?",
+    "enunciado": "Numa estrada sem passeio nem berma utilizável, os peões precisam de circular pela faixa de rodagem. Como devem proceder?",
     "opcoes": [
-      "Sim, com prudência e por forma a não prejudicar o trânsito de veículos.",
-      "Não, nesta estrada não podem transitar, já que não tem bermas.",
-      "Sim e devem fazê-lo pela esquerda da faixa de rodagem, em relação ao seu sentido de marcha.",
-      "Sim, mas só quando necessitem atravessar."
+      "Podem circular com prudência, o mais próximo possível do limite da via e pelo lado direito, salvo se isso comprometer a segurança.",
+      "Podem ocupar o centro da faixa de rodagem, desde que caminhem devagar.",
+      "Devem circular sempre pelo lado esquerdo, mesmo quando isso comprometa a segurança.",
+      "Só podem entrar na faixa de rodagem para atravessar."
     ],
     "correta": 0,
-    "explicacao": "Na situação representada, os peões podem transitar pela faixa de rodagem com prudência e sem prejudicar o trânsito dos veículos.",
+    "explicacao": "Na falta de passeio ou de berma utilizável, os peões podem circular pela faixa com prudência, o mais próximo possível do limite e pelo lado direito, salvo se isso comprometer a sua segurança."
     "imagem": {
       "descricao": "Imagem original da pergunta 21 do Exame 13",
       "src": "public/exames/exame13/exame13_21.jpg"
@@ -437,10 +437,10 @@ window.EXAMES[13] = [
     "numero": 25,
     "tema": "Iluminação do veículo",
     "dificuldade": "fácil",
-    "enunciado": "O sinal obriga ao condutor a:",
+    "enunciado": "Perante o sinal apresentado, o que deve fazer o condutor?",
     "opcoes": [
       "Apagar as luzes do veículo.",
-      "Acender as luzes de veículo.",
+      "Acender as luzes do veículo.",
       "Ligar em simultâneo os indicadores de mudança de direcção.",
       "Desligar os indicadores de mudança de direcção."
     ],
