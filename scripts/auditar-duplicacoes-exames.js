@@ -80,7 +80,7 @@ if (problemas.length) {
 
 const exact = new Map();
 for (const q of perguntas) {
-  const key = normalizar(q.enunciado);
+  const key = normalizar(q.enunciado + " " + q.opcoes);
   if (!exact.has(key)) exact.set(key, []);
   exact.get(key).push(q.ref);
 }
@@ -88,9 +88,9 @@ const gruposExactos = [...exact.entries()]
   .filter(([key, refs]) => key && refs.length > 1)
   .sort((a, b) => b[1].length - a[1].length);
 
-console.log("\nENUNCIADOS EXACTAMENTE IGUAIS: " + gruposExactos.length);
+console.log("\nPERGUNTAS COM ENUNCIADO E ALTERNATIVAS EXACTAMENTE IGUAIS: " + gruposExactos.length);
 for (const [texto, refs] of gruposExactos) {
-  console.log("- " + refs.join(" / ") + " :: " + texto);
+  console.log("- " + refs.join(" / ") + " :: " + texto.slice(0, 260));
 }
 
 const candidatos = [];
