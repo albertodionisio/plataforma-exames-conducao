@@ -77,7 +77,7 @@ window.EXAMES[20] = [
     "numero": 5,
     "tema": "Comportamento e segurança do condutor",
     "dificuldade": "média",
-    "enunciado": "Os sinais sonoros:",
+    "enunciado": "Qual é a finalidade dos sinais sonoros utilizados pelos condutores?",
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 20",
       "src": "public/exames/exame20/exame20_5.jpg"
