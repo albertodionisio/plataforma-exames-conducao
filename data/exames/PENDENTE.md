@@ -385,14 +385,13 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-073 — Reformular o Exame 46 (situações, sem artigos)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03
 - Pedido: reescrever as 25 perguntas e explicações do Exame 46 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame46.js` e `docs/referencias-exames/exame46-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 46`.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
-
-
+- Revisão pedagógica (03-12-2026): 25 perguntas e explicações convertidas em situações de classificação/uso de veículos; removidas referências a artigos e a «Segundo o Código» do texto apresentado ao candidato. Corrigido erro jurídico em Q3: veículo com peso bruto de 3 700 kg é automóvel pesado. Distribuição A=6/B=6/C=6/D=7; auditor local: artigos=0, citações=0, resposta correcta como única mais longa=0, enunciados curtos=0. Mapa existente conferido; CI pendente.
 ## DADOS-074 — Reformular o Exame 47 (situações, sem artigos)
 - Estado: LIVRE
 - Pedido: reescrever as 25 perguntas e explicações do Exame 47 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
@@ -403,23 +402,21 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 
 ## DADOS-077 — Reformular o Exame 50 (situações, sem artigos)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03
 - Pedido: reescrever as 25 perguntas e explicações do Exame 50 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame50.js` e `docs/referencias-exames/exame50-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 50`.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
-
-
+- Revisão pedagógica (03-12-2026): 25 perguntas e explicações reformuladas como situações de contravenções e procedimentos; artigos mantidos no mapa, não no texto apresentado ao candidato. Distribuição A=7/B=6/C=6/D=6; auditor local: artigos=0, citações=0, resposta correcta como única mais longa=0, enunciados curtos=0. Campos de imagem preservados; CI pendente.
 ## DADOS-078 — Reformular o Exame 51 (situações, sem artigos)
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03
 - Pedido: reescrever as 25 perguntas e explicações do Exame 51 como o dono quer: **cada pergunta é uma situação do dia-a-dia**, nunca «Segundo o Código…» nem artigos; as explicações ensinam o que fazer e porquê, sem citar artigos; os artigos ficam só no mapa. Modelos: Exames 34 e 35 e Exames 1–30. Regras completas em `docs/GUIA-PERGUNTAS.md`.
 - Onde mexer: `data/exames/exame51.js` e `docs/referencias-exames/exame51-mapeamento.md`.
 - Medir antes e depois: `node scripts/auditar-estilo.js 51`.
 - Pronto quando: o auditor não marca «rever» (artigos 0, «Segundo o Código» 0, certa+mais longa ≤ 6, posições equilibradas e não cíclicas), o validador passa, os temas e a ordem das perguntas se mantêm (ou o mapa é actualizado), e a tarefa é removida daqui com linha CONCLUÍDA no `HISTORICO.md`.
 - Cuidados: confirmar cada resposta no Código; sem multas; se houver outra tarefa reservada para este exame (DADOS-037 a 062), coordenar e não duplicar.
-
-
+- Revisão pedagógica (03-12-2026): 25 perguntas e explicações reformuladas como situações de condução; artigos mantidos no mapa, não no texto apresentado ao candidato. Corrigidos temas desalinhados e completada a rastreabilidade das Q8, Q9, Q13 e Q15. Distribuição A=7/B=6/C=6/D=6; auditor local: artigos=0, citações=0, resposta correcta como única mais longa=0, enunciados curtos=0. Campos de imagem preservados; CI pendente.
 ## DADOS-079 — Auditoria de correspondência e qualidade dos sinais nos Exames 1–30
 - Estado: EM CURSO — ChatGPT-ESTRADA-SIGNALS1 — 2026-11-22 — ficheiros: data/exames/exame1.js a exame30.js (apenas imagens), docs/referencias-exames/, public/sinais/, docs/referencia-sinais.md, scripts/auditar-sinais-pdf.py, .github/workflows/auditar-sinais-pdf.yml, data/exames/PENDENTE.md, HISTORICO.md — último sinal: 2026-11-22T09:01+02:00 — substituições adicionais confirmadas em Exames 3, 9 e 15; seis recortes do PDF a 600 DPI revistos visualmente; auditoria completa dos restantes sinais dos Exames 1–30 ainda em curso; sem alterações a enunciados, alternativas, respostas ou explicações.
 - Pedido: verificar todas as perguntas dos Exames 1–30 que dependem da identificação de sinais de trânsito. Quando existir correspondência exacta no PDF oficial de Sinais de Trânsito, substituir a imagem antiga/baixa qualidade por um recorte de alta qualidade extraído directamente de `original/referencia/sinais.pdf`. Não substituir fotografias de situações rodoviárias, marcas no pavimento, esquemas ou placas complexas por um sinal isolado se isso alterar o contexto necessário à pergunta.
