@@ -18,7 +18,7 @@ O Service Worker usa a Cache API com uma versão identificada. A cache existe ap
 - A navegação usa a rede primeiro e a página guardada como contingência offline.
 - A actualização do Service Worker elimina versões antigas.
 - O número de entradas é limitado a 800.
-- O Vercel envia cabeçalhos que impedem manter HTML e Service Worker desactualizados e permitem cache de recursos estáticos.
+- O Vercel envia cabeçalhos que impedem manter HTML e Service Worker desactualizados e permite cache CDN partilhada: `/data/exames/*` usa `s-maxage=2592000` (30 dias), enquanto `/public/*` usa `s-maxage=31536000` (365 dias), com cache do navegador limitada a 24 horas nos recursos públicos. A cache CDN só se aplica a ficheiros públicos estáticos; APIs, autenticação, Firestore, pagamentos e dados privados ficam excluídos.
 
 ## Exclusões de segurança
 
@@ -33,3 +33,8 @@ node scripts/testar-cache.js
 ```
 
 A cache offline não substitui sincronização nem cópia de segurança. Não requer credenciais, Firebase Storage, plano pago ou serviço externo.
+
+
+## Reconciliação CACHE-001 (PR #1)
+
+A PR #1 foi comparada com a cache GER-023 já integrada. A implementação actual do Service Worker, com exclusões de pedidos privados, limite de 800 entradas e fallback offline, foi mantida por ser mais completa. Foram aproveitadas apenas as políticas CDN úteis: cache partilhada de 30 dias para `/data/exames/*` e de 365 dias para `/public/*`, com validação automatizada em `scripts/testar-cache.js`. Não foram reintroduzidos `netlify.toml`, `cache-bootstrap.js` nem o build Netlify, porque o alojamento activo é Vercel.

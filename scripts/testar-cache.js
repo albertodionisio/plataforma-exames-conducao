@@ -29,6 +29,8 @@ assert.ok(vercel.rewrites.some(rule => rule.source === "/__/auth/:path*"), "prox
 assert.ok(vercel.headers.some(rule => rule.source === "/service-worker.js"), "Vercel deve definir cabeçalhos para o Service Worker");
 assert.ok(vercel.headers.some(rule => rule.source === "/index.html"), "HTML deve exigir revalidação no Vercel");
 assert.ok(vercel.headers.some(rule => rule.source === "/public/(.*)"), "recursos públicos devem ter política de cache");
+assert.ok(vercel.headers.some(rule => rule.source === "/data/exames/(.*)" && rule.headers.some(h => h.value.includes("s-maxage=2592000"))), "ficheiros de exames devem ter cache CDN de 30 dias");
+assert.ok(vercel.headers.some(rule => rule.source === "/public/(.*)" && rule.headers.some(h => h.value.includes("s-maxage=31536000"))), "recursos públicos devem ter cache CDN de 365 dias");
 assert.ok(app.includes("localStorage.setItem(chaveEstadoExame(estado.n)"), "a tentativa individual deve continuar guardada localmente");
 assert.match(app, /localStorage\.setItem\("hist"/, "o histórico individual deve continuar local");
 assert.doesNotMatch(sw, /caches\.open\([^)]*api/i, "não pode existir cache de API");
