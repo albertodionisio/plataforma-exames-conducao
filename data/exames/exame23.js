@@ -345,21 +345,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 20,
-    "tema": "Circulação e manobras",
+    "tema": "Sistema de retenção para criança no banco dianteiro",
     "dificuldade": "média",
-    "enunciado": "É permitido que uma criança de 6 anos viaje no banco de frente de um automóvel?",
+    "enunciado": "Uma criança de 6 anos viaja no banco dianteiro porque o automóvel não dispõe de banco traseiro com cintos de segurança. Que condição de segurança continua a ser obrigatória durante o transporte?",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 23",
       "src": "public/exames/exame23/exame23_20.jpg"
     },
     "opcoes": [
-      "Não, em nenhum caso.",
-      "Sim, se não tiver bancos ou cintos de segurança na retaguarda.",
-      "Sim, mesmo que não utilize cinto de segurança.",
-      "Sim, sempre que utilize o cinto de segurança."
+      "A criança pode viajar sem qualquer retenção, desde que o condutor conduza devagar e faça apenas um trajecto curto.",
+      "A criança deve usar um sistema de retenção homologado e adequado ao seu tamanho e peso.",
+      "Basta o adulto segurar a criança com os braços durante a viagem.",
+      "Apenas é necessário usar o cinto normal, mesmo que não se ajuste ao corpo da criança."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, se não tiver bancos ou cintos de segurança na retaguarda. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A excepção que permite a criança viajar no banco dianteiro quando não existe banco traseiro ou cintos não elimina a obrigação de usar um sistema de retenção homologado e adaptado ao tamanho e peso da criança."
   },
   {
     "numero": 21,
@@ -399,21 +399,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 23,
-    "tema": "Circulação e manobras",
+    "tema": "Airbag frontal e cadeira virada para a retaguarda",
     "dificuldade": "média",
-    "enunciado": "Pode uma criança com idade inferior a 3 anos viajar no banco de frente do automóvel?",
+    "enunciado": "Um pai instala uma cadeira de criança virada para a retaguarda no banco dianteiro para transportar uma criança com menos de 3 anos. O airbag frontal do passageiro continua activo. O que deve fazer antes de iniciar a viagem?",
     "imagem": {
       "descricao": "Imagem original da pergunta 23 do Exame 23",
       "src": "public/exames/exame23/exame23_23.jpg"
     },
     "opcoes": [
-      "Sim, sempre que utilize o cinto de segurança.",
-      "Não, em nenhum caso.",
-      "Sim, quando o automóvel não tenha nenhum cinto de segurança.",
-      "Sim, utilizando um sistema de retenção virado para a retaguarda e com a almofada de ar frontal (airbag) do lado do passageiro desactivado"
+      "Manter o airbag activo, porque o sistema de retenção protege a criança em qualquer situação, mesmo numa colisão.",
+      "Retirar o sistema de retenção e usar apenas o cinto de segurança normal.",
+      "Colocar a cadeira virada para a frente no banco dianteiro, sem alterar o airbag.",
+      "Desactivar o airbag frontal do passageiro ou colocar a cadeira no banco traseiro."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Sim, utilizando um sistema de retenção virado para a retaguarda e com a almofada de ar frontal (airbag) do lado do passageiro desactivado Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Uma cadeira de criança virada para a retaguarda não deve ser colocada no banco dianteiro com o airbag frontal activo. O condutor deve desactivar o airbag ou usar o banco traseiro."
   },
   {
     "numero": 24,
