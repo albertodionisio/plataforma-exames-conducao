@@ -201,17 +201,17 @@ window.EXAMES[12] = [
   },
   {
     "numero": 12,
-    "tema": "Primeiros socorros",
+    "tema": "Identificação de inconsciência",
     "dificuldade": "fácil",
-    "enunciado": "O que se entende por inconsciência?",
+    "enunciado": "Após um acidente rodoviário, uma pessoa permanece imóvel e não reage quando é chamada ou tocada. Que condição indica esse comportamento?",
     "opcoes": [
-      "O estado em que o peito da vitima de acidente de viação, desce e sobe regularmente.",
-      "O estado no qual o cérebro não está a funcionar bem.",
-      "A perda de sangue, resultante da abertura dos vasos sanguíneos.",
-      "O aumento da frequência das pulsações por minuto"
+      "Uma respiração regular e visível, que confirma que a pessoa está consciente.",
+      "Uma perda de consciência, em que a pessoa não responde a estímulos.",
+      "Uma hemorragia externa, mesmo quando não existe perda de sangue visível.",
+      "Uma aceleração normal do pulso provocada pelo susto do acidente."
     ],
     "correta": 1,
-    "explicacao": "A inconsciência é um estado em que o funcionamento normal do cérebro está comprometido, podendo a pessoa não responder adequadamente aos estímulos.",
+    "explicacao": "A inconsciência ocorre quando a pessoa perde a capacidade de responder aos estímulos e de interagir normalmente com o ambiente. A respiração deve ser verificada, mas respirar não significa estar consciente.",
     "imagem": {
       "descricao": "Imagem original da pergunta 12 do Exame 12",
       "src": "public/exames/exame12/exame12_12.jpg"
