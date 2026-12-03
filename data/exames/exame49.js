@@ -205,18 +205,18 @@ window.EXAMES[49] = [
   },
   {
     "numero": 14,
-    "tema": "Saída pela via de desaceleração",
+    "tema": "Proibição de marcha atrás na auto-estrada",
     "dificuldade": "média",
-    "enunciado": "Ao sair da auto-estrada, o condutor dispõe de uma via de desaceleração. Como deve preparar a saída?",
+    "enunciado": "Um condutor passa a saída pretendida numa auto-estrada e percebe que já não consegue sair em segurança. Qual é a decisão correcta para continuar a viagem?",
     "imagem": null,
     "opcoes": [
-      "Mudar para a berma no último momento e travar bruscamente.",
-      "Entrar na via de desaceleração logo que possível.",
-      "Parar na faixa de rodagem antes de alcançar a saída.",
-      "Manter-se na via principal até passar a saída e inverter a marcha."
+      "Parar na berma e recuar lentamente até à saída anterior.",
+      "Continuar até à próxima saída, sem fazer marcha atrás nem inverter o sentido.",
+      "Inverter o sentido de marcha na faixa da direita, se não houver trânsito.",
+      "Atravessar o separador central para regressar à saída."
     ],
     "correta": 1,
-    "explicacao": "Para sair de uma auto-estrada, o condutor deve preparar a manobra com antecedência e entrar na via de desaceleração logo que possível."
+    "explicacao": "Se passar a saída, o condutor deve continuar até à próxima. Nas auto-estradas é proibido fazer marcha atrás ou inverter o sentido de marcha, porque essas manobras criam perigo grave para todos os utentes."
   },
   {
     "numero": 15,
