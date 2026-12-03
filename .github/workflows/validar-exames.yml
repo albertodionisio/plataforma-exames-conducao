@@ -67,6 +67,10 @@ jobs:
         run: node scripts/testar-fluxo.js
       - name: Executar validador oficial
         run: node scripts/validar-exames.js
+      - name: Auditar estilo pedagógico dos 51 exames
+        run: node scripts/auditar-estilo.js
+      - name: Identificar duplicações e semelhanças nos 51 exames
+        run: node scripts/auditar-duplicacoes-exames.js
       - name: Testar barra inferior e PDFs de consulta
         run: node scripts/testar-documentos.js
       - name: Testar pacote de publicação Netlify
