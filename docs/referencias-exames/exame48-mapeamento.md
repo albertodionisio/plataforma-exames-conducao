@@ -5,7 +5,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: acidentes, dever de 
 ## Fonte primária
 - Código da Estrada da República de Moçambique, republicação disponibilizada pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf
 - Diploma de aprovação: Decreto-Lei n.º 1/2011, de 23 de Março; legislação do INATRO: https://www.inatro.gov.mz/?page_id=701
-- Artigos usados: 85.º, 90.º, 91.º, 92.º, 151.º, 152.º, 154.º e 155.º.
+- Artigos usados: 85.º, 90.º, 91.º, 92.º, 147.º, 151.º, 152.º, 154.º e 155.º.
 
 ## Mapa das perguntas
 | Nº | Tema | Competência avaliada | Base legal |
@@ -48,7 +48,7 @@ As posições não seguem sequência cíclica; a resposta correcta não é siste
 Todas as perguntas usam `imagem: null`. Os cenários de procedimento são apresentados por texto; não foram associados elementos gráficos não necessários.
 
 ## Revisão normativa e limitações
-As perguntas foram confrontadas com a republicação do Código da Estrada disponibilizada pelo INATRO, em especial os arts. 85.º, 90.º–92.º e 151.º–155.º. As obrigações de assistência, identificação, preservação do local e espera pela autoridade em caso de mortos ou feridos foram descritas sem acrescentar procedimentos clínicos ou de emergência não previstos no Código. O uso do triângulo respeita os pressupostos legais e a distância mínima de 30 m, com visibilidade de pelo menos 100 m, nos termos do art. 91.º.
+As perguntas foram confrontadas com a republicação do Código da Estrada disponibilizada pelo INATRO, em especial os arts. 85.º, 90.º–92.º, 147.º e 151.º–155.º. A Q2 foi reformulada para testar a excepção legal à reparação de veículos na via pública (art. 147.º, al. e), em vez de repetir o procedimento geral de sinalização de avaria. A Q9 distingue a distância mínima de colocação do triângulo (30 m) da distância de visibilidade (100 m), ambas previstas no art. 91.º, n.º 3. As obrigações de assistência, identificação, preservação do local e espera pela autoridade em caso de mortos ou feridos foram descritas sem acrescentar procedimentos clínicos ou de emergência não previstos no Código. O uso do triângulo respeita os pressupostos legais e a distância mínima de 30 m, com visibilidade de pelo menos 100 m, nos termos do art. 91.º.
 
 Esta revisão não substitui formação de primeiros socorros, orientação das autoridades ou parecer jurídico. Em situação real, deve-se contactar os serviços de emergência e evitar agravar o risco.
 
