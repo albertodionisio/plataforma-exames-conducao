@@ -21,7 +21,7 @@
 - Reformuladas perguntas para situações mais claras e explicações mais úteis; corrigidas alternativas repetidas/malformadas e a gralha da Q17.
 - Distribuição das respostas correctas A=7/B=6/C=6/D=6; auditoria local: nenhuma resposta correcta é a única alternativa mais longa.
 - Q14 foi diferenciada de E22Q5: planeamento de pausas regulares vs resposta imediata à fadiga.
-- Referências legais registadas no mapa E13. Q23 permanece por resolver devido à divergência entre o art. 87.º, n.º 5, al. b), do Código da Estrada e o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013.
+- Referências legais registadas no mapa E13. Q23 foi esclarecida: o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013 estabelece a regra geral do banco traseiro; o art. 87.º, n.º 5, al. b), do Código da Estrada prevê a excepção limitada quando o automóvel não dispõe de banco traseiro ou de cintos nesse banco.
 - Sinais/marcas não foram alterados; a validação visual fica para o final da Fase 2.
 - Código: `data/exames/exame13.js`; mapa: `docs/referencias-exames/exame13-mapeamento.md`; relatório: `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
 - Commits de trabalho: `c92670c`, `9405853`, `5f5a5cf`, `ba86d09`, `03b6400`, `eb967e9`. CI após estas alterações ainda por confirmar. A tarefa permanece aberta.
