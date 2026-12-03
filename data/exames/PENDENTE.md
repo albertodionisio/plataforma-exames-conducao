@@ -113,7 +113,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Q21 mantém resposta «Não», mas a leitura da marcação na fotografia precisa de confirmação visual no fecho de sinais. Nenhuma imagem foi alterada.
 - Duplicações entre exames continuam em classificação na DADOS-086.
 - Reserva anterior: ChatGPT-ESTRADA-9 (14-11-2026). O proprietário autorizou expressamente a revisão dos 51 exames nesta sessão em 03-12-2026.
-- CI Validar exames run 47102121386: testes de sintaxe, distribuição, assinaturas, fluxo, validador, estilo e duplicações concluídos com sucesso; a etapa antiga de pacote Netlify ainda está em execução. A confirmação visual final permanece pendente.
+- CI Validar exames run 47102121386 SUCCESS: sintaxe, distribuição, assinaturas, fluxo, validador, estilo, duplicações e pacote de publicação passaram. A confirmação visual final permanece pendente.
 
 ## DADOS-012 — Exame 11
 - Estado: EM CURSO — ChatGPT-ESTRADA-9 — 2026-11-14 — conteúdo e mapa publicados; imagens pendentes.
