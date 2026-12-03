@@ -93,21 +93,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 6,
-    "tema": "Circulação e manobras",
+    "tema": "Comprovativo de seguro obrigatório",
     "dificuldade": "média",
-    "enunciado": "Que veículos devem ter seguro de responsabilidade civil para transitar na via pública?",
+    "enunciado": "Durante uma fiscalização, um agente pede ao condutor que comprove que o seguro obrigatório do automóvel está em vigor. Que documento deve apresentar para demonstrar essa cobertura?",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 23",
       "src": "public/exames/exame23/exame23_6.jpg"
     },
     "opcoes": [
-      "Todos os veículos.",
-      "Só os ciclomotores.",
-      "Apenas os veículos automóveis.",
-      "Os veículos a motor."
+      "O documento de identificação do veículo, mesmo que o seguro esteja expirado.",
+      "A carta de condução, porque identifica a pessoa responsável pelo automóvel.",
+      "O certificado de inspecção periódica, que substitui a prova do seguro.",
+      "O certificado ou comprovativo da apólice de seguro de responsabilidade civil válida."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Os veículos a motor. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O seguro obrigatório deve estar contratado e em vigor. O condutor deve apresentar o documento comprovativo da apólice válida; a matrícula, a carta e a inspecção não substituem essa cobertura."
   },
   {
     "numero": 7,
