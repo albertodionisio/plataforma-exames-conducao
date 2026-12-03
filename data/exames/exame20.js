@@ -11,13 +11,13 @@ window.EXAMES[20] = [
       "src": "public/exames/exame20/exame20_1.jpg"
     },
     "opcoes": [
-      "É aconselhável, pois ajuda a manter a atenção.",
-      "É proibido.",
-      "Pode afectar a atenção na condução.",
-      "Reduz a agressividade do condutor."
+      "Continuar a conduzir e acender o cigarro apenas nas rectas.",
+      "Parar num local permitido e seguro antes de o acender.",
+      "Segurar o volante com uma mão e procurar o isqueiro com a outra.",
+      "Reduzir ligeiramente a velocidade e continuar a conduzir."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Pode afectar a atenção na condução. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 1,
+    "explicacao": "Procurar o isqueiro e acender um cigarro desvia a atenção e pode comprometer o controlo do veículo. Se pretender fazê-lo, o condutor deve primeiro parar num local permitido e seguro."
   },
   {
     "numero": 2,
