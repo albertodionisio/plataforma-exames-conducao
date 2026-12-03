@@ -16,7 +16,7 @@
 |---:|---|---|---|---|
 | 1 | Marca amarela que impede bloquear uma intersecção | D | Regulamento de Sinais de Trânsito — correspondência exacta da marca por confirmar no fecho de sinais | Pendente de validação visual |
 | 2 | Chuva e aumento da distância de travagem | D | Código da Estrada, arts. 29.º e 32.º, n.º 1, al. h) — velocidade adequada a piso molhado e condições de aderência | Revisão textual concluída |
-| 3 | Cedência ao sair de caminho particular | A | Código da Estrada, art. 39.º, n.º 1, al. a) | Revisão jurídica concluída |
+| 3 | Sinalização da entrada na via a partir de acesso particular | A | Código da Estrada, art. 23.º, n.º 1 — sinalizar a mudança de direcção com antecedência | Revisão jurídica concluída |
 | 4 | Sinal de perigo — cancela motorizada à direita | A | Regulamento de Sinais de Trânsito — código e correspondência visual por confirmar no fecho de sinais | Pendente de validação visual |
 | 5 | Luzes de cruzamento ao cruzar com veículo em sentido contrário | D | Código da Estrada, art. 61.º, n.º 1, al. b) — condições de utilização das luzes de cruzamento | Revisão textual concluída |
 | 6 | Proibição de inversão de marcha em túneis | D | Código da Estrada, art. 47.º, n.º 2 | Revisão jurídica concluída |
@@ -41,6 +41,7 @@
 | 25 | Sinal que obriga a acender as luzes do veículo | B | Regulamento de Sinais de Trânsito — código e correspondência visual por confirmar no fecho de sinais | Pendente de validação visual |
 
 ## Duplicações e distinção de competências
+- **E13Q3 / E39Q19:** E13Q3 avalia quando sinalizar a entrada na via a partir de acesso particular (art. 23.º); E39Q19 avalia a cedência de passagem ao sair de parque/caminho particular (art. 39.º). Competências distintas.
 - **E13Q14 / E22Q5:** a pergunta 14 foi reformulada para avaliar o planeamento de pausas regulares antes de a fadiga se acumular. E22Q5 mantém a resposta imediata quando o condutor já sente fadiga/sono. São ângulos distintos da prevenção da fadiga; não repetir a mesma pergunta.
 - **E13Q23 / E23Q20:** o relatório de duplicações regista que E23Q20 foi reformulada para avaliar o uso de sistema de retenção homologado e adequado, enquanto E13Q23 aborda a colocação da criança no banco dianteiro. Mantêm-se relacionadas, mas com competências distintas; a questão E13Q23 continua juridicamente pendente pela divergência acima.
 - Não foram alteradas imagens nem sinais durante esta revisão.
@@ -50,3 +51,6 @@
 - Imprensa Nacional de Moçambique, Boletim da República de 19-06-2013, Diploma Ministerial n.º 74/2013, Regulamento sobre o Uso de Cintos e demais Acessórios de Segurança: https://inm.gov.mz/pt-br/content/minist%C3%A9rio-dos-transportes-e-comunica%C3%A7%C3%B5es-br-n%C2%BA-1-de-190613-boletim-da-rep%C3%BAblica-i-serie-p%C3%A1g
 
 **Nota de rigor:** as referências legais acima foram confrontadas com as publicações disponíveis. A confirmação visual de sinais/marcas e a resolução da divergência normativa da Q23 continuam pendentes; não declarar o Exame 13 integralmente validado enquanto esses pontos não forem resolvidos.
+
+
+**Actualização 03-12-2026:** E13Q3 passou a avaliar a sinalização antecipada da manobra (art. 23.º, n.º 1), distinguindo-se de E39Q19, que avalia a cedência de passagem. Imagem original preservada.
