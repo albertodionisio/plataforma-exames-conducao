@@ -395,3 +395,13 @@
 - Alternativas ajustadas para evitar que a correcta seja a única mais longa; distribuição mantida A=7/B=7/C=6/D=5. Auditor de estilo: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa, 5 enunciados curtos.
 - Imagem A64 da pergunta 24 preservada; não foram alteradas imagens ou sinais.
 - Evidência: GitHub Actions [Validar exames run 47098712926](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098712926) SUCCESS; validador dos 51 exames sem problemas.
+
+
+## 2026-12-03 — DADOS-074 — Exame 47 — CONCLUÍDA
+
+- As 25 perguntas foram contextualizadas e as 25 explicações reescritas em linguagem pedagógica, sem artigos nem fórmulas como «Segundo o Código» ou «nos termos do Regulamento».
+- Corrigida a explicação da Q25 para reflectir que o A75 é atrelado de balizamento usado na sinalização de posição, indicando mudança brusca de direcção, e que o A76 é seta luminosa; a pergunta passou a avaliar a identificação dos dois dispositivos.
+- Corrigida a Q14 para uma situação prática e removida a referência normativa do enunciado. O mapa foi actualizado: Q17–Q25 usam as imagens A64–A76 já integradas; Q1–Q16 não têm imagem.
+- Distribuição A=7/B=6/C=6/D=6; auditor de estilo: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 4 enunciados curtos. Fontes legais dos arts. 10.º–15.º do Decreto n.º 51/2009 mantidas no mapa.
+- Imagens e sinais preservados; não foi executada integração/redistribuição de sinais nesta etapa.
+- Evidência: GitHub Actions [Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS; validador dos 51 exames sem problemas.
