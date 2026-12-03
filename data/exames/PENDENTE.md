@@ -127,15 +127,15 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 11 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-013 — Exame 12
-- Estado: EM CURSO — revisão pedagógica/jurídica registada; CI de exames aprovado nas alterações de conteúdo; classificação de duplicações e validação visual dos sinais pendentes.
+- Estado: EM CURSO — revisão pedagógica/jurídica registada; Q25 detalhada quanto à posição do cinto na gravidez; CI de exames run 47107512256 SUCCESS; classificação de duplicações e validação visual dos sinais pendentes.
 - Conteúdo: data/exames/exame12.js tem 25 perguntas, quatro alternativas preenchidas e explicações; docs/referencias-exames/exame12-mapeamento.md actualizado.
 - Reconciliação factual (03-12-2026): as 25 imagens estão associadas no código e o exame está carregado em index.html. As antigas notas «imagens pendentes» e «não integrado» estão superadas quanto à presença no código; a correspondência visual final dos sinais fica para o fim da Fase 2.
 - Revisão pedagógica: os 25 enunciados foram contextualizados e as explicações reescritas sem artigos. Distribuição A=6/B=6/C=6/D=7; zero artigos, zero «Segundo o Código» e zero respostas correctas como únicas mais longas.
-- Revisão jurídica: Q1 art. 102.º, n.º 1; Q2 art. 43.º, n.º 4; Q5 art. 47.º, n.º 1; Q6 art. 106.º, n.º 4; Q7/Q11 art. 81.º, n.os 2–3 (0,3 mg/l no ar expirado e 0,6 mg/l no sangue); Q10 art. 87.º, n.º 5, al. a); Q13 art. 91.º, n.º 3 (triângulo visível a 100 m, colocado a pelo menos 30 m); Q14 art. 28.º; Q17 art. 43.º, n.º 4; Q23 arts. 60.º–61.º; Q24 art. 33.º, n.º 1; Q25 art. 87.º, n.º 1.
+- Revisão jurídica: Q1 art. 102.º, n.º 1; Q2 art. 43.º, n.º 4; Q5 art. 47.º, n.º 1; Q6 art. 106.º, n.º 4; Q7/Q11 art. 81.º, n.os 2–3 (0,3 mg/l no ar expirado e 0,6 mg/l no sangue); Q10 art. 87.º, n.º 5, al. a); Q13 art. 91.º, n.º 3 (triângulo visível a 100 m, colocado a pelo menos 30 m); Q14 art. 28.º; Q17 art. 43.º, n.º 4; Q23 arts. 60.º–61.º; Q24 art. 33.º, n.º 1; Q25 art. 87.º, n.º 1, com faixa inferior sob o abdómen e diagonal entre os seios (orientação HealthLink BC/AAFP).
 - Q4, Q8, Q9, Q15, Q16, Q19 e Q22 dependem da correspondência exacta dos sinais/marcas representados; não foram alteradas imagens. A validação visual final fica para a etapa de sinais.
 - Duplicações entre exames continuam em classificação na DADOS-086.
 - Reserva anterior: ChatGPT-ESTRADA-9 (14-11-2026). O proprietário autorizou expressamente a revisão dos 51 exames nesta sessão em 03-12-2026.
-- CI Validar exames run 47102608918: em execução; actualizar o estado após conclusão.
+- CI Validar exames run 47107512256: SUCCESS após as alterações aos Exames 12, 13, 14, 25 e 32.
 
 ## DADOS-014 — Exame 13
 - Estado: EM CURSO — revisão pedagógica/jurídica parcial; Q23 juridicamente esclarecida; validação visual dos sinais fica para o final da Fase 2; CI após a última alteração da Q23 pendente.
@@ -473,3 +473,4 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Pronto quando: todos os 182 candidatos tiverem classificação fundamentada; duplicações reais forem corrigidas ou documentadas com decisão; mapas e histórico actualizados; validador, auditor de estilo e CI de duplicações aprovados.
 
 **Classificação adicional (03-12-2026):** E14Q11/E24Q9 e E14Q19/E29Q1 foram diferenciadas por reformulação do Exame 14. E14Q9 foi corrigida para pressão directa e pedido de ajuda em hemorragia externa intensa. E25Q20 foi reformulada para cedência a peões que já iniciaram a travessia (art. 39.º, n.º 1, al. f). CI 47107512256 SUCCESS: 116 candidatos E1–E30, zero perguntas integralmente iguais e um falso positivo cruzado E12Q13/E48Q8. Ver mapas e `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
+
