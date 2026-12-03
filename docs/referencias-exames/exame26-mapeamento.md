@@ -12,7 +12,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 |---:|---|---|:---:|---|---|---|
 | 1 | Velocidade em curva de visibilidade reduzida | Ao aproximar-se de uma curva de visibilidade reduzida, como deve o condutor adaptar a velocidade? | B | imagens/exame26/exame26_1.jpg | Revista | Reduzir a velocidade para conseguir imobilizar o veículo dentro do espaço visível; diferencia-se da dificuldade geral de recolha de informação em E17Q3. |
 | 2 | Comportamento, prevenção e segurança | O que se entende por sanção | B | imagens/exame26/exame26_2.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 3 | Idade mínima para a categoria B | Qual é a idade mínima legal para obter a carta de condução da categoria B? | B | imagens/exame26/exame26_3.jpg | Revista | 18 anos (art. 130.º, n.º 2, al. b)); diferencia-se da sanção por conduzir sem habilitação em E20Q10. |
+| 3 | Idade mínima para a subcategoria A1 | Qual é a idade mínima legal para obter a carta de condução da subcategoria A1? | A | `public/exames/exame26/exame26_3.jpg` | CI pendente | 16 anos (art. 130.º, n.º 2, al. a)); diferencia-se da categoria B em E25Q13. |
 | 4 | Sinalização e regras da via | Perante a luz verde de um semáforo? | B | imagens/exame26/exame26_4.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 5 | Sinalização e regras da via | Diante do sinal, o condutor deve: | B | `public/sinais/D45-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal D45 de intersecção com sentido giratório, página 23, recorte vectorial a 600 DPI. |
 | 6 | Comportamento, prevenção e segurança | Entende-se por moral: | C | imagens/exame26/exame26_6.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
@@ -54,3 +54,8 @@ DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do 
 
 
 **Actualização 03-12-2026:** E26Q1 passou a avaliar a adaptação da velocidade numa curva de visibilidade reduzida, diferenciando-se da dificuldade geral de recolha de informação em E17Q3. Imagem preservada.
+
+
+### Diferenciação jurídica E26Q3 — 03-12-2026
+
+A pergunta foi alterada da categoria B (18 anos), que repetia E25Q13, para a subcategoria A1 (16 anos), conforme art. 130.º, n.º 2, al. a). A chave passou para A; a imagem original foi preservada.
