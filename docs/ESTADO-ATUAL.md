@@ -1,11 +1,13 @@
 # Estado actual do projecto ESTRADA-JB
 
-**Actualizado:** 29 de Novembro de 2026  
+**Actualizado:** 3 de Dezembro de 2026  
 **Branch de referência:** `feat/firebase-full-migration`  
 **Commit funcional/documental validado:** `65378092861bf3e93f21c064229283a2779b3dac`  
 **Produção:** não publicada; `main` não foi alterada nesta fase.
 
 Este documento é a fonte central do estado operacional. Registos históricos e anexos datados continuam preservados; quando divergirem, prevalece este documento e o código da branch indicada.
+
+**Nota de sincronização de 03/12/2026:** foi recebido e reconciliado o PDF «ESTRADA-JB — Estado actual do projecto» (15 capturas de ecrã). A sequência das oito fases coincide com o plano-mestre. O PDF é uma fotografia contextual; os estados, reservas, critérios e evidências mais recentes dos ficheiros `PENDENTE.md`, `HISTORICO.md`, `docs/auditorias/interface-movel.md` e `docs/ACOMPANHAMENTO/PLANO-MESTRE.md` prevalecem. Os commits de documentação posteriores ao commit funcional de referência não representam, por si só, nova validação de código, CI ou Preview. Confirmar sempre a evidência do HEAD antes de declarar testes ou deployment actuais.
 
 ## Estado geral
 
