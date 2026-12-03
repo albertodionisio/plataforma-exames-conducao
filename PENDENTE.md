@@ -13,7 +13,7 @@
 ## Interface (FE-)
 
 ### FE-001 — Auditoria de experiência móvel e acessibilidade
-- Estado: EM CURSO — ChatGPT-6 — 2026-12-03 11:02 UTC+02 — ficheiros: styles.css, docs/auditorias/interface-movel.md, docs/ESTADO-ATUAL.md, docs/ACOMPANHAMENTO/PLANO-MESTRE.md, docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md, PENDENTE.md, HISTORICO.md — último sinal: 2026-12-03 10:58 UTC+02 — continuação da FE-001 com transferência previamente autorizada pelo dono; primeiro reconciliar a evidência existente e os critérios, sem alterar a interface até identificar uma lacuna comprovada.
+- Estado: EM CURSO — ChatGPT-6 — 2026-12-03 12:14 UTC+02 — ficheiros: styles.css, docs/auditorias/interface-movel.md, docs/ESTADO-ATUAL.md, docs/ACOMPANHAMENTO/PLANO-MESTRE.md, docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md, PENDENTE.md, HISTORICO.md — último sinal: 2026-12-03 12:14 UTC+02 — continuação autorizada pelo dono para concluir integralmente a responsividade Web; completar matriz de validação, corrigir apenas lacunas comprovadas e encerrar com evidências.
 - Objectivo: garantir uma única versão Web responsiva, que se adapte automaticamente à largura, altura e orientação real do ecrã.
 - Implementado: foco visível; alvos de toque adequados; adaptações para ecrãs estreitos; imagens flexíveis; tabelas com scroll interno; cartões de planos responsivos; controlos de conta com 44 px; reorganização compacta para orientação horizontal de pouca altura; na realização de exames com imagem em horizontal, imagem à esquerda e enunciado/alternativas à direita, mantendo a organização vertical actual.
 - Ficheiros autorizados: `styles.css` e `docs/auditorias/interface-movel.md`.
