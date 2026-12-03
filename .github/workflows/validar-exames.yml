@@ -13,6 +13,8 @@ on:
       - 'scripts/testar-distribuicao-global.js'
       - 'scripts/auditar-estilo.js'
       - 'scripts/auditar-duplicacoes-exames.js'
+      - 'scripts/auditar-estilo.js'
+      - 'scripts/auditar-duplicacoes-exames.js'
       - 'original/referencia/*.pdf'
       - 'index.html'
       - 'styles.css'
