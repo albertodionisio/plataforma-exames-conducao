@@ -203,7 +203,7 @@ window.EXAMES[47] = [
     "numero": 14,
     "tema": "Identificação luminosa dos veículos de obra",
     "dificuldade": "média",
-    "enunciado": "Um veículo opera dentro de uma zona regulada por sinalização temporária. Como deve ser sinalizado, nos termos do Regulamento?",
+    "enunciado": "Um veículo de apoio está a trabalhar dentro da zona de obras. Que elementos de sinalização deve apresentar?",
     "imagem": null,
     "opcoes": [
       "Com uma luz branca na matrícula e uma buzina especial.",
