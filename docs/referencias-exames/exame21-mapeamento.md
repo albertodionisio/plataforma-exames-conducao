@@ -22,7 +22,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 10 | Sinalização e regras da via | Que indica a marca rodoviária? | A | imagens/exame21/exame21_10.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 11 | Sinalização e regras da via | A definição de berma é | C | imagens/exame21/exame21_11.jpg | Pendente | Quatro alternativas na fonte. |
 | 12 | Sinalização e regras da via | O significado deste sinal? | B | imagens/exame21/exame21_12.jpg | Pendente | Distrator criado para completar opção vazia. |
-| 13 | Comportamento, prevenção e segurança | Pode ter consequências num acidente o facto de não levar o cinto de segurança bem colocado? | C | imagens/exame21/exame21_13.jpg | Pendente | Quatro alternativas na fonte. |
+| 13 | Colocação correcta do cinto de segurança | Como deve ser colocado o cinto de segurança de três pontos? | C | imagens/exame21/exame21_13.jpg | Revista | Faixa inferior sobre as ancas e diagonal sobre peito/ombro; distingue-se das consequências do uso incorrecto em E13Q12. |
 | 14 | Sinalização e regras da via | O que indica o sinal de informação? | A | `public/sinais/G11-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G11 de área reservada para automóveis ligeiros, página 35 do PDF oficial; substitui a fotografia de baixa resolução. |
 | 15 | Sinalização e regras da via | Posso mudar de direcção para a direita nesta situação? | B | imagens/exame21/exame21_15.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 16 | Sinalização e regras da via | Qual é a hierarquia entre as prescrições resultantes da sinalização? | C | imagens/exame21/exame21_16.jpg | Pendente | Quatro alternativas na fonte. |
@@ -49,3 +49,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 DADOS-079 (2026-11-22): a imagem G11 foi substituída pelo recorte vectorial do PDF oficial, página 35, a 600 DPI; corresponde ao sinal de área reservada para automóveis ligeiros.
 
 **Actualização 03-12-2026:** E21Q2 passou a avaliar a adaptação da condução à faixa molhada, diferenciando-se da redução de velocidade por dificuldade na recolha de informação em E17Q3. Imagem preservada.
+
+
+**Actualização 03-12-2026:** E21Q13 passou a avaliar a colocação correcta do cinto de três pontos, diferenciando-se das consequências do uso incorrecto em E13Q12. Imagem preservada.
