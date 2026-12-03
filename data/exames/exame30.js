@@ -95,19 +95,19 @@ window.EXAMES[30] = [
     "numero": 6,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "As luzes de travagem dos automóveis tem a cor:",
+    "enunciado": "As luzes de presença da retaguarda dos automóveis têm que cor?",
     "imagem": {
       "src": "public/exames/exame30/exame30_6.jpg",
       "descricao": "Imagem original da pergunta 6 do Exame 30"
     },
     "opcoes": [
-      "Branca ou amarela.",
+      "Branca.",
       "Amarela ou alaranjada.",
       "Vermelha.",
-      "Branca."
+      "Azul."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Vermelha. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "As luzes de presença da retaguarda dos automóveis são de cor vermelha. Esta função é distinta das luzes de travagem, embora ambas sejam vermelhas."
   },
   {
     "numero": 7,
@@ -311,19 +311,19 @@ window.EXAMES[30] = [
     "numero": 18,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "É a via pública um espaço destinado ao trânsito de peões?",
+    "enunciado": "O que se entende por faixa de rodagem?",
     "imagem": {
       "src": "public/exames/exame30/exame30_18.jpg",
       "descricao": "Imagem original da pergunta 18 do Exame 30"
     },
     "opcoes": [
-      "Não. Na via pública só podem transitar veículos.",
-      "Sim, de peões e de veículos.",
-      "Sim, mas só de dia.",
-      "Sim, mas só dentro das localidades."
+      "A parte da via pública destinada exclusivamente ao trânsito de peões.",
+      "A parte da via pública especialmente destinada ao trânsito de veículos.",
+      "A zona lateral reservada ao estacionamento.",
+      "O espaço entre dois passeios, independentemente do uso."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Sim, de peões e de veículos. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "A faixa de rodagem é a parte da via pública especialmente destinada ao trânsito de veículos, conforme a definição do Código da Estrada."
   },
   {
     "numero": 19,
@@ -401,19 +401,19 @@ window.EXAMES[30] = [
     "numero": 23,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Quais são os princípios gerais do socorrismo?",
+    "enunciado": "Durante a prestação de primeiros socorros, que comportamento deve o socorrista evitar?",
     "imagem": {
       "src": "public/exames/exame30/exame30_23.jpg",
       "descricao": "Imagem original da pergunta 23 do Exame 30"
     },
     "opcoes": [
-      "Prevenir, alertar e socorrer.",
-      "Prevenir, socorrer e evacuar.",
-      "Prevenir, observar e socorrer.",
-      "Observar, transportar e alimentar."
+      "Dar alimentos, bebidas ou medicamentos à vítima sem orientação adequada.",
+      "Proteger o local e evitar novos acidentes.",
+      "Chamar os serviços de emergência quando necessário.",
+      "Tranquilizar a vítima e acompanhar o seu estado."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Prevenir, alertar e socorrer. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O socorrista não deve dar alimentos, bebidas ou medicamentos à vítima sem orientação adequada, pois pode agravar o seu estado ou interferir com o tratamento."
   },
   {
     "numero": 24,
