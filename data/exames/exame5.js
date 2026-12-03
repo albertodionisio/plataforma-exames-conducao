@@ -263,16 +263,16 @@ window.EXAMES[5] = [
     "numero": 17,
     "tema": "Segurança rodoviária",
     "dificuldade": "fácil",
-    "enunciado": "Ao analisar as causas dos acidentes rodoviários, qual é o factor que mais frequentemente está associado à ocorrência?",
+    "enunciado": "Entre os factores que podem contribuir para acidentes, qual está directamente ligado ao comportamento do condutor?",
     "imagem": null,
     "opcoes": [
       "Ao estado de conservação dos veículos.",
-      "Às pessoas (factor humano).",
+      "Ao comportamento do condutor (factor humano).",
       "Ao estado das estradas.",
       "Às condições meteorológicas."
     ],
     "correta": 1,
-    "explicacao": "O comportamento humano é um factor importante nos acidentes, incluindo excesso de velocidade, distracção, cansaço e consumo de álcool. O condutor deve avaliar as próprias condições antes de conduzir."
+    "explicacao": "O factor humano abrange decisões e comportamentos como excesso de velocidade, distracção, fadiga e consumo de álcool. A pergunta avalia a influência do comportamento, sem afirmar uma percentagem estatística."
   },
   {
     "numero": 18,
