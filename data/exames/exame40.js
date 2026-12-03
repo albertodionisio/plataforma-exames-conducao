@@ -111,7 +111,7 @@ window.EXAMES[40] = [
     "numero": 8,
     "tema": "E12 — limite indicado pelo sinal",
     "dificuldade": "média",
-    "enunciado": "Numa estrada, um sinal indica o limite máximo de 80 km/h. O condutor segue a 70 km/h, mas a chuva reduz a aderência. Como deve proceder?",
+    "enunciado": "Numa estrada, um sinal de limite máximo apresenta o número 80. O condutor segue a 70 km/h, mas a chuva reduz a aderência. Como deve proceder?",
     "imagem": {"descricao":"Sinal E12 — proibição de exceder 80 km/h","src":"public/sinais/E12-sinal-pdf-600dpi.png"},
     "opcoes": [
       "Acelerar até 80 km/h, porque esse é o valor obrigatório.",
