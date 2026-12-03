@@ -57,21 +57,21 @@ window.EXAMES[27] = [
   },
   {
     "numero": 4,
-    "tema": "Circulação e manobras",
+    "tema": "Distância de segurança atrás de veículos pesados",
     "dificuldade": "média",
-    "enunciado": "São evitáveis os acidentes de viação?",
+    "enunciado": "Ao circular atrás de um camião numa estrada com tráfego nos dois sentidos, o condutor não consegue ver bem o que se passa à frente do veículo pesado. Como deve manter uma margem de segurança?",
     "imagem": {
       "src": "public/exames/exame27/exame27_4.jpg",
       "descricao": "Imagem original da pergunta 4 do Exame 27"
     },
     "opcoes": [
-      "Não, porque os acidentes ocorrem por acaso.",
-      "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
-      "Sim, mas só se o estado as estradas melhorar.",
-      "Sim, excepto os causados pelo mau estado dos pneus."
+      "Seguir muito perto do camião para aproveitar o espaço que ele abre no trânsito.",
+      "Aumentar a distância para manter visibilidade e espaço de travagem.",
+      "Manter a mesma distância, mesmo quando a visibilidade fica reduzida e o trânsito abranda.",
+      "Mudar repetidamente de faixa para observar a estrada à frente do camião."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Sim, podemos aprender a evitá-los e a reduzir as suas consequências. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Um veículo pesado reduz a visibilidade da via à frente. Manter distância suficiente permite ver melhor, reagir e parar sem colisão. O condutor não deve seguir colado nem mudar de faixa sem segurança."
   },
   {
     "numero": 5,
