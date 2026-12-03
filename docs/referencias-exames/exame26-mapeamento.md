@@ -12,7 +12,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 |---:|---|---|:---:|---|---|---|
 | 1 | Comportamento, prevenção e segurança | Quando existe dificuldade na recolha de informação, a velocidade: | B | imagens/exame26/exame26_1.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 2 | Comportamento, prevenção e segurança | O que se entende por sanção | B | imagens/exame26/exame26_2.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
-| 3 | Comportamento, prevenção e segurança | As pessoas que são encontradas a conduzir sem possuir carta de condução: | B | imagens/exame26/exame26_3.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 3 | Idade mínima para a categoria B | Qual é a idade mínima legal para obter a carta de condução da categoria B? | B | imagens/exame26/exame26_3.jpg | Revista | 18 anos (art. 130.º, n.º 2, al. b)); diferencia-se da sanção por conduzir sem habilitação em E20Q10. |
 | 4 | Sinalização e regras da via | Perante a luz verde de um semáforo? | B | imagens/exame26/exame26_4.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 5 | Sinalização e regras da via | Diante do sinal, o condutor deve: | B | `public/sinais/D45-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal D45 de intersecção com sentido giratório, página 23, recorte vectorial a 600 DPI. |
 | 6 | Comportamento, prevenção e segurança | Entende-se por moral: | C | imagens/exame26/exame26_6.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
@@ -27,7 +27,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 | 15 | Sinalização e regras da via | De dia e com boa visibilidade, que veículos estão obrigados a transitar com as luzes de cruzamento acesas? | B | imagens/exame26/exame26_15.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 16 | Circulação e manobras | O que deve fazer o condutor se a fila da esquerda estiver a circular mais rapidamente? | C | imagens/exame26/exame26_16.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 17 | Veículos, ocupantes e deveres do condutor | O sistema de iluminação dos veículos automóveis... | D | imagens/exame26/exame26_17.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 18 | Circulação e manobras | Dentro das localidades, é proibido parar ou estacionar? | B | imagens/exame26/exame26_18.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 18 | Proibição de parar/estacionar em passeios | É permitido parar ou estacionar sobre passeios ou noutros locais destinados ao trânsito de peões? | B | imagens/exame26/exame26_18.jpg | Revista | Não; art. 50.º, n.º 1, al. f). Distingue-se da proibição a menos de 5 m das passagens de peões em E24Q25. |
 | 19 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/G63-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G63 de parque de estacionamento para veículos de emergência, página 37. |
 | 20 | Sinalização e regras da via | Que deve fazer o condutor perante a marca rodoviária de cor branca? | A | imagens/exame26/exame26_20.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 21 | Veículos, ocupantes e deveres do condutor | Os sistemas de segurança activa de um veículo... | B | imagens/exame26/exame26_21.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
@@ -49,3 +49,5 @@ Pergunta 14 (J28): imagem do APK (~440 px, com contorno desfocado e ruído) subs
 
 
 DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do PDF oficial, página 37, a 600 DPI; corresponde ao parque de estacionamento para veículos de emergência.
+
+**Actualização 03-12-2026:** E26Q3 passou a avaliar a idade mínima de 18 anos para a categoria B (art. 130.º, n.º 2, al. b)); E26Q18 passou a avaliar a proibição de parar/estacionar nos passeios e locais destinados a peões (art. 50.º, n.º 1, al. f)). Imagens preservadas.
