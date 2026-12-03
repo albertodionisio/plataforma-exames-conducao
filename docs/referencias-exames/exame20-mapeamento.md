@@ -10,7 +10,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 
 | Nº | Tema | Enunciado de origem | Chave APK | Imagem de origem | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
-| 1 | Álcool, substâncias e comportamento | Fumar enquanto conduz... | C | imagens/exame20/exame20_1.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 1 | Álcool, substâncias e comportamento | Um condutor procura acender um cigarro enquanto segue na via. Qual é a decisão mais segura? | C | imagens/exame20/exame20_1.jpg | Pendente | Reformulada para evitar repetição exacta com E10Q19; a fonte APK repete o tema do tabaco ao volante. |
 | 2 | Veículos, ocupantes e carga | Na via pública, a carga e descarga de um veículo deve ser feita: | C | imagens/exame20/exame20_2.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 3 | Comportamento e segurança do condutor | Que entende-se por consciência moral? | B | imagens/exame20/exame20_3.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 4 | Circulação, velocidade e manobras | Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h) | B | imagens/exame20/exame20_4.jpg | Pendente | Quatro alternativas existentes na fonte. |
