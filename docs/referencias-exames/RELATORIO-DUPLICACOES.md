@@ -115,7 +115,7 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 **Estado:** primeira passagem concluída apenas para os 17 grupos de maior confiança. Quatro dos 14 grupos de duplicação confirmados já foram reformulados; os outros 10 aguardam correcção. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086, preservando a origem APK e sem alterar imagens/sinais nesta etapa.
 
 
-## Revisão complementar — 03-12-2026 (CI 47106982545)
+## Revisão complementar — 03-12-2026 (CI 47107512256)
 
 - **E13Q3 / E39Q19 — distinção executada:** E13Q3 avalia a sinalização antecipada ao entrar numa estrada a partir de acesso particular (art. 23.º, n.º 1); E39Q19 mantém a cedência de passagem ao sair de parque/caminho particular (art. 39.º, n.º 1, al. a). Não são a mesma competência.
 - **E13Q14 / E22Q5 — distinção executada:** E13Q14 avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta.
@@ -126,5 +126,5 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 - **E5Q23 / E32Q20 — distinção executada:** E5Q23 avalia a verificação de aproximação de veículo ferroviário quando não há barreiras/sinalização; E32Q20 avalia a obrigação de parar quando as barreiras estão atravessadas ou em movimento (art. 67.º, n.º 2).
 - **E12Q13 / E48Q8 — falso positivo confirmado:** a primeira pergunta avalia a visibilidade do triângulo a 100 m; a segunda avalia a distância mínima de colocação dos dois sinais (30 m, à frente e atrás). As regras são complementares, mas distintas (art. 91.º, n.os 2 e 3).
 - **E25Q20 — reformulada:** agora avalia a cedência de passagem a peões que já iniciaram a travessia da via de destino quando o condutor vira à direita (art. 39.º, n.º 1, al. f). O CI deixou de a assinalar como candidata de duplicação com as perguntas sobre posição ou segurança geral da viragem.
-- **CI Validar exames run 47106982545 — SUCCESS:** 116 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 116 duplicações confirmadas. O relatório detecta apenas um par cruzado E12Q13/E48Q8, classificado acima como falso positivo. Não há perguntas integralmente iguais.
+- **CI Validar exames run 47107512256 — SUCCESS:** 116 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 116 duplicações confirmadas. O relatório detecta apenas um par cruzado E12Q13/E48Q8, classificado acima como falso positivo. Não há perguntas integralmente iguais.
 - Nenhuma imagem ou sinal foi alterado nesta revisão. A integração/redistribuição de sinais permanece adiada para o final da Fase 2.
