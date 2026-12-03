@@ -68,12 +68,12 @@ Os mapas E19, E20 e E25 foram actualizados com os novos enunciados e chaves. A r
 
 ## Trabalho ainda necessário
 
-1. Rever manualmente os 139 candidatos ainda sinalizados pelo CI, começando pelos pares com similaridade normalizada de 1,000.
+1. Rever manualmente os 124 candidatos dos Exames 1–30 ainda sinalizados pelo CI, começando pelos pares com similaridade normalizada de 1,000; classificar separadamente os três pares cruzados com os Exames 31–51.
 2. Decidir quais são duplicações reais e quais são apenas perguntas sobre a mesma matéria com competências distintas.
 3. Quando houver duplicação real, manter uma pergunta de referência e reformular a outra, preservando a origem APK e actualizando o mapa de rastreabilidade.
 4. Não alterar integração de sinais/imagens nesta etapa; DADOS-079, DADOS-080 e DADOS-082 continuam adiadas para o final da Fase 2.
 
-**Estado:** auditoria automatizada concluída; no CI run 47102121386 restam 139 candidatos semânticos dos Exames 1–30, zero perguntas integralmente iguais e zero candidatos nos Exames 31–51; reconciliação manual em curso.
+**Estado actualizado (CI run 47102707698):** restam 124 candidatos semânticos nos Exames 1–30; foram identificados 3 pares cruzados envolvendo os Exames 31–51. Não há perguntas integralmente iguais. A reconciliação manual continua em curso.
 
 
 ## Classificação manual — primeira passagem nos candidatos APK (03-12-2026)
@@ -113,3 +113,13 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 - **Clusters de transporte de crianças:** E12Q10 mantém a regra geral para crianças com menos de 3 anos no banco dianteiro; E23Q23 passou a testar especificamente o airbag frontal activo com cadeira virada para a retaguarda. E13Q23 mantém a regra de colocação de criança de 6 anos no banco dianteiro quando se verifica a excepção legal; E23Q20 passou a testar a obrigação de manter um sistema de retenção homologado e adequado. As quatro imagens originais foram preservadas; mapa E23 actualizado.
 
 **Estado:** primeira passagem concluída apenas para os 17 grupos de maior confiança. Quatro dos 14 grupos de duplicação confirmados já foram reformulados; os outros 10 aguardam correcção. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086, preservando a origem APK e sem alterar imagens/sinais nesta etapa.
+
+
+## Revisão complementar — 03-12-2026 (após CI 47102707698)
+
+- **E13Q14 / E22Q5 — distinção executada:** E13Q14 passou a avaliar o planeamento de pausas regulares numa viagem longa; E22Q5 continua a avaliar a resposta quando o condutor já sente fadiga/sono. As competências são relacionadas, mas os momentos de decisão são diferentes. Mapa E13 actualizado.
+- **E13Q23 / E23Q20 — distinção mantida:** E13Q23 trata da excepção de transporte no banco dianteiro; E23Q20 passou a avaliar o uso de sistema de retenção homologado e adequado. A Q23 do Exame 13 continua juridicamente pendente pela divergência entre o art. 87.º, n.º 5, al. b), do Código da Estrada e o art. 11.º, n.º 3, do Diploma Ministerial n.º 74/2013.
+- **E5Q23 / E32Q20 — duplicação semântica confirmada:** ambas exigem confirmar que não se aproxima veículo ferroviário numa passagem de nível sem barreiras nem sinalização. Manter a pergunta APK E5Q23 como referência; reformular E32Q20 para avaliar outra regra de passagem de nível, sem alterar imagens.
+- **E12Q13 / E48Q8 — distintas:** E12Q13 pergunta a distância a que o triângulo deve ficar visível (100 m); E48Q8 pergunta a distância mínima de colocação dos dois sinais (30 m, à frente e atrás). Não alterar.
+- **E25Q20 / E33Q14 — duplicação da mesma regra:** ambas testam a posição do veículo antes de virar à direita numa via de dois sentidos (aproximação ao eixo da via). E33 está reservado em DADOS-034; não alterar esse ficheiro. A distinção deverá ser feita em E25Q20 ou coordenada com a sessão proprietária de E33.
+- O relatório de CI continua a ser uma triagem lexical: os 124 candidatos não são 124 duplicações confirmadas. A revisão humana tem de considerar enunciado, opções, chave, explicação, competência e origem.
