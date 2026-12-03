@@ -366,7 +366,7 @@ window.EXAMES[48] = [
     "numero": 25,
     "tema": "Morte ocorrida após o acidente",
     "dificuldade": "média",
-    "enunciado": "Uma vítima de acidente falece alguns dias depois do sinistro. Até quando pode essa morte ser considerada morte em acidente de viação, para efeitos do Código?",
+    "enunciado": "Uma vítima sofre um acidente rodoviário e é transportada para o hospital, mas acaba por falecer alguns dias depois devido aos ferimentos. Até quando essa morte continua a ser contabilizada como consequência do acidente?",
     "imagem": null,
     "opcoes": [
       "Até 30 dias após o registo do sinistro.",
@@ -375,6 +375,6 @@ window.EXAMES[48] = [
       "Somente se ocorrer antes de o veículo ser removido."
     ],
     "correta": 0,
-    "explicacao": "Para efeitos do Código, considera-se morte em acidente de viação a que ocorre até 30 dias após o registo do sinistro."
+    "explicacao": "Quando a vítima morre até 30 dias após o acidente, essa morte continua a ser contabilizada como consequência do sinistro. A contagem segue o período temporal usado no registo dos acidentes."
   }
 ];
