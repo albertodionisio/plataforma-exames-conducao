@@ -2,14 +2,14 @@
 
 **Data:** 03-12-2026  
 **Âmbito:** 51 exames × 25 perguntas = 1.275 perguntas.  
-**Evidência CI mais recente:** GitHub Actions `Validar exames`, run `47108691969`, SUCCESS. O run `47097536373` é a linha de base inicial.
+**Evidência CI mais recente:** GitHub Actions `Validar exames`, run `47110093562`, SUCCESS. O run `47097536373` é a linha de base inicial.
 
 ## Resultado automatizado
 
 - A comparação de perguntas completas (enunciado e quatro alternativas) não encontrou grupos de texto bruto integralmente iguais.
-- O primeiro CI encontrou **182 pares/candidatos** para revisão humana; o CI mais recente reduziu a lista para **106 candidatos**. Muitos pertencem aos Exames 1–30, provenientes do APK de referência; vários têm similaridade normalizada de 1,000 e diferem apenas em pontuação, acentuação ou pequenas alterações de redacção.
+- O primeiro CI encontrou **182 pares/candidatos** para revisão humana; o CI mais recente reduziu a lista para **93 candidatos**. Muitos pertencem aos Exames 1–30, provenientes do APK de referência; vários têm similaridade normalizada de 1,000 e diferem apenas em pontuação, acentuação ou pequenas alterações de redacção.
 - Depois das correcções de conteúdo nos Exames 31–51, o auditor encontrou **zero candidatos lexicais envolvendo os Exames 31–51**.
-- Estes resultados não provam ausência de duplicações semânticas. Perguntas com redacção diferente podem avaliar exactamente a mesma competência; os 106 candidatos actuais não devem ser tratados automaticamente como duplicações confirmadas.
+- Estes resultados não provam ausência de duplicações semânticas. Perguntas com redacção diferente podem avaliar exactamente a mesma competência; os 93 candidatos actuais não devem ser tratados automaticamente como duplicações confirmadas.
 
 ## Sobreposições revistas nos Exames 31–51
 
@@ -68,12 +68,12 @@ Os mapas E19, E20 e E25 foram actualizados com os novos enunciados e chaves. A r
 
 ## Trabalho ainda necessário
 
-1. Rever manualmente os 106 candidatos dos Exames 1–30 ainda sinalizados pelo CI, começando pelos pares com similaridade normalizada de 1,000; manter separado o falso positivo cruzado E12Q13/E48Q8.
+1. Rever manualmente os 93 candidatos dos Exames 1–30 ainda sinalizados pelo CI, começando pelos pares com similaridade normalizada de 1,000; manter separado o falso positivo cruzado E12Q13/E48Q8.
 2. Decidir quais são duplicações reais e quais são apenas perguntas sobre a mesma matéria com competências distintas.
 3. Quando houver duplicação real, manter uma pergunta de referência e reformular a outra, preservando a origem APK e actualizando o mapa de rastreabilidade.
 4. Não alterar integração de sinais/imagens nesta etapa; DADOS-079, DADOS-080 e DADOS-082 continuam adiadas para o final da Fase 2.
 
-**Estado actualizado (CI run 47108691969):** restam 106 candidatos semânticos nos Exames 1–30; não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 foi classificado como falso positivo. A reconciliação manual continua em curso.
+**Estado actualizado (CI run 47110093562):** restam 93 candidatos semânticos nos Exames 1–30; não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 foi classificado como falso positivo. A reconciliação manual continua em curso.
 
 
 ## Classificação manual — primeira passagem nos candidatos APK (03-12-2026)
@@ -115,7 +115,7 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 **Estado:** primeira passagem concluída para os 17 grupos de maior confiança. Após reclassificação, existem 13 grupos de duplicação real: 12 já diferenciados por reformulação e 1 grupo de sinais (E17Q16/E25Q19) adiado para o final da Fase 2. Três pares são falsos positivos e um erro jurídico (E23Q3) foi corrigido. Dos 182 candidatos iniciais, 106 continuam sinalizados pelo CI e aguardam classificação manual em DADOS-086; não são duplicações confirmadas.
 
 
-## Revisão complementar — 03-12-2026 (CI 47108691969)
+## Revisão complementar — 03-12-2026 (CI 47110093562)
 
 - **E13Q3 / E39Q19:** E13Q3 avalia a sinalização antecipada ao entrar numa estrada a partir de acesso particular (art. 23.º, n.º 1); E39Q19 mantém a cedência de passagem ao sair de parque/caminho particular (art. 39.º, n.º 1, al. a). Competências distintas.
 - **E13Q14 / E22Q5:** E13Q14 avalia o planeamento preventivo de pausas; E22Q5 mantém a resposta quando a fadiga já se manifesta.
@@ -132,5 +132,17 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 - **E12Q12 / E25Q21 — falso positivo:** E12Q12 avalia os primeiros socorros perante pessoa inconsciente; E25Q21 avalia o reconhecimento/definição do estado de inconsciência. Não são a mesma pergunta.
 - **E12Q13 / E48Q8 — falso positivo:** visibilidade do triângulo a 100 m vs distância mínima de colocação dos sinais de 30 m à frente e atrás (art. 91.º, n.os 2 e 3).
 - **E17Q16 / E25Q19:** continuam pendentes de validação de sinais/gestos de operador de obras, adiados para o final da Fase 2; não alterar imagens agora.
-- **CI Validar exames run 47108691969 — SUCCESS:** 106 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 106 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
+- **E9Q15 / E17Q22:** diferenciadas; E9Q15 mantém a posição para virar à esquerda, E17Q22 avalia a cedência a peão em passagem assinalada.
+- **E9Q16 / E30Q8:** diferenciadas; redução do campo visual/fadiga vs aumento da distância de travagem.
+- **E9Q22 / E20Q5:** diferenciadas; manutenção dos sinais sonoros vs finalidade dos sinais sonoros (art. 27.º, n.º 1).
+- **E11Q21 / E16Q6:** diferenciadas; intensidade do trânsito urbano vs atenção a peões, ciclistas e veículos a entrar/sair.
+- **E14Q8 / E29Q25:** diferenciadas; lado de entrada/saída vs momento e segurança da abertura da porta.
+- **E21Q19 / E23Q9:** diferenciadas; utilização de máximos no nevoeiro vs condução geral em nevoeiro.
+- **E9Q2 / E29Q23:** diferenciadas; posicionamento ao estacionar vs prevenção de movimento involuntário do veículo.
+- **E9Q11 / E20Q22:** diferenciadas; efeito do vento lateral vs reacção segura.
+- **E18Q23 / E22Q14:** diferenciadas; cruzamento sem segurança vs cedência perante obstáculo.
+- **E20Q8 / E22Q17:** diferenciadas; necessidade de ajustar o encosto vs posição correcta.
+- **E19Q8 / E30Q17:** diferenciadas; execução da marcha-atrás vs locais onde é proibida.
+- **E9Q5 / E29Q20:** diferenciadas; audição na recolha de informação vs cedência a veículo prioritário.
+- **CI Validar exames run 47110093562 — SUCCESS:** 93 candidatos semânticos permanecem para classificação manual nos Exames 1–30; não são 106 duplicações confirmadas. Não há perguntas integralmente iguais. O único par cruzado E12Q13/E48Q8 é falso positivo.
 - Nenhuma imagem ou sinal foi alterado nesta revisão. A integração/redistribuição de sinais permanece adiada para o final da Fase 2.
