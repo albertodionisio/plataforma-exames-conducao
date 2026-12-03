@@ -141,7 +141,7 @@ window.EXAMES[46] = [
     "numero": 10,
     "tema": "Quadriciclo",
     "dificuldade": "fácil",
-    "enunciado": "Um veículo tem quatro rodas e tara de 520 kg. Qual é a sua designação geral?",
+    "enunciado": "Uma pessoa compra um veículo compacto de quatro rodas, com tara de 520 kg, e precisa identificar a categoria a que pertence. Qual é a designação geral?",
     "imagem": null,
     "opcoes": [
       "Triciclo, porque tem menos de 550 kg.",
