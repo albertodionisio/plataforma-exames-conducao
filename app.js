@@ -3,42 +3,13 @@
   // DEF-002: carregar a preferência de aparência antes de desenhar a aplicação.
   try{var temaInicial=localStorage.getItem("estrada.tema")==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",temaInicial);document.documentElement.style.colorScheme=temaInicial;}catch(e){document.documentElement.setAttribute("data-theme","light");}
   window.addEventListener("storage",function(e){if(e.key==="estrada.tema"){var tema=e.newValue==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",tema);document.documentElement.style.colorScheme=tema;}});
-  var A = window.APP || {}, EX = window.EXAMES_DISTRIBUIDOS || window.EXAMES || {}, EX_ORIG = window.EXAMES_ORIGINAIS || window.EXAMES || {}, EX_ORIGENS = window.EXAMES_DISTRIBUIDOS_ORIGENS || {}, EX_POR_ORIGEM = window.EXAMES_POR_ORIGEM || {}, EX_POR_ORIGEM_LEGADO = window.EXAMES_POR_ORIGEM_LEGADO || {};
+  var A = window.APP || {}, EX = window.EXAMES || {};
   var app = document.getElementById("app");
   var estado = null, timer = null;
   var firebaseApp = null, firebaseAuth = null, firestoreDb = null;
   var authUser = null, authReady = false, authAvailable = false;
   var subscriptionData = null, subscriptionReady = false;
   var authMode = "login", authFeedback = "";
-
-  // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
-  // A classificação não altera enunciados, alternativas, respostas, explicações nem a ordem dos exames.
-  (function classificarApresentacaoPerguntas() {
-    var colecoes = [EX_ORIG, EX, EX_POR_ORIGEM], vistas = [];
-    var precisaImagem = /(?:\bobserve\s+(?:o|a|esta|este)?\s*(?:sinal|imagem|figura|fotografia|marca)|\bna imagem\b|\bda imagem\b|\bapresentad[oa]s? na imagem\b|\bmostrad[oa]s? na imagem\b|\bmarca(?:s)? rodovi[aá]ria(?:s)?\b|\bfaixa(?:s)? pintada(?:s)?\b|\bpintad[oa]s? no pavimento\b|\bescrit[oa]s? no pavimento\b|\bsinaliza[cç][aã]o horizontal\b|\bsetas mostram\b|\besquema de vias\b|\bfigura apresentada\b)/i;
-    var institucional = /\b(?:INATRO|contraven[cç][aã]o|multa|san[cç][aã]o|documento|matr[ií]cula|carta de condu[cç][aã]o|registo|cadastro|autoridade|compet[eê]ncia|legal|c[oó]digo|regulamento|inspec[cç][aã]o|seguro|categoria|defini[cç][aã]o|classifica[cç][aã]o|fiscaliza[cç][aã]o|t[ií]tulo de condu[cç][aã]o)\b/i;
-    function processar(q) {
-      if (!q || typeof q !== "object" || vistas.indexOf(q) !== -1) return;
-      vistas.push(q);
-      if (q.imagem && q.imagem.src) return;
-      if (q.imagem) return;
-      var texto = String(q.enunciado || "") + " " + String(q.tema || "");
-      if (precisaImagem.test(texto)) {
-        q.imagemGerar = true;
-        delete q.quadro;
-        return;
-      }
-      q.quadro = institucional.test(texto) ? "INATRO" : "ESTRADA-JB";
-      delete q.imagemGerar;
-    }
-    colecoes.forEach(function (colecao) {
-      Object.keys(colecao || {}).forEach(function (chave) {
-        var valor = colecao[chave];
-        if (Array.isArray(valor)) valor.forEach(processar);
-        else processar(valor);
-      });
-    });
-  })();
 
   function iniciarAuth() {
     var config = A.firebase;
@@ -166,7 +137,7 @@
       "auth/too-many-requests": "Demasiadas tentativas. Aguarda um pouco e tenta novamente.",
       "auth/popup-closed-by-user": "A janela de autenticação foi fechada antes de concluir.",
       "auth/popup-blocked": "O navegador bloqueou a janela de autenticação. Tenta novamente.",
-      "auth/unauthorized-domain": "Este domínio ainda não está autorizado no Firebase Authentication.",
+      "auth/unauthorized-domain": "O domínio desta página (" + window.location.hostname + ") não está autorizado para o Google Login no Firebase. Abre o endereço estável de testes: https://" + (A.googleOAuthCanonicalHost || "plataforma-exames-conducao.vercel.app") + ". Se o erro persistir nesse endereço, esse domínio precisa de ser autorizado uma única vez nas definições do Firebase Authentication.",
       "auth/network-request-failed": "Falha de ligação. Verifica a Internet e tenta novamente."
     };
     return mensagens[code] || (error && error.message) || fallback;
@@ -366,8 +337,27 @@
       telaAutenticacao();
     });
   }
+  function redireccionarPreviewGoogleParaAliasEstavel() {
+    var hostname = String(window.location && window.location.hostname || "").toLowerCase();
+    var alias = String(A.googleOAuthCanonicalHost || "").toLowerCase();
+    var sufixoEquipa = "-jjb18.vercel.app";
+    // Só encaminha URLs efémeras de deployment deste projecto. Não toca na
+    // produção, localhost ou URLs estáveis de branch.
+    var previewEfermero = hostname.indexOf("plataforma-exames-conducao-") === 0 &&
+      hostname.slice(-sufixoEquipa.length) === sufixoEquipa &&
+      hostname.indexOf("-git-") === -1;
+    if (!previewEfermero || !alias || hostname === alias) return false;
+    var destino = "https://" + alias + window.location.pathname +
+      window.location.search + window.location.hash;
+    window.location.replace(destino);
+    return true;
+  }
+
   function entrarComGoogle() {
     if (!authAvailable || !firebaseAuth || A.googleOAuthEnabled !== true) return;
+    // Os URLs por commit mudam a cada publicação e não devem ser usados para
+    // OAuth. A branch tem um alias Vercel estável que preserva o mesmo código.
+    if (redireccionarPreviewGoogleParaAliasEstavel()) return;
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
     firebaseAuth.signInWithPopup(provider).then(function (resultado) {
@@ -400,8 +390,8 @@
     });
   }
 
-  document.getElementById("nome").textContent = A.nome || "ESTRADA-JB";
-  document.title = (A.nome || "ESTRADA-JB") + " — " + (A.slogan || "Exames de condução");
+  document.getElementById("nome").textContent = A.nome || "ESTRADA";
+  document.title = (A.nome || "ESTRADA") + " — " + (A.slogan || "Exames de condução");
 
   var botaoMenu = document.getElementById("menu-toggle");
   var navegacao = document.getElementById("navegacao");
@@ -449,42 +439,21 @@
       localStorage.setItem("hist", JSON.stringify(h.slice(0, 20)));
     } catch (e) {}
   }
-  function dataAssinaturaMs(valor) {
-    if (valor && typeof valor.toMillis === "function") return valor.toMillis();
-    if (valor instanceof Date) return valor.getTime();
-    if (typeof valor === "number") return valor;
-    var convertido = Date.parse(valor);
-    return Number.isFinite(convertido) ? convertido : NaN;
-  }
-  function limiteDoPlano(assinatura) {
-    if (!assinatura) return 0;
-    var limites = {
-      weekly_basic: 25,
-      monthly_basic: 25,
-      weekly_full: 51,
-      monthly_full: 51
-    };
-    var limite = limites[assinatura.planCode] || 0;
-    var quantidade = Number(assinatura.exams);
-    // Assinaturas completas anteriores ao Exame 51 guardam 50.
-    var quantidadeValida = limite === 51 ? (quantidade === 50 || quantidade === 51) : quantidade === limite;
-    return limite && quantidadeValida ? limite : 0;
+  function testeAberto(n) {
+    var intervalo = A.examesAbertosTeste;
+    return A.modoTesteAcessoPago === true && Array.isArray(intervalo) &&
+      intervalo.length === 2 && n >= intervalo[0] && n <= intervalo[1];
   }
   function temAcesso(n) {
-    // O catálogo e os planos completos incluem os 51 exames.
-    if (!Number.isInteger(n) || n < 1 || n > 51) return false;
-    if (n <= Number(A.gratuitos || 0)) return true;
-    if (!subscriptionReady || !authUser || !subscriptionData ||
-        subscriptionData.uid !== authUser.uid || subscriptionData.status !== "active") return false;
-    var limite = limiteDoPlano(subscriptionData);
-    if (!limite || n > limite) return false;
-    var agora = Date.now();
-    var inicioMs = dataAssinaturaMs(subscriptionData.startsAt);
-    var fimMs = dataAssinaturaMs(subscriptionData.endsAt);
-    var carenciaMs = dataAssinaturaMs(subscriptionData.graceUntil);
-    if (!Number.isFinite(inicioMs) || !Number.isFinite(fimMs) || inicioMs > agora) return false;
-    var acessoAte = Number.isFinite(carenciaMs) ? Math.max(fimMs, carenciaMs) : fimMs;
-    return acessoAte > agora;
+    if (n <= Number(A.gratuitos || 0) || testeAberto(n)) return true;
+    if (!subscriptionReady || !authUser || !subscriptionData || subscriptionData.uid !== authUser.uid || subscriptionData.status !== "active") return false;
+    var inicio = subscriptionData.startsAt;
+    var fim = subscriptionData.graceUntil || subscriptionData.endsAt;
+    var inicioMs = inicio && typeof inicio.toMillis === "function" ? inicio.toMillis() : Date.parse(inicio);
+    var fimMs = fim && typeof fim.toMillis === "function" ? fim.toMillis() : Date.parse(fim);
+    return Number.isFinite(fimMs) && fimMs > Date.now() &&
+      (!Number.isFinite(inicioMs) || inicioMs <= Date.now()) &&
+      Number(subscriptionData.exams || 0) >= Number(n);
   }
   function pararRelogio() {
     if (timer !== null) { clearInterval(timer); timer = null; }
@@ -513,9 +482,7 @@
     if (!estado || estado.res) return;
     try {
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
-        versao:Array.isArray(estado.origens) ? 4 : 2, versaoDistribuicao:Number(estado.versaoDistribuicao || 1),
-        n:estado.n, ordem:estado.ordem.slice(), origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
-        i:estado.i, fim:estado.fim, resp:estado.resp
+        versao:1, n:estado.n, i:estado.i, fim:estado.fim, resp:estado.resp
       }));
     } catch (e) {
       // A tentativa continua a funcionar mesmo se o navegador bloquear o armazenamento.
@@ -523,52 +490,6 @@
   }
   function limparEstadoExame(n) {
     try { localStorage.removeItem(chaveEstadoExame(n)); } catch (e) {}
-  }
-  function ordemOriginalPerguntas(total) {
-    var ordem = [];
-    for (var i = 0; i < total; i++) ordem.push(i);
-    return ordem;
-  }
-  function ordemPerguntasValida(ordem, total) {
-    if (!Array.isArray(ordem) || ordem.length !== total) return false;
-    var vistos = {};
-    for (var i = 0; i < ordem.length; i++) {
-      var indice = ordem[i];
-      if (!Number.isInteger(indice) || indice < 0 || indice >= total || vistos[indice]) return false;
-      vistos[indice] = true;
-    }
-    return true;
-  }
-  function baralharOrdemPerguntas(total) {
-    var ordem = ordemOriginalPerguntas(total);
-    for (var i = ordem.length - 1; i > 0; i--) {
-      var j = Math.floor(Math.random() * (i + 1));
-      var temporario = ordem[i];
-      ordem[i] = ordem[j];
-      ordem[j] = temporario;
-    }
-    return ordem;
-  }
-  function aplicarOrdemPerguntas(perguntas, ordem) {
-    return ordem.map(function (indice) { return perguntas[indice]; });
-  }
-  function perguntasPorOrigens(origens, versaoDistribuicao) {
-    if (!Array.isArray(origens)) return null;
-    var perguntas = [], versao = Number(versaoDistribuicao || 1);
-    for (var i = 0; i < origens.length; i++) {
-      var pergunta = versao >= 2 ? EX_POR_ORIGEM[origens[i]] :
-        (EX_POR_ORIGEM_LEGADO[origens[i]] || EX_POR_ORIGEM[origens[i]]);
-      if (!pergunta) return null;
-      perguntas.push(pergunta);
-    }
-    return perguntas;
-  }
-  function perguntasOriginaisLegadas(n) {
-    var base = EX_ORIG[n];
-    if (!Array.isArray(base)) return null;
-    return base.map(function (pergunta, i) {
-      return EX_POR_ORIGEM_LEGADO[String(n) + ":" + String(i + 1)] || pergunta;
-    });
   }
   function lerEstadoExame(n, Q) {
     var bruto;
@@ -579,33 +500,20 @@
     if (!bruto) return null;
     try {
       var salvo = JSON.parse(bruto);
-      if (!salvo || (salvo.versao !== 1 && salvo.versao !== 2 && salvo.versao !== 3 && salvo.versao !== 4) || Number(salvo.n) !== Number(n) ||
+      if (!salvo || salvo.versao !== 1 || Number(salvo.n) !== Number(n) ||
           !Number.isInteger(salvo.i) || salvo.i < 0 || salvo.i >= Q.length ||
           !Number.isFinite(salvo.fim) || !salvo.resp || typeof salvo.resp !== "object" ||
           Array.isArray(salvo.resp)) return { invalido:true };
-      // Tentativas anteriores à distribuição usam sempre o banco original do mesmo exame.
-      var base = perguntasOriginaisLegadas(n), origens = null;
-      var versaoDistribuicao = Number(salvo.versaoDistribuicao || 1);
-      if (salvo.versao === 3 || salvo.versao === 4) {
-        if (!Array.isArray(salvo.origens) || salvo.origens.length !== Q.length) return { invalido:true };
-        origens = salvo.origens.slice();
-        base = perguntasPorOrigens(origens, versaoDistribuicao);
-        if (!base) return { invalido:true };
-      }
-      if (!Array.isArray(base) || base.length !== Q.length) return { invalido:true };
-      var ordem = salvo.versao === 1 ? ordemOriginalPerguntas(base.length) : salvo.ordem;
-      if (!ordemPerguntasValida(ordem, base.length)) return { invalido:true };
       var resp = {};
       Object.keys(salvo.resp).forEach(function (k) {
         var indicePergunta = Number(k), alternativa = salvo.resp[k];
-        if (!Number.isInteger(indicePergunta) || indicePergunta < 0 || indicePergunta >= base.length ||
+        if (!Number.isInteger(indicePergunta) || indicePergunta < 0 || indicePergunta >= Q.length ||
             !Number.isInteger(alternativa) || alternativa < 0 || alternativa > 3) {
           throw new Error("Estado de exame inválido");
         }
         resp[indicePergunta] = alternativa;
       });
-      return { n:Number(n), Q:aplicarOrdemPerguntas(base, ordem), ordem:ordem.slice(),
-        origens:origens, versaoDistribuicao:versaoDistribuicao, i:salvo.i, fim:salvo.fim, resp:resp, res:null };
+      return { n:Number(n), Q:Q, i:salvo.i, fim:salvo.fim, resp:resp, res:null };
     } catch (e) {
       return { invalido:true };
     }
@@ -614,30 +522,19 @@
     if (estado !== null) return !!(estado && estado.res);
     try {
       var salvo = JSON.parse(sessionStorage.getItem("ultima") || "null");
-      if (!salvo || !salvo.res || !Array.isArray(EX_ORIG[salvo.n]) ||
-          EX_ORIG[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
-      var versaoDistribuicao = Number(salvo.versaoDistribuicao || 1);
-      var base = Array.isArray(salvo.origens) ? perguntasPorOrigens(salvo.origens, versaoDistribuicao) : perguntasOriginaisLegadas(salvo.n);
-      if (!Array.isArray(base) || base.length !== Number(A.perguntasPorExame || 25)) return false;
-      var ordem = Array.isArray(salvo.ordem) ? salvo.ordem : ordemOriginalPerguntas(base.length);
-      if (!ordemPerguntasValida(ordem, base.length)) return false;
-      estado = { n:salvo.n, Q:aplicarOrdemPerguntas(base, ordem), ordem:ordem.slice(),
-        origens:Array.isArray(salvo.origens) ? salvo.origens.slice() : null,
-        versaoDistribuicao:versaoDistribuicao, i:0, fim:Date.now(), resp:{}, res:salvo.res };
+      if (!salvo || !salvo.res || !Array.isArray(EX[salvo.n]) ||
+          EX[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
+      estado = { n:salvo.n, Q:EX[salvo.n], i:0, fim:Date.now(), resp:{}, res:salvo.res };
       return true;
     } catch (e) { return false; }
   }
   function rota() {
     pararRelogio();
     var h = location.hash.replace("#", "") || "/";
-    var documentoAberto = h === "/codigo" || h === "/sinais";
-    if (document.body && document.body.classList) document.body.classList.toggle("documento-aberto", documentoAberto);
     if (!authReady) { app.innerHTML = "<p>A carregar...</p>"; return; }
     if (h === "/entrar") return telaAutenticacao();
     if (h === "/exames") return catalogo();
     if (h === "/planos") return planos();
-    if (h === "/codigo") return codigoDaEstrada();
-    if (h === "/sinais") return sinaisDeTransito();
     if (h === "/resultado") return resultado();
     if (h === "/rever") return rever();
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
@@ -656,11 +553,11 @@
   }
   function catalogo() {
     var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
-      " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p><div class='grelha'>";
+      " primeiros são gratuitos. Durante a fase de testes, os Exames 1–51 estão temporariamente abertos.</p><div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
-      var pronto = Array.isArray(EX[n]), livre = pronto && temAcesso(n);
-      var rotulo = !pronto ? "Em preparação" : (n <= Number(A.gratuitos || 0) ? "Grátis" :
-        (livre ? "Desbloqueado pelo plano" : (n > 51 ? "Não disponível" : "Bloqueado — requer plano")));
+      var pronto = Array.isArray(EX[n]), livre = temAcesso(n);
+      var rotulo = !pronto ? "Em preparação" : (n <= A.gratuitos ? "Grátis" :
+        (testeAberto(n) ? "Aberto para testes" : "Acesso por plano"));
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
@@ -671,282 +568,6 @@
     app.innerHTML = "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>";
     if (typeof window.renderizarPlanosEstrada === "function") window.renderizarPlanosEstrada();
     else app.innerHTML = "<h1>Planos</h1><div class='aviso'>Não foi possível carregar os planos.</div>";
-  }
-
-  var pdfJsCarregamento = null;
-  function carregarPdfJs() {
-    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
-    if (pdfJsCarregamento) return pdfJsCarregamento;
-    pdfJsCarregamento = new Promise(function (resolve, reject) {
-      var origens = [
-        "/vendor/pdfjs/pdf.min.js",
-        "/vendor/pdfjs-fallback/pdf.min.js"
-      ];
-      var indice = 0;
-      function tentarProximaOrigem() {
-        if (window.pdfjsLib) return resolve(window.pdfjsLib);
-        if (indice >= origens.length) {
-          pdfJsCarregamento = null;
-          return reject(new Error("Não foi possível carregar o leitor PDF.js pelos servidores integrados da ESTRADA-JB."));
-        }
-        var script = document.createElement("script");
-        var limiteCarga = window.setTimeout(function () {
-          script.onerror = null;
-          script.onload = null;
-          script.remove();
-          indice += 1;
-          tentarProximaOrigem();
-        }, 12000);
-        script.src = origens[indice];
-        script.async = true;
-        script.onload = function () {
-          window.clearTimeout(limiteCarga);
-          if (window.pdfjsLib) {
-            window.__estradaPdfWorkerSrc = origens[indice].replace("pdf.min.js", "pdf.worker.min.js");
-            resolve(window.pdfjsLib);
-          }
-          else {
-            script.remove();
-            indice += 1;
-            tentarProximaOrigem();
-          }
-        };
-        script.onerror = function () {
-          window.clearTimeout(limiteCarga);
-          script.remove();
-          indice += 1;
-          tentarProximaOrigem();
-        };
-        document.head.appendChild(script);
-      }
-      tentarProximaOrigem();
-    });
-    return pdfJsCarregamento;
-  }
-
-  function documento(titulo, descricao, ficheiro) {
-    var caminho = ficheiro === "sinais.pdf"
-      ? "/public/documentos/sinais-de-transito-otimizado.pdf"
-      : "/original/referencia/" + ficheiro;
-    app.innerHTML =
-      "<section class='documento-pagina' aria-label='" + esc(titulo) + "'>" +
-        "<header class='documento-toolbar'>" +
-          "<a class='documento-voltar' href='#/exames' aria-label='Voltar ao catálogo' title='Voltar'>" +
-            "<svg viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path d='M19 12H5m7 7-7-7 7-7'/></svg>" +
-          "</a>" +
-          "<h1>" + esc(titulo) + "</h1>" +
-          "<button class='documento-download' type='button' data-action='documento-download' data-ficheiro='" + esc(ficheiro) +
-            "' aria-label='Descarregar PDF' title='Descarregar PDF'>" +
-            "<svg viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path d='M12 3v12m-5-5 5 5 5-5M4 19v2h16v-2'/></svg>" +
-          "</button>" +
-        "</header>" +
-        "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
-        "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
-        "<noscript>É necessário activar JavaScript para visualizar este documento.</noscript>" +
-      "</section>";
-    // GER-031: os Sinais são mostrados como imagens leves (69 páginas WebP, carregadas à medida
-    // que se desce), sem processar o PDF no telemóvel. Se as imagens falharem, recorre ao PDF.js.
-    if (ficheiro === "sinais.pdf") renderizarPaginasSinais(caminho);
-    else renderizarDocumentoPdf(caminho);
-  }
-
-  function renderizarPaginasSinais(caminhoPdf) {
-    var estadoPdf = app.querySelector(".pdf-estado");
-    var paginas = app.querySelector(".pdf-paginas");
-    if (!paginas) return;
-    var total = 69, carregadas = 0, falhou = false;
-    function actualizarEstado() {
-      if (estadoPdf && estadoPdf.isConnected) estadoPdf.textContent = "Sinais de Trânsito · " + total + " páginas";
-    }
-    for (var n = 1; n <= total; n++) {
-      var img = document.createElement("img");
-      img.className = "pdf-pagina pdf-pagina-img";
-      img.src = "/public/documentos/sinais/pagina-" + (n < 10 ? "0" + n : n) + ".webp";
-      img.width = 1241;
-      img.height = 1754;
-      img.alt = "Sinais de Trânsito, página " + n + " de " + total;
-      img.decoding = "async";
-      if (n > 1) img.loading = "lazy";
-      img.onload = function () {
-        carregadas += 1;
-        if (carregadas === 1) actualizarEstado();
-      };
-      img.onerror = function () {
-        if (falhou || carregadas > 0 || !paginas.isConnected) return;
-        falhou = true;
-        paginas.innerHTML = "";
-        if (estadoPdf) estadoPdf.textContent = "A abrir o documento pelo leitor PDF...";
-        renderizarDocumentoPdf(caminhoPdf);
-      };
-      paginas.appendChild(img);
-    }
-  }
-
-  function renderizarDocumentoPdf(caminho) {
-    var estadoPdf = app.querySelector(".pdf-estado");
-    var paginas = app.querySelector(".pdf-paginas");
-    if (!paginas) return;
-
-    function fallbackNativo(mensagem) {
-      if (estadoPdf) estadoPdf.textContent = mensagem || "A abrir o visualizador PDF do navegador...";
-      paginas.innerHTML = "<object class='pdf-nativo' data='" + caminho +
-        "#toolbar=1&navpanes=0' type='application/pdf' aria-label='Documento PDF'>" +
-        "<iframe class='pdf-nativo' src='" + caminho +
-        "#toolbar=1' title='Documento PDF'></iframe></object>";
-      // O leitor alternativo permanece incorporado na área do documento.
-      // Não encaminhar o utilizador para um separador externo.
-    }
-
-    // O leitor só é descarregado quando o utilizador abre um dos documentos.
-    carregarPdfJs().then(function () {
-      if (!paginas.isConnected) return null;
-      window.pdfjsLib.GlobalWorkerOptions.workerSrc =
-        window.__estradaPdfWorkerSrc || "/vendor/pdfjs/pdf.worker.min.js";
-      var tarefaPdf = window.pdfjsLib.getDocument({
-        url: caminho,
-        rangeChunkSize: 262144,
-        disableAutoFetch: true,
-        disableStream: false,
-        disableRange: false
-      });
-      // GER-031: o limite deixa de ser um tempo total fixo (em ligações móveis lentas o
-      // descarregamento legítimo ultrapassa 15 s). Só se desiste quando NÃO há progresso
-      // durante 30 s; enquanto chegarem bytes, mostra-se a percentagem ao utilizador.
-      return new Promise(function (resolve, reject) {
-        var terminou = false;
-        var limite = null;
-        function armar() {
-          if (limite) window.clearTimeout(limite);
-          limite = window.setTimeout(function () {
-            if (terminou) return;
-            terminou = true;
-            if (tarefaPdf && typeof tarefaPdf.destroy === "function") {
-              tarefaPdf.destroy().catch(function () {});
-            }
-            reject(new Error("Sem progresso no carregamento do PDF durante 30 s (" + ultimoProgresso + "); a usar o visualizador nativo."));
-          }, 30000);
-        }
-        var ultimoProgresso = "nenhum byte recebido";
-        tarefaPdf.onProgress = function (p) {
-          if (terminou || !p) return;
-          ultimoProgresso = (p.loaded || 0) + " de " + (p.total || "?") + " bytes";
-          if (estadoPdf && estadoPdf.isConnected) {
-            estadoPdf.textContent = p.total ? "A descarregar o documento… " + Math.min(100, Math.round(p.loaded * 100 / p.total)) + "%" : "A descarregar o documento…";
-          }
-          armar();
-        };
-        armar();
-        tarefaPdf.promise.then(function (pdf) {
-          if (terminou) return;
-          terminou = true;
-          window.clearTimeout(limite);
-          resolve(pdf);
-        }).catch(function (erro) {
-          if (terminou) return;
-          terminou = true;
-          window.clearTimeout(limite);
-          reject(erro);
-        });
-      });
-    }).then(function (pdf) {
-      if (!pdf || !paginas.isConnected) return;
-      var largura = Math.max(240, Math.min((paginas.clientWidth || window.innerWidth || 360) - 20, 900));
-      var escalaDispositivo = Math.min(window.devicePixelRatio || 1, 1.5);
-
-      function renderPagina(numero) {
-        if (!paginas.isConnected) return Promise.resolve();
-        return pdf.getPage(numero).then(function (pagina) {
-          if (!paginas.isConnected) return;
-          var base = pagina.getViewport({ scale: 1 });
-          var escala = Math.max(.5, largura / base.width);
-          var viewport = pagina.getViewport({ scale: escala });
-          var canvas = document.createElement("canvas");
-          canvas.className = "pdf-pagina";
-          canvas.setAttribute("role", "img");
-          canvas.setAttribute("aria-label", "Página " + numero + " de " + pdf.numPages);
-          canvas.width = Math.floor(viewport.width * escalaDispositivo);
-          canvas.height = Math.floor(viewport.height * escalaDispositivo);
-          canvas.style.width = Math.floor(viewport.width) + "px";
-          canvas.style.height = Math.floor(viewport.height) + "px";
-          paginas.appendChild(canvas);
-          var contexto = canvas.getContext("2d", { alpha: false });
-          return pagina.render({
-            canvasContext: contexto,
-            viewport: viewport,
-            transform: escalaDispositivo === 1 ? null : [escalaDispositivo, 0, 0, escalaDispositivo, 0, 0]
-          }).promise;
-        });
-      }
-
-      // Primeiro mostra a página inicial; as restantes são processadas em segundo plano,
-      // uma de cada vez, sem bloquear a leitura nem criar todos os canvases de imediato.
-      if (estadoPdf) estadoPdf.textContent = "A preparar a primeira página...";
-      return renderPagina(1).then(function () {
-        if (!paginas.isConnected) return;
-        if (estadoPdf) estadoPdf.textContent = "Página 1 de " + pdf.numPages + " · a carregar restantes páginas…";
-        function carregarSeguinte(numero) {
-          if (!paginas.isConnected || numero > pdf.numPages) {
-            if (estadoPdf && estadoPdf.isConnected) estadoPdf.textContent = "Documento pronto · " + pdf.numPages + " página(s).";
-            return;
-          }
-          window.setTimeout(function () {
-            renderPagina(numero).then(function () {
-              if (estadoPdf && estadoPdf.isConnected) {
-                estadoPdf.textContent = "Página " + numero + " de " + pdf.numPages + " · a carregar restantes páginas…";
-              }
-              carregarSeguinte(numero + 1);
-            }).catch(function (erro) {
-              console.error("Falha ao renderizar página PDF " + numero + ":", erro);
-              if (estadoPdf && estadoPdf.isConnected) estadoPdf.textContent =
-                "A página " + numero + " não pôde ser processada. Podes continuar a consultar as páginas já carregadas ou abrir o PDF no navegador.";
-            });
-          }, 0);
-        }
-        carregarSeguinte(2);
-      });
-    }).catch(function (erro) {
-      console.error("Falha ao abrir PDF:", erro);
-      if (paginas && paginas.isConnected) {
-        paginas.innerHTML = "";
-        if (estadoPdf) estadoPdf.textContent = "Não foi possível iniciar o leitor PDF integrado: " + (erro && erro.message ? erro.message : "erro desconhecido") + ". Tenta novamente mais tarde.";
-      }
-    });
-  }
-
-  function descarregarDocumento(ficheiro, botao) {
-    var destinos = {
-      "codigodeestrada.pdf": "/downloads/codigo-da-estrada.pdf",
-      "sinais.pdf": "/downloads/sinais-de-transito.pdf"
-    };
-    var destino = destinos[ficheiro];
-    if (!destino || !botao) return;
-    var estadoPdf = app.querySelector(".pdf-estado");
-    var link = document.createElement("a");
-    link.href = destino;
-    link.download = ficheiro;
-    link.style.display = "none";
-    link.setAttribute("aria-hidden", "true");
-    document.body.appendChild(link);
-    if (estadoPdf) estadoPdf.textContent = "A solicitar o download de " +
-      (ficheiro === "codigodeestrada.pdf" ? "Código da Estrada" : "Sinais de Trânsito") + "...";
-    botao.classList.add("download-accionado");
-    botao.setAttribute("aria-label", "Download solicitado");
-    link.click();
-    link.remove();
-    window.setTimeout(function () {
-      botao.classList.remove("download-accionado");
-      botao.setAttribute("aria-label", "Descarregar PDF");
-      if (estadoPdf && estadoPdf.isConnected) {
-        estadoPdf.textContent = "Se o download não começou automaticamente, verifica as transferências do navegador.";
-      }
-    }, 1800);
-  }
-  function codigoDaEstrada() {
-    documento("Código da Estrada", "Consulta o documento do Código da Estrada.", "codigodeestrada.pdf");
-  }
-
-  function sinaisDeTransito() {
-    documento("Sinais de Trânsito", "Consulta os sinais de trânsito e a respectiva sinalização.", "sinais.pdf");
   }
   function iniciar(n) {
     if (!n || n < 1 || n > Number(A.totalExames || 0)) return catalogo();
@@ -962,11 +583,7 @@
       return;
     }
     if (!temAcesso(n)) {
-      var explicacaoBloqueio = n > 51 ?
-        "Este exame não está disponível." :
-        (n > 25 ? "Este exame está bloqueado e exige um plano Completo, com acesso aos Exames 1–51." :
-          "Este exame está bloqueado e exige um plano Básico ou Completo, com acesso aos Exames 1–25 ou 1–51.");
-      app.innerHTML = "<h1>Exame " + n + "</h1><div class='card aviso'><p>" + explicacaoBloqueio + "</p>" +
+      app.innerHTML = "<h1>Exame " + n + "</h1><div class='card'><p>Este exame está bloqueado e requer um plano de acesso.</p>" +
         "<p><a class='btn' href='#/planos'>Consultar planos</a> <a class='btn sec' href='#/exames'>Voltar aos exames</a></p></div>";
       return;
     }
@@ -986,11 +603,7 @@
     if (recuperado) {
       estado = recuperado;
     } else {
-      var ordemNova = baralharOrdemPerguntas(Q.length);
-      var origensBase = Array.isArray(EX_ORIGENS[n]) ? EX_ORIGENS[n].slice() : null;
-      estado = { n:n, Q:aplicarOrdemPerguntas(Q, ordemNova), ordem:ordemNova,
-        origens:origensBase, versaoDistribuicao:Number((window.EXAMES_DISTRIBUICAO_META || {}).versao || 1),
-        i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
+      estado = { n:n, Q:Q, i:0, fim:Date.now() + Number(A.minutos || 60) * 60000, resp:{}, res:null };
     }
     if (restante() <= 0) {
       terminar("tempo");
@@ -1018,19 +631,9 @@
     h += "<div class='progresso' aria-label='Progresso'><span style='width:" +
       Math.round((respondidas / Q.length) * 100) + "%'></span></div>";
     h += "<h2 id='titulo-pergunta' tabindex='-1'>" + esc(q.enunciado) + "</h2>";
-    if (q.imagem && q.imagem.src) {
-      var srcImagem = String(q.imagem.src);
-      if (/D62-sinal-pdf-600dpi\\.png/i.test(srcImagem)) {
-        h += "<div class='img-recorte-d62'><img class='img' src='" + esc(srcImagem) + "' alt='" + esc(q.imagem.descricao || "Sinal D62 — Visibilidade reduzida") + "'></div>";
-      } else {
-        h += "<img class='img' src='" + esc(srcImagem) + "' alt='" + esc(q.imagem.descricao || "Imagem da pergunta") + "'>";
-      }
-    } else if (q.quadro) {
-      var nomeQuadro = String(q.quadro).replace(/\s+/g, "").split("").join(" ");
-      h += "<div class='img quadro-identificador' role='img' aria-label='" + esc(nomeQuadro) + "'><span>" + esc(nomeQuadro) + "</span></div>";
-    } else if (q.imagemGerar || q.imagem) {
-      h += "<div class='img pend'>Imagem em preparação</div>";
-    }
+    if (q.imagem) h += q.imagem.src ?
+      "<img class='img' src='" + esc(q.imagem.src) + "' alt='" + esc(q.imagem.descricao || "Imagem da pergunta") + "'>" :
+      "<div class='img pend'>Imagem em preparação</div>";
     h += "<div class='opcoes' role='group' aria-label='Alternativas'>";
     q.opcoes.forEach(function (o, k) {
       var escolhido = sel === k;
@@ -1073,10 +676,7 @@
     guardar({ n:estado.n, certas:certas, total:estado.Q.length, nota:estado.res.nota });
     try {
       sessionStorage.setItem("ultima", JSON.stringify({
-        n:estado.n, ordem:estado.ordem.slice(),
-        origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
-        versaoDistribuicao:Number(estado.versaoDistribuicao || 1),
-        respostas:estado.res.respostas, res:estado.res
+        n:estado.n, respostas:estado.res.respostas, res:estado.res
       }));
     } catch (e) {}
     location.hash = "#/resultado";
@@ -1091,7 +691,7 @@
     if (estado === null) restaurarUltimo();
     if (!estado || !estado.res) return inicio();
     var r = estado.res, aprovado = typeof r.aprovado === "boolean" ? r.aprovado : null;
-    var h = "<h1>Resultado do exame " + r.n + "</h1><div class='card resultado-card'>" +
+    var h = "<h1>Resultado do Exame " + r.n + "</h1><div class='card resultado-card'>" +
       (aprovado === null ? "" : semaforo(aprovado)) +
       "<div class='nota'>" + nota(r.nota) + " / 20 valores</div>" +
       (aprovado === null ? "" : "<h2 class='estado-final " + (aprovado ? "texto-aprovado" : "texto-reprovado") + "'>" +
@@ -1106,7 +706,7 @@
   function rever() {
     if (estado === null) restaurarUltimo();
     if (!estado || !estado.res) return resultado();
-    var h = "<h1>Revisão do exame " + estado.n + "</h1>" +
+    var h = "<h1>Revisão do Exame " + estado.n + "</h1>" +
       "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>";
     estado.Q.forEach(function (q, i) {
       var sel = estado.res.respostas[i], acertou = sel === q.correta;
@@ -1159,7 +759,6 @@
     if (acao === "auth-reset") { recuperarPalavraPasse(); return; }
     if (acao === "auth-cancel") { try { localStorage.removeItem("estrada.exame.pendente"); } catch (e) {} return; }
     if (acao === "auth-google") { entrarComGoogle(); return; }
-    if (acao === "documento-download") { descarregarDocumento(alvo.getAttribute("data-ficheiro"), alvo); return; }
     if (!estado || estado.res) return;
     if (acao === "responder") {
       var indice = Number(alvo.getAttribute("data-indice"));
