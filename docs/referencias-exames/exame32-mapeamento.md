@@ -6,7 +6,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: prioridade de passage
 
 - **Fonte:** Código da Estrada de Moçambique, texto do PDF `assets/codigodeestrada.pdf` (incluído no APK de referência em `original/`). Cada referência abaixo indica artigo, número e página do PDF (numeração do ficheiro PDF, 86 páginas).
 - **Diploma e ano:** o PDF não traz o cabeçalho do diploma. O Código foi aprovado em 2011 (ver o mapa do Exame 31). **Por confirmar:** número do diploma no Boletim da República.
-- **Referências acrescentadas nesta revisão:** arts. 14.º, n.º 3 (ordens dos agentes), 15.º, n.º 2 (veículos prioritários perante sinal vermelho) e 72.º, n.º 2, al. b) (paragem/estacionamento em auto-estrada).
+- **Referências acrescentadas nesta revisão:** arts. 14.º, n.º 3 (ordens dos agentes), 15.º, n.º 2 (veículos prioritários perante sinal vermelho), 67.º, n.º 2 (protecções em passagens de nível) e 72.º, n.º 2, al. b) (paragem/estacionamento em auto-estrada).
 - **Vigência:** o texto de 2011 mantinha-se em vigor segundo a notícia citada no mapa do Exame 31 (16-06-2026, proposta de lei de autorização para rever o Código). **Por confirmar** antes do lançamento que não foi publicada entretanto uma versão nova.
 - Não foi possível consultar o Boletim da República nem o texto oficial online nesta sessão: só o PDF do repositório.
 
@@ -53,7 +53,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: prioridade de passage
 | 17 | Prudência ao aproximar-se de intersecções | média | Reduzir a velocidade e estar preparado para parar para dar passagem a peões e veículos com prioridade | art. 22.º, n.º 3 | 7 | situação prática | nenhuma |
 | 18 | Passagens de nível | média | Não imobilizar o veículo sobre a passagem de nível | art. 67.º, n.º 1 | 27 | situação prática | nenhuma |
 | 19 | Passagens de nível | média | Não entrar com as protecções atravessadas ou em movimento | art. 67.º, n.º 2 | 27 | situação prática | `public/sinais/D67-cancela-pdf.png` |
-| 20 | Passagens de nível | difícil | Atravessar passagem sem protecção nem sinalização só depois de verificar | art. 67.º, n.º 3 | 27 | situação prática | nenhuma |
+| 20 | Passagens de nível | difícil | Parar quando as barreiras começam a descer e aguardar que os meios de protecção deixem de estar atravessados ou em movimento | art. 67.º, n.º 2 | 27 | situação prática | nenhuma |
 | 21 | Peões | média | Deixar passar peões que já iniciaram a travessia, com o sinal verde | art. 106.º, n.º 2 | 42 | situação prática | `public/sinais/temp-semaforo-tres-luzes.png` |
 | 22 | Atravessamento seguro da faixa pelo peão | média | Verificar a distância e a velocidade dos veículos antes de iniciar a travessia | art. 104.º, n.º 1 | 41 | situação prática | nenhuma |
 | 23 | Peões | média | Reduzir ou parar para peões ao mudar de direcção | art. 106.º, n.º 4 (com art. 39.º, n.º 1, al. f)) | 43 e 14 | situação prática | nenhuma |
@@ -84,3 +84,8 @@ Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que
 **Perguntas opcionais (não tocadas; a decidir pelo dono):** P4 (sinalização especial, sem sinal concreto); P5 e P16 (auto-estrada; existe o sinal G74); P8 (entrada em rotunda; existe o sinal M6 «Dar prioridade na rotunda»); P18 (sinalização de passagem de nível, sem sinal concreto); P22 (passagem de peões; existe o sinal G79); P25 (sinalização temporária contra sinal permanente, sem sinal concreto). As restantes perguntas não precisam de sinal.
 
 **Nota de enunciado:** a P9 continua a dizer «sinais de paragem obrigatória». Na DADOS-079 (Exame 51, P14 e P24) a expressão passou a «o sinal da imagem». Cabe ao dono decidir se se faz o mesmo aqui.
+
+
+## Revisão de duplicações — 03-12-2026
+
+- E32Q20 foi reformulada para avaliar a obrigação de não entrar na passagem de nível enquanto os meios de protecção estão atravessados ou em movimento (art. 67.º, n.º 2). A pergunta deixou de repetir E5Q23, que avalia a verificação de aproximação de veículo ferroviário numa passagem sem barreiras nem sinalização. Não foram alteradas imagens.
