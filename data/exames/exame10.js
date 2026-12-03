@@ -136,7 +136,7 @@ window.EXAMES[10] = [
       "Um pedaço de pau curto amarrado em torno de um membro.",
       "Um pedaço de papel onde se regista a parte do corpo que foi apertada.",
       "Uma peça de madeira utilizada para apertar o membro.",
-      "Uma faixa própria para comprimir um membro e controlar uma hemorragia grave."
+      "Faixa própria para controlar hemorragia grave num membro."
     ],
     "correta": 3,
     "explicacao": "O torniquete é uma faixa própria usada para comprimir um membro e controlar uma hemorragia grave. A aplicação exige formação e deve ser reservada a situações em que o controlo da hemorragia o justifique; não se deve improvisar com cordões ou materiais estreitos.",
@@ -152,7 +152,7 @@ window.EXAMES[10] = [
     "enunciado": "Após um acidente de trânsito, quem pode ser submetido a provas para detectar álcool ou substâncias estupefacientes ou psicotrópicas?",
     "opcoes": [
       "Apenas os condutores de veículos automóveis.",
-      "Os condutores e peões intervenientes em acidentes de trânsito.",
+      "Condutores e peões envolvidos em acidentes.",
       "Todos os condutores e peões que transitem pela via pública.",
       "Só os condutores envolvidos em acidentes de trânsito."
     ],
