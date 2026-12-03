@@ -101,9 +101,9 @@ window.EXAMES[23] = [
       "src": "public/exames/exame23/exame23_6.jpg"
     },
     "opcoes": [
-      "O documento de identificação do veículo, mesmo que o seguro esteja expirado.",
-      "A carta de condução, porque identifica a pessoa responsável pelo automóvel.",
-      "O certificado de inspecção periódica, que substitui a prova do seguro.",
+      "O documento de identificação do veículo, mesmo que o seguro esteja expirado e o condutor tenha pago a inspecção.",
+      "A carta de condução, porque identifica a pessoa responsável pelo automóvel e a categoria para que está habilitada.",
+      "O certificado de inspecção periódica, que substitui a prova do seguro e confirma a legalidade do veículo.",
       "O certificado ou comprovativo da apólice de seguro de responsabilidade civil válida."
     ],
     "correta": 3,
