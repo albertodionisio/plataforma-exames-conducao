@@ -105,6 +105,7 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 
 ### Correcção executada
 
-- **E23Q3:** substituída a pergunta de definição defeituosa por uma situação prática sobre estacionar junto ao limite esquerdo da faixa, paralelamente e no sentido da marcha. A imagem original foi preservada; o mapa foi actualizado. Esta correcção não altera o conteúdo original arquivado do APK.
+- **E23Q3:** substituída a pergunta de definição defeituosa por uma situação prática sobre estacionar junto ao limite esquerdo da faixa, paralelamente e no sentido da marcha (art. 49.º, n.º 4). A imagem original foi preservada; o mapa foi actualizado.
+- **Cluster de prevenção de acidentes:** E9Q4 ficou como prevenção geral; E12Q2 passou a testar ultrapassagem segura (art. 43.º, n.º 4); E27Q4 passou a testar distância de segurança atrás de veículo pesado (art. 20.º, n.º 1); E23Q19 passou a testar como facilitar a ultrapassagem (art. 43.º, n.º 6). As quatro imagens originais foram preservadas e os mapas E9/E12/E23/E27 actualizados.
 
-**Estado:** primeira passagem concluída apenas para estes 17 grupos. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086. Os grupos confirmados ainda precisam de plano de substituição/reformulação, preservando a origem APK e evitando mexer em imagens/sinais nesta etapa.
+**Estado:** primeira passagem concluída apenas para os 17 grupos de maior confiança. Um dos 14 grupos de duplicação confirmados já foi reformulado; os outros 13 aguardam correcção. Os 182 candidatos do relatório de CI não estão todos classificados; a restante revisão continua em DADOS-086, preservando a origem APK e sem alterar imagens/sinais nesta etapa.
