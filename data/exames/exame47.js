@@ -11,13 +11,13 @@ window.EXAMES[47] = [
     "enunciado": "Para que servem os sinais temporários colocados numa zona de obras ou de obstáculo ocasional?",
     "imagem": null,
     "opcoes": [
-      "Prevenir os utentes e transmitir as obrigações, restrições ou proibições especiais temporariamente impostas.",
-      "Indicar apenas o nome da empresa responsável pela obra.",
-      "Substituir permanentemente todos os sinais verticais da estrada.",
-      "Autorizar automaticamente a circulação em qualquer sentido."
+      "Prevenir sobre obras e comunicar regras temporárias.",
+      "Indicar apenas a empresa responsável pela intervenção.",
+      "Substituir os sinais permanentes durante todo o ano.",
+      "Autorizar qualquer sentido de circulação sem restrições."
     ],
     "correta": 0,
-    "explicacao": "undefined Art. 10.º, n.º 1"
+    "explicacao": "A sinalização temporária avisa os utentes da existência de obras ou obstáculos ocasionais e comunica as regras especiais que devem cumprir enquanto durar a situação."
   },
   {
     "numero": 2,
@@ -26,13 +26,13 @@ window.EXAMES[47] = [
     "enunciado": "Como pode ser feita a sinalização temporária de obras e obstáculos ocasionais na via pública?",
     "imagem": null,
     "opcoes": [
-      "Com sinais verticais, horizontais, luminosos e dispositivos complementares.",
-      "Apenas com cones colocados no pavimento.",
-      "Exclusivamente com agentes policiais.",
-      "Somente com avisos verbais aos condutores."
+      "Com sinais verticais, horizontais, luminosos e complementares.",
+      "Apenas com cones e barreiras colocados ao longo de todo o pavimento.",
+      "Só com agentes policiais a controlar cada passagem nos dois sentidos.",
+      "Somente com avisos verbais transmitidos aos condutores antes da obra."
     ],
     "correta": 0,
-    "explicacao": "undefined Art. 10.º, n.º 2"
+    "explicacao": "A sinalização de obras pode combinar sinais verticais, horizontais e luminosos com dispositivos complementares. A combinação depende das condições do local e do tipo de circulação."
   },
   {
     "numero": 3,
@@ -41,13 +41,13 @@ window.EXAMES[47] = [
     "enunciado": "Depois de concluídas as obras e removidos os obstáculos ocasionais, o que deve acontecer à sinalização temporária?",
     "imagem": null,
     "opcoes": [
-      "Deve permanecer durante pelo menos um ano.",
-      "Deve ser substituída por publicidade da obra.",
-      "Só pode ser retirada depois de autorização de cada condutor.",
-      "Deve ser retirada, restituindo-se à via as condições normais de circulação."
+      "Permanecer na via durante pelo menos um ano.",
+      "Ser substituída por publicidade da empresa responsável.",
+      "Aguardar autorização individual de cada condutor.",
+      "Retirá-la e repor as condições normais de circulação."
     ],
     "correta": 3,
-    "explicacao": "undefined Art. 10.º, n.º 5"
+    "explicacao": "Depois de terminarem as obras ou ser removido o obstáculo, os sinais temporários devem ser retirados sem demora, para que a via volte às condições normais de circulação."
   },
   {
     "numero": 4,
@@ -62,7 +62,7 @@ window.EXAMES[47] = [
       "O adjudicatário da obra."
     ],
     "correta": 3,
-    "explicacao": "undefined Art. 11.º, n.º 1"
+    "explicacao": "Quando uma obra na via pública é adjudicada, cabe ao adjudicatário assegurar a sinalização dos trabalhos e a segurança dos utentes."
   },
   {
     "numero": 5,
@@ -71,13 +71,13 @@ window.EXAMES[47] = [
     "enunciado": "O contrato de adjudicação de uma obra na via pública deve prever o quê, quando a obra exigir sinalização temporária?",
     "imagem": null,
     "opcoes": [
-      "A isenção de responsabilidade do adjudicatário.",
-      "A obrigação de os condutores pagarem a sinalização.",
-      "Cláusulas com penalidades aplicáveis em caso de incumprimento das regras de sinalização.",
-      "A eliminação de todos os sinais permanentes da estrada."
+      "A isenção total de responsabilidade do adjudicatário.",
+      "A cobrança dos custos da sinalização aos condutores.",
+      "Penalidades por incumprimento das regras de sinalização.",
+      "A retirada dos sinais permanentes durante toda a obra."
     ],
     "correta": 2,
-    "explicacao": "undefined Art. 11.º, n.º 2"
+    "explicacao": "O contrato deve prever penalidades para o adjudicatário se não cumprir as regras de sinalização temporária. Assim, a responsabilidade pelo cumprimento fica expressamente definida."
   },
   {
     "numero": 6,
@@ -86,13 +86,13 @@ window.EXAMES[47] = [
     "enunciado": "Um condutor pretende estacionar dentro de uma zona regulada por sinalização temporária de obras. Qual é a regra geral?",
     "imagem": null,
     "opcoes": [
-      "É permitido sempre que o veículo tenha quatro piscas ligados.",
-      "É permitido se o condutor permanecer dentro do veículo.",
-      "A paragem e o estacionamento são proibidos, salvo as excepções previstas no Regulamento.",
-      "É permitido durante o dia, mas proibido à noite."
+      "É permitido com os quatro piscas ligados.",
+      "É permitido se o condutor ficar dentro do veículo.",
+      "É proibido, salvo excepções regulamentares.",
+      "É permitido durante o dia e proibido durante a noite."
     ],
     "correta": 2,
-    "explicacao": "undefined Art. 12.º, n.º 1"
+    "explicacao": "Na zona abrangida pela sinalização temporária, a paragem e o estacionamento são proibidos. As excepções são os veículos em serviço na obra e os transportes colectivos nos locais de paragem próprios."
   },
   {
     "numero": 7,
@@ -107,7 +107,7 @@ window.EXAMES[47] = [
       "Um veículo particular que pretenda evitar o congestionamento."
     ],
     "correta": 0,
-    "explicacao": "undefined Art. 12.º, n.º 1"
+    "explicacao": "Os veículos que estão efectivamente ao serviço da obra podem parar ou estacionar na zona regulada. A excepção não se estende a veículos particulares que apenas pretendam evitar o congestionamento."
   },
   {
     "numero": 8,
@@ -116,13 +116,13 @@ window.EXAMES[47] = [
     "enunciado": "Um autocarro utiliza o local de paragem próprio, situado na zona regulada por sinalização temporária. Como se aplica a regra?",
     "imagem": null,
     "opcoes": [
-      "O transporte colectivo está sempre proibido de entrar na zona.",
-      "Só pode parar se desligar os sinais luminosos da obra.",
-      "Pode estacionar durante todo o dia sem limite.",
-      "O transporte colectivo de passageiros pode utilizar os respectivos locais de paragem."
+      "O transporte colectivo também fica sempre impedido de entrar.",
+      "Só pode parar se desligar a sinalização luminosa da obra.",
+      "Pode estacionar durante todo o dia sem qualquer limite.",
+      "Pode usar os locais próprios de paragem previstos para passageiros."
     ],
     "correta": 3,
-    "explicacao": "undefined Art. 12.º, n.º 1"
+    "explicacao": "O transporte colectivo de passageiros pode usar os locais de paragem próprios situados na zona regulada. Esta é uma excepção específica, não uma autorização para estacionar em qualquer ponto da obra."
   },
   {
     "numero": 9,
@@ -137,7 +137,7 @@ window.EXAMES[47] = [
       "Deve aguardar que outro condutor o ultrapasse."
     ],
     "correta": 1,
-    "explicacao": "undefined Art. 12.º, n.º 2"
+    "explicacao": "Se a imobilização forçada ocorrer na zona de obras, o veículo deve ser removido o mais rapidamente possível para não criar perigo nem perturbar os trabalhos."
   },
   {
     "numero": 10,
@@ -152,7 +152,7 @@ window.EXAMES[47] = [
       "Aos condutores que circulam na via."
     ],
     "correta": 2,
-    "explicacao": "undefined Art. 12.º, n.º 2"
+    "explicacao": "Se a remoção for necessária, as despesas cabem ao proprietário do veículo. A entidade responsável pela sinalização deve providenciar a remoção quando o veículo não for retirado a tempo."
   },
   {
     "numero": 11,
@@ -161,13 +161,13 @@ window.EXAMES[47] = [
     "enunciado": "Quando uma via só permite a circulação alternada nos dois sentidos, como deve ser regulado o trânsito?",
     "imagem": null,
     "opcoes": [
-      "Por sinalização luminosa ou por operadores que utilizem raquetas e/ou bandeirolas.",
+      "Por semáforos ou operadores com raquetas/bandeirolas.",
       "Pela escolha livre do condutor do veículo mais pesado.",
-      "Apenas por sinais sonoros dos veículos.",
-      "Pela prioridade do veículo que chega primeiro, sem qualquer sinalização."
+      "Apenas por sinais sonoros emitidos pelos veículos.",
+      "Pela prioridade de quem chega primeiro, sem qualquer sinalização."
     ],
     "correta": 0,
-    "explicacao": "undefined Art. 14.º, n.º 1"
+    "explicacao": "Quando os dois sentidos não podem circular ao mesmo tempo, a passagem alternada é regulada por semáforos ou por operadores com raquetas ou bandeirolas."
   },
   {
     "numero": 12,
@@ -177,12 +177,12 @@ window.EXAMES[47] = [
     "imagem": null,
     "opcoes": [
       "Apenas coletes reflectivos nos operadores.",
-      "Sinalização luminosa.",
+      "É obrigatório usar sinalização luminosa.",
       "Somente uma placa informativa no início da obra.",
       "Nenhuma, desde que os veículos circulem devagar."
     ],
     "correta": 1,
-    "explicacao": "undefined Art. 14.º, n.º 2"
+    "explicacao": "À noite, com visibilidade insuficiente ou sem contacto visual entre os extremos da zona de circulação alternada, é obrigatório usar sinalização luminosa."
   },
   {
     "numero": 13,
@@ -197,7 +197,7 @@ window.EXAMES[47] = [
       "Colete munido de material reflectivo."
     ],
     "correta": 3,
-    "explicacao": "undefined Art. 15.º, n.º 1"
+    "explicacao": "O pessoal que trabalha na zona regulada deve usar coletes com material reflectivo, para ser visto pelos condutores."
   },
   {
     "numero": 14,
@@ -207,12 +207,12 @@ window.EXAMES[47] = [
     "imagem": null,
     "opcoes": [
       "Com uma luz branca na matrícula e uma buzina especial.",
-      "Com uma bandeira azul na dianteira.",
-      "Com placas retro-reflectoras e um ou dois faróis amarelos no tejadilho.",
+      "Com uma bandeira azul colocada na dianteira.",
+      "Placas retro-reflectoras e faróis amarelos no tejadilho.",
       "Apenas com os quatro indicadores de direcção ligados."
     ],
     "correta": 2,
-    "explicacao": "undefined Art. 15.º, n.º 2"
+    "explicacao": "Os veículos que trabalham na zona devem estar identificados com placas retro-reflectoras e um ou dois faróis amarelos no tejadilho."
   },
   {
     "numero": 15,
@@ -221,13 +221,13 @@ window.EXAMES[47] = [
     "enunciado": "Qual é a configuração geral dos sinais temporários, quanto ao fundo e aos símbolos?",
     "imagem": null,
     "opcoes": [
-      "Fundo amarelo e símbolo preto, ressalvadas as excepções previstas.",
+      "Fundo amarelo e símbolo preto, em regra.",
       "Fundo azul e símbolo branco em todos os casos.",
-      "Fundo vermelho e símbolo amarelo.",
-      "Fundo branco e símbolo verde."
+      "Fundo vermelho com símbolo amarelo.",
+      "Fundo branco com símbolo verde."
     ],
     "correta": 0,
-    "explicacao": "undefined Art. 13.º, n.º 1"
+    "explicacao": "Regra geral, os sinais temporários têm fundo amarelo e símbolo preto. O Regulamento prevê excepções quando o símbolo reproduz outro sinal ou representa ferramentas do construtor."
   },
   {
     "numero": 16,
@@ -237,12 +237,12 @@ window.EXAMES[47] = [
     "imagem": null,
     "opcoes": [
       "Não tem valor obrigatório por ser temporário.",
-      "Tem o mesmo significado e valor do sinal ou marca correspondente previsto no Regulamento.",
+      "Mantém o significado e o valor do sinal correspondente.",
       "Só vale quando um agente o confirma verbalmente.",
       "Serve apenas como recomendação sem efeito regulamentar."
     ],
     "correta": 1,
-    "explicacao": "undefined Art. 13.º, n.º 3"
+    "explicacao": "Embora possam ter cor ou dimensões diferentes, os sinais e marcas temporários mantêm o significado e o valor dos correspondentes sinais e marcas regulamentares."
   },
   {
     "numero": 17,
@@ -255,12 +255,12 @@ window.EXAMES[47] = [
     },
     "opcoes": [
       "A face verde indica paragem e a vermelha autoriza a passagem.",
-      "A face verde indica sentido autorizado e a vermelha sentido não autorizado.",
+      "Verde: sentido autorizado; vermelho: não autorizado.",
       "Ambas indicam apenas redução de velocidade.",
       "A face verde destina-se a peões e a vermelha a veículos pesados."
     ],
     "correta": 1,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. a)"
+    "explicacao": "Na raqueta A64, a face verde autoriza o sentido de circulação e a vermelha indica que esse sentido não está autorizado."
   },
   {
     "numero": 18,
@@ -272,13 +272,13 @@ window.EXAMES[47] = [
       "src": "public/sinais/temp-A65-baias-direccionais.png"
     },
     "opcoes": [
-      "Para orientar visualmente os condutores no percurso ou desvio imposto na zona de trabalhos.",
-      "Para medir a velocidade dos veículos.",
-      "Para indicar os lugares de estacionamento dos trabalhadores.",
-      "Para substituir os semáforos permanentes em qualquer cruzamento."
+      "Orientam o percurso e os desvios na zona de obras.",
+      "Servem para medir a velocidade dos veículos.",
+      "Indicam os lugares de estacionamento dos trabalhadores.",
+      "Substituem semáforos permanentes em qualquer cruzamento."
     ],
     "correta": 0,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. b)"
+    "explicacao": "As baias direccionais A65 ajudam a orientar o condutor ao longo do percurso ou desvio definido na zona de trabalhos."
   },
   {
     "numero": 19,
@@ -290,13 +290,13 @@ window.EXAMES[47] = [
       "src": "public/sinais/temp-A66-A67-A68-balizas.png"
     },
     "opcoes": [
-      "Indicar o peso máximo permitido aos veículos.",
-      "Assinalar posição e alinhamento dos limites ou trajecto da zona de trabalhos.",
-      "Autorizar a circulação de veículos de mercadorias perigosas.",
-      "Indicar o fim de uma proibição de ultrapassar."
+      "Indicam o peso máximo permitido aos veículos.",
+      "Marcam a posição e o alinhamento dos trabalhos.",
+      "Autorizam a circulação de veículos de mercadorias perigosas.",
+      "Indicam o fim de uma proibição de ultrapassar."
     ],
     "correta": 1,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. c)"
+    "explicacao": "As balizas A66, A67 e A68 assinalam a posição e o alinhamento dos limites da zona de trabalhos, tornando o percurso mais claro."
   },
   {
     "numero": 20,
@@ -308,43 +308,49 @@ window.EXAMES[47] = [
       "src": "public/sinais/temp-A69-cones.png"
     },
     "opcoes": [
-      "Servir de iluminação permanente para a via.",
-      "Substituir o colete reflectivo dos trabalhadores.",
-      "Delimitar e canalizar visualmente a circulação na zona temporária.",
-      "Indicar a velocidade mínima obrigatória da estrada."
+      "Servem de iluminação permanente para a via.",
+      "Substituem o colete reflectivo dos trabalhadores.",
+      "Delimitam e canalizam o trânsito na zona de obras.",
+      "Indicam a velocidade mínima obrigatória da estrada."
     ],
     "correta": 2,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. d)"
+    "explicacao": "Os cones A69 delimitam e canalizam visualmente a circulação, separando o percurso autorizado da área de trabalhos."
   },
   {
     "numero": 21,
     "tema": "Pórtico A70",
     "dificuldade": "média",
     "enunciado": "Um pórtico A70 é instalado antes de uma obra numa via com limitação de altura. Que informação pode transmitir?",
-    "imagem": {"descricao":"Dispositivo A70 — pórticos","src":"public/sinais/A70-porticos-600dpi.png"},
+    "imagem": {
+      "descricao": "Dispositivo A70 — pórticos",
+      "src": "public/sinais/A70-porticos-600dpi.png"
+    },
     "opcoes": [
       "A largura máxima da faixa de rodagem.",
       "A distância até ao posto de combustível.",
       "A obrigação de parar em todos os cruzamentos.",
-      "A altura livre limitada."
+      "Indica a altura livre limitada no troço à frente."
     ],
     "correta": 3,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. e)"
+    "explicacao": "O pórtico A70 é usado na pré-sinalização e informa que a altura livre disponível está limitada."
   },
   {
     "numero": 22,
     "tema": "Conjuntos de lanternas A71/A72",
     "dificuldade": "média",
     "enunciado": "Que dispositivos são identificados pelas referências A71 e A72 no Regulamento?",
-    "imagem": {"descricao":"Dispositivos A71 e A72 — conjuntos de lanternas sequenciais","src":"public/sinais/A71-A72-lanternas-sequenciais-600dpi.png"},
+    "imagem": {
+      "descricao": "Dispositivos A71 e A72 — conjuntos de lanternas sequenciais",
+      "src": "public/sinais/A71-A72-lanternas-sequenciais-600dpi.png"
+    },
     "opcoes": [
-      "Conjuntos de lanternas sequenciais, respectivamente sem fios e com fios.",
+      "A71: lanternas sem fios; A72: lanternas com fios.",
       "Baias direccionais para a esquerda e para a direita.",
       "Pórticos para limitar a altura dos veículos.",
       "Perfis móveis de plástico e de betão."
     ],
     "correta": 0,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. f)"
+    "explicacao": "As referências A71 e A72 identificam conjuntos de lanternas sequenciais: A71 sem fios e A72 com fios."
   },
   {
     "numero": 23,
@@ -357,12 +363,12 @@ window.EXAMES[47] = [
     },
     "opcoes": [
       "Indicar o nome do adjudicatário da obra.",
-      "Assinalar a posição e os limites dos trabalhos, podendo ser de plástico ou de betão.",
+      "Assinala os limites dos trabalhos na via.",
       "Controlar a taxa de álcool dos condutores.",
       "Indicar o início de uma via de sentido único."
     ],
     "correta": 1,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. g)"
+    "explicacao": "O perfil móvel A73, de plástico ou betão, assinala a posição dos limites dos trabalhos na via."
   },
   {
     "numero": 24,
@@ -374,13 +380,13 @@ window.EXAMES[47] = [
       "src": "public/sinais/temp-A74-robot.png"
     },
     "opcoes": [
-      "Como equipamento de medição da pressão dos pneus.",
-      "Como dispositivo destinado a transportar trabalhadores.",
-      "Como dispositivo complementar utilizado na sinalização temporária de obras ou obstáculos.",
-      "Como substituto dos documentos de identificação do veículo."
+      "É um equipamento de medição da pressão dos pneus.",
+      "É um dispositivo para transportar trabalhadores.",
+      "É um dispositivo complementar de sinalização temporária.",
+      "Substitui os documentos de identificação do veículo."
     ],
     "correta": 2,
-    "explicacao": "undefined Art. 13.º, n.º 4, al. h)"
+    "explicacao": "O robot A74 é um dispositivo complementar previsto para a sinalização temporária de obras e obstáculos. Integra os meios que orientam e protegem a circulação na zona."
   },
   {
     "numero": 25,
@@ -392,12 +398,12 @@ window.EXAMES[47] = [
       "src": "public/sinais/temp-A75-A76-atrelado-e-seta-luminosa.png"
     },
     "opcoes": [
-      "Aumentar a velocidade máxima permitida no troço.",
-      "Autorizar o estacionamento de veículos particulares.",
-      "Indicar a presença de uma passagem de nível.",
-      "O A75 é um atrelado de balizamento e o A76 é uma seta luminosa usada para orientar a circulação na zona de trabalhos."
+      "Aumentar a velocidade máxima permitida durante os trabalhos.",
+      "Autorizar o estacionamento de veículos particulares junto à obra.",
+      "Indicar a proximidade de uma passagem de nível antes da obra.",
+      "A75 baliza a mudança de direcção; A76 orienta com seta luminosa."
     ],
-    "explicacao": "O A75 corresponde ao atrelado de balizamento e o A76 à seta luminosa. Ambos são dispositivos complementares de sinalização temporária. (Regulamento, art. 13.º, n.º 4, als. i) e j)).",
+    "explicacao": "O A75 é um atrelado de balizamento que assinala a posição e uma mudança brusca de direcção; o A76 é uma seta luminosa usada para orientar a circulação.",
     "correta": 3
   }
 ];
