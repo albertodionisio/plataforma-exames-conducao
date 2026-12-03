@@ -241,6 +241,8 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 20.
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 21 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 **Actualização 03-12-2026:** E21Q2 passou a avaliar a redução da velocidade e o aumento da distância de segurança em faixa molhada, diferenciando-se da dificuldade de recolha de informação em E17Q3. Imagem preservada; CI pendente.
 
+**Actualização 03-12-2026:** E21Q13 passou a avaliar a colocação correcta do cinto de três pontos (faixa inferior nas ancas e diagonal no peito/ombro), diferenciando-se das consequências do uso incorrecto em E13Q12. Imagem preservada; CI pendente.
+
 ## DADOS-023 — Exame 22
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Publicação: `data/exames/exame22.js` e `docs/referencias-exames/exame22-mapeamento.md` — 25 perguntas; quatro alternativas por pergunta; explicações incluídas. 11 perguntas tinham alternativa D vazia e receberam distratores. Imagens pendentes; não integrado nem testado no navegador. Chave mantida conforme extracção do APK, sem revisão jurídica independente.
@@ -282,6 +284,8 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 **Actualização 03-12-2026 — duplicações:** E24Q14 agora avalia o limite da categoria B quando o reboque excede 750 kg (art. 127.º, n.º 1), distinguindo-se de E22Q7 (até 750 kg). E24Q16 passou a avaliar peso bruto (tara + carga transportável), distinguindo-se de E19Q3 (tara). Ordem original das alternativas e chave do APK preservadas; imagens preservadas.
 
 **Actualização 03-12-2026 — correcção jurídica:** E24Q25 passa a dizer «a menos de 5 metros das passagens», conforme art. 50.º, n.º 1, al. d), e não apenas «antes» da passagem. E24Q14/Q16 continuam a distinguir reboque acima de 750 kg e peso bruto.
+
+**Actualização 03-12-2026:** E24Q11 passou a avaliar o posicionamento para virar à direita (art. 45.º, n.º 1), diferenciando-se da cedência a veículos em sentido contrário em E11Q6. Imagem preservada; CI pendente.
 
 ## DADOS-026 — Exame 25
 - Estado: CONTEÚDO E IMAGENS PRESENTES NO CÓDIGO — revisão pedagógica/jurídica parcial; validação visual e dúvidas de origem pendentes.
@@ -350,6 +354,8 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 23.
 
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 29.
 
+**Actualização 03-12-2026:** E29Q17 passou a avaliar quando é seguro movimentar uma vítima ferida (perigo iminente/cuidados vitais), diferenciando-se da protecção do local do acidente em E18Q7. Imagem preservada; CI pendente.
+
 ## DADOS-031 — Exame 30
 - Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Publicação: `data/exames/exame30.js` e `docs/referencias-exames/exame30-mapeamento.md` — 25 perguntas, quatro alternativas e explicações. 13 perguntas tinham a alternativa D vazia na fonte e receberam distratores identificados no mapa. Imagens originais copiadas e associadas às 25 perguntas; integração no catálogo publicada; teste de fluxo automatizado aprovado; falta teste num navegador real e concluir a validação global, actualmente bloqueada pelas imagens ausentes do Exame 16. Chave preservada conforme extracção do APK, sem revisão jurídica independente.
@@ -365,6 +371,8 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 29.
 CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 
 **Actualização 03-12-2026:** E30Q9 passou a avaliar peso bruto até 3 500 kg e lotação até nove lugares para automóveis ligeiros abrangidos pela categoria B (arts. 109.º e 127.º), diferenciando-se das condições de reboque em E22Q7. Imagem preservada; CI pendente.
+
+**Actualização 03-12-2026:** E30Q7 passou a avaliar a postura do tronco com as costas apoiadas, diferenciando-se do ajuste dos braços e pernas em E22Q10. Imagem preservada; CI pendente.
 
 ## Programa de conteúdo original — Exames 31 a 50
 
