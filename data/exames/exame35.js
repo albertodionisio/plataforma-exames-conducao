@@ -1,6 +1,4 @@
-// Exame 35 (25 perguntas originais, conteúdo ESTRADA; não existe no APK).
-// Foco: sinalização, segurança e mudança de direcção, em situações do dia-a-dia.
-// Rastreabilidade e páginas do documento oficial: docs/referencias-exames/exame35-mapeamento.md.
+// Exame 35 — revisão de duplicações e precisão jurídica.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[35] = [
   {
@@ -65,18 +63,18 @@ window.EXAMES[35] = [
   },
   {
     "numero": 5,
-    "tema": "Mudança à direita",
+    "tema": "Sinalização da mudança de direcção",
     "dificuldade": "média",
-    "enunciado": "Numa estrada de dois sentidos, o condutor vai virar à direita num cruzamento. Como deve posicionar-se?",
+    "enunciado": "Ao aproximar-se de um cruzamento, o condutor pretende virar à direita. Quando deve accionar o indicador de direcção?",
     "imagem": null,
     "opcoes": [
-      "Aproximar-se do eixo da via e virar deixando o centro do cruzamento à sua esquerda.",
-      "Encostar-se à margem esquerda e contornar o centro do cruzamento pela direita, fazendo uma curva larga.",
-      "Ficar em qualquer posição na via, desde que ligue o indicador de direcção.",
-      "Passar para a faixa do sentido contrário antes de começar a virar."
+      "Com a devida antecedência, mantendo o sinal durante a manobra.",
+      "Só depois de começar a virar, para não confundir os outros.",
+      "Apenas se houver veículos a circular atrás de si.",
+      "Depois de terminar a mudança de direcção."
     ],
     "correta": 0,
-    "explicacao": "Com a circulação pela esquerda, quem vira à direita atravessa a frente do trânsito contrário. Por isso se aproxima do eixo e faz a curva à volta do centro do cruzamento, em vez de a fazer larga."
+    "explicacao": "O condutor deve indicar a mudança de direcção com a devida antecedência e manter a sinalização durante a manobra. Deve desligar o indicador logo que a manobra esteja concluída."
   },
   {
     "numero": 6,
