@@ -347,19 +347,19 @@ window.EXAMES[22] = [
     "numero": 20,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Para ter mais segurança, os peões devem...",
+    "enunciado": "Quando transitam na faixa de rodagem, em que circunstâncias os peões devem caminhar numa única fila?",
     "imagem": {
       "descricao": "Imagem original da pergunta 20 do Exame 22",
       "src": "public/exames/exame22/exame22_20.jpg"
     },
     "opcoes": [
-      "Transitar sempre do lado esquerdo da faixa de rodagem, em relação ao seu sentido de marcha.",
-      "Transitar pelo lado direito, em relação ao seu sentido de marcha, a não ser que tal comprometa a sua segurança.",
-      "Fazer o atravessamento da faixa de rodagem o mais lentamente possível.",
-      "Manter a condução sem adaptar o comportamento às condições da via."
+      "Apenas quando caminham em grupo durante o dia.",
+      "Desde o anoitecer até ao amanhecer e sempre que a visibilidade ou a intensidade do trânsito o aconselhem.",
+      "Sempre que exista um passeio disponível.",
+      "Somente quando atravessam uma passagem assinalada."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Transitar pelo lado direito, em relação ao seu sentido de marcha, a não ser que tal comprometa a sua segurança. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando transitam na faixa de rodagem, os peões devem caminhar numa única fila desde o anoitecer até ao amanhecer e sempre que as condições de visibilidade ou a intensidade do trânsito o aconselhem (art. 102.º, n.º 4)."
   },
   {
     "numero": 21,
