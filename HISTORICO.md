@@ -405,3 +405,11 @@
 - Distribuição A=7/B=6/C=6/D=6; auditor de estilo: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 4 enunciados curtos. Fontes legais dos arts. 10.º–15.º do Decreto n.º 51/2009 mantidas no mapa.
 - Imagens e sinais preservados; não foi executada integração/redistribuição de sinais nesta etapa.
 - Evidência: GitHub Actions [Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS; validador dos 51 exames sem problemas.
+
+
+## 2026-12-03 — DADOS-070 — Exame 43 — CONCLUÍDA
+
+- As 25 perguntas e explicações foram reformuladas como situações do quotidiano, sem artigos nem fórmulas como «Segundo o Código»; as bases legais ficam no mapa.
+- Mapa actualizado: Q17 inclui a restrição de uso das luzes de nevoeiro e Q18 corresponde à regra do art. 97.º, n.º 2.
+- Distribuição A=7/B=6/C=6/D=6; auditor de estilo no CI: 0 artigos, 0 enunciados «Segundo o Código», 0 respostas correctas como única mais longa e 0 enunciados curtos.
+- Evidência: GitHub Actions [Validar exames run 47098853660](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47098853660) SUCCESS; validador dos 51 exames sem problemas. O Preview READY conhecido no branch já contém o Exame 43 revisto; não foi feito teste visual novo nesta execução.
