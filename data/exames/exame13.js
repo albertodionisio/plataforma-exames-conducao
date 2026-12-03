@@ -401,7 +401,7 @@ window.EXAMES[13] = [
     "numero": 23,
     "tema": "Transporte de crianças",
     "dificuldade": "média",
-    "enunciado": "É permitido que uma criança de 6 anos viaje no banco da frente de um automóvel?",
+    "enunciado": "Uma criança de 6 anos pode viajar no banco dianteiro de um automóvel?",
     "opcoes": [
       "Não, em nenhum caso.",
       "Sim, se o automóvel não tiver banco traseiro ou cintos de segurança nesse banco.",
@@ -409,7 +409,7 @@ window.EXAMES[13] = [
       "Sim, sempre que utilize o cinto de segurança"
     ],
     "correta": 1,
-    "explicacao": "A resposta indicada na fonte permite que a criança viaje no banco da frente se não existirem bancos ou cintos de segurança na retaguarda.",
+    "explicacao": "A regra geral é transportar crianças dos 3 aos 12 anos no banco traseiro, com sistema de retenção adequado (Diploma Ministerial n.º 74/2013, art. 11.º, n.º 3). O Código da Estrada, art. 87.º, n.º 5, al. b), prevê uma excepção: a criança com 3 ou mais anos pode viajar à frente se o automóvel não tiver banco traseiro ou não dispuser de cintos nesse banco. A excepção não se aplica quando o banco traseiro e os cintos existem.",
     "imagem": {
       "descricao": "Imagem original da pergunta 23 do Exame 13",
       "src": "public/exames/exame13/exame13_23.jpg"
