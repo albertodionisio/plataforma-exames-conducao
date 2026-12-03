@@ -1,3 +1,7 @@
+## Decisão do dono: integrar tudo na `main` e deixar de usar branches — CONCLUÍDA (2026-12-04)
+
+- Documento `docs/DECISAO-INTEGRACAO-SO-MAIN-2026-12-04.md`: porquê, estado medido (1 PR integrada na `main`; 6 branches já totalmente na `main`; 5 com trabalho por rever; 4 de teste) e plano de integração em passos. A regra curta continua em `INSTRUCOES.md`.
+
 ## Revisões adicionais — Exames 21, 24, 29 e 30 — VALIDADAS POR CI (2026-12-03)
 
 - E21Q13 passou a avaliar a colocação correcta do cinto de três pontos, distinta das consequências do uso incorrecto em E13Q12.
