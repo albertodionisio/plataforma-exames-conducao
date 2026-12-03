@@ -341,3 +341,11 @@
 - Q2 passou a testar a imobilização segura do veículo quando as luzes avariam numa auto-estrada; Q9 passou a testar a posição vertical do triângulo, distinta da distância de colocação e da visibilidade; Q25 foi reformulada sem referência ao Código no enunciado.
 - Campos de imagem preservados; mapa de rastreabilidade actualizado.
 - Evidência: commit `be730f0650a6`; GitHub Actions [Validar exames run 47096002648](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096002648) SUCCESS.
+
+
+## 2026-12-03 — DADOS-072 — Exame 45 — CONCLUÍDA
+
+- Reformuladas as 25 perguntas e explicações como situações do dia-a-dia, sem referências a artigos nem fórmulas como «Segundo o Código».
+- Distribuição das respostas correctas A=6/B=6/C=7/D=6; auditor de estilo: 0 referências a artigos, 0 enunciados «Segundo o Código», 2 respostas correctas como única alternativa mais longa (limite 6) e 0 enunciados curtos.
+- Preservados os temas e a ordem das 25 perguntas; nenhuma imagem foi alterada. O mapa de rastreabilidade foi actualizado com a competência e a base legal de cada pergunta.
+- Evidência: commit `74cc123918d1`; GitHub Actions [Validar exames run 47096661380](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47096661380) SUCCESS.
