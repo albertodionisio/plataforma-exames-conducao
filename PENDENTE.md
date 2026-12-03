@@ -1,6 +1,6 @@
 # PENDENTE — geral e interface
 
-> **Estado actualizado em 2026-11-29:** o Vercel é a plataforma de hospedagem e Preview da ESTRADA-JB. O Netlify foi abandonado e não constitui uma tarefa pendente. A FE-014 está concluída e registada em `HISTORICO.md`. A FE-001 está em validação final: adaptação Web por dimensões e orientação automática implementada em CSS; falta confirmar CI e validação visual/interactiva no Preview. Não alterar ficheiros reservados por outras tarefas.
+> **Estado actualizado em 2026-12-03:** o Vercel é a plataforma de hospedagem e Preview da ESTRADA-JB; o Netlify foi abandonado. FE-014 e FE-001 estão concluídas e registadas no histórico; a FE-001 foi confirmada visualmente pelo proprietário em telemóvel, nos modos vertical e horizontal. A única tarefa activa de interface é FE-015 — validação dos planos, tentativas e fluxo completo dos exames. A implementação e os testes automatizados estão aprovados; falta validação interactiva no Preview actualizado, condicionada pela quota temporária de deployments Vercel. A Fase 2 está autorizada em três frentes: revisão pedagógica/jurídica/duplicações dos 51 exames, reconciliação das tarefas antigas de conteúdo e validação FE-015. A integração/redistribuição de sinais fica para o final da Fase 2. Não alterar ficheiros reservados sem verificar a autorização e não fazer merge/publicação de produção.
 
 ## Geral (GER-)
 
