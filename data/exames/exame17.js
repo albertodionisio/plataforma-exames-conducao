@@ -383,19 +383,19 @@ window.EXAMES[17] = [
     "numero": 22,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "Ao pretender mudar de direcção para a esquerda, quando deve o condutor accionar o indicador de mudança de direcção?",
+    "enunciado": "Ao aproximar-se de uma passagem para peões onde uma pessoa em cadeira de rodas iniciou a travessia, como deve proceder o condutor?",
     "imagem": {
       "descricao": "Pessoa em cadeira de rodas junto à passagem de peões, com um automóvel parado.",
       "src": "public/exames/exame17/exame17_22.jpg"
     },
     "opcoes": [
-      "Só depois de iniciar a mudança de direcção.",
-      "Apenas quando existirem veículos atrás.",
-      "Com a devida antecedência, antes de iniciar a manobra.",
-      "Não é necessário sinalizar quando a via está livre."
+      "Acelerar para passar antes do peão.",
+      "Buzinar para que o peão aguarde.",
+      "Reduzir a velocidade e ceder passagem, permitindo que o peão atravesse em segurança.",
+      "Desviar-se para a faixa contrária sem verificar o trânsito."
     ],
     "correta": 2,
-    "explicacao": "O condutor deve indicar a intenção de mudar de direcção com a devida antecedência, antes de iniciar a manobra, para que os outros utentes possam adaptar a sua condução (art. 23.º, n.º 1)."
+    "explicacao": "O condutor deve ceder passagem aos peões que já iniciaram a travessia na passagem assinalada e adoptar uma condução que não coloque em perigo a pessoa que atravessa (art. 39.º, n.º 1, al. f)."
   },
   {
     "numero": 23,
