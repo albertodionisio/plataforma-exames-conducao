@@ -1,7 +1,4 @@
-// Exame 48 — 25 perguntas originais do ESTRADA.
-// Foco: acidentes, dever de assistência e procedimentos do condutor.
-// Base legal: Código da Estrada, arts. 85.º, 90.º–92.º e 151.º–155.º.
-// Rastreabilidade: docs/referencias-exames/exame48-mapeamento.md.
+// Exame 48 — revisão de duplicações e precisão jurídica.
 window.EXAMES = window.EXAMES || {};
 window.EXAMES[48] = [
   {
@@ -21,18 +18,18 @@ window.EXAMES[48] = [
   },
   {
     "numero": 2,
-    "tema": "Sinalizar veículo imobilizado",
+    "tema": "Reparação de veículo imobilizado",
     "dificuldade": "média",
-    "enunciado": "Enquanto o veículo avariado ainda não foi removido ou devidamente estacionado, o condutor deve:",
+    "enunciado": "Uma avaria deixa o veículo imobilizado na faixa de rodagem, sem possibilidade imediata de remoção. Em que situação excepcional pode ser reparado na via pública?",
     "imagem": null,
     "opcoes": [
-      "Adoptar medidas para que os outros utentes se apercebam da sua presença.",
-      "Desligar todas as luzes e afastar-se.",
-      "Permanecer dentro do veículo sem sinalizar.",
-      "Colocar objectos não reflectores na estrada."
+      "Apenas se houver impedimento absoluto de remoção e o veículo estiver devidamente sinalizado.",
+      "Sempre que o condutor ligue os quatro indicadores de mudança de direcção.",
+      "Sempre que a reparação demore menos de dez minutos.",
+      "Quando a estrada estiver pouco movimentada."
     ],
     "correta": 0,
-    "explicacao": "Enquanto o veículo não estiver devidamente estacionado ou removido, o condutor deve adoptar medidas para sinalizar a sua presença. (Art. 90.º, n.º 2)."
+    "explicacao": "A reparação na via pública só é admitida quando exista impedimento absoluto de remoção do veículo e este esteja devidamente sinalizado. Fora dessa situação excepcional, o veículo deve ser removido para um local adequado."
   },
   {
     "numero": 3,
@@ -126,18 +123,18 @@ window.EXAMES[48] = [
   },
   {
     "numero": 9,
-    "tema": "Visibilidade do triângulo",
+    "tema": "Distância de colocação do triângulo",
     "dificuldade": "média",
-    "enunciado": "Além da distância mínima, a que distância deve ser visível o sinal de pré-sinalização?",
+    "enunciado": "Após uma avaria, o condutor coloca o sinal de pré-sinalização de perigo. A que distância mínima deve posicioná-lo do veículo, à frente e à retaguarda?",
     "imagem": null,
     "opcoes": [
       "A 10 metros.",
-      "A 30 metros.",
-      "A pelo menos 100 metros.",
-      "A 500 metros."
+      "A 20 metros.",
+      "A pelo menos 30 metros.",
+      "A 50 metros."
     ],
     "correta": 2,
-    "explicacao": "O sinal deve ficar bem visível a uma distância de pelo menos 100 m. (Art. 91.º, n.º 3)."
+    "explicacao": "O sinal de pré-sinalização deve ser colocado verticalmente, a uma distância nunca inferior a 30 metros, à frente e à retaguarda do veículo, e ficar visível a pelo menos 100 metros."
   },
   {
     "numero": 10,
