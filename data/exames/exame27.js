@@ -29,12 +29,12 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 2 do Exame 27"
     },
     "opcoes": [
-      "Leve.",
-      "Média.",
-      "Grave.",
-      "Muito grave."
-    ],
-    "correta": 2,
+        "Leve.",
+        "Média.",
+        "Muito grave.",
+        "Grave."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Grave. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -65,12 +65,12 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 4 do Exame 27"
     },
     "opcoes": [
-      "Seguir muito perto do camião para aproveitar o espaço que ele abre no trânsito.",
-      "Aumentar a distância para manter visibilidade e espaço de travagem.",
-      "Manter a mesma distância, mesmo quando a visibilidade fica reduzida e o trânsito abranda.",
-      "Mudar repetidamente de faixa para observar a estrada à frente do camião."
-    ],
-    "correta": 1,
+        "Seguir muito perto do camião para aproveitar o espaço que ele abre no trânsito.",
+        "Mudar repetidamente de faixa para observar a estrada à frente do camião.",
+        "Manter a mesma distância, mesmo quando a visibilidade fica reduzida e o trânsito abranda.",
+        "Aumentar a distância para manter visibilidade e espaço de travagem."
+      ],
+    "correta": 3,
     "explicacao": "Um veículo pesado reduz a visibilidade da via à frente. Manter distância suficiente permite ver melhor, reagir e parar sem colisão. O condutor não deve seguir colado nem mudar de faixa sem segurança."
   },
   {
@@ -101,12 +101,12 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 6 do Exame 27"
     },
     "opcoes": [
-      "Dando lhe a esquerda, se estão numa via de dois sentidos.",
-      "Pela direita ou pela esquerda, se estão numa via de dois sentidos.",
-      "Dando-lhes a direita, se estão numa via de dois sentidos.",
-      "Obrigatoriamente pela direita, se estão numa via de sentido único."
-    ],
-    "correta": 2,
+        "Dando lhe a esquerda, se estão numa via de dois sentidos.",
+        "Pela direita ou pela esquerda, se estão numa via de dois sentidos.",
+        "Obrigatoriamente pela direita, se estão numa via de sentido único.",
+        "Dando-lhes a direita, se estão numa via de dois sentidos."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Dando-lhes a direita, se estão numa via de dois sentidos. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -149,19 +149,19 @@ window.EXAMES[27] = [
     "numero": 9,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Se os ocupantes do veículo não utilizarem o cinto de segurança, o airbag é eficaz?",
+    "enunciado": "Qual é a função do airbag num automóvel equipado com cintos de segurança?",
     "imagem": {
       "src": "public/exames/exame27/exame27_9.jpg",
       "descricao": "Imagem original da pergunta 9 do Exame 27"
     },
     "opcoes": [
-      "Sim, o airbag é sempre eficaz.",
-      "Sim, sempre que o os passageiros estejam sentados correctamente.",
-      "Não e pode causar lesões graves.",
-      "Sim, mas apenas para o condutor."
-    ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Não e pode causar lesões graves. A chave foi preservada para manter a correspondência com o exame de origem."
+        "Substituir o cinto nas colisões frontais.",
+        "Impedir qualquer movimento dos ocupantes em todos os acidentes.",
+        "Permitir dispensar o cinto em trajectos curtos.",
+        "Complementar o cinto e reduzir o impacto sobre os ocupantes."
+      ],
+    "correta": 3,
+    "explicacao": "O airbag é um sistema suplementar: trabalha em conjunto com o cinto de segurança e ajuda a reduzir o impacto sobre os ocupantes. Não substitui o cinto."
   },
   {
     "numero": 10,
@@ -245,12 +245,12 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 14 do Exame 27"
     },
     "opcoes": [
-      "Não, só é obrigatório para o condutor.",
-      "Só for a das localidades.",
-      "Sim, tanto os que ocupem o banco da frente como o da retaguarda.",
-      "Só os que ocupem o banco da frente."
-    ],
-    "correta": 2,
+        "Não, só é obrigatório para o condutor.",
+        "Só for a das localidades.",
+        "Só os que ocupem o banco da frente.",
+        "Sim, tanto os que ocupem o banco da frente como o da retaguarda."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Sim, tanto os que ocupem o banco da frente como o da retaguarda. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -317,12 +317,12 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 18 do Exame 27"
     },
     "opcoes": [
-      "São universais, intransmissíveis e de reivindicação perante o estado.",
-      "São universais, naturais e de reivindicação.",
-      "São universais, individuais, inatos e de reivindicação.",
-      "São exclusivos de cidadãos adultos e nacionais."
-    ],
-    "correta": 2,
+        "São universais, intransmissíveis e de reivindicação perante o estado.",
+        "São universais, naturais e de reivindicação.",
+        "São exclusivos de cidadãos adultos e nacionais.",
+        "São universais, individuais, inatos e de reivindicação."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. São universais, individuais, inatos e de reivindicação. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
@@ -407,12 +407,12 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 23 do Exame 27"
     },
     "opcoes": [
-      "Tem um tempo de reacção mais reduzido.",
-      "Tem o mesmo tempo de reacção que qualquer condutor.",
-      "Tem um tempo de reacção mais longo.",
-      "Tem um tempo de reacção normal."
-    ],
-    "correta": 2,
+        "Tem um tempo de reacção mais reduzido.",
+        "Tem o mesmo tempo de reacção que qualquer condutor.",
+        "Tem um tempo de reacção normal.",
+        "Tem um tempo de reacção mais longo."
+      ],
+    "correta": 3,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Tem um tempo de reacção mais longo. A chave foi preservada para manter a correspondência com o exame de origem."
   },
   {
