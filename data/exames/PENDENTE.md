@@ -95,7 +95,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Estado: EM CURSO — 25 perguntas, 25 associações de imagem, mapa e script presentes; revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
 - Conteúdo criado em `data/exames/exame9.js`: 25 perguntas, quatro alternativas preenchidas e explicações pedagógicas.
 - Mapa criado em `docs/referencias-exames/exame9-mapeamento.md`.
-- Decisão do responsável: não realizar revisão legal nesta fase; as respostas seguem a chave extraída do APK, sem alegação de validação jurídica independente.
+- Decisão antiga (14-11-2026) de não realizar revisão legal: SUPERADA pela autorização expressa do proprietário em 03-12-2026 para revisão pedagógica, jurídica e de duplicações dos 51 exames.
 - As perguntas 3, 5, 6, 7, 10, 12, 13, 17, 19, 21 e 25 tinham a alternativa D vazia; foram acrescentados distratores.
 - As imagens ainda não foram copiadas nem associadas. Serão tratadas numa etapa posterior, conforme orientação do responsável.
 - O Exame 9 não foi ligado à aplicação. A sequência definida é concluir os Exames 9, 10, 11 e 12 antes de decidir a integração.
