@@ -327,21 +327,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 19,
-    "tema": "Circulação e manobras",
+    "tema": "Facilitar a ultrapassagem",
     "dificuldade": "média",
-    "enunciado": "São evitáveis os acidentes de viação?",
+    "enunciado": "Numa estrada de dois sentidos, um condutor percebe que outro veículo iniciou a ultrapassagem do seu automóvel. Não existe obstáculo que impeça a manobra. Como deve facilitar a ultrapassagem?",
     "imagem": {
       "descricao": "Imagem original da pergunta 19 do Exame 23",
       "src": "public/exames/exame23/exame23_19.jpg"
     },
     "opcoes": [
-      "Não, porque os acidentes ocorrem por acaso.",
-      "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
-      "Sim, mas só se o estrado das estradas melhorar.",
-      "Sim, excepto os causados pelo mau estado dos pneus."
+      "Acelerar para impedir que o outro veículo entre à sua frente.",
+      "Desviar-se o mais possível para a esquerda e não aumentar a velocidade até ser ultrapassado.",
+      "Manter a velocidade e deslocar-se para o centro da faixa para proteger a posição.",
+      "Mudar de faixa e iniciar também uma ultrapassagem antes de o outro concluir."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, podemos aprender a evitá-los e a reduzir as suas consequências. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando outro veículo o ultrapassa, o condutor deve facilitar a manobra, desviando-se o mais possível para a esquerda e não aumentando a velocidade até ser ultrapassado. Deve evitar movimentos bruscos e manter a segurança."
   },
   {
     "numero": 20,
