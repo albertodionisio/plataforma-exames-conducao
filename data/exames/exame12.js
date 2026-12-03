@@ -21,17 +21,17 @@ window.EXAMES[12] = [
   },
   {
     "numero": 2,
-    "tema": "Prevenção rodoviária",
+    "tema": "Ultrapassagem segura de veículos pesados",
     "dificuldade": "fácil",
-    "enunciado": "São evitáveis os acidentes de viação?",
+    "enunciado": "Um condutor segue numa estrada de dois sentidos e pretende ultrapassar um camião que circula à sua frente. Que deve confirmar antes de iniciar a manobra para não provocar um acidente?",
     "opcoes": [
-      "Não, porque os acidentes ocorrem por acaso.",
-      "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
-      "Sim, mas só se o estado das estradas melhorar.",
-      "Sim, excepto os causados pelo mau estado dos pneus."
+      "Que o camião esteja a circular devagar, mesmo sem visibilidade da faixa contrária.",
+      "Que tem visibilidade e espaço suficientes e que não se aproxima qualquer veículo em sentido contrário.",
+      "Que o veículo de trás não tenha iniciado uma ultrapassagem, mas pode avançar mesmo sem espaço.",
+      "Que possa acelerar bastante, regressar rapidamente à faixa e continuar sem verificar o trânsito contrário."
     ],
     "correta": 1,
-    "explicacao": "Os acidentes podem ser evitados ou ter consequências reduzidas através de aprendizagem, prevenção, atenção e respeito pelas regras de trânsito.",
+    "explicacao": "A ultrapassagem só deve começar quando o condutor consegue ver a via à frente, dispõe de espaço para concluir e não existe risco de conflito com veículos no mesmo sentido ou em sentido contrário. Se houver dúvida, deve aguardar.",
     "imagem": {
       "descricao": "Imagem original da pergunta 2 do Exame 12",
       "src": "public/exames/exame12/exame12_2.jpg"
