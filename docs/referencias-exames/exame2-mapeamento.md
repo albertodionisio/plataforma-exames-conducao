@@ -30,7 +30,7 @@ Conteúdo adaptado das 25 perguntas do Exame 2 extraído do APK de referência e
 | 1 | Facilitar a passagem de veículo prioritário numa via congestionada | CE, art. 39.º, n.º 2 | — (reformulada para eliminar duplicação) | B | Veículo em missão prioritária; competência diferente das perguntas sobre excepções às regras e ordens dos agentes |
 | 2 | Identificar os utentes obrigados a utilizar a pista indicada pelo sinal F13 | RST, art. 28.º, F13 | B | C | `public/sinais/F13-sinal-pdf-600dpi.png` — PDF oficial, p. 31; recorte isolado a 600 DPI. |
 | 3 | Prioridade pela direita quando a intersecção não está sinalizada | CE, art. 38.º, n.º 3, al. a) | C | B | Semáforo/intersecção; alternativas duplicadas no APK foram normalizadas |
-| 4 | Identificar o factor humano como factor central de sinistralidade | Conhecimento geral de segurança rodoviária | A | D | Colisão entre veículos pesados; não é uma regra legal específica |
+| 4 | Identificar o factor humano como factor ligado directamente ao comportamento dos utentes | Conhecimento geral de segurança rodoviária | A | D | Colisão entre veículos pesados; não é uma regra legal específica; enunciado sem afirmação estatística |
 | 5 | Classificação da falta de sinalização antecipada de manobras | CE, art. 23.º, n.º 1; art. 146.º, al. b) | A | A | Gesto de braço |
 | 6 | Uso de luzes de presença durante estacionamento nocturno em local mal iluminado | CE, art. 61.º, n.º 1, al. a) | A | D | Painel de instrumentos; associação visual original preservada |
 | 7 | Dever de deixar passar peões que já iniciaram a travessia | CE, art. 106.º, n.os 2–3 | A | C | Passagem para peões |
@@ -84,3 +84,11 @@ O ficheiro `data/exames/exame2.js` já é copiado pelo build estático, que reco
 ## Auditoria de qualidade dos sinais (DADOS-079, 2026-11-21)
 
 As perguntas 2 (F13, p. 31), 8 (E3, p. 26), 9 (sinal combinado de 120 km/h durante o dia, p. 18), 20 (D27, p. 22), 22 (D62, p. 24) e 23 (E50, p. 29) foram substituídas por recortes isolados do PDF oficial, renderizados directamente a 600 DPI. As imagens mantêm o desenho, as cores e as proporções do documento; não houve ampliação artificial nem redesenho. A pergunta 13 foi confirmada como G13 (táxi + R), e não G14 (P + táxi); passou a usar o recorte vectorial oficial a 600 DPI (`G13-sinal-pdf-600dpi.png`, PDF p. 35). A pergunta 17 mantém a fotografia da situação rodoviária e o painel direccional específico, pois o contexto/destinos não têm correspondência integral num sinal isolado.
+
+
+## Revisão pedagógica complementar — 03-12-2026
+
+- Q4 foi reformulada para perguntar pelo factor ligado ao comportamento dos utentes, evitando afirmar que é estatisticamente «o principal» sem fonte de dados.
+- Q11 passou a apresentar uma situação de classificação de veículo, removendo a fórmula «Segundo o Código da Estrada» do enunciado; a definição legal e a referência ao art. 109.º, n.º 1, al. a), permanecem no mapa.
+- A alternativa correcta da Q1 foi encurtada sem perder a regra de facilitar a passagem do veículo prioritário; a explicação conserva a regra completa.
+- A distribuição de respostas mantém-se A=7/B=6/C=6/D=6. A validação CI da revisão aguarda conclusão.
