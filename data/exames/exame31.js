@@ -228,18 +228,18 @@ window.EXAMES[31] = [
   },
   {
     "numero": 16,
-    "tema": "Velocidade em piso molhado",
+    "tema": "Distância de segurança",
     "dificuldade": "média",
-    "enunciado": "Num troço de estrada molhado pela chuva, o veículo começa a perder aderência. O condutor circula dentro do limite máximo. Como deve adaptar a condução?",
+    "enunciado": "Num trânsito intenso, o veículo que segue à frente abranda de repente. Que distância deve manter o condutor para conseguir reagir e parar sem o atingir?",
     "imagem": null,
     "opcoes": [
-      "Reduzir a velocidade para a ajustar à aderência e às condições da via.",
-      "Manter a velocidade, porque não excede o limite máximo.",
-      "Acelerar para atravessar rapidamente o troço molhado.",
-      "Travar bruscamente apenas quando sentir o veículo a derrapar."
+      "Manter distância suficiente para parar sem atingir o veículo da frente.",
+      "Circular muito perto para evitar que outro veículo entre na fila.",
+      "Manter apenas a distância de um carro, qualquer que seja a velocidade.",
+      "Aproximar-se até ao limite da travagem, se os travões forem novos."
     ],
     "correta": 0,
-    "explicacao": "O condutor deve regular a velocidade tendo em conta as condições da via e a aderência disponível. Num piso molhado, pode ser necessário circular abaixo do limite máximo para manter o controlo do veículo."
+    "explicacao": "A distância de segurança deve permitir reagir e imobilizar o veículo sem colisão se o que segue à frente abrandar ou parar. Deve aumentar quando a velocidade, a carga ou as condições da via o exigirem."
   },
   {
     "numero": 17,
