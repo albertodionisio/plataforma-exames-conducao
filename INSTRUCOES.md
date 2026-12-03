@@ -7,7 +7,7 @@ e para que cada sessão saiba **o que já foi feito, o que está em curso e o qu
 | Ficheiro | O que tem | Quando ler |
 |---|---|---|
 | `INSTRUCOES.md` (este) | Protocolo de trabalho entre sessões | Sempre, primeiro |\n| `docs/ESTADO-ATUAL.md` | Estado consolidado do código, testes, Preview, validações e bloqueios | Sempre, logo depois deste ficheiro |
-| `docs/ACOMPANHAMENTO/README.md`, `PLANO-MESTRE.md` e `HISTORICO-DE-CONCLUSAO.md` | Roteiro vivo das oito fases e continuidade entre sessões; o plano contém só o que falta e o histórico preserva o que foi concluído | Sempre, depois de `docs/ESTADO-ATUAL.md` |
+| `docs/ACOMPANHAMENTO/README.md`, `docs/ACOMPANHAMENTO/PLANO-MESTRE.md` e `docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md` | Roteiro vivo das oito fases e continuidade entre sessões; o plano contém só o que falta e o histórico preserva o que foi concluído | Sempre, depois de `docs/ESTADO-ATUAL.md` |
 | `PENDENTE.md` (raiz) e `data/exames/PENDENTE.md` | **O que falta** e **o que está em curso**, com ID | Sempre, antes de escolher trabalho |
 | `HISTORICO.md` | **O que já foi feito** (não é instrução) | Antes de criar uma tarefa nova, para ver se já existe |
 | `REGRAS.md` | Regras de negócio, decisões do dono (não reabrir) e regras do repositório | Antes de mexer em preços, planos, nota ou segredos |
@@ -125,7 +125,7 @@ Cada sessão deve proteger o trabalho já concluído, fazer verificações propo
 
 ## Plano mestre e continuidade entre sessões
 
-- Depois de ler `docs/ESTADO-ATUAL.md`, todas as sessões devem ler `docs/ACOMPANHAMENTO/README.md`, `PLANO-MESTRE.md` e `HISTORICO-DE-CONCLUSAO.md`.
+- Depois de ler `docs/ESTADO-ATUAL.md`, todas as sessões devem ler `docs/ACOMPANHAMENTO/README.md`, `docs/ACOMPANHAMENTO/PLANO-MESTRE.md` e `docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md`.
 - `PLANO-MESTRE.md` é a lista transversal viva das oito fases e contém apenas etapas ainda por executar ou validar. Não voltar a listar etapas concluídas.
 - Quando uma etapa for concluída e validada, removê-la do plano e registá-la em `HISTORICO-DE-CONCLUSAO.md`, com evidência verificável. O histórico nunca é apagado.
 - `PENDENTE.md` e `data/exames/PENDENTE.md` continuam a ser a fonte de IDs, reservas, ficheiros protegidos e instruções detalhadas. O plano mestre não substitui o protocolo de reserva.
