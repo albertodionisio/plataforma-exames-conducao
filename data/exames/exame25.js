@@ -95,7 +95,7 @@ window.EXAMES[25] = [
     "numero": 6,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Se conduz muito tempo sem descansar...",
+    "enunciado": "Após várias horas ao volante, um condutor começa a bocejar e sente dificuldade em manter a atenção. O que deve fazer antes de continuar?",
     "imagem": {
       "descricao": "Fotografia de uma estrada com trânsito",
       "src": "public/exames/exame25/exame25_6.jpg"
