@@ -443,12 +443,12 @@ window.EXAMES[19] = [
       "src": "public/exames/exame19/exame19_25.jpg"
     },
     "opcoes": [
-      "Reduzir a velocidade, já dentro da curva.",
-      "Aumentar a velocidade, antes de entrar na curva.",
-      "Adaptar a velocidade, antes de entrar na curva.",
-      "Pressionar o pedal de embraiagem e não acelerar dentro da curva."
+      "Para chegar à curva com velocidade adequada e conservar o controlo do veículo.",
+      "Para aumentar a velocidade e terminar a curva mais depressa.",
+      "Para manter sempre a mesma velocidade, qualquer que seja o piso.",
+      "Para travar bruscamente quando já estiver a meio da curva."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Adaptar a velocidade, antes de entrar na curva. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 0,
+    "explicacao": "O piso molhado reduz a aderência dos pneus. Adaptar a velocidade antes de entrar na curva ajuda o condutor a manter o controlo e a evitar uma travagem brusca durante a manobra."
   }
 ];
