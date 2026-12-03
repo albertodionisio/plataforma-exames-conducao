@@ -1,6 +1,6 @@
 # Exame 12 — mapa de rastreabilidade (DADOS-013)
 
-Conteúdo elaborado a partir de `original/extraido/exame12.json`. Por decisão do responsável do projecto, a revisão legal foi dispensada nesta fase. As respostas correctas seguem a chave extraída do APK e não representam validação jurídica independente.
+Conteúdo elaborado a partir de `original/extraido/exame12.json`. A revisão pedagógica e jurídica foi iniciada em 03-12-2026; a pergunta 2 foi reformulada e validada com base no artigo 43.º, n.º 4. As restantes perguntas mantêm a chave do APK e aguardam classificação em DADOS-086.
 
 ## Estado
 - 25 perguntas estruturadas, quatro alternativas preenchidas e explicações incluídas.
@@ -13,7 +13,7 @@ Conteúdo elaborado a partir de `original/extraido/exame12.json`. Por decisão d
 | Nº | Resposta APK | Resposta ESTRADA | Nota |
 |---:|:---:|:---:|---|
 | 1 | A | A | Chave mantida. |
-| 2 | B | B | Chave mantida. |
+| 2 | B | B | Reformulada para ultrapassagem segura; art. 43.º, n.º 4. Imagem original preservada. |
 | 3 | B | B | Chave mantida. |
 | 4 | C | C | Distrator D acrescentado. |
 | 5 | C | C | Chave mantida. |
