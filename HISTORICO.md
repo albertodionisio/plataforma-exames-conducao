@@ -1,3 +1,7 @@
+## Regras de segurança do Firestore verificadas no Firebase real — CONCLUÍDA (2026-12-04)
+
+- O dono colou o texto que está no editor de Regras do projecto `plataforma-exames-conducao` (Firebase Console) e é idêntico ao `firestore.rules` da `main` (86 linhas). As regras já estavam publicadas; não foi preciso publicar de novo. Falta apenas o dono confirmar a data da última publicação no topo do ecrã das regras. Nenhum segredo envolvido.
+
 ## Versões superadas guardadas — CONCLUÍDA (2026-12-04)
 
 - `docs/lixeira-integrado/superadas/`: cópia dos ficheiros de `feat/firebase-firestore-foundation`, `feat/cache-dupla-estrada` e `docs/reconciliacao-estado-2026-12-03`, para consulta na auditoria final. Não é código activo.
