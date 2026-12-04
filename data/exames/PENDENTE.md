@@ -418,26 +418,6 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 
 
 
-## DADOS-037 — Exame 36 (conteúdo original)
-- Estado: LIVRE
-- Foco: velocidade, distância de segurança e travagem.
-- Parcial actualizado: 25 perguntas, quatro alternativas, explicações e distribuição A=7/B=6/C=6/D=6. Na comparação com os Exames 31–51, as antigas perguntas 14 e 22 foram substituídas: a nova pergunta 14 testa o limite de 100 km/h para ligeiros de passageiros com reboque fora das localidades (art. 33.º, n.º 1); a nova pergunta 22 testa a moderação junto de sinais de perigo (art. 32.º, n.º 1, al. j). Revisão jurídica confrontada com o PDF oficial do INATRO.
-- Validação estrutural: critérios do script oficial reproduzidos sobre o conteúdo remoto; 25 perguntas, numeração, quatro opções, índice correcto e explicação passaram. O validador oficial node scripts/validar-exames.js foi executado pelo GitHub Actions (workflow Validar exames, run 2, commit 6036a8c9c340b436953ab88c4bb8c293595e73fc): 7 ficheiros verificados, 0 problemas; exame34.js, exame35.js, exame36.js e exame37.js passaram. O workflow fica activo para futuras alterações.
-- Imagens: todas as perguntas têm imagem null; não existem imagens a associar neste exame.
-- Originalidade: comparação com o Exame 1 e todos os Exames 31–51 publicados; as duas sobreposições detectadas foram corrigidas. A comparação com os Exames 2–30 fica para quando forem incorporados a partir do aplicativo original.
-- Falta: teste funcional no navegador pelo dono; comparação com os Exames 2–30 quando forem incorporados a partir do aplicativo original. GitHub Actions run 43466155796 aprovado (sintaxe JS, teste de assinaturas e validador oficial). A tarefa fica LIVRE para retomar os pontos pendentes sem refazer as alterações publicadas.
-
-
-## DADOS-038 — Exame 37 (conteúdo original)
-- Estado: LIVRE
-- Foco: paragem, estacionamento e imobilização.
-- Parcial actualizado: 25 perguntas, quatro alternativas, explicações e distribuição A=7/B=6/C=6/D=6. Revisão jurídica confrontada com os artigos 49.º, 50.º e 51.º do PDF oficial do INATRO (páginas 18–19); não foi detectada contradição material.
-- Validação estrutural: critérios do script oficial reproduzidos sobre o conteúdo remoto; 25 perguntas, numeração, quatro opções, índice correcto e explicação passaram. O validador oficial node scripts/validar-exames.js foi executado pelo GitHub Actions (workflow Validar exames, run 2, commit 6036a8c9c340b436953ab88c4bb8c293595e73fc): 7 ficheiros verificados, 0 problemas; exame34.js, exame35.js, exame36.js e exame37.js passaram. O workflow fica activo para futuras alterações.
-- Imagens: todas as perguntas têm imagem null; não existem imagens a associar neste exame.
-- Originalidade: comparação com o Exame 1 e todos os Exames 31–51 publicados; foram identificadas e reformuladas as antigas perguntas 9, 12, 15 e 21 por sobreposição com competências já testadas. A comparação com os Exames 2–30 fica para quando forem incorporados a partir do aplicativo original.
-- Falta: teste funcional no navegador pelo dono; comparação com os Exames 2–30 quando forem incorporados a partir do aplicativo original. GitHub Actions run 43466423355 aprovado (sintaxe JS, teste de assinaturas e validador oficial). A tarefa fica LIVRE para retomar os pontos pendentes sem refazer as alterações publicadas.
-
-
 ## DADOS-039 — Exame 38 (conteúdo original)
 - Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — correcção de chave Q16 e reconciliação de sobreposição com E32Q22; sem alteração de imagens.
 - Foco temático prioritário: Passagem de peões e convivência com utilizadores vulneráveis.
@@ -519,7 +499,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 - Falta apenas: verificação visual/funcional do proprietário no Preview, confirmando imagens, enunciados e apresentação no telemóvel. Sem alterações à `main` ou produção.
 
 ## DADOS-084 — Redistribuição global e auditável das 1.275 perguntas pelos 51 exames
-- Estado: EM VALIDAÇÃO — ChatGPT-6 — 2026-12-01 — branch `feat/firebase-full-migration` — último sinal: 2026-12-01.
+- Estado: EM VALIDAÇÃO — implementação integrada na `main`; falta a confirmação visual/funcional do proprietário da redistribuição global das 1.275 perguntas. Não depende de branch nem Preview.
 - Implementação: distribuição determinística, versão 2, com semente `0x45535452`; 51 exames × 25 perguntas = 1.275, sem duplicações ou perdas, com manifesto reversível de exame/pergunta de origem.
 - Após a integração das imagens oficiais DADOS-082, o CI do commit `cbfc2af16af3f9a70e14a40ecfc9da60e7459f59` (run `47092488058`, 2026-12-03) confirmou 807 perguntas com imagem e 468 sem imagem. A distribuição atribui 15 ou 16 perguntas com imagem a cada exame, equilibradamente.
 - Os 51 ficheiros `exameN.js` continuam a ser as fontes canónicas; as alterações autorizadas DADOS-082 limitaram-se a adicionar imagens em falta e corrigir quatro inconsistências pedagógicas identificadas no PDF oficial. O manifesto mantém a origem de cada pergunta.
