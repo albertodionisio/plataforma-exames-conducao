@@ -60,6 +60,7 @@
           firebaseAuth.onAuthStateChanged(function (user) {
             if (!user || (authUser && authUser.uid !== user.uid)) authDisplayName = "";
             authUser = user || null;
+            if (authUser) migrarCacheLegadoParaConta(authUser);
             authReady = true;
             renderConta();
             if (authUser) {
@@ -452,15 +453,90 @@
     return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
   }
   function nota(n) { return (Math.round(n * 10) / 10).toFixed(1).replace(".", ","); }
+  function chaveCacheConta(uid, recurso) {
+    return "estrada.conta." + encodeURIComponent(String(uid || "anonimo")) + "." + recurso;
+  }
+  function chaveHistoricoConta() {
+    return chaveCacheConta(authUser && authUser.uid, "hist");
+  }
+  function chaveUltimoResultadoConta() {
+    return chaveCacheConta(authUser && authUser.uid, "ultima");
+  }
+  // Os registos antigos não tinham UID. Na primeira sessão autenticada após esta
+  // actualização, são atribuídos uma única vez à conta que os encontra e removidos
+  // das chaves globais, evitando que outra conta no mesmo navegador os leia.
+  function migrarCacheLegadoParaConta(user) {
+    if (!user || !user.uid) return;
+    var uid = String(user.uid);
+    var marcador = chaveCacheConta(uid, "migracao-legado-v1");
+    try {
+      if (localStorage.getItem(marcador) === "1") return;
+
+      var historicoAntigo = localStorage.getItem("hist");
+      var destinoHistorico = chaveCacheConta(uid, "hist");
+      if (historicoAntigo !== null) {
+        if (localStorage.getItem(destinoHistorico) === null) {
+          localStorage.setItem(destinoHistorico, historicoAntigo);
+        }
+        localStorage.removeItem("hist");
+      }
+
+      var prefixoLegado = "estrada.exame.em-curso.";
+      var chavesLegadas = [];
+      for (var i = 0; i < localStorage.length; i++) {
+        var chave = localStorage.key(i);
+        if (chave === "estrada.exame.em-curso" ||
+            /^estrada\\.exame\\.em-curso\\.\\d+$/.test(chave || "")) {
+          chavesLegadas.push(chave);
+        }
+      }
+      chavesLegadas.forEach(function (chave) {
+        var numero;
+        if (chave === "estrada.exame.em-curso") {
+          try {
+            var estadoAntigo = JSON.parse(localStorage.getItem(chave) || "null");
+            numero = Number(estadoAntigo && estadoAntigo.n);
+          } catch (e) { return; }
+        } else {
+          numero = Number(chave.slice(prefixoLegado.length));
+        }
+        if (!Number.isInteger(numero) || numero < 1 || numero > 51) return;
+        var destino = chaveCacheConta(uid, "exame.em-curso." + numero);
+        var valor = localStorage.getItem(chave);
+        if (valor !== null) {
+          if (localStorage.getItem(destino) === null) localStorage.setItem(destino, valor);
+          localStorage.removeItem(chave);
+        }
+      });
+
+      var resultadoAntigo = sessionStorage.getItem("ultima");
+      var destinoResultado = chaveUltimoResultadoContaPara(uid);
+      if (resultadoAntigo !== null) {
+        if (sessionStorage.getItem(destinoResultado) === null) {
+          sessionStorage.setItem(destinoResultado, resultadoAntigo);
+        }
+        sessionStorage.removeItem("ultima");
+      }
+      localStorage.setItem(marcador, "1");
+    } catch (e) {
+      // Se o armazenamento estiver indisponível, tenta novamente no próximo login.
+      console.warn("Não foi possível migrar a cache individual:", e);
+    }
+  }
+  function chaveUltimoResultadoContaPara(uid) {
+    return chaveCacheConta(uid, "ultima");
+  }
   function historico() {
-    try { return JSON.parse(localStorage.getItem("hist") || "[]"); }
+    if (!authUser) return [];
+    try { return JSON.parse(localStorage.getItem(chaveHistoricoConta()) || "[]"); }
     catch (e) { return []; }
   }
   function guardar(t) {
+    if (!authUser) return;
     try {
       var h = historico();
       h.unshift(t);
-      localStorage.setItem("hist", JSON.stringify(h.slice(0, 20)));
+      localStorage.setItem(chaveHistoricoConta(), JSON.stringify(h.slice(0, 20)));
     } catch (e) {}
   }
   function dataAssinaturaMs(valor) {
@@ -506,22 +582,8 @@
   // Guarda apenas o estado necessário para retomar a tentativa no mesmo navegador.
   // O prazo absoluto impede que uma actualização da página reinicie os 60 minutos.
   // Cada exame tem uma chave própria: uma tentativa nunca bloqueia outro exame.
-  var chaveExameEmCurso = "estrada.exame.em-curso";
-  function chaveEstadoExame(n) { return chaveExameEmCurso + "." + Number(n); }
-  function migrarEstadoExameLegado(n) {
-    try {
-      var legado = localStorage.getItem(chaveExameEmCurso);
-      if (!legado) return;
-      var antigo = JSON.parse(legado);
-      if (antigo && Number.isInteger(Number(antigo.n)) && Number(antigo.n) > 0) {
-        var destino = chaveEstadoExame(antigo.n);
-        if (!localStorage.getItem(destino)) localStorage.setItem(destino, legado);
-        localStorage.removeItem(chaveExameEmCurso);
-      }
-    } catch (e) {
-      // Um registo legado sem número identificável não pode bloquear exames diferentes.
-      // Mantém-se intacto para não apagar dados que não conseguimos interpretar.
-    }
+  function chaveEstadoExame(n) {
+    return chaveCacheConta(authUser && authUser.uid, "exame.em-curso." + Number(n));
   }
   function guardarEstadoExame() {
     if (!estado || estado.res) return;
@@ -587,7 +649,6 @@
   function lerEstadoExame(n, Q) {
     var bruto;
     try {
-      migrarEstadoExameLegado(n);
       bruto = localStorage.getItem(chaveEstadoExame(n));
     } catch (e) { return null; }
     if (!bruto) return null;
@@ -627,7 +688,8 @@
   function restaurarUltimo() {
     if (estado !== null) return !!(estado && estado.res);
     try {
-      var salvo = JSON.parse(sessionStorage.getItem("ultima") || "null");
+      if (!authUser) return false;
+      var salvo = JSON.parse(sessionStorage.getItem(chaveUltimoResultadoConta()) || "null");
       if (!salvo || !salvo.res || !Array.isArray(EX_ORIG[salvo.n]) ||
           EX_ORIG[salvo.n].length !== Number(A.perguntasPorExame || 25)) return false;
       var versaoDistribuicao = Number(salvo.versaoDistribuicao || 1);
@@ -1086,7 +1148,7 @@
       }) };
     guardar({ n:estado.n, certas:certas, total:estado.Q.length, nota:estado.res.nota });
     try {
-      sessionStorage.setItem("ultima", JSON.stringify({
+      sessionStorage.setItem(chaveUltimoResultadoConta(), JSON.stringify({
         n:estado.n, ordem:estado.ordem.slice(),
         origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
         versaoDistribuicao:Number(estado.versaoDistribuicao || 1),
