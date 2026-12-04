@@ -560,3 +560,9 @@
 - **FE-008 — CONCLUÍDA:** navegação com ícones SVG e menu funcional estão na main; o proprietário confirmou a apresentação dos ícones inferiores em 04/12/2026. O CI de fluxo/exames do commit `17d1680` passou no run [47337849437](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47337849437).
 - **FE-001, FE-010, FE-011, FE-012 e FE-013:** removidas de PENDENTE.md porque já tinham registos de conclusão e validação no histórico. Não foram reabertas nem alteradas.
 - **GER-025 — SUPERADA:** deixou de ser necessária a estabilização de logins em Preview porque o proprietário decidiu não utilizar Preview/branches; a validação Google passa a ser feita no domínio de produção autorizado.
+
+
+## 2026-12-04 — Reconciliação DADOS-037 e DADOS-038
+
+- **DADOS-037 (Exame 36) e DADOS-038 (Exame 37) — SUPERADAS POR CONCLUSÃO POSTERIOR:** os conteúdos, mapas e integrações estão presentes na `main`; as revisões correspondentes foram concluídas em DADOS-063 e DADOS-064, com registos no histórico. O validador global dos 51 exames passou no run `47337849437`. As duas entradas antigas foram retiradas de `data/exames/PENDENTE.md` para não manter tarefas LIVRES duplicadas.
+- **DADOS-084:** actualizada a referência de branch para `main`; a confirmação do proprietário sobre a ordem aleatória do catálogo não substitui a validação específica da redistribuição global das 1.275 perguntas, que permanece em validação.
