@@ -1,3 +1,7 @@
+## Validação visual do dono: pagamento sandbox e ordem dos exames — CONFIRMADA (2026-12-04)
+
+- O dono confirmou que já comprovou visualmente (a) o pagamento de ponta a ponta no ambiente de testes (sandbox) da ePay e (b) a ordem/numeração dos exames na plataforma. Não há detalhes técnicos registados da verificação; baseia-se na palavra do dono. Continua por escrever num documento a regra de numeração (1 a 30 da app, 31 a 51 nossos, embaralhados) — não renumerar nem reordenar exames sem essa regra escrita. Sinais de Trânsito no telemóvel: ainda sem confirmação do dono.
+
 ## Regras de segurança do Firestore verificadas no Firebase real — CONCLUÍDA (2026-12-04)
 
 - O dono colou o texto que está no editor de Regras do projecto `plataforma-exames-conducao` (Firebase Console) e é idêntico ao `firestore.rules` da `main` (86 linhas). As regras já estavam publicadas; não foi preciso publicar de novo. Falta apenas o dono confirmar a data da última publicação no topo do ecrã das regras. Nenhum segredo envolvido.
