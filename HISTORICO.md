@@ -1,3 +1,7 @@
+## Sinais de Trânsito — confirmado pelo dono no telemóvel (2026-12-04)
+
+- O dono confirmou que abriu os Sinais de Trânsito no telemóvel, no link verdadeiro, sem nenhum erro. A correcção (páginas em imagens WebP em `public/documentos/sinais/`) fica concluída; nenhuma tarefa pendente associada.
+
 ## Validação visual do dono: pagamento sandbox e ordem dos exames — CONFIRMADA (2026-12-04)
 
 - O dono confirmou que o catálogo de exames já está embaralhado da forma pretendida. A dúvida anterior dizia respeito às imagens ilustrativas das situações nos exames 31 a 51: antes não estavam apresentadas como pretendido; agora estão e o dono confirmou o resultado. Não alterar a ordem nem a distribuição dos exames por causa dessa dúvida. Esta confirmação não define regras adicionais sobre a origem do conteúdo ou a numeração individual. Sinais de Trânsito no telemóvel: ainda sem confirmação do dono.
