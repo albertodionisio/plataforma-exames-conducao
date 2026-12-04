@@ -20,6 +20,7 @@ Não reabrir estas decisões sem o dono pedir.
 - O backend deve fixar o UID da conta e o plano na transacção antes de encaminhar para a ePay. Só a confirmação válida do pagamento activa a assinatura em `subscriptions/{uid}` dessa mesma conta. O número do pagador nunca determina a conta beneficiária. Referências únicas, validação de valor/moeda/estado/assinatura do callback e idempotência são obrigatórias.
 
 ## Avaliação e revisão dos exames
+- **Confirmação do dono (2026-12-04):** o catálogo de exames já se encontra embaralhado conforme pretendido. A dúvida levantada sobre os exames 31 a 51 dizia respeito às imagens das situações apresentadas nas perguntas: antes essas imagens não estavam ilustradas; actualmente já estão apresentadas e o dono confirmou que o resultado está conforme pretendido. Não alterar a ordem nem a distribuição dos exames por causa dessa dúvida.
 - O candidato deve concluir o exame completo antes de ver a classificação. Durante a realização, não revelar se cada alternativa está certa ou errada e não apresentar explicações.
 - A ordem das 25 perguntas é embaralhada independentemente em cada nova tentativa; a ordem, as respostas e o progresso ficam guardados para que a retoma, o reload e a revisão preservem exactamente a sequência apresentada.
 - Submeter quando o candidato terminar as 25 perguntas ou quando o cronómetro chegar a zero. Guardar as respostas seleccionadas e contabilizar também as perguntas em branco.
