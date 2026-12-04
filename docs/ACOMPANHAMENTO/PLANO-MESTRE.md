@@ -1,4 +1,16 @@
-# Plano mestre de execução — ESTRADA-JB
+# Plano mestre de execução — ESTRADA-JB 
+
+> **ADENDA OPERACIONAL — 04/12/2026 (prevalece sobre instruções antigas abaixo)**
+>
+> - **Única linha de trabalho: `main`.** Não criar branches, PRs ou Preview, não fazer merge e não apagar branches sem autorização expressa. A produção Vercel é actualizada a partir da `main`.
+> - A auditoria da lixeira foi complementada. A única branch antiga preservada é `feat/cache-dupla-estrada`; a comparação confirmou que a sua implementação é anterior e está superada pela GER-023/Vercel. Não há conteúdo necessário a integrar. PR #9 está fechada sem merge e não há PRs abertas.
+> - **GER-023:** cache individual por UID, cache estática local e cache CDN Vercel implementadas na `main`. Teste de fluxo/cache no run `47337849437` SUCCESS e integração Firebase no run `47337850454` SUCCESS. Falta apenas o teste prático no mesmo navegador, alternando duas contas de teste.
+> - **Conteúdo dos exames:** o proprietário confirmou em 04/12 que a ordem do catálogo está embaralhada como pretendido e que as situações dos Exames 31–51 já estão ilustradas correctamente. Não alterar a ordem nem reabrir essa validação.
+> - **FE-001** (responsividade Web), **GER-031** (leitores internos) e **BE-001/BE-002** (base Firebase e integração ePay Sandbox) estão concluídas no âmbito registado. Regras Firestore reais continuam sem publicação e ePay Live continua desligado, por decisão de segurança/comercial.
+> - **GER-025** (Google Login em Preview) está superada: não haverá novos Preview. Validar Google apenas no domínio de produção autorizado.
+> - **Prioridade imediata:** (1) validação manual GER-023 e FE-015 no site real; (2) continuar a reconciliação documental de `PENDENTE.md` e `data/exames/PENDENTE.md`, sem repetir tarefas concluídas; (3) retomar a integração final de sinais/imagens e as restantes auditorias de conteúdo conforme as reservas e autorizações; (4) concluir as validações Sandbox; (5) APK, auditoria global, preparação comercial e lançamento.
+> - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
+
 
 **Actualizado:** 2026-12-03  
 **Branch de acompanhamento:** `feat/firebase-full-migration`  
