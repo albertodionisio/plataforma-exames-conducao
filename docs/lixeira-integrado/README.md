@@ -3,11 +3,11 @@
 > Criada a 04/12/2026 por decisão do dono. Cada branch ou pull request cujo conteúdo **já está na `main`** (ou foi superado por uma versão melhor) é registada aqui em vez de ser contada como trabalho por fazer.
 > **No fim de tudo faz-se uma auditoria:** confirmar que cada item realmente está na `main` e ver se há algo aproveitável.
 
-Estado da auditoria: **CONCLUÍDA EM 04/12/2026**. Nenhuma branch foi apagada e nenhuma PR foi fechada. As 14 branches antigas continuam preservadas; a única PR aberta (#9) também permanece aberta até ordem expressa do dono.
+Estado da auditoria: **CONCLUÍDA EM 04/12/2026**. Nenhuma branch foi apagada e nenhuma PR foi fechada. As 15 branches antigas continuam preservadas; a única PR aberta (#9) também permanece aberta até ordem expressa do dono.
 
 ## Resultado da auditoria final (04/12/2026)
 
-A comparação foi refeita contra a `main` actual, commit-base observado `bbb4a11`. Foram confirmadas 15 branches no total (14 além da `main`):
+A comparação foi refeita contra a `main` actual, commit `608b7794d59850c37a6b37f4adcae68994d38045`. Foram confirmadas 16 branches no total (15 além da `main`):
 
 - **Seis branches sem commits exclusivos**: `feat/firebase-full-migration`, `feat/cache-individual-partilhado`, `feat/exame30-fotografia-pergunta03`, `fix/auth-telefone-mocambique`, `fix/epay-return-domain-active-plan` e `fix/google-oauth-preview-domain`. A comparação GitHub devolveu zero commits à frente em todas.
 - **Exame 31 / PR #9**: as cinco ilustrações das perguntas 7, 10, 21, 22 e 24 estão na `main` pelo commit `32b6717`. A pergunta 14 mantém o sinal oficial. A branch ainda mostra três commits exclusivos por diferença de histórico, mas não há conteúdo funcional adicional a copiar. A PR #9 continua aberta por decisão pendente do dono; não fazer merge nem fechar.
@@ -22,10 +22,10 @@ A comparação foi refeita contra a `main` actual, commit-base observado `bbb4a1
 | Branch | PR | Último commit | Data | Commits à frente | Cópia do conteúdo | Nota |
 |---|---|---|---|---|---|---|
 | `feat/exame31-imagens-preview` | PR #9 | `4e3b012` | 2026-12-03 | 3 | [feat__exame31-imagens-preview.patch](patches/feat__exame31-imagens-preview.patch) | Integrada na main em 2026-12-04 (commit 32b6717): ilustrações das perguntas 7, 10, 21, 22 e 24 do Exame 31. |
-| `work/DADOS-067-exame40-situacoes` | — | `0ac8eaa` | 2026-12-03 | 6 | [work__DADOS-067-exame40-situacoes.patch](patches/work__DADOS-067-exame40-situacoes.patch) | Conteúdo idêntico ao da main (Exame 40 em situações do dia-a-dia). |
+| `work/DADOS-067-exame40-situacoes` | — | `0ac8eaa` | 2026-12-03 | 6 | [work__DADOS-067-exame40-situacoes.patch](patches/work__DADOS-067-exame40-situacoes.patch) | `exame40.js` e o mapa são idênticos aos da main; `data/exames/PENDENTE.md` diverge e permanece protegido pela reserva DADOS-086. |
 | `docs/reconciliacao-estado-2026-12-03` | — | `619141e` | 2026-12-03 | 1 | [docs__reconciliacao-estado-2026-12-03.patch](patches/docs__reconciliacao-estado-2026-12-03.patch) | A main tem uma versão mais completa de docs/ESTADO-RECONCILIADO-2026-12-03.md (138 linhas contra 59). |
-| `feat/firebase-firestore-foundation` | PR #2 | `90ebb98` | 2026-11-19 | 25 | [feat__firebase-firestore-foundation.patch](patches/feat__firebase-firestore-foundation.patch) | BE-001 consolidada na BE-002 (PR #3, integrada na main). Só falta na main o workflow validar-firebase-foundation.yml. |
-| `feat/cache-dupla-estrada` | PR #1 | `8cda33d` | 2026-11-16 | 22 | [feat__cache-dupla-estrada.patch](patches/feat__cache-dupla-estrada.patch) | Solução alternativa de cache (CDN + cache-bootstrap.js + netlify.toml). A main usa a GER-023 (service-worker.js + docs/cache-estrada.md). Possível aproveitamento: docs/arquitectura-cache.md e cabeçalhos CDN. |
+| `feat/firebase-firestore-foundation` | PR #2 | `90ebb98` | 2026-11-19 | 25 | [feat__firebase-firestore-foundation.patch](patches/feat__firebase-firestore-foundation.patch) | BE-001 consolidada na BE-002 (PR #3, integrada na main). A `main` usa `.github/workflows/validar-firebase.yml`, que substitui o workflow antigo; não falta integrar o workflow da branch. |
+| `feat/cache-dupla-estrada` | PR #1 | `8cda33d` | 2026-11-16 | 22 | [feat__cache-dupla-estrada.patch](patches/feat__cache-dupla-estrada.patch) | Solução alternativa de cache (CDN + cache-bootstrap.js + netlify.toml). A main usa a GER-023 (service-worker.js + docs/cache-estrada.md). Os cabeçalhos CDN úteis já estão na configuração Vercel e documentados em `docs/cache-estrada.md`; `docs/arquitectura-cache.md` é uma versão alternativa antiga, sem conteúdo necessário por integrar. |
 | `feat/firebase-full-migration` | PR #3 | `74a17ba` | 2026-12-03 | 0 | — | Integrada na main a 2026-12-03 (0 commits à frente). |
 | `feat/cache-individual-partilhado` | PR #7 | `4b5beec` | 2026-11-19 | 0 | — | GER-023: já na main (0 commits à frente). |
 | `feat/exame30-fotografia-pergunta03` | — | `486eca8` | 2026-11-22 | 0 | — | Já na main (0 commits à frente). |
@@ -34,7 +34,7 @@ A comparação foi refeita contra a `main` actual, commit-base observado `bbb4a1
 | `fix/google-oauth-preview-domain` | PR #8 | `fa88b84` | 2026-11-20 | 0 | — | GER-025: já na main (0 commits à frente). |
 | `test/chatgpt-write-access-2026-11-13` | — | `4a9ae7f` | 2026-11-13 | 1 | [test__chatgpt-write-access-2026-11-13.patch](patches/test__chatgpt-write-access-2026-11-13.patch) | Teste de acesso de escrita (1 ficheiro de teste). |
 | `test/integracao-chatgpt` | — | `63ca68c` | 2026-11-13 | 1 | [test__integracao-chatgpt.patch](patches/test__integracao-chatgpt.patch) | Teste de integração (1 ficheiro de teste). |
-| `teste-acesso-claude` | — | `d80da6f` | 2026-11-13 | 7 | — | Histórico antigo sem ligação à main (primeira versão do site, 7–13/11). Sem patch. |
+| `teste-acesso-claude` | — | `d80da6f` | 2026-11-13 | 2 | — | Histórico antigo sem ligação à main (primeira versão do site, 7–13/11). Sem patch. |
 | `teste-acesso-claude-2` | — | `94382fc` | 2026-11-09 | 1 | [teste-acesso-claude-2.patch](patches/teste-acesso-claude-2.patch) | Teste de permissão de escrita. |
 
 ## Versões superadas
