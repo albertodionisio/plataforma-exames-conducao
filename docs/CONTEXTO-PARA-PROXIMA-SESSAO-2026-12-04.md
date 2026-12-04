@@ -34,11 +34,13 @@
 - **Não integrar uma branch antiga sem confirmar** que não desfaz uma decisão mais recente. Em dúvida, mostrar ao dono, em linguagem simples, a lista concreta do que entraria.
 - O dono **não tem formação técnica**: explicar em português simples, curto, e confirmar antes de decisões irreversíveis.
 
-## 5. Decisões do dono que ainda NÃO estão escritas em lado nenhum
+## 5. Confirmação do dono sobre a apresentação dos exames (04/12/2026)
 
-- O dono diz que **já decidiu**: exames **1 a 30 baseados no aplicativo** (APK); exames **31 a 51 elaborados por nós**, com a **integração dos sinais**; e **embaralhar todos os exames**, de modo que o que antes era o «exame 51» pode agora ser qualquer outro número, sem a sequência antiga.
-- **Procurei em todas as branches e na `main` e não encontrei esta regra escrita.** Na `main` só existe a ordem aleatória das 25 perguntas **dentro** de cada tentativa (`REGRAS.md`, `app.js`).
-- **Próximo passo:** pedir ao dono para explicar **como fica a ordem e a numeração dos exames** e escrever a regra num documento da `main` antes de mexer em qualquer exame. Até lá, **não renumerar nem reordenar exames**.
+- O dono confirmou que o catálogo de exames já está embaralhado da forma pretendida.
+- A dúvida surgiu porque, anteriormente, os exames 31 a 51 não apresentavam imagens ilustrativas das situações das perguntas.
+- Actualmente, essas situações já estão ilustradas com imagens, e o dono confirmou que a apresentação está conforme pretendido.
+- Não alterar a ordem nem a distribuição dos exames por causa dessa dúvida.
+- Esta confirmação não acrescenta regras sobre a origem do conteúdo ou a numeração individual dos exames.
 
 ## 6. Estado por resolver (resumo)
 
