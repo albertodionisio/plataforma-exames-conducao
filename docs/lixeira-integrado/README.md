@@ -144,3 +144,15 @@ Cópia completa dos ficheiros das branches cujo trabalho foi **superado** por um
 ## Como recuperar algo
 
 Cada ficheiro em `patches/` é a diferença exacta da branch face à `main` no momento do arquivo (`git diff main...branch`). Para ver: abrir o ficheiro. Para aplicar parte dele: `git apply --include=<ficheiro> patches/<nome>.patch`, sempre directamente na `main`.
+
+
+## Verificação complementar da última branch preservada — 04/12/2026
+
+A comparação mais recente foi feita contra a `main` no commit `17d168073645757b0f61ffb676642b8781609cc6` e a branch `feat/cache-dupla-estrada` no commit `8cda33d0ab2d795dbabf716d214ca0314f2fb5bc`.
+
+- A branch antiga tem 22 commits exclusivos e está 1.698 commits atrás da `main`; o diff apresenta nove ficheiros.
+- O conteúdo é a implementação anterior da cache: `cache-bootstrap.js`, Service Worker antigo, políticas Netlify, build Netlify e workflow associado. A `main` já tem a implementação actual GER-023, `public/cache-manager.js`, Service Worker v2, testes por UID, documentação `docs/cache-estrada.md` e políticas CDN Vercel.
+- A configuração antiga da branch não deve ser aplicada: depende de Netlify e não contém os encaminhamentos Firebase e restantes regras Vercel que existem na `main`.
+- A versão antiga guardava também PDFs para utilização offline. A versão actual mantém a cache CDN dos PDFs, mas não os guarda no Service Worker. Esta diferença fica registada como possível melhoria futura, fora do âmbito aprovado da GER-023; não justifica importar o Service Worker antigo nem os ficheiros Netlify.
+
+**Conclusão complementar:** não há código necessário a integrar desta branch para concluir a cache actualmente definida. A branch fica preservada, sem alterações ou eliminação, até ordem expressa do proprietário. A PR #9 está fechada sem merge e não há Pull Requests abertas.
