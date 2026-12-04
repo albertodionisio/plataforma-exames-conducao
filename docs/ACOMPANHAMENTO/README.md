@@ -17,6 +17,6 @@ Esta pasta é o ponto de continuidade entre conversas e sessões de trabalho.
 6. Nunca apagar entradas do histórico. O plano diminui; o histórico cresce.
 7. Se o dono abrir um chat novo, basta indicar o repositório e pedir para continuar pelo `PLANO-MESTRE.md`; a sessão deve consultar novamente a branch e o estado remoto antes de agir.
 
-## Branch e limites
+## Branch e limites — decisão de 04/12/2026
 
-Branch de acompanhamento actual: `feat/firebase-full-migration`. Não fazer merge para `main`, deploy de produção, activar ePay Live ou publicar regras Firebase reais sem autorização expressa.
+A única branch de trabalho é `main`. Não criar branches, PRs nem Preview; não fazer merges. As alterações aprovadas na `main` são publicadas automaticamente em produção Vercel. A branch antiga `feat/cache-dupla-estrada` fica preservada sem integração, por não conter código necessário. Não apagar branches sem autorização expressa. Activar ePay Live ou publicar regras Firebase reais continua a exigir autorização expressa.
