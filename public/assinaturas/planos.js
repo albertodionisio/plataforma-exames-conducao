@@ -9,8 +9,11 @@
   }
 
   function beneficios(plano) {
+    var quantidade = Number.parseInt(String(plano.exames || ""), 10);
+    var faixa = Number.isInteger(quantidade) && quantidade > 0 ?
+      "Acesso aos Exames 1–" + quantidade : "Acesso conforme o plano";
     return [
-      { titulo: plano.exames + " exames", detalhe: "Acesso conforme o plano" },
+      { titulo: plano.exames + " exames", detalhe: faixa },
       { titulo: plano.anuncios === "Sim" ? "Com publicidade" : plano.anuncios === "Reduzida" ? "Publicidade reduzida" : "Sem anúncios", detalhe: "Condição durante a validade" },
       { titulo: plano.suporte === "Prioritário" ? "Atendimento prioritário" : "Atendimento normal", detalhe: "Apoio ao utilizador" },
       { titulo: plano.validade === "Sem limite" ? "Acesso sem limite de tempo" : "Válido por " + plano.validade, detalhe: "Tentativas ilimitadas nos exames disponíveis" }
@@ -27,25 +30,72 @@
     return Number.isFinite(convertido) ? convertido : NaN;
   }
 
-  function assinaturaAindaActiva(assinatura) {
-    if (!assinatura || assinatura.status !== "active") return false;
+  function estadoDaAssinatura(assinatura, uid) {
+    if (!assinatura || assinatura.status !== "active" || (uid && assinatura.uid !== uid)) return "";
+    var limites = { weekly_basic: 25, monthly_basic: 25, weekly_full: 51, monthly_full: 51 };
+    var limite = limites[assinatura.planCode] || 0;
+    var quantidade = Number(assinatura.exams);
+    var quantidadeValida = limite === 51 ? (quantidade === 50 || quantidade === 51) : quantidade === limite;
+    if (!limite || !quantidadeValida) return "";
     var agora = Date.now();
     var inicio = dataEmMilissegundos(assinatura.startsAt);
-    var fim = dataEmMilissegundos(assinatura.graceUntil || assinatura.endsAt);
-    return Number.isFinite(fim) && fim > agora && (!Number.isFinite(inicio) || inicio <= agora);
+    var fim = dataEmMilissegundos(assinatura.endsAt);
+    var carencia = dataEmMilissegundos(assinatura.graceUntil);
+    if (!Number.isFinite(inicio) || !Number.isFinite(fim) || inicio > agora) return "";
+    var acessoAte = Number.isFinite(carencia) ? Math.max(fim, carencia) : fim;
+    if (acessoAte <= agora) return "";
+    return fim <= agora ? "EM CARÊNCIA" : "PLANO ACTIVO";
   }
 
-  function assinalarPlanoActivo(grupo, codigo) {
+  function assinalarPlanoActivo(grupo, codigo, estado) {
     var indice = CODIGOS_PLANOS.indexOf(codigo);
-    if (indice < 1) return;
+    if (indice < 1 || !estado) return;
     var radio = grupo.querySelector("#estrada-plano-" + indice);
     var cartao = radio && radio.closest(".plano-cartao");
     var topo = cartao && cartao.querySelector(".plano-topo");
-    if (!topo || topo.querySelector(".plano-selo-activo")) return;
-    var selo = elemento("span", "plano-selo-activo", "PLANO ACTIVO");
-    selo.setAttribute("aria-label", "Este é o plano actualmente activo na tua conta");
-    topo.appendChild(selo);
+    if (!radio || !cartao || !topo) return;
+
+    grupo.querySelectorAll("input").forEach(function (opcao) {
+      opcao.checked = opcao === radio;
+    });
+    grupo.querySelectorAll(".plano-cartao").forEach(function (item) {
+      item.classList.remove("plano-escolhido");
+    });
+    cartao.classList.add("plano-escolhido");
+
+    if (!topo.querySelector(".plano-selo-activo")) {
+      var selo = elemento("span", "plano-selo-activo", estado);
+      selo.setAttribute("aria-label", estado === "EM CARÊNCIA" ?
+        "Este plano está dentro do período de carência" : "Este é o plano actualmente activo na tua conta");
+      topo.appendChild(selo);
+    }
     cartao.classList.add("plano-cartao-activo");
+    grupo._estradaPlanoActivo = {
+      codigo: codigo,
+      nome: radio.getAttribute("data-plano-nome") || "plano actual",
+      estado: estado
+    };
+    grupo.querySelectorAll(".plano-cartao").forEach(function (item, indiceCartao) {
+      var acao = item.querySelector("button");
+      if (!acao) return;
+      if (indiceCartao === indice) {
+        acao.textContent = estado === "EM CARÊNCIA" ? "Plano em carência" : "Plano activo";
+        acao.disabled = true;
+        acao.setAttribute("aria-label", estado === "EM CARÊNCIA" ?
+          "O plano " + grupo._estradaPlanoActivo.nome + " está em carência" :
+          "O plano " + grupo._estradaPlanoActivo.nome + " já está activo");
+      } else {
+        acao.disabled = false;
+        if (indiceCartao === 0) {
+          acao.textContent = "Aceder aos exames gratuitos";
+          acao.setAttribute("aria-label", "Aceder aos exames gratuitos sem alterar a subscrição actual");
+        } else {
+          var nomeDestino = acao.getAttribute("data-plano-nome") || "plano";
+          acao.textContent = "Mudar para " + nomeDestino;
+          acao.setAttribute("aria-label", "Mudar para " + nomeDestino);
+        }
+      }
+    });
   }
 
   function carregarPlanoActivo(grupo) {
@@ -54,15 +104,16 @@
     var primeiraNotificacao = false;
     var unsubscribe = null;
     function aoRestaurarSessao(utilizador) {
-      if (primeiraNotificacao) return;
+      if (primeiraNotificacao || !utilizador) return;
       primeiraNotificacao = true;
       if (unsubscribe) unsubscribe();
-      if (!utilizador || !window.firebase.firestore) return;
+      if (!window.firebase.firestore) return;
       window.firebase.firestore().collection("subscriptions").doc(utilizador.uid).get()
         .then(function (snap) {
           if (!snap || !snap.exists) return;
           var assinatura = typeof snap.data === "function" ? snap.data() : null;
-          if (assinaturaAindaActiva(assinatura)) assinalarPlanoActivo(grupo, assinatura.planCode);
+          var estado = estadoDaAssinatura(assinatura, utilizador.uid);
+          if (estado) assinalarPlanoActivo(grupo, assinatura.planCode, estado);
         })
         .catch(function () {
           // A falha de leitura não deve impedir a consulta dos planos ou um novo checkout.
@@ -164,12 +215,12 @@
     var unsubscribe = null;
     function iniciarConsulta(utilizador) {
       if (iniciou) return;
-      iniciou = true;
-      if (unsubscribe) unsubscribe();
       if (!utilizador) {
         aviso.textContent = "Entra na tua conta para consultar o estado do pagamento. O pagamento não será repetido.";
         return;
       }
+      iniciou = true;
+      if (unsubscribe) unsubscribe();
       var tentativas = 0;
       var notificouActivacao = false;
       function consultar() {
@@ -185,8 +236,8 @@
           });
         }).then(function (dados) {
           if (dados.status === "paid" && dados.subscriptionActivated === true) {
-            aviso.textContent = "Pagamento confirmado. O plano " + dados.planName + " já foi activado na tua conta.";
             limparChavesCheckout();
+            aviso.textContent = "Pagamento confirmado. O plano " + dados.planName + " já foi activado na tua conta.";
             if (!notificouActivacao) {
               notificouActivacao = true;
               window.dispatchEvent(new Event("estrada:subscription-updated"));
@@ -196,7 +247,7 @@
               aviso.textContent = "Pagamento confirmado. Estamos a concluir a activação do plano " + dados.planName + ". Não faças outro pagamento.";
               window.setTimeout(consultar, 5000);
             } else {
-              aviso.textContent = "O pagamento foi confirmado, mas a activação ainda não foi validada. Não faças outro pagamento; tenta consultar novamente mais tarde.";
+              aviso.textContent = "O pagamento foi confirmado, mas a activação ainda não foi validada. Não faças outro pagamento; contacta o suporte ou tenta consultar novamente mais tarde.";
             }
           } else if (dados.status === "failed" || dados.status === "cancelled") {
             limparChavesCheckout();
@@ -271,6 +322,7 @@
       radio.value = String(indice);
       radio.checked = indice === 0;
       radio.setAttribute("aria-label", "Seleccionar plano " + plano.nome);
+      radio.setAttribute("data-plano-nome", plano.nome);
       radio.addEventListener("change", function () { seleccionar(indice); });
 
       var conteudo = elemento("label", "plano-conteudo");
@@ -299,10 +351,22 @@
 
       var botao = elemento("button", "assinaturas-botao", "Aderir ao plano " + plano.nome);
       botao.type = "button";
+      botao.setAttribute("data-plano-nome", plano.nome);
+      botao.setAttribute("data-plano-codigo", CODIGOS_PLANOS[indice]);
       botao.addEventListener("click", function () {
-        seleccionar(indice);
+        if (botao.disabled) return;
+        var assinaturaActual = grupo._estradaPlanoActivo;
+        if (plano.preco !== "0 MT" && assinaturaActual && assinaturaActual.codigo !== CODIGOS_PLANOS[indice]) {
+          var mensagem = "Tens actualmente o plano " + assinaturaActual.nome + ".\\n\\n" +
+            "O plano " + plano.nome + " custa " + plano.preco + " e é válido por " + plano.validade + ".\\n\\n" +
+            "Se confirmares e o pagamento for aprovado, o novo plano será activado imediatamente. " +
+            "O período que ainda resta da subscrição actual será preservado e acrescentado à duração deste novo plano.\\n\\n" +
+            "Queres continuar para o pagamento?";
+          if (typeof window.confirm === "function" && !window.confirm(mensagem)) return;
+        }
+        if (!grupo._estradaPlanoActivo) seleccionar(indice);
         if (plano.preco === "0 MT") {
-          aviso.textContent = "O plano Free é gratuito. Podes consultar os exames disponíveis.";
+          aviso.textContent = "O plano Free é gratuito. Podes consultar os exames disponíveis sem alterar a subscrição paga.";
           window.location.hash = "#/exames";
           return;
         }
@@ -317,6 +381,13 @@
       grupo.appendChild(cartao);
     });
 
+    raiz._estradaGrupoPlanos = grupo;
+    if (!raiz._estradaListenerPlanoActivo) {
+      raiz._estradaListenerPlanoActivo = function () {
+        if (raiz._estradaGrupoPlanos) carregarPlanoActivo(raiz._estradaGrupoPlanos);
+      };
+      window.addEventListener("estrada:subscription-updated", raiz._estradaListenerPlanoActivo);
+    }
     carregarPlanoActivo(grupo);
     formulario.appendChild(grupo);
     formulario.appendChild(aviso);
