@@ -32,6 +32,13 @@ assert.ok(vercel.headers.some(rule => rule.source === "/public/(.*)"), "recursos
 assert.ok(vercel.headers.some(rule => rule.source === "/data/exames/(.*)" && rule.headers.some(h => h.value.includes("s-maxage=2592000"))), "ficheiros de exames devem ter cache CDN de 30 dias");
 assert.ok(vercel.headers.some(rule => rule.source === "/public/(.*)" && rule.headers.some(h => h.value.includes("s-maxage=31536000"))), "recursos públicos devem ter cache CDN de 365 dias");
 assert.ok(app.includes("localStorage.setItem(chaveEstadoExame(estado.n)"), "a tentativa individual deve continuar guardada localmente");
-assert.match(app, /localStorage\.setItem\("hist"/, "o histórico individual deve continuar local");
+assert.ok(app.includes('return "estrada.conta." + encodeURIComponent(String(uid || "anonimo")) + "." + recurso;'), "as chaves individuais devem incluir o UID Firebase");
+assert.ok(app.includes('chaveCacheConta(authUser && authUser.uid, "hist")'), "o histórico deve ser isolado por UID");
+assert.ok(app.includes('chaveCacheConta(authUser && authUser.uid, "exame.em-curso." + Number(n))'), "as tentativas devem ser isoladas por UID");
+assert.ok(app.includes("migrarCacheLegadoParaConta(authUser)"), "a sessão autenticada deve migrar os dados locais antigos");
+assert.ok(app.includes("migracao-legado-v1"), "a migração dos dados antigos deve ocorrer uma única vez por conta");
+assert.ok(app.includes('sessionStorage.getItem(chaveUltimoResultadoConta())'), "o último resultado deve ser isolado por UID");
+assert.ok(app.includes('sessionStorage.setItem(chaveUltimoResultadoConta()'), "o último resultado deve ser guardado na sessão da conta");
+assert.doesNotMatch(app, /localStorage\.setItem\("hist"/, "o histórico não pode continuar numa chave global");
 assert.doesNotMatch(sw, /caches\.open\([^)]*api/i, "não pode existir cache de API");
 console.log("GER-023: testes estáticos de cache e isolamento aprovados.");
