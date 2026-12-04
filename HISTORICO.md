@@ -551,3 +551,12 @@
 - Reforçado `scripts/testar-cache.js` para verificar isolamento, migração, Service Worker, exclusões e cache CDN. O workflow `Validar exames` passou a executar explicitamente este teste.
 - Actualizados `docs/cache-estrada.md`, `README.md` e `PENDENTE.md`. Sem alterações a exames, pagamentos, Firebase Rules, segredos ou deployment.
 - Estado: implementação na `main`; aguarda CI do novo commit e validação funcional no navegador real com duas contas no mesmo dispositivo.
+
+
+## 2026-12-04 — Reconciliação das pendências antigas da main
+
+- **BE-001 — CONCLUÍDA / CONSOLIDADA NA BE-002:** fundação Firebase/Firestore, regras, índices, documentação e testes de Emulator estão integrados na main. As regras continuam sem publicação no projecto Firebase real, conforme decisão de segurança do proprietário.
+- **BE-002 — CONCLUÍDA NO ÂMBITO TÉCNICO E SANDBOX:** autenticação Firebase, perfil mínimo, backend Vercel ePay, associação de subscrição ao UID, callback assinado e idempotência estão integrados. O proprietário já confirmou checkout e activação de plano em Sandbox; o CI Firebase mais recente, run [47408657091](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47408657091), terminou SUCCESS. ePay Live e publicação das regras Firestore permanecem fora desta conclusão e dependem de autorização própria.
+- **FE-008 — CONCLUÍDA:** navegação com ícones SVG e menu funcional estão na main; o proprietário confirmou a apresentação dos ícones inferiores em 04/12/2026. O CI de fluxo/exames do commit `17d1680` passou no run [47337849437](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47337849437).
+- **FE-001, FE-010, FE-011, FE-012 e FE-013:** removidas de PENDENTE.md porque já tinham registos de conclusão e validação no histórico. Não foram reabertas nem alteradas.
+- **GER-025 — SUPERADA:** deixou de ser necessária a estabilização de logins em Preview porque o proprietário decidiu não utilizar Preview/branches; a validação Google passa a ser feita no domínio de produção autorizado.
