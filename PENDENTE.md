@@ -4,11 +4,13 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
-## GER-023 — Cache individual e partilhada da aplicação
-- Estado: INTEGRADA NA MAIN — Service Worker, gestor de cache, políticas Vercel e testes automatizados integrados; CI da main em validação e teste funcional no navegador real pendente.
-- Âmbito: manter tentativas e preferências no armazenamento local; cachear apenas recursos estáticos da própria origem; actualizar e remover versões antigas.
+## GER-023 — Cache individual por UID e cache partilhada da aplicação
+- Estado: IMPLEMENTAÇÃO REFORÇADA NA MAIN — tentativas, histórico e último resultado passam a usar chaves locais separadas pelo UID Firebase; os dados legados sem UID são migrados uma única vez para a primeira conta autenticada. Service Worker, Cache API, cache CDN do Vercel e exclusões de segurança mantidos.
+- Cache individual: fica no navegador/dispositivo, isolada entre contas Firebase no mesmo perfil; não sincroniza entre dispositivos nem substitui cópia de segurança.
+- Cache partilhada: recursos estáticos públicos reutilizados pelo Service Worker no perfil do navegador e pela CDN do Vercel entre visitantes.
 - Protecção de dados: excluir API, Firebase/Auth/Firestore, pagamentos, callbacks, webhooks, pedidos com Authorization, URLs com parâmetros, respostas com Set-Cookie/Cache-Control: no-store e origens externas.
-- Limites: cache local ao perfil do navegador; não sincroniza dados pessoais entre dispositivos e não substitui cópia de segurança.
+- Testes: `scripts/testar-cache.js` passou a verificar o isolamento por UID e a migração; o workflow `Validar exames` executa o teste automaticamente.
+- Falta: aguardar CI do novo commit e validação funcional no navegador real, incluindo troca entre duas contas no mesmo dispositivo.
 
 ## GER-025 — Estabilizar o Google Login nos Preview deployments Vercel
 - Estado: EM CURSO — ChatGPT-ESTRADA-GOOGLE1 — 2026-11-20 — ficheiros: config.js, app.js, scripts/testar-firebase.js, PENDENTE.md, HISTORICO.md — último sinal: 2026-11-20
