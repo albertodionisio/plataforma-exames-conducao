@@ -45,7 +45,6 @@
 ## 6. Estado por resolver (resumo)
 
 - Auditoria final da lixeira (e depois, com ordem do dono, apagar as 15 branches e fechar a PR #9).
-- Escrever a regra de ordem/numeração dos exames (secção 5).
 - Confirmação visual dos Sinais de Trânsito no telemóvel.
 - CI da `main`: o teste «validar» falhou numa verificação sobre «80 km/h»; ainda por investigar se já falhava antes.
 - `testar-fluxo.js` espera o nome «ESTRADA» e a aplicação usa «ESTRADA-JB».
