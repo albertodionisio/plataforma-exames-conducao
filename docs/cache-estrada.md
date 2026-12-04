@@ -1,40 +1,57 @@
-# Cache individual e partilhada do ESTRADA
+# Cache individual por utilizador e cache partilhada do ESTRADA-JB
 
-## Cache individual
+## 1. Cache individual por conta Firebase
 
-O estado de uma tentativa (exame, pergunta actual, respostas e prazo absoluto), o histórico e as preferências continuam no armazenamento local do navegador. Esta camada não depende de credenciais nem de serviços externos.
+Os dados pessoais de utilização ficam no armazenamento local do navegador, separados pelo UID da conta Firebase autenticada. As chaves usam o prefixo `estrada.conta.<uid>`.
 
-- A tentativa fica isolada por exame e no mesmo perfil do navegador.
-- O prazo absoluto evita reiniciar os 60 minutos após actualizar ou reabrir a página.
-- O histórico e as preferências não sincronizam automaticamente entre dispositivos.
-- O armazenamento local não deve conter segredos, tokens, palavras-passe ou dados de pagamento.
-- A limpeza dos dados do site, modo privado ou políticas do dispositivo podem apagar estes dados.
+- Tentativas em curso: exame, ordem das perguntas, pergunta actual, respostas e prazo absoluto.
+- Histórico de exames concluídos.
+- Último resultado da sessão.
+- Uma conta não lê as tentativas nem o histórico guardados sob o UID de outra conta no mesmo navegador.
+- Os dados não são enviados para o Firestore nem sincronizados automaticamente entre dispositivos.
+- A limpeza dos dados do site, modo privado, troca de dispositivo ou políticas do navegador podem apagar estes dados.
+- O tema visual continua a ser uma preferência do dispositivo/navegador, não um dado de conta.
+- Não guardar segredos, tokens, palavras-passe ou dados de pagamento nesta cache.
 
-## Cache de recursos estáticos
+### Migração dos dados anteriores
 
-O Service Worker usa a Cache API com uma versão identificada. A cache existe apenas no perfil do navegador e na mesma origem; não é uma base de dados comum entre pessoas ou dispositivos.
+Antes desta alteração, as tentativas e o histórico usavam chaves locais sem UID. Na primeira sessão autenticada após a actualização, os dados antigos são atribuídos uma única vez à primeira conta que os encontra, copiados para as novas chaves e removidos das chaves globais. A migração tem um marcador por UID e pode ser repetida se o armazenamento falhar antes de terminar.
+
+Como as chaves antigas não identificavam o proprietário, a migração não consegue determinar retroactivamente a conta original. No estado actual do projecto, as contas existentes são contas de teste e não existem utilizadores reais registados.
+
+## 2. Cache partilhada de recursos estáticos
+
+O Service Worker usa a Cache API para reutilizar recursos públicos da própria origem no perfil do navegador. O gestor está em `public/cache-manager.js` e regista `/service-worker.js` apenas em HTTPS ou localhost.
 
 - Recursos estáticos da própria origem (scripts, estilos, imagens e fontes) podem ser reutilizados.
 - A navegação usa a rede primeiro e a página guardada como contingência offline.
-- A actualização do Service Worker elimina versões antigas.
+- Imagens e fontes podem ser apresentadas a partir da cache enquanto são actualizadas em segundo plano.
+- A cache tem versão identificada e remove versões antigas na activação.
 - O número de entradas é limitado a 800.
-- O Vercel envia cabeçalhos que impedem manter HTML e Service Worker desactualizados e permite cache CDN partilhada: `/data/exames/*` usa `s-maxage=2592000` (30 dias), enquanto `/public/*` usa `s-maxage=31536000` (365 dias), com cache do navegador limitada a 24 horas nos recursos públicos. A cache CDN só se aplica a ficheiros públicos estáticos; APIs, autenticação, Firestore, pagamentos e dados privados ficam excluídos.
+- A primeira visita necessita de ligação para descarregar os recursos.
 
-## Exclusões de segurança
+## 3. Cache CDN partilhada do Vercel
 
-Não são guardados pedidos de API, autenticação, Firebase/Firestore, pagamentos, callbacks, webhooks, pedidos com Authorization, URLs com parâmetros, recursos de outras origens ou respostas com Set-Cookie/Cache-Control: no-store.
+O Vercel aplica cache CDN aos ficheiros públicos, permitindo que recursos estáticos sejam reutilizados pela infraestrutura entre visitantes:
 
-## Activação e teste
+- `/data/exames/*`: `s-maxage=2592000` (30 dias).
+- `/public/*`: `s-maxage=31536000` (365 dias), com cache do navegador limitada a 24 horas.
+- HTML e Service Worker exigem revalidação para evitar manter versões antigas.
 
-O Service Worker só é registado em HTTPS ou localhost. A primeira visita necessita de ligação para descarregar os recursos. Executar:
+A cache CDN só se aplica a ficheiros públicos estáticos. Não deve incluir APIs, autenticação, Firebase/Firestore, pagamentos ou dados privados.
+
+## 4. Exclusões de segurança
+
+O Service Worker não guarda pedidos de API, autenticação, Firebase/Firestore, pagamentos, callbacks, webhooks, pedidos com Authorization, URLs com parâmetros, recursos de outras origens ou respostas com Set-Cookie/Cache-Control: no-store.
+
+## 5. Testes
+
+Executar:
 
 ```sh
 node scripts/testar-cache.js
 ```
 
-A cache offline não substitui sincronização nem cópia de segurança. Não requer credenciais, Firebase Storage, plano pago ou serviço externo.
+O teste verifica o isolamento por UID, a migração das chaves antigas, o registo do Service Worker, as exclusões de segurança, a remoção de versões antigas e as políticas CDN do Vercel. O workflow `Validar exames` executa este teste automaticamente.
 
-
-## Reconciliação CACHE-001 (PR #1)
-
-A PR #1 foi comparada com a cache GER-023 já integrada. A implementação actual do Service Worker, com exclusões de pedidos privados, limite de 800 entradas e fallback offline, foi mantida por ser mais completa. Foram aproveitadas apenas as políticas CDN úteis: cache partilhada de 30 dias para `/data/exames/*` e de 365 dias para `/public/*`, com validação automatizada em `scripts/testar-cache.js`. Não foram reintroduzidos `netlify.toml`, `cache-bootstrap.js` nem o build Netlify, porque o alojamento activo é Vercel.
+A cache offline não substitui sincronização, cópia de segurança ou armazenamento permanente no servidor.
