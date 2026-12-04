@@ -65,6 +65,8 @@ jobs:
           node --check config.js
           node --check public/assinaturas/planos.js
           node --check data/exames/distribuicao-global.js
+      - name: Testar cache individual por UID e cache partilhada
+        run: node scripts/testar-cache.js
       - name: Testar redistribuição global dos exames
         run: node scripts/testar-distribuicao-global.js
       - name: Testar componente de assinaturas
