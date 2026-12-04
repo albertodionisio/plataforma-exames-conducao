@@ -201,6 +201,7 @@ async function testarSeloPlanoActivo() {
                       exists: true,
                       data() {
                         return {
+                          uid: utilizador.uid,
                           status: "active",
                           planCode: "monthly_full",
                           startsAt: { toMillis: () => agora - 1000 },
