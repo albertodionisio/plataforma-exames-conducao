@@ -1,6 +1,6 @@
 ## Validação visual do dono: pagamento sandbox e ordem dos exames — CONFIRMADA (2026-12-04)
 
-- O dono confirmou que já comprovou visualmente (a) o pagamento de ponta a ponta no ambiente de testes (sandbox) da ePay e (b) a ordem/numeração dos exames na plataforma. Não há detalhes técnicos registados da verificação; baseia-se na palavra do dono. Continua por escrever num documento a regra de numeração (1 a 30 da app, 31 a 51 nossos, embaralhados) — não renumerar nem reordenar exames sem essa regra escrita. Sinais de Trânsito no telemóvel: ainda sem confirmação do dono.
+- O dono confirmou que o catálogo de exames já está embaralhado da forma pretendida. A dúvida anterior dizia respeito às imagens ilustrativas das situações nos exames 31 a 51: antes não estavam apresentadas como pretendido; agora estão e o dono confirmou o resultado. Não alterar a ordem nem a distribuição dos exames por causa dessa dúvida. Esta confirmação não define regras adicionais sobre a origem do conteúdo ou a numeração individual. Sinais de Trânsito no telemóvel: ainda sem confirmação do dono.
 
 ## Regras de segurança do Firestore verificadas no Firebase real — CONCLUÍDA (2026-12-04)
 
@@ -12,7 +12,7 @@
 
 ## Documento de contexto para a próxima sessão — CONCLUÍDA (2026-12-04)
 
-- `docs/CONTEXTO-PARA-PROXIMA-SESSAO-2026-12-04.md`: o problema das branches/PRs, a intenção do dono (actualizar a `main` a partir delas, sem criar novas), o que já foi feito, o que não repetir e as decisões ainda por escrever (ordem/numeração dos exames).
+- `docs/CONTEXTO-PARA-PROXIMA-SESSAO-2026-12-04.md`: o problema das branches/PRs, a intenção do dono (actualizar a `main` a partir delas, sem criar novas), o que já foi feito, o que não repetir e a confirmação do dono sobre a apresentação dos exames.
 
 ## Lixeira de integrados criada — CONCLUÍDA (2026-12-04)
 
