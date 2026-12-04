@@ -59,6 +59,20 @@ const createSource = fs.readFileSync(require.resolve("../api/payments/create"), 
 assert.ok(paymentSource.includes('db.collection("subscriptions").doc(accountUid)'), "a assinatura deve ser gravada no UID da conta iniciadora");
 assert.ok(createSource.includes("uid: user.uid, accountUid: user.uid"), "o UID da conta deve ser fixado antes do checkout");
 assert.doesNotMatch(paymentSource, /payment\\.phone|payer\\.phone|customer\\.phone/, "o telefone do pagador não pode determinar a conta beneficiária");
+
+assert.equal(typeof lib.checkoutTransactionId, "function", "a biblioteca deve exportar a função usada pelo endpoint de checkout");
+const chaveTeste = "123e4567-e89b-42d3-a456-426614174000";
+const txDeterministica = lib.checkoutTransactionId("uid-teste", chaveTeste);
+assert.match(txDeterministica, /^[a-f0-9-]{36}$/i);
+assert.equal(lib.checkoutTransactionId("uid-teste", chaveTeste), txDeterministica, "a mesma conta e chave devem gerar a mesma transacção");
+assert.notEqual(lib.checkoutTransactionId("outro-uid", chaveTeste), txDeterministica, "contas diferentes não podem partilhar a referência");
+assert.notEqual(lib.checkoutTransactionId("uid-teste", "123e4567-e89b-42d3-a456-426614174001"), txDeterministica, "tentativas diferentes devem gerar referências diferentes");
+assert.throws(() => lib.checkoutTransactionId("uid-teste", "chave-inválida"), /idempotência inválida/);
+const frontendSource = fs.readFileSync(require.resolve("../public/assinaturas/planos.js"), "utf8");
+assert.ok(frontendSource.includes('"Idempotency-Key": chaveIdempotencia'), "o frontend deve enviar a chave de idempotência exigida pelo endpoint");
+assert.ok(frontendSource.includes("obterChaveCheckout(codigo)"), "o frontend deve reutilizar a mesma chave durante o retry");
+assert.ok(frontendSource.includes('dados.subscriptionActivated === true'), "o frontend só deve anunciar activação depois da confirmação no Firestore");
+
 assert.deepEqual(Object.keys(lib.PLANS).sort(), ["monthly_basic","monthly_full","weekly_basic","weekly_full"].sort());
 assert.equal(lib.PLANS.weekly_basic.amount, 50);
 assert.equal(lib.PLANS.weekly_full.amount, 80);
