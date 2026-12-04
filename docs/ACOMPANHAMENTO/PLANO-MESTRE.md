@@ -1,4 +1,4 @@
-# Plano mestre de execução — ESTRADA-JB 
+# Plano mestre de execução — ESTRADA-JB
 
 > **ADENDA OPERACIONAL — 04/12/2026 (prevalece sobre instruções antigas abaixo)**
 >
@@ -12,22 +12,22 @@
 > - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
 
 
-**Actualizado:** 2026-12-03  
-**Branch de acompanhamento:** `feat/firebase-full-migration`  
+**Actualizado:** 2026-12-04  
+**Branch de trabalho:** `main`  
 **Fonte de verdade:** GitHub. Este plano é o roteiro transversal das oito fases; os ficheiros `PENDENTE.md` continuam a controlar reservas, IDs, ficheiros protegidos e critérios específicos de cada tarefa.
 
 > **Regra principal:** este documento é uma lista viva do que ainda falta. Quando uma etapa estiver concluída **e validada**, ela sai daqui e entra em `HISTORICO-DE-CONCLUSAO.md`, com data, evidência e commit. O plano deve diminuir à medida que o projecto avança; não se mantém trabalho concluído como pendência.
 
 ## Como uma sessão nova deve retomar
 
-1. Abrir o repositório e confirmar a branch `feat/firebase-full-migration` e o último commit directamente no GitHub.
+1. Abrir o repositório e confirmar a branch `main` e o último commit directamente no GitHub.
 2. Ler primeiro `INSTRUCOES.md`, depois `docs/ACOMPANHAMENTO/README.md`, este plano, `docs/ESTADO-ATUAL.md`, `PENDENTE.md`, `data/exames/PENDENTE.md` e o fim de `HISTORICO.md`. Ler também `REGRAS.md`, `docs/GUIA-PERGUNTAS.md` e `docs/firebase/README.md` quando o trabalho tocar nessas áreas.
 3. Consultar o histórico deste acompanhamento para não repetir trabalho e confirmar os commits referidos.
 4. Escolher apenas uma tarefa livre nos ficheiros `PENDENTE.md`. Respeitar reservas `EM CURSO`; tarefa parada há mais de 24 horas só pode ser assumida com autorização do proprietário.
-5. Antes de editar, reservar a tarefa no GitHub e confirmar a reserva remotamente. Trabalhar em blocos pequenos, testar e publicar.
-6. Ao terminar, confirmar CI/Preview/teste e, quando aplicável, obter a validação do proprietário. Só então retirar a etapa deste plano e do `PENDENTE.md`, registando-a no histórico permanente.
+5. Antes de editar, reservar a tarefa no GitHub e confirmar a reserva remotamente. Trabalhar em blocos pequenos directamente na `main`, testar e publicar; não criar branches, PRs ou Preview.
+6. Ao terminar, confirmar CI/deployment de produção/teste e, quando aplicável, obter a validação do proprietário. Não usar Preview. Só então retirar a etapa deste plano e do `PENDENTE.md`, registando-a no histórico permanente.
 7. Actualizar também `docs/ESTADO-ATUAL.md` quando o estado operacional, os commits, os testes, o Preview ou os bloqueios mudarem.
-8. Nunca fazer merge para `main`, publicar em produção, activar ePay Live ou publicar regras Firebase reais sem autorização expressa.
+8. Não criar branches, PRs nem fazer merges. As alterações aprovadas na `main` são publicadas automaticamente em produção. Activar ePay Live ou publicar regras Firebase reais continua a exigir autorização expressa.
 
 ## Estados usados neste plano
 
@@ -147,31 +147,33 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 
 ---
 
-# Fase 4 — Integração, GitHub e publicação Web
+# Fase 4 — Consolidação da main e publicação Web
 
-**Objectivo:** consolidar o trabalho da branch sem perder alterações e preparar a versão Web final.
+**Objectivo:** manter uma única versão válida, consolidada directamente na `main`, e garantir que cada alteração aprovada chega à produção Vercel.
 
-### Etapa 4.1 — Reconciliar a branch de migração com main
-**Estado: BLOQUEADO POR DIVERGÊNCIAS**
+### Etapa 4.1 — Trabalhar exclusivamente na main
+**Estado: REGRA ACTIVA — 04/12/2026**
 
-- PR #3 está aberta e em draft; a consulta de 2026-12-03 indicou `mergeable_state: dirty`, 939 commits e 361 ficheiros alterados. A branch de trabalho estava no commit `e6469b15`.
-- **Como executar:** actualizar referências; comparar a branch e main; identificar conflitos por ficheiro e commits DADOS-083 ausentes; preservar trabalho de ambas as linhas; resolver em branch de trabalho sem force push; executar CI completo.
-- **Critério de saída:** diff revisto, conflitos resolvidos, CI aprovado e PR pronta para revisão do proprietário.
-- Não fazer merge nem alterar main sem autorização expressa.
+- A `main` é a única fonte de verdade.
+- Não criar branches, Pull Requests, merges nem deployments Preview.
+- A branch antiga `feat/cache-dupla-estrada` fica preservada; a auditoria confirmou que a implementação é anterior e não contém código necessário a integrar.
+- Não apagar branches nem fechar/alterar PRs sem ordem expressa do proprietário.
+- **Critério de saída:** todas as alterações futuras entram directamente na `main`, em blocos pequenos, com testes e confirmação remota.
 
 ### Etapa 4.2 — Actualizar documentação operacional
-**Estado: POR FAZER / CONTÍNUO**
+**Estado: EM CURSO / CONTÍNUO**
 
-- Actualizar `docs/ESTADO-ATUAL.md`, `PENDENTE.md`, `data/exames/PENDENTE.md` e `HISTORICO.md` quando os factos mudarem.
-- Actualizar este plano e o histórico de acompanhamento a cada etapa concluída.
-- **Critério de saída:** documentos coerentes com o código, CI, Preview e reservas; nenhuma conclusão sem evidência.
+- Manter `docs/ESTADO-ATUAL.md`, `PENDENTE.md`, `data/exames/PENDENTE.md`, `HISTORICO.md` e este plano alinhados com o código, CI e validações do proprietário.
+- Retirar de PENDENTE apenas tarefas comprovadamente concluídas; preservar reservas válidas e registos históricos.
+- **Critério de saída:** nenhuma tarefa concluída continua apresentada como trabalho por fazer e nenhuma tarefa aberta desaparece sem evidência.
 
-### Etapa 4.3 — Preparar publicação Web
-**Estado: BLOQUEADO ATÉ À INTEGRAÇÃO AUTORIZADA**
+### Etapa 4.3 — Publicação e validação Web em produção
+**Estado: PRODUÇÃO ACTIVA; validação contínua**
 
-- Após revisão da PR, obter autorização para merge; verificar CI, domínio, Firebase Authorized domains e variáveis de ambiente de produção sem revelar valores.
-- Publicar apenas depois de autorização explícita e checklist de rollback.
-- **Critério de saída:** versão de produção acessível e validada pelo proprietário.
+- Cada commit aprovado na `main` desencadeia o deployment de produção Vercel.
+- Confirmar sempre que o deployment correspondente ao commit fica READY e que os domínios Firebase Authentication autorizados continuam correctos.
+- Testar os fluxos críticos no domínio de produção, sem criar Preview.
+- **Critério de saída:** a versão da `main` está READY em produção e os fluxos críticos foram validados pelo proprietário.
 
 ---
 
