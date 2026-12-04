@@ -7,10 +7,6 @@
 **GitHub:** PR #3 integrada na `main`; PR #9 fechada sem merge; nenhuma PR aberta. Permanecem apenas `main` e `feat/cache-dupla-estrada` (preservada, sem conteúdo necessário a integrar).
 
 > **Nota de leitura:** as tabelas e secções detalhadas abaixo foram escritas para a fotografia de 03/12/2026 e ainda contêm referências a branches/Preview que já foram substituídas pela decisão de 04/12. Para o estado actual, prevalece este cabeçalho, `INSTRUCOES.md` e a adenda de 04/12 em `docs/ACOMPANHAMENTO/PLANO-MESTRE.md`. Não usar os estados antigos abaixo como instruções sem reconciliação.
-**Actualizado:** 3 de Dezembro de 2026  
-**Branch de referência:** `feat/firebase-full-migration`  
-**Código validado:** `bbcc5b5fb0535c5c62d05a96a95fb598eb6a4ffb` (CI `Validar exames` run `47112747125` SUCCESS). **HEAD documental actual:** `bf737d88306f7c53384af0153a9800e7d7984831`; a comparação GitHub confirma que os commits posteriores ao código validado alteraram apenas documentação, sem alterações de código.  
-**Produção:** não publicada; `main` não foi alterada nesta fase.
 
 Este documento é a fonte central do estado operacional. Registos históricos e anexos datados continuam preservados; quando divergirem, prevalece este documento e o código da branch indicada.
 
