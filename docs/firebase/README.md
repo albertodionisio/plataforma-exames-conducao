@@ -61,7 +61,7 @@ Colecções utilizadas/preparadas:
 - `exam_attempts/{attemptId}` — estrutura prevista para tentativas/resultados, sujeita à implementação e validação backend correspondentes.
 - `phone_auth_accounts` e `phone_auth_rate_limits` — dados técnicos de autenticação telefónica, acessíveis apenas ao Admin SDK.
 
-As regras seguem princípio default-deny e isolamento por UID. O cliente não deve escrever directamente pagamentos, assinaturas ou resultados finais. Consultas de dados do utilizador devem filtrar pelo UID autenticado; as regras Firestore não funcionam como filtros.
+As regras seguem princípio default-deny e isolamento por UID. A versão da `main` permite criar perfil sem exigir email verificado, conforme decisão do proprietário; não foi copiada a regra antiga da branch `feat/firebase-firestore-foundation` que impunha essa exigência. O cliente não deve escrever directamente pagamentos, assinaturas ou resultados finais. Consultas de dados do utilizador devem filtrar pelo UID autenticado; as regras Firestore não funcionam como filtros.
 
 **Importante:** `firestore.rules` e `firestore.indexes.json` foram revistos contra o modelo actual e os testes no Emulator Suite passaram no run `45949604987`. As regras continuam apenas na branch e **não foram publicadas** no Firebase real. A publicação exige autorização expressa.
 
