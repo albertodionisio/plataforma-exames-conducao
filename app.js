@@ -486,7 +486,7 @@
       for (var i = 0; i < localStorage.length; i++) {
         var chave = localStorage.key(i);
         if (chave === "estrada.exame.em-curso" ||
-            /^estrada\\.exame\\.em-curso\\.\\d+$/.test(chave || "")) {
+            /^estrada\.exame\.em-curso\.\d+$/.test(chave || "")) {
           chavesLegadas.push(chave);
         }
       }
