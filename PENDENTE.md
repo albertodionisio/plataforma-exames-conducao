@@ -9,8 +9,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Cache individual: fica no navegador/dispositivo, isolada entre contas Firebase no mesmo perfil; não sincroniza entre dispositivos nem substitui cópia de segurança.
 - Cache partilhada: recursos estáticos públicos reutilizados pelo Service Worker no perfil do navegador e pela CDN do Vercel entre visitantes.
 - Protecção de dados: excluir API, Firebase/Auth/Firestore, pagamentos, callbacks, webhooks, pedidos com Authorization, URLs com parâmetros, respostas com Set-Cookie/Cache-Control: no-store e origens externas.
-- Testes: `scripts/testar-cache.js` passou a verificar o isolamento por UID e a migração; o workflow `Validar exames` executa o teste automaticamente.
-- Falta: aguardar CI do novo commit e validação funcional no navegador real, incluindo troca entre duas contas no mesmo dispositivo.
+- Testes: `scripts/testar-cache.js` passou; `Validar exames` run [47323546307](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47323546307) SUCCESS (inclui fluxo completo, validador, estilo, duplicações e documentos); `Validar integração Firebase` run [47323546485](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47323546485) SUCCESS.
+- Vercel: deployment Production `dpl_5JvuBpo6QrmzVBe8L3LhCLU8WYYb`, commit `73fdd23`, READY; aliases de produção atribuídos.
+- Falta: validação funcional no navegador real, incluindo troca entre duas contas no mesmo dispositivo.
 
 ## GER-025 — Estabilizar o Google Login nos Preview deployments Vercel
 - Estado: EM CURSO — ChatGPT-ESTRADA-GOOGLE1 — 2026-11-20 — ficheiros: config.js, app.js, scripts/testar-firebase.js, PENDENTE.md, HISTORICO.md — último sinal: 2026-11-20
