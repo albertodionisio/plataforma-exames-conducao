@@ -73,6 +73,9 @@ assert.ok(frontendSource.includes('"Idempotency-Key": chaveIdempotencia'), "o fr
 assert.ok(frontendSource.includes("obterChaveCheckout(codigo)"), "o frontend deve reutilizar a mesma chave durante o retry");
 assert.ok(frontendSource.includes('dados.subscriptionActivated === true'), "o frontend só deve anunciar activação depois da confirmação no Firestore");
 
+assert.ok(frontendSource.includes("function estadoDaAssinatura(assinatura, uid)"), "a interface deve validar a subscrição activa e a conta beneficiária");
+assert.ok(frontendSource.includes('"Mudar para " + nomeDestino'), "os cartões devem apresentar a acção de mudança quando existe plano activo");
+assert.ok(frontendSource.includes('acao.textContent = estado === "EM CARÊNCIA" ? "Plano em carência" : "Plano activo"'), "o cartão do plano activo deve indicar o seu estado");
 assert.deepEqual(Object.keys(lib.PLANS).sort(), ["monthly_basic","monthly_full","weekly_basic","weekly_full"].sort());
 assert.equal(lib.PLANS.weekly_basic.amount, 50);
 assert.equal(lib.PLANS.weekly_full.amount, 80);
