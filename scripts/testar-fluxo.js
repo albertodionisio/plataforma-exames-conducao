@@ -233,7 +233,7 @@ const vm = require("node:vm");
   for(let n=26;n<=30;n++){
     await navegar("#/exame/"+n);
     assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas");
-    const estadoInicial=JSON.parse(localStorage.getItem("estrada.exame.em-curso."+n));
+    const estadoInicial=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso."+n));
     assert.ok(estadoInicial && Array.isArray(estadoInicial.ordem),"A ordem da tentativa deve ser guardada");
     const primeiraPergunta=context.window.EXAMES_DISTRIBUIDOS[n][estadoInicial.ordem[0]];
     const imagemInicial=primeiraPergunta && primeiraPergunta.imagem && primeiraPergunta.imagem.src;
