@@ -50,7 +50,7 @@ A posição da resposta correcta não segue sequência cíclica. As alternativas
 
 ## Imagens e sinais
 
-Todas as perguntas usam `imagem: null`. Não foram incorporadas imagens porque não foi obtida uma reprodução gráfica oficial com qualidade e correspondência individual comprovadas para cada sinal. Os códigos M1–M6, M7/M8 e M11 são identificados textualmente conforme o Regulamento publicado no Boletim da República.
+Na preparação do exame todas as perguntas usavam `imagem: null`, porque ainda não tinha sido obtida uma reprodução gráfica oficial com qualidade e correspondência individual comprovadas para cada sinal. Os sinais do PDF foram acrescentados depois (secção final «Sinais extraídos do PDF oficial», DADOS-080 e DADOS-084). Os códigos M1–M6, M7/M8 e M11 são identificados textualmente conforme o Regulamento publicado no Boletim da República.
 
 ## Revisão normativa e limitações
 
@@ -64,7 +64,7 @@ A comparação com os Exames 31–51 identificou sobreposições nas antigas per
 
 - 25 perguntas; quatro alternativas não vazias por pergunta; um índice correcto válido; explicação por pergunta.
 - Respostas correctas: A=6, B=7, C=6, D=6.
-- Todas as imagens são `null`.
+- Imagens: 12 perguntas têm sinal do PDF (P5, P6, P8, P9, P10, P11, P12, P13, P15, P18, P21, P22); as outras 13 usam `imagem: null`.
 - Validação estrutural interna: aprovada nesta preparação.
 - Validador oficial `node scripts/validar-exames.js` e GitHub Actions: aprovado no run 43467123529 (sintaxe JavaScript, teste de assinaturas e validador oficial).
 - Teste funcional em navegador: adiado por decisão do dono para uma verificação conjunta depois do Exame 51.

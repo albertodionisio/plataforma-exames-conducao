@@ -13,7 +13,7 @@ Conteúdo **original** do ESTRADA (não vem do APK). Foco: prioridade de passage
 
 - **Não validado juridicamente.** Cada resposta foi conferida com o texto do PDF; falta a revisão do dono ou de profissional competente e a confirmação da versão vigente.
 - Valores de multas **não** são usados nas perguntas.
-- Imagens: nenhuma. Todas as perguntas são só de texto (`imagem: null`). O PDF de sinais do APK só tem imagens, sem texto pesquisável, e por isso nenhuma pergunta depende de um sinal.
+- Imagens: 5 perguntas têm sinal ou semáforo do PDF (P9, P14, P17, P19, P21; ver a secção «Imagens dos sinais (DADOS-081, 2026-11-22)»); as outras 20 usam `imagem: null`. Na preparação do exame nenhuma pergunta tinha imagem, porque o PDF de sinais do APK só tem imagens, sem texto pesquisável.
 
 ## Pontos a confirmar com o dono
 

@@ -542,10 +542,3 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 - Pronto quando todos os 80 candidatos do CI mais recente tiverem classificação fundamentada; duplicações reais corrigidas ou documentadas; mapas e histórico actualizados; validador, auditor de estilo e CI aprovados.
 
 Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evidências detalhadas.
-
-## DADOS-087 — Corrigir as frases sobre imagens nos mapas dos Exames 32 e 39
-- Estado: EM CURSO — Claude-MAPAS-32-39 — 2026-12-04 10:57 UTC — ficheiros: só `docs/referencias-exames/exame32-mapeamento.md` e `docs/referencias-exames/exame39-mapeamento.md` — último sinal: 2026-12-04 10:57 UTC — pedido pelo dono (29/11/2026); a reserva original, feita a 29/11 com o número DADOS-085, desapareceu do ficheiro e o número foi reutilizado a 03/12 pela auditoria de duplicações
-- Pedido: os dois mapas ainda dizem que todas as perguntas usam `imagem: null`, o que deixou de ser verdade depois de DADOS-080 e DADOS-081 (Exame 32 tem 5 imagens: P9, P14, P17, P19, P21; Exame 39 tem 12: P5, P6, P8, P9, P10, P11, P12, P13, P15, P18, P21, P22).
-- Pronto quando: as frases dos dois mapas descrevem o estado real e remetem para a secção de sinais de cada mapa; nenhum dado de exame, enunciado ou imagem muda.
-- Cuidados: não tocar em `exame33-mapeamento.md`, em `data/exames/*.js` nem em reservas de outras sessões.
-
