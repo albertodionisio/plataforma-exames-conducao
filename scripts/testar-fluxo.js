@@ -285,7 +285,7 @@ const vm = require("node:vm");
   assert.ok(cssResultados.includes("background:#555"));
   assert.match(app.innerHTML,/Rever exame/);
   assert.equal(intervalCallback,null,"O cronómetro deve parar após a submissão automática");
-  assert.equal(JSON.parse(sessionStorage.getItem("ultima")).res.aprovado,true);
+  assert.equal(JSON.parse(sessionStorage.getItem("estrada.conta.uid-teste.ultima")).res.aprovado,true);
 
   // Simula recarregar a página já em #/resultado: o estado em memória desaparece.
   vm.runInContext(appSource,context);
@@ -375,14 +375,14 @@ const vm = require("node:vm");
   assert.ok(app.innerHTML.includes("Em branco: <b>25</b>"));
 
   // FE-013: isola o cenário de persistência de tentativas anteriores criadas nos testes de catálogo.
-  localStorage.removeItem("estrada.exame.em-curso.43");
-  localStorage.removeItem("estrada.exame.em-curso.46");
+  localStorage.removeItem("estrada.conta.uid-teste.exame.em-curso.43");
+  localStorage.removeItem("estrada.conta.uid-teste.exame.em-curso.46");
   // A tentativa activa deve sobreviver ao reload sem reiniciar o cronómetro.
   await navegar("#/exame/43");
   const respostaGuardada=context.window.EXAMES_DISTRIBUIDOS[43][0].correta;
   app.click("responder",{"data-indice":String(respostaGuardada)});
   app.click("proxima");
-  const estadoGuardado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.43"));
+  const estadoGuardado=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.43"));
   assert.equal(estadoGuardado.n,43,"O exame activo deve ser guardado");
   assert.equal(estadoGuardado.i,1,"A pergunta actual deve ser guardada");
   assert.equal(estadoGuardado.resp[0],respostaGuardada,"A resposta anterior deve ser guardada");
@@ -391,12 +391,12 @@ const vm = require("node:vm");
   const prazo43=estadoGuardado.fim;
   await navegar("#/exame/46");
   assert.match(app.innerHTML,/Exame 46 · Pergunta 1 de 25/,"Outro exame deve abrir sem ser bloqueado pela tentativa anterior");
-  assert.ok(localStorage.getItem("estrada.exame.em-curso.43"),"A tentativa do Exame 43 deve continuar guardada ao abrir o Exame 46");
-  const estado46=JSON.parse(localStorage.getItem("estrada.exame.em-curso.46"));
+  assert.ok(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.43"),"A tentativa do Exame 43 deve continuar guardada ao abrir o Exame 46");
+  const estado46=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.46"));
   assert.equal(estado46.n,46,"O Exame 46 deve ter uma chave de armazenamento independente");
   await navegar("#/exame/43");
   assert.match(app.innerHTML,/Exame 43 · Pergunta 2 de 25/,"Ao regressar ao Exame 43, deve recuperar a pergunta em que ficou");
-  assert.equal(JSON.parse(localStorage.getItem("estrada.exame.em-curso.43")).fim,prazo43,"Alternar de exame não pode reiniciar o prazo original");
+  assert.equal(JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.43")).fim,prazo43,"Alternar de exame não pode reiniciar o prazo original");
 
   agora+=30*60*1000+1000;
   vm.runInContext(appSource,context);
@@ -406,7 +406,7 @@ const vm = require("node:vm");
   assert.equal(timerNodes.tempo.textContent,"29:59","Após 30 minutos decorridos, o cronómetro deve mostrar o tempo real restante, não 60:00");
   app.click("anterior");
   assert.ok(app.innerHTML.includes("aria-pressed='true'"),"A resposta já seleccionada deve continuar seleccionada após reload");
-  assert.equal(JSON.parse(localStorage.getItem("estrada.exame.em-curso.43")).resp[0],respostaGuardada);
+  assert.equal(JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.43")).resp[0],respostaGuardada);
 
   // Se o prazo terminar enquanto a página estiver fechada, o reload submete automaticamente.
   await navegar("#/exame/44");
@@ -416,14 +416,14 @@ const vm = require("node:vm");
   await new Promise(resolve=>setImmediate(resolve));
   assert.ok(app.innerHTML.includes("exame submetido automaticamente"),"Uma tentativa expirada durante o reload deve ser submetida automaticamente");
   assert.ok(app.innerHTML.includes("Em branco: <b>25</b>"));
-  assert.equal(localStorage.getItem("estrada.exame.em-curso.44"),null,"A tentativa do Exame 44 deve ser limpa após a submissão");
+  assert.equal(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.44"),null,"A tentativa do Exame 44 deve ser limpa após a submissão");
 
   // Um estado corrompido deste exame deve ser tratado sem alerta e sem bloquear a abertura.
-  localStorage.setItem("estrada.exame.em-curso.45","{estado-corrompido");
+  localStorage.setItem("estrada.conta.uid-teste.exame.em-curso.45","{estado-corrompido");
   confirmar=false;
   await navegar("#/exame/45");
   assert.match(app.innerHTML,/Pergunta 1 de 25/,"Estado inválido deve ser limpo automaticamente e o exame deve abrir");
-  const estado45=JSON.parse(localStorage.getItem("estrada.exame.em-curso.45"));
+  const estado45=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.45"));
   assert.equal(estado45.n,45,"O novo estado válido do Exame 45 deve substituir o registo corrompido");
 
   // GER-027/FE-015: os planos Básicos dão acesso até 25; os Completos até 51.
@@ -437,7 +437,7 @@ const vm = require("node:vm");
   assert.match(app.innerHTML,/exige um plano Completo/);
 
   // Remove a tentativa antiga criada antes de avançar o relógio simulado.
-  localStorage.removeItem("estrada.exame.em-curso.50");
+  localStorage.removeItem("estrada.conta.uid-teste.exame.em-curso.50");
   await definirSubscricao(assinatura("monthly_full",50,agora-1000,agora+86400000));
   await navegar("#/exame/50");
   assert.match(app.innerHTML,/Pergunta 1 de 25/,
@@ -447,7 +447,7 @@ const vm = require("node:vm");
   const perguntasOriginais48=context.window.EXAMES[48];
   const ordemAntiga48=Array.from({length:25},(_,i)=>24-i);
   const respostaAntiga48=perguntasOriginais48[24].correta;
-  localStorage.setItem("estrada.exame.em-curso.48",JSON.stringify({
+  localStorage.setItem("estrada.conta.uid-teste.exame.em-curso.48",JSON.stringify({
     versao:2,n:48,ordem:ordemAntiga48,i:2,fim:agora+20*60*1000,resp:{"0":respostaAntiga48}
   }));
   await navegar("#/exame/48");
@@ -459,7 +459,7 @@ const vm = require("node:vm");
     certas:1,erradas:0,branco:24,total:25,nota:0.8,aprovado:false,n:48,motivo:"manual",
     respostas:[respostaAntiga48,...Array(24).fill(null)]
   };
-  sessionStorage.setItem("ultima",JSON.stringify({
+  sessionStorage.setItem("estrada.conta.uid-teste.ultima",JSON.stringify({
     n:48,ordem:ordemAntiga48,respostas:resultadoAntigo48.respostas,res:resultadoAntigo48
   }));
   vm.runInContext(appSource,context);
@@ -479,14 +479,14 @@ const vm = require("node:vm");
   assert.match(context.window.EXAMES_POR_ORIGEM["40:12"].enunciado,/4,42 m/);
   assert.match(context.window.EXAMES_POR_ORIGEM["41:21"].enunciado,/marca R11/);
   assert.match(context.window.EXAMES_POR_ORIGEM["47:25"].opcoes[3],/atrelado de balizamento/);
-  localStorage.setItem("estrada.exame.em-curso.40",JSON.stringify({
+  localStorage.setItem("estrada.conta.uid-teste.exame.em-curso.40",JSON.stringify({
     versao:3,n:40,ordem:Array.from({length:25},(_,i)=>i),origens:Array.from({length:25},(_,i)=>"40:"+(i+1)),
     i:7,fim:agora+3600000,resp:{}
   }));
   await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
   await navegar("#/exame/40");
   assert.ok(app.innerHTML.includes("número 60"),"Uma tentativa antiga v3 deve recuperar a versão anterior do E12");
-  localStorage.removeItem("estrada.exame.em-curso.40");
+  localStorage.removeItem("estrada.conta.uid-teste.exame.em-curso.40");
 
   await definirSubscricao(assinatura("weekly_full",50,agora-86400000,agora-1000));
   await navegar("#/exames");
@@ -504,7 +504,7 @@ const vm = require("node:vm");
   assert.ok(app.innerHTML.includes("<a class='sim livre' href='#/exame/51'><b>Exame 51</b><small>Desbloqueado pelo plano</small>"),
     "Uma assinatura Completa antiga com exams:50 deve continuar a desbloquear o Exame 51");
   await definirSubscricao(assinatura("weekly_full",51,agora+86400000,agora+86400000));
-  localStorage.removeItem("estrada.exame.em-curso.51");
+  localStorage.removeItem("estrada.conta.uid-teste.exame.em-curso.51");
   await navegar("#/exame/51");
   assert.match(app.innerHTML,/Exame 51 · Pergunta 1 de 25/,
     "O plano Semanal Completo também deve abrir o Exame 51");
@@ -532,10 +532,10 @@ const vm = require("node:vm");
 
   // FE-015: ordem aleatória persistente e nova ordem numa nova tentativa.
   await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
-  localStorage.removeItem("estrada.exame.em-curso.51");
+  localStorage.removeItem("estrada.conta.uid-teste.exame.em-curso.51");
   valoresAleatorios=Array(24).fill(0);
   await navegar("#/exame/51");
-  const tentativa51a=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  const tentativa51a=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.51"));
   assert.equal(tentativa51a.versao,4,"A tentativa nova deve guardar a versão com origem, ordem e versão da distribuição");
   assert.equal(tentativa51a.versaoDistribuicao,2,"A tentativa nova deve identificar a distribuição com imagens oficiais");
   assert.equal(tentativa51a.origens.length,25,"A tentativa deve preservar os 25 identificadores de origem");
@@ -546,12 +546,12 @@ const vm = require("node:vm");
   const correcta51=context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[0]].correta;
   app.click("responder",{"data-indice":String(correcta51)});
   app.click("proxima");
-  const estado51guardado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  const estado51guardado=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.51"));
   assert.equal(estado51guardado.i,1);
   assert.equal(estado51guardado.resp[0],correcta51);
   vm.runInContext(appSource,context);
   await new Promise(resolve=>setImmediate(resolve));
-  const estado51recarregado=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  const estado51recarregado=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.51"));
   assert.deepEqual(estado51recarregado.ordem,ordem51a,"O reload deve preservar exactamente a mesma ordem");
   assert.equal(estado51recarregado.resp[0],correcta51,"O reload deve preservar a resposta associada à pergunta");
   assert.ok(app.innerHTML.includes(context.window.EXAMES_DISTRIBUIDOS[51][ordem51a[1]].enunciado),
@@ -568,7 +568,7 @@ const vm = require("node:vm");
     "A revisão após reload do resultado deve manter a ordem apresentada");
   valoresAleatorios=Array(24).fill(0.999999);
   await navegar("#/exame/51");
-  const tentativa51b=JSON.parse(localStorage.getItem("estrada.exame.em-curso.51"));
+  const tentativa51b=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.51"));
   assert.equal(tentativa51b.ordem[0],0,"Uma nova tentativa deve gerar uma nova ordem");
   assert.notDeepEqual(tentativa51b.ordem,ordem51a,"A nova tentativa não deve reutilizar a ordem anterior");
   console.log("GER-027/FE-002/FE-013/FE-015/DADOS-006 PASSOU: acesso completo 1–51, compatibilidade legacy, ordem aleatória, retoma, revisão e Exame 5.");
