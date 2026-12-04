@@ -1,12 +1,12 @@
 # Firebase — arquitectura e estado de activação do ESTRADA-JB
 
-**Actualizado:** 28 de Novembro de 2026  
+**Actualizado:** 04 de Dezembro de 2026  
 **Project ID:** `plataforma-exames-conducao`  
-**Branch de trabalho:** `feat/firebase-full-migration`  
-**BE-002:** CONCLUÍDA na branch.  
-**Produção:** não integrada; regras Firestore ainda não publicadas.
+**Branch de referência:** `main`  
+**BE-002:** CONCLUÍDA e integrada na `main` pela PR #3 (03/12/2026).  
+**Aplicação:** código integrado na `main` e publicado pela Vercel. **Firestore:** regras ainda não publicadas no projecto Firebase real.
 
-Consultar [Estado actual do projecto](../ESTADO-ATUAL.md) para o resumo consolidado. Este documento descreve a integração actual e separa testes automatizados, validação manual no Preview e activação em produção.
+Consultar [Estado actual do projecto](../ESTADO-ATUAL.md) para o resumo consolidado. Este documento descreve a configuração actual na `main` e separa testes automatizados, validação manual já confirmada pelo proprietário e operações externas ainda pendentes.
 
 ## Estado confirmado
 
@@ -36,9 +36,9 @@ Lista comunicada pelo proprietário e confirmada na consola Firebase em 28 de No
 | `plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app` | Custom | Preview Vercel preferencial (alias estável autorizado) |
 | `plataforma-exames-conducao-r6givqbf2-jjb18.vercel.app` | Custom | Preview Vercel autorizado adicional |
 
-**Acção pendente do dono (04/12/2026):** como o site verdadeiro é só `https://plataforma-exames-conducao.vercel.app` (sem previews), este domínio tem de ser **adicionado** à lista acima em Firebase → Authentication → Definições → Domínios autorizados (botão «Adicionar domínio»). Enquanto não for, o Google Login mostra o aviso de domínio não autorizado; email e telefone funcionam. Não remover os domínios já existentes.
+**Estado actualizado (04/12/2026):** o proprietário confirmou que o Google Login foi corrigido e validado. Não voltar a tratar esta correcção como pendente. Preservar os domínios autorizados já existentes e confirmar o domínio de produção na consola Firebase sempre que houver alterações de domínio.
 
-**Link preferencial para testes:** https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app
+**Endereço de produção:** https://plataforma-exames-conducao.vercel.app. O fluxo de trabalho actual usa exclusivamente a `main`; não criar novos Preview deployments para validação.
 
 **Regra obrigatória antes/depois de cada deployment:** abrir Firebase Console → Authentication → Settings → Authorized domains; confirmar que o link de Preview utilizado está nesta lista. A configuração `config.js` usa sempre este alias estável como `authDomain` em qualquer Preview Vercel; o hostname aleatório de cada deployment nunca deve ser usado como `authDomain`. O alias deve ser reatribuído ao deployment READY mais recente da branch após cada actualização. Para validar o Google login, abrir o alias estável acima. Não remover os domínios existentes sem autorização do proprietário.
 
@@ -78,7 +78,7 @@ Variáveis sensíveis são configuradas apenas como secrets no ambiente apropria
 - `PHONE_AUTH_PEPPER`
 - segredos da ePay descritos em [docs/epay/README.md](../epay/README.md)
 
-Na configuração Vercel consultada, `FIREBASE_SERVICE_ACCOUNT_JSON`, `PHONE_AUTH_PEPPER`, `EPAY_SECRET_KEY` e `EPAY_WEBHOOK_SECRET` estão limitadas ao Preview da branch `feat/firebase-full-migration`; não foram encontradas variáveis de Production nessa consulta. Os valores não foram lidos nem expostos. Antes de produção, confirmar directamente no Firebase/IAM as permissões mínimas da service account. Nunca guardar valores secretos neste repositório, nem copiar secrets Preview para Production.
+Na configuração Vercel consultada em 04/12/2026, `FIREBASE_SERVICE_ACCOUNT_JSON`, `PHONE_AUTH_PEPPER`, `EPAY_SECRET_KEY` e `EPAY_WEBHOOK_SECRET` estão limitadas ao Preview da branch antiga `feat/firebase-full-migration`; não foram encontradas variáveis de Production. Por isso, a interface pode estar publicada, mas os endpoints de pagamento/autenticação privilegiada não ficam operacionais em Production até que as variáveis necessárias sejam configuradas. Os valores não foram lidos nem expostos. Antes de produção, confirmar directamente no Firebase/IAM as permissões mínimas da service account. Nunca guardar valores secretos neste repositório, nem copiar secrets Preview para Production.
 
 
 ### Preview actualizado — 03 de Dezembro de 2026
@@ -90,7 +90,7 @@ Na configuração Vercel consultada, `FIREBASE_SERVICE_ACCOUNT_JSON`, `PHONE_AUT
 
 ## Testes e evidências
 
-No commit `b3e72828c9e74c0b1102f671bac62b8b881224a7`, o GitHub Actions **Validar integração Firebase**, run `45949604987`, terminou com sucesso. Incluiu:
+O GitHub Actions **Validar integração Firebase** run `47278054672` terminou com sucesso no commit `1c3d20aa7842c7c8dfb1905158f06ae5360f1caa`, incluindo testes ePay, autenticação telefónica e testes Authentication/Firestore no Emulator Suite. O run posterior `47278351540` está a validar a restauração dos comportamentos dos cartões de planos. Incluiu:
 - verificação de sintaxe das funções backend;
 - testes ePay sem chamadas externas;
 - testes de validação de email;
@@ -98,16 +98,15 @@ No commit `b3e72828c9e74c0b1102f671bac62b8b881224a7`, o GitHub Actions **Validar
 - testes de autenticação telefónica;
 - testes Authentication e Firestore no Emulator Suite, incluindo regras.
 
-O proprietário confirmou manualmente no Preview o login Google. Isto complementa, mas não substitui, os testes automatizados. O Preview Vercel do commit validado está READY: `https://plataforma-exames-conducao-2my0yn28k-jjb18.vercel.app`.
+O proprietário confirmou manualmente que o login Google foi corrigido e validado. Isto complementa, mas não substitui, os testes automatizados. A `main` está publicada na Vercel; a publicação do código não significa que as regras Firestore já estejam aplicadas no Firebase real.
 
 ## Activação futura
 
-Antes de produção:
-1. rever integralmente `firestore.rules` e `firestore.indexes.json`;
-2. confirmar domínios definitivos e OAuth redirect/callback;
-3. validar todos os fluxos reais necessários no domínio final;
-4. confirmar secrets e permissões mínimas no ambiente Production;
-5. concluir auditoria de segurança e plano de recuperação;
-6. obter autorização expressa antes de publicar regras, integrar na `main` ou fazer deploy de produção.
+Antes de publicar as regras Firestore no projecto real:
+1. rever `firestore.rules` e `firestore.indexes.json` contra as decisões actuais (incluindo não exigir email verificado);
+2. confirmar que os testes no Emulator Suite continuam aprovados;
+3. obter autorização expressa para publicar as regras no Firebase real.
+
+A integração na `main` e o deployment Vercel já foram executados. A publicação das regras Firestore é uma operação separada e ainda não foi realizada.
 
 Não apagar nem alterar o projecto Supabase antigo sem pedido explícito. As contas existentes foram identificadas pelo proprietário como contas de teste; não há migração de contas reais a executar nesta fase.
