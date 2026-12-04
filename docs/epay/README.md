@@ -1,8 +1,8 @@
 # Integração ePay — ESTRADA-JB
 
-**Actualizado:** 27 de Novembro de 2026  
-**Branch:** `feat/firebase-full-migration`  
-**Estado:** fluxo comprovado pelo proprietário em Sandbox; idempotência reforçada e testada automaticamente; não activo em produção.
+**Actualizado:** 04 de Dezembro de 2026  
+**Branch de referência:** `main`  
+**Estado:** código integrado na `main` e publicado pela Vercel; correcções de idempotência e recuperação verificadas automaticamente; novo pagamento Sandbox manual ainda por repetir; não activo para pagamentos comerciais.
 
 O estado geral e as evidências estão em [Estado actual](../ESTADO-ATUAL.md). Esta página descreve o fluxo implementado e as limitações actuais.
 
@@ -10,8 +10,10 @@ O estado geral e as evidências estão em [Estado actual](../ESTADO-ATUAL.md). E
 
 - O checkout individual é criado pelo backend; a aplicação não utiliza o checkout fixo do produto do painel como fluxo normal.
 - O proprietário testou no Preview o pagamento Sandbox, a confirmação, a activação da assinatura e o desbloqueio dos exames.
-- O teste automatizado `scripts/testar-epay.js` passou no GitHub Actions run `45949604987`, incluindo simulação de falha, retry com a mesma referência, deduplicação e conflito de plano.
-- A integração não está autorizada para pagamentos reais. Não trocar para chave live nem fazer deploy de produção sem aprovação expressa. A alteração de idempotência foi coberta por testes automatizados, mas não foi feito um novo pagamento Sandbox manual após essa alteração.
+- O teste automatizado `scripts/testar-epay.js` passou no run `47278054672`; o run `47278351540` voltou a executar a bateria de testes depois da integração dos comportamentos dos cartões de planos.
+- Em 04/12/2026 foram corrigidos dois bloqueios encontrados na `main`: a função `checkoutTransactionId` era chamada mas não existia/exportava na biblioteca; o frontend não enviava o header `Idempotency-Key` exigido pelo endpoint. Também foi reforçada a recuperação de pagamentos `paid` cuja subscrição ainda não estivesse gravada. A interface agora só anuncia activação após `subscriptionActivated === true`.
+- O proprietário já tinha confirmado um pagamento Sandbox ponta a ponta numa versão anterior. Ainda não foi repetido um pagamento Sandbox manual depois destas correcções.
+- Não autorizar pagamentos comerciais nem trocar para chave live sem aprovação expressa.
 
 ## Fluxo implementado
 
@@ -34,7 +36,7 @@ O estado geral e as evidências estão em [Estado actual](../ESTADO-ATUAL.md). E
 
 ## Catálogo de planos no servidor
 
-Os valores abaixo são os definidos no código desta branch e devem ser confirmados em `lib/epay.js` antes de qualquer alteração comercial.
+Os valores abaixo são os definidos no código actual da `main`; alterações comerciais exigem aprovação do proprietário e alinhamento entre backend e interface.
 
 | Código | Plano | Valor | Duração | Carência |
 |---|---|---:|---:|---:|
@@ -49,19 +51,19 @@ A configuração da interface também existe em `config.js`; alterações de pre
 
 O script `scripts/testar-epay.js` verifica assinaturas válidas/inválidas, janela temporal do webhook, conversão monetária em cêntimos, referências, associação do UID, catálogo de planos e idempotência da activação de uma transacção já marcada como paga.
 
-GitHub Actions: workflow **Validar integração Firebase**, run `45833068199`, sucesso no commit `ba7df6f2c1141884e9fb7c4cf7a405aa908df4e4`.
+GitHub Actions: workflow **Validar integração Firebase**, run `47278054672`, sucesso no commit `1c3d20aa7842c7c8dfb1905158f06ae5360f1caa`.
 
-O teste Sandbox manual do proprietário confirmou a operação ponta a ponta, incluindo o desbloqueio dos exames. Isto é evidência funcional de Sandbox, não de produção.
+O teste Sandbox manual anterior do proprietário confirmou a operação ponta a ponta, incluindo o desbloqueio dos exames. É evidência histórica de Sandbox, não comprova o estado após as correcções de 04/12 nem pagamentos em produção.
 
 ## Configuração e segredos
 
 Os nomes de variáveis necessários no servidor incluem:
 - `FIREBASE_SERVICE_ACCOUNT_JSON`
-- `EPAY_SECRET_KEY` (chave de teste em Preview)
+- `EPAY_SECRET_KEY` (actual chave de teste existente apenas no Preview da branch antiga `feat/firebase-full-migration`)
 - `EPAY_WEBHOOK_SECRET` (apenas se o webhook geral for utilizado)
 - `PHONE_AUTH_PEPPER`
 
-Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagens. Não copiar segredos de Preview para Production. Chaves `sk_live_` só podem ser configuradas após aprovação comercial e autorização explícita.
+Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagens. Na consulta Vercel de 04/12/2026, as variáveis Firebase/ePay estavam apenas no Preview da branch antiga e não existiam variáveis de Production. Não copiar segredos nem alterar ambientes sem autorização expressa. Chaves `sk_live_` só podem ser configuradas após aprovação comercial.
 
 ## Precauções
 
