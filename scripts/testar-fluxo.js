@@ -87,7 +87,7 @@ const vm = require("node:vm");
   const authState={user:null,listener:null,calls:[]};
   let emailCheckCalls=0;
   function makeUser(email, verified, providerId) {
-    return {uid:"uid-teste",email,emailVerified:verified,displayName:"Candidato",
+    return {uid:email==="segunda@estrada.test"?"uid-segunda":"uid-teste",email,emailVerified:verified,displayName:"Candidato",
       photoURL:null,providerData:[{providerId:providerId||"password"}],
       updateProfile(data){this.displayName=data.displayName;return Promise.resolve();},
       };
@@ -622,8 +622,33 @@ const vm = require("node:vm");
   assert.match(app.innerHTML,/Pergunta 1 de 25/,"O exame só deve começar depois do login");
   assert.equal(localStorage.getItem("estrada.exame.pendente"),null,"O destino pendente deve ser limpo após retomar");
   assert.ok(authState.calls.some(c=>c.method==="login"),"O login deve usar Firebase Authentication");
+
+  // CACHE-001: duas contas no mesmo navegador não podem partilhar tentativas em curso.
+  await navegar("#/exame/2");
+  assert.match(app.innerHTML,/Exame 2 · Pergunta 1 de 25/);
+  const respostaConta1=context.window.EXAMES_DISTRIBUIDOS[2][0].correta;
+  app.click("responder",{"data-indice":String(respostaConta1)});
+  app.click("proxima");
+  const chaveConta1="estrada.conta.uid-teste.exame.em-curso.2";
+  const estadoConta1=JSON.parse(localStorage.getItem(chaveConta1));
+  assert.equal(estadoConta1.i,1,"A primeira conta deve guardar a pergunta actual");
+  app.click("auth-logout");
+  await new Promise(resolve=>setImmediate(resolve));
+  await fakeAuth.signInWithEmailAndPassword("segunda@estrada.test","senha-segura-123");
+  await new Promise(resolve=>setImmediate(resolve));
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(authState.user.uid,"uid-segunda","A segunda sessão deve ter UID diferente");
+  await navegar("#/exame/2");
+  assert.match(app.innerHTML,/Exame 2 · Pergunta 1 de 25/,
+    "A segunda conta deve iniciar uma tentativa própria, sem retomar a primeira");
+  const chaveConta2="estrada.conta.uid-segunda.exame.em-curso.2";
+  const estadoConta2=JSON.parse(localStorage.getItem(chaveConta2));
+  assert.equal(estadoConta2.i,0,"A segunda conta deve ter o seu próprio estado inicial");
+  assert.equal(JSON.parse(localStorage.getItem(chaveConta1)).i,1,
+    "A tentativa da primeira conta deve permanecer intacta e isolada");
+
   app.click("auth-logout");
   await new Promise(resolve=>setImmediate(resolve));
   assert.equal(authState.user,null,"O logout deve terminar a sessão Firebase");
-  console.log("BE-002 PASSOU: fluxo de exames preservado e autenticação Firebase simulada, incluindo visitante, registo email sem verificação obrigatória, Google, retoma e logout.");
+  console.log("BE-002/CACHE-001 PASSOU: fluxo de autenticação e isolamento real de tentativas entre dois UID Firebase simulados.");
 })().catch(error=>{console.error(error);process.exitCode=1;});
