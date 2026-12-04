@@ -4,7 +4,7 @@
 
 ## Validação visual do dono: pagamento sandbox e ordem dos exames — CONFIRMADA (2026-12-04)
 
-- O dono confirmou que o catálogo de exames já está embaralhado da forma pretendida. A dúvida anterior dizia respeito às imagens ilustrativas das situações nos exames 31 a 51: antes não estavam apresentadas como pretendido; agora estão e o dono confirmou o resultado. Não alterar a ordem nem a distribuição dos exames por causa dessa dúvida. Esta confirmação não define regras adicionais sobre a origem do conteúdo ou a numeração individual. Sinais de Trânsito no telemóvel: ainda sem confirmação do dono.
+- O dono confirmou que o catálogo de exames já está embaralhado da forma pretendida. A dúvida anterior dizia respeito às imagens ilustrativas das situações nos exames 31 a 51: antes não estavam apresentadas como pretendido; agora estão e o dono confirmou o resultado. Não alterar a ordem nem a distribuição dos exames por causa dessa dúvida. Esta confirmação não define regras adicionais sobre a origem do conteúdo ou a numeração individual. A confirmação dos Sinais de Trânsito no telemóvel está registada na entrada própria acima.
 
 ## Regras de segurança do Firestore verificadas no Firebase real — CONCLUÍDA (2026-12-04)
 
