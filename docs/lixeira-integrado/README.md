@@ -3,7 +3,21 @@
 > Criada a 04/12/2026 por decisão do dono. Cada branch ou pull request cujo conteúdo **já está na `main`** (ou foi superado por uma versão melhor) é registada aqui em vez de ser contada como trabalho por fazer.
 > **No fim de tudo faz-se uma auditoria:** confirmar que cada item realmente está na `main` e ver se há algo aproveitável.
 
-Estado de todos os itens: **AGUARDA AUDITORIA FINAL** (nada foi apagado; as branches continuam no GitHub até o dono autorizar).
+Estado da auditoria: **CONCLUÍDA EM 04/12/2026**. Nenhuma branch foi apagada e nenhuma PR foi fechada. As 14 branches antigas continuam preservadas; a única PR aberta (#9) também permanece aberta até ordem expressa do dono.
+
+## Resultado da auditoria final (04/12/2026)
+
+A comparação foi refeita contra a `main` actual, commit-base observado `bbb4a11`. Foram confirmadas 15 branches no total (14 além da `main`):
+
+- **Seis branches sem commits exclusivos**: `feat/firebase-full-migration`, `feat/cache-individual-partilhado`, `feat/exame30-fotografia-pergunta03`, `fix/auth-telefone-mocambique`, `fix/epay-return-domain-active-plan` e `fix/google-oauth-preview-domain`. A comparação GitHub devolveu zero commits à frente em todas.
+- **Exame 31 / PR #9**: as cinco ilustrações das perguntas 7, 10, 21, 22 e 24 estão na `main` pelo commit `32b6717`. A pergunta 14 mantém o sinal oficial. A branch ainda mostra três commits exclusivos por diferença de histórico, mas não há conteúdo funcional adicional a copiar. A PR #9 continua aberta por decisão pendente do dono; não fazer merge nem fechar.
+- **DADOS-067 / Exame 40**: `data/exames/exame40.js` e `docs/referencias-exames/exame40-mapeamento.md` são exactamente iguais aos ficheiros da `main`. O ficheiro `data/exames/PENDENTE.md` difere e está protegido pela reserva DADOS-086; não foi copiado.
+- **Reconciliação documental**: a versão da branch é uma fotografia antiga; a documentação actual da `main` é mais completa. Não copiar.
+- **Fundação Firebase / BE-001**: a configuração, regras, índices, emulador e testes funcionais estão presentes na `main`. O workflow antigo `validar-firebase-foundation.yml` não foi copiado porque a `main` usa `.github/workflows/validar-firebase.yml`, que testa a integração Firebase mais ampla, incluindo Auth e Firestore Emulator. Os ficheiros e documentação antigos da branch não substituem a versão actual; não copiar.
+- **Cache / PR #1**: a implementação antiga de Service Worker e os ficheiros Netlify não foram copiados. A `main` tem a GER-023 e a configuração Vercel. As políticas CDN de `/data/exames/*` e `/public/*` e os testes estão documentados em `docs/cache-estrada.md` e `scripts/testar-cache.js`. O documento alternativo `docs/arquitectura-cache.md` repete a arquitectura em versão anterior e não acrescenta uma alteração necessária.
+- **Branches de teste de acesso**: contêm apenas pequenos ficheiros de registo/teste, sem funcionalidade da aplicação a integrar. Preservadas como histórico.
+
+**Conclusão:** nesta auditoria não foi identificado código funcional útil em falta que deva ser copiado para a `main`. Não foi feita qualquer alteração em código da aplicação, configuração Firebase, pagamentos, exames ou ficheiros reservados. Não apagar branches nem fechar PRs sem ordem expressa do dono.
 
 | Branch | PR | Último commit | Data | Commits à frente | Cópia do conteúdo | Nota |
 |---|---|---|---|---|---|---|
