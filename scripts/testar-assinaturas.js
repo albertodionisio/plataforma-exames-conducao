@@ -185,6 +185,7 @@ async function testarSeloPlanoActivo() {
   };
   const windowTeste = {
     location: { search: "", hash: "" },
+    addEventListener() {},
     firebase: {
       auth() { return authTeste; },
       firestore() {
