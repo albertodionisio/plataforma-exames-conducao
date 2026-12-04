@@ -58,7 +58,13 @@
         return new Promise(function (resolve) {
           var initialised = false;
           firebaseAuth.onAuthStateChanged(function (user) {
-            if (!user || (authUser && authUser.uid !== user.uid)) authDisplayName = "";
+            var uidAnterior = authUser && authUser.uid;
+            if (!user || (uidAnterior && uidAnterior !== user.uid)) authDisplayName = "";
+            if (uidAnterior && (!user || uidAnterior !== user.uid)) {
+              estado = null;
+              pararRelogio();
+              app.innerHTML = "<p>A carregar...</p>";
+            }
             authUser = user || null;
             if (authUser) migrarCacheLegadoParaConta(authUser);
             authReady = true;
