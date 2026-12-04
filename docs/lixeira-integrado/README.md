@@ -3,7 +3,7 @@
 > Criada a 04/12/2026 por decisão do dono. Cada branch ou pull request cujo conteúdo **já está na `main`** (ou foi superado por uma versão melhor) é registada aqui em vez de ser contada como trabalho por fazer.
 > **No fim de tudo faz-se uma auditoria:** confirmar que cada item realmente está na `main` e ver se há algo aproveitável.
 
-Estado da auditoria: **CONCLUÍDA EM 04/12/2026**. Nenhuma branch foi apagada e nenhuma PR foi fechada. As 15 branches antigas continuam preservadas; a única PR aberta (#9) também permanece aberta até ordem expressa do dono.
+Estado da auditoria: **CONCLUÍDA EM 04/12/2026**. **Limpeza feita a 04/12/2026 (12:51), por ordem expressa do dono:** foram apagadas as 14 branches antigas (todas menos `feat/cache-dupla-estrada` e a `main`), a PR #9 foi fechada e foi ligada a opção do GitHub «apagar branch depois de integrar». Ficam no GitHub só a `main` e `feat/cache-dupla-estrada` (mantida pelo dono por ter possível aproveitamento). Os patches e as cópias desta pasta são o único registo do conteúdo das branches apagadas.
 
 ## Resultado da auditoria final (04/12/2026)
 
