@@ -42,7 +42,7 @@ A integração individual ePay está implementada e os testes automatizados pass
 
 ## Cache e utilização offline
 
-A cache individual mantém tentativas e preferências no navegador. O Service Worker reutiliza apenas recursos estáticos da própria origem e exclui API, autenticação, Firebase/Firestore, pagamentos, callbacks, webhooks, pedidos autenticados e URLs com parâmetros. A cache não sincroniza dados pessoais entre dispositivos. A configuração HTTP está em `vercel.json`; ver [documentação da cache](docs/cache-estrada.md).
+A cache individual mantém tentativas, histórico e último resultado separados pelo UID Firebase no navegador; não sincroniza dados pessoais entre dispositivos. O Service Worker reutiliza recursos estáticos públicos e o Vercel aplica cache CDN partilhada. API, autenticação, Firebase/Firestore, pagamentos, callbacks, webhooks, pedidos autenticados e URLs com parâmetros ficam excluídos. A configuração HTTP está em `vercel.json`; ver [documentação da cache](docs/cache-estrada.md).
 
 ## Documentação principal
 
