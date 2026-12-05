@@ -115,7 +115,10 @@ const vm = require("node:vm");
       if(authState.listener)queueMicrotask(()=>authState.listener(authState.user));
       return Promise.resolve({user:authState.user});
     },
-    signInWithRedirect(){return Promise.resolve();},
+    signInWithRedirect(provider){
+      authState.calls.push({method:"google-redirect",provider:provider.providerId});
+      return Promise.resolve();
+    },
     sendPasswordResetEmail(email){authState.calls.push({method:"reset",email});return Promise.resolve();},
     signOut(){
       authState.user=null;
@@ -142,7 +145,7 @@ const vm = require("node:vm");
   firestoreFactory.FieldValue={serverTimestamp(){return {__serverTimestamp:true};}};
   const firebase={apps:[],initializeApp(){const a={};this.apps.push(a);return a;},
     app(){return this.apps[0];},auth:authFactory,firestore:firestoreFactory};
-  const window={APP:null,EXAMES:{},firebase,addEventListener:(n,fn)=>{listeners[n]=fn;}};
+  const window={APP:null,EXAMES:{},firebase,navigator:{userAgent:"Mozilla/5.0 (Linux; Android 8.1.0; Mobile)"},addEventListener:(n,fn)=>{listeners[n]=fn;}};
   const fakeSetInterval=fn=>{intervalCallback=fn;return 1;};
   const fakeClearInterval=()=>{intervalCallback=null;};
   const context={
@@ -591,7 +594,15 @@ const vm = require("node:vm");
   assert.ok(app.innerHTML.includes("Continuar com Google"),"O botão Google deve estar disponível quando OAuth está activado");
   app.click("auth-google");
   await new Promise(resolve=>setImmediate(resolve));
-  assert.ok(authState.calls.some(c=>c.method==="google" && c.provider==="google"),"O botão deve iniciar Firebase Google Auth");
+  assert.ok(authState.calls.some(c=>c.method==="google-redirect" && c.provider==="google"),
+    "Em Android, o botão Google deve iniciar autenticação por redireccionamento, sem popup");
+  assert.ok(!authState.calls.some(c=>c.method==="google"),
+    "Em Android, o fluxo Google não deve tentar abrir uma janela popup");
+  window.navigator.userAgent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)";
+  app.click("auth-google");
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.ok(authState.calls.some(c=>c.method==="google" && c.provider==="google"),
+    "Em computadores, o botão deve manter Firebase Google Auth por popup");
   // Termina a sessão Google e selecciona novamente o exame para testar o fluxo email isoladamente.
   app.click("auth-logout");
   await new Promise(resolve=>setImmediate(resolve));
