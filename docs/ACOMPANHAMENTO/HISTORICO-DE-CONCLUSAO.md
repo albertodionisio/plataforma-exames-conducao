@@ -1,3 +1,13 @@
+## FE-015 / GER-034 — Validação dos planos, tentativas e fluxo completo — CONCLUÍDA (2026-12-05)
+
+- Validação automatizada dos planos e do fluxo: Free (Exames 1–3), Básicos (1–25) e Completos (1–51), incluindo compatibilidade com subscrições legadas de 50 exames, limites, estado da subscrição e isolamento por UID.
+- O proprietário confirmou visualmente o Mensal Completo activo com acesso aos 51 exames, catálogo desbloqueado, realização e revisão do exame, semáforo vermelho na reprovação e apresentação do resultado.
+- Corrigida a recuperação após actualizar a página: durante a consulta da subscrição é apresentado o estado «A verificar o plano e a recuperar o exame...», sem mostrar transitoriamente a página de bloqueio; o proprietário confirmou que o exame regressa correctamente.
+- CI: Validar exames run [47487828487](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47487828487) SUCCESS; Validar integração Firebase run [47487828490](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47487828490) SUCCESS.
+- Código: alinhamento dos planos completos a 51 exames no commit  f28a506e572d8362ca4b4207144ee354ecda349f; correcção do estado de carregamento/recuperação no commit 963e1ddd67aa70f25f2850e3176e2f651e585ab9.
+- Limite registado: o semáforo vermelho foi confirmado visualmente; não foi exigido novo exame apenas para observar o verde. A lógica de aprovação e reprovação está coberta pelos testes automatizados.
+- Documentos actualizados: PENDENTE.md, docs/ACOMPANHAMENTO/PLANO-MESTRE.md, docs/ESTADO-ATUAL.md, HISTORICO.md e docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md.
+
 ## DADOS-073 — Exame 46 — CONCLUÍDA (2026-12-03)
 
 - 25 perguntas contextualizadas; artigos mantidos no mapa. Corrigida a classificação do veículo de 3 700 kg para automóvel pesado.
