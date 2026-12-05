@@ -1,5 +1,22 @@
 # Estado actual do projecto ESTRADA-JB
 
+**Actualizado:** 05 de Dezembro de 2026  
+**Branch de trabalho:** `main`  
+**Produção Web:** https://plataforma-exames-conducao.vercel.app
+
+## Adenda operacional — 05/12/2026
+
+- **FE-015 / GER-034 — validação dos planos, tentativas e fluxo completo: CONCLUÍDA e validada pelo proprietário.** Planos completos apresentam e registam acesso a 51 exames; catálogo, realização, revisão e reprovação foram confirmados visualmente.
+- **Recuperação após actualizar a página:** corrigida a apresentação transitória do bloqueio de assinatura. Enquanto Firebase/subscrição são verificados, a interface apresenta «A verificar o plano e a recuperar o exame...»; o proprietário confirmou que o exame é recuperado depois.
+- **CI:** Validar exames run [47487828487](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47487828487) SUCCESS; Validar integração Firebase run [47487828490](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47487828490) SUCCESS.
+- **Commits funcionais:** f28a506e572d8362ca4b4207144ee354ecda349f (planos completos alinhados a 51 exames) e 963e1ddd67aa70f25f2850e3176e2f651e585ab9 (estado de carregamento e recuperação do exame).
+- **Próxima frente:** reconciliação das tarefas antigas de conteúdo, conforme docs/ACOMPANHAMENTO/PLANO-MESTRE.md. A integração/redistribuição final dos sinais continua adiada para o final da Fase 2.
+- **Ainda por validar:** GER-023 — alternar entre duas contas de teste no mesmo navegador e confirmar o isolamento do cache individual por UID.
+- **Limites de segurança:** não activar ePay Live nem publicar regras Firebase reais sem autorização expressa. Não existem utilizadores reais registados; as contas existentes são contas de teste do proprietário.
+
+---
+
+
 **Actualizado:** 04 de Dezembro de 2026  
 **Branch de trabalho:** `main`  
 **Código validado:** `17d168073645757b0f61ffb676642b8781609cc6` — `Validar exames` run `47337849437` SUCCESS e `Validar integração Firebase` run `47337850454` SUCCESS. Os commits documentais posteriores não alteraram código.  
@@ -33,7 +50,7 @@ Este documento é a fonte central do estado operacional. Registos históricos e 
 | DADOS-058 — Duplicações 40–51 | CONCLUÍDA na branch | Exame 51 revisto; 11 perguntas substituídas, mapa actualizado, 25 perguntas preservadas e distribuição A7/B6/C6/D6. CI de exames e Firebase SUCCESS. A auditoria transversal DADOS-085 foi concluída; os candidatos APK 1–30 seguem em DADOS-086. |
 | DADOS-086 — Classificação de candidatos APK 1–30 | EM CURSO | CI `47112747125` SUCCESS: 71 pares candidatos emitidos pelo auditor em E1–E30 (inclui casos já classificados; não é a contagem de pendências reais), zero perguntas com enunciado e quatro alternativas exactamente iguais e um par cruzado E12Q13/E48Q8 classificado como falso positivo (100 m de visibilidade vs colocação a pelo menos 30 m). Na primeira passagem aos 17 grupos de maior confiança, a reclassificação final confirmou 13 grupos de duplicação real, 3 falsos positivos e 1 erro jurídico corrigido; 12 grupos foram diferenciados por reformulação e 1 grupo de sinais permanece adiado. E13Q3/E39Q19, E13Q14/E22Q5, E14Q11/E24Q9, E14Q19/E29Q1, E5Q23/E32Q20 e E25Q20 foram diferenciadas por reformulação, sem alterar imagens/sinais. |
 | FE-001 — Responsividade Web | **CONCLUÍDA (03/12/2026)** | Confirmação final do proprietário de que as restantes verificações visuais/funcionais estão comprovadas; CSS estático aprovado (`styles.css` blob `c33cd5d`); Preview READY no deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65b`. FE-001 removida de `PENDENTE.md` e registada nos históricos. O teste do Exame 42 é separado e pertence ao fluxo de acesso/planos (FE-015). |
-| FE-015 — Planos, tentativas e fluxo completo | Validação automatizada aprovada; confirmação visual do proprietário pendente | CI `Validar exames` run `47112747125` SUCCESS: testes cobrem Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada, ordem aleatória, persistência, retoma e revisão pós-submissão. O Preview foi actualizado e está READY; falta a validação interactiva do proprietário. |
+| FE-015 / GER-034 — Planos, tentativas e fluxo completo | **CONCLUÍDA (05/12/2026)** | Validação automatizada e confirmação visual do proprietário concluídas. Evidências recentes: runs `47487828487` e `47487828490` SUCCESS; commits `f28a506e` e `963e1ddd`. |
 | CI — exames | **SUCCESS no código do commit `8fc14ba` (03/12/2026)** | Run [47112747125](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47112747125): sintaxe, distribuição 51×25, assinaturas, fluxo completo, validador oficial, auditoria de estilo, auditoria de duplicações, barra inferior, PDFs e pacote Netlify aprovados. Auditoria de duplicações: 71 pares candidatos emitidos em E1–E30 (inclui pares já classificados; não é a contagem de pendências reais), zero perguntas com enunciado e quatro alternativas exactamente iguais e um par cruzado E12Q13/E48Q8, classificado como falso positivo. |
 | CI — Firebase | **SUCCESS no código do commit `b0e68c3`** | Run [47099273238](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47099273238); sintaxe/API, ePay, validação de email, configuração Firebase, autenticação por telefone e testes isolados de Authentication/Firestore aprovados. |
 | Preview Vercel | **READY, actualizado em 03/12/2026** | Deployment `dpl_8CPi1U9AbB1YHa9SsNd9dt6iEjA3`, commit de deployment `1b2bf91cfd594f11f583524066b5510d69a3d74d`; URL única `https://plataforma-exames-conducao-9nxijz1t5-jjb18.vercel.app`; alias estável da branch `https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`. O deployment está READY e é antecessor do HEAD documental actual; a comparação GitHub confirma que os commits posteriores não alteraram código, pelo que continua adequado à validação FE-015. O CI `47112747125` confirmou os testes automatizados de planos e tentativas. Usar o alias estável para testes e confirmar Firebase Authentication → Authorized domains antes de testar Google. A validação visual/interactiva do proprietário ainda está pendente. |
