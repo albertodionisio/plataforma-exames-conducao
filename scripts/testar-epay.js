@@ -82,6 +82,8 @@ assert.equal(lib.PLANS.weekly_full.amount, 80);
 assert.equal(lib.PLANS.monthly_basic.amount, 80);
 assert.equal(lib.PLANS.monthly_basic.graceDays, 5);
 assert.equal(lib.PLANS.monthly_full.amount, 150);
+assert.equal(lib.PLANS.weekly_full.exams, 51, "Novas subscrições Semanais Completas devem registar acesso aos 51 exames");
+assert.equal(lib.PLANS.monthly_full.exams, 51, "Novas subscrições Mensais Completas devem registar acesso aos 51 exames");
 assert.equal(lib.PLANS.monthly_full.graceDays, 5);
 assert.equal(lib.PLANS.weekly_basic.description, "ESTRADA-JB — Subscrição Semanal Básica");
 assert.equal(lib.PLANS.weekly_full.description, "ESTRADA-JB — Subscrição Semanal Completa");

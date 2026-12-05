@@ -109,6 +109,8 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../config.js"), "utf8")
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../public/assinaturas/planos.js"), "utf8"), contexto);
 
 const planos = window.APP.planos;
+assert.equal(planos.find((plano) => plano.nome === "Semanal Completo").exames, "51", "O Semanal Completo deve anunciar acesso aos 51 exames");
+assert.equal(planos.find((plano) => plano.nome === "Mensal Completo").exames, "51", "O Mensal Completo deve anunciar acesso aos 51 exames");
 const cartoes = raiz.querySelectorAll(".plano-cartao");
 assert.equal(cartoes.length, 5, "devem ser apresentados os cinco planos definidos em config.js");
 assert.equal(typeof window.renderizarPlanosEstrada, "function", "o componente deve expor a função de renderização");
