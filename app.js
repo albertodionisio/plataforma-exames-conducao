@@ -391,6 +391,17 @@
     if (redireccionarPreviewGoogleParaAliasEstavel()) return;
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
+    // Em navegadores móveis, o popup pode fechar/minimizar o separador sem
+    // apresentar a escolha da conta. O redirect é o fluxo suportado nesses dispositivos.
+    var userAgent = String(window.navigator && window.navigator.userAgent || "");
+    var dispositivoMovel = /Android|iPhone|iPad|iPod|Mobile/i.test(userAgent);
+    if (dispositivoMovel) {
+      firebaseAuth.signInWithRedirect(provider).catch(function (error) {
+        authFeedback = mensagemAuth(error, "Não foi possível iniciar o acesso com Google.");
+        telaAutenticacao();
+      });
+      return;
+    }
     firebaseAuth.signInWithPopup(provider).then(function (resultado) {
       concluirAutenticacao(resultado.user);
     }).catch(function (error) {
