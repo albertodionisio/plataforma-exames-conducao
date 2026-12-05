@@ -47,9 +47,3 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## FE-005 — Publicação web no Netlify dos Exames 31–51 (SUPERADA)
 - Estado: SUPERADA — o proprietário abandonou Netlify e definiu Vercel como plataforma de alojamento e publicação.
 - Nota: manter os registos antigos apenas como histórico. Não reactivar `netlify.toml`, builds Netlify ou deployments Netlify. A configuração activa está em `vercel.json`.
-
-## GER-034 — Testes automáticos dos 5 planos e guia de validação visual (continuação da FE-015)
-- Estado: EM CURSO — Claude-GER034 — 2026-12-05 22:26 UTC+02 — ficheiros: scripts/testar-planos.js (novo), .github/workflows/validar-planos.yml (novo), docs/validacao-visual-planos.md (novo) — último sinal: 2026-12-05 22:26 UTC+02
-- Pedido do dono (2026-12-05): fazer tudo o que for programação na validação dos planos, limites, fluxo, subscrição por UID e isolamento entre contas, e deixar pronto o guia do que o dono tem de validar visualmente.
-- Onde mexer: só os três ficheiros novos acima, mais o histórico. Não mexer em `app.js`, `scripts/testar-fluxo.js` nem nos outros ficheiros reservados.
-- Pronto quando: o teste cobre Free e os 4 planos pagos (limites 1–3, 1–25 e 1–51, carência, expiração, outro UID, estado inactivo, início futuro e compatibilidade `exams: 50`) e confere `config.js`, `lib/epay.js`, `app.js` e `public/assinaturas/planos.js` entre si; passa localmente e no CI; o guia diz exactamente o que o dono valida e que contas usa.
