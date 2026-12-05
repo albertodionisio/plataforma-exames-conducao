@@ -8,11 +8,11 @@
 > - **Conteúdo dos exames:** o proprietário confirmou em 04/12 que a ordem do catálogo está embaralhada como pretendido e que as situações dos Exames 31–51 já estão ilustradas correctamente. Não alterar a ordem nem reabrir essa validação.
 > - **FE-001** (responsividade Web), **GER-031** (leitores internos) e **BE-001/BE-002** (base Firebase e integração ePay Sandbox) estão concluídas no âmbito registado. Regras Firestore reais continuam sem publicação e ePay Live continua desligado, por decisão de segurança/comercial.
 > - **GER-025** (Google Login em Preview) está superada: não haverá novos Preview. Validar Google apenas no domínio de produção autorizado.
-> - **Prioridade imediata:** (1) validação manual GER-023 e FE-015 no site real; (2) continuar a reconciliação documental de `PENDENTE.md` e `data/exames/PENDENTE.md`, sem repetir tarefas concluídas; (3) retomar a integração final de sinais/imagens e as restantes auditorias de conteúdo conforme as reservas e autorizações; (4) concluir as validações Sandbox; (5) APK, auditoria global, preparação comercial e lançamento.
+> - **Prioridade imediata (após FE-015/GER-034 concluídas em 05/12):** (1) reconciliação documental das tarefas antigas em `PENDENTE.md` e `data/exames/PENDENTE.md`, respeitando reservas; (2) validação prática GER-023 (alternância entre duas contas de teste no mesmo navegador); (3) integração final de sinais/imagens, adiada para o final da Fase 2; (4) concluir as validações ePay Sandbox; (5) APK, auditoria global, preparação comercial e lançamento.
 > - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
 
 
-**Actualizado:** 2026-12-04  
+**Actualizado:** 2026-12-05  
 **Branch de trabalho:** `main`  
 **Fonte de verdade:** GitHub. Este plano é o roteiro transversal das oito fases; os ficheiros `PENDENTE.md` continuam a controlar reservas, IDs, ficheiros protegidos e critérios específicos de cada tarefa.
 
@@ -94,15 +94,9 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 - DADOS-069, DADOS-070 e DADOS-074 já foram removidas de PENDENTE e registadas em HISTORICO após CI aprovado. O mapa de rastreabilidade do Exame 1 foi criado; o inventário passou a 51/51 mapas, com 13 imagens ainda sem associação no código e Q7 a aguardar confirmação exacta da marca de lomba. DADOS-001 (E2), DADOS-002 (E3), DADOS-006 (E5), DADOS-009 (E8), DADOS-012 (E11) e DADOS-017/018 (E16/17) foram reconciliadas quanto à presença de ficheiros, mapas, imagens e scripts; permanecem abertas para revisão pedagógica/jurídica, duplicações e/ou lacunas reais. DADOS-026 (E25) foi reconciliada: 25 imagens já estão associadas e carregadas no catálogo; Q3 e Q13 continuam por validar, e Q20 foi reformulada. DADOS-014/015 (E13/E14) permanecem em revisão parcial; E13Q23 está juridicamente esclarecida pela regra geral e excepção do transporte infantil, enquanto E14Q5 continua com enunciado incompleto na origem. DADOS-079/080/082 continuam adiadas para o final da fase.
 - DADOS-079, DADOS-080 e DADOS-082 permanecem adiadas para o final da Fase 2, por decisão do proprietário.
 
-## Tarefa 2.3 — Validação dos planos, tentativas e fluxo completo dos exames (FE-015)
+## Tarefa 2.3 — Validação dos planos, tentativas e fluxo completo dos exames (FE-015 / GER-034)
 
-**Estado: VALIDAÇÃO AUTOMATIZADA APROVADA; confirmação visual do proprietário pendente.**
-
-- Planos: Free desbloqueia Exames 1–3; Básicos, 1–25; Semanal Completo e Mensal Completo, 1–51. Compatibilidade com assinaturas antigas que registam exams: 50 deve ser preservada.
-- Tentativas: cada nova tentativa gera uma ordem aleatória independente; a associação entre pergunta, imagem, alternativas, resposta correcta e resposta do candidato permanece intacta. Reload/retoma conserva ordem, progresso, respostas e prazo; a revisão pós-submissão respeita a ordem apresentada.
-- CI Validar exames run `47111948567` SUCCESS: sintaxe, redistribuição global, assinaturas, fluxo completo, validador oficial, auditoria de estilo, identificação de duplicações, barra inferior, PDFs e pacote Netlify passaram. Os testes de fluxo cobrem Free 1–3, Básicos 1–25, Completos 1–51, compatibilidade legada, ordem aleatória, persistência, retoma e revisão pós-submissão.
-- Falta a confirmação visual/interactiva do proprietário num Preview que corresponda ao código actual. O último Preview READY é `dpl_7RndRBtwpux2JPmAQL5jWkwjCx6i`, commit `c92670c72c102039de170fd65237ad32e3017026`; está desactualizado em relação ao código validado. Não foi realizado teste manual de navegador nesta execução.
-- Não alterar preços, duração, período de carência, credenciais, pagamentos Live, regras Firebase publicadas ou produção sem autorização expressa.
+**Estado: CONCLUÍDA E VALIDADA EM 2026-12-05.** Registo e evidências em HISTORICO-DE-CONCLUSAO.md e HISTORICO.md. Esta tarefa foi retirada do plano activo.
 
 ## Parte final da Fase 2 — Integração e redistribuição de sinais
 
