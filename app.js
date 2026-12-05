@@ -715,6 +715,12 @@
     var documentoAberto = h === "/codigo" || h === "/sinais";
     if (document.body && document.body.classList) document.body.classList.toggle("documento-aberto", documentoAberto);
     if (!authReady) { app.innerHTML = "<p>A carregar...</p>"; return; }
+    // Evita mostrar o bloqueio de assinatura durante a leitura inicial do Firestore.
+    // A rota do exame só pode validar o acesso depois de subscriptionReady.
+    if (h.indexOf("/exame/") === 0 && authUser && !subscriptionReady) {
+      app.innerHTML = "<p>A verificar o plano e a recuperar o exame...</p>";
+      return;
+    }
     if (h === "/entrar") return telaAutenticacao();
     if (h === "/exames") return catalogo();
     if (h === "/planos") return planos();
