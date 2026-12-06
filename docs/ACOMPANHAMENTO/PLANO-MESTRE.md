@@ -4,7 +4,7 @@
 >
 > - O proprietário definiu rapidez e flexibilidade como princípios transversais: navegação/redireccionamentos, autenticação, catálogo, exames, cache e feedback devem evitar esperas desnecessárias, mantendo segurança e consistência.
 > - GER-035 criada para auditar e optimizar apenas gargalos comprovados, sem reabrir tarefas concluídas nem duplicar GER-023.
-> - Primeira correcção na `main`: leituras concorrentes de subscrição passam a usar uma geração de pedido e validação do UID actual. Uma resposta Firestore antiga já não pode concluir prematuramente a validação de outra conta. Código: `3756a11`; teste: `fda9f60`. CI/deployment pendentes de confirmação.
+> - Primeira correcção na `main`: leituras concorrentes de subscrição passam a usar uma geração de pedido e validação do UID actual. Uma resposta Firestore antiga já não pode concluir prematuramente a validação de outra conta. Código: `3756a11`; teste aprovado: `5f6abce`. CI/deployment em validação.
 >
 > **ADENDA OPERACIONAL — 04/12/2026 (prevalece sobre instruções antigas abaixo)**
 >
