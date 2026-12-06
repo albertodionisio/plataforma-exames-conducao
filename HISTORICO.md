@@ -1,3 +1,10 @@
+## 2026-12-06 — Teste público temporário ePay Live a 1 MT
+- Por autorização expressa do proprietário, o Semanal Básico ficou temporariamente com preço público de 1 MT para testar uma cobrança real e a activação automática.
+- O backend mantém os benefícios normais do plano: 7 dias, 0 dias de carência e Exames 1–25. Os restantes planos não foram alterados.
+- `config.js` e `lib/epay.js` foram sincronizados; `scripts/testar-epay.js` verifica o valor cobrado e a apresentação pública.
+- O preço normal continua a ser 50 MT. Após confirmação do pagamento real pelo proprietário, é obrigatória a reposição de 50 MT em interface e backend e nova publicação Production.
+- Enquanto o teste estiver activo, todos os utilizadores podem comprar o plano por 1 MT. Não está comprovada uma cobrança real nem a activação até a transacção ser observada no painel ePay.
+
 ## Plano mestre — Fase 3 actualizada (2026-12-06)
 
 - Etapa 3.1: login Google confirmado no Chrome Android; regras Firestore reais confirmadas idênticas às da `main`. Etapa 3.3: pagamento Sandbox comprovado visualmente pelo dono; falta só a prova de repetição (retry). Etapa 3.4: regras Firestore já publicadas; ePay Live continua bloqueada por credenciais/autorização. Etapa 3.2 (sincronizar exames entre dispositivos) escolhida como próxima de programação.
