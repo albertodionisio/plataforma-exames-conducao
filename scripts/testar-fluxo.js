@@ -164,6 +164,11 @@ const vm = require("node:vm");
   vm.createContext(context);
   const root=path.join(__dirname,"..");
   const appSource=fs.readFileSync(path.join(root,"app.js"),"utf8");
+  // Leituras antigas do Firestore não podem alterar o estado da subscrição da conta actual.
+  assert.match(appSource, /subscriptionRequestId = 0/, "Deve existir controlo de geração das leituras de subscrição");
+  assert.match(appSource, /var pedido = \\+\\+subscriptionRequestId/, "Cada leitura de subscrição deve ter uma geração própria");
+  assert.match(appSource, /pedido !== subscriptionRequestId \\|\\| !authUser \\|\\| authUser\\.uid !== uidPedido/g,
+    "Resultados antigos ou de outra conta devem ser ignorados antes de alterar o estado");
   const indexSource=fs.readFileSync(path.join(root,"index.html"),"utf8");
   const tagLegado='<script src="data/exames/perguntas-legado-dados082.js"></script>';
   const tagDistribuicao='<script src="data/exames/distribuicao-global.js"></script>';
