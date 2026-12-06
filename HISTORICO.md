@@ -1,3 +1,8 @@
+## Login Google — botão oficial Google Identity Services — IMPLEMENTADA, A CONFIRMAR NO CHROME (2026-12-06)
+
+- Motivo: no Chrome Android do dono o popup fechava o Chrome e o redireccionamento perdia o resultado (storage particionado). Novo botão oficial "Continuar com Google" (GIS) que abre dentro da página e entrega um token ao Firebase (`signInWithCredential`). `config.js`: `googleWebClientId` (ID público do cliente Web do Firebase, não é segredo); `index.html`: script `accounts.google.com/gsi/client`; `app.js`: `prepararBotaoGoogleGsi()` e `aoReceberCredencialGoogle()`. O botão antigo (popup, com redirect se o popup for bloqueado) fica como reserva e só é escondido quando o novo é desenhado. Testes automáticos passam; falta confirmação real no Chrome do dono.
+- Pode ser preciso, no Google Cloud (Credenciais → ID de cliente OAuth Web), acrescentar `https://plataforma-exames-conducao.vercel.app` em "Origens JavaScript autorizadas".
+
 ## Login Google no telemóvel — voltou ao popup (como nos Preview) — CONCLUÍDA (2026-12-06)
 
 - Pedido do dono: usar a mesma lógica de login dos Preview. No telemóvel (Android/Chrome) o redireccionamento introduzido em 2026-12-05 falhava: o site voltava do Google sem resultado (diagnóstico "aplicacao_reaberta_sem_confirmacao_do_retorno") e o dono era devolvido ao login. `entrarComGoogle()` em `app.js` volta a usar `signInWithPopup` em todos os dispositivos; o redireccionamento só é usado se o popup for bloqueado (`auth/popup-blocked`). Diagnóstico técnico mantido. `scripts/testar-fluxo.js` actualizado (Android passa a esperar popup). Validadores: testar-fluxo OK; 51 exames, 0 problemas.

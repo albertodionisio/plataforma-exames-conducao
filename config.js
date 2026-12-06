@@ -13,6 +13,8 @@ window.APP = {
     appId: "1:779881429626:web:43dd5919d69995c72119c3"
   },
   googleOAuthEnabled: true,
+  // ID de cliente Web do Google (identificador público, não é segredo) para o botão oficial Sign in with Google.
+  googleWebClientId: "779881429626-meccp1lf9lcr8gb5n8l17q9j97p2ii53.apps.googleusercontent.com",
   // Alias estável da branch para autenticação nos Preview deployments efémeros.
   googleOAuthCanonicalHost: "plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app",
   totalExames: 51,

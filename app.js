@@ -242,8 +242,48 @@
       (!registo ? "<p><button class='link-button' type='button' data-action='auth-reset'>Esqueci-me da palavra-passe</button></p>" : "") +
       "<p class='auth-alternar'>" + (registo ? "Já tens conta?" : "Ainda não tens conta?") +
       " <button class='link-button' type='button' data-action='auth-mode'>" + (registo ? "Entrar" : "Criar conta") + "</button></p>" +
+      (A.googleOAuthEnabled && A.googleWebClientId ? "<div id='google-gsi-botao' class='auth-google-gsi'></div>" : "") +
       (A.googleOAuthEnabled ? "<button class='btn sec auth-google' type='button' data-action='auth-google'><svg class='auth-google-icon' viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path fill='#4285F4' d='M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z'/><path fill='#34A853' d='M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23z'/><path fill='#FBBC05' d='M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.15a11 11 0 0 0 0 9.88l3.69-2.84z'/><path fill='#EA4335' d='M12 4.37c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 1.09 14.97 0 12 0a11 11 0 0 0-9.85 7.06l3.69 2.84C6.71 7.3 9.14 4.37 12 4.37z'/></svg><span>Continuar com Google</span></button>" : "") +
       "<p><a href='#/exames' data-action='auth-cancel'>Voltar ao catálogo</a></p></section>";
+    prepararBotaoGoogleGsi();
+  }
+  // Botão oficial "Sign in with Google" (Google Identity Services): abre dentro da própria página,
+  // sem popup nem redireccionamento, e dá um token que o Firebase aceita (signInWithCredential).
+  var gsiInicializado = false;
+  function aoReceberCredencialGoogle(resposta) {
+    if (!resposta || !resposta.credential || !firebaseAuth) return;
+    guardarDiagnosticoRedirect("gsi_credencial_recebida");
+    authFeedback = "A iniciar a autenticação com Google..."; authRedirectDiagnostic = "";
+    var credencial = window.firebase.auth.GoogleAuthProvider.credential(resposta.credential);
+    firebaseAuth.signInWithCredential(credencial).then(function (resultado) {
+      concluirAutenticacao(resultado.user);
+    }).catch(function (error) {
+      guardarDiagnosticoRedirect("gsi_erro_firebase", error);
+      authFeedback = mensagemAuth(error, "Não foi possível concluir o acesso com Google.");
+      authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha no login Google (GIS):", error); telaAutenticacao();
+    });
+  }
+  function prepararBotaoGoogleGsi(tentativa) {
+    var alvo = document.getElementById("google-gsi-botao");
+    if (!alvo || !A.googleWebClientId) return;
+    var gsi = window.google && window.google.accounts && window.google.accounts.id;
+    if (!gsi) {
+      // O script do Google carrega em segundo plano; tenta durante alguns segundos e, se falhar, fica o botão antigo.
+      if ((tentativa || 0) < 20) setTimeout(function () { prepararBotaoGoogleGsi((tentativa || 0) + 1); }, 400);
+      return;
+    }
+    try {
+      if (!gsiInicializado) {
+        gsi.initialize({ client_id: A.googleWebClientId, callback: aoReceberCredencialGoogle, ux_mode: "popup", auto_select: false, use_fedcm_for_button: true });
+        gsiInicializado = true;
+      }
+      var largura = Math.max(200, Math.min(400, (alvo.parentElement && alvo.parentElement.clientWidth) || 320));
+      gsi.renderButton(alvo, { type: "standard", theme: "outline", size: "large", text: "continue_with", shape: "rectangular", logo_alignment: "left", width: largura, locale: "pt-PT" });
+      var antigo = document.querySelector(".auth-google");
+      if (antigo) antigo.style.display = "none";
+    } catch (erro) {
+      guardarDiagnosticoRedirect("gsi_erro_inicio", erro); console.error("Falha ao preparar o botão Google (GIS):", erro);
+    }
   }
   function concluirAutenticacao(user) {
     authUser = user || authUser;
