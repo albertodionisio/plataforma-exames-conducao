@@ -9,7 +9,7 @@
   var firebaseApp = null, firebaseAuth = null, firestoreDb = null;
   var authUser = null, authReady = false, authAvailable = false;
   var subscriptionData = null, subscriptionReady = false;
-  var authMode = "login", authFeedback = "";
+  var authMode = "login", authFeedback = "", authRedirectDiagnostic = "";
 
   // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
   // A classificação não altera enunciados, alternativas, respostas, explicações nem a ordem dos exames.
@@ -42,71 +42,52 @@
 
   function iniciarAuth() {
     var config = A.firebase;
-    if (!window.firebase || !config || !config.apiKey || !config.authDomain ||
-        !config.projectId || !config.appId) {
-      authReady = true;
-      authAvailable = false;
-      return Promise.resolve();
+    if (!window.firebase || !config || !config.apiKey || !config.authDomain || !config.projectId || !config.appId) {
+      authReady = true; authAvailable = false; authFeedback = "A configuração do Firebase está incompleta."; return Promise.resolve();
     }
     try {
       firebaseApp = window.firebase.apps.length ? window.firebase.app() : window.firebase.initializeApp(config);
-      firebaseAuth = window.firebase.auth();
-      firestoreDb = window.firebase.firestore();
-      firebaseAuth.languageCode = "pt";
-      authAvailable = true;
+      firebaseAuth = window.firebase.auth(); firestoreDb = window.firebase.firestore(); firebaseAuth.languageCode = "pt"; authAvailable = true;
       return firebaseAuth.setPersistence(window.firebase.auth.Auth.Persistence.LOCAL).then(function () {
-        return new Promise(function (resolve) {
+        // Recuperar o resultado OAuth antes de activar o observador e a navegação inicial.
+        var resultadoRedirect;
+        try { resultadoRedirect = firebaseAuth.getRedirectResult(); } catch (erroRedirect) { resultadoRedirect = Promise.reject(erroRedirect); }
+        return Promise.resolve(resultadoRedirect).catch(function (error) {
+          authFeedback = mensagemAuth(error, "Não foi possível concluir o acesso com Google."); authRedirectDiagnostic = detalheTecnicoAuth(error);
+          console.error("Falha ao recuperar o redireccionamento Google:", error); return null;
+        }).then(function () { return new Promise(function (resolve) {
           var initialised = false;
           firebaseAuth.onAuthStateChanged(function (user) {
             var uidAnterior = authUser && authUser.uid;
             if (!user || (uidAnterior && uidAnterior !== user.uid)) authDisplayName = "";
-            if (uidAnterior && (!user || uidAnterior !== user.uid)) {
-              estado = null;
-              pararRelogio();
-              app.innerHTML = "<p>A carregar...</p>";
-            }
-            authUser = user || null;
-            if (authUser) migrarCacheLegadoParaConta(authUser);
-            authReady = true;
-            renderConta();
+            if (uidAnterior && (!user || uidAnterior !== user.uid)) { estado = null; pararRelogio(); app.innerHTML = "<p>A carregar...</p>"; }
+            authUser = user || null; if (authUser) migrarCacheLegadoParaConta(authUser); authReady = true; renderConta();
             if (authUser) {
-              sincronizarPerfil(authUser).catch(function (error) {
-                console.warn("Perfil Firebase ainda não sincronizado:", error && error.code);
-              });
+              var uidActual = authUser.uid;
+              sincronizarPerfil(authUser).catch(function (error) { console.warn("Perfil Firebase ainda não sincronizado:", error && error.code); });
               carregarSubscricao(authUser).then(function () {
+                if (!authUser || authUser.uid !== uidActual) return;
                 var retomou = retomarExamePendente();
-                if (!retomou && location.hash === "#/entrar") {
-                  location.hash = "#/exames";
-                  if (location.hash === "#/exames") rota();
-                } else if (!retomou) {
-                  rota();
-                }
+                if (!retomou && location.hash === "#/entrar") { location.hash = "#/exames"; if (location.hash === "#/exames") rota(); }
+                else if (!retomou) rota();
               });
-            } else {
-              subscriptionData = null;
-              subscriptionReady = true;
-            }
+            } else { subscriptionData = null; subscriptionReady = true; if (authFeedback && location.hash === "#/entrar") telaAutenticacao(); }
             if (!initialised) { initialised = true; resolve(); }
-          }, function () {
-            authReady = true;
-            authAvailable = false;
-            if (!initialised) { initialised = true; resolve(); }
+          }, function (error) {
+            authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível verificar a sessão Firebase.");
+            authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha no observador de autenticação Firebase:", error);
+            if (location.hash === "#/entrar") telaAutenticacao(); if (!initialised) { initialised = true; resolve(); }
           });
-          firebaseAuth.getRedirectResult().catch(function (error) {
-            authFeedback = mensagemAuth(error, "Não foi possível concluir o acesso com Google.");
-          });
-        });
-      }).catch(function () {
-        authReady = true;
-        authAvailable = false;
+        }); });
+      }).catch(function (error) {
+        authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
+        authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha ao preparar Firebase Authentication:", error); return Promise.resolve();
       });
     } catch (error) {
-      authReady = true;
-      authAvailable = false;
-      return Promise.resolve();
+      authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
+      authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha ao inicializar Firebase Authentication:", error); return Promise.resolve();
     }
   }
-
   function sincronizarPerfil(user, telefone) {
     if (!firestoreDb || !user || !user.uid) return Promise.resolve();
     var perfil = {
@@ -178,6 +159,11 @@
     };
     return mensagens[code] || (error && error.message) || fallback;
   }
+  function detalheTecnicoAuth(error) {
+    var codigo = error && error.code ? String(error.code) : "sem-código";
+    var mensagem = error && error.message ? String(error.message) : "Sem mensagem técnica adicional.";
+    return "Diagnóstico técnico: " + codigo + " — " + mensagem;
+  }
   var authDisplayName = "";
   function renderConta() {
     var el = document.getElementById("conta-utilizador");
@@ -225,6 +211,7 @@
       (registo ? "<label for='auth-confirm-password'>Confirmar palavra-passe</label><input id='auth-confirm-password' name='confirmPassword' type='password' autocomplete='new-password' minlength='8' maxlength='128' required>" : "") +
       "<button class='btn auth-submit' type='submit'>" + (registo ? "Criar conta" : "Entrar") + "</button></form>" +
       (authFeedback ? "<p class='auth-feedback' role='status'>" + esc(authFeedback) + "</p>" : "") +
+      (authRedirectDiagnostic ? "<p class='auth-feedback auth-diagnostic' role='status'>" + esc(authRedirectDiagnostic) + "</p>" : "") +
       (!registo ? "<p><button class='link-button' type='button' data-action='auth-reset'>Esqueci-me da palavra-passe</button></p>" : "") +
       "<p class='auth-alternar'>" + (registo ? "Já tens conta?" : "Ainda não tens conta?") +
       " <button class='link-button' type='button' data-action='auth-mode'>" + (registo ? "Entrar" : "Criar conta") + "</button></p>" +
