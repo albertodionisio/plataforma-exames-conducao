@@ -8,7 +8,7 @@
   var estado = null, timer = null;
   var firebaseApp = null, firebaseAuth = null, firestoreDb = null;
   var authUser = null, authReady = false, authAvailable = false;
-  var subscriptionData = null, subscriptionReady = false;
+  var subscriptionData = null, subscriptionReady = false, subscriptionRequestId = 0;
   var authMode = "login", authFeedback = "", authRedirectDiagnostic = "";
 
   // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
@@ -133,19 +133,24 @@
   }
 
   function carregarSubscricao(user) {
+    // Cada leitura recebe uma geração. Uma resposta antiga nunca pode desbloquear
+    // a interface enquanto a conta actual ainda está a validar a sua subscrição.
+    var pedido = ++subscriptionRequestId;
     subscriptionData = null;
     subscriptionReady = false;
     if (!firestoreDb || !user || !user.uid) {
-      subscriptionData = null;
       subscriptionReady = true;
       return Promise.resolve(null);
     }
-    return firestoreDb.collection("subscriptions").doc(user.uid).get().then(function (snap) {
-      if (authUser && authUser.uid === user.uid) subscriptionData = snap.exists ? snap.data() : null;
+    var uidPedido = user.uid;
+    return firestoreDb.collection("subscriptions").doc(uidPedido).get().then(function (snap) {
+      if (pedido !== subscriptionRequestId || !authUser || authUser.uid !== uidPedido) return subscriptionData;
+      subscriptionData = snap.exists ? snap.data() : null;
       subscriptionReady = true;
       return subscriptionData;
     }).catch(function (error) {
-      if (authUser && authUser.uid === user.uid) subscriptionData = null;
+      if (pedido !== subscriptionRequestId || !authUser || authUser.uid !== uidPedido) return subscriptionData;
+      subscriptionData = null;
       subscriptionReady = true;
       console.warn("Não foi possível carregar a assinatura:", error && error.code);
       return null;
