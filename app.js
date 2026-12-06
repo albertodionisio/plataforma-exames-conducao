@@ -186,6 +186,8 @@
   }
   function textoDiagnosticoRedirect(registo) {
     if (!registo) return "";
+    // Estados de sucesso não são erros: não os mostrar ao utilizador.
+    if (/^(sessao_firebase_confirmada|resultado_google_recuperado|gsi_credencial_recebida)$/.test(registo.etapa)) return "";
     var detalhe = registo.codigo ? " (" + registo.codigo + ")" : "";
     var mensagem = registo.mensagem ? " — " + registo.mensagem : "";
     return "Estado técnico do último acesso Google: " + registo.etapa + detalhe + mensagem;
@@ -773,7 +775,11 @@
       app.innerHTML = "<p>A verificar o plano e a recuperar o exame...</p>";
       return;
     }
-    if (h === "/entrar") return telaAutenticacao();
+    if (h === "/entrar") {
+      // Já com sessão iniciada, o ecrã de login não faz sentido (ex.: botão Voltar do telemóvel).
+      if (authUser) { location.hash = "#/exames"; return; }
+      return telaAutenticacao();
+    }
     if (h === "/exames") return catalogo();
     if (h === "/planos") return planos();
     if (h === "/codigo") return codigoDaEstrada();

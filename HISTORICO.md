@@ -1,3 +1,7 @@
+## Login Google no Chrome do telemóvel — CONFIRMADO pelo dono (2026-12-06)
+
+- O botão oficial Google (GIS) funciona no Chrome Android do dono: entrou com a conta Google. Origem `https://plataforma-exames-conducao.vercel.app` já estava autorizada no cliente OAuth Web (Google Cloud). Correcções de acabamento: com sessão iniciada, `#/entrar` (ex.: botão Voltar) encaminha para `#/exames`; estados técnicos de sucesso (`sessao_firebase_confirmada`, etc.) deixam de aparecer no ecrã de login.
+
 ## Login Google — botão oficial Google Identity Services — IMPLEMENTADA, A CONFIRMAR NO CHROME (2026-12-06)
 
 - Motivo: no Chrome Android do dono o popup fechava o Chrome e o redireccionamento perdia o resultado (storage particionado). Novo botão oficial "Continuar com Google" (GIS) que abre dentro da página e entrega um token ao Firebase (`signInWithCredential`). `config.js`: `googleWebClientId` (ID público do cliente Web do Firebase, não é segredo); `index.html`: script `accounts.google.com/gsi/client`; `app.js`: `prepararBotaoGoogleGsi()` e `aoReceberCredencialGoogle()`. O botão antigo (popup, com redirect se o popup for bloqueado) fica como reserva e só é escondido quando o novo é desenhado. Testes automáticos passam; falta confirmação real no Chrome do dono.
