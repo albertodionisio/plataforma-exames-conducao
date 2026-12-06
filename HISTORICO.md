@@ -8,6 +8,10 @@
 - Limite registado: o semáforo vermelho foi confirmado visualmente; não foi exigido novo exame apenas para observar o verde. A lógica de aprovação e reprovação está coberta pelos testes automatizados.
 - Documentos actualizados: PENDENTE.md, docs/ACOMPANHAMENTO/PLANO-MESTRE.md, docs/ESTADO-ATUAL.md, HISTORICO.md e docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md.
 
+## Correcção de vírgula na pergunta do airbag (Exame 22, pergunta 23) — CONCLUÍDA (2026-12-06)
+
+- "Não e pode causar lesões graves." passou a "Não, e pode causar lesões graves." na alínea A e na explicação de `data/exames/exame22.js`. Visível ao dono como "Exame 51 · Pergunta 15" por causa da mistura/ordem dos exames. Só texto; respostas e imagens inalteradas. Validador: 51 ficheiros, 0 problemas.
+
 ## Sinais de Trânsito — confirmado pelo dono no telemóvel (2026-12-04)
 
 - O dono confirmou que abriu os Sinais de Trânsito no telemóvel, no link verdadeiro, sem nenhum erro. A correcção (páginas em imagens WebP em `public/documentos/sinais/`) fica concluída; nenhuma tarefa pendente associada.

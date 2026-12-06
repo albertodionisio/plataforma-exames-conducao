@@ -407,13 +407,13 @@ window.EXAMES[22] = [
       "src": "public/exames/exame22/exame22_23.jpg"
     },
     "opcoes": [
-      "Não e pode causar lesões graves.",
+      "Não, e pode causar lesões graves.",
       "Sim, o airbag é sempre eficaz.",
       "Sim, sempre que os passageiros estejam sentados correctamente.",
       "Sim, mas apenas para o condutor."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Não e pode causar lesões graves. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Não, e pode causar lesões graves. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
   {
     "numero": 24,
