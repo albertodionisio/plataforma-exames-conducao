@@ -4,6 +4,14 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
+## GER-035 — Rapidez, flexibilidade e consistência transversal
+- Estado: EM VALIDAÇÃO — implementação inicial na `main` em 2026-12-06; commit `3756a11` (código) e `fda9f60` (teste).
+- Princípio do proprietário: navegação, redireccionamentos, autenticação, catálogo, exames, cache e feedback devem ser rápidos e flexíveis, sem sacrificar segurança, exactidão nem consistência.
+- Implementado neste bloco: controlo de geração nas leituras de subscrição Firebase. Uma resposta Firestore atrasada de uma sessão/conta anterior deixa de poder marcar a subscrição actual como pronta nem alterar o acesso; a rota do exame aguarda a validação correspondente ao UID actual.
+- Testes: acrescentadas verificações automatizadas para a geração das leituras e a rejeição de respostas antigas. Aguardar CI e deployment.
+- Falta: auditoria progressiva, baseada em evidência, dos pontos de espera e redireccionamento em autenticação, navegação, carregamento de catálogo/exame, cache e feedback. Corrigir apenas gargalos comprovados, uma tarefa de cada vez; não duplicar GER-023 nem alterar preços, regras de acesso, pagamentos ou conteúdo dos exames.
+- Critério de conclusão: cada optimização tem teste/medição apropriado, sem regressões de segurança, isolamento por UID, estado de subscrição ou recuperação do exame; validação real em navegador quando necessária.
+
 ## GER-023 — Cache individual por UID e cache partilhada da aplicação
 - Estado: IMPLEMENTAÇÃO REFORÇADA NA MAIN — tentativas, histórico e último resultado passam a usar chaves locais separadas pelo UID Firebase; os dados legados sem UID são migrados uma única vez para a primeira conta autenticada. Service Worker, Cache API, cache CDN do Vercel e exclusões de segurança mantidos.
 - Cache individual: fica no navegador/dispositivo, isolada entre contas Firebase no mesmo perfil; não sincroniza entre dispositivos nem substitui cópia de segurança.
