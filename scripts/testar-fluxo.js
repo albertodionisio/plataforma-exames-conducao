@@ -84,7 +84,7 @@ const vm = require("node:vm");
   MathTeste.random=()=>valoresAleatorios.length?valoresAleatorios.shift():0.999999;
   const confirmacoes=[];
   class FakeDate extends Date { static now(){ return agora; } }
-  const authState={user:null,listener:null,calls:[]};
+  const authState={user:null,listener:null,calls:[],lifecycle:[]};
   let emailCheckCalls=0;
   function makeUser(email, verified, providerId) {
     return {uid:email==="segunda@estrada.test"?"uid-segunda":"uid-teste",email,emailVerified:verified,displayName:"Candidato",
@@ -95,8 +95,8 @@ const vm = require("node:vm");
   authState.user=makeUser("candidato@estrada.test",true,"password");
   const fakeAuth={
     setPersistence(){return Promise.resolve();},
-    onAuthStateChanged(fn){authState.listener=fn;queueMicrotask(()=>fn(authState.user));return ()=>{};},
-    getRedirectResult(){return Promise.resolve(null);},
+    onAuthStateChanged(fn){authState.lifecycle.push("onAuthStateChanged");authState.listener=fn;queueMicrotask(()=>fn(authState.user));return ()=>{};},
+    getRedirectResult(){authState.lifecycle.push("getRedirectResult");return Promise.resolve(null);},
     signInWithEmailAndPassword(email,password){
       authState.calls.push({method:"login",email,password});
       authState.user=makeUser(email,true,"password");
@@ -193,6 +193,9 @@ const vm = require("node:vm");
   assert.equal(context.window.EXAMES_DISTRIBUICAO_META.totalPerguntas,1275,
     "A distribuição global deve conter as 1.275 perguntas");
   vm.runInContext(appSource,context);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.deepEqual(authState.lifecycle.slice(0,2),["getRedirectResult","onAuthStateChanged"],
+    "O resultado do redireccionamento OAuth deve ser recuperado antes de activar o observador de sessão");
   async function navegar(destino){
     location.hash=destino;
     await new Promise(resolve=>setImmediate(resolve));
