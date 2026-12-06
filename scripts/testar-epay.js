@@ -43,6 +43,13 @@ for (const [key, value] of Object.entries(envAnterior)) {
   if (value === undefined) delete process.env[key]; else process.env[key] = value;
 }
 
+const envOriginal = process.env.EPAY_SECRET_KEY;
+process.env.EPAY_SECRET_KEY = "sk_test_example_secret_for_unit_tests";
+assert.equal(lib.epayEnvironment(), "sandbox", "a chave de teste deve identificar o ambiente Sandbox");
+process.env.EPAY_SECRET_KEY = "sk_live_example_secret_for_unit_tests";
+assert.equal(lib.epayEnvironment(), "live", "a chave Live deve identificar o ambiente de produção");
+if (envOriginal === undefined) delete process.env.EPAY_SECRET_KEY; else process.env.EPAY_SECRET_KEY = envOriginal;
+
 assert.equal(lib.amountToCents("50"), 5000);
 assert.equal(lib.amountToCents("50.0"), 5000);
 assert.equal(lib.amountToCents("150.00"), 15000);
@@ -58,6 +65,8 @@ const paymentSource = fs.readFileSync(require.resolve("../lib/epay"), "utf8");
 const createSource = fs.readFileSync(require.resolve("../api/payments/create"), "utf8");
 assert.ok(paymentSource.includes('db.collection("subscriptions").doc(accountUid)'), "a assinatura deve ser gravada no UID da conta iniciadora");
 assert.ok(createSource.includes("uid: user.uid, accountUid: user.uid"), "o UID da conta deve ser fixado antes do checkout");
+assert.ok(createSource.includes("providerEnvironment: lib.epayEnvironment()"), "cada transacção deve registar se nasceu em Sandbox ou Live");
+assert.ok(paymentSource.includes('providerEnvironment: current.providerEnvironment || "legacy_unknown"'), "a subscrição deve conservar a origem do pagamento e identificar registos antigos sem origem");
 assert.doesNotMatch(paymentSource, /payment\\.phone|payer\\.phone|customer\\.phone/, "o telefone do pagador não pode determinar a conta beneficiária");
 
 assert.equal(typeof lib.checkoutTransactionId, "function", "a biblioteca deve exportar a função usada pelo endpoint de checkout");
