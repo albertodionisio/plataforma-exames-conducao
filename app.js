@@ -374,33 +374,29 @@
   }
   function entrarComGoogle() {
     if (!authAvailable || !firebaseAuth || A.googleOAuthEnabled !== true) return;
-    // Os URLs por commit mudam a cada publicação e não devem ser usados para OAuth.
     if (redireccionarPreviewGoogleParaAliasEstavel()) return;
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
-    // Em navegadores móveis, o popup pode fechar/minimizar o separador sem
-    // apresentar a escolha da conta. O redirect é o fluxo suportado nesses dispositivos.
+    authFeedback = "A iniciar a autenticação com Google..."; authRedirectDiagnostic = "";
     var userAgent = String(window.navigator && window.navigator.userAgent || "");
     var dispositivoMovel = /Android|iPhone|iPad|iPod|Mobile/i.test(userAgent);
     if (dispositivoMovel) {
       firebaseAuth.signInWithRedirect(provider).catch(function (error) {
         authFeedback = mensagemAuth(error, "Não foi possível iniciar o acesso com Google.");
-        telaAutenticacao();
+        authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha ao iniciar redireccionamento Google:", error); telaAutenticacao();
       });
       return;
     }
-    firebaseAuth.signInWithPopup(provider).then(function (resultado) {
-      concluirAutenticacao(resultado.user);
-    }).catch(function (error) {
+    firebaseAuth.signInWithPopup(provider).then(function (resultado) { concluirAutenticacao(resultado.user); }).catch(function (error) {
       if (error && error.code === "auth/popup-blocked") {
         firebaseAuth.signInWithRedirect(provider).catch(function (redirectError) {
           authFeedback = mensagemAuth(redirectError, "Não foi possível iniciar o acesso com Google.");
-          telaAutenticacao();
+          authRedirectDiagnostic = detalheTecnicoAuth(redirectError); console.error("Falha no redireccionamento Google alternativo:", redirectError); telaAutenticacao();
         });
         return;
       }
       authFeedback = mensagemAuth(error, "Não foi possível iniciar o acesso com Google.");
-      telaAutenticacao();
+      authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha no popup Google:", error); telaAutenticacao();
     });
   }
   function sairDaConta() {
