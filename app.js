@@ -41,6 +41,10 @@
   })();
 
   function iniciarAuth() {
+    var diagnosticoPendente = lerDiagnosticoRedirect();
+    if (diagnosticoPendente && diagnosticoPendente.etapa === "redirect_iniciado") {
+      guardarDiagnosticoRedirect("aplicacao_reaberta_sem_confirmacao_do_retorno");
+    }
     var config = A.firebase;
     if (!window.firebase || !config || !config.apiKey || !config.authDomain || !config.projectId || !config.appId) {
       authReady = true; authAvailable = false; authFeedback = "A configuração do Firebase está incompleta."; return Promise.resolve();
@@ -52,7 +56,11 @@
         // Recuperar o resultado OAuth antes de activar o observador e a navegação inicial.
         var resultadoRedirect;
         try { resultadoRedirect = firebaseAuth.getRedirectResult(); } catch (erroRedirect) { resultadoRedirect = Promise.reject(erroRedirect); }
-        return Promise.resolve(resultadoRedirect).catch(function (error) {
+        return Promise.resolve(resultadoRedirect).then(function (resultado) {
+          if (resultado && resultado.user) guardarDiagnosticoRedirect("resultado_google_recuperado");
+          return resultado;
+        }).catch(function (error) {
+          guardarDiagnosticoRedirect("erro_ao_recuperar_resultado", error);
           authFeedback = mensagemAuth(error, "Não foi possível concluir o acesso com Google."); authRedirectDiagnostic = detalheTecnicoAuth(error);
           console.error("Falha ao recuperar o redireccionamento Google:", error); return null;
         }).then(function () { return new Promise(function (resolve) {
@@ -61,7 +69,9 @@
             var uidAnterior = authUser && authUser.uid;
             if (!user || (uidAnterior && uidAnterior !== user.uid)) authDisplayName = "";
             if (uidAnterior && (!user || uidAnterior !== user.uid)) { estado = null; pararRelogio(); app.innerHTML = "<p>A carregar...</p>"; }
-            authUser = user || null; if (authUser) migrarCacheLegadoParaConta(authUser); authReady = true; renderConta();
+            authUser = user || null;
+            if (authUser) { guardarDiagnosticoRedirect("sessao_firebase_confirmada"); migrarCacheLegadoParaConta(authUser); }
+            authReady = true; renderConta();
             if (authUser) {
               var uidActual = authUser.uid;
               sincronizarPerfil(authUser).catch(function (error) { console.warn("Perfil Firebase ainda não sincronizado:", error && error.code); });
@@ -164,6 +174,22 @@
     var mensagem = error && error.message ? String(error.message) : "Sem mensagem técnica adicional.";
     return "Diagnóstico técnico: " + codigo + " — " + mensagem;
   }
+  var AUTH_REDIRECT_DIAG_KEY = "estrada.oauth.redirect-diagnostic.v1";
+  function guardarDiagnosticoRedirect(etapa, error) {
+    try {
+      var registo = { etapa: etapa, instante: new Date().toISOString(), codigo: error && error.code ? String(error.code) : "", mensagem: error && error.message ? String(error.message).slice(0, 240) : "" };
+      localStorage.setItem(AUTH_REDIRECT_DIAG_KEY, JSON.stringify(registo));
+    } catch (e) {}
+  }
+  function lerDiagnosticoRedirect() {
+    try { var valor = localStorage.getItem(AUTH_REDIRECT_DIAG_KEY); return valor ? JSON.parse(valor) : null; } catch (e) { return null; }
+  }
+  function textoDiagnosticoRedirect(registo) {
+    if (!registo) return "";
+    var detalhe = registo.codigo ? " (" + registo.codigo + ")" : "";
+    var mensagem = registo.mensagem ? " — " + registo.mensagem : "";
+    return "Estado técnico do último acesso Google: " + registo.etapa + detalhe + mensagem;
+  }
   var authDisplayName = "";
   function renderConta() {
     var el = document.getElementById("conta-utilizador");
@@ -212,6 +238,7 @@
       "<button class='btn auth-submit' type='submit'>" + (registo ? "Criar conta" : "Entrar") + "</button></form>" +
       (authFeedback ? "<p class='auth-feedback' role='status'>" + esc(authFeedback) + "</p>" : "") +
       (authRedirectDiagnostic ? "<p class='auth-feedback auth-diagnostic' role='status'>" + esc(authRedirectDiagnostic) + "</p>" : "") +
+      (textoDiagnosticoRedirect(lerDiagnosticoRedirect()) ? "<p class='auth-feedback auth-diagnostic' role='status'>" + esc(textoDiagnosticoRedirect(lerDiagnosticoRedirect())) + "</p>" : "") +
       (!registo ? "<p><button class='link-button' type='button' data-action='auth-reset'>Esqueci-me da palavra-passe</button></p>" : "") +
       "<p class='auth-alternar'>" + (registo ? "Já tens conta?" : "Ainda não tens conta?") +
       " <button class='link-button' type='button' data-action='auth-mode'>" + (registo ? "Entrar" : "Criar conta") + "</button></p>" +
@@ -381,7 +408,9 @@
     var userAgent = String(window.navigator && window.navigator.userAgent || "");
     var dispositivoMovel = /Android|iPhone|iPad|iPod|Mobile/i.test(userAgent);
     if (dispositivoMovel) {
+      guardarDiagnosticoRedirect("redirect_iniciado");
       firebaseAuth.signInWithRedirect(provider).catch(function (error) {
+        guardarDiagnosticoRedirect("erro_ao_iniciar_redirect", error);
         authFeedback = mensagemAuth(error, "Não foi possível iniciar o acesso com Google.");
         authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha ao iniciar redireccionamento Google:", error); telaAutenticacao();
       });
