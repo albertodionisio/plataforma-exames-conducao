@@ -77,7 +77,12 @@ assert.ok(frontendSource.includes("function estadoDaAssinatura(assinatura, uid)"
 assert.ok(frontendSource.includes('"Mudar para " + nomeDestino'), "os cartões devem apresentar a acção de mudança quando existe plano activo");
 assert.ok(frontendSource.includes('acao.textContent = estado === "EM CARÊNCIA" ? "Plano em carência" : "Plano activo"'), "o cartão do plano activo deve indicar o seu estado");
 assert.deepEqual(Object.keys(lib.PLANS).sort(), ["monthly_basic","monthly_full","weekly_basic","weekly_full"].sort());
-assert.equal(lib.PLANS.weekly_basic.amount, 50);
+assert.equal(lib.PLANS.weekly_basic.amount, 1, "O Semanal Básico deve cobrar 1 MT durante o teste público ePay");
+assert.equal(lib.PLANS.weekly_basic.days, 7, "O teste de 1 MT mantém os sete dias do Semanal Básico");
+assert.equal(lib.PLANS.weekly_basic.exams, 25, "O teste de 1 MT mantém o acesso aos Exames 1–25");
+const configSource = fs.readFileSync(require.resolve("../config.js"), "utf8");
+assert.match(configSource, /nome: "Semanal Básico", preco: "1 MT", validade: "7 dias", exames: "25"/,
+  "o preço público apresentado deve corresponder ao valor cobrado no servidor");
 assert.equal(lib.PLANS.weekly_full.amount, 80);
 assert.equal(lib.PLANS.monthly_basic.amount, 80);
 assert.equal(lib.PLANS.monthly_basic.graceDays, 5);
