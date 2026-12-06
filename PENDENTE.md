@@ -5,7 +5,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## Geral (GER-)
 
 ## GER-035 — Rapidez, flexibilidade e consistência transversal
-- Estado: EM VALIDAÇÃO — implementação inicial na `main` em 2026-12-06; commit `3756a11` (código) e `fda9f60` (teste).
+- Estado: EM VALIDAÇÃO — implementação inicial na `main` em 2026-12-06; commit `3756a11` (código) e `5f6abce` (teste aprovado).
 - Princípio do proprietário: navegação, redireccionamentos, autenticação, catálogo, exames, cache e feedback devem ser rápidos e flexíveis, sem sacrificar segurança, exactidão nem consistência.
 - Implementado neste bloco: controlo de geração nas leituras de subscrição Firebase. Uma resposta Firestore atrasada de uma sessão/conta anterior deixa de poder marcar a subscrição actual como pronta nem alterar o acesso; a rota do exame aguarda a validação correspondente ao UID actual.
 - Testes: acrescentadas verificações automatizadas para a geração das leituras e a rejeição de respostas antigas. Aguardar CI e deployment.
