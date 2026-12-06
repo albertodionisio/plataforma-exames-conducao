@@ -40,7 +40,7 @@ Os valores abaixo são os definidos no código actual da `main`; alterações co
 
 | Código | Plano | Valor | Duração | Carência |
 |---|---|---:|---:|---:|
-| `weekly_basic` | Semanal Básico | 50 MT | 7 dias | 0 dias |
+| `weekly_basic` | Semanal Básico | **1 MT (teste público temporário)** | 7 dias | 0 dias |
 | `weekly_full` | Semanal Completo | 80 MT | 7 dias | 0 dias |
 | `monthly_basic` | Mensal Básico | 80 MT | 30 dias | 5 dias |
 | `monthly_full` | Mensal Completo | 150 MT | 30 dias | 5 dias |
@@ -73,3 +73,8 @@ Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagen
 - O callback individual e a consulta de estado são o fluxo principal; webhook geral é opcional.
 - A chave de idempotência é persistida por plano durante a sessão. Se a criação falhar, o retry reutiliza a mesma referência; pedidos presos em `creating` por mais de 2 minutos podem ser retomados com a mesma chave. A chave é limpa quando o estado consultado confirma activação, falha ou cancelamento.
 - Não declarar pagamentos comerciais activos enquanto o ambiente live não estiver configurado, auditado e autorizado.
+
+
+## Teste público temporário em produção — 06/12/2026
+
+Por autorização expressa do proprietário, o `weekly_basic` está temporariamente configurado para cobrar **1 MT** através da chave ePay Live, mantendo 7 dias de validade e acesso aos Exames 1–25. O valor apresentado em `config.js` e o valor cobrado em `lib/epay.js` devem permanecer sincronizados. O preço normal aprovado continua a ser **50 MT** e deve ser reposto imediatamente após o proprietário confirmar a entrada do pagamento real e a activação da subscrição. Durante este teste, o preço de 1 MT está visível e disponível a todos os utilizadores; qualquer compra poderá ser liquidada por apenas 1 MT. Não esquecer de restaurar ambos os ficheiros e os testes para 50 MT.
