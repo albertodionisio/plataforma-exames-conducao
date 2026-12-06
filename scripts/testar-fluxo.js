@@ -597,10 +597,10 @@ const vm = require("node:vm");
   assert.ok(app.innerHTML.includes("Continuar com Google"),"O botão Google deve estar disponível quando OAuth está activado");
   app.click("auth-google");
   await new Promise(resolve=>setImmediate(resolve));
-  assert.ok(authState.calls.some(c=>c.method==="google-redirect" && c.provider==="google"),
-    "Em Android, o botão Google deve iniciar autenticação por redireccionamento, sem popup");
-  assert.ok(!authState.calls.some(c=>c.method==="google"),
-    "Em Android, o fluxo Google não deve tentar abrir uma janela popup");
+  assert.ok(authState.calls.some(c=>c.method==="google" && c.provider==="google"),
+    "Em Android, o botão Google deve usar o popup, como nos Preview que o dono validou");
+  assert.ok(!authState.calls.some(c=>c.method==="google-redirect"),
+    "Em Android, o redireccionamento só é usado se o popup for bloqueado");
   window.navigator.userAgent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)";
   app.click("auth-google");
   await new Promise(resolve=>setImmediate(resolve));

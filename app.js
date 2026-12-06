@@ -405,17 +405,6 @@
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
     authFeedback = "A iniciar a autenticação com Google..."; authRedirectDiagnostic = "";
-    var userAgent = String(window.navigator && window.navigator.userAgent || "");
-    var dispositivoMovel = /Android|iPhone|iPad|iPod|Mobile/i.test(userAgent);
-    if (dispositivoMovel) {
-      guardarDiagnosticoRedirect("redirect_iniciado");
-      firebaseAuth.signInWithRedirect(provider).catch(function (error) {
-        guardarDiagnosticoRedirect("erro_ao_iniciar_redirect", error);
-        authFeedback = mensagemAuth(error, "Não foi possível iniciar o acesso com Google.");
-        authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha ao iniciar redireccionamento Google:", error); telaAutenticacao();
-      });
-      return;
-    }
     firebaseAuth.signInWithPopup(provider).then(function (resultado) { concluirAutenticacao(resultado.user); }).catch(function (error) {
       if (error && error.code === "auth/popup-blocked") {
         firebaseAuth.signInWithRedirect(provider).catch(function (redirectError) {

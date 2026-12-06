@@ -1,3 +1,8 @@
+## Login Google no telemóvel — voltou ao popup (como nos Preview) — CONCLUÍDA (2026-12-06)
+
+- Pedido do dono: usar a mesma lógica de login dos Preview. No telemóvel (Android/Chrome) o redireccionamento introduzido em 2026-12-05 falhava: o site voltava do Google sem resultado (diagnóstico "aplicacao_reaberta_sem_confirmacao_do_retorno") e o dono era devolvido ao login. `entrarComGoogle()` em `app.js` volta a usar `signInWithPopup` em todos os dispositivos; o redireccionamento só é usado se o popup for bloqueado (`auth/popup-blocked`). Diagnóstico técnico mantido. `scripts/testar-fluxo.js` actualizado (Android passa a esperar popup). Validadores: testar-fluxo OK; 51 exames, 0 problemas.
+- A confirmar pelo dono no Chrome do telemóvel, fora de qualquer aplicação (não abrir pelo chat/WhatsApp) e, se possível, sem VPN.
+
 ## FE-015 / GER-034 — Validação dos planos, tentativas e fluxo completo — CONCLUÍDA (2026-12-05)
 
 - Validação automatizada dos planos e do fluxo: Free (Exames 1–3), Básicos (1–25) e Completos (1–51), incluindo compatibilidade com subscrições legadas de 50 exames, limites, estado da subscrição e isolamento por UID.
