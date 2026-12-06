@@ -47,7 +47,8 @@ module.exports = async function createPayment(req, res) {
         // A conta destinatária é fixada antes do checkout; o pagador pode ser terceiro.
         uid: user.uid, accountUid: user.uid, planCode: body.planCode, planName: plan.name, exams: plan.exams,
         amount: plan.amount.toFixed(2), currency: "MZN", durationDays: plan.days, graceDays: plan.graceDays,
-        status: "creating", provider: "epay", externalReference, idempotencyKey,
+        status: "creating", provider: "epay", providerEnvironment: lib.epayEnvironment(),
+        externalReference, idempotencyKey,
         createdAt: lib.serverTimestamp(), updatedAt: lib.serverTimestamp()
       });
       return { existing: false, retry: false };
