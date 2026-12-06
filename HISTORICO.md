@@ -1,3 +1,7 @@
+## Plano mestre — Fase 3 actualizada (2026-12-06)
+
+- Etapa 3.1: login Google confirmado no Chrome Android; regras Firestore reais confirmadas idênticas às da `main`. Etapa 3.3: pagamento Sandbox comprovado visualmente pelo dono; falta só a prova de repetição (retry). Etapa 3.4: regras Firestore já publicadas; ePay Live continua bloqueada por credenciais/autorização. Etapa 3.2 (sincronizar exames entre dispositivos) escolhida como próxima de programação.
+
 ## Login Google no Chrome do telemóvel — CONFIRMADO pelo dono (2026-12-06)
 
 - O botão oficial Google (GIS) funciona no Chrome Android do dono: entrou com a conta Google. Origem `https://plataforma-exames-conducao.vercel.app` já estava autorizada no cliente OAuth Web (Google Cloud). Correcções de acabamento: com sessão iniciada, `#/entrar` (ex.: botão Voltar) encaminha para `#/exames`; estados técnicos de sucesso (`sessao_firebase_confirmada`, etc.) deixam de aparecer no ecrã de login.

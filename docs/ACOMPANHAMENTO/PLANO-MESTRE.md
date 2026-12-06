@@ -120,12 +120,14 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 **Estado: IMPLEMENTADA; validação operacional contínua**
 
 - Firebase Authentication e perfil mínimo Firestore estão implementados; Google, email/palavra-passe e telefone/palavra-passe sem SMS foram testados conforme documentação.
+- **Actualização 06/12/2026:** login Google confirmado pelo proprietário no Chrome Android (botão oficial Google Identity Services, commit `ddc0566`; correcções de acabamento `19ac480`). Regras Firestore reais confirmadas pelo proprietário na consola Firebase: o texto publicado é idêntico a `firestore.rules` da `main` (86 linhas).
 - **Como executar:** antes de cada Preview, confirmar domínio estável autorizado em `docs/firebase/README.md`; testar registo/login/recuperação no ambiente permitido; não expor credenciais.
 - **Critério de saída:** testes de autenticação e regras no Emulator aprovados e documentação alinhada.
 
 ### Etapa 3.2 — Decidir e implementar sincronização multi-dispositivo de tentativas
 **Estado: POR FAZER**
 
+- **Próxima etapa de programação da Fase 3 (escolhida pelo proprietário em 06/12/2026).**
 - O estado de exame permanece local no browser; existe estrutura e regras preparadas, mas não existe endpoint Admin para sincronizar tentativas/resultados.
 - **Como executar:** definir contrato de sincronização e conflitos; implementar endpoint seguro com Firebase Admin; limitar acesso por UID; testar isolamento, recuperação e concorrência; documentar retenção e falhas.
 - **Critério de saída:** um utilizador consegue retomar o seu exame em outro dispositivo sem aceder aos dados de terceiros; testes de segurança e recuperação aprovados.
@@ -134,6 +136,7 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 **Estado: IMPLEMENTADA; falta novo teste manual Sandbox**
 
 - Backend, callback HMAC, associação ao UID e idempotência têm testes automatizados.
+- **Actualização 06/12/2026:** o proprietário comprovou visualmente um pagamento de teste de ponta a ponta no Sandbox e o acesso ao plano Completo (51 exames). Falta apenas a prova de repetição/retry sem cobrança nem extensão duplicada, com logs sem segredos. As chaves de teste já estão colocadas em Production no Vercel; para o Live só se trocam os valores.
 - **Como executar:** com autorização para um pagamento de teste, repetir o checkout após falha/retry e confirmar que não cria cobrança nem extensão duplicada; verificar activação do plano correcto.
 - **Critério de saída:** prova manual Sandbox e logs sem exposição de segredos.
 
@@ -141,7 +144,7 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 **Estado: BLOQUEADO POR AUTORIZAÇÃO/REQUISITOS EXTERNOS**
 
 - Confirmar requisitos comerciais, credenciais Live, callback, moeda, valores, reconciliação e procedimento de reembolso/apoio.
-- Publicar regras Firestore reais apenas após revisão e autorização expressa.
+- Regras Firestore reais: **já publicadas e verificadas em 06/12/2026** (idênticas a `firestore.rules`). Qualquer alteração futura às regras exige nova revisão e autorização expressa.
 - Activar ePay Live e testar dinheiro real apenas com autorização expressa.
 - **Critério de saída:** checklist de produção aprovada pelo proprietário; nunca confundir Sandbox com Live.
 
