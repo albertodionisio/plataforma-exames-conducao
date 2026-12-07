@@ -1,3 +1,7 @@
+## Guarda automática contra imagens de sinais cortadas — CONCLUÍDA (2026-12-07)
+
+- Novo `scripts/testar-imagens-sinais.py`, ligado ao CI (`validar-exames.yml`): percorre as 756 referências de imagem dos 51 exames e falha se um ficheiro faltar ou se um sinal (`public/sinais/`) tiver pixéis escuros colados a uma borda (sinal cortado). Excepção: D62 (recorte próprio em CSS). Primeira execução apanhou mais uma imagem cortada, `M7-M8-paragem-obrigatoria-e-avance.png`, refeita do PDF. Resultado actual: 142 imagens de sinais verificadas, nenhuma cortada ou em falta.
+
 ## Imagens de sinais cortadas nos exames — CORRIGIDAS (2026-12-06/07)
 
 - Problema visto pelo dono (Exame 2 · pergunta 20): a imagem do sinal D64 aparecia cortada em baixo. Auditoria de `public/sinais/*-600dpi.png`: 34 sinais usados nos exames estavam cortados, com legenda a mais ou (D12, D68) com o sinal errado. Todos foram voltados a extrair do PDF oficial (`public/documentos/sinais-de-transito-otimizado.pdf`) a 600 DPI, com o contorno completo, sem legenda e com margem branca. Ferramenta: `scripts/reextrair-sinais-cortados.py` (correspondência da imagem na página, componente ligado, render a 600 DPI). D12 (túnel), D79 (passagem de nível sem guarda) e E27 (voltar à direita) foram acertados à mão. D62 não foi tocado (usa recorte próprio em CSS).

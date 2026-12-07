@@ -12,6 +12,8 @@ on:
       - 'public/cache-manager.js'
       - 'service-worker.js'
       - 'scripts/testar-documentos.js'
+      - 'scripts/testar-imagens-sinais.py'
+      - 'public/sinais/**'
       - 'public/assinaturas/**'
       - 'scripts/testar-distribuicao-global.js'
       - 'scripts/auditar-estilo.js'
@@ -37,6 +39,8 @@ on:
       - 'scripts/auditar-estilo.js'
       - 'scripts/auditar-duplicacoes-exames.js'
       - 'scripts/testar-documentos.js'
+      - 'scripts/testar-imagens-sinais.py'
+      - 'public/sinais/**'
       - 'original/referencia/*.pdf'
       - 'index.html'
       - 'styles.css'
@@ -81,3 +85,7 @@ jobs:
         run: node scripts/auditar-duplicacoes-exames.js
       - name: Testar barra inferior e PDFs de consulta
         run: node scripts/testar-documentos.js
+      - name: Garantir que nenhuma imagem de sinal está cortada ou em falta
+        run: |
+          pip install pillow
+          python3 scripts/testar-imagens-sinais.py
