@@ -1,3 +1,8 @@
+## Imagens de sinais cortadas nos exames — CORRIGIDAS (2026-12-06/07)
+
+- Problema visto pelo dono (Exame 2 · pergunta 20): a imagem do sinal D64 aparecia cortada em baixo. Auditoria de `public/sinais/*-600dpi.png`: 34 sinais usados nos exames estavam cortados, com legenda a mais ou (D12, D68) com o sinal errado. Todos foram voltados a extrair do PDF oficial (`public/documentos/sinais-de-transito-otimizado.pdf`) a 600 DPI, com o contorno completo, sem legenda e com margem branca. Ferramenta: `scripts/reextrair-sinais-cortados.py` (correspondência da imagem na página, componente ligado, render a 600 DPI). D12 (túnel), D79 (passagem de nível sem guarda) e E27 (voltar à direita) foram acertados à mão. D62 não foi tocado (usa recorte próprio em CSS).
+- Nomes de ficheiros e referências nos exames inalterados. Testes e validador passam. A rever pelo dono no telemóvel: Exame 2 pergunta 20, e as perguntas com A1, A8, D1, D12, D68, E1–E50, G1, G26, G27, G86.
+
 ## 2026-12-06 — Teste público temporário ePay Live a 1 MT
 - Por autorização expressa do proprietário, o Semanal Básico ficou temporariamente com preço público de 1 MT para testar uma cobrança real e a activação automática.
 - O backend mantém os benefícios normais do plano: 7 dias, 0 dias de carência e Exames 1–25. Os restantes planos não foram alterados.
