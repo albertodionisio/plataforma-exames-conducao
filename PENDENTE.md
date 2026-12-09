@@ -7,6 +7,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## GER-038 — Fase 5.1: estratégia de empacotamento Android
 - Estado: EM CURSO — Claude-4 — 2026-12-09 13:15 UTC+02 — ficheiros: docs/android/ (novo), manifest.webmanifest (só se aprovado), docs/ACOMPANHAMENTO/PLANO-MESTRE.md — último sinal: 2026-12-09 13:15 UTC+02
 - Pedido: Plano Mestre, etapa 5.1 — escolher e documentar como empacotar o site como aplicação Android sem duplicar a lógica dos exames.
+- Parcial (2026-12-09): proposta escrita em `docs/android/ESTRATEGIA-EMPACOTAMENTO.md` (recomenda TWA); falta aprovação do dono às 4 decisões listadas no documento.
 - Pronto quando: decisão técnica documentada (opções, riscos, custos, login Google, pagamentos, orientação, actualização) e aprovada pelo dono antes de qualquer implementação de grande alcance.
 - Cuidados: sem custos, contas de loja ou assinaturas criadas sem aprovação do dono; não tocar em exames, preços nem pagamentos.
 
