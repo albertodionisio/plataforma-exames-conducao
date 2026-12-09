@@ -432,7 +432,7 @@ window.EXAMES[26] = [
     ],
     "correta": 0,
     "explicacao": "Dentro das localidades, os sinais sonoros só devem ser usados em caso de manifesta necessidade. O seu uso pode ser proibido em zonas onde o trânsito é regulado por agentes da autoridade ou por sinalização luminosa. Base legal: artigo 24.º, n.º 4, do Código da Estrada."
-  }
+  },
   {
     "numero": 25,
     "tema": "Circulação e manobras",
