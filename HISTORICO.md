@@ -689,7 +689,7 @@
 
 - Comparadas as fotografias APK E17Q11 e E26Q24: ambas mostram uma avenida urbana congestionada e um agente regulador do trânsito; os ficheiros originais foram preservados.
 - E17Q11 permanece canónica sobre moderação da velocidade dentro das localidades, especialmente em vias marginadas por edificações (chave B).
-- E26Q24 foi reformulada para avaliar a prevalência das ordens dos agentes reguladores sobre sinais e regras gerais, com resposta A, conforme artigo 14.º, n.º 3, do Código da Estrada.
+- E26Q24 foi reformulada para avaliar o uso excepcional dos sinais sonoros dentro das localidades, em zonas reguladas por agentes, com resposta A, conforme artigo 24.º, n.º 4, do Código da Estrada.
 - Actualizados os mapas dos Exames 17 e 26 e o relatório de duplicações. Restam 25 grupos de duplicação confirmada e a correcção específica de E20Q17.
 - Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
 
