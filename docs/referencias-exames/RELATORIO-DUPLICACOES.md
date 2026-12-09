@@ -166,3 +166,73 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 - **71 não significa 71 casos ainda por resolver.** A lista automática inclui pares já diferenciados ou classificados manualmente. A contagem de pendências reais deve ser obtida reconciliando os 71 pares actuais, um a um, com as decisões documentadas acima; não se deve manter a contagem antiga de 80 nem a contagem intermédia de 106 como se fossem actuais.
 - A auditoria estrutural do mesmo run validou 51 ficheiros e 0 problemas. O auditor de estilo continua a produzir indicadores de triagem (referências normativas no texto, enunciados curtos e comprimento das alternativas); estes indicadores não substituem a leitura pedagógica e jurídica de cada pergunta.
 - Não foram alteradas imagens nem sinais nesta reconciliação. DADOS-079, DADOS-080 e a validação visual de DADOS-082 continuam adiadas para o final da Fase 2.
+
+
+## Reconciliação manual da auditoria executada na main — 09-12-2026
+
+### Base actual e validade do CI
+
+- Workflow Validar exames, run 48280447606, branch main, HEAD 941048c62451d0414ebdcd5967a211589bc90aa1, conclusão SUCCESS.
+- A execução leu 51 ficheiros e 1.275 perguntas; encontrou zero perguntas com enunciado e quatro alternativas exactamente iguais.
+- O auditor emitiu 71 candidatos na lista principal. Destes, 70 pares pertencem exclusivamente aos Exames 1–30, âmbito da DADOS-086; o par E33Q4/E39Q18 pertence aos Exames 31–51 e fica fora desta reserva. A lista secundária assinalou ainda seis pares adicionais que cruzam Exames 1–30 com 31–51; ficam para reconciliação na tarefa correspondente, sem os misturar na contagem da DADOS-086.
+- O run anterior 47112747125 foi executado na branch feat/firebase-full-migration; a referência válida para o estado actual é agora o run 48280447606 da main.
+
+### Resultado da classificação dos 70 candidatos da DADOS-086
+
+A comparação foi feita entre enunciado, alternativas, chave, explicação, tema e imagem disponível. A semelhança lexical, por si só, não foi usada como prova.
+
+**Duplicações confirmadas — 32 pares agrupados em 24 grupos:**
+
+1. E9Q24 / E14Q4 / E19Q13 — substituição de sinais sonoros por luminosos durante a noite, dentro das localidades.
+2. E21Q4 / E27Q10 — mesma situação de ultrapassagem no cruzamento; imagens praticamente iguais e mesmas alternativas/conclusão.
+3. E17Q11 / E26Q24 — precaução de moderar a velocidade dentro das localidades.
+4. E17Q9 / E27Q5 — utilização de luzes de cruzamento com o veículo estacionado durante a noite.
+5. E3Q24 / E22Q16 / E30Q16 — prevalência das ordens do agente sobre sinais luminosos de qualquer cor.
+6. E19Q2 / E20Q16 — sinal A19 de congestionamento; mesmo significado e mesma imagem oficial.
+7. E13Q4 / E29Q22 — sinal A69, cancela motorizada à direita.
+8. E18Q3 / E19Q17 — sinal E37, restrição de peso por eixo múltiplo superior a 10 t.
+9. E14Q16 / E26Q22 — mesma imagem e significado de baia direccional para a direita.
+10. E16Q2 / E19Q11 — mesma fotografia/gesto do agente e mesma resposta (avançar o tráfego que vem da esquerda).
+11. E15Q10 / E17Q15 / E20Q2 — forma segura/legal de efectuar carga e descarga na via pública.
+12. E11Q11 / E23Q17 — inversão do sentido de marcha sem prejudicar o trânsito.
+13. E17Q10 / E21Q8 — efeitos comuns da fadiga ao volante.
+14. E3Q20 / E19Q8 — execução da marcha-atrás.
+15. E18Q16 / E23Q1 — classificação do sinal triangular A1 como sinal temporário de perigo.
+16. E22Q15 / E27Q17 — mesma imagem de linha branca dupla e mesma regra de circulação.
+17. E6Q17 / E21Q23 / E27Q22 — conduta perante feridos graves quando o condutor não sabe prestar auxílio.
+18. E19Q9 / E26Q16 — comportamento perante uma fila da esquerda que circula mais rapidamente.
+19. E3Q16 / E30Q4 — utilização das luzes de cruzamento durante a noite perante outros veículos.
+20. E18Q18 / E24Q6 — utilização das luzes de perigo perante obstáculo imprevisto que obriga a reduzir subitamente a velocidade.
+21. E3Q11 / E22Q7 — condução de automóvel ligeiro com reboque usando carta da categoria B, dentro do limite de 750 kg.
+22. E15Q15 / E30Q24 — transporte de bebé ao colo/nos braços com o veículo em circulação.
+23. E14Q1 / E27Q13 — mesma situação ilustrada e mesma resposta sobre berma baixa à direita.
+24. E16Q10 / E27Q15 — mesma imagem de cruzamento com os mesmos dois veículos e mesma prioridade.
+
+Os grupos acima representam confirmações de duplicação, não alterações já efectuadas aos exames. A reformulação de cada pergunta secundária exige consulta da origem APK e actualização do respectivo mapa, preservando a rastreabilidade e a ordem original das alternativas.
+
+**Distinções/falsos positivos confirmados — 34 pares:**
+
+- E26Q11/E28Q9; E26Q11/E29Q16; E28Q9/E29Q16; E16Q2/E27Q7; E19Q11/E27Q7; E26Q11/E27Q7; E27Q7/E28Q9; E16Q2/E29Q16; E23Q16/E29Q16; E23Q16/E27Q7; E27Q7/E29Q16 — gestos e direcções de circulação diferentes do agente regulador; as imagens foram comparadas. A única duplicação visual deste conjunto é E16Q2/E19Q11, já classificada acima.
+- E9Q21/E11Q13 — sinais diferentes: proibição de inversão do sentido de marcha vs proibição de mudança de direcção.
+- E29Q2/E30Q5 — sinais diferentes: paragem e estacionamento proibidos vs estacionamento proibido.
+- E17Q17/E20Q4/E20Q20; E9Q8/E20Q4; E9Q8/E20Q20; E9Q14/E20Q4; E9Q14/E20Q20; E9Q8/E17Q17; E9Q14/E17Q17 — limites de velocidade de categorias diferentes (motociclo com carro, ciclomotor/quadriciclo, ligeiro de passageiros, pesado de passageiros e ligeiro de mercadorias com reboque).
+- E21Q21/E29Q15 — ligar o indicador antes de iniciar a manobra vs desligá-lo depois de mudar de via.
+- E26Q14/E27Q12/E24Q22 — sinais oficiais distintos (reserva de caça J28, reserva florestal J17 e hospital J80).
+- E22Q2/E28Q8 — sinais G62 e G63 diferentes: área reservada para veículos de emergência vs parque de estacionamento para veículos de emergência.
+- E26Q20/E27Q17 e E22Q15/E26Q20 — marcações rodoviárias/imagens diferentes; E26Q20 mostra uma linha simples, ao passo que E22Q15/E27Q17 partilham a imagem da linha dupla.
+- E15Q24/E18Q8 — limites para automóveis ligeiros sem reboque dentro das localidades vs ligeiros com reboque fora das localidades.
+- E11Q18/E13Q24 e E13Q24/E20Q12 — classes de veículos e/ou contexto de circulação diferentes (ciclomotores/quadriciclos vs motociclos; dentro vs fora das localidades).
+- E24Q25/E27Q16 — proibição de parar/estacionar junto a passagem de peões vs imobilização para protestar/interromper o trânsito.
+- E1Q23/E18Q8 — pesado de passageiros vs ligeiro com reboque.
+- E25Q13/E26Q3 — idade mínima da categoria B vs subcategoria A1.
+
+**Quatro pares ficam pendentes de evidência adicional:**
+
+- E14Q24/E20Q17 — mesma competência sobre risco rodoviário dos jovens, mas E20Q17 tem uma alternativa contraditória («Não, normalmente fazem uma avaliação incorrecta dos riscos») assinalada como correcta. Exige revisão da chave e da fonte antes de fechar a classificação.
+- E20Q24/E28Q25 — ambas abordam paragem/estacionamento fora das localidades; falta comparar a fonte legal e o âmbito exacto de cada regra.
+- E1Q21/E14Q12 — enunciados genéricos sobre sinais; falta recuperar/confirmar a imagem exacta de E1Q21.
+- E1Q4/E9Q25 — enunciados genéricos sobre sinais de informação; falta recuperar/confirmar a imagem exacta de E1Q4.
+
+### Próxima acção
+
+A lista principal da DADOS-086 fica reconciliada em 70 pares: 32 pares de duplicação agrupados em 24 grupos, 34 distinções/falsos positivos e quatro pendências de evidência. Ainda não foram reformuladas perguntas nesta passagem. O passo seguinte é consultar os registos APK e mapas dos 24 grupos confirmados, escolher a pergunta canónica e reformular apenas as secundárias com conteúdo original juridicamente válido. A revisão de imagens/sinais permanece sem redistribuição ou alteração nesta etapa.
