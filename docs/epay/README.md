@@ -83,4 +83,4 @@ Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagen
 - A chave ePay Live e o segredo do webhook permanecem configurados em Production na Vercel; não foram alterados nesta reposição.
 - Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, confirmado `READY`.
 - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT. O script foi corrigido para exigir 50 MT no commit `ebe755a`; o workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
-- Falta o proprietário confirmar visualmente que o Semanal Básico apresenta 50 MT no domínio oficial. Não iniciar nova compra antes dessa confirmação; ainda não foi testada uma cobrança real de 50 MT.
+- **Confirmação visual concluída (09/12/2026):** o proprietário confirmou que o domínio oficial apresenta o Semanal Básico a 50 MT após a actualização. Não foi feita uma cobrança real de 50 MT; o teste real efectuado foi de 1 MT.
