@@ -512,3 +512,10 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - As extracções APK confirmam a mesma pergunta sobre transportar um bebé nos braços durante a circulação e a mesma resposta correcta: não, deve ser usado um dispositivo de retenção adequado ao tamanho/peso.
 - As imagens mostram a mesma cena de viaturas na via, com diferenças apenas de recorte/escala; não mostram o bebé nem um sistema de retenção. Assim, não sustentam uma segunda competência distinta sobre instalação ou utilização de cadeirinhas.
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial. Mapa do Exame 30 actualizado. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
+
+
+## Grupo 23 — E14Q1 / E27Q13: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam o mesmo enunciado («O que indica o sinal?»), a mesma resposta C («A existência de uma berma baixa à direita») e imagens da mesma cena rodoviária com o mesmo sinal. As diferenças são apenas de recorte/escala.
+- A correspondência exacta do código do sinal no Regulamento de Sinais de Trânsito continua por confirmar e será tratada no fecho final de sinais.
+- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial e de confirmação do código oficial. Mapas E14 e E27 actualizados. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.

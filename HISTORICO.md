@@ -903,3 +903,9 @@
 
 - E15Q15/E30Q24: mesma pergunta e resposta sobre transporte de bebé nos braços, e mesma cena visual de viaturas na via. A imagem não mostra bebé ou dispositivo de retenção e não permite uma segunda competência distinta.
 - Grupo 22 mantido pendente, sem alteração de perguntas, respostas ou imagens. Mapa E30 actualizado. Catorze grupos corrigidos; 14 por corrigir ou justificar.
+
+
+## DADOS-086 — classificação do grupo 23 (2026-12-09)
+
+- E14Q1/E27Q13: mesma pergunta de identificação, mesma chave C e mesma cena/sinal nas imagens APK. A correspondência exacta do código oficial continua para o fecho de sinais.
+- Grupo 23 mantido pendente, sem alteração de perguntas, respostas ou imagens. Mapas E14 e E27 actualizados. Catorze grupos corrigidos; 14 por corrigir ou justificar.

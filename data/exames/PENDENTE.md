@@ -641,3 +641,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E15Q15/E30Q24 — duplicação confirmada, mantida pendente.** As extracções APK confirmam a mesma pergunta sobre transportar um bebé nos braços durante a circulação e a mesma resposta: não, deve ser usado dispositivo de retenção adequado ao tamanho/peso. As imagens mostram a mesma cena de viaturas na via, com diferenças apenas de recorte/escala; não mostram o bebé nem um sistema de retenção.
 - A imagem não sustenta uma competência distinta sobre instalação ou utilização de cadeirinhas. Não foram alteradas perguntas, respostas ou imagens.
 - Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. O grupo 22 fica pendente de decisão editorial.
+
+
+### Actualização operacional — grupo 23 (09-12-2026)
+
+- **E14Q1/E27Q13 — duplicação confirmada, mantida pendente.** As extracções APK confirmam o mesmo enunciado de identificação do sinal, a mesma resposta C («berma baixa à direita») e imagens da mesma cena rodoviária com o mesmo sinal. Diferenças apenas de recorte/escala.
+- A correspondência exacta do código do sinal no Regulamento de Sinais de Trânsito continua por confirmar e pertence ao fecho final de sinais. Não foram alteradas perguntas, respostas ou imagens.
+- Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. O grupo 23 fica pendente de decisão editorial e confirmação do código oficial.
