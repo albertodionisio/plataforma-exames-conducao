@@ -606,3 +606,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E6Q17/E21Q23/E27Q22 — duplicação confirmada, mantida pendente.** As extracções APK confirmam a mesma situação de acidente com veículos pesados, o mesmo enunciado-base e a mesma resposta essencial: não mover os feridos sem saber prestar auxílio e chamar o 112. A comparação visual confirma a mesma fotografia/cena, com diferenças mínimas de recorte/escala.
 - E6Q17 inclui ainda a sinalização do local; essa adição não cria uma competência suficientemente independente para justificar três perguntas sobre a mesma situação e imagem. Não foram alteradas perguntas, respostas ou imagens.
 - Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. A decisão editorial para este grupo continua pendente.
+
+
+### Actualização operacional — grupo 18 (09-12-2026)
+
+- **E19Q9/E26Q16 — duplicação confirmada, mantida pendente.** As extracções APK confirmam o mesmo enunciado e a mesma resposta correcta: manter-se na fila de trânsito em que o condutor já se encontra, apesar de a fila da esquerda circular mais rapidamente. As imagens mostram a mesma situação de trânsito e diferem apenas em recorte/escala.
+- Não foi identificada uma competência distinta que possa ser avaliada com segurança usando estas imagens. Não foram alteradas perguntas, respostas ou imagens.
+- Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. O grupo 18 fica pendente de decisão editorial.

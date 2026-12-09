@@ -475,3 +475,10 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - E6Q17 acrescenta a sinalização do local, mas essa adição não configura uma competência autónoma suficiente para manter três perguntas sobre a mesma situação e imagem.
 - **Decisão:** não criar paráfrases nem alterar imagens. O grupo fica pendente de decisão editorial: retirar ocorrências redundantes ou substituí-las por perguntas com competências e imagens distintas. Mapas E6, E21 e E27 actualizados.
 - O estado global mantém-se: treze grupos corrigidos; 15 por corrigir ou justificar.
+
+
+## Grupo 18 — E19Q9 / E26Q16: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam o mesmo enunciado e a mesma resposta correcta: manter-se na fila de trânsito em que o condutor já se encontra, apesar de a fila da esquerda circular mais rapidamente. A comparação visual confirma a mesma situação rodoviária e a mesma composição; as diferenças são de recorte/escala.
+- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial: retirar uma ocorrência ou substituí-la por pergunta com competência distinta e imagem adequada.
+- Mapas E19 e E26 actualizados. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.
