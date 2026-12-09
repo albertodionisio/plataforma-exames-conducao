@@ -7,6 +7,10 @@
 - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT; o script foi alinhado para 50 MT no commit `ebe755a`. O workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 - **Confirmação visual concluída (09/12/2026):** o proprietário confirmou que o domínio oficial apresenta o Semanal Básico a 50 MT após a actualização. Não foi feita uma cobrança real de 50 MT.
 - As credenciais ePay Live/segredo webhook permanecem configurados em Production e não foram alterados nem expostos.
+## 2026-12-09 — GER-038 — Fase 5.1 Estratégia de empacotamento Android — CONCLUÍDA
+
+- Verificado no GitHub que não existia trabalho Android. Proposta e decisões em `docs/android/ESTRATEGIA-EMPACOTAMENTO.md`, aprovadas pelo proprietário: TWA, APK directo, pacote `mz.estradajb.app`, orientação segue o ecrã. Seguimento na GER-039.
+
 ## 2026-12-09 — GER-037 — Sincronização multi-dispositivo (Fase 3.2) — IMPLEMENTADA; VALIDAÇÃO REAL PENDENTE
 
 - Servidor: `lib/sync.js` e `api/sync/state.js` (GET/POST, só o UID do token). Guarda o exame em curso por exame e o histórico/último resultado; ganha o registo mais recente; resultados idempotentes; histórico de 20; exame terminado noutro dispositivo bloqueia envios antigos.

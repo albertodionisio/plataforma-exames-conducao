@@ -1,6 +1,12 @@
 # Fase 5.1 — Estratégia de empacotamento Android (GER-038)
 
-**Estado: PROPOSTA — aguarda aprovação do proprietário. Nada foi implementado nem criado (sem contas, custos, chaves ou pacotes).**
+**Estado: APROVADA em 2026-12-09 («Então podes fazer»). Implementação na GER-039.**
+
+**Decisões registadas (opções recomendadas aprovadas):**
+1. Opção A — TWA.
+2. Distribuição inicial: ficheiro APK directo. Google Play fica para depois e só com autorização expressa (custo).
+3. Nome do pacote: `mz.estradajb.app` (**não é permanente enquanto não houver publicação em loja; confirmar antes de uma eventual Play Store**).
+4. Orientação: segue o ecrã do telemóvel (`orientation: any`). O selector Auto/Vertical/Horizontal fica por verificar na 5.2.
 
 ## Ponto de partida (verificado no repositório em 2026-12-09)
 - O produto é um site estático em Vercel com funções (`api/`), já com `manifest.webmanifest` (nome, cores, ícones 192/512), `service-worker.js` e cache própria (GER-023).

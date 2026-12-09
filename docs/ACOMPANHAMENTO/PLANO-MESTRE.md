@@ -196,14 +196,14 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 **Objectivo:** empacotar a versão Web estabilizada como aplicação Android instalável e testável.
 
 ### Etapa 5.1 — Definir a estratégia de empacotamento
-**Estado: PROPOSTA ESCRITA (GER-038) — aguarda aprovação do proprietário; ver `docs/android/ESTRATEGIA-EMPACOTAMENTO.md`**
+**Estado: CONCLUÍDA em 2026-12-09 (GER-038); decisões em `docs/android/ESTRATEGIA-EMPACOTAMENTO.md`**
 
 - Inspeccionar a arquitectura Web actual e escolher/confirmar a tecnologia Android adequada sem duplicar a lógica de exames.
 - Documentar navegação, armazenamento local, permissões, conectividade e actualização.
 - **Critério de saída:** decisão técnica documentada e aprovada antes de iniciar implementação de grande alcance.
 
 ### Etapa 5.2 — Implementar a experiência Android
-**Estado: POR FAZER**
+**Estado: EM CURSO (GER-039) — manifesto pronto; falta gerar o APK, assetlinks e orientação**
 
 - Criar pacote Android com identidade ESTRADA-JB, ícone, ecrã inicial e navegação adequados.
 - Implementar selector de orientação Automático/Vertical/Horizontal, guardando preferência, conforme melhoria futura já decidida.

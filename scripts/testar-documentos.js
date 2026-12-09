@@ -75,6 +75,13 @@ assert.match(index, /ESTRADA-JB · Plataforma de preparação/);
 assert.match(index, /ESTRADA-JB/);
 assert.equal(manifest.name, "ESTRADA-JB — Exames de condução");
 assert.equal(manifest.short_name, "ESTRADA-JB");
+// GER-039: manifesto pronto para empacotamento Android (TWA).
+assert.equal(manifest.id, "/"); assert.equal(manifest.scope, "/"); assert.equal(manifest.start_url, "/");
+assert.equal(manifest.display, "standalone"); assert.equal(manifest.orientation, "any");
+for (const purpose of ["any", "maskable"]) {
+  assert.ok(manifest.icons.some((i) => i.purpose === purpose && i.sizes === "512x512"), "Falta ícone 512 com purpose " + purpose);
+}
+for (const i of manifest.icons) assert.ok(require("node:fs").existsSync(require("node:path").join(__dirname, "..", i.src)), "Ícone em falta: " + i.src);
 for (const [label, html] of [["Ajuda", ajuda], ["Definições", definicoes]]) {
   assert.ok(html.includes("ESTRADA-JB"), label + " deve apresentar a marca oficial.");
   assert.doesNotMatch(html, /ESTRADA(?!-JB)/, label + " ainda contém a marca antiga.");
