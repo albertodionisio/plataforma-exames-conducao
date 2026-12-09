@@ -305,7 +305,7 @@ window.EXAMES[20] = [
       "Não"
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Não, normalmente fazem uma avaliação incorrecta dos riscos. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A alternativa C indica que o maior risco associado aos jovens está relacionado com uma avaliação incorrecta dos riscos rodoviários. A resposta é afirmativa: esse comportamento pode aumentar a probabilidade de acidentes."
   },
   {
     "numero": 18,
