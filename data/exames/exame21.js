@@ -59,20 +59,20 @@ window.EXAMES[21] = [
     "numero": 4,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Nesta situação, posso ultrapassar?",
+    "enunciado": "Nesta situação, posso ultrapassar o veículo que segue à minha frente?",
     "imagem": {
       "descricao": "Imagem original da pergunta 4 do Exame 21",
       "src": "public/exames/exame21/exame21_4.jpg"
     },
     "opcoes": [
-      "Não.",
-      "Sim, mas só aos veículos que mudam de direcção para a direita.",
-      "Sim, já que tenho prioridade no cruzamento.",
-      "Sim, mas só aos veículos de duas rodas."
+      "Não, porque a ultrapassagem é proibida nos cruzamentos e entroncamentos.",
+      "Sim, porque o semáforo apresenta luz verde.",
+      "Sim, desde que o veículo da frente circule lentamente.",
+      "Sim, desde que não haja peões na faixa de rodagem."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sim, já que tenho prioridade no cruzamento. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
-  },
+    "correta": 0,
+    "explicacao": "Não. O Código da Estrada proíbe a ultrapassagem nos cruzamentos e entroncamentos. A luz verde regula a passagem, mas não afasta esta proibição específica. Base legal: artigos 14.º e 22.º, n.º 4, do Código da Estrada."
+  }
   {
     "numero": 5,
     "tema": "Comportamento, prevenção e segurança",
