@@ -417,22 +417,22 @@ window.EXAMES[26] = [
   },
   {
     "numero": 24,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Sinalização e agentes reguladores",
     "dificuldade": "média",
-    "enunciado": "Deve ter alguma precaução especial quando circula dentro das localidades?",
+    "enunciado": "Quando um agente regula o trânsito, as suas ordens:",
     "imagem": {
-      "src": "public/exames/exame26/exame26_24.jpg",
-      "descricao": "Imagem original da pergunta 24 do Exame 26"
+      "descricao": "Imagem original da pergunta 24 do Exame 26, com agente regulador do trânsito na via",
+      "src": "public/exames/exame26/exame26_24.jpg"
     },
     "opcoes": [
-      "Não.",
-      "Sim, utilizar os sinais sonoros quando se aproximar dos peões.",
-      "Sim, apenas não ficar imobilizado nos cruzamentos ou entroncamentos.",
-      "Sim, moderar a velocidade, especialmente nas vias marginadas por edificações"
+      "Prevalecem sobre os sinais de trânsito e sobre as regras gerais de circulação.",
+      "Só devem ser cumpridas quando coincidem com a luz verde do semáforo.",
+      "Têm o mesmo valor que as marcas rodoviárias.",
+      "Podem ser ignoradas quando a via está congestionada."
     ],
-    "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do APK original. Sim, moderar a velocidade, especialmente nas vias marginadas por edificações A chave foi preservada para manter a correspondência com o exame de origem."
-  },
+    "correta": 0,
+    "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições dos sinais e sobre as regras gerais de trânsito. O condutor deve obedecer às indicações do agente. Base legal: artigo 14.º, n.º 3, do Código da Estrada."
+  }
   {
     "numero": 25,
     "tema": "Circulação e manobras",
