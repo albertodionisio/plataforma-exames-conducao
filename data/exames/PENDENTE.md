@@ -613,3 +613,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E19Q9/E26Q16 — duplicação confirmada, mantida pendente.** As extracções APK confirmam o mesmo enunciado e a mesma resposta correcta: manter-se na fila de trânsito em que o condutor já se encontra, apesar de a fila da esquerda circular mais rapidamente. As imagens mostram a mesma situação de trânsito e diferem apenas em recorte/escala.
 - Não foi identificada uma competência distinta que possa ser avaliada com segurança usando estas imagens. Não foram alteradas perguntas, respostas ou imagens.
 - Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. O grupo 18 fica pendente de decisão editorial.
+
+
+### Actualização operacional — grupo 19 (09-12-2026)
+
+- **E3Q16/E30Q4 — duplicação confirmada, mantida pendente.** As extracções APK confirmam a mesma regra: utilização das luzes de cruzamento durante a noite, nomeadamente no cruzamento com outros veículos e quando se circula a menos de 100 m do veículo da frente. A comparação visual confirma a mesma fotografia de estrada nocturna, com diferenças apenas de recorte/escala.
+- E3Q16 está mais desenvolvida na plataforma, mas continua a avaliar a mesma competência de E30Q4. A imagem não oferece outro contexto que sustente uma diferenciação segura. Não foram alteradas perguntas, respostas ou imagens.
+- Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. O grupo 19 fica pendente de decisão editorial.

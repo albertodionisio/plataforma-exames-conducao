@@ -482,3 +482,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - As extracções APK confirmam o mesmo enunciado e a mesma resposta correcta: manter-se na fila de trânsito em que o condutor já se encontra, apesar de a fila da esquerda circular mais rapidamente. A comparação visual confirma a mesma situação rodoviária e a mesma composição; as diferenças são de recorte/escala.
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial: retirar uma ocorrência ou substituí-la por pergunta com competência distinta e imagem adequada.
 - Mapas E19 e E26 actualizados. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.
+
+
+## Grupo 19 — E3Q16 / E30Q4: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam que ambas avaliam a utilização das luzes de cruzamento durante a noite, incluindo o cruzamento com outros veículos e a circulação a menos de 100 m do veículo da frente. A imagem de E3Q16 e E30Q4 é a mesma estrada nocturna, com diferenças apenas de recorte/escala.
+- E3Q16 está mais desenvolvida, mas não representa uma competência distinta. A imagem não sustenta uma segunda situação concreta sem inventar contexto.
+- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial. O artigo 61.º, n.º 1, alínea b), do Código da Estrada é a referência legal da regra; a diferenciação deve avaliar uma condição distinta comprovável e não apenas dividir a mesma regra em frases.
+- Mapa do Exame 30 actualizado. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.
