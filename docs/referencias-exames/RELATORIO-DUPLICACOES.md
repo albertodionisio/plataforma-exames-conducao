@@ -181,7 +181,7 @@ Foram inspeccionados os 17 pares/grupos de maior confiança apresentados pelo re
 
 A comparação foi feita entre enunciado, alternativas, chave, explicação, tema e imagem disponível. A semelhança lexical, por si só, não foi usada como prova.
 
-**Duplicações confirmadas — 32 pares agrupados em 24 grupos:**
+**Duplicações confirmadas — 36 pares agrupados em 28 grupos:**
 
 1. E9Q24 / E14Q4 / E19Q13 — substituição de sinais sonoros por luminosos durante a noite, dentro das localidades.
 2. E21Q4 / E27Q10 — mesma situação de ultrapassagem no cruzamento; imagens praticamente iguais e mesmas alternativas/conclusão.
@@ -226,13 +226,13 @@ Os grupos acima representam confirmações de duplicação, não alterações j�
 - E1Q23/E18Q8 — pesado de passageiros vs ligeiro com reboque.
 - E25Q13/E26Q3 — idade mínima da categoria B vs subcategoria A1.
 
-**Quatro pares ficam pendentes de evidência adicional:**
+**Pares adicionais confirmados após consulta directa da origem APK e comparação visual/legal:**
 
-- E14Q24/E20Q17 — mesma competência sobre risco rodoviário dos jovens, mas E20Q17 tem uma alternativa contraditória («Não, normalmente fazem uma avaliação incorrecta dos riscos») assinalada como correcta. Exige revisão da chave e da fonte antes de fechar a classificação.
-- E20Q24/E28Q25 — ambas abordam paragem/estacionamento fora das localidades; falta comparar a fonte legal e o âmbito exacto de cada regra.
-- E1Q21/E14Q12 — enunciados genéricos sobre sinais; falta recuperar/confirmar a imagem exacta de E1Q21.
-- E1Q4/E9Q25 — enunciados genéricos sobre sinais de informação; falta recuperar/confirmar a imagem exacta de E1Q4.
+- **E14Q24 / E20Q17 — duplicação confirmada no APK:** os dois registos têm a mesma pergunta sobre risco de acidentes entre jovens. E14Q24 assinala correctamente «Sim, normalmente fazem uma avaliação incorrecta dos riscos»; E20Q17 conserva no APK a alternativa contraditória «Não, normalmente fazem uma avaliação incorrecta dos riscos». A duplicação está classificada; a correcção da alternativa/chave de E20Q17 fica obrigatória antes da publicação final.
+- **E20Q24 / E28Q25 — duplicação confirmada por competência legal:** ambas testam o n.º 3 do artigo 49.º do Código da Estrada. E20Q24 apresenta a regra completa, incluindo a posição junto à margem esquerda quando não é possível sair da faixa; E28Q25 apresenta apenas a primeira parte («fora das faixas de rodagem»). E20Q24 fica como referência mais completa. Fonte oficial INATRO: Código da Estrada, artigo 49.º, n.º 3.
+- **E1Q21 / E14Q12 — duplicação confirmada após comparação visual:** as imagens correspondem ao mesmo sinal de proibição de trânsito a peões, animais e veículos não automóveis; as alternativas e a resposta correcta testam o mesmo significado.
+- **E1Q4 / E9Q25 — duplicação confirmada após comparação visual:** ambos apresentam o sinal G11 de estacionamento reservado a automóveis ligeiros; as alternativas e a resposta correcta são equivalentes.
 
 ### Próxima acção
 
-A lista principal da DADOS-086 fica reconciliada em 70 pares: 32 pares de duplicação agrupados em 24 grupos, 34 distinções/falsos positivos e quatro pendências de evidência. Ainda não foram reformuladas perguntas nesta passagem. O passo seguinte é consultar os registos APK e mapas dos 24 grupos confirmados, escolher a pergunta canónica e reformular apenas as secundárias com conteúdo original juridicamente válido. A revisão de imagens/sinais permanece sem redistribuição ou alteração nesta etapa.
+A lista principal da DADOS-086 fica reconciliada em 70 pares: 36 pares de duplicação agrupados em 28 grupos e 34 distinções/falsos positivos; não restam pares sem classificação. A duplicação de E20Q24/E28Q25 foi conferida com o artigo 49.º, n.º 3, do Código da Estrada (fonte oficial INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf). Ainda não foram reformuladas perguntas nesta passagem. O passo seguinte é consultar os registos APK e mapas dos 28 grupos confirmados, escolher a pergunta canónica e reformular apenas as secundárias com conteúdo original juridicamente válido. A revisão de imagens/sinais permanece sem redistribuição ou alteração nesta etapa.
