@@ -797,3 +797,14 @@
 - **Grupo 11 — E15Q10/E17Q15/E20Q2:** E15Q10 permanece canónica para a regra do lado/retaguarda da carga e descarga (art. 56.º, n.º 1). E17Q15 foi reformulada para o posicionamento do veículo no sentido do fluxo, paralelo ao bordo e junto ao lancil (art. 56.º, n.º 4), nova chave B. E20Q2 foi reformulada para exigir veículo completamente parado antes da operação (art. 54.º, n.º 1), nova chave B.
 - Imagens originais preservadas; mapas E15, E17 e E20 actualizados. Nove grupos corrigidos; 19 permanecem por corrigir ou justificar.
 - Fonte oficial: Código da Estrada publicado pelo INATRO, artigos 54.º e 56.º: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## DADOS-086 — validação após o décimo primeiro grupo (2026-12-09)
+
+- Validar exames run 48302155034: SUCCESS no commit 71d16baa4fbdde1019d5f5d85c466e36a353e1cf. Foram verificados 51 exames/1.275 perguntas, zero perguntas integralmente iguais, auditoria de estilo, auditoria de duplicações, cache, distribuição, assinaturas, fluxo, barra inferior, PDFs e imagens.
+- Auditoria actual: 58 candidatos semânticos, 51 nos Exames 1–30 (já cobertos pelas decisões manuais) e 7 envolvendo os Exames 31–51, fora do âmbito DADOS-086. O grupo 10 permanece sinalizado; o grupo 11 deixou de surgir como candidato.
+- Verificação de imagens: 142 imagens de sinais e 756 referências, sem cortes ou ausências.
+- Validar integração Firebase run 48302154976: SUCCESS. Passaram configuração Firebase, ePay sem chamadas externas, sincronização, validação de email, autenticação por telefone, Authentication Emulator e regras Firestore. As respostas PERMISSION_DENIED foram esperadas nos testes negativos.
+- Vercel Production: deployment dpl_6SjNtJLevamPHmn4i6w6eWGDHWH4 READY para o commit 71d16baa4fbdde1019d5f5d85c466e36a353e1cf.
+- A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
+- Etapa 4 validada para o lote do grupo 11. DADOS-086 continua EM CURSO: nove grupos corrigidos, 19 ainda por corrigir ou justificar.
