@@ -24,7 +24,7 @@ Conteúdo adaptado das 25 perguntas de `original/extraido/exame16.json`. As 25 i
 | 7 | Fumo negro em motor Diesel | B | B | exame16_7.jpg |
 | 8 | Sinal de entroncamento | A | A | exame16_8.jpg — Enunciado repetido na fonte; imagem essencial. |
 | 9 | Sinal de travessia de peões | A | A | exame16_9.jpg — Enunciado repetido e igual ao da pergunta anterior; imagem essencial. |
-| 10 | Prioridade num cruzamento | B | B | exame16_10.jpg — D vazia no APK; distrator criado. A imagem é essencial para confirmar a prioridade. |
+| 10 | Prioridade num cruzamento | B | B | `public/exames/exame16/exame16_10.jpg` | DUPLICAÇÃO CONFIRMADA — grupo 24 | Mesma imagem/cena, veículos e resposta que E27Q15. Mantida pendente, sem reformulação. |
 | 11 | Sinal de sinalização luminosa | C | C | exame16_11.jpg — D vazia no APK; distrator criado. Enunciado repetido na fonte; imagem essencial. |
 | 12 | Cruzamento numa passagem estreita | C | C | exame16_12.jpg |
 | 13 | Circulação de peões na faixa de rodagem | B | B | exame16_13.jpg |

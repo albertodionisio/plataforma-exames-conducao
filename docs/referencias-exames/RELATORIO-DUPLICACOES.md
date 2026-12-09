@@ -519,3 +519,10 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - As extracções APK confirmam o mesmo enunciado («O que indica o sinal?»), a mesma resposta C («A existência de uma berma baixa à direita») e imagens da mesma cena rodoviária com o mesmo sinal. As diferenças são apenas de recorte/escala.
 - A correspondência exacta do código do sinal no Regulamento de Sinais de Trânsito continua por confirmar e será tratada no fecho final de sinais.
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial e de confirmação do código oficial. Mapas E14 e E27 actualizados. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
+
+
+## Grupo 24 — E16Q10 / E27Q15: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam a mesma situação de prioridade de passagem entre os veículos vermelho e amarelo e a mesma resposta correcta: o veículo amarelo. As imagens mostram o mesmo cruzamento e a mesma posição relativa dos veículos; diferem apenas em recorte/escala.
+- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial: retirar uma ocorrência ou substituí-la por questão com uma situação de prioridade diferente e imagem correspondente.
+- Mapas E16 e E27 actualizados. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.

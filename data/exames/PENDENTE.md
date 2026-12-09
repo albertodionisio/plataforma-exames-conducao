@@ -648,3 +648,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E14Q1/E27Q13 — duplicação confirmada, mantida pendente.** As extracções APK confirmam o mesmo enunciado de identificação do sinal, a mesma resposta C («berma baixa à direita») e imagens da mesma cena rodoviária com o mesmo sinal. Diferenças apenas de recorte/escala.
 - A correspondência exacta do código do sinal no Regulamento de Sinais de Trânsito continua por confirmar e pertence ao fecho final de sinais. Não foram alteradas perguntas, respostas ou imagens.
 - Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. O grupo 23 fica pendente de decisão editorial e confirmação do código oficial.
+
+
+### Actualização operacional — grupo 24 (09-12-2026)
+
+- **E16Q10/E27Q15 — duplicação confirmada, mantida pendente.** As extracções APK confirmam a mesma situação de prioridade entre os veículos vermelho e amarelo, com a mesma chave correcta (veículo amarelo). As imagens mostram o mesmo cruzamento e a mesma posição relativa dos dois veículos, com diferenças apenas de recorte/escala.
+- Não existe uma segunda situação de prioridade na imagem que permita uma competência distinta. Não foram alteradas perguntas, respostas ou imagens.
+- Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. O grupo 24 fica pendente de decisão editorial.

@@ -909,3 +909,9 @@
 
 - E14Q1/E27Q13: mesma pergunta de identificação, mesma chave C e mesma cena/sinal nas imagens APK. A correspondência exacta do código oficial continua para o fecho de sinais.
 - Grupo 23 mantido pendente, sem alteração de perguntas, respostas ou imagens. Mapas E14 e E27 actualizados. Catorze grupos corrigidos; 14 por corrigir ou justificar.
+
+
+## DADOS-086 — classificação do grupo 24 (2026-12-09)
+
+- E16Q10/E27Q15: mesma situação de prioridade entre veículos vermelho e amarelo, mesma chave correcta e mesma imagem/cena do cruzamento.
+- Grupo 24 mantido pendente, sem alterações de conteúdo ou imagem. Mapas E16 e E27 actualizados. Catorze grupos corrigidos; 14 por corrigir ou justificar.
