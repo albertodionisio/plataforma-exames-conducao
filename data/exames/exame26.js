@@ -432,7 +432,7 @@ window.EXAMES[26] = [
     ],
     "correta": 0,
     "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições dos sinais e sobre as regras gerais de trânsito. O condutor deve obedecer às indicações do agente. Base legal: artigo 14.º, n.º 3, do Código da Estrada."
-  }
+  },
   {
     "numero": 25,
     "tema": "Circulação e manobras",
