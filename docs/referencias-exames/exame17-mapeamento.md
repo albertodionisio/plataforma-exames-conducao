@@ -20,7 +20,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 8 | Circulação, velocidade e manobras | Quem exceder de 30 km/h a 60 km/h de velocidade (automóveis ligeiros e motociclos) os limites, fora das localidade é punido: | A | imagens/exame17/exame17_8.jpg | Associada: fotografia do APK | Quatro alternativas existentes na fonte. |
 | 9 | Sinalização e regras da via | Desde o anoitecer até o amanhecer, pode deixar as luzes de cruzamento acesas quando o veículo estiver estacionado? | B | imagens/exame17/exame17_9.jpg | Associada: fotografia do APK | Quatro alternativas existentes na fonte. |
 | 10 | Comportamento e segurança do condutor | Quais são os efeitos mais comuns da fadiga ao volante? | B | imagens/exame17/exame17_10.jpg | Associada: fotografia do APK | Foi criado um distrator para completar a quarta opção. |
-| 11 | Comportamento e segurança do condutor | Deve ter alguma precaução especial quando circula dentro das localidades? | B | imagens/exame17/exame17_11.jpg | Associada: fotografia do APK | Quatro alternativas existentes na fonte. |
+| 11 | Comportamento e segurança do condutor | Deve ter alguma precaução especial quando circula dentro das localidades? | B | public/exames/exame17/exame17_11.jpg | Associada: fotografia do APK | Pergunta canónica do grupo E17Q11/E26Q24; moderação da velocidade, especialmente em vias marginadas por edificações. |
 | 12 | Sinalização e regras da via | O significado deste sinal é: | C | imagens/exame17/exame17_12.jpg | Associada: sinal do PDF (sem código, pág. 14) | Quatro alternativas existentes na fonte. |
 | 13 | Sinalização e regras da via | Ao perceber que existe um acidente ou vitima de doença súbita, deve: | C | imagens/exame17/exame17_13.jpg | Associada: fotografia do APK | Foi criado um distrator para completar a quarta opção. |
 | 14 | Circulação, velocidade e manobras | Como deve actuar perante a diminuição de aderência, que provoca aumento da distância de travagem? | C | imagens/exame17/exame17_14.jpg | Associada: fotografia do APK | Quatro alternativas existentes na fonte. |
@@ -67,3 +67,9 @@ As perguntas 17 (A50 — animais, PDF p. 5), 24 (F50 — pistas obrigatórias pa
 A pergunta 23 (painel de estacionamento para veículos de alta tonelagem, PDF p. 14, objecto vectorial 23) foi também actualizada para o recorte oficial a 600 DPI. O painel com o número 12 usado no Exame 7 foi preservado, pois é uma variante diferente e não corresponde a este recorte.
 
 **Actualização 03-12-2026:** E17Q22 passou a avaliar a cedência de passagem a peão que iniciou a travessia, alinhando o enunciado com a imagem original e diferenciando-se da posição para virar à esquerda em E9Q15.
+
+
+## DADOS-086 — pergunta canónica E17Q11 (09-12-2026)
+
+- E17Q11 mantém-se como pergunta canónica sobre a precaução de moderar a velocidade dentro das localidades, especialmente em vias marginadas por edificações.
+- A resposta B e a imagem original foram preservadas.
