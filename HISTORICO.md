@@ -701,3 +701,11 @@
 - E27Q5 foi reformulada para distinguir paragem/detenção temporária de estacionamento: nas condições previstas no artigo 61.º, n.º 1, alínea b), podem ser usadas luzes de cruzamento sem causar incómodo aos outros condutores. Nova resposta A.
 - Actualizados os mapas dos Exames 17 e 27 e o relatório de duplicações. Restam 24 grupos de duplicação confirmada e a correcção específica de E20Q17.
 - Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## DADOS-086 — correcção da chave textual e validação — 2026-12-09
+
+- E20Q17: corrigida a alternativa C, de «Não, normalmente fazem uma avaliação incorrecta dos riscos» para «Sim, normalmente fazem uma avaliação incorrecta dos riscos». A chave C foi preservada. A contradição lógica foi eliminada, mas o par E14Q24/E20Q17 continua classificado como duplicação por diferenciar.
+- Grupo E3Q24/E22Q16/E30Q16: mantido pendente. As três perguntas avaliam a mesma regra do artigo 14.º, n.º 3; uma mera troca da cor do semáforo ou paráfrase não constitui diferenciação pedagógica válida. Não foram alteradas perguntas nem imagens sem confronto visual das fontes APK.
+- Fonte legal: Código da Estrada publicado pelo INATRO, artigo 14.º, n.º 3: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+- A validação CI anterior ao presente commit, cfcc3393fe8938019fe7df72b04d57c2039350f6, passou nos workflows «Validar exames» (run 48289275971) e «Validar integração Firebase» (run 48289275593). A nova correcção requer nova execução dos dois workflows antes de ser considerada validada.
