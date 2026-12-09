@@ -19,7 +19,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame27/` e associada
 | 7 | Sinalização e regras da via | O agente regulador de trânsito que aparece na fotografia, manda | C | imagens/exame27/exame27_7.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 8 | Sinalização e regras da via | A velocidade controlada pelo sinal, é: | B | `public/sinais/E12-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E12 de limite máximo de 80 km/h, página 26, recorte vectorial a 600 DPI. |
 | 9 | Função suplementar do airbag | Qual é a função do airbag num automóvel equipado com cintos de segurança? | C | imagens/exame27/exame27_9.jpg | Revista | O airbag complementa o cinto e não o substitui; orientação geral de segurança rodoviária. E22Q23 mantém o risco de utilizar airbag sem cinto. |
-| 10 | Circulação e manobras | Nesta situação, posso ultrapassar? | A | imagens/exame27/exame27_10.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 10 | Sinalização luminosa e cruzamentos | Ao aproximar-se deste cruzamento regulado por semáforos, o condutor que encontra a luz verde deve: | B | public/exames/exame27/exame27_10.jpg | Copiada e associada | Reformulada para avaliar a passagem prudente perante luz verde; Código da Estrada, arts. 14.º, n.º 2, al. b), e 22.º, n.º 3. Imagem original preservada. |
 | 11 | Sinalização e regras da via | O que indica o sinal? | A | `public/sinais/E50-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E50 de estacionamento proibido, página 29, recorte vectorial a 600 DPI. |
 | 12 | Sinalização e regras da via | O que indica o sinal de interesse turístico? | C | imagens/exame27/exame27_12.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 13 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame27/exame27_13.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. Aviso de repetição na extracção. |
@@ -54,3 +54,11 @@ DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do 
 
 - E27Q9 foi reformulada para avaliar a função suplementar do airbag; E22Q23 mantém a pergunta sobre o risco de utilizar airbag sem cinto. Competências relacionadas, mas distintas.
 - Ordem original das alternativas e chave do APK preservadas; imagem original preservada.
+
+
+## DADOS-086 — diferenciação de E27Q10 (09-12-2026)
+
+- E27Q10 deixou de repetir E21Q4 sobre ultrapassagem no cruzamento e passou a avaliar a conduta prudente perante a luz verde.
+- A resposta correcta passou a B; a imagem original foi preservada sem alteração.
+- Base legal: Código da Estrada, artigos 14.º, n.º 2, alínea b), e 22.º, n.º 3 (dever de prudência na aproximação à intersecção).
+- Fonte oficial: INATRO — https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
