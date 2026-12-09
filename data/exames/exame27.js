@@ -165,22 +165,22 @@ window.EXAMES[27] = [
   },
   {
     "numero": 10,
-    "tema": "Circulação e manobras",
+    "tema": "Sinalização luminosa e cruzamentos",
     "dificuldade": "média",
-    "enunciado": "Nesta situação, posso ultrapassar?",
+    "enunciado": "Ao aproximar-se deste cruzamento regulado por semáforos, o condutor que encontra a luz verde deve:",
     "imagem": {
-      "src": "public/exames/exame27/exame27_10.jpg",
-      "descricao": "Imagem original da pergunta 10 do Exame 27"
+      "descricao": "Imagem original da pergunta 10 do Exame 27",
+      "src": "public/exames/exame27/exame27_10.jpg"
     },
     "opcoes": [
-      "Sim, já que tenho prioridade no cruzamento.",
-      "Não.",
-      "Sim, mas só aos veículos que mudam de direcção para a direita.",
-      "Sim, mas só aos veículos de duas rodas."
+      "Acelerar para atravessar o cruzamento antes dos outros veículos.",
+      "Prosseguir com prudência, confirmando que a passagem pode ser feita em segurança.",
+      "Parar obrigatoriamente até surgir a luz amarela.",
+      "Ignorar os veículos que já se encontram no cruzamento."
     ],
-    "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Sim, já que tenho prioridade no cruzamento. A chave foi preservada para manter a correspondência com o exame de origem."
-  },
+    "correta": 1,
+    "explicacao": "A luz verde permite avançar, mas o condutor deve aproximar-se e atravessar a intersecção com prudência, verificando as condições de segurança e dando atenção aos utentes que ainda possam estar a concluir a passagem. A sinalização luminosa prevalece sobre as regras gerais, sem eliminar o dever de prudência. Base legal: artigos 14.º, n.º 2, alínea b), e 22.º, n.º 3, do Código da Estrada."
+  }
   {
     "numero": 11,
     "tema": "Sinalização e regras da via",
