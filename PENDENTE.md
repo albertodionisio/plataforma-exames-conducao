@@ -4,6 +4,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
+## GER-037 — Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados
+- Estado: EM CURSO — Claude-4 — 2026-12-09 13:00 UTC+02 — ficheiros: api/sync/ (novo), lib/sync.js (novo), app.js, scripts/testar-sync.js (novo), vercel.json, docs/ — último sinal: 2026-12-09 13:00 UTC+02
+- Pedido: um utilizador retoma o exame em curso e vê o histórico/último resultado noutro dispositivo (Plano Mestre, etapa 3.2).
+- Contrato proposto: o servidor (Firebase Admin) guarda por UID o estado do exame em curso e os resultados; conflito = ganha o registo mais recente (`updatedAt`); cliente nunca escreve no Firestore (regras mantêm-se); acesso só ao próprio UID.
+- Pronto quando: endpoint seguro com testes de isolamento por UID, recuperação e concorrência; cliente sincroniza sem bloquear o exame se a rede falhar (local continua a funcionar); documentação de retenção e falhas; CI verde.
+- Cuidados: não alterar preços, subscrições, regras Firestore nem conteúdo dos exames. `app.js` é partilhado: a reserva antiga FE-002 está parada desde 2026-11-13; edição limitada à sincronização.
 
 ## GER-035 — Rapidez, flexibilidade e consistência transversal
 - Estado: EM VALIDAÇÃO — implementação inicial na `main` em 2026-12-06; commit `3756a11` (código) e `5f6abce` (teste aprovado).
