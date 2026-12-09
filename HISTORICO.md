@@ -623,3 +623,13 @@
 
 - **DADOS-037 (Exame 36) e DADOS-038 (Exame 37) — SUPERADAS POR CONCLUSÃO POSTERIOR:** os conteúdos, mapas e integrações estão presentes na `main`; as revisões correspondentes foram concluídas em DADOS-063 e DADOS-064, com registos no histórico. O validador global dos 51 exames passou no run `47337849437`. As duas entradas antigas foram retiradas de `data/exames/PENDENTE.md` para não manter tarefas LIVRES duplicadas.
 - **DADOS-084:** actualizada a referência de branch para `main`; a confirmação do proprietário sobre a ordem aleatória do catálogo não substitui a validação específica da redistribuição global das 1.275 perguntas, que permanece em validação.
+
+
+## DADOS-086 — Reconciliação documental dos Exames 19–30 — EM CURSO (2026-12-09)
+
+- Verificados na `main` os ficheiros `data/exames/exame19.js` a `exame30.js`, os 12 mapas correspondentes e a inclusão dos 12 scripts em `index.html`.
+- Em `data/exames/PENDENTE.md`, sete notas antigas de publicação que ainda descreviam imagens pendentes/não integração foram marcadas como notas históricas superadas pela reconciliação factual de 03-12; o histórico foi preservado.
+- Actualizado `docs/ACOMPANHAMENTO/RECONCILIACAO-TAREFAS-ANTIGAS.md` com o resultado da verificação estrutural e com as alterações posteriores cujo CI ainda precisa de confirmação.
+- Permanecem pendentes as lacunas específicas de conteúdo, respostas, duplicações, revisão jurídica e validação visual. A existência dos ficheiros e scripts não encerra as tarefas.
+- Nenhuma pergunta, resposta, imagem, sinal, mapa individual ou lógica da plataforma foi alterado.
+- Commits desta passagem: `8dbb153` (notas históricas em `data/exames/PENDENTE.md`) e `35e62a1` (relatório de reconciliação).
