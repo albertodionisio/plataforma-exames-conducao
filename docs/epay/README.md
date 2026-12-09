@@ -1,8 +1,8 @@
 # Integração ePay — ESTRADA-JB
 
-**Actualizado:** 04 de Dezembro de 2026  
+**Actualizado:** 09 de Dezembro de 2026  
 **Branch de referência:** `main`  
-**Estado:** código integrado na `main` e publicado pela Vercel; correcções de idempotência e recuperação verificadas automaticamente; novo pagamento Sandbox manual ainda por repetir; não activo para pagamentos comerciais.
+**Estado:** integração ePay Live validada com uma compra real de 1 MT; pagamento confirmado no M-Pesa e no painel ePay, e activação do Semanal Básico (Exames 1–25) confirmada pelo proprietário. Preço de teste reposto para o preço normal de 50 MT; publicação Production pendente.
 
 O estado geral e as evidências estão em [Estado actual](../ESTADO-ATUAL.md). Esta página descreve o fluxo implementado e as limitações actuais.
 
@@ -40,7 +40,7 @@ Os valores abaixo são os definidos no código actual da `main`; alterações co
 
 | Código | Plano | Valor | Duração | Carência |
 |---|---|---:|---:|---:|
-| `weekly_basic` | Semanal Básico | **1 MT (teste público temporário)** | 7 dias | 0 dias |
+| `weekly_basic` | Semanal Básico | **50 MT** | 7 dias | 0 dias |
 | `weekly_full` | Semanal Completo | 80 MT | 7 dias | 0 dias |
 | `monthly_basic` | Mensal Básico | 80 MT | 30 dias | 5 dias |
 | `monthly_full` | Mensal Completo | 150 MT | 30 dias | 5 dias |
@@ -75,6 +75,10 @@ Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagen
 - Não declarar pagamentos comerciais activos enquanto o ambiente live não estiver configurado, auditado e autorizado.
 
 
-## Teste público temporário em produção — 06/12/2026
+## Teste real e reposição do preço — 09/12/2026
 
-Por autorização expressa do proprietário, o `weekly_basic` está temporariamente configurado para cobrar **1 MT** através da chave ePay Live, mantendo 7 dias de validade e acesso aos Exames 1–25. O valor apresentado em `config.js` e o valor cobrado em `lib/epay.js` devem permanecer sincronizados. O preço normal aprovado continua a ser **50 MT** e deve ser reposto imediatamente após o proprietário confirmar a entrada do pagamento real e a activação da subscrição. Durante este teste, o preço de 1 MT está visível e disponível a todos os utilizadores; qualquer compra poderá ser liquidada por apenas 1 MT. Não esquecer de restaurar ambos os ficheiros e os testes para 50 MT.
+- O proprietário confirmou uma compra ePay Live de **1 MT** via M-Pesa; o painel ePay registou uma venda com estado `Pago` e receita líquida de 0,92 MZN.
+- O proprietário confirmou que a subscrição Semanal Básica foi activada e que os Exames 1–25 ficaram acessíveis.
+- O preço temporário foi substituído pelo preço normal aprovado de **50 MT** em `config.js` (interface) e `lib/epay.js` (backend); os testes automatizados foram alinhados para exigir 50 MT. Mantêm-se 7 dias de validade, 0 dias de carência e acesso aos Exames 1–25.
+- A chave ePay Live e o segredo do webhook permanecem configurados em Production na Vercel; não foram alterados nesta reposição.
+- Falta executar os testes/CI e publicar o novo commit em Production; até o deployment ficar `READY`, o site publicado pode continuar a mostrar/cobrar 1 MT.
