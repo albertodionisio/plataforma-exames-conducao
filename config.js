@@ -29,7 +29,7 @@ window.APP = {
   // As novas tentativas guardam a versão da distribuição global (data/exames/distribuicao-global.js).
   planos: [
     { nome: "Free", preco: "0 MT", validade: "Sem limite", exames: "3 fixos", anuncios: "Sim", suporte: "Normal" },
-    { nome: "Semanal Básico", preco: "1 MT", validade: "7 dias", exames: "25", anuncios: "Reduzida", suporte: "Normal" },
+    { nome: "Semanal Básico", preco: "50 MT", validade: "7 dias", exames: "25", anuncios: "Reduzida", suporte: "Normal" },
     { nome: "Semanal Completo", preco: "80 MT", validade: "7 dias", exames: "51", anuncios: "Reduzida", suporte: "Normal" },
     { nome: "Mensal Básico", preco: "80 MT", validade: "30 dias", exames: "25", anuncios: "Sem anúncios", suporte: "Prioritário" },
     { nome: "Mensal Completo", preco: "150 MT", validade: "30 dias", exames: "51", anuncios: "Sem anúncios", suporte: "Prioritário" }
