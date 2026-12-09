@@ -136,9 +136,9 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 - **Critério de saída:** testes de autenticação e regras no Emulator aprovados e documentação alinhada.
 
 ### Etapa 3.2 — Decidir e implementar sincronização multi-dispositivo de tentativas
-**Estado: POR FAZER**
+**Estado: IMPLEMENTADA NA `main` (GER-037); falta validação real com dois telemóveis**
 
-- **Próxima etapa de programação da Fase 3 (escolhida pelo proprietário em 06/12/2026).**
+- Implementada em 09/12/2026: `/api/sync/state`, cliente em `app.js`, testes e `docs/firebase/SINCRONIZACAO.md`. Contrato: por UID, ganha o mais recente.
 - O estado de exame permanece local no browser; existe estrutura e regras preparadas, mas não existe endpoint Admin para sincronizar tentativas/resultados.
 - **Como executar:** definir contrato de sincronização e conflitos; implementar endpoint seguro com Firebase Admin; limitar acesso por UID; testar isolamento, recuperação e concorrência; documentar retenção e falhas.
 - **Critério de saída:** um utilizador consegue retomar o seu exame em outro dispositivo sem aceder aos dados de terceiros; testes de segurança e recuperação aprovados.

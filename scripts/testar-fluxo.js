@@ -86,10 +86,12 @@ const vm = require("node:vm");
   class FakeDate extends Date { static now(){ return agora; } }
   const authState={user:null,listener:null,calls:[],lifecycle:[]};
   let emailCheckCalls=0;
+  const syncCalls=[], timeoutsSync=[];
   function makeUser(email, verified, providerId) {
     return {uid:email==="segunda@estrada.test"?"uid-segunda":"uid-teste",email,emailVerified:verified,displayName:"Candidato",
       photoURL:null,providerData:[{providerId:providerId||"password"}],
       updateProfile(data){this.displayName=data.displayName;return Promise.resolve();},
+      getIdToken(){return Promise.resolve("token-"+this.uid);},
       };
   }
   authState.user=makeUser("candidato@estrada.test",true,"password");
@@ -152,7 +154,12 @@ const vm = require("node:vm");
     window,document,location,localStorage,sessionStorage,Date:FakeDate,Math:MathTeste,JSON,Object,Array,String,Number,
     setInterval:fakeSetInterval,clearInterval:fakeClearInterval,confirm:msg=>{confirmacoes.push(msg);return confirmar;},
     queueMicrotask,console,
+    setTimeout(fn){timeoutsSync.push(fn);return timeoutsSync.length;},clearTimeout(){},
     fetch(url, options){
+      if(url === "/api/sync/state"){
+        syncCalls.push({method:options.method,auth:options.headers.Authorization,body:options.body?JSON.parse(options.body):null});
+        return Promise.resolve({status:200,json:()=>Promise.resolve({progress:{},history:[],last:null,finished:{}})});
+      }
       if(url === "/api/auth/email-check"){
         emailCheckCalls++;
         const payload=JSON.parse(options.body);
@@ -369,8 +376,17 @@ const vm = require("node:vm");
   assert.ok(confirmacoes[0].includes("25 pergunta(s) sem resposta"));
   assert.match(app.innerHTML,/Pergunta 1 de 25/,"Recusar a confirmação deve manter o exame aberto");
   confirmar=true;
+  timeoutsSync.splice(0).forEach(fn=>fn());
+  await new Promise(resolve=>setImmediate(resolve));
+  const progressoEnviado=syncCalls.filter(c=>c.body&&c.body.type==="progress"&&c.body.n===38);
+  assert.ok(progressoEnviado.length>0,"GER-037: o exame em curso deve ser enviado ao servidor");
+  assert.equal(progressoEnviado[0].auth,"Bearer token-uid-teste","GER-037: o envio usa o token da conta actual");
   app.click("submeter");
   await new Promise(resolve=>setImmediate(resolve));
+  const resultadoEnviado=syncCalls.filter(c=>c.body&&c.body.type==="result"&&c.body.n===38);
+  assert.equal(resultadoEnviado.length,1,"GER-037: o resultado deve ser enviado ao servidor uma vez");
+  assert.match(resultadoEnviado[0].body.id,/^[A-Za-z0-9_-]{8,40}$/,"GER-037: o resultado tem identificador idempotente");
+  assert.ok(syncCalls.some(c=>c.method==="GET"),"GER-037: ao iniciar sessão o cliente lê o estado do servidor");
   assert.ok(app.innerHTML.includes("0,0 / 20 valores"));
   assert.match(app.innerHTML,/REPROVADO/);
   await navegar("#/rever");

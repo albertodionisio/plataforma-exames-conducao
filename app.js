@@ -75,6 +75,7 @@
             if (authUser) {
               var uidActual = authUser.uid;
               sincronizarPerfil(authUser).catch(function (error) { console.warn("Perfil Firebase ainda não sincronizado:", error && error.code); });
+              puxarSincronizacao();
               carregarSubscricao(authUser).then(function () {
                 if (!authUser || authUser.uid !== uidActual) return;
                 var retomou = retomarExamePendente();
@@ -600,6 +601,8 @@
     if (!authUser) return;
     try {
       var h = historico();
+      if (!t.id) t.id = novoIdSync();
+      if (!t.at) t.at = Date.now();
       h.unshift(t);
       localStorage.setItem(chaveHistoricoConta(), JSON.stringify(h.slice(0, 20)));
     } catch (e) {}
@@ -656,14 +659,105 @@
       localStorage.setItem(chaveEstadoExame(estado.n), JSON.stringify({
         versao:Array.isArray(estado.origens) ? 4 : 2, versaoDistribuicao:Number(estado.versaoDistribuicao || 1),
         n:estado.n, ordem:estado.ordem.slice(), origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
-        i:estado.i, fim:estado.fim, resp:estado.resp
+        i:estado.i, fim:estado.fim, resp:estado.resp, atualizado:Date.now()
       }));
+      agendarEnvioProgresso(estado.n);
     } catch (e) {
       // A tentativa continua a funcionar mesmo se o navegador bloquear o armazenamento.
     }
   }
   function limparEstadoExame(n) {
     try { localStorage.removeItem(chaveEstadoExame(n)); } catch (e) {}
+  }
+
+  // ===== Sincronização multi-dispositivo (GER-037) =====
+  // O exame guardado neste dispositivo continua a ser a fonte imediata: a rede nunca bloqueia o exame.
+  // O servidor guarda por conta; em conflito ganha o registo mais recente.
+  var sincTimers = {}, sincEmCurso = false, sincUltimaLeitura = 0;
+  function novoIdSync() {
+    var id = "";
+    try {
+      var b = new Uint8Array(12); (window.crypto || window.msCrypto).getRandomValues(b);
+      for (var i = 0; i < b.length; i++) id += ("0" + b[i].toString(16)).slice(-2);
+    } catch (e) { id = String(Date.now()) + Math.random().toString(16).slice(2); }
+    return id.slice(0, 32);
+  }
+  function chamarSincronizacao(metodo, corpo) {
+    var utilizador = authUser;
+    if (!utilizador || typeof utilizador.getIdToken !== "function" || typeof fetch !== "function") return Promise.resolve(null);
+    var uid = utilizador.uid;
+    return utilizador.getIdToken().then(function (token) {
+      if (!authUser || authUser.uid !== uid) return null;
+      var opcoes = { method:metodo, headers:{ "Authorization":"Bearer " + token }, cache:"no-store" };
+      if (corpo) { opcoes.headers["Content-Type"] = "application/json"; opcoes.body = JSON.stringify(corpo); }
+      return fetch("/api/sync/state", opcoes).then(function (r) {
+        return r.json().then(function (dados) { return { status:r.status, dados:dados, uid:uid }; });
+      });
+    }).catch(function () { return null; });
+  }
+  function lerEstadoLocalBruto(n) {
+    try { return JSON.parse(localStorage.getItem(chaveEstadoExame(n)) || "null"); } catch (e) { return null; }
+  }
+  function estadoParaServidor(salvo) {
+    return { versao:salvo.versao, versaoDistribuicao:Number(salvo.versaoDistribuicao || 1), ordem:salvo.ordem,
+      origens:Array.isArray(salvo.origens) ? salvo.origens : null, i:salvo.i, fim:salvo.fim, resp:salvo.resp };
+  }
+  function enviarProgresso(n) {
+    var salvo = lerEstadoLocalBruto(n);
+    if (!salvo || !salvo.atualizado || !Array.isArray(salvo.ordem)) return;
+    chamarSincronizacao("POST", { type:"progress", n:Number(n), updatedAt:salvo.atualizado, state:estadoParaServidor(salvo) });
+  }
+  function agendarEnvioProgresso(n) {
+    if (sincTimers[n]) clearTimeout(sincTimers[n]);
+    sincTimers[n] = setTimeout(function () { sincTimers[n] = null; enviarProgresso(n); }, 1500);
+  }
+  function enviarResultado(id, at, res, ultimo) {
+    if (sincTimers[res.n]) { clearTimeout(sincTimers[res.n]); sincTimers[res.n] = null; }
+    chamarSincronizacao("POST", { type:"result", id:id, n:res.n, at:at, result:res,
+      last:{ ordem:ultimo.ordem, origens:ultimo.origens, versaoDistribuicao:ultimo.versaoDistribuicao } });
+  }
+  function aplicarSincronizacao(dados, uid) {
+    if (!dados || !authUser || authUser.uid !== uid) return;
+    var finished = dados.finished || {}, progresso = dados.progress || {};
+    for (var n = 1; n <= 60; n++) {
+      var local = lerEstadoLocalBruto(n), localAt = local && Number(local.atualizado) || 0;
+      var remoto = progresso[n], emMemoria = estado && !estado.res && Number(estado.n) === n;
+      try {
+        if (remoto && remoto.state && remoto.updatedAt > localAt && !emMemoria) {
+          var novo = JSON.parse(JSON.stringify(remoto.state)); novo.n = n; novo.atualizado = remoto.updatedAt;
+          localStorage.setItem(chaveEstadoExame(n), JSON.stringify(novo));
+        } else if (!remoto && local && localAt && localAt <= Number(finished[n] || 0) && !emMemoria) {
+          limparEstadoExame(n);
+        } else if (local && localAt && (!remoto || localAt > remoto.updatedAt) && localAt > Number(finished[n] || 0)) {
+          enviarProgresso(n);
+        }
+      } catch (e) {}
+    }
+    try {
+      var conhecidos = {}, h = historico();
+      h.forEach(function (x) { if (x && x.id) conhecidos[x.id] = true; });
+      (dados.history || []).forEach(function (x) { if (x && x.id && !conhecidos[x.id]) h.push({ id:x.id, n:x.n, certas:x.certas, total:x.total, nota:x.nota, at:x.at }); });
+      h.sort(function (a, b) { return Number(b.at || 0) - Number(a.at || 0); });
+      localStorage.setItem(chaveHistoricoConta(), JSON.stringify(h.slice(0, 20)));
+      var l = dados.last, atual = JSON.parse(sessionStorage.getItem(chaveUltimoResultadoConta()) || "null");
+      if (l && l.res && (!atual || Number(atual.at || 0) < l.at)) {
+        sessionStorage.setItem(chaveUltimoResultadoConta(), JSON.stringify({ n:l.n, ordem:l.ordem, origens:l.origens,
+          versaoDistribuicao:l.versaoDistribuicao, respostas:l.res.respostas, res:l.res, at:l.at }));
+      }
+    } catch (e) {}
+  }
+  function puxarSincronizacao() {
+    var agora = Date.now();
+    if (!authUser || sincEmCurso || agora - sincUltimaLeitura < 5000) return;
+    sincEmCurso = true; sincUltimaLeitura = agora;
+    chamarSincronizacao("GET").then(function (r) {
+      if (r && r.status === 200) aplicarSincronizacao(r.dados, r.uid);
+    }).then(function () { sincEmCurso = false; }, function () { sincEmCurso = false; });
+  }
+  if (typeof document !== "undefined" && document.addEventListener) {
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible") puxarSincronizacao();
+    });
   }
   function ordemOriginalPerguntas(total) {
     var ordem = [];
@@ -1221,15 +1315,16 @@
       respostas:estado.Q.map(function (_, i) {
         return Object.prototype.hasOwnProperty.call(estado.resp, i) ? estado.resp[i] : null;
       }) };
-    guardar({ n:estado.n, certas:certas, total:estado.Q.length, nota:estado.res.nota });
-    try {
-      sessionStorage.setItem(chaveUltimoResultadoConta(), JSON.stringify({
-        n:estado.n, ordem:estado.ordem.slice(),
-        origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
-        versaoDistribuicao:Number(estado.versaoDistribuicao || 1),
-        respostas:estado.res.respostas, res:estado.res
-      }));
-    } catch (e) {}
+    var idResultado = novoIdSync(), instante = Date.now();
+    guardar({ id:idResultado, at:instante, n:estado.n, certas:certas, total:estado.Q.length, nota:estado.res.nota });
+    var ultimoGuardado = {
+      n:estado.n, ordem:estado.ordem.slice(),
+      origens:Array.isArray(estado.origens) ? estado.origens.slice() : null,
+      versaoDistribuicao:Number(estado.versaoDistribuicao || 1),
+      respostas:estado.res.respostas, res:estado.res, at:instante
+    };
+    try { sessionStorage.setItem(chaveUltimoResultadoConta(), JSON.stringify(ultimoGuardado)); } catch (e) {}
+    enviarResultado(idResultado, instante, estado.res, ultimoGuardado);
     location.hash = "#/resultado";
     resultado();
   }

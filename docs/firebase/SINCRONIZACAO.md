@@ -1,0 +1,11 @@
+# Sincronização multi-dispositivo (GER-037)
+
+Permite retomar o exame em curso e ver histórico/último resultado noutro dispositivo, com a mesma conta.
+
+- **Endpoint:** `GET/POST /api/sync/state` (`api/sync/state.js`, lógica em `lib/sync.js`). Exige `Authorization: Bearer <idToken Firebase>`; só lê e escreve dados do UID do token.
+- **Armazenamento:** colecção `exam_attempts` (Firestore, só Admin SDK; as regras continuam a negar escrita ao cliente). Documentos: `{uid}__p{n}` (exame em curso n) e `{uid}__hist` (histórico, último resultado, instante de fecho por exame).
+- **Conflitos:** ganha o registo mais recente (`updatedAt` do cliente, limitado a relógio do servidor + 5 min). Um exame terminado noutro dispositivo bloqueia envios mais antigos desse exame (resposta 409). Resultados são idempotentes pelo `id`.
+- **Retenção:** 20 resultados no histórico; um exame em curso por número de exame (1–60); o exame em curso é apagado quando o resultado chega. Não há apagamento automático por tempo.
+- **Falhas:** se a rede ou o servidor falharem, o exame continua a funcionar e guardado no dispositivo; o cliente volta a tentar no envio seguinte e ao voltar ao separador. Mensagens de erro nunca incluem dados de outras contas.
+- **Cliente:** `app.js` (secção «Sincronização multi-dispositivo»). Envia 1,5 s depois de cada resposta, envia o resultado ao terminar e lê o estado ao iniciar sessão e ao voltar ao separador.
+- **Testes:** `scripts/testar-sync.js` (servidor) e asserts GER-037 em `scripts/testar-fluxo.js` (cliente).

@@ -7,6 +7,13 @@
 - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT; o script foi alinhado para 50 MT no commit `ebe755a`. O workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 - **Confirmação visual concluída (09/12/2026):** o proprietário confirmou que o domínio oficial apresenta o Semanal Básico a 50 MT após a actualização. Não foi feita uma cobrança real de 50 MT.
 - As credenciais ePay Live/segredo webhook permanecem configurados em Production e não foram alterados nem expostos.
+## 2026-12-09 — GER-037 — Sincronização multi-dispositivo (Fase 3.2) — IMPLEMENTADA; VALIDAÇÃO REAL PENDENTE
+
+- Servidor: `lib/sync.js` e `api/sync/state.js` (GET/POST, só o UID do token). Guarda o exame em curso por exame e o histórico/último resultado; ganha o registo mais recente; resultados idempotentes; histórico de 20; exame terminado noutro dispositivo bloqueia envios antigos.
+- Cliente: `app.js` envia o exame 1,5 s após cada resposta, envia o resultado ao terminar e lê o estado ao iniciar sessão e ao voltar ao separador; a rede nunca bloqueia o exame.
+- Testes: `scripts/testar-sync.js` (isolamento por UID, conflitos, idempotência, validação, limite de relógio) ligado ao CI; asserts GER-037 em `scripts/testar-fluxo.js`. Regras Firestore, preços, subscrições e conteúdo dos exames não foram alterados.
+- Documentação: `docs/firebase/SINCRONIZACAO.md`.
+
 ## Guarda automática contra imagens de sinais cortadas — CONCLUÍDA (2026-12-07)
 
 - Novo `scripts/testar-imagens-sinais.py`, ligado ao CI (`validar-exames.yml`): percorre as 756 referências de imagem dos 51 exames e falha se um ficheiro faltar ou se um sinal (`public/sinais/`) tiver pixéis escuros colados a uma borda (sinal cortado). Excepção: D62 (recorte próprio em CSS). Primeira execução apanhou mais uma imagem cortada, `M7-M8-paragem-obrigatoria-e-avance.png`, refeita do PDF. Resultado actual: 142 imagens de sinais verificadas, nenhuma cortada ou em falta.
