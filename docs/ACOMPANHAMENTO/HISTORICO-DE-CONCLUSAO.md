@@ -1,3 +1,9 @@
+## 2026-12-09 — GER-036 — Teste ePay Live e reposição do preço
+
+- Compra real de 1 MT confirmada pelo proprietário; ePay registou estado Pago e receita líquida de 0,92 MZN; Semanal Básico activado com acesso aos Exames 1–25.
+- Preço normal de 50 MT reposto na interface e backend; deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM` (commit `99718bdb6053ecd308cde46aa74b21558ff81735`) READY.
+- CI ePay: primeiro run falhou na etapa de teste ePay; rerun solicitado, ainda em execução na última consulta. Confirmação visual dos 50 MT pelo proprietário ainda pendente; não foi cobrado 50 MT.
+
 ## FE-015 / GER-034 — Validação dos planos, tentativas e fluxo completo — CONCLUÍDA (2026-12-05)
 
 - Validação automatizada dos planos e do fluxo: Free (Exames 1–3), Básicos (1–25) e Completos (1–51), incluindo compatibilidade com subscrições legadas de 50 exames, limites, estado da subscrição e isolamento por UID.
