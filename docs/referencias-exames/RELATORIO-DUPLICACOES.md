@@ -526,3 +526,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - As extracções APK confirmam a mesma situação de prioridade de passagem entre os veículos vermelho e amarelo e a mesma resposta correcta: o veículo amarelo. As imagens mostram o mesmo cruzamento e a mesma posição relativa dos veículos; diferem apenas em recorte/escala.
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial: retirar uma ocorrência ou substituí-la por questão com uma situação de prioridade diferente e imagem correspondente.
 - Mapas E16 e E27 actualizados. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
+
+
+## Grupo 25 — E14Q24 / E20Q17: DUPLICAÇÃO CONFIRMADA, AINDA NÃO DIFERENCIADA
+
+- As extracções APK apresentam a mesma pergunta sobre a maior probabilidade de acidentes rodoviários entre jovens, a mesma resposta substantiva (avaliação incorrecta dos riscos) e a mesma fotografia de um jovem ao volante.
+- A contradição original de E20Q17 já foi corrigida: a alternativa C passou de «Não» para «Sim, normalmente fazem uma avaliação incorrecta dos riscos», mantendo a chave C. Isso corrigiu a inconsistência, mas não tornou a pergunta diferente de E14Q24.
+- **Decisão:** manter o par pendente até haver uma competência distinta sustentada por outra situação/imagem ou decisão editorial para retirar uma ocorrência. Não reformular apenas por paráfrase.
+- Mapas E14 e E20 actualizados. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.

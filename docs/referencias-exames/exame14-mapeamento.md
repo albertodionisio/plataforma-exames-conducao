@@ -42,7 +42,7 @@
 | 21 | Carga mal acondicionada e visibilidade | A | Código da Estrada, art. 56.º, n.º 3, al. c) | Revisão jurídica concluída |
 | 22 | Entrada e saída de passageiros pelo lado permitido | B | Código da Estrada, art. 55.º, n.º 1 | Revisão jurídica concluída |
 | 23 | Embaciamento dos vidros em condições de nevoeiro | C | Fenómeno de visibilidade; Código da Estrada, art. 61.º, n.º 1, para uso de luzes em visibilidade insuficiente | Revisão pedagógica concluída |
-| 24 | Avaliação de riscos por condutores jovens | A | Educação e segurança rodoviária; sem artigo específico citado | Revisão pedagógica concluída |
+| 24 | Avaliação de riscos por condutores jovens | A | `public/exames/exame14/exame14_24.jpg` | DUPLICAÇÃO CONFIRMADA — grupo 25 | Mesma imagem/cena, enunciado e resposta corrigida que E20Q17. A contradição textual original de E20Q17 foi corrigida, mas a duplicação permanece. |
 | 25 | Pré-sinalização de itinerário em intersecção de nível | B | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
 
 ## Alterações pedagógicas e jurídicas — 03-12-2026

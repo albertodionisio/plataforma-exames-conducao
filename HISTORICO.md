@@ -915,3 +915,9 @@
 
 - E16Q10/E27Q15: mesma situação de prioridade entre veículos vermelho e amarelo, mesma chave correcta e mesma imagem/cena do cruzamento.
 - Grupo 24 mantido pendente, sem alterações de conteúdo ou imagem. Mapas E16 e E27 actualizados. Catorze grupos corrigidos; 14 por corrigir ou justificar.
+
+
+## DADOS-086 — estado do grupo 25 (2026-12-09)
+
+- E14Q24/E20Q17 continuam duplicadas: mesma pergunta, mesma resposta substantiva e mesma fotografia. A contradição da opção C de E20Q17 foi corrigida anteriormente, mas a duplicação permanece.
+- Não foram alteradas imagens nem criadas paráfrases. Grupo 25 continua pendente de decisão editorial. Mapas E14 e E20 actualizados. Catorze grupos corrigidos; 14 por corrigir ou justificar.

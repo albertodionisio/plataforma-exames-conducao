@@ -655,3 +655,11 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E16Q10/E27Q15 — duplicação confirmada, mantida pendente.** As extracções APK confirmam a mesma situação de prioridade entre os veículos vermelho e amarelo, com a mesma chave correcta (veículo amarelo). As imagens mostram o mesmo cruzamento e a mesma posição relativa dos dois veículos, com diferenças apenas de recorte/escala.
 - Não existe uma segunda situação de prioridade na imagem que permita uma competência distinta. Não foram alteradas perguntas, respostas ou imagens.
 - Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. O grupo 24 fica pendente de decisão editorial.
+
+
+### Actualização operacional — grupo 25 (09-12-2026)
+
+- **E14Q24/E20Q17 — duplicação confirmada, ainda não diferenciada.** As duas extracções APK apresentam a mesma pergunta sobre a maior probabilidade de acidentes rodoviários entre jovens, a mesma resposta substantiva (avaliação incorrecta dos riscos) e a mesma fotografia de um jovem ao volante.
+- A contradição de E20Q17 foi corrigida anteriormente: a alternativa C passou de «Não, normalmente fazem uma avaliação incorrecta dos riscos» para «Sim, normalmente fazem uma avaliação incorrecta dos riscos», mantendo a chave C. Esta correcção elimina a contradição, mas não elimina a duplicação.
+- Não foi identificada uma segunda competência distinta que a mesma imagem possa sustentar. Não foram alteradas imagens. Grupo pendente de decisão editorial.
+- Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
