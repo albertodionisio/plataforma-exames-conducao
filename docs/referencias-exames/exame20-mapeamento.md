@@ -33,7 +33,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 21 | Álcool, substâncias e comportamento | Como o álcool afecta a tarefa de conduzir | A | imagens/exame20/exame20_21.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 22 | Reacção ao vento lateral | Ao conduzir com vento lateral forte, qual é a atitude mais segura? | B | imagens/exame20/exame20_22.jpg | Revista | Reduzir velocidade, segurar o volante e evitar movimentos bruscos; diferencia-se do efeito do vento na estabilidade em E9Q11. |
 | 23 | Sinalização e regras da via | O que indica o sinal? | B | imagens/exame20/exame20_23.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
-| 24 | Condução e segurança rodoviária | A paragem e o estacionamento devem fazer-se, fora das localidades: | C | imagens/exame20/exame20_24.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 24 | Regra geral de paragem e estacionamento fora das localidades | A paragem e o estacionamento devem fazer-se, fora das localidades: | C | `public/exames/exame20/exame20_24.jpg` | CONFIRMADO | Mantém a regra completa do art. 49.º, n.º 3; E28Q25 passa a avaliar a condição subsidiária quando não é possível sair da faixa de rodagem. Imagem preservada. |
 | 25 | Sinalização e regras da via | A definição de auto-estrada é: | C | imagens/exame20/exame20_25.jpg | Pendente | Quatro alternativas existentes na fonte. |
 
 ## Estado da publicação

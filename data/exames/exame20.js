@@ -424,13 +424,13 @@ window.EXAMES[20] = [
       "src": "public/exames/exame20/exame20_24.jpg"
     },
     "opcoes": [
-      "Nas faixas de rodagem ou, não sendo isso possível, o mais próximo possível, o mais próximo possível da margem esquerda, paralelamente a esta e no mesmo sentido de marcha.",
-      "Fora das faixas de rodagem ou, não sendo isso possível, o mais próximo possível, o mais próximo possível da margem direita, paralelamente a esta e no mesmo sentido de marcha.",
-      "Fora das faixas de rodagem ou, não sendo isso possível, o mais próximo possível, o mais próximo possível da margem esquerda, paralelamente a esta e no mesmo sentido de marcha.",
-      "Fora das faixas de rodagem ou, não sendo isso possível, o mais próximo possível, o mais próximo possível da respectiva margem esquerda, paralelamente a esta e no sentido contrário de marcha."
+      "Na faixa de rodagem ou, se isso não for possível, junto à margem esquerda, paralelamente a esta e no sentido da marcha.",
+      "Fora da faixa de rodagem ou, se isso não for possível, junto à margem direita, paralelamente a esta e no sentido da marcha.",
+      "Fora da faixa de rodagem ou, se isso não for possível, o mais próximo possível da margem esquerda, paralelamente a esta e no sentido da marcha.",
+      "Fora da faixa de rodagem ou, se isso não for possível, junto à margem esquerda, paralelamente a esta e em sentido contrário ao da marcha."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Fora das faixas de rodagem ou, não sendo isso possível, o mais próximo possível, o mais próximo possível da margem esquerda, paralelamente a esta e no mesmo sentido de marcha. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Fora das localidades, a paragem e o estacionamento devem ser feitos fora da faixa de rodagem. Se isso não for possível, o veículo deve ficar o mais próximo possível da margem esquerda, paralelamente a ela e no sentido da marcha. Base legal: artigo 49.º, n.º 3, do Código da Estrada."
   },
   {
     "numero": 25,

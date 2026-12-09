@@ -677,3 +677,11 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E1Q4/E9Q25 — CORRIGIDO.** E1Q4 permanece canónica para identificar o significado do sinal G11: área reservada a automóveis ligeiros. E9Q25 foi reformulada para avaliar a aplicação da reserva: um veículo pesado de mercadorias não pode estacionar nessa área. Nova chave B.
 - Imagem original de E9Q25 preservada; não houve redistribuição.
 - Dezasseis grupos corrigidos; 12 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
+
+
+### Actualização operacional — grupo 28 (09-12-2026)
+
+- **E20Q24/E28Q25 — CORRIGIDO.** E20Q24 mantém a regra completa do artigo 49.º, n.º 3, para paragem/estacionamento fora das localidades. A formulação das alternativas foi limpa para retirar repetições acidentais.
+- E28Q25 foi reformulada para testar especificamente a condição subsidiária: quando não é possível sair da faixa de rodagem, o veículo deve ficar o mais próximo possível da margem esquerda, paralelamente a esta e no sentido da marcha. Nova chave B.
+- Imagens originais preservadas; mapas E20 e E28 actualizados.
+- Dezassete grupos corrigidos; 11 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.

@@ -34,7 +34,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame28/` e associada
 | 22 | Comportamento, prevenção e segurança | A utilização dos sinais sonoros é permitida: | B | imagens/exame28/exame28_22.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 23 | Sinalização e regras da via | O que indica o sinal circular? | C | imagens/exame28/exame28_23.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 24 | Sinalização e regras da via | Quando se devem utilizar as luzes de estrada? | A | imagens/exame28/exame28_24.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 25 | Comportamento, prevenção e segurança | Fora das localidades, a paragem e o estacionamento devem fazer-se:? | B | imagens/exame28/exame28_25.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 25 | Condição subsidiária de paragem e estacionamento | Fora das localidades, se não for possível parar ou estacionar fora da faixa de rodagem, como deve ficar posicionado o veículo? | B | `public/exames/exame28/exame28_25.jpg` | Reformulada — chave ESTRADA B | Avalia especificamente a condição subsidiária do art. 49.º, n.º 3: junto à margem esquerda, paralelamente e no sentido da marcha. E20Q24 mantém a regra geral completa. Imagem preservada. |
 
 ## Estado
 

@@ -435,20 +435,20 @@ window.EXAMES[28] = [
   },
   {
     "numero": 25,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Aplicação da regra de paragem e estacionamento fora das localidades",
     "dificuldade": "média",
-    "enunciado": "Fora das localidades, a paragem e o estacionamento devem fazer-se:?",
+    "enunciado": "Fora das localidades, se não for possível parar ou estacionar fora da faixa de rodagem, como deve ficar posicionado o veículo?",
     "imagem": {
-      "src": "public/exames/exame28/exame28_25.jpg",
-      "descricao": "Imagem original da pergunta 25 do Exame 28"
+      "descricao": "Estrada fora da localidade, com berma e faixa de rodagem visíveis",
+      "src": "public/exames/exame28/exame28_25.jpg"
     },
     "opcoes": [
-      "Só nos locais especialmente destinados para esse efeito e pela forma indicada.",
-      "For a das faixas de rodagem.",
-      "Nas faixas de rodagem, sendo possível faze-lo fora delas.",
-      "Na via de trânsito da esquerda."
+      "O mais próximo possível da margem direita, paralelamente à via e no sentido da marcha.",
+      "O mais próximo possível da margem esquerda, paralelamente a esta e no sentido da marcha.",
+      "No centro da faixa de rodagem, para ficar mais visível.",
+      "Junto à margem esquerda, mas em sentido contrário ao da marcha."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. For a das faixas de rodagem. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Quando não é possível parar ou estacionar fora da faixa de rodagem, o veículo deve ficar o mais próximo possível da margem esquerda, paralelamente a esta e no sentido da marcha. Base legal: artigo 49.º, n.º 3, do Código da Estrada."
   }
 ];

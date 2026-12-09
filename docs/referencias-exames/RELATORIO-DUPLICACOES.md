@@ -550,3 +550,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **E9Q25:** reformulada para avaliar a aplicação da reserva a um veículo pesado de mercadorias. A resposta correcta é que não pode estacionar nessa área, por não pertencer à categoria indicada pelo sinal. Nova chave B.
 - Imagem original de E9Q25 preservada. Mapas E1 e E9 actualizados.
 - Dezasseis grupos corrigidos; 12 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
+
+
+## Grupo 28 — E20Q24 / E28Q25: CORRIGIDO
+
+- **Canónica — E20Q24:** mantém a regra completa do artigo 49.º, n.º 3, do Código da Estrada, com a formulação das alternativas limpa de repetições acidentais.
+- **E28Q25:** reformulada para avaliar especificamente a condição subsidiária: quando não é possível parar/estacionar fora da faixa de rodagem, o veículo deve ficar o mais próximo possível da margem esquerda, paralelamente a esta e no sentido da marcha. Nova chave B.
+- Imagens preservadas; mapas E20 e E28 actualizados.
+- Dezassete grupos corrigidos; 11 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
