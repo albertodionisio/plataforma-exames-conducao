@@ -634,3 +634,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E3Q11/E22Q7 — CORRIGIDO.** E22Q7 permanece como pergunta canónica sobre a habilitação da categoria B para reboque até 750 kg. E3Q11 foi reformulada para avaliar o cenário de reboque com peso bruto superior a 750 kg: a categoria B só permite o conjunto quando o peso bruto do reboque não excede a tara do automóvel e a soma dos pesos brutos do conjunto não ultrapassa 3 500 kg.
 - Fundamentação: artigo 127.º, n.º 1, do Código da Estrada. Imagens originais preservadas; não foi necessário alterar ou redistribuir imagens.
 - Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
+
+
+### Actualização operacional — grupo 22 (09-12-2026)
+
+- **E15Q15/E30Q24 — duplicação confirmada, mantida pendente.** As extracções APK confirmam a mesma pergunta sobre transportar um bebé nos braços durante a circulação e a mesma resposta: não, deve ser usado dispositivo de retenção adequado ao tamanho/peso. As imagens mostram a mesma cena de viaturas na via, com diferenças apenas de recorte/escala; não mostram o bebé nem um sistema de retenção.
+- A imagem não sustenta uma competência distinta sobre instalação ou utilização de cadeirinhas. Não foram alteradas perguntas, respostas ou imagens.
+- Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. O grupo 22 fica pendente de decisão editorial.

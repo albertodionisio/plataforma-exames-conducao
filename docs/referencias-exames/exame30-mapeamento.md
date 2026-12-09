@@ -33,7 +33,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame30/` e associada
 | 21 | Sinalização e regras da via | O que indica o sinal triangular? | C | `public/sinais/A48-passagem-de-nivel.png` | CONFIRMADO | Sinal A48 de passagem de nível, página 5 do PDF oficial; substitui a fotografia de baixa resolução. |
 | 22 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/G26-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G26 de área reservada para autocarros e autocarros médios, página 36 do PDF oficial, recorte vectorial a 600 DPI. |
 | 23 | Conduta durante os primeiros socorros | Durante a prestação de primeiros socorros, que comportamento deve o socorrista evitar? | A | imagens/exame30/exame30_23.jpg | Revista | Não dar alimentos, bebidas ou medicamentos sem orientação adequada; diferencia-se dos princípios gerais de socorrismo em E18Q19. |
-| 24 | Veículos, ocupantes e deveres do condutor | É permitido levar um bebé nos braços quando o veículo está em circulação? | A | imagens/exame30/exame30_24.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 24 | Segurança de passageiros — transporte de bebés | É permitido levar um bebé nos braços quando o veículo está em circulação? | A | `public/exames/exame30/exame30_24.jpg` | DUPLICAÇÃO CONFIRMADA — grupo 22 | Mesma imagem/cena, enunciado e resposta correcta que E15Q15. Mantida pendente, sem reformulação. |
 | 25 | Circulação e manobras | Utilizar o veículo para em via pública, demonstrar ou exibir manobra de arranque brusco, derrapagem ou travagem com deslizamento de pneus, constitui contravenção: | B | imagens/exame30/exame30_25.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 
 ## Estado

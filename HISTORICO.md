@@ -897,3 +897,9 @@
 - E22Q7 permanece canónica para a regra da categoria B com reboque até 750 kg.
 - E3Q11 foi reformulada para testar o cenário acima de 750 kg, com os dois limites cumulativos do artigo 127.º, n.º 1: peso bruto do reboque não superior à tara do automóvel e peso bruto total do conjunto até 3 500 kg. Nova chave A.
 - Imagens preservadas. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
+
+
+## DADOS-086 — classificação do grupo 22 (2026-12-09)
+
+- E15Q15/E30Q24: mesma pergunta e resposta sobre transporte de bebé nos braços, e mesma cena visual de viaturas na via. A imagem não mostra bebé ou dispositivo de retenção e não permite uma segunda competência distinta.
+- Grupo 22 mantido pendente, sem alteração de perguntas, respostas ou imagens. Mapa E30 actualizado. Catorze grupos corrigidos; 14 por corrigir ou justificar.

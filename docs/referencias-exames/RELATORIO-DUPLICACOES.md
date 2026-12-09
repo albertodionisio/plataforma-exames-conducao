@@ -505,3 +505,10 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **E3Q11:** reformulada para avaliar o caso de reboque com peso bruto superior a 750 kg. A categoria B só permite esse conjunto quando o peso bruto do reboque não é superior à tara do automóvel e a soma dos pesos brutos do automóvel e do reboque não excede 3 500 kg. Nova chave A.
 - Fundamentação: artigo 127.º, n.º 1, do Código da Estrada, confirmado no PDF oficial do INATRO. Imagens preservadas.
 - Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
+
+
+## Grupo 22 — E15Q15 / E30Q24: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam a mesma pergunta sobre transportar um bebé nos braços durante a circulação e a mesma resposta correcta: não, deve ser usado um dispositivo de retenção adequado ao tamanho/peso.
+- As imagens mostram a mesma cena de viaturas na via, com diferenças apenas de recorte/escala; não mostram o bebé nem um sistema de retenção. Assim, não sustentam uma segunda competência distinta sobre instalação ou utilização de cadeirinhas.
+- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial. Mapa do Exame 30 actualizado. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
