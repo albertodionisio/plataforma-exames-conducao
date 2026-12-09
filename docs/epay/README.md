@@ -2,7 +2,7 @@
 
 **Actualizado:** 09 de Dezembro de 2026  
 **Branch de referência:** `main`  
-**Estado:** integração ePay Live validada com uma compra real de 1 MT; pagamento confirmado no M-Pesa e no painel ePay, e activação do Semanal Básico (Exames 1–25) confirmada pelo proprietário. Preço de teste reposto para o preço normal de 50 MT; publicação Production pendente.
+**Estado:** integração ePay Live validada com uma compra real de 1 MT; pagamento confirmado no M-Pesa e no painel ePay, e activação do Semanal Básico (Exames 1–25) confirmada pelo proprietário. Preço normal de 50 MT reposto em código e publicado em Production (deployment READY); falta confirmação visual do proprietário e conclusão do rerun do CI ePay.
 
 O estado geral e as evidências estão em [Estado actual](../ESTADO-ATUAL.md). Esta página descreve o fluxo implementado e as limitações actuais.
 
@@ -81,4 +81,6 @@ Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagen
 - O proprietário confirmou que a subscrição Semanal Básica foi activada e que os Exames 1–25 ficaram acessíveis.
 - O preço temporário foi substituído pelo preço normal aprovado de **50 MT** em `config.js` (interface) e `lib/epay.js` (backend); os testes automatizados foram alinhados para exigir 50 MT. Mantêm-se 7 dias de validade, 0 dias de carência e acesso aos Exames 1–25.
 - A chave ePay Live e o segredo do webhook permanecem configurados em Production na Vercel; não foram alterados nesta reposição.
-- Falta executar os testes/CI e publicar o novo commit em Production; até o deployment ficar `READY`, o site publicado pode continuar a mostrar/cobrar 1 MT.
+- Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, confirmado `READY`.
+- O primeiro run da validação ePay no commit de reposição falhou na etapa de teste ePay; foi solicitado rerun do job e o rerun está em execução na última consulta. A bateria automatizada só fica validada depois de conclusão com sucesso.
+- Falta o proprietário confirmar visualmente que o Semanal Básico apresenta 50 MT no domínio oficial. Não iniciar nova compra antes dessa confirmação; ainda não foi testada uma cobrança real de 50 MT.
