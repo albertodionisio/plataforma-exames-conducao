@@ -58,3 +58,10 @@
 - American Heart Association / American Red Cross, *2024 First Aid Guidelines*: https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
 
 **Nota:** o Exame 14 permanece aberto até a Q5 ser esclarecida e os sinais das perguntas assinaladas serem visualmente confirmados no fecho da Fase 2.
+
+
+## DADOS-086 — pergunta canónica E14Q4 (09-12-2026)
+
+- E14Q4 mantém-se como pergunta canónica do grupo E9Q24/E14Q4/E19Q13: substituição obrigatória dos sinais sonoros por sinais luminosos dentro das localidades, durante a noite.
+- Origem APK: `original/extraido/exame14.json`, pergunta 4; chave B mantida. Não foram alterados enunciado, alternativas, resposta ou imagem.
+- Base legal: Código da Estrada, artigo 27.º, n.º 2 (fonte oficial INATRO).
