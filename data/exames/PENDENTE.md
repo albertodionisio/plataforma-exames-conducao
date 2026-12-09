@@ -585,3 +585,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 
 - **Grupo 15 — E18Q16/E23Q1:** E18Q16 permanece canónica para identificar o sinal A1 como sinal temporário de perigo. E23Q1 foi reformulada para avaliar a conduta prudente perante trabalhos na estrada: reduzir a velocidade, reforçar a atenção e seguir a sinalização temporária. Imagem A1 oficial preservada; mapas E18 e E23 actualizados.
 - Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. A validação CI do grupo 15 passou nos workflows 48304219668 e 48304219545; Vercel Production dpl_qCXEqjTtwXTVSLkh8UsRVhQpPmsg READY.
+
+
+### Actualização operacional — grupo 10 (09-12-2026)
+
+- **E16Q2/E19Q11 — duplicação confirmada, não corrigida neste lote.** As duas perguntas usam a mesma fotografia/cena e a mesma instrução correcta (avançar o trânsito da esquerda). E16Q2 fica provisoriamente como candidata canónica; E19Q11 permanece duplicada.
+- Não foi inventada uma segunda competência a partir da mesma imagem. A resolução editorial exige decidir entre retirar uma ocorrência ou criar/substituir uma pergunta com suporte visual e legal próprio. Não foram alterados os ficheiros dos exames nem as imagens.
+- Oito grupos corrigidos; 20 grupos por corrigir ou justificar. Registo documental aguarda validação CI.

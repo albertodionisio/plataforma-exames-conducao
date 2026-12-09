@@ -852,3 +852,10 @@
 - Vercel Production: deployment dpl_qCXEqjTtwXTVSLkh8UsRVhQpPmsg READY para o commit f595ce27fd98191cd4cbe3f39f270fdbc4500e44.
 - A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
 - Etapa 4 validada para o lote do grupo 15. DADOS-086 continua EM CURSO: treze grupos corrigidos, 15 ainda por corrigir ou justificar.
+
+
+## DADOS-086 — classificação do grupo 10 (2026-12-09)
+
+- E16Q2 e E19Q11 foram comparadas com as extracções APK e imagens actuais. Confirmada a mesma fotografia/cena, o mesmo enunciado-base e a mesma resposta correcta: avançar o trânsito que vem da esquerda.
+- E16Q2 é a candidata canónica provisória; E19Q11 permanece duplicada. Não foi inventada uma competência alternativa com base na mesma imagem. A resolução editorial (retirar uma ocorrência ou substituí-la por questão distinta com suporte visual/legal adequado) permanece pendente.
+- Mapas E16 e E19 actualizados. Não houve alteração de perguntas, respostas ou imagens.

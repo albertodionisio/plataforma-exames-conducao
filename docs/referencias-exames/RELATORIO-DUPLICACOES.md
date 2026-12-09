@@ -449,3 +449,13 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Vercel Production:** deployment dpl_qCXEqjTtwXTVSLkh8UsRVhQpPmsg READY para o commit f595ce27fd98191cd4cbe3f39f270fdbc4500e44.
 - **Aviso de dependências temporárias:** a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
 - **Conclusão delimitada:** a etapa 4 está validada para o lote do grupo 15. A DADOS-086 permanece EM CURSO, com treze grupos corrigidos e 15 grupos por corrigir ou justificar.
+
+
+## Grupo 10 — E16Q2 / E19Q11: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- A comparação visual confirma que os dois ficheiros mostram a mesma fotografia/cena, com o mesmo agente e gesto. As dimensões são praticamente idênticas e a extracção APK confirma o mesmo enunciado-base e a mesma instrução correcta: avançar o trânsito que vem da esquerda.
+- E16Q2 tem chave C; E19Q11 tem chave B, mas ambas apontam para o mesmo conteúdo correcto.
+- A regra de sinais dos agentes descreve o avanço do trânsito da esquerda pelo braço esquerdo levantado, com movimento do antebraço da esquerda para a direita e palma voltada para a direita (art. 9.º, alínea f), conforme transcrição disponível em CodEst).
+- **Decisão:** não alterar pergunta, resposta, explicação ou imagem neste lote. Não existe ainda uma segunda competência pedagógica suficientemente distinta, demonstrável apenas com esta mesma fotografia, que justifique reformular uma das perguntas sem inventar conteúdo. Fica registado como duplicação confirmada não resolvida, a aguardar decisão editorial (retirar uma ocorrência ou substituir por questão distinta com suporte visual/legal adequado).
+- Mapas dos Exames 16 e 19 actualizados; imagens preservadas.
+- Oito grupos corrigidos; 20 grupos por corrigir ou justificar. A validação CI documental deste registo está pendente.
