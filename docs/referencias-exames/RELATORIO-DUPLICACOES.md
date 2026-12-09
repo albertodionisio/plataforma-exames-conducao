@@ -299,3 +299,14 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - A comparação visual do ficheiro de origem de E19Q20 revelou uma terceira pergunta sobre o mesmo sinal A19, não incluída no par inicial do auditor. Esta descoberta acrescenta duas comparações manuais ao conjunto dos 70 candidatos automatizados: o conjunto expandido passa a 72 relações de pares, com 38 relações de duplicação agrupadas em 28 grupos e 34 distinções/falsos positivos. A contagem de 70 refere-se exclusivamente à lista automatizada original.
 
 **Estado após esta actualização:** cinco grupos corrigidos; 23 grupos por corrigir ou justificar, incluindo o grupo 5 pendente de decisão visual e o par E14Q24/E20Q17 ainda por diferenciar. E20Q17 já não tem a contradição textual, mas continua duplicado em competência com E14Q24. Nenhuma imagem ou sinal foi alterado.
+
+
+## Validação técnica e pedagógica do lote — 09-12-2026
+
+- Validar exames — SUCCESS: run [48299394570](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48299394570), commit 351eadae233700885e46976e4cbc8dcb34e96701. Foram verificados 51 ficheiros e 1.275 perguntas; zero perguntas com enunciado e quatro alternativas exactamente iguais. Sintaxe, validador oficial, auditoria de estilo, fluxo dos exames, assinaturas, cache, distribuição, documentos e verificação de imagens passaram.
+- Auditoria de duplicações: 64 candidatos semânticos na lista actual; 57 nos Exames 1–30 e 7 envolvendo os Exames 31–51. Os 57 candidatos de DADOS-086 correspondem a decisões já registadas; não surgiu par sem classificação. O grupo E3Q24/E22Q16/E30Q16 continua sinalizado e pendente. O grupo A19 E19Q2/E19Q20/E20Q16 deixou de surgir como candidato após a reformulação.
+- Imagens: 142 imagens de sinais e 756 referências verificadas; nenhuma imagem de sinal cortada ou em falta.
+- Firebase/emuladores — SUCCESS: run [48299394610](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48299394610). Passaram os testes de configuração, ePay sem chamadas externas, sincronização, autenticação por telefone, registo/verificação/recuperação de email no Authentication Emulator e regras Firestore. Os registos PERMISSION_DENIED correspondem aos testes negativos esperados de bloqueio de escritas não autorizadas.
+- Vercel: deployment Production dpl_Bp1Sck4vQrnmK7y2AHR3SQDhiXMu ficou READY para o mesmo commit.
+- Aviso de dependências temporárias: a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
+- Conclusão delimitada: a etapa 4 está validada para este lote. A DADOS-086 permanece EM CURSO, com 23 grupos por corrigir ou justificar.

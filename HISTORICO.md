@@ -720,3 +720,14 @@
 - E20Q16 passou a avaliar a reacção segura perante o sinal A19, com nova chave C (art. 29.º, n.º 1). E19Q20 passou a avaliar a distância de segurança numa fila congestionada, com nova chave A (art. 20.º, n.º 1). As imagens existentes foram preservadas; mapas E19 e E20 actualizados.
 - A extensão manual acrescentou duas relações de pares fora dos 70 candidatos automatizados. O conjunto expandido tem 38 relações de duplicação em 28 grupos e 34 distinções/falsos positivos; cinco grupos estão corrigidos e 23 permanecem por corrigir ou justificar.
 - Fonte oficial: Código da Estrada publicado pelo INATRO, artigos 20.º e 29.º: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## DADOS-086 — validação técnica e pedagógica do lote (2026-12-09)
+
+- Validar exames run 48299394570: SUCCESS no commit 351eadae233700885e46976e4cbc8dcb34e96701. Foram verificados 51 exames/1.275 perguntas, zero perguntas integralmente iguais, auditoria de estilo, auditoria de duplicações, cache, distribuição, assinaturas, fluxo completo, barra inferior, PDFs e imagens.
+- Auditoria actual: 64 candidatos semânticos, 57 nos Exames 1–30 (já cobertos pelas decisões manuais) e 7 envolvendo os Exames 31–51, fora do âmbito DADOS-086. O grupo 5 permanece sinalizado; o grupo 6 deixou de surgir como candidato.
+- Verificação de imagens: 142 imagens de sinais e 756 referências, sem cortes ou ausências.
+- Validar integração Firebase run 48299394610: SUCCESS. Passaram configuração Firebase, ePay sem chamadas externas, sincronização, validação de email, autenticação por telefone, Authentication Emulator e regras Firestore. As respostas PERMISSION_DENIED foram esperadas nos testes negativos.
+- Vercel Production: deployment dpl_Bp1Sck4vQrnmK7y2AHR3SQDhiXMu READY para o commit 351eadae233700885e46976e4cbc8dcb34e96701.
+- A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
+- Etapa 4 validada para este lote. DADOS-086 continua EM CURSO: 23 grupos ainda por corrigir ou justificar.
