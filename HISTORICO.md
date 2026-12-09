@@ -651,3 +651,14 @@
 - Um candidato adicional da lista principal, E33Q4/E39Q18, e seis pares da lista secundária cruzam/exclusivamente envolvem Exames 31–51 e ficam fora da reserva DADOS-086.
 - Nenhuma pergunta, resposta, imagem ou sinal foi alterado. A integração/redistribuição de sinais continua adiada para o final da Fase 2.
 - Commits desta passagem: `3ee8ecb` (relatório) e `f4ad859` (estado DADOS-086/CI actual).
+
+
+## DADOS-086 — Fecho da classificação manual dos candidatos (2026-12-09)
+
+- Consultadas as extracções APK originais e os mapas dos exames envolvidos; as imagens foram comparadas nos casos de sinalização, marcações e gestos do agente.
+- Classificação final dos 70 candidatos dentro do âmbito Exames 1–30: **36 pares de duplicação agrupados em 28 grupos** e **34 distinções/falsos positivos**. Não restam candidatos sem classificação.
+- Quatro casos anteriormente em aberto foram resolvidos: E14Q24/E20Q17 é duplicação herdada do APK com alternativa/chave contraditória em E20Q17; E20Q24/E28Q25 testa o mesmo n.º 3 do artigo 49.º, sendo E20Q24 a formulação mais completa; E1Q21/E14Q12 e E1Q4/E9Q25 foram confirmados por comparação das imagens/sinais.
+- A duplicação E20Q24/E28Q25 foi conferida com o artigo 49.º, n.º 3, no Código da Estrada publicado pelo INATRO.
+- Os 28 grupos estão classificados, mas ainda não foram reformulados nesta passagem. A próxima etapa é escolher a pergunta canónica de cada grupo e substituir as secundárias por conteúdo original e juridicamente válido, actualizando os mapas e preservando a rastreabilidade APK.
+- Não foram alteradas perguntas, respostas, imagens ou sinais. A reserva DADOS-086 mantém-se em curso até a fase de correcção documental/conteúdo ficar concluída.
+- Commits: `066ba7a` (relatório de duplicações) e `cee3014` (PENDENTE).
