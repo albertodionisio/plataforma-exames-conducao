@@ -13,7 +13,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 1 | Sinalização e regras da via | Ao ligar as luzes, se no painel aparecer o símbolo do farol, com a cor azul, indica que: | A | imagens/exame21/exame21_1.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 2 | Adaptação da velocidade à chuva | Quando a faixa de rodagem está molhada pela chuva, como deve o condutor adaptar a velocidade? | B | imagens/exame21/exame21_2.jpg | Revista | Reduzir a velocidade e aumentar a distância de segurança; distingue-se da dificuldade de recolha de informação em E17Q3. |
 | 3 | Comportamento, prevenção e segurança | Para que aconteçam graves acidentes de trânsito, a fadiga é um dos factores que mais contribuem, sobretudo: | B | imagens/exame21/exame21_3.jpg | Pendente | Quatro alternativas na fonte. |
-| 4 | Circulação e manobras | Nesta situação, posso ultrapassar? | C | imagens/exame21/exame21_4.jpg | Pendente | Quatro alternativas na fonte. |
+| 4 | Circulação e manobras | Nesta situação, posso ultrapassar o veículo que segue à minha frente? | A | public/exames/exame21/exame21_4.jpg | Pendente | Chave corrigida: a ultrapassagem é proibida nos cruzamentos e entroncamentos (Código da Estrada, art. 22.º, n.º 4); imagem original preservada. |
 | 5 | Comportamento, prevenção e segurança | O condutor dum ciclomotor, pode levar o capacete mal ajustado e apertado? | A | imagens/exame21/exame21_5.jpg | Pendente | Quatro alternativas na fonte. |
 | 6 | Sinalização e regras da via | O sinal, quando proíbe a inversão de sentido de marcha? | B | imagens/exame21/exame21_6.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 7 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame21/exame21_7.jpg | Pendente | Distrator criado para completar opção vazia. |
@@ -55,3 +55,11 @@ DADOS-079 (2026-11-22): a imagem G11 foi substituída pelo recorte vectorial do 
 
 
 **Correcção jurídica (03-12-2026):** E21Q21 tinha a chave incorrecta: «ligada» corresponde a antes de mudar de via (opção C), não a quando termina a mudança. E29Q15 mantém a pergunta sobre quando desligar o indicador.
+
+
+## DADOS-086 — correcção de E21Q4 (09-12-2026)
+
+- E21Q4 permanece como pergunta canónica sobre a proibição de ultrapassagem nos cruzamentos e entroncamentos.
+- A chave foi corrigida de C para A: a opção «Não» é a juridicamente correcta, conforme artigo 22.º, n.º 4, do Código da Estrada.
+- Imagem original preservada. A presença de luz verde não afasta a proibição específica de ultrapassar na intersecção.
+- Fonte oficial: Código da Estrada, INATRO, artigos 14.º e 22.º: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
