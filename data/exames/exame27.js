@@ -90,7 +90,7 @@ window.EXAMES[27] = [
     ],
     "correta": 0,
     "explicacao": "Durante a paragem ou detenção da marcha, em local cuja iluminação permite visibilidade não inferior a 100 metros, podem ser utilizadas as luzes de cruzamento, desde que não causem incómodo ao condutor através dos espelhos retrovisores ou de outras superfícies reflectoras. Esta situação é diferente do estacionamento. Base legal: artigo 61.º, n.º 1, alínea b), do Código da Estrada."
-  }
+  },
   {
     "numero": 6,
     "tema": "Comportamento, prevenção e segurança",
