@@ -377,3 +377,20 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Vercel Production:** deployment dpl_6KQ55PYaDdkfbsDLA713fgsZ88Rv READY para o commit 2a077e2fd5268cbe62c891bc2b13fe44f7d7e474.
 - **Aviso de dependências temporárias:** a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
 - **Conclusão delimitada:** a etapa 4 está validada para o lote do grupo 9. A DADOS-086 permanece EM CURSO, com 20 grupos por corrigir ou justificar.
+
+
+## Actualização operacional — grupos 10 e 11 (09-12-2026)
+
+### Grupo 10 — E16Q2 / E19Q11: mantido pendente
+
+- A comparação das extracções APK e das imagens confirma o mesmo enunciado, a mesma resposta — avançar o tráfego que vem da esquerda — e a mesma fotografia do agente a regular o trânsito.
+- O gesto é essencial para determinar a ordem. Uma paráfrase ou uma pergunta sobre a mesma orientação não criaria uma competência diferente; não foi encontrada uma segunda instrução visual independente que permita separar as perguntas com segurança.
+- O grupo fica pendente para revisão específica dos gestos na fase final de sinais/imagens. Não foram alterados os enunciados, alternativas, respostas ou imagens.
+
+### Grupo 11 — E15Q10 / E17Q15 / E20Q2: CORRIGIDO
+
+- **Canónica — E15Q10:** mantém a regra sobre o local/lado pelo qual se deve efectuar a carga e descarga: pela retaguarda ou pelo lado da margem da faixa junto da qual o veículo está parado/estacionado (art. 56.º, n.º 1).
+- **E17Q15:** reformulada para avaliar o posicionamento do veículo durante a operação: no sentido do fluxo, paralelo ao bordo da faixa e junto ao lancil, salvo excepção devidamente sinalizada (art. 56.º, n.º 4). Nova chave B.
+- **E20Q2:** reformulada para avaliar a condição de segurança anterior à operação: o veículo tem de estar completamente parado antes de iniciar carga ou descarga (art. 54.º, n.º 1). Nova chave B.
+- As três imagens originais foram preservadas. Mapas dos Exames 15, 17 e 20 actualizados; não houve edição ou redistribuição de imagens.
+- **Estado:** nove grupos corrigidos; 19 grupos por corrigir ou justificar. A validação CI deste novo lote ainda está pendente.

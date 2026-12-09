@@ -789,3 +789,11 @@
 - Vercel Production: deployment dpl_6KQ55PYaDdkfbsDLA713fgsZ88Rv READY para o commit 2a077e2fd5268cbe62c891bc2b13fe44f7d7e474.
 - A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
 - Etapa 4 validada para o lote do grupo 9. DADOS-086 continua EM CURSO: oito grupos corrigidos, 20 ainda por corrigir ou justificar.
+
+
+## DADOS-086 — decisão do grupo 10 e correcção do grupo 11 (2026-12-09)
+
+- **Grupo 10 — E16Q2/E19Q11:** comparadas as extracções APK e as imagens. As duas perguntas têm a mesma fotografia, o mesmo gesto e a mesma ordem de avançar o tráfego que vem da esquerda. Sem uma segunda instrução visual independente, o grupo fica pendente; nenhuma pergunta ou imagem foi alterada.
+- **Grupo 11 — E15Q10/E17Q15/E20Q2:** E15Q10 permanece canónica para a regra do lado/retaguarda da carga e descarga (art. 56.º, n.º 1). E17Q15 foi reformulada para o posicionamento do veículo no sentido do fluxo, paralelo ao bordo e junto ao lancil (art. 56.º, n.º 4), nova chave B. E20Q2 foi reformulada para exigir veículo completamente parado antes da operação (art. 54.º, n.º 1), nova chave B.
+- Imagens originais preservadas; mapas E15, E17 e E20 actualizados. Nove grupos corrigidos; 19 permanecem por corrigir ou justificar.
+- Fonte oficial: Código da Estrada publicado pelo INATRO, artigos 54.º e 56.º: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
