@@ -61,7 +61,7 @@ Com autorização expressa do proprietário, a reserva DADOS-086 foi assumida po
 
 - **DADOS-019 / Exame 18:** corrigida a referência errada a `exame25.js`; confirmou-se que `data/exames/exame18.js` está incluído em `index.html`.
 - **DADOS-025 / Exame 24:** corrigido o estado antigo que dizia que imagens e integração estavam pendentes; existem 25 associações de imagem e o script está referenciado em `index.html`. A confirmação visual continua pendente.
-- As duas correcções distinguem presença estrutural de validação visual e não encerram as tarefas dos exames.
+- As duas correcções distinguem presença estrutural de validação visual e não encerram as tarefas dos exames. As notas antigas contraditórias de publicação inicial foram identificadas como históricas/superadas, sem apagar a rastreabilidade.
 
 ## Correcções documentais necessárias na próxima actualização operacional
 
