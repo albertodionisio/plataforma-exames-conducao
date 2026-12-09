@@ -808,3 +808,14 @@
 - Vercel Production: deployment dpl_6SjNtJLevamPHmn4i6w6eWGDHWH4 READY para o commit 71d16baa4fbdde1019d5f5d85c466e36a353e1cf.
 - A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
 - Etapa 4 validada para o lote do grupo 11. DADOS-086 continua EM CURSO: nove grupos corrigidos, 19 ainda por corrigir ou justificar.
+
+
+## DADOS-086 — validação após o décimo segundo grupo (2026-12-09)
+
+- Validar exames run 48302793610: SUCCESS no commit ba717a6d1ab0687998d72a1d198bd4f2ed755a23. Foram verificados 51 exames/1.275 perguntas, zero perguntas integralmente iguais, auditoria de estilo, auditoria de duplicações, cache, distribuição, assinaturas, fluxo, barra inferior, PDFs e imagens.
+- Auditoria actual: 57 candidatos semânticos, 50 nos Exames 1–30 (já cobertos pelas decisões manuais) e 7 envolvendo os Exames 31–51, fora do âmbito DADOS-086. O grupo 10 permanece sinalizado; o grupo 12 deixou de surgir como candidato.
+- Verificação de imagens: 142 imagens de sinais e 756 referências, sem cortes ou ausências.
+- Validar integração Firebase run 48302793775: SUCCESS. Passaram configuração Firebase, ePay sem chamadas externas, sincronização, validação de email, autenticação por telefone, Authentication Emulator e regras Firestore. As respostas PERMISSION_DENIED foram esperadas nos testes negativos.
+- Vercel Production: deployment dpl_87U4h4T8D5jgw1ko7hgUhFrf8WA3 READY para o commit ba717a6d1ab0687998d72a1d198bd4f2ed755a23.
+- A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
+- Etapa 4 validada para o lote do grupo 12. DADOS-086 continua EM CURSO: dez grupos corrigidos, 18 ainda por corrigir ou justificar.
