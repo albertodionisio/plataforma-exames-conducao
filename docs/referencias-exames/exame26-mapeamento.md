@@ -33,7 +33,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 | 21 | Veículos, ocupantes e deveres do condutor | Os sistemas de segurança activa de um veículo... | B | imagens/exame26/exame26_21.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 22 | Sinalização e regras da via | O que indica o sinal complementar de perigo? | C | imagens/exame26/exame26_22.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 23 | Circulação e manobras | Quem tem prioridade de passagem nesta intersecção? | D | imagens/exame26/exame26_23.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 24 | Comportamento, prevenção e segurança | Deve ter alguma precaução especial quando circula dentro das localidades? | D | imagens/exame26/exame26_24.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 24 | Sinalização e agentes reguladores | Quando um agente regula o trânsito, as suas ordens: | A | public/exames/exame26/exame26_24.jpg | Copiada e associada | Reformulada para avaliar a prevalência das ordens do agente sobre sinais e regras gerais; Código da Estrada, art. 14.º, n.º 3. Imagem original preservada. |
 | 25 | Circulação e manobras | Se a viagem é curta, é obrigatório utilizar o cinto de segurança | D | imagens/exame26/exame26_25.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 
 ## Estado
@@ -59,3 +59,11 @@ DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do 
 ### Diferenciação jurídica E26Q3 — 03-12-2026
 
 A pergunta foi alterada da categoria B (18 anos), que repetia E25Q13, para a subcategoria A1 (16 anos), conforme art. 130.º, n.º 2, al. a). A chave passou para A; a imagem original foi preservada.
+
+
+## DADOS-086 — diferenciação de E26Q24 (09-12-2026)
+
+- E26Q24 deixou de repetir E17Q11 sobre moderação da velocidade dentro das localidades e passou a avaliar a hierarquia das ordens dos agentes reguladores do trânsito.
+- A resposta correcta passou a A, conforme artigo 14.º, n.º 3, do Código da Estrada.
+- A fotografia original foi preservada sem alteração.
+- Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
