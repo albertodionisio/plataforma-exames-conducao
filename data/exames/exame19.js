@@ -234,7 +234,7 @@ window.EXAMES[19] = [
       "descricao": "Imagem original da pergunta 13 do Exame 19",
       "src": "public/exames/exame19/exame19_13.jpg"
     }
-  }
+  },
   {
     "numero": 14,
     "tema": "Álcool, substâncias e comportamento",
