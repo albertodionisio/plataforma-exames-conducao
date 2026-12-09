@@ -186,7 +186,7 @@ A comparação foi feita entre enunciado, alternativas, chave, explicação, tem
 1. **CORRIGIDO (09-12-2026):** E14Q4 mantém a regra obrigatória dentro das localidades durante a noite (art. 27.º, n.º 2); E9Q24 passou a testar a substituição fora das localidades quando há insuficiência de visibilidade (art. 27.º, n.º 1); E19Q13 passou a testar a substituição em condições meteorológicas/ambientais de luminosidade insuficiente (art. 26.º, n.º 1). Chaves e imagens originais preservadas.
 2. **CORRIGIDO (09-12-2026):** E21Q4 ficou como pergunta canónica sobre a proibição de ultrapassagem em cruzamentos/entroncamentos; a chave foi corrigida de C para A, conforme art. 22.º, n.º 4. E27Q10 foi reformulada para avaliar a passagem prudente perante luz verde, com chave B, conforme arts. 14.º, n.º 2, al. b), e 22.º, n.º 3. Imagens originais preservadas.
 3. **CORRIGIDO (09-12-2026):** E17Q11 mantém-se como canónica sobre moderação da velocidade dentro das localidades, especialmente em vias marginadas por edificações; E26Q24 foi reformulada para avaliar a prevalência das ordens dos agentes reguladores do trânsito (art. 14.º, n.º 3). Imagens originais preservadas.
-4. E17Q9 / E27Q5 — utilização de luzes de cruzamento com o veículo estacionado durante a noite.
+4. **CORRIGIDO (09-12-2026):** E17Q9 mantém-se sobre estacionamento nocturno; E27Q5 foi reformulada para distinguir paragem/detenção temporária, em que as luzes de cruzamento podem ser usadas nas condições do art. 61.º, n.º 1, al. b). Imagens originais preservadas.
 5. E3Q24 / E22Q16 / E30Q16 — prevalência das ordens do agente sobre sinais luminosos de qualquer cor.
 6. E19Q2 / E20Q16 — sinal A19 de congestionamento; mesmo significado e mesma imagem oficial.
 7. E13Q4 / E29Q22 — sinal A69, cancela motorizada à direita.
@@ -235,7 +235,7 @@ Os grupos acima representam confirmações de duplicação, não alterações j�
 
 ### Próxima acção
 
-A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplicação agrupados em 28 grupos e 34 distinções/falsos positivos; não restam pares sem classificação. A primeira correcção de conteúdo foi executada no grupo E9Q24/E14Q4/E19Q13, com uma pergunta canónica e duas perguntas secundárias diferenciadas por cenários legais distintos. Permanecem 25 grupos por corrigir. A duplicação E20Q24/E28Q25 foi conferida com o artigo 49.º, n.º 3, do Código da Estrada (fonte oficial INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf). A revisão de imagens/sinais permanece sem redistribuição ou alteração nesta etapa.
+A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplicação agrupados em 28 grupos e 34 distinções/falsos positivos; não restam pares sem classificação. A primeira correcção de conteúdo foi executada no grupo E9Q24/E14Q4/E19Q13, com uma pergunta canónica e duas perguntas secundárias diferenciadas por cenários legais distintos. Permanecem 24 grupos por corrigir. A duplicação E20Q24/E28Q25 foi conferida com o artigo 49.º, n.º 3, do Código da Estrada (fonte oficial INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf). A revisão de imagens/sinais permanece sem redistribuição ou alteração nesta etapa.
 
 
 ## Correcção executada — grupo 1 (09-12-2026)
@@ -263,4 +263,13 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Canónica:** E17Q11 mantém a pergunta sobre moderar a velocidade dentro das localidades, especialmente nas vias marginadas por edificações; chave B e imagem original preservadas.
 - **E26Q24:** reformulada para testar a prevalência das ordens dos agentes reguladores do trânsito sobre sinais e regras gerais; chave A. Base legal: artigo 14.º, n.º 3, do Código da Estrada.
 - A fotografia original de E26Q24 foi preservada. Não houve alteração de ficheiros de imagem ou redistribuição de sinais.
+- Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## Correcção executada — grupo 4 (09-12-2026)
+
+- **Grupo:** E17Q9 / E27Q5.
+- **Canónica:** E17Q9 mantém a pergunta sobre deixar as luzes de cruzamento acesas com o veículo estacionado durante a noite; chave B e imagem original preservadas.
+- **E27Q5:** reformulada para a situação juridicamente distinta de paragem/detenção temporária durante a noite, em local com iluminação que permita visibilidade não inferior a 100 m, usando luzes de cruzamento desde que não causem incómodo; chave A. Base legal: artigo 61.º, n.º 1, alínea b).
+- As duas imagens originais foram preservadas. Não houve alteração de ficheiros de imagem nem redistribuição de sinais.
 - Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
