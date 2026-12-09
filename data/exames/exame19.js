@@ -129,21 +129,21 @@ window.EXAMES[19] = [
   },
   {
     "numero": 8,
-    "tema": "Condução e segurança rodoviária",
+    "tema": "Finalidade da marcha-atrás",
     "dificuldade": "média",
-    "enunciado": "A marcha atrás, é uma manobra que deve ser efectuada...",
+    "enunciado": "Um condutor pretende usar a marcha-atrás como forma habitual de circulação para corrigir o percurso. Qual é a regra aplicável?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 8 do Exame 19",
+      "descricao": "Imagem original da pergunta 8 do Exame 19, com um veículo a efectuar marcha-atrás numa via com trânsito.",
       "src": "public/exames/exame19/exame19_8.jpg"
     },
     "opcoes": [
-      "O mais à direita possível, em local de boa visibilidade.",
-      "O mais rapidamente possível, em local onde não prejudique o trânsito.",
-      "Lentamente e o mais possível à esquerda.",
-      "Rapidamente e no menor trajecto possível."
+      "É permitida sempre que a via esteja livre, tenha boa visibilidade e não haja peões.",
+      "Só é permitida como manobra auxiliar ou de recurso.",
+      "É permitida desde que seja feita lentamente e no menor trajecto possível.",
+      "É permitida habitualmente nas estradas fora das localidades."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Lentamente e o mais possível à esquerda. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 1,
+    "explicacao": "A marcha-atrás não é uma forma habitual de circulação. O Código da Estrada só a permite como manobra auxiliar ou de recurso; quando necessária, deve ser executada lentamente, no menor trajecto possível e com as precauções previstas."
   },
   {
     "numero": 9,
