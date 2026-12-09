@@ -17,7 +17,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 5 | Comportamento, prevenção e segurança | O condutor dum ciclomotor, pode levar o capacete mal ajustado e apertado? | A | imagens/exame21/exame21_5.jpg | Pendente | Quatro alternativas na fonte. |
 | 6 | Sinalização e regras da via | O sinal, quando proíbe a inversão de sentido de marcha? | B | imagens/exame21/exame21_6.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 7 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame21/exame21_7.jpg | Pendente | Distrator criado para completar opção vazia. |
-| 8 | Comportamento, prevenção e segurança | Quais os efeitos mais comuns da fadiga ao volante? | B | imagens/exame21/exame21_8.jpg | Pendente | Distrator criado para completar opção vazia. |
+| 8 | Resposta segura perante sinais de fadiga | Durante a condução, um condutor começa a bocejar repetidamente e sente as pálpebras pesadas. Qual é a atitude mais segura? | B (APK) | public/exames/exame21/exame21_8.jpg | CONFIRMADO | Reformulada para avaliar a resposta segura: parar em local seguro e descansar. E17Q10 permanece canónica para os efeitos da fadiga. Nova chave ESTRADA B; imagem preservada. |
 | 9 | Sinalização e regras da via | O que indica o sinal? | C | imagens/exame21/exame21_9.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 10 | Sinalização e regras da via | Que indica a marca rodoviária? | A | imagens/exame21/exame21_10.jpg | Pendente | Distrator criado para completar opção vazia. |
 | 11 | Sinalização e regras da via | A definição de berma é | C | imagens/exame21/exame21_11.jpg | Pendente | Quatro alternativas na fonte. |

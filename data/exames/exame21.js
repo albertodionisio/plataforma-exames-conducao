@@ -129,21 +129,21 @@ window.EXAMES[21] = [
   },
   {
     "numero": 8,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Resposta segura perante sinais de fadiga",
     "dificuldade": "média",
-    "enunciado": "Quais os efeitos mais comuns da fadiga ao volante?",
+    "enunciado": "Durante a condução, um condutor começa a bocejar repetidamente e sente as pálpebras pesadas. Qual é a atitude mais segura?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 8 do Exame 21",
+      "descricao": "Imagem original da pergunta 8 do Exame 21, mostrando um condutor com sinais de cansaço.",
       "src": "public/exames/exame21/exame21_8.jpg"
     },
     "opcoes": [
-      "Sentir fome e sede o que provoca a necessidade de se deslocar com maior velocidade para chegar mais rápido ao seu destino.",
-      "A dificuldade em manter o veículo, dentro dos limites da faixa de rodagem.",
-      "Sentir se energético podendo controlar melhor o veículo.",
-      "Não produz qualquer alteração na capacidade de condução."
+      "Aumentar o volume do rádio e continuar a viagem.",
+      "Parar num local seguro e descansar antes de retomar a marcha.",
+      "Abrir a janela e aumentar a velocidade para terminar mais depressa.",
+      "Aproximar-se do veículo da frente para manter a concentração."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. A dificuldade em manter o veículo, dentro dos limites da faixa de rodagem. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Bocejos repetidos e pálpebras pesadas são sinais de fadiga. O condutor deve interromper a condução num local seguro e descansar; estímulos como o rádio ou a janela aberta não eliminam o cansaço."
   },
   {
     "numero": 9,
