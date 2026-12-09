@@ -2,7 +2,7 @@
 
 - Compra real de 1 MT confirmada pelo proprietário; ePay registou estado Pago e receita líquida de 0,92 MZN; Semanal Básico activado com acesso aos Exames 1–25.
 - Preço normal de 50 MT reposto na interface e backend; deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM` (commit `99718bdb6053ecd308cde46aa74b21558ff81735`) READY.
-- CI ePay: primeiro run falhou na etapa de teste ePay; rerun solicitado, ainda em execução na última consulta. Confirmação visual dos 50 MT pelo proprietário ainda pendente; não foi cobrado 50 MT.
+- CI: o commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT; o teste foi alinhado para 50 MT em `ebe755a`. A validação ePay no commit `99718bdb` terminou com SUCCESS (run `48254566881`). Confirmação visual dos 50 MT pelo proprietário ainda pendente; não foi cobrado 50 MT.
 
 ## FE-015 / GER-034 — Validação dos planos, tentativas e fluxo completo — CONCLUÍDA (2026-12-05)
 
