@@ -662,3 +662,11 @@
 - Os 28 grupos estão classificados, mas ainda não foram reformulados nesta passagem. A próxima etapa é escolher a pergunta canónica de cada grupo e substituir as secundárias por conteúdo original e juridicamente válido, actualizando os mapas e preservando a rastreabilidade APK.
 - Não foram alteradas perguntas, respostas, imagens ou sinais. A reserva DADOS-086 mantém-se em curso até a fase de correcção documental/conteúdo ficar concluída.
 - Commits: `066ba7a` (relatório de duplicações) e `cee3014` (PENDENTE).
+
+
+## DADOS-086 — Correcção do primeiro grupo de duplicação (2026-12-09)
+
+- Consultadas as extracções originais `original/extraido/exame9.json`, `exame14.json` e `exame19.json`, os três ficheiros de exame, os mapas e o Código da Estrada oficial do INATRO.
+- Corrigido o grupo E9Q24/E14Q4/E19Q13: E14Q4 permanece canónica para a substituição obrigatória dentro das localidades durante a noite (art. 27.º, n.º 2); E9Q24 passou a testar a substituição fora das localidades com insuficiência de visibilidade (art. 27.º, n.º 1); E19Q13 passou a testar condições meteorológicas/ambientais de luminosidade insuficiente (art. 26.º, n.º 1).
+- Mantidas as posições das respostas correctas (A/B/C) e as três imagens originais. Actualizados os mapas dos Exames 9, 14 e 19 e o relatório DADOS-086.
+- Não foram alterados sinais, ficheiros de imagem, integração da plataforma, regras de acesso ou lógica de exames. Restam 27 grupos de duplicação confirmada e a correcção específica de E20Q17.
