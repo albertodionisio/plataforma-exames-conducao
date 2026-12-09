@@ -778,3 +778,14 @@
 - E14Q16 permanece canónica para identificar o sinal. A imagem original foi preservada; a correspondência exacta do código oficial e a qualidade visual ficam para o fecho de sinais.
 - E26Q22 foi reformulada para avaliar a aplicação da indicação: passar pelo lado direito do obstáculo, seguindo a orientação da baia. Nova chave B.
 - Imagem APK preservada e mapas dos Exames 14 e 26 actualizados. Oito grupos corrigidos; 20 permanecem por corrigir ou justificar.
+
+
+## DADOS-086 — validação após o nono grupo (2026-12-09)
+
+- Validar exames run 48301112992: SUCCESS no commit 2a077e2fd5268cbe62c891bc2b13fe44f7d7e474. Foram verificados 51 exames/1.275 perguntas, zero perguntas integralmente iguais, auditoria de estilo, auditoria de duplicações, cache, distribuição, assinaturas, fluxo, barra inferior, PDFs e imagens.
+- Auditoria actual: 61 candidatos semânticos, 54 nos Exames 1–30 (já cobertos pelas decisões manuais) e 7 envolvendo os Exames 31–51, fora do âmbito DADOS-086. Os grupos A19, A69, E37 e a baia direccional deixaram de surgir como candidatos; o grupo E3Q24/E22Q16/E30Q16 continua sinalizado.
+- Verificação de imagens: 142 imagens de sinais e 756 referências, sem cortes ou ausências.
+- Validar integração Firebase run 48301112902: SUCCESS. Passaram configuração Firebase, ePay sem chamadas externas, sincronização, validação de email, autenticação por telefone, Authentication Emulator e regras Firestore. As respostas PERMISSION_DENIED foram esperadas nos testes negativos.
+- Vercel Production: deployment dpl_6KQ55PYaDdkfbsDLA713fgsZ88Rv READY para o commit 2a077e2fd5268cbe62c891bc2b13fe44f7d7e474.
+- A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
+- Etapa 4 validada para o lote do grupo 9. DADOS-086 continua EM CURSO: oito grupos corrigidos, 20 ainda por corrigir ou justificar.
