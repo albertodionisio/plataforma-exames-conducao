@@ -219,22 +219,22 @@ window.EXAMES[19] = [
   },
   {
     "numero": 13,
-    "tema": "Comportamento e segurança do condutor",
+    "tema": "Sinalização luminosa",
     "dificuldade": "média",
-    "enunciado": "Dentro da localidades, durante a noite:",
+    "enunciado": "Com nevoeiro, chuva intensa ou poeira, quando a visibilidade é insuficiente e circulo com as luzes acesas, como posso substituir um sinal sonoro?",
+    "opcoes": [
+      "Mantendo a buzina accionada durante toda a situação.",
+      "Ligando apenas as luzes de presença de forma contínua.",
+      "Usando intermitentemente os faróis, sem provocar encandeamento.",
+      "Alternando continuamente os máximos e médios, mesmo que provoque encandeamento."
+    ],
+    "correta": 2,
+    "explicacao": "Em condições meteorológicas ou ambientais que reduzem a luminosidade, como nevoeiro, chuva intensa ou poeira, os sinais sonoros podem ser substituídos por sinais luminosos dos faróis usados intermitentemente e sem provocar encandeamento.",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 19",
       "src": "public/exames/exame19/exame19_13.jpg"
-    },
-    "opcoes": [
-      "Não é obrigatória a substituição dos sinais sonoros pelos sinais luminosos.",
-      "É obrigatória a substituição dos sinais sonoros pelos sinais gestuais.",
-      "É obrigatória a substituição dos sinais sonoros pelos sinais luminosos.",
-      "É escolha do condutor a substituição dos sinais sonoros pelos sinais gestuais."
-    ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. É obrigatória a substituição dos sinais sonoros pelos sinais luminosos. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
-  },
+    }
+  }
   {
     "numero": 14,
     "tema": "Álcool, substâncias e comportamento",
