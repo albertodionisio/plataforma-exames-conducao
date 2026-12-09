@@ -9,7 +9,7 @@
 - **GER-036 — teste real ePay Live:** o proprietário confirmou a compra real de 1 MT via M-Pesa; a ePay registou a venda como paga e o painel apresentou receita líquida de 0,92 MZN. O proprietário confirmou a activação do Semanal Básico e o acesso aos Exames 1–25. Retenção observada nesta transacção: 0,08 MZN (8%).
 - **Reposição do preço normal:** `config.js` apresenta Semanal Básico a **50 MT** e `lib/epay.js` define a cobrança no servidor em **50 MT**; `scripts/testar-epay.js` exige 50 MT. Mantêm-se 7 dias, 0 dias de carência e acesso aos Exames 1–25. Os outros planos não foram alterados.
 - **Deployment Production:** Vercel deployment `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, estado **READY**. O alias oficial de produção é o indicado acima.
-- **CI:** o primeiro run da validação ePay no commit de reposição falhou na etapa de teste ePay; foi solicitado rerun do job. O rerun ainda está em execução na última consulta. Não declarar a bateria ePay aprovada até o resultado final.
+- **CI:** o primeiro run da validação ePay no commit de reposição falhou porque, naquele commit intermédio, o teste ainda esperava 1 MT. O teste foi alinhado para 50 MT no commit `ebe755a`; a validação ePay no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 - **Falta validação do proprietário:** abrir o domínio oficial e confirmar que o Semanal Básico apresenta 50 MT. Não iniciar outra compra até confirmar o preço apresentado. A cobrança real de 50 MT ainda não foi testada; o teste real efectuado foi apenas de 1 MT.
 - **Segredos:** credenciais ePay Live e segredo webhook permanecem configurados em Production; os valores não são registados nos documentos nem no repositório.
 
