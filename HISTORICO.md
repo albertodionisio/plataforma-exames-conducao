@@ -674,3 +674,12 @@
 - Corrigido o grupo E9Q24/E14Q4/E19Q13: E14Q4 permanece canónica para a substituição obrigatória dentro das localidades durante a noite (art. 27.º, n.º 2); E9Q24 passou a testar a substituição fora das localidades com insuficiência de visibilidade (art. 27.º, n.º 1); E19Q13 passou a testar condições meteorológicas/ambientais de luminosidade insuficiente (art. 26.º, n.º 1).
 - Mantidas as posições das respostas correctas (A/B/C) e as três imagens originais. Actualizados os mapas dos Exames 9, 14 e 19 e o relatório DADOS-086.
 - Não foram alterados sinais, ficheiros de imagem, integração da plataforma, regras de acesso ou lógica de exames. Restam 27 grupos de duplicação confirmada e a correcção específica de E20Q17.
+
+
+## DADOS-086 — Correcção do segundo grupo de duplicação (2026-12-09)
+
+- Comparadas as imagens originais E21Q4 e E27Q10: representam o mesmo cenário de aproximação a um cruzamento regulado por semáforos, com veículos em circulação; os ficheiros de imagem foram mantidos.
+- E21Q4 ficou como pergunta canónica sobre ultrapassagem no cruzamento. A chave foi corrigida de C para A («Não»), conforme artigo 22.º, n.º 4, do Código da Estrada.
+- E27Q10 foi reformulada para avaliar a conduta prudente perante luz verde, com resposta B, conforme artigos 14.º, n.º 2, alínea b), e 22.º, n.º 3.
+- Actualizados os mapas dos Exames 21 e 27 e o relatório de duplicações. Restam 26 grupos de duplicação confirmada e a correcção específica de E20Q17.
+- Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
