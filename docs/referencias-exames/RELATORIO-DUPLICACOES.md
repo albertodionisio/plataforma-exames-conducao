@@ -332,3 +332,15 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Vercel Production:** deployment dpl_CYUQyaP93Sg3DgXiAp3NPsy5YjSd READY para o commit b338721c6f9c59163a371b142003fdc483a8f193.
 - **Aviso de dependências temporárias:** a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
 - **Conclusão delimitada:** a etapa 4 está validada para o lote do grupo 7. A DADOS-086 permanece EM CURSO, com 22 grupos por corrigir ou justificar.
+
+
+## Actualização operacional — grupo 8 (09-12-2026)
+
+### Grupo 8 — E18Q3 / E19Q17: CORRIGIDO
+
+- As duas perguntas tinham o mesmo enunciado de identificação e a mesma resposta sobre o sinal E37; as imagens APK mostram o mesmo sinal de 10 t sobre o conjunto de rodas/eixos e o mesmo cenário de ponte. As imagens e o sinal oficial foram preservados.
+- **Canónica — E18Q3:** mantém a identificação do sinal E37: proibição a veículos cujo peso por eixo múltiplo seja superior a 10 t, com chave B.
+- **E19Q17:** reformulada para testar a aplicação da restrição, distinguindo o peso bruto total do veículo do peso transmitido pelo conjunto de eixos múltiplos. No cenário apresentado, o peso bruto total é 18 t, mas o conjunto de eixos múltiplos transmite 9 t; a restrição do E37 não se aplica apenas por o peso bruto total exceder 10 t. Nova chave B.
+- Fundamentação: artigo 57.º do Código da Estrada (pesos e dimensões sujeitos aos limites regulamentares) e definição de «eixos múltiplos» no Anexo I, alínea g), do Decreto 44/2017. O regulamento define eixos múltiplos como conjunto de eixos próximos cuja resultante dos pesos é descarregada no centro do grupo de rodas.
+- Mapas dos Exames 18 e 19 actualizados; imagens preservadas, sem redistribuição.
+- **Estado:** sete grupos corrigidos; 21 grupos por corrigir ou justificar. A validação CI deste novo lote ainda está pendente.

@@ -291,21 +291,21 @@ window.EXAMES[19] = [
   },
   {
     "numero": 17,
-    "tema": "Sinalização e regras da via",
+    "tema": "Aplicação dos limites de peso dos veículos",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Um veículo de mercadorias tem peso bruto total de 18 t, mas o peso transmitido pelo conjunto de eixos múltiplos é de 9 t. Perante o sinal E37, qual é a conclusão correcta?",
     "imagem": {
-      "descricao": "Sinal E37 de proibição de trânsito a veículos de peso por eixo múltiplo superior a 10 t, extraído do PDF oficial a 600 DPI",
+      "descricao": "Sinal E37 de proibição de veículos com peso por eixo múltiplo superior a 10 t, extraído do PDF oficial",
       "src": "public/sinais/E37-sinal-pdf-600dpi.png"
     },
     "opcoes": [
-      "Trânsito proibido ao conjunto de veículos de mercadorias, de peso total superior a 10t.",
-      "Trânsito proibido a veículos de peso por eixo superior a 10t.",
-      "Trânsito proibido a veículos de peso por eixo múltiplo superior a 10t.",
-      "Indica uma autorização geral, sem qualquer condição específica."
+      "A passagem é proibida porque o peso bruto total ultrapassa 10 t.",
+      "O sinal não o proíbe por esse motivo, pois o peso do conjunto de eixos é 9 t.",
+      "A passagem é proibida porque o veículo tem mais de dois eixos.",
+      "O sinal proíbe todos os veículos de mercadorias com peso bruto superior a 10 t."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Trânsito proibido a veículos de peso por eixo múltiplo superior a 10t. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 1,
+    "explicacao": "O E37 estabelece um limite para o peso transmitido pelo conjunto de eixos múltiplos, não para o peso bruto total do veículo. Com 9 t no conjunto de eixos, o veículo não ultrapassa o limiar de 10 t indicado por este sinal."
   },
   {
     "numero": 18,

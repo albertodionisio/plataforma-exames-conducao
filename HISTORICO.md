@@ -750,3 +750,12 @@
 - Vercel Production: deployment dpl_CYUQyaP93Sg3DgXiAp3NPsy5YjSd READY para o commit b338721c6f9c59163a371b142003fdc483a8f193.
 - A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
 - Etapa 4 validada para o lote do grupo 7. DADOS-086 continua EM CURSO: seis grupos corrigidos, 22 ainda por corrigir ou justificar.
+
+
+## DADOS-086 — correcção do oitavo grupo (2026-12-09)
+
+- Comparadas as perguntas e imagens APK E18Q3 e E19Q17. Ambas perguntavam o significado do sinal E37 e mostravam o mesmo sinal de 10 t sobre o conjunto de rodas/eixos, no mesmo cenário de ponte.
+- E18Q3 permanece canónica para identificar o sinal E37: proibição a veículos cujo peso por eixo múltiplo seja superior a 10 t, com chave B.
+- E19Q17 foi reformulada para avaliar a aplicação do limite. O cenário distingue peso bruto total de peso transmitido pelo conjunto de eixos múltiplos: veículo com 18 t de peso bruto total e 9 t no conjunto de eixos. Nova chave B.
+- Fundamentação: artigo 57.º do Código da Estrada e definição de «eixos múltiplos» no Anexo I, alínea g), do Decreto 44/2017. Mapas dos Exames 18 e 19 actualizados. Imagens preservadas.
+- Sete grupos corrigidos; 21 permanecem por corrigir ou justificar.

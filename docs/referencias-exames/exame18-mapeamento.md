@@ -12,7 +12,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 |---:|---|---|:---:|---|---|---|
 | 1 | Sinalização e regras da via | Para praticar uma condução segura o condutor deve: | A | imagens/exame18/exame18_1.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 2 | Comportamento e segurança do condutor | Nesta situação, pode ultrapassar o veículo que circula à sua frente? | B | imagens/exame18/exame18_2.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
-| 3 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/E37-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E37 de proibição de veículos de peso por eixo múltiplo superior a 10 t, página física 28; recorte vectorial extraído a 600 DPI. |
+| 3 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/E37-sinal-pdf-600dpi.png` | CONFIRMADO | E18Q3 permanece canónica para identificar o sinal E37, de proibição a veículos com peso por eixo múltiplo superior a 10 t; página física 28 do PDF oficial, recorte vectorial a 600 DPI. Imagem preservada. |
 | 4 | Sinalização e regras da via | O que indica a marca rodoviária? | C | imagens/exame18/exame18_4.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 5 | Circulação, velocidade e manobras | Conduzindo com chuva... | A | imagens/exame18/exame18_5.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 6 | Sinalização e regras da via | Nos veículos destinados ao transporte de passageiros ou mistos... | B | imagens/exame18/exame18_6.jpg | Pendente | Quatro alternativas existentes na fonte. |
