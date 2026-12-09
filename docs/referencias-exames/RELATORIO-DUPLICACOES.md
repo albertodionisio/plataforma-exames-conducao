@@ -490,3 +490,10 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - E3Q16 está mais desenvolvida, mas não representa uma competência distinta. A imagem não sustenta uma segunda situação concreta sem inventar contexto.
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial. O artigo 61.º, n.º 1, alínea b), do Código da Estrada é a referência legal da regra; a diferenciação deve avaliar uma condição distinta comprovável e não apenas dividir a mesma regra em frases.
 - Mapa do Exame 30 actualizado. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.
+
+
+## Grupo 20 — E18Q18 / E24Q6: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam a mesma situação: perante obstáculo imprevisto que obriga a reduzir subitamente a velocidade, ligar as luzes de perigo. As imagens mostram a mesma via, o mesmo sinal de perigo e o mesmo tráfego, com diferenças apenas de recorte/escala.
+- Ambas avaliam a mesma regra do artigo 63.º, n.º 2, do Código da Estrada. Não existe base visual suficiente para criar uma segunda competência sem inventar contexto.
+- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial. Mapas E18 e E24 actualizados. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.

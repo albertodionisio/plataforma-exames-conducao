@@ -884,3 +884,9 @@
 
 - E3Q16/E30Q4: mesma competência legal sobre utilização das luzes de cruzamento durante a noite, mesma fotografia de estrada nocturna e resposta equivalente. E3Q16 está mais desenvolvida, mas não é uma competência diferente.
 - Grupo 19 mantido pendente, sem alteração de perguntas, respostas ou imagens. Mapa do Exame 30 actualizado. Treze grupos corrigidos; 15 por corrigir ou justificar.
+
+
+## DADOS-086 — classificação do grupo 20 (2026-12-09)
+
+- E18Q18/E24Q6: mesma regra (luzes de perigo perante redução súbita da velocidade provocada por obstáculo imprevisto), mesma situação visual e resposta equivalente. Referência: art. 63.º, n.º 2, do Código da Estrada.
+- Grupo 20 mantido pendente, sem alterações de conteúdo ou imagem. Mapas E18 e E24 actualizados. Treze grupos corrigidos; 15 por corrigir ou justificar.
