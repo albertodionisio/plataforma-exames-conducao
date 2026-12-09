@@ -432,7 +432,7 @@ window.EXAMES[9] = [
       "descricao": "Imagem original da pergunta 24 do Exame 9",
       "src": "public/exames/exame9/exame9_24.jpg"
     }
-  }
+  },
   {
     "numero": 25,
     "tema": "Sinais de informação",
