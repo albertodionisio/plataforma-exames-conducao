@@ -417,22 +417,22 @@ window.EXAMES[9] = [
   },
   {
     "numero": 24,
-    "tema": "Sinais sonoros",
+    "tema": "Sinalização luminosa",
     "dificuldade": "média",
-    "enunciado": "Dentro das localidades, durante a noite:",
+    "enunciado": "Fora das localidades, quando circulo com as luzes acesas por insuficiência de visibilidade, em que condições posso substituir um sinal sonoro por um sinal luminoso?",
     "opcoes": [
-      "É obrigatória a substituição dos sinais sonoros pelos sinais luminosos.",
-      "Não é obrigatória a substituição dos sinais sonoros pelos sinais luminosos.",
-      "É obrigatória a substituição dos sinais sonoros pelos sinais gestuais.",
-      "É escolha do condutor a substituição dos sinais sonoros pelos sinais gestuais."
+      "Alternando os máximos com os médios, sem provocar encandeamento.",
+      "Mantendo os máximos ligados continuamente, mesmo perante outros veículos.",
+      "Ligando os quatro indicadores de mudança de direcção.",
+      "Usando a buzina em conjunto com os máximos, durante toda a manobra."
     ],
     "correta": 0,
-    "explicacao": "Durante a noite, dentro das localidades, a pergunta indica como correcta a substituição dos sinais sonoros pelos sinais luminosos, nos termos apresentados na fonte do exame.",
+    "explicacao": "Fora das localidades, quando a visibilidade é insuficiente e o veículo circula com as luzes acesas, o sinal sonoro pode ser substituído por sinais luminosos através da utilização alternada dos máximos com os médios, sem provocar encandeamento.",
     "imagem": {
       "descricao": "Imagem original da pergunta 24 do Exame 9",
       "src": "public/exames/exame9/exame9_24.jpg"
     }
-  },
+  }
   {
     "numero": 25,
     "tema": "Sinais de informação",
