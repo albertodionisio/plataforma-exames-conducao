@@ -1,5 +1,30 @@
 # Estado actual do projecto ESTRADA-JB
 
+**Actualizado:** 09 de Dezembro de 2026  
+**Branch de trabalho:** `main`  
+**Produção Web:** https://plataforma-exames-conducao.vercel.app
+
+## Adenda operacional — 09/12/2026 — ePay Live e reposição do preço
+
+- **GER-036 — teste real ePay Live:** o proprietário confirmou a compra real de 1 MT via M-Pesa; a ePay registou a venda como paga e o painel apresentou receita líquida de 0,92 MZN. O proprietário confirmou a activação do Semanal Básico e o acesso aos Exames 1–25. Retenção observada nesta transacção: 0,08 MZN (8%).
+- **Reposição do preço normal:** `config.js` apresenta Semanal Básico a **50 MT** e `lib/epay.js` define a cobrança no servidor em **50 MT**; `scripts/testar-epay.js` exige 50 MT. Mantêm-se 7 dias, 0 dias de carência e acesso aos Exames 1–25. Os outros planos não foram alterados.
+- **Deployment Production:** Vercel deployment `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, estado **READY**. O alias oficial de produção é o indicado acima.
+- **CI:** o primeiro run da validação ePay no commit de reposição falhou na etapa de teste ePay; foi solicitado rerun do job. O rerun ainda está em execução na última consulta. Não declarar a bateria ePay aprovada até o resultado final.
+- **Falta validação do proprietário:** abrir o domínio oficial e confirmar que o Semanal Básico apresenta 50 MT. Não iniciar outra compra até confirmar o preço apresentado. A cobrança real de 50 MT ainda não foi testada; o teste real efectuado foi apenas de 1 MT.
+- **Segredos:** credenciais ePay Live e segredo webhook permanecem configurados em Production; os valores não são registados nos documentos nem no repositório.
+
+## Situação da continuidade
+
+- FE-015 / GER-034 permanece concluída e validada (05/12).
+- Próxima prioridade documental/operacional: concluir a reconciliação individual das tarefas antigas de conteúdo (Tarefa 2.2), respeitando reservas activas em `data/exames/PENDENTE.md`.
+- GER-023: falta o teste prático de alternância entre duas contas de teste no mesmo navegador, para confirmar o isolamento do cache individual por UID.
+- A integração/redistribuição final dos sinais continua adiada para o final da Fase 2.
+- A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, conforme decisão de 06/12.
+- APK, auditoria global, preparação comercial e lançamento continuam por executar; não declarar o produto lançado.
+
+---
+
+
 **Actualizado:** 05 de Dezembro de 2026  
 **Branch de trabalho:** `main`  
 **Produção Web:** https://plataforma-exames-conducao.vercel.app
