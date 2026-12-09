@@ -55,6 +55,14 @@ A reconciliação documental identificou quatro situações:
 - DADOS-034 e DADOS-039, bem como as reservas indicadas nas tarefas antigas, não são assumidas por esta sessão.
 - A redistribuição DADOS-084 é distinta da integração de sinais/imagens.
 
+## Actualização documental — 09-12-2026
+
+Com autorização expressa do proprietário, a reserva DADOS-086 foi assumida por ChatGPT-1. O âmbito desta passagem ficou limitado à documentação: não foram alterados ficheiros de perguntas, respostas, imagens, sinais, mapas de conteúdo ou lógica da plataforma.
+
+- **DADOS-019 / Exame 18:** corrigida a referência errada a `exame25.js`; confirmou-se que `data/exames/exame18.js` está incluído em `index.html`.
+- **DADOS-025 / Exame 24:** corrigido o estado antigo que dizia que imagens e integração estavam pendentes; existem 25 associações de imagem e o script está referenciado em `index.html`. A confirmação visual continua pendente.
+- As duas correcções distinguem presença estrutural de validação visual e não encerram as tarefas dos exames.
+
 ## Correcções documentais necessárias na próxima actualização operacional
 
 1. Rever individualmente as entradas DADOS-001 a DADOS-031 para substituir pendências genéricas por lacunas específicas e comprovadas, sem apagar reservas.
