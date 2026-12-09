@@ -201,19 +201,19 @@ window.EXAMES[14] = [
   },
   {
     "numero": 12,
-    "tema": "Sinais de proibição",
+    "tema": "Aplicação dos sinais de proibição",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Um condutor de automóvel ligeiro encontra o sinal da imagem. A proibição aplica-se ao seu veículo?",
     "opcoes": [
-        "Trânsito proibido a peões, animais e veículos automóveis",
-        "Trânsito proibido a animais e veículos não automóveis",
-        "Trânsito proibido apenas a veículos pesados.",
-        "Proibido a peões, animais e veículos não automóveis"
-      ],
-    "correta": 3,
-    "explicacao": "O sinal apresentado proíbe o trânsito a peões, animais e veículos não automóveis. Os utentes devem respeitar a restrição indicada.",
+      "Sim, porque o sinal proíbe a circulação de todos os veículos.",
+      "Não; a proibição abrange peões, animais e veículos não automóveis.",
+      "Sim, excepto quando o automóvel circula fora das localidades.",
+      "Não, porque o sinal se aplica apenas a animais."
+    ],
+    "correta": 1,
+    "explicacao": "O sinal E47 proíbe a passagem de peões, animais e veículos não automóveis. Um automóvel ligeiro não pertence a essas categorias, pelo que a proibição indicada não se aplica a esse veículo.",
     "imagem": {
-      "descricao": "Imagem original da pergunta 12 do Exame 14",
+      "descricao": "Sinal de proibição de trânsito a peões, animais e veículos não automóveis",
       "src": "public/sinais/pdf-p28-x206-y431.png"
     }
   },

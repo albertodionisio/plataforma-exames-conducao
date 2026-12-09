@@ -921,3 +921,9 @@
 
 - E14Q24/E20Q17 continuam duplicadas: mesma pergunta, mesma resposta substantiva e mesma fotografia. A contradição da opção C de E20Q17 foi corrigida anteriormente, mas a duplicação permanece.
 - Não foram alteradas imagens nem criadas paráfrases. Grupo 25 continua pendente de decisão editorial. Mapas E14 e E20 actualizados. Catorze grupos corrigidos; 14 por corrigir ou justificar.
+
+
+## DADOS-086 — correcção do grupo 26 (2026-12-09)
+
+- E1Q21 mantém-se canónica para identificar o sinal E47. E14Q12 foi reformulada para testar a aplicação da proibição a um automóvel ligeiro: a restrição do sinal não abrange automóveis. Nova chave B.
+- Imagem preservada; mapas E1 e E14 actualizados. Quinze grupos corrigidos; 13 permanecem por corrigir ou justificar.

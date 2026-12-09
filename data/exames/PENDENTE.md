@@ -663,3 +663,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - A contradição de E20Q17 foi corrigida anteriormente: a alternativa C passou de «Não, normalmente fazem uma avaliação incorrecta dos riscos» para «Sim, normalmente fazem uma avaliação incorrecta dos riscos», mantendo a chave C. Esta correcção elimina a contradição, mas não elimina a duplicação.
 - Não foi identificada uma segunda competência distinta que a mesma imagem possa sustentar. Não foram alteradas imagens. Grupo pendente de decisão editorial.
 - Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
+
+
+### Actualização operacional — grupo 26 (09-12-2026)
+
+- **E1Q21/E14Q12 — CORRIGIDO.** E1Q21 permanece canónica para identificar o significado do sinal E47. E14Q12 foi reformulada para avaliar a aplicação da proibição a um automóvel ligeiro: a proibição não se aplica ao automóvel, pois o sinal abrange peões, animais e veículos não automóveis. Nova chave B.
+- A imagem de E14Q12 foi preservada; não houve redistribuição. A correspondência exacta do código oficial continua para o fecho de sinais.
+- Quinze grupos corrigidos; 13 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.

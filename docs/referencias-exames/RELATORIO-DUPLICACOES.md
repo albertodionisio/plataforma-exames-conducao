@@ -534,3 +534,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - A contradição original de E20Q17 já foi corrigida: a alternativa C passou de «Não» para «Sim, normalmente fazem uma avaliação incorrecta dos riscos», mantendo a chave C. Isso corrigiu a inconsistência, mas não tornou a pergunta diferente de E14Q24.
 - **Decisão:** manter o par pendente até haver uma competência distinta sustentada por outra situação/imagem ou decisão editorial para retirar uma ocorrência. Não reformular apenas por paráfrase.
 - Mapas E14 e E20 actualizados. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
+
+
+## Grupo 26 — E1Q21 / E14Q12: CORRIGIDO
+
+- **Canónica — E1Q21:** mantém a identificação do significado do sinal E47: trânsito proibido a peões, animais e veículos não automóveis.
+- **E14Q12:** reformulada para avaliar a aplicação da proibição a um automóvel ligeiro. A resposta correcta é que a proibição não se aplica ao automóvel, pois este não pertence às categorias indicadas pelo sinal. Nova chave B.
+- Imagem de E14Q12 preservada; mapas E1 e E14 actualizados. A correspondência exacta do código oficial continua para o fecho de sinais.
+- Quinze grupos corrigidos; 13 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
