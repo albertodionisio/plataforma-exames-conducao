@@ -770,3 +770,11 @@
 - Vercel Production: deployment dpl_28uuqjJYzdrEZin5SdzmvgqiRbLi READY para o commit 70e2e56a97c64a14bc3e391d0245b1f19937e280.
 - A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
 - Etapa 4 validada para o lote do grupo 8. DADOS-086 continua EM CURSO: sete grupos corrigidos, 21 ainda por corrigir ou justificar.
+
+
+## DADOS-086 — correcção do nono grupo (2026-12-09)
+
+- Comparadas as extracções e imagens APK E14Q16 e E26Q22. Ambas perguntavam o significado da baia indicadora de direcção à direita e mostravam a mesma situação junto ao obstáculo.
+- E14Q16 permanece canónica para identificar o sinal. A imagem original foi preservada; a correspondência exacta do código oficial e a qualidade visual ficam para o fecho de sinais.
+- E26Q22 foi reformulada para avaliar a aplicação da indicação: passar pelo lado direito do obstáculo, seguindo a orientação da baia. Nova chave B.
+- Imagem APK preservada e mapas dos Exames 14 e 26 actualizados. Oito grupos corrigidos; 20 permanecem por corrigir ou justificar.

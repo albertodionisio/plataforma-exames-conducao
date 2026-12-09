@@ -355,3 +355,14 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Vercel Production:** deployment dpl_28uuqjJYzdrEZin5SdzmvgqiRbLi READY para o commit 70e2e56a97c64a14bc3e391d0245b1f19937e280.
 - **Aviso de dependências temporárias:** a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
 - **Conclusão delimitada:** a etapa 4 está validada para o lote do grupo 8. A DADOS-086 permanece EM CURSO, com 21 grupos por corrigir ou justificar.
+
+
+## Actualização operacional — grupo 9 (09-12-2026)
+
+### Grupo 9 — E14Q16 / E26Q22: CORRIGIDO
+
+- As extracções APK confirmam o mesmo enunciado de identificação, a mesma resposta correcta — baia indicadora de direcção à direita — e imagens da mesma situação rodoviária, com o mesmo sinal complementar junto ao obstáculo.
+- **Canónica — E14Q16:** mantém a identificação da baia indicadora de direcção à direita. A imagem original foi preservada; a correspondência exacta do código oficial e a qualidade visual continuam para o fecho dos sinais.
+- **E26Q22:** reformulada para avaliar a aplicação da indicação: perante o obstáculo assinalado, o condutor deve passar pelo lado direito, seguindo a orientação da baia. Nova chave B.
+- A imagem APK de E26Q22 foi preservada. Mapas dos Exames 14 e 26 actualizados; não houve edição ou redistribuição de sinais.
+- **Estado:** oito grupos corrigidos; 20 grupos por corrigir ou justificar. A validação CI deste novo lote ainda está pendente.

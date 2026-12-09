@@ -34,7 +34,7 @@
 | 13 | Risco de acidente antes de adormecer completamente | C | Segurança rodoviária e fadiga; sem artigo específico citado | Revisão pedagógica concluída |
 | 14 | Uso de aparelhos radiotelefónicos durante a marcha | D | Código da Estrada, art. 89.º, n.º 2 — excepção para auricular/microfone mãos-livres sem manuseamento continuado | Revisão jurídica concluída |
 | 15 | Definição de inversão do sentido da marcha | A | Código da Estrada, glossário, definição de «inversão do sentido da marcha»; art. 47.º para restrições à manobra | Revisão jurídica concluída |
-| 16 | Baia indicadora de direcção à direita | D | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
+| 16 | Baia indicadora de direcção à direita | D (ESTRADA; B APK) | Regulamento de Sinais de Trânsito — exacta correspondência do código a confirmar no fecho de sinais | Imagem original confirma a orientação para a direita; E14Q16 permanece canónica. Qualidade/código oficial pendentes para o fecho de sinais. |
 | 17 | Responsabilidade moral | C | Conceito de ética e responsabilidade pessoal; sem artigo rodoviário específico | Revisão pedagógica concluída |
 | 18 | Sinal de estacionamento condicionado | D | Regulamento de Sinais de Trânsito — correspondência exacta por confirmar | Pendente de validação visual |
 | 19 | Condições de reboque com carta B | B | Código da Estrada, art. 127.º, n.º 1 — limites de peso bruto do reboque e do conjunto | Revisão jurídica concluída |

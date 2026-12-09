@@ -381,21 +381,21 @@ window.EXAMES[26] = [
   },
   {
     "numero": 22,
-    "tema": "Sinalização e regras da via",
+    "tema": "Aplicação da sinalização complementar de perigo",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal complementar de perigo?",
+    "enunciado": "Uma baia indicadora de direcção à direita está colocada junto a um obstáculo na via. Por que lado deve o condutor passar?",
     "imagem": {
       "src": "public/exames/exame26/exame26_22.jpg",
-      "descricao": "Imagem original da pergunta 22 do Exame 26"
+      "descricao": "Imagem original da pergunta 22 do Exame 26, com baia indicadora de direcção à direita"
     },
     "opcoes": [
-      "Baia direccional para a direita.",
-      "Baia direccional para a esquerda.",
-      "Baia indicadora de direcção à direita.",
-      "Baia direccional para a esquerda."
+      "Pelo lado esquerdo do obstáculo, mesmo que contrarie a indicação da baia.",
+      "Pelo lado direito do obstáculo, seguindo a indicação da baia.",
+      "Sobre a zona de separação, se a faixa estiver livre.",
+      "Pela berma, sem considerar a orientação indicada."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Baia indicadora de direcção à direita. A chave foi preservada para manter a correspondência com o exame de origem."
+    "correta": 1,
+    "explicacao": "A baia indica a direcção a seguir para contornar o obstáculo. Neste caso, o condutor deve passar pelo lado direito, respeitando a sinalização e mantendo-se na faixa de circulação permitida."
   },
   {
     "numero": 23,
