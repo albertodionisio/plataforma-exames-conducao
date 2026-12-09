@@ -4,14 +4,6 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
-## GER-036 — Teste público ePay Live do Semanal Básico a 1 MT
-- Estado: EM TESTE — autorizado pelo proprietário em 2026-12-06; preço temporário visível a todos os utilizadores.
-- Objectivo: confirmar uma cobrança real ePay, entrada do dinheiro na conta e activação automática do Semanal Básico.
-- Configuração temporária: `config.js` apresenta 1 MT; `lib/epay.js` cobra 1 MZN; mantém 7 dias, 0 dias de carência e acesso aos Exames 1–25. Só o preço foi alterado.
-- Ambiente: chave ePay Live no Vercel Production. Todos os utilizadores podem comprar enquanto o teste estiver activo; existe risco real de compras por 1 MT. Não efectuar pagamentos de teste em nome de terceiros sem autorização.
-- Validação necessária: checkout ePay abre; pagamento é concluído; valor aparece no painel ePay; callback/webhook valida a assinatura; transacção fica `paid`; subscrição do UID pagador fica activa por 7 dias com `exams: 25`; catálogo desbloqueia Exames 1–25.
-- Reposição obrigatória: após confirmação do proprietário, alterar `config.js` e `lib/epay.js` de volta para 50 MT, actualizar os asserts e documentação temporária, publicar em Production e confirmar 50 MT visível e cobrado. Não deixar 1 MT activo após o teste.
-- Segurança: não expor nem colocar credenciais no GitHub; não testar com pagamentos de terceiros; não alterar outros planos, regras de acesso, Firestore ou dados de exames.
 
 ## GER-035 — Rapidez, flexibilidade e consistência transversal
 - Estado: EM VALIDAÇÃO — implementação inicial na `main` em 2026-12-06; commit `3756a11` (código) e `5f6abce` (teste aprovado).
