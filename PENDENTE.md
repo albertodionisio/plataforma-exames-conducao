@@ -4,6 +4,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
+## GER-038 — Fase 5.1: estratégia de empacotamento Android
+- Estado: EM CURSO — Claude-4 — 2026-12-09 13:15 UTC+02 — ficheiros: docs/android/ (novo), manifest.webmanifest (só se aprovado), docs/ACOMPANHAMENTO/PLANO-MESTRE.md — último sinal: 2026-12-09 13:15 UTC+02
+- Pedido: Plano Mestre, etapa 5.1 — escolher e documentar como empacotar o site como aplicação Android sem duplicar a lógica dos exames.
+- Pronto quando: decisão técnica documentada (opções, riscos, custos, login Google, pagamentos, orientação, actualização) e aprovada pelo dono antes de qualquer implementação de grande alcance.
+- Cuidados: sem custos, contas de loja ou assinaturas criadas sem aprovação do dono; não tocar em exames, preços nem pagamentos.
+
 ## GER-037 — Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados
 - Estado: EM CURSO — Claude-4 — 2026-12-09 13:00 UTC+02 — ficheiros: api/sync/ (novo), lib/sync.js (novo), app.js, scripts/testar-sync.js (novo), vercel.json, docs/ — último sinal: 2026-12-09 14:00 UTC+02
 - Pedido: um utilizador retoma o exame em curso e vê o histórico/último resultado noutro dispositivo (Plano Mestre, etapa 3.2).
