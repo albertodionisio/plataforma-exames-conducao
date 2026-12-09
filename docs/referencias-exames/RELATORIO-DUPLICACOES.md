@@ -458,7 +458,7 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - A regra de sinais dos agentes descreve o avanço do trânsito da esquerda pelo braço esquerdo levantado, com movimento do antebraço da esquerda para a direita e palma voltada para a direita (art. 9.º, alínea f), conforme transcrição disponível em CodEst).
 - **Decisão:** não alterar pergunta, resposta, explicação ou imagem neste lote. Não existe ainda uma segunda competência pedagógica suficientemente distinta, demonstrável apenas com esta mesma fotografia, que justifique reformular uma das perguntas sem inventar conteúdo. Fica registado como duplicação confirmada não resolvida, a aguardar decisão editorial (retirar uma ocorrência ou substituir por questão distinta com suporte visual/legal adequado).
 - Mapas dos Exames 16 e 19 actualizados; imagens preservadas.
-- Oito grupos corrigidos; 20 grupos por corrigir ou justificar. A validação CI documental deste registo está pendente.
+- Estado actualizado após reconciliação do histórico da main: treze grupos corrigidos; 15 grupos por corrigir ou justificar. Os grupos 10, 16 e 17 permanecem pendentes.
 
 
 ## Grupo 16 — E22Q15 / E27Q17: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
@@ -467,3 +467,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - A comparação visual confirma a mesma situação rodoviária, com a mesma linha branca dupla. As imagens diferem apenas em recorte/escala e não sustentam uma competência distinta.
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial: retirar uma ocorrência ou substituí-la por uma pergunta legalmente distinta, com imagem adequada.
 - Mapas dos Exames 22 e 27 actualizados. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.
+
+
+## Grupo 17 — E6Q17 / E21Q23 / E27Q22: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam a mesma situação de acidente com veículos pesados, o mesmo enunciado-base e a mesma resposta essencial: não mover os feridos sem saber prestar auxílio e chamar o 112. As três imagens representam a mesma fotografia/cena, com diferenças mínimas de recorte/escala.
+- E6Q17 acrescenta a sinalização do local, mas essa adição não configura uma competência autónoma suficiente para manter três perguntas sobre a mesma situação e imagem.
+- **Decisão:** não criar paráfrases nem alterar imagens. O grupo fica pendente de decisão editorial: retirar ocorrências redundantes ou substituí-las por perguntas com competências e imagens distintas. Mapas E6, E21 e E27 actualizados.
+- O estado global mantém-se: treze grupos corrigidos; 15 por corrigir ou justificar.

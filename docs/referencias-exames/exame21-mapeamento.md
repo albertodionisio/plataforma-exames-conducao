@@ -32,7 +32,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 20 | Sinalização e regras da via | Em condição de nevoeiro (cacimba), a velocidade segura a que circula: | B | imagens/exame21/exame21_20.jpg | Pendente | Quatro alternativas na fonte. |
 | 21 | Sinalização da manobra de ultrapassagem | Ao iniciar uma ultrapassagem, quando deve ser accionado o indicador de mudança de direcção à direita? | C | imagens/exame21/exame21_21.jpg | Revista | Deve ser accionado antes de mudar de via, com antecedência suficiente (art. 23.º, n.º 1); E29Q15 pergunta quando deve ser desligado. Correcção da chave original. |
 | 22 | Comportamento, prevenção e segurança | Quais são os princípios gerais de socorrismo? | A | imagens/exame21/exame21_22.jpg | Pendente | Distrator criado para completar opção vazia. |
-| 23 | Comportamento, prevenção e segurança | Num acidente há feridos muito graves. Que deve fazer se não sabe como ajudar? | B | imagens/exame21/exame21_23.jpg | Pendente | Distrator criado para completar opção vazia. |
+| 23 | Comportamento, prevenção e segurança | Num acidente há feridos muito graves. Que deve fazer se não sabe como ajudar? | B | `public/exames/exame21/exame21_23.jpg` | DUPLICAÇÃO CONFIRMADA — grupo 17 | Mesma imagem/cena, enunciado e resposta-base que E6Q17 e E27Q22. Mantida pendente, sem reformulação. |
 | 24 | Sinalização e regras da via | A definição de passeio é? | C | imagens/exame21/exame21_24.jpg | Pendente | Quatro alternativas na fonte. |
 | 25 | Sinalização e regras da via | Que entende-se por dever? | C | imagens/exame21/exame21_25.jpg | Pendente | Distrator criado para completar opção vazia. |
 

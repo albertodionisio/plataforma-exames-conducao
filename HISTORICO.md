@@ -866,3 +866,9 @@
 - E22Q15/E27Q17: extracções APK confirmam enunciado, três alternativas preenchidas e chave C idênticos; a comparação visual confirma a mesma situação de linha branca dupla. As diferenças de recorte/escala não criam uma competência distinta.
 - Grupo 16 mantido pendente. Não foram alteradas perguntas, respostas ou imagens; mapas E22 e E27 actualizados. É necessária decisão editorial para retirar uma ocorrência ou substituí-la por pergunta legalmente distinta e imagem adequada.
 - O estado global mantém-se: treze grupos corrigidos, 15 por corrigir ou justificar.
+
+
+## DADOS-086 — classificação do grupo 17 (2026-12-09)
+
+- E6Q17/E21Q23/E27Q22: extracções APK e imagens confirmam a mesma situação de acidente com veículos pesados, o mesmo enunciado-base e a mesma resposta essencial. A adição de sinalizar o local em E6Q17 não basta para criar uma competência independente.
+- Grupo 17 mantido pendente, sem alterações de conteúdo ou imagem. Mapas E6, E21 e E27 actualizados. Treze grupos corrigidos; 15 por corrigir ou justificar.

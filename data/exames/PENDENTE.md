@@ -599,3 +599,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E22Q15/E27Q17 — duplicação confirmada, mantida pendente.** As duas extracções APK têm o mesmo enunciado, as mesmas três alternativas preenchidas e a mesma chave C; as imagens mostram a mesma situação rodoviária com a mesma linha branca dupla. As imagens têm pequenas diferenças de recorte/escala, mas não representam competências distintas.
 - Não foi criada uma paráfrase nem alterada a chave. A resolução editorial exige uma pergunta substituta com competência legal diferente e imagem própria, ou a retirada de uma ocorrência. Nenhum ficheiro de exame/imagem foi alterado.
 - Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. A validação CI deste registo documental está pendente.
+
+
+### Actualização operacional — grupo 17 (09-12-2026)
+
+- **E6Q17/E21Q23/E27Q22 — duplicação confirmada, mantida pendente.** As extracções APK confirmam a mesma situação de acidente com veículos pesados, o mesmo enunciado-base e a mesma resposta essencial: não mover os feridos sem saber prestar auxílio e chamar o 112. A comparação visual confirma a mesma fotografia/cena, com diferenças mínimas de recorte/escala.
+- E6Q17 inclui ainda a sinalização do local; essa adição não cria uma competência suficientemente independente para justificar três perguntas sobre a mesma situação e imagem. Não foram alteradas perguntas, respostas ou imagens.
+- Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. A decisão editorial para este grupo continua pendente.
