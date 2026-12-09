@@ -82,5 +82,5 @@ Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagen
 - O preço temporário foi substituído pelo preço normal aprovado de **50 MT** em `config.js` (interface) e `lib/epay.js` (backend); os testes automatizados foram alinhados para exigir 50 MT. Mantêm-se 7 dias de validade, 0 dias de carência e acesso aos Exames 1–25.
 - A chave ePay Live e o segredo do webhook permanecem configurados em Production na Vercel; não foram alterados nesta reposição.
 - Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, confirmado `READY`.
-- O primeiro run da validação ePay no commit de reposição falhou na etapa de teste ePay; foi solicitado rerun do job e o rerun está em execução na última consulta. A bateria automatizada só fica validada depois de conclusão com sucesso.
+- O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT. O script foi corrigido para exigir 50 MT no commit `ebe755a`; o workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 - Falta o proprietário confirmar visualmente que o Semanal Básico apresenta 50 MT no domínio oficial. Não iniciar nova compra antes dessa confirmação; ainda não foi testada uma cobrança real de 50 MT.
