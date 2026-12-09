@@ -683,3 +683,12 @@
 - E27Q10 foi reformulada para avaliar a conduta prudente perante luz verde, com resposta B, conforme artigos 14.º, n.º 2, alínea b), e 22.º, n.º 3.
 - Actualizados os mapas dos Exames 21 e 27 e o relatório de duplicações. Restam 26 grupos de duplicação confirmada e a correcção específica de E20Q17.
 - Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## DADOS-086 — Correcção do terceiro grupo de duplicação (2026-12-09)
+
+- Comparadas as fotografias APK E17Q11 e E26Q24: ambas mostram uma avenida urbana congestionada e um agente regulador do trânsito; os ficheiros originais foram preservados.
+- E17Q11 permanece canónica sobre moderação da velocidade dentro das localidades, especialmente em vias marginadas por edificações (chave B).
+- E26Q24 foi reformulada para avaliar a prevalência das ordens dos agentes reguladores sobre sinais e regras gerais, com resposta A, conforme artigo 14.º, n.º 3, do Código da Estrada.
+- Actualizados os mapas dos Exames 17 e 26 e o relatório de duplicações. Restam 25 grupos de duplicação confirmada e a correcção específica de E20Q17.
+- Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
