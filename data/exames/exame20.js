@@ -301,7 +301,7 @@ window.EXAMES[20] = [
     "opcoes": [
       "Sim, devido à falta de reflexos.",
       "Sim, a sua visão é mais reduzida.",
-      "Não, normalmente fazem uma avaliação incorrecta dos riscos.",
+      "Sim, normalmente fazem uma avaliação incorrecta dos riscos.",
       "Não"
     ],
     "correta": 2,
