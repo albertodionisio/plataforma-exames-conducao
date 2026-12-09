@@ -255,21 +255,21 @@ window.EXAMES[17] = [
   },
   {
     "numero": 15,
-    "tema": "Veículos, ocupantes e carga",
+    "tema": "Posicionamento do veículo durante carga e descarga",
     "dificuldade": "média",
-    "enunciado": "Como deve ser feita a carga e descarga de um veículo na via pública?",
+    "enunciado": "Durante uma operação de carga ou descarga na via pública, como deve ficar posicionado o veículo?",
     "imagem": {
-      "descricao": "Veículo estacionado na rua com a mala aberta e duas pessoas a mexer na carga.",
+      "descricao": "Veículo estacionado junto ao lancil, com a bagageira aberta e pessoas a manusear a carga.",
       "src": "public/exames/exame17/exame17_15.jpg"
     },
     "opcoes": [
-      "Pela retaguarda ou pelo lado da faixa de rodagem junto da qual o veículo esteja parado ou estacionado.",
-      "Sempre pela retaguarda.",
-      "Sempre pela direita.",
-      "É uma medida facultativa, sem influência na segurança."
+      "Em sentido contrário ao fluxo, junto ao centro da faixa de rodagem.",
+      "No sentido do fluxo, paralelo ao bordo da faixa e junto ao lancil.",
+      "Em qualquer posição, desde que não impeça a circulação dos restantes veículos.",
+      "Na diagonal, para facilitar o acesso à bagageira."
     ],
-    "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Pela retaguarda ou pelo lado da faixa de rodagem junto da qual o veículo esteja parado ou estacionado. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 1,
+    "explicacao": "Durante a carga ou descarga, o veículo deve ficar no sentido do fluxo, paralelo ao bordo da faixa de rodagem e junto ao lancil, salvo excepção devidamente sinalizada."
   },
   {
     "numero": 16,

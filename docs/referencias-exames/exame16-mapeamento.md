@@ -16,7 +16,7 @@ Conteúdo adaptado das 25 perguntas de `original/extraido/exame16.json`. As 25 i
 | Nº | Tema | Resposta APK | Resposta ESTRADA | Imagem / observação |
 |---:|---|:---:|:---:|---|
 | 1 | Sinalização de perigo em avaria | C | C | exame16_1.jpg |
-| 2 | Ordens do agente de trânsito | C | C | exame16_2.jpg — D vazia no APK; distrator criado. A imagem é essencial para interpretar o gesto. |
+| 2 | Ordens do agente de trânsito | C | C | exame16_2.jpg — D vazia no APK; distrator criado. Imagem comparada com E19Q11: mesma fotografia e mesmo gesto; grupo 10 mantido pendente de validação específica do gesto, sem alteração de conteúdo. |
 | 3 | Sinal de via temporariamente interrompida | A | A | exame16_3.jpg — Enunciado repetido na fonte; a imagem distingue o sinal. |
 | 4 | Seta verde luminosa | B | B | exame16_4.jpg — D vazia no APK; distrator criado. |
 | 5 | Equipamento obrigatório de segurança | C | C | exame16_5.jpg |

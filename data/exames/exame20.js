@@ -21,21 +21,21 @@ window.EXAMES[20] = [
   },
   {
     "numero": 2,
-    "tema": "Veículos, ocupantes e carga",
+    "tema": "Segurança durante operações de carga e descarga",
     "dificuldade": "média",
-    "enunciado": "Na via pública, a carga e descarga de um veículo deve ser feita:",
+    "enunciado": "Um trabalhador vai descarregar mercadoria de um camião na via pública. Em que condição pode o condutor permitir o início da operação?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 2 do Exame 20",
+      "descricao": "Imagem original da pergunta 2 do Exame 20, com um camião e um trabalhador junto à carga.",
       "src": "public/exames/exame20/exame20_2.jpg"
     },
     "opcoes": [
-      ".Sempre pela direita",
-      "Sempre pela retaguarda.",
-      "Pela retaguarda ou pelo lado permitido para a paragem do veículo.",
-      "Sempre pela esquerda."
+      "Quando o camião circular muito devagar, com o trabalhador atento.",
+      "Depois de o veículo estar completamente parado.",
+      "Quando o veículo estiver a reduzir a velocidade, mesmo sem parar.",
+      "Se outra pessoa estiver a orientar os restantes condutores."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Pela retaguarda ou pelo lado permitido para a paragem do veículo. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "correta": 1,
+    "explicacao": "A carga e a descarga só podem ser feitas quando o veículo está completamente parado. A operação não deve começar enquanto o camião ainda se desloca, mesmo a baixa velocidade."
   },
   {
     "numero": 3,
