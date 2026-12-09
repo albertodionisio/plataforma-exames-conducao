@@ -14,7 +14,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame27/` e associada
 | 2 | Circulação e manobras | Em acidente de viação com vitima, deixar de prestar ou providenciar socorro, constitui contravenção: | C | imagens/exame27/exame27_2.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 3 | Veículos, ocupantes e deveres do condutor | Quando os pneus têm uma pressão incorrecta: | A | imagens/exame27/exame27_3.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 4 | Distância de segurança atrás de veículos pesados | Ao circular atrás de um camião com visibilidade reduzida, como manter uma margem de segurança? | B | imagens/exame27/exame27_4.jpg | Copiada e associada | Reformulada; art. 20.º, n.º 1. Imagem original preservada. |
-| 5 | Sinalização e regras da via | Desde o anoitecer até o amanhecer, pode deixar as luzes de cruzamento acesas quando o veículo estiver estacionado | B | imagens/exame27/exame27_5.jpg | Copiada e associada | Alternativas da fonte preservadas. |
+| 5 | Sinalização e utilização das luzes | Durante a noite, num local cuja iluminação permite reconhecer o veículo a mais de 100 metros, que luzes devo utilizar durante uma paragem temporária, desde que não causem incómodo aos outros condutores? | A | public/exames/exame27/exame27_5.jpg | Copiada e associada | Reformulada para distinguir paragem/detenção de estacionamento; artigo 61.º, n.º 1, al. b). Imagem original preservada. |
 | 6 | Comportamento, prevenção e segurança | Quando na faixa de rodagem existam placas, postes, ilhéus, direccionais ou dispositivos semelhantes, como deve transitar? | C | imagens/exame27/exame27_6.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 7 | Sinalização e regras da via | O agente regulador de trânsito que aparece na fotografia, manda | C | imagens/exame27/exame27_7.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 8 | Sinalização e regras da via | A velocidade controlada pelo sinal, é: | B | `public/sinais/E12-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal E12 de limite máximo de 80 km/h, página 26, recorte vectorial a 600 DPI. |
@@ -62,3 +62,11 @@ DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do 
 - A resposta correcta passou a B; a imagem original foi preservada sem alteração.
 - Base legal: Código da Estrada, artigos 14.º, n.º 2, alínea b), e 22.º, n.º 3 (dever de prudência na aproximação à intersecção).
 - Fonte oficial: INATRO — https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## DADOS-086 — diferenciação de E27Q5 (09-12-2026)
+
+- E27Q5 deixou de repetir a pergunta sobre estacionamento nocturno e passou a avaliar a utilização de luzes de cruzamento durante uma paragem ou detenção temporária, em local com iluminação que permita visibilidade não inferior a 100 m e sem causar incómodo aos outros condutores.
+- A resposta correcta passou a A, conforme artigo 61.º, n.º 1, alínea b), do Código da Estrada.
+- A imagem original foi preservada sem alteração.
+- Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
