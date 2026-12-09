@@ -519,6 +519,8 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 - Diferenciações adicionais após o último CI: E18Q7/E29Q17 (protecção do local vs movimentação da vítima), E22Q10/E30Q7 (ajuste de membros vs postura do tronco), E13Q12/E21Q13 (consequências do cinto mal colocado vs colocação correcta) e E11Q6/E24Q11 (cedência de passagem vs posicionamento para virar à direita).
 - Falsos positivos classificados: E12Q12/E25Q21 (primeiros socorros vs definição de inconsciência), E26Q11/E28Q9 (gestos diferentes do agente) e E29Q2/E30Q5 (sinais diferentes). O par cruzado E12Q13/E48Q8 também é falso positivo por testar distâncias legais diferentes.
 - Restrições: preservar a rastreabilidade ao APK e a ordem original das alternativas; não alterar imagens ou sinais; não executar integração/redistribuição de sinais, adiada para o final da Fase 2.
-- Pronto quando os 28 grupos de duplicação confirmada estiverem corrigidos ou justificadamente documentados com origem APK e mapas actualizados; a inconsistência de E20Q17 estiver resolvida; as 34 distinções estiverem documentadas; validador, auditor de estilo e CI aprovados.
+- Pronto quando os 27 grupos restantes estiverem corrigidos ou justificadamente documentados com origem APK e mapas actualizados; a inconsistência de E20Q17 estiver resolvida; as 34 distinções estiverem documentadas; validador, auditor de estilo e CI aprovados.
+
+**Correcção de conteúdo — 09-12-2026:** grupo E9Q24/E14Q4/E19Q13 concluído. E14Q4 fica como canónica (art. 27.º, n.º 2); E9Q24 testa a situação fora das localidades (art. 27.º, n.º 1); E19Q13 testa a substituição em condições meteorológicas/ambientais (art. 26.º, n.º 1). Chaves A/B/C e imagens originais mantidas; mapas E9, E14 e E19 actualizados. Restam 27 grupos de duplicação confirmada. Nenhum sinal/imagem foi alterado ou redistribuído.
 
 Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evidências detalhadas.
