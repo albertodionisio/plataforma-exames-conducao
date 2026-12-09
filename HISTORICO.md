@@ -692,3 +692,12 @@
 - E26Q24 foi reformulada para avaliar a prevalência das ordens dos agentes reguladores sobre sinais e regras gerais, com resposta A, conforme artigo 14.º, n.º 3, do Código da Estrada.
 - Actualizados os mapas dos Exames 17 e 26 e o relatório de duplicações. Restam 25 grupos de duplicação confirmada e a correcção específica de E20Q17.
 - Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## DADOS-086 — Correcção do quarto grupo de duplicação (2026-12-09)
+
+- Comparadas as imagens originais E17Q9 e E27Q5: ambas mostram os faróis de um automóvel em ambiente nocturno; os ficheiros originais foram preservados.
+- E17Q9 permanece como pergunta canónica sobre estacionamento nocturno e utilização das luzes de cruzamento (chave B).
+- E27Q5 foi reformulada para distinguir paragem/detenção temporária de estacionamento: nas condições previstas no artigo 61.º, n.º 1, alínea b), podem ser usadas luzes de cruzamento sem causar incómodo aos outros condutores. Nova resposta A.
+- Actualizados os mapas dos Exames 17 e 27 e o relatório de duplicações. Restam 24 grupos de duplicação confirmada e a correcção específica de E20Q17.
+- Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
