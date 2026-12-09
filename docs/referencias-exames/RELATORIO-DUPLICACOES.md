@@ -497,3 +497,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - As extracções APK confirmam a mesma situação: perante obstáculo imprevisto que obriga a reduzir subitamente a velocidade, ligar as luzes de perigo. As imagens mostram a mesma via, o mesmo sinal de perigo e o mesmo tráfego, com diferenças apenas de recorte/escala.
 - Ambas avaliam a mesma regra do artigo 63.º, n.º 2, do Código da Estrada. Não existe base visual suficiente para criar uma segunda competência sem inventar contexto.
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial. Mapas E18 e E24 actualizados. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.
+
+
+## Grupo 21 — E3Q11 / E22Q7: CORRIGIDO
+
+- **Canónica — E22Q7:** mantém a regra-base de que a categoria B permite conduzir automóvel ligeiro com reboque de peso bruto até 750 kg.
+- **E3Q11:** reformulada para avaliar o caso de reboque com peso bruto superior a 750 kg. A categoria B só permite esse conjunto quando o peso bruto do reboque não é superior à tara do automóvel e a soma dos pesos brutos do automóvel e do reboque não excede 3 500 kg. Nova chave A.
+- Fundamentação: artigo 127.º, n.º 1, do Código da Estrada, confirmado no PDF oficial do INATRO. Imagens preservadas.
+- Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.

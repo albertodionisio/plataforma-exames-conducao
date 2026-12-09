@@ -185,19 +185,19 @@ window.EXAMES[3] = [
     "numero": 11,
     "tema": "Carta de condução e reboques",
     "dificuldade": "média",
-    "enunciado": "O titular da carta de condução da categoria B pode conduzir um automóvel ligeiro com reboque?",
+    "enunciado": "Um automóvel ligeiro reboca um atrelado com peso bruto de 900 kg. O titular da carta da categoria B pode conduzir este conjunto se:",
     "imagem": {
       "descricao": "Automóvel ligeiro a rebocar uma embarcação",
       "src": "public/exames/exame3/exame3_11.jpg"
     },
     "opcoes": [
-      "Não, porque a categoria B nunca permite conduzir um automóvel ligeiro que esteja ligado a um reboque, mesmo que seja leve.",
-      "Sim, se o reboque não exceder 750 kg; se exceder, aplicam-se limites adicionais ao conjunto.",
-      "Sim, desde que o peso bruto do reboque, por si só, não exceda 3 500 kg.",
-      "Não, porque é sempre necessária uma carta da categoria G para qualquer reboque."
+      "O peso bruto do reboque não for superior à tara do automóvel e a soma dos pesos brutos do automóvel e do reboque não exceder 3 500 kg.",
+      "O peso bruto do reboque não ultrapassar 3 500 kg, independentemente da tara do automóvel.",
+      "O peso bruto do reboque for inferior à tara do automóvel, mesmo que o conjunto ultrapasse 3 500 kg.",
+      "O reboque tiver mais de 750 kg apenas se o condutor possuir a categoria G."
     ],
-    "correta": 1,
-    "explicacao": "A categoria B permite conduzir automóveis ligeiros com reboque até 750 kg de peso bruto. Se o reboque exceder esse peso, a autorização depende também da relação com a tara do automóvel e do peso bruto total do conjunto."
+    "correta": 0,
+    "explicacao": "A categoria B permite conduzir um automóvel ligeiro com reboque de peso bruto superior a 750 kg apenas quando o peso bruto do reboque não excede a tara do automóvel e a soma dos pesos brutos do conjunto não ultrapassa 3 500 kg. Base legal: artigo 127.º, n.º 1, do Código da Estrada."
   },
   {
     "numero": 12,
