@@ -344,3 +344,14 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - Fundamentação: artigo 57.º do Código da Estrada (pesos e dimensões sujeitos aos limites regulamentares) e definição de «eixos múltiplos» no Anexo I, alínea g), do Decreto 44/2017. O regulamento define eixos múltiplos como conjunto de eixos próximos cuja resultante dos pesos é descarregada no centro do grupo de rodas.
 - Mapas dos Exames 18 e 19 actualizados; imagens preservadas, sem redistribuição.
 - **Estado:** sete grupos corrigidos; 21 grupos por corrigir ou justificar. A validação CI deste novo lote ainda está pendente.
+
+
+## Validação técnica e pedagógica após o grupo 8 — 09-12-2026
+
+- **Validar exames — SUCCESS:** run [48300620374](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48300620374), commit 70e2e56a97c64a14bc3e391d0245b1f19937e280. Foram verificados 51 ficheiros/1.275 perguntas; zero perguntas com enunciado e quatro alternativas exactamente iguais. Sintaxe, redistribuição, fluxo, assinaturas, validador, estilo, auditoria de duplicações, barra inferior, PDFs e verificação de imagens passaram.
+- **Auditoria actual:** 62 candidatos semânticos, 55 nos Exames 1–30 e 7 envolvendo os Exames 31–51. Os 55 pares do âmbito DADOS-086 estão abrangidos pelas decisões manuais existentes; não surgiu par sem classificação. Os grupos 6 (A19), 7 (A69) e 8 (E37) deixaram de surgir como candidatos; o grupo E3Q24/E22Q16/E30Q16 permanece sinalizado.
+- **Imagens:** 142 imagens de sinais e 756 referências verificadas, sem cortes ou ausências.
+- **Firebase/emuladores — SUCCESS:** run [48300620501](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48300620501). Passaram configuração Firebase, ePay sem chamadas externas, sincronização, validação de email, autenticação por telefone, Authentication Emulator e regras Firestore. As respostas PERMISSION_DENIED correspondem aos testes negativos esperados.
+- **Vercel Production:** deployment dpl_28uuqjJYzdrEZin5SdzmvgqiRbLi READY para o commit 70e2e56a97c64a14bc3e391d0245b1f19937e280.
+- **Aviso de dependências temporárias:** a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
+- **Conclusão delimitada:** a etapa 4 está validada para o lote do grupo 8. A DADOS-086 permanece EM CURSO, com 21 grupos por corrigir ou justificar.
