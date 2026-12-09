@@ -73,3 +73,9 @@ A pergunta 23 (painel de estacionamento para veículos de alta tonelagem, PDF p.
 
 - E17Q11 mantém-se como pergunta canónica sobre a precaução de moderar a velocidade dentro das localidades, especialmente em vias marginadas por edificações.
 - A resposta B e a imagem original foram preservadas.
+
+
+## DADOS-086 — pergunta canónica E17Q9 (09-12-2026)
+
+- E17Q9 mantém-se como pergunta sobre estacionamento nocturno e utilização das luzes de cruzamento; chave B e imagem original preservadas.
+- A distinção jurídica face à paragem temporária é tratada em E27Q5, à luz do artigo 61.º do Código da Estrada.
