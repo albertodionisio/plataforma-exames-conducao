@@ -184,7 +184,7 @@ A comparação foi feita entre enunciado, alternativas, chave, explicação, tem
 **Duplicações confirmadas — 36 pares agrupados em 28 grupos:**
 
 1. **CORRIGIDO (09-12-2026):** E14Q4 mantém a regra obrigatória dentro das localidades durante a noite (art. 27.º, n.º 2); E9Q24 passou a testar a substituição fora das localidades quando há insuficiência de visibilidade (art. 27.º, n.º 1); E19Q13 passou a testar a substituição em condições meteorológicas/ambientais de luminosidade insuficiente (art. 26.º, n.º 1). Chaves e imagens originais preservadas.
-2. E21Q4 / E27Q10 — mesma situação de ultrapassagem no cruzamento; imagens praticamente iguais e mesmas alternativas/conclusão.
+2. **CORRIGIDO (09-12-2026):** E21Q4 ficou como pergunta canónica sobre a proibição de ultrapassagem em cruzamentos/entroncamentos; a chave foi corrigida de C para A, conforme art. 22.º, n.º 4. E27Q10 foi reformulada para avaliar a passagem prudente perante luz verde, com chave B, conforme arts. 14.º, n.º 2, al. b), e 22.º, n.º 3. Imagens originais preservadas.
 3. E17Q11 / E26Q24 — precaução de moderar a velocidade dentro das localidades.
 4. E17Q9 / E27Q5 — utilização de luzes de cruzamento com o veículo estacionado durante a noite.
 5. E3Q24 / E22Q16 / E30Q16 — prevalência das ordens do agente sobre sinais luminosos de qualquer cor.
@@ -235,7 +235,7 @@ Os grupos acima representam confirmações de duplicação, não alterações j�
 
 ### Próxima acção
 
-A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplicação agrupados em 28 grupos e 34 distinções/falsos positivos; não restam pares sem classificação. A primeira correcção de conteúdo foi executada no grupo E9Q24/E14Q4/E19Q13, com uma pergunta canónica e duas perguntas secundárias diferenciadas por cenários legais distintos. Permanecem 27 grupos por corrigir. A duplicação E20Q24/E28Q25 foi conferida com o artigo 49.º, n.º 3, do Código da Estrada (fonte oficial INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf). A revisão de imagens/sinais permanece sem redistribuição ou alteração nesta etapa.
+A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplicação agrupados em 28 grupos e 34 distinções/falsos positivos; não restam pares sem classificação. A primeira correcção de conteúdo foi executada no grupo E9Q24/E14Q4/E19Q13, com uma pergunta canónica e duas perguntas secundárias diferenciadas por cenários legais distintos. Permanecem 26 grupos por corrigir. A duplicação E20Q24/E28Q25 foi conferida com o artigo 49.º, n.º 3, do Código da Estrada (fonte oficial INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf). A revisão de imagens/sinais permanece sem redistribuição ou alteração nesta etapa.
 
 
 ## Correcção executada — grupo 1 (09-12-2026)
@@ -246,3 +246,12 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **E19Q13:** reformulada para condições meteorológicas/ambientais de luminosidade insuficiente, com uso intermitente dos faróis sem encandeamento (art. 26.º, n.º 1).
 - As posições das respostas correctas (A, B e C) foram mantidas, assim como as imagens originais. Os três mapas de rastreabilidade foram actualizados. Não houve alteração de sinais nem redistribuição de imagens.
 - Fonte: Código da Estrada publicado pelo INATRO, artigos 26.º e 27.º: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## Correcção executada — grupo 2 (09-12-2026)
+
+- **Grupo:** E21Q4 / E27Q10.
+- **Canónica:** E21Q4 mantém o cenário de ultrapassagem no cruzamento. A resposta foi corrigida para «Não» (A), porque o artigo 22.º, n.º 4, proíbe ultrapassagens nos cruzamentos e entroncamentos; a luz verde não derroga essa regra.
+- **E27Q10:** reformulada para avaliar a conduta prudente perante a luz verde, com resposta B. Base legal: artigos 14.º, n.º 2, alínea b), e 22.º, n.º 3.
+- As imagens originais foram preservadas. Não houve alteração de ficheiros de imagem nem redistribuição de sinais.
+- Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
