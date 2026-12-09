@@ -1,11 +1,12 @@
-## 2026-12-09 — GER-036 — Teste real ePay Live e reposição do preço — TESTE REAL CONCLUÍDO; PUBLICAÇÃO DO PREÇO NORMAL PENDENTE
+## 2026-12-09 — GER-036 — Teste real ePay Live e reposição do preço — TESTE REAL CONCLUÍDO; PREÇO NORMAL PUBLICADO, VALIDAÇÃO FINAL PENDENTE
 
-- O proprietário confirmou a compra real de 1 MT via M-Pesa; a ePay registou uma venda de 1,00 MZN com estado Pago e receita líquida de 0,92 MZN (retenção observada de 0,08 MZN, equivalente a 8% neste pagamento).
+- O proprietário confirmou a compra real de 1 MT via M-Pesa; a ePay registou uma venda de 1,00 MZN com estado Pago e receita líquida de 0,92 MZN (retenção observada de 0,08 MZN, equivalente a 8% nesta transacção).
 - O proprietário confirmou que a subscrição Semanal Básica foi activada e que os Exames 1–25 ficaram acessíveis. O fluxo real de checkout, pagamento e activação foi validado.
-- Reposição preparada na `main`: Semanal Básico regressa a 50 MT na interface (`config.js`) e no backend (`lib/epay.js`); testes automatizados e documentação ePay alinhados. Mantidos 7 dias, 0 dias de carência e 25 exames. Nenhum outro plano foi alterado.
-- As credenciais ePay Live/segredo webhook em Production não foram alteradas. Não registar nem expor os seus valores.
-- Falta CI e deployment Production READY; confirmar no site publicado que o preço visível e cobrado passou a 50 MT antes de considerar a reposição concluída.
-
+- Reposição na `main`: Semanal Básico regressa a 50 MT na interface (`config.js`) e no backend (`lib/epay.js`); `scripts/testar-epay.js` foi alinhado para exigir 50 MT. Mantidos 7 dias, 0 dias de carência e 25 exames. Nenhum outro plano foi alterado.
+- Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, confirmado READY.
+- O primeiro run CI da reposição falhou na etapa de teste ePay; o rerun foi solicitado e está em execução na última consulta. Não declarar CI aprovado até terminar.
+- Falta o proprietário confirmar visualmente o preço de 50 MT no domínio oficial. Não foi feita uma cobrança real de 50 MT.
+- As credenciais ePay Live/segredo webhook permanecem configurados em Production e não foram alterados nem expostos.
 ## Guarda automática contra imagens de sinais cortadas — CONCLUÍDA (2026-12-07)
 
 - Novo `scripts/testar-imagens-sinais.py`, ligado ao CI (`validar-exames.yml`): percorre as 756 referências de imagem dos 51 exames e falha se um ficheiro faltar ou se um sinal (`public/sinais/`) tiver pixéis escuros colados a uma borda (sinal cortado). Excepção: D62 (recorte próprio em CSS). Primeira execução apanhou mais uma imagem cortada, `M7-M8-paragem-obrigatoria-e-avance.png`, refeita do PDF. Resultado actual: 142 imagens de sinais verificadas, nenhuma cortada ou em falta.
