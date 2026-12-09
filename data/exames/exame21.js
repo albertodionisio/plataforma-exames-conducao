@@ -72,7 +72,7 @@ window.EXAMES[21] = [
     ],
     "correta": 0,
     "explicacao": "Não. O Código da Estrada proíbe a ultrapassagem nos cruzamentos e entroncamentos. A luz verde regula a passagem, mas não afasta esta proibição específica. Base legal: artigos 14.º e 22.º, n.º 4, do Código da Estrada."
-  }
+  },
   {
     "numero": 5,
     "tema": "Comportamento, prevenção e segurança",
