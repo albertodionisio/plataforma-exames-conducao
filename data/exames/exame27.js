@@ -180,7 +180,7 @@ window.EXAMES[27] = [
     ],
     "correta": 1,
     "explicacao": "A luz verde permite avançar, mas o condutor deve aproximar-se e atravessar a intersecção com prudência, verificando as condições de segurança e dando atenção aos utentes que ainda possam estar a concluir a passagem. A sinalização luminosa prevalece sobre as regras gerais, sem eliminar o dever de prudência. Base legal: artigos 14.º, n.º 2, alínea b), e 22.º, n.º 3, do Código da Estrada."
-  }
+  },
   {
     "numero": 11,
     "tema": "Sinalização e regras da via",
