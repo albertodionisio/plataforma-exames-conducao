@@ -14,7 +14,7 @@ const app = read("app.js");
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v2-20261203"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v3-20261209"/, "a cache deve ter versão explícita e actualizada");
 assert.match(sw, /request\.method !== "GET"/, "apenas pedidos GET podem ser considerados");
 assert.match(sw, /url\.search/, "URLs com parâmetros não devem entrar na cache");
 assert.match(sw, /MAX_ENTRIES = 800/, "a cache deve ter limite de entradas");
