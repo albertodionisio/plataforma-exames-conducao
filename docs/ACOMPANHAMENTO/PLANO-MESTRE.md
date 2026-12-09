@@ -5,6 +5,7 @@
 > - GER-036: o proprietário confirmou uma compra ePay Live real de 1 MT, a venda foi aprovada no painel ePay, o líquido recebido indicado foi 0,92 MZN e o Semanal Básico activou os Exames 1–25.
 > - O preço normal do Semanal Básico foi reposto para 50 MT em `config.js` e `lib/epay.js`; os testes exigem 50 MT. Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, está **READY**.
 > - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT. O script foi corrigido para exigir 50 MT no commit `ebe755a`; o workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
+> - **Preço ePay:** o proprietário confirmou visualmente em 09/12/2026 que o domínio oficial apresenta o Semanal Básico a 50 MT; esta validação está concluída. A cobrança real de 50 MT não foi testada.
 > - **Próxima prioridade da Fase 2:** continuar a Tarefa 2.2 (reconciliação individual das tarefas antigas e do conteúdo), respeitando as reservas de `data/exames/PENDENTE.md`. A auditoria documental de 03/12 identificou divergências, mas não autorizou remover reservas nem fechar tarefas por inferência.
 > - Em paralelo, manter GER-023 à espera da validação prática de alternância entre duas contas de teste no mesmo navegador. A integração final de sinais/imagens permanece adiada para o final da Fase 2.
 > - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, escolhida pelo proprietário em 06/12. APK, auditoria global, preparação comercial e lançamento continuam posteriores.
@@ -304,7 +305,7 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 
 **Fase 2 — continuar a Tarefa 2.2: reconciliação individual das tarefas antigas e do conteúdo**, respeitando as reservas em `data/exames/PENDENTE.md`. A auditoria documental já foi realizada, mas as entradas só devem ser corrigidas/retiradas quando a evidência individual permitir e a reserva estiver libertada ou o proprietário autorizar. A Tarefa 2.3 (FE-015 / GER-034) está concluída e validada em 05/12. A revisão pedagógica/jurídica e de duplicações mantém apenas as lacunas específicas já registadas, sem reabrir uma auditoria geral não autorizada. A integração/redistribuição final de sinais e imagens continua para o final da Fase 2.
 
-**Em paralelo:** executar a validação prática GER-023 (alternar duas contas de teste no mesmo navegador). Para programação na Fase 3, a próxima etapa escolhida é a 3.2 — sincronização multi-dispositivo das tentativas. O teste real ePay Live de 1 MT foi concluído e a reposição do preço normal para 50 MT está publicada em Production; falta a confirmação visual do preço pelo proprietário e a conclusão do rerun do CI ePay.
+**Em paralelo:** executar a validação prática GER-023 (alternar duas contas de teste no mesmo navegador). Para programação na Fase 3, a próxima etapa escolhida é a 3.2 — sincronização multi-dispositivo das tentativas. O teste real ePay Live de 1 MT foi concluído; o preço normal de 50 MT está publicado em Production e foi confirmado visualmente pelo proprietário. O CI ePay no commit `99718bdb` terminou com SUCCESS.
 
 ## Regra de manutenção deste plano
 
