@@ -7,6 +7,11 @@
 - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT; o script foi alinhado para 50 MT no commit `ebe755a`. O workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 - **Confirmação visual concluída (09/12/2026):** o proprietário confirmou que o domínio oficial apresenta o Semanal Básico a 50 MT após a actualização. Não foi feita uma cobrança real de 50 MT.
 - As credenciais ePay Live/segredo webhook permanecem configurados em Production e não foram alterados nem expostos.
+## 2026-12-09 — GER-039 — Novo ícone da plataforma (estrada) — PUBLICADO
+
+- O proprietário enviou o ícone real (estrada em perspectiva, azul-marinho e verde). Gerados `icons/icon-192.png` e `icon-512.png` (cantos arredondados transparentes) e `icon-maskable-192/512.png` (sem cantos, para o Android). Usados no site, no ecrã de abertura e no manifesto da app Android.
+- Versão da cache do Service Worker subida para `v3-20261209` para os utilizadores actuais receberem o ícone novo.
+
 ## 2026-12-09 — GER-038 — Fase 5.1 Estratégia de empacotamento Android — CONCLUÍDA
 
 - Verificado no GitHub que não existia trabalho Android. Proposta e decisões em `docs/android/ESTRATEGIA-EMPACOTAMENTO.md`, aprovadas pelo proprietário: TWA, APK directo, pacote `mz.estradajb.app`, orientação segue o ecrã. Seguimento na GER-039.
