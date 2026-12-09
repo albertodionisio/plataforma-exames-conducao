@@ -22,7 +22,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 10 | Veículos, ocupantes e carga | O condutor de veículo utilizado n transporte colectivo de passageiros, só pode parar nas faixas de rodagem para: | C | imagens/exame19/exame19_10.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 11 | Sinalização e regras da via | O agente de trânsito que aparece na fotografia, manda: | B | imagens/exame19/exame19_11.jpg | Pendente | Foi criado um distrator para completar a quarta opção. |
 | 12 | Circulação, velocidade e manobras | O que é força centrífuga? | B | imagens/exame19/exame19_12.jpg | Pendente | Quatro alternativas existentes na fonte. |
-| 13 | Comportamento e segurança do condutor | Dentro da localidades, durante a noite: | C | imagens/exame19/exame19_13.jpg | Pendente | Quatro alternativas existentes na fonte. |
+| 13 | Sinalização luminosa | Substituição de sinais sonoros em condições de visibilidade insuficiente | C | imagens/exame19/exame19_13.jpg | Pendente | Reformulada a partir da origem APK para testar o uso intermitente dos faróis sem encandeamento em nevoeiro, chuva intensa ou poeira; Código da Estrada, art. 26.º. Imagem original preservada. |
 | 14 | Álcool, substâncias e comportamento | Podem ser submetidos às provas para a detecção de álcool ou substâncias estupefacientes ou psicotrópicas: | A | imagens/exame19/exame19_14.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 15 | Condução e segurança rodoviária | Nas pontes, túneis e passagens de nível: | A | imagens/exame19/exame19_15.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 16 | Comportamento e segurança do condutor | Se conduz muito tempo sem descansar... | B | imagens/exame19/exame19_16.jpg | Pendente | Quatro alternativas existentes na fonte. |
@@ -54,3 +54,11 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 DADOS-079 (2026-11-22): a imagem A47 foi substituída pelo recorte vectorial do PDF oficial, página 5, a 600 DPI; correspondência confirmada visualmente.
 
 **Actualização 03-12-2026:** E19Q7 passou a avaliar a segurança do acondicionamento (queda, oscilação e visibilidade), diferenciando-se do equilíbrio do veículo em E1Q20. Imagem preservada.
+
+
+## DADOS-086 — diferenciação de E19Q13 (09-12-2026)
+
+- E19Q13 foi reformulada para testar a substituição de sinais sonoros por sinais luminosos quando condições meteorológicas ou ambientais reduzem a luminosidade (nevoeiro, chuva intensa ou poeira).
+- A resposta C foi mantida na mesma posição; a nova formulação exige o uso intermitente dos faróis sem encandeamento.
+- Origem APK: `original/extraido/exame19.json`, pergunta 13; imagem original preservada sem alteração.
+- Base legal: Código da Estrada, artigo 26.º, n.º 1 (fonte oficial INATRO).
