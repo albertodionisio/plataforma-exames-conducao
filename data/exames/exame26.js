@@ -417,22 +417,22 @@ window.EXAMES[26] = [
   },
   {
     "numero": 24,
-    "tema": "Sinalização e agentes reguladores",
+    "tema": "Sinais sonoros e circulação urbana",
     "dificuldade": "média",
-    "enunciado": "Quando um agente regula o trânsito, as suas ordens:",
+    "enunciado": "Dentro das localidades, quando o trânsito é regulado por agentes da autoridade, em que situação posso utilizar o sinal sonoro?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 24 do Exame 26, com agente regulador do trânsito na via",
+      "descricao": "Imagem original da pergunta 24 do Exame 26, com agente regulador do trânsito numa via urbana",
       "src": "public/exames/exame26/exame26_24.jpg"
     },
     "opcoes": [
-      "Prevalecem sobre os sinais de trânsito e sobre as regras gerais de circulação.",
-      "Só devem ser cumpridas quando coincidem com a luz verde do semáforo.",
-      "Têm o mesmo valor que as marcas rodoviárias.",
-      "Podem ser ignoradas quando a via está congestionada."
+      "Apenas em caso de manifesta necessidade, podendo o seu uso ser proibido nessa zona.",
+      "Sempre que o trânsito esteja congestionado.",
+      "Para chamar a atenção do agente e pedir prioridade.",
+      "Sempre que o veículo da frente demore a arrancar."
     ],
     "correta": 0,
-    "explicacao": "As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições dos sinais e sobre as regras gerais de trânsito. O condutor deve obedecer às indicações do agente. Base legal: artigo 14.º, n.º 3, do Código da Estrada."
-  },
+    "explicacao": "Dentro das localidades, os sinais sonoros só devem ser usados em caso de manifesta necessidade. O seu uso pode ser proibido em zonas onde o trânsito é regulado por agentes da autoridade ou por sinalização luminosa. Base legal: artigo 24.º, n.º 4, do Código da Estrada."
+  }
   {
     "numero": 25,
     "tema": "Circulação e manobras",
