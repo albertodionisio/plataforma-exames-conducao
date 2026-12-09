@@ -731,3 +731,11 @@
 - Vercel Production: deployment dpl_Bp1Sck4vQrnmK7y2AHR3SQDhiXMu READY para o commit 351eadae233700885e46976e4cbc8dcb34e96701.
 - A instalação temporária das ferramentas dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas); não foram alterados package.json, package-lock.json ou dependências do projecto.
 - Etapa 4 validada para este lote. DADOS-086 continua EM CURSO: 23 grupos ainda por corrigir ou justificar.
+
+
+## DADOS-086 — correcção do sétimo grupo (2026-12-09)
+
+- Comparadas as perguntas e imagens APK E13Q4 e E29Q22. Ambas identificavam o mesmo sinal A69, cancela motorizada à direita, com a mesma resposta correcta.
+- E13Q4 permanece canónica para identificar o significado do sinal, com chave A. A correspondência visual com o A69 oficial foi confirmada; a qualidade/resolução da imagem original fica para o fecho de sinais.
+- E29Q22 foi reformulada para avaliar a conduta ao aproximar-se da cancela: reduzir a velocidade e preparar-se para parar se necessário. Nova chave C.
+- Imagens preservadas, sem edição ou redistribuição. Mapas dos Exames 13 e 29 actualizados. Seis grupos corrigidos; 22 permanecem por corrigir ou justificar.

@@ -310,3 +310,14 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - Vercel: deployment Production dpl_Bp1Sck4vQrnmK7y2AHR3SQDhiXMu ficou READY para o mesmo commit.
 - Aviso de dependências temporárias: a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
 - Conclusão delimitada: a etapa 4 está validada para este lote. A DADOS-086 permanece EM CURSO, com 23 grupos por corrigir ou justificar.
+
+
+## Actualização operacional — grupo 7 (09-12-2026)
+
+### Grupo 7 — E13Q4 / E29Q22: CORRIGIDO
+
+- A comparação das extracções APK confirmou o mesmo enunciado («O que indica o sinal?»), a mesma resposta correcta — cancela motorizada à direita — e o mesmo sinal A69 nas duas imagens.
+- **Canónica — E13Q4:** mantém a identificação do significado do sinal A69, com chave A e imagem original APK preservada. A correspondência visual com o sinal oficial foi confirmada; a qualidade/resolução da imagem fica para o fecho de sinais.
+- **E29Q22:** reformulada para avaliar a conduta perante o sinal: aproximar-se com prudência, reduzir a velocidade e preparar-se para parar se a cancela estiver fechada ou em movimento. Nova chave C.
+- A imagem oficial A69 já usada em E29Q22 foi preservada; não houve substituição, redistribuição ou edição de sinais. Os mapas dos Exames 13 e 29 foram actualizados.
+- **Estado:** seis grupos corrigidos; 22 grupos por corrigir ou justificar. A validação CI deste novo lote ainda tem de ser executada antes de declarar a etapa 4 novamente validada.

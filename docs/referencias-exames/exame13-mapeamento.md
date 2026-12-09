@@ -17,7 +17,7 @@
 | 1 | Marca amarela que impede bloquear uma intersecção | D | Regulamento de Sinais de Trânsito — correspondência exacta da marca por confirmar no fecho de sinais | Pendente de validação visual |
 | 2 | Chuva e aumento da distância de travagem | D | Código da Estrada, arts. 29.º e 32.º, n.º 1, al. h) — velocidade adequada a piso molhado e condições de aderência | Revisão textual concluída |
 | 3 | Sinalização da entrada na via a partir de acesso particular | A | Código da Estrada, art. 23.º, n.º 1 — sinalizar a mudança de direcção com antecedência | Revisão jurídica concluída |
-| 4 | Sinal de perigo — cancela motorizada à direita | A | Regulamento de Sinais de Trânsito — código e correspondência visual por confirmar no fecho de sinais | Pendente de validação visual |
+| 4 | Sinal de perigo — cancela motorizada à direita (A69) | A (APK) | Regulamento de Sinais de Trânsito — A69, cancela motorizada à direita | Correspondência visual confirmada; qualidade da imagem a tratar no fecho de sinais |
 | 5 | Luzes de cruzamento ao cruzar com veículo em sentido contrário | D | Código da Estrada, art. 61.º, n.º 1, al. b) — condições de utilização das luzes de cruzamento | Revisão textual concluída |
 | 6 | Proibição de inversão de marcha em túneis | D | Código da Estrada, art. 47.º, n.º 2 | Revisão jurídica concluída |
 | 7 | Taxa de álcool zero para transporte público e carga perigosa em serviço | D | Código da Estrada, art. 81.º, n.º 4 | Revisão jurídica concluída |

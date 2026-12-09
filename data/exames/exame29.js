@@ -381,21 +381,21 @@ window.EXAMES[29] = [
   },
   {
     "numero": 22,
-    "tema": "Sinalização e regras da via",
+    "tema": "Comportamento perante sinal de perigo",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Ao aproximar-se de uma cancela motorizada indicada pelo sinal A69, que atitude deve adoptar?",
     "imagem": {
       "src": "public/sinais/A69-cancela-motorizada-a-direita.png",
-      "descricao": "Imagem original da pergunta 22 do Exame 29"
+      "descricao": "Sinal A69 de cancela motorizada à direita, extraído do PDF oficial de sinais"
     },
     "opcoes": [
-      "Cancela motorizada à esquerda.",
-      "Cancela motorizada à direita.",
-      "Cancela motorizada ao centro.",
-      "Cancela motorizada à frente."
+      "Acelerar para passar antes de a cancela se fechar.",
+      "Manter a velocidade e passar sem verificar a posição da cancela.",
+      "Reduzir a velocidade e preparar-se para parar se necessário.",
+      "Desviar-se para a esquerda para contornar a cancela."
     ],
-    "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Cancela motorizada à direita. A chave foi preservada para manter a correspondência com o exame de origem."
+    "correta": 2,
+    "explicacao": "O sinal A69 adverte para uma cancela motorizada à direita. O condutor deve aproximar-se com prudência, reduzir a velocidade e estar preparado para parar se a cancela estiver fechada ou em movimento, sem tentar contorná-la."
   },
   {
     "numero": 23,
