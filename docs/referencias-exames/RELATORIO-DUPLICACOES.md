@@ -273,3 +273,10 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **E27Q5:** reformulada para a situação juridicamente distinta de paragem/detenção temporária durante a noite, em local com iluminação que permita visibilidade não inferior a 100 m, usando luzes de cruzamento desde que não causem incómodo; chave A. Base legal: artigo 61.º, n.º 1, alínea b).
 - As duas imagens originais foram preservadas. Não houve alteração de ficheiros de imagem nem redistribuição de sinais.
 - Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## Correcções e decisão adicional — 09-12-2026
+
+- **E20Q17:** corrigida a contradição da alternativa C. O enunciado pergunta se os jovens têm maior probabilidade de sofrer acidentes; a alternativa passou de «Não, normalmente fazem uma avaliação incorrecta dos riscos» para «Sim, normalmente fazem uma avaliação incorrecta dos riscos». A chave C foi preservada, pois já apontava para esta alternativa. A pergunta continua duplicada em relação à E14Q24 e o grupo permanece por diferenciar; a correcção elimina apenas a contradição lógica.
+- **Grupo 5 — E3Q24 / E22Q16 / E30Q16:** não foram alteradas as perguntas nesta passagem. As três testam a mesma regra do artigo 14.º, n.º 3. Mudar apenas a cor do semáforo ou parafrasear o enunciado não cria uma competência distinta. Para evitar uma diferenciação artificial, o grupo fica pendente de confronto visual dos três ficheiros APK e de eventual cenário original que permita avaliar uma aplicação realmente distinta. As imagens permanecem intactas.
+- Fonte legal consultada: Código da Estrada publicado pelo INATRO, artigo 14.º, n.º 3 — as ordens dos agentes prevalecem sobre as prescrições dos sinais e as regras de trânsito.
