@@ -941,3 +941,12 @@
 - E20Q24 mantém a regra completa do art. 49.º, n.º 3, com alternativas revistas para retirar repetições acidentais.
 - E28Q25 foi reformulada para testar a condição subsidiária quando não é possível parar/estacionar fora da faixa: ficar junto à margem esquerda, paralelamente e no sentido da marcha. Nova chave B.
 - Imagens preservadas; mapas E20 e E28 actualizados. Dezassete grupos corrigidos; 11 permanecem por corrigir ou justificar.
+
+
+## DADOS-086 — validação após o grupo 28 (2026-12-09)
+
+- Validar exames run 48307265090: SUCCESS no commit 1bf97e5cffcaa1cf75f491b0a5bd23dc17831379. 51 exames/1.275 perguntas verificados; zero perguntas com enunciado e quatro alternativas exactamente iguais.
+- Validar integração Firebase run 48307265137: SUCCESS. Passaram instalação temporária dos emuladores, autenticação por telefone, Authentication Emulator e testes de regras Firestore.
+- GitHub Pages build/deployment run 48307262816: SUCCESS.
+- Auditoria semântica: 50 candidatos, 43 nos Exames 1–30 (abrangidos pelas decisões manuais) e 7 envolvendo Exames 31–51, fora da reserva. 142 imagens de sinais e 756 referências verificadas, sem cortes ou ausências.
+- Etapa 4 validada para o lote até ao grupo 28. DADOS-086 permanece EM CURSO: 17 grupos corrigidos; 11 por corrigir ou justificar.

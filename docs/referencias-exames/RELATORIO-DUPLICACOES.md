@@ -558,3 +558,13 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **E28Q25:** reformulada para avaliar especificamente a condição subsidiária: quando não é possível parar/estacionar fora da faixa de rodagem, o veículo deve ficar o mais próximo possível da margem esquerda, paralelamente a esta e no sentido da marcha. Nova chave B.
 - Imagens preservadas; mapas E20 e E28 actualizados.
 - Dezassete grupos corrigidos; 11 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
+
+
+## Validação técnica e pedagógica após o grupo 28 — 09-12-2026
+
+- **Validar exames — SUCCESS:** [run 48307265090](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48307265090), commit 1bf97e5cffcaa1cf75f491b0a5bd23dc17831379.
+- **Validar integração Firebase — SUCCESS:** [run 48307265137](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48307265137).
+- **GitHub Pages build/deployment — SUCCESS:** [run 48307262816](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48307262816).
+- Foram verificados 51 exames e 1.275 perguntas; zero perguntas com enunciado e quatro alternativas exactamente iguais. O auditor emitiu 50 candidatos semânticos: 43 nos Exames 1–30, todos abrangidos pelas decisões manuais, e 7 envolvendo os Exames 31–51, fora da reserva DADOS-086.
+- Foram verificadas 142 imagens de sinais e 756 referências, sem cortes ou imagens em falta. Passaram sintaxe, cache por UID, distribuição, assinaturas, fluxo completo, auditoria pedagógica, barra inferior e PDFs.
+- **Estado:** etapa 4 validada para o lote até ao grupo 28. DADOS-086 continua EM CURSO: 17 grupos corrigidos; 11 por corrigir ou justificar.
