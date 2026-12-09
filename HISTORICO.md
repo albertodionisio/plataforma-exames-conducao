@@ -5,7 +5,7 @@
 - Reposição na `main`: Semanal Básico regressa a 50 MT na interface (`config.js`) e no backend (`lib/epay.js`); `scripts/testar-epay.js` foi alinhado para exigir 50 MT. Mantidos 7 dias, 0 dias de carência e 25 exames. Nenhum outro plano foi alterado.
 - Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, confirmado READY.
 - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT; o script foi alinhado para 50 MT no commit `ebe755a`. O workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
-- Falta o proprietário confirmar visualmente o preço de 50 MT no domínio oficial. Não foi feita uma cobrança real de 50 MT.
+- **Confirmação visual concluída (09/12/2026):** o proprietário confirmou que o domínio oficial apresenta o Semanal Básico a 50 MT após a actualização. Não foi feita uma cobrança real de 50 MT.
 - As credenciais ePay Live/segredo webhook permanecem configurados em Production e não foram alterados nem expostos.
 ## Guarda automática contra imagens de sinais cortadas — CONCLUÍDA (2026-12-07)
 
