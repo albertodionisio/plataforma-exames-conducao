@@ -1,5 +1,16 @@
 # Plano mestre de execução — ESTRADA-JB
 
+> **ADENDA OPERACIONAL — 09/12/2026 (estado ePay Live e continuidade)**
+>
+> - GER-036: o proprietário confirmou uma compra ePay Live real de 1 MT, a venda foi aprovada no painel ePay, o líquido recebido indicado foi 0,92 MZN e o Semanal Básico activou os Exames 1–25.
+> - O preço normal do Semanal Básico foi reposto para 50 MT em `config.js` e `lib/epay.js`; os testes exigem 50 MT. Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, está **READY**.
+> - O primeiro CI ePay do commit de reposição falhou na etapa de teste ePay; o rerun do job foi solicitado e está em execução. A validação automatizada não deve ser declarada concluída até o rerun terminar com sucesso.
+> - Falta o proprietário confirmar no domínio oficial que o preço apresentado é 50 MT. Não efectuar nova compra antes dessa confirmação; ainda não foi testada uma cobrança de 50 MT.
+> - **Próxima prioridade da Fase 2:** continuar a Tarefa 2.2 (reconciliação individual das tarefas antigas e do conteúdo), respeitando as reservas de `data/exames/PENDENTE.md`. A auditoria documental de 03/12 identificou divergências, mas não autorizou remover reservas nem fechar tarefas por inferência.
+> - Em paralelo, manter GER-023 à espera da validação prática de alternância entre duas contas de teste no mesmo navegador. A integração final de sinais/imagens permanece adiada para o final da Fase 2.
+> - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, escolhida pelo proprietário em 06/12. APK, auditoria global, preparação comercial e lançamento continuam posteriores.
+>
+
 > **ADENDA DE EXPERIÊNCIA — 06/12/2026**
 >
 > - O proprietário definiu rapidez e flexibilidade como princípios transversais: navegação/redireccionamentos, autenticação, catálogo, exames, cache e feedback devem evitar esperas desnecessárias, mantendo segurança e consistência.
@@ -292,7 +303,9 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 
 ## Próxima acção recomendada
 
-**Fase 2 — executar as três tarefas autorizadas pelo proprietário em 03/12/2026:** (1) revisão pedagógica, jurídica e de duplicações dos 51 exames; (2) reconciliação das tarefas antigas e do conteúdo; (3) validação dos planos, tentativas e fluxo completo dos exames (FE-015). A integração/redistribuição de sinais e imagens fica para a parte final da Fase 2. A FE-001 — Responsividade Web está concluída; não a reabrir. O teste do Exame 42 não deve voltar a ser tratado como tarefa isolada sem necessidade; validar o fluxo geral FE-015 conforme o plano.
+**Fase 2 — continuar a Tarefa 2.2: reconciliação individual das tarefas antigas e do conteúdo**, respeitando as reservas em `data/exames/PENDENTE.md`. A auditoria documental já foi realizada, mas as entradas só devem ser corrigidas/retiradas quando a evidência individual permitir e a reserva estiver libertada ou o proprietário autorizar. A Tarefa 2.3 (FE-015 / GER-034) está concluída e validada em 05/12. A revisão pedagógica/jurídica e de duplicações mantém apenas as lacunas específicas já registadas, sem reabrir uma auditoria geral não autorizada. A integração/redistribuição final de sinais e imagens continua para o final da Fase 2.
+
+**Em paralelo:** executar a validação prática GER-023 (alternar duas contas de teste no mesmo navegador). Para programação na Fase 3, a próxima etapa escolhida é a 3.2 — sincronização multi-dispositivo das tentativas. O teste real ePay Live de 1 MT foi concluído e a reposição do preço normal para 50 MT está publicada em Production; falta a confirmação visual do preço pelo proprietário e a conclusão do rerun do CI ePay.
 
 ## Regra de manutenção deste plano
 
