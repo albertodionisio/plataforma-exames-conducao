@@ -10,6 +10,10 @@
       "destination": "https://plataforma-exames-conducao.firebaseapp.com/__/firebase/:path*"
     },
     {
+      "source": "/.well-known/assetlinks.json",
+      "destination": "/public/well-known/assetlinks.json"
+    },
+    {
       "source": "/downloads/codigo-da-estrada.pdf",
       "destination": "/original/referencia/codigodeestrada.pdf"
     },
@@ -118,6 +122,13 @@
           "key": "Cache-Control",
           "value": "private, no-store"
         }
+      ]
+    },
+    {
+      "source": "/.well-known/assetlinks.json",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Cache-Control", "value": "public, max-age=300" }
       ]
     },
     {

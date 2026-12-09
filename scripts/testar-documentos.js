@@ -143,3 +143,18 @@ assert.ok(vercel.headers.some(h => h.source === "/downloads/(.*)"), "O Vercel de
 assert.ok(vercel.headers.some(h => h.source === "/original/referencia/(.*)"), "O Vercel deve definir cabeçalhos para os PDFs originais.");
 
 console.log("GER-029: barra inferior, rotas e dois PDFs de consulta validados.");
+
+// GER-039: gerador do ficheiro de ligação site↔app Android.
+{
+  const { gerar } = require("./gerar-assetlinks.js");
+  const f = Array.from({ length: 32 }, (_, i) => i.toString(16).padStart(2, "0").toUpperCase()).join(":");
+  const r = gerar("mz.estradajb.app", [f]);
+  assert.equal(r[0].target.package_name, "mz.estradajb.app");
+  assert.deepEqual(r[0].target.sha256_cert_fingerprints, [f]);
+  assert.throws(() => gerar("mz.estradajb.app", ["abc"]), /inválida/);
+  assert.throws(() => gerar("Mau Nome", [f]), /pacote inválido/);
+  assert.throws(() => gerar("mz.estradajb.app", []), /pelo menos uma/);
+  const vercel = JSON.parse(require("node:fs").readFileSync(require("node:path").join(__dirname, "..", "vercel.json"), "utf8"));
+  assert.ok(vercel.rewrites.some((x) => x.source === "/.well-known/assetlinks.json"), "Falta o rewrite do assetlinks");
+  assert.ok(vercel.rewrites.findIndex((x) => x.source === "/.well-known/assetlinks.json") < vercel.rewrites.findIndex((x) => x.source === "/(.*)"));
+}

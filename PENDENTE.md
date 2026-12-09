@@ -5,9 +5,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## Geral (GER-)
 
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
-- Estado: EM CURSO — Claude-4 — 2026-12-09 13:25 UTC+02 — ficheiros: manifest.webmanifest, icons/, docs/android/, scripts/testar-documentos.js, vercel.json (só `/.well-known/`) — último sinal: 2026-12-09 13:25 UTC+02
+- Estado: EM CURSO — Claude-4 — 2026-12-09 13:25 UTC+02 — ficheiros: manifest.webmanifest, icons/, docs/android/, scripts/testar-documentos.js, vercel.json (só `/.well-known/`) — último sinal: 2026-12-09 14:30 UTC+02
 - Pedido: decisões de `docs/android/ESTRATEGIA-EMPACOTAMENTO.md` aprovadas pelo dono (TWA, APK directo, `mz.estradajb.app`, orientação do ecrã).
-- Parcial (2026-12-09): manifesto completo (`id`, `scope`, `lang`, `orientation`, ícones maskable, atalhos) com teste. Falta: gerar e assinar o APK (computador do dono ou PWABuilder; este ambiente não tem rede nem Android SDK), publicar `/.well-known/assetlinks.json` com a impressão digital da chave, e verificar o selector de orientação.
+- Parcial (2026-12-09): manifesto completo (`id`, `scope`, `lang`, `orientation`, ícones maskable, atalhos) com teste. Preparado também: `scripts/gerar-assetlinks.js` (gera `public/well-known/assetlinks.json` a partir da SHA-256), rewrite/cabeçalhos em `vercel.json`, Service Worker a ignorar `/.well-known/`, e `docs/android/GUIA-GERAR-APK.md` para o dono. Confirmado que este ambiente não consegue construir o APK (sem rede, sem Android SDK). Falta, por esta ordem: (1) dono gera o APK no PWABuilder e envia a SHA-256; (2) correr o gerador e publicar o assetlinks; (3) teste real no telemóvel (login Google, exame, pagamento); (4) verificar o selector de orientação.
 - Pronto quando: APK instalável que abre o site sem barra do navegador, login Google e pagamento a funcionar; defeitos bloqueadores resolvidos.
 - Cuidados: nunca guardar a chave de assinatura (keystore) nem palavras-passe no repositório; sem Google Play nem custos sem autorização.
 

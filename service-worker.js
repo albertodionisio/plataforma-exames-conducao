@@ -24,6 +24,7 @@ function isPrivateOrDynamic(url) {
   const path = url.pathname.toLowerCase();
   return path.startsWith("/api") ||
     path.startsWith("/__/") ||
+    path.startsWith("/.well-known/") ||
     path.includes("firestore") ||
     path.includes("identitytoolkit") ||
     path.includes("securetoken") ||
