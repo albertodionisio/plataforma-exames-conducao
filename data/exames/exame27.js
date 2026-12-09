@@ -75,22 +75,22 @@ window.EXAMES[27] = [
   },
   {
     "numero": 5,
-    "tema": "Sinalização e regras da via",
+    "tema": "Sinalização e utilização das luzes",
     "dificuldade": "média",
-    "enunciado": "Desde o anoitecer até o amanhecer, pode deixar as luzes de cruzamento acesas quando o veículo estiver estacionado",
+    "enunciado": "Durante a noite, num local cuja iluminação permite reconhecer o veículo a mais de 100 metros, que luzes devo utilizar durante uma paragem temporária, desde que não causem incómodo aos outros condutores?",
     "imagem": {
       "src": "public/exames/exame27/exame27_5.jpg",
       "descricao": "Imagem original da pergunta 5 do Exame 27"
     },
     "opcoes": [
-      "Sim, é obrigatório.",
-      "Não, é proibido.",
-      "Não, nesta situação deve utilizar as de estradas (máximos).",
-      "Não, é proibido deixar qualquer luz acesa como veículo estacionado."
+      "As luzes de cruzamento (médios).",
+      "As luzes de estrada (máximos), para iluminar mais longe.",
+      "Apenas as luzes de presença, em qualquer circunstância.",
+      "Nenhuma luz, porque o veículo está temporariamente imobilizado."
     ],
-    "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Não, é proibido. A chave foi preservada para manter a correspondência com o exame de origem."
-  },
+    "correta": 0,
+    "explicacao": "Durante a paragem ou detenção da marcha, em local cuja iluminação permite visibilidade não inferior a 100 metros, podem ser utilizadas as luzes de cruzamento, desde que não causem incómodo ao condutor através dos espelhos retrovisores ou de outras superfícies reflectoras. Esta situação é diferente do estacionamento. Base legal: artigo 61.º, n.º 1, alínea b), do Código da Estrada."
+  }
   {
     "numero": 6,
     "tema": "Comportamento, prevenção e segurança",
