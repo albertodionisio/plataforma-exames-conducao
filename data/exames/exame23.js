@@ -3,21 +3,21 @@ window.EXAMES = window.EXAMES || {};
 window.EXAMES[23] = [
   {
     "numero": 1,
-    "tema": "Sinalização e regras da via",
+    "tema": "Conduta perante sinal de trabalhos na estrada",
     "dificuldade": "média",
-    "enunciado": "A que grupo pertence o sinal triangular?",
+    "enunciado": "Um condutor aproxima-se do sinal A1, que anuncia trabalhos na estrada. Qual é a atitude mais prudente?",
     "imagem": {
-      "descricao": "Sinal A1 de trabalhos na estrada, extraído do PDF oficial a 600 DPI",
+      "descricao": "Sinal A1 de trabalhos na estrada, pertencente ao grupo de sinais temporários de perigo.",
       "src": "public/sinais/A1-sinal-pdf-600dpi.png"
     },
     "opcoes": [
-      "Sinais temporários de perigo.",
-      "Sinais temporários de obrigação.",
-      "Sinais temporários de proibição.",
-      "Não se aplica em nenhuma circunstância."
+      "Manter a velocidade habitual e ultrapassar os veículos que abrandem.",
+      "Aumentar a velocidade para atravessar a zona antes dos trabalhadores.",
+      "Reduzir a velocidade, reforçar a atenção e seguir a sinalização temporária.",
+      "Ignorar a sinalização se não houver trabalhadores visíveis."
     ],
-    "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Sinais temporários de perigo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "correta": 2,
+    "explicacao": "O sinal A1 alerta para trabalhos na estrada. O condutor deve reduzir a velocidade, observar a via e respeitar a sinalização temporária e as indicações dos trabalhadores, se existirem."
   },
   {
     "numero": 2,

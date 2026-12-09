@@ -10,7 +10,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 | Nº | Tema | Enunciado de origem | Chave APK | Imagem de origem | Estado da imagem | Observação |
 |---:|---|---|:---:|---|---|---|
-| 1 | Sinalização e regras da via | A que grupo pertence o sinal triangular? | A | `public/sinais/A1-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal A1 de trabalhos na estrada, página 3 do PDF oficial, recorte vectorial a 600 DPI; substitui a fotografia de baixa resolução. |
+| 1 | Conduta perante sinal de trabalhos na estrada | Um condutor aproxima-se do sinal A1, que anuncia trabalhos na estrada. Qual é a atitude mais prudente? | A (APK) | public/sinais/A1-sinal-pdf-600dpi.png | CONFIRMADO | Reformulada para avaliar redução da velocidade, atenção reforçada e respeito pela sinalização temporária; nova chave ESTRADA C. E18Q16 permanece canónica para classificar o sinal. Imagem oficial preservada. |
 | 2 | Comportamento, prevenção e segurança | Em situação de chuva forte: | A | imagens/exame23/exame23_2.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 3 | Estacionamento e posição do veículo | Dentro de localidade sem lugar demarcado, como deve posicionar o veículo? | D | imagens/exame23/exame23_3.jpg | Pendente | Reformulada para avaliar a posição do veículo (art. 49.º, n.º 4), distinta da definição de estacionamento em E20Q19; imagem de origem preservada. |
 | 4 | Comportamento, prevenção e segurança | Os peões podem transitar pela faixa de rodagem nesta estrada? | B | imagens/exame23/exame23_4.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
