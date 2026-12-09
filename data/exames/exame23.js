@@ -291,21 +291,21 @@ window.EXAMES[23] = [
   },
   {
     "numero": 17,
-    "tema": "Circulação e manobras",
+    "tema": "Locais proibidos para inversão do sentido de marcha",
     "dificuldade": "média",
-    "enunciado": "Se pretende inverter o sentido de marcha, deve ter em conta...",
+    "enunciado": "Mesmo que não haja trânsito a aproximar-se, em que locais é proibido inverter o sentido de marcha?",
     "imagem": {
-      "descricao": "Imagem original da pergunta 17 do Exame 23",
+      "descricao": "Imagem original da pergunta 17 do Exame 23, numa estrada com boa visibilidade.",
       "src": "public/exames/exame23/exame23_17.jpg"
     },
     "opcoes": [
-      "Que só é permitido fazê-lo nas rotundas.",
-      "Que a manobra deve ser feita em local e de forma a não prejudicar o trânsito.",
-      "Que é proibido fazê-lo em todos os cruzamentos e entroncamentos.",
-      "Que é proibido fazê-lo dentro das localidades."
+      "Em qualquer estrada fora das localidades, mesmo com boa visibilidade.",
+      "Apenas nas rotundas e nos parques de estacionamento.",
+      "Nas curvas de visibilidade reduzida, pontes, passagens de nível e túneis.",
+      "Em todos os cruzamentos e entroncamentos, mesmo com boa visibilidade."
     ],
-    "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Que a manobra deve ser feita em local e de forma a não prejudicar o trânsito. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "correta": 2,
+    "explicacao": "A inversão do sentido de marcha é proibida nas curvas, cruzamentos ou entroncamentos de visibilidade reduzida, nas pontes, passagens de nível e túneis. Também não é permitida onde a visibilidade ou a largura da via seja insuficiente ou exista grande intensidade de trânsito."
   },
   {
     "numero": 18,

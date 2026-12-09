@@ -22,7 +22,7 @@ Conteúdo elaborado a partir de `original/extraido/exame11.json`. Por decisão d
 | 8 | A | A | Chave mantida. |
 | 9 | A | A | Distrator D acrescentado. |
 | 10 | B | B | Distrator D acrescentado. |
-| 11 | C | C | Chave mantida. |
+| 11 | C | C | E11Q11 permanece canónica para a regra geral: a manobra deve ser feita em local e de forma a não prejudicar o trânsito (art. 47.º, n.º 1). E23Q17 passa a avaliar os locais em que a inversão é proibida. |
 | 12 | C | C | Distrator D acrescentado. |
 | 13 | B | B | Distrator D acrescentado. |
 | 14 | A | A | Chave mantida. |
