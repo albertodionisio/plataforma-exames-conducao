@@ -100,3 +100,23 @@ A entrada **DADOS-086** declara expressamente como ficheiros reservados `data/ex
 6. Não alterar DADOS-034, DADOS-039, DADOS-079, DADOS-080, DADOS-082 ou DADOS-086 nesta limpeza; as reservas/adiamentos continuam vigentes.
 
 **Resultado desta passagem:** reconciliação individual mais precisa e lista exacta de correcções preparada. A actualização física do registo de tarefas antigas permanece bloqueada pela reserva explícita DADOS-086; não foi simulada como concluída.
+
+
+## Terceira passagem — DADOS-020 a DADOS-031 (09-12-2026)
+
+### Verificação estrutural na `main`
+
+Foram consultados `index.html`, os ficheiros `data/exames/exame19.js` a `exame30.js` e os respectivos mapas `docs/referencias-exames/exame19-mapeamento.md` a `exame30-mapeamento.md`.
+
+- Exames 19–30: os 12 ficheiros de exame existem, os 12 mapas existem e os 12 scripts estão referenciados em `index.html`.
+- Esta verificação confirma presença estrutural e integração no catálogo; não substitui a validação visual das imagens, a revisão jurídica ou o teste manual no navegador.
+- Em `data/exames/PENDENTE.md`, sete notas de publicação inicial que ainda afirmavam imagens pendentes/não integração foram explicitamente marcadas como históricas e superadas pela reconciliação factual de 03-12. O conteúdo histórico foi preservado; não foram removidas tarefas nem alterados exames.
+
+### CI e lacunas que continuam abertas
+
+- **CI `47111948567` SUCCESS:** existe evidência registada para alterações específicas nos Exames 20, 21 (Q2/Q13), 23, 25, 26 (Q3/Q18), 29 e 30 (Q8/Q17/Q9/Q7). O sucesso do workflow não certifica perguntas que tenham sido alteradas depois desse run.
+- **CI ainda por confirmar para alterações posteriores:** E19Q7; E21Q21; E22Q20; E26Q1 e a alteração posterior de E26Q3 para A1; E30Q6, E30Q18 e E30Q23. Não marcar estas alterações como validadas até haver execução CI que as inclua.
+- **DADOS-020 a DADOS-031 permanecem abertas** para as lacunas específicas de conteúdo, respostas, duplicações e validação visual descritas em cada tarefa. A presença dos ficheiros/scripts não encerra as tarefas.
+- Não foram alteradas perguntas, respostas, imagens, sinais, mapas individuais ou lógica da aplicação nesta passagem.
+
+**Resultado:** a documentação já não apresenta as notas iniciais de publicação como se fossem o estado actual. A reconciliação de conteúdo e a validação das alterações posteriores continuam pendentes, sem apagar a rastreabilidade.
