@@ -459,3 +459,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Decisão:** não alterar pergunta, resposta, explicação ou imagem neste lote. Não existe ainda uma segunda competência pedagógica suficientemente distinta, demonstrável apenas com esta mesma fotografia, que justifique reformular uma das perguntas sem inventar conteúdo. Fica registado como duplicação confirmada não resolvida, a aguardar decisão editorial (retirar uma ocorrência ou substituir por questão distinta com suporte visual/legal adequado).
 - Mapas dos Exames 16 e 19 actualizados; imagens preservadas.
 - Oito grupos corrigidos; 20 grupos por corrigir ou justificar. A validação CI documental deste registo está pendente.
+
+
+## Grupo 16 — E22Q15 / E27Q17: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+
+- As extracções APK confirmam o mesmo enunciado («Que deve fazer o condutor perante a marca rodoviária de cor branca?»), as mesmas três alternativas preenchidas e a mesma resposta C. A quarta alternativa estava vazia no APK em ambos os exames e foi completada na plataforma.
+- A comparação visual confirma a mesma situação rodoviária, com a mesma linha branca dupla. As imagens diferem apenas em recorte/escala e não sustentam uma competência distinta.
+- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial: retirar uma ocorrência ou substituí-la por uma pergunta legalmente distinta, com imagem adequada.
+- Mapas dos Exames 22 e 27 actualizados. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.

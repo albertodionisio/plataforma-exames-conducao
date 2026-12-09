@@ -591,4 +591,11 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 
 - **E16Q2/E19Q11 — duplicação confirmada, não corrigida neste lote.** As duas perguntas usam a mesma fotografia/cena e a mesma instrução correcta (avançar o trânsito da esquerda). E16Q2 fica provisoriamente como candidata canónica; E19Q11 permanece duplicada.
 - Não foi inventada uma segunda competência a partir da mesma imagem. A resolução editorial exige decidir entre retirar uma ocorrência ou criar/substituir uma pergunta com suporte visual e legal próprio. Não foram alterados os ficheiros dos exames nem as imagens.
-- Oito grupos corrigidos; 20 grupos por corrigir ou justificar. Registo documental aguarda validação CI.
+- Estado actualizado após reconciliação do histórico do mesmo dia: treze grupos corrigidos; 15 grupos por corrigir ou justificar. O grupo 10 permanece pendente.
+
+
+### Actualização operacional — grupo 16 (09-12-2026)
+
+- **E22Q15/E27Q17 — duplicação confirmada, mantida pendente.** As duas extracções APK têm o mesmo enunciado, as mesmas três alternativas preenchidas e a mesma chave C; as imagens mostram a mesma situação rodoviária com a mesma linha branca dupla. As imagens têm pequenas diferenças de recorte/escala, mas não representam competências distintas.
+- Não foi criada uma paráfrase nem alterada a chave. A resolução editorial exige uma pergunta substituta com competência legal diferente e imagem própria, ou a retirada de uma ocorrência. Nenhum ficheiro de exame/imagem foi alterado.
+- Treze grupos corrigidos; 15 permanecem por corrigir ou justificar. A validação CI deste registo documental está pendente.

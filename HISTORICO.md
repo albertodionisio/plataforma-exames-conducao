@@ -859,3 +859,10 @@
 - E16Q2 e E19Q11 foram comparadas com as extracções APK e imagens actuais. Confirmada a mesma fotografia/cena, o mesmo enunciado-base e a mesma resposta correcta: avançar o trânsito que vem da esquerda.
 - E16Q2 é a candidata canónica provisória; E19Q11 permanece duplicada. Não foi inventada uma competência alternativa com base na mesma imagem. A resolução editorial (retirar uma ocorrência ou substituí-la por questão distinta com suporte visual/legal adequado) permanece pendente.
 - Mapas E16 e E19 actualizados. Não houve alteração de perguntas, respostas ou imagens.
+
+
+## DADOS-086 — classificação do grupo 16 (2026-12-09)
+
+- E22Q15/E27Q17: extracções APK confirmam enunciado, três alternativas preenchidas e chave C idênticos; a comparação visual confirma a mesma situação de linha branca dupla. As diferenças de recorte/escala não criam uma competência distinta.
+- Grupo 16 mantido pendente. Não foram alteradas perguntas, respostas ou imagens; mapas E22 e E27 actualizados. É necessária decisão editorial para retirar uma ocorrência ou substituí-la por pergunta legalmente distinta e imagem adequada.
+- O estado global mantém-se: treze grupos corrigidos, 15 por corrigir ou justificar.
