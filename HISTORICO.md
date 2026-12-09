@@ -640,3 +640,14 @@
 - Permanecem pendentes as lacunas específicas de conteúdo, respostas, duplicações, revisão jurídica e validação visual. A existência dos ficheiros e scripts não encerra as tarefas.
 - Nenhuma pergunta, resposta, imagem, sinal, mapa individual ou lógica da plataforma foi alterado.
 - Commits desta passagem: `8dbb153` (notas históricas em `data/exames/PENDENTE.md`) e `35e62a1` (relatório de reconciliação).
+
+
+## DADOS-086 — Reconciliação manual do CI actual da main (2026-12-09)
+
+- Consultado o workflow Validar exames run `48280447606`, branch `main`, HEAD `941048c62451d0414ebdcd5967a211589bc90aa1`: SUCCESS; 51 exames/1.275 perguntas lidos, zero perguntas integralmente iguais e 71 candidatos semânticos na lista principal.
+- Reconciliados os 70 candidatos pertencentes exclusivamente aos Exames 1–30: 32 pares de duplicação agrupados em 24 grupos, 34 distinções/falsos positivos e quatro casos pendentes de evidência.
+- Os 24 grupos de duplicação, as distinções e as quatro pendências foram fundamentados no relatório `docs/referencias-exames/RELATORIO-DUPLICACOES.md`. As perguntas ainda não foram reformuladas nesta passagem; será necessário consultar a origem APK e actualizar os mapas antes de qualquer alteração de conteúdo.
+- E14Q24/E20Q17 ficou assinalado por inconsistência da resposta de E20Q17; E20Q24/E28Q25 aguarda verificação jurídica; E1Q21/E14Q12 e E1Q4/E9Q25 aguardam confirmação das imagens.
+- Um candidato adicional da lista principal, E33Q4/E39Q18, e seis pares da lista secundária cruzam/exclusivamente envolvem Exames 31–51 e ficam fora da reserva DADOS-086.
+- Nenhuma pergunta, resposta, imagem ou sinal foi alterado. A integração/redistribuição de sinais continua adiada para o final da Fase 2.
+- Commits desta passagem: `3ee8ecb` (relatório) e `f4ad859` (estado DADOS-086/CI actual).
