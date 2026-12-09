@@ -5,14 +5,14 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## Geral (GER-)
 
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
-- Estado: EM CURSO — Claude-4 — 2026-12-09 13:25 UTC+02 — ficheiros: manifest.webmanifest, icons/, docs/android/, scripts/testar-documentos.js, vercel.json (só `/.well-known/`) — último sinal: 2026-12-09 14:30 UTC+02
+- Estado: AGUARDA O DONO — tudo o que se faz sem o APK está na `main` (manifesto, ícone novo da estrada, assetlinks, guia). Próximo passo: o dono gera o APK com `docs/android/GUIA-GERAR-APK.md` e envia a SHA-256 (Claude-4).
 - Pedido: decisões de `docs/android/ESTRATEGIA-EMPACOTAMENTO.md` aprovadas pelo dono (TWA, APK directo, `mz.estradajb.app`, orientação do ecrã).
 - Parcial (2026-12-09): manifesto completo (`id`, `scope`, `lang`, `orientation`, ícones maskable, atalhos) com teste. Preparado também: `scripts/gerar-assetlinks.js` (gera `public/well-known/assetlinks.json` a partir da SHA-256), rewrite/cabeçalhos em `vercel.json`, Service Worker a ignorar `/.well-known/`, e `docs/android/GUIA-GERAR-APK.md` para o dono. Confirmado que este ambiente não consegue construir o APK (sem rede, sem Android SDK). Falta, por esta ordem: (1) dono gera o APK no PWABuilder e envia a SHA-256; (2) correr o gerador e publicar o assetlinks; (3) teste real no telemóvel (login Google, exame, pagamento); (4) verificar o selector de orientação.
 - Pronto quando: APK instalável que abre o site sem barra do navegador, login Google e pagamento a funcionar; defeitos bloqueadores resolvidos.
 - Cuidados: nunca guardar a chave de assinatura (keystore) nem palavras-passe no repositório; sem Google Play nem custos sem autorização.
 
 ## GER-037 — Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados
-- Estado: EM CURSO — Claude-4 — 2026-12-09 13:00 UTC+02 — ficheiros: api/sync/ (novo), lib/sync.js (novo), app.js, scripts/testar-sync.js (novo), vercel.json, docs/ — último sinal: 2026-12-09 14:00 UTC+02
+- Estado: EM VALIDAÇÃO — implementada na `main` em 2026-12-09 (Claude-4); aguarda teste real do dono com dois telemóveis (ver «Parcial»). Ficheiros: api/sync/, lib/sync.js, app.js, scripts/testar-sync.js, docs/firebase/SINCRONIZACAO.md.
 - Pedido: um utilizador retoma o exame em curso e vê o histórico/último resultado noutro dispositivo (Plano Mestre, etapa 3.2).
 - Contrato proposto: o servidor (Firebase Admin) guarda por UID o estado do exame em curso e os resultados; conflito = ganha o registo mais recente (`updatedAt`); cliente nunca escreve no Firestore (regras mantêm-se); acesso só ao próprio UID.
 - Pronto quando: endpoint seguro com testes de isolamento por UID, recuperação e concorrência; cliente sincroniza sem bloquear o exame se a rede falhar (local continua a funcionar); documentação de retenção e falhas; CI verde.
