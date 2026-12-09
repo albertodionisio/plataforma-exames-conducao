@@ -709,3 +709,5 @@
 - Grupo E3Q24/E22Q16/E30Q16: mantido pendente. As três perguntas avaliam a mesma regra do artigo 14.º, n.º 3; uma mera troca da cor do semáforo ou paráfrase não constitui diferenciação pedagógica válida. Não foram alteradas perguntas nem imagens sem confronto visual das fontes APK.
 - Fonte legal: Código da Estrada publicado pelo INATRO, artigo 14.º, n.º 3: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
 - A validação CI anterior ao presente commit, cfcc3393fe8938019fe7df72b04d57c2039350f6, passou nos workflows «Validar exames» (run 48289275971) e «Validar integração Firebase» (run 48289275593). A nova correcção requer nova execução dos dois workflows antes de ser considerada validada.
+
+- Complemento E20Q17: a explicação foi também reescrita para ficar coerente com a alternativa C afirmativa; a chave permanece C. Commit de conteúdo: dc5a8b577cf8cffe3d3305df043e2056fb6f297a.
