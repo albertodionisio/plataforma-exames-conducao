@@ -927,3 +927,10 @@
 
 - E1Q21 mantém-se canónica para identificar o sinal E47. E14Q12 foi reformulada para testar a aplicação da proibição a um automóvel ligeiro: a restrição do sinal não abrange automóveis. Nova chave B.
 - Imagem preservada; mapas E1 e E14 actualizados. Quinze grupos corrigidos; 13 permanecem por corrigir ou justificar.
+
+
+## DADOS-086 — correcção do grupo 27 (2026-12-09)
+
+- E1Q4 mantém-se canónica para identificar o sinal G11, área reservada a automóveis ligeiros.
+- E9Q25 foi reformulada para testar a aplicação da reserva a um veículo pesado de mercadorias: não pode estacionar na área reservada a automóveis ligeiros. Nova chave B.
+- Imagem preservada; mapas E1 e E9 actualizados. Dezasseis grupos corrigidos; 12 por corrigir ou justificar.

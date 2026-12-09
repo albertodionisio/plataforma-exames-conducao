@@ -37,7 +37,7 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. A revisão peda
 | 22 | B | B | Chave mantida. |
 | 23 | A | A | Chave mantida. |
 | 24 | A | A | Reformulada para testar a substituição por sinais luminosos fora das localidades, com luzes acesas por insuficiência de visibilidade; Código da Estrada, art. 27.º, n.º 1. Imagem original preservada. |
-| 25 | C | C | Distrator D acrescentado. |
+| 25 | C | C (APK) / B (ESTRADA) | Reformulada para avaliar a aplicação do sinal G11 a veículo pesado de mercadorias; chave B. E1Q4 permanece canónica para identificar o significado do sinal. Imagem preservada. |
 
 ## Notas
 - As perguntas 1 e 18 usam o mesmo enunciado genérico, mas têm imagens e conteúdos de sinalização distintos na fonte.

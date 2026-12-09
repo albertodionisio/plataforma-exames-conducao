@@ -435,19 +435,19 @@ window.EXAMES[9] = [
   },
   {
     "numero": 25,
-    "tema": "Sinais de informação",
-    "dificuldade": "fácil",
-    "enunciado": "O que indica o sinal de informação?",
+    "tema": "Aplicação dos sinais de informação",
+    "dificuldade": "média",
+    "enunciado": "Um veículo pesado de mercadorias pretende estacionar na área indicada pelo sinal G11. Pode fazê-lo?",
     "opcoes": [
-      "Área reservada para táxis.",
-      "Parque de estacionamento para automóveis ligeiros de passageiros.",
-      "Área reservada para automóveis ligeiros.",
-      "Área reservada exclusivamente a motociclos."
+      "Sim, porque o sinal permite o estacionamento a todos os veículos.",
+      "Não, porque a área está reservada a automóveis ligeiros.",
+      "Sim, desde que o condutor permaneça dentro do veículo.",
+      "Sim, mas apenas durante a carga e descarga de mercadorias."
     ],
-    "correta": 2,
-    "explicacao": "O sinal indica uma área reservada a automóveis ligeiros. O condutor deve respeitar a categoria de veículos indicada pela sinalização.",
+    "correta": 1,
+    "explicacao": "O sinal G11 indica uma área reservada a automóveis ligeiros. Um veículo pesado de mercadorias não pertence à categoria de veículos autorizada por esta indicação.",
     "imagem": {
-      "descricao": "Imagem original da pergunta 25 do Exame 9",
+      "descricao": "Sinal G11 de área reservada a automóveis ligeiros, fotografado na via",
       "src": "public/exames/exame9/exame9_25.jpg"
     }
   }

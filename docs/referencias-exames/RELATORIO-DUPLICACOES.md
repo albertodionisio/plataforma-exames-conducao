@@ -542,3 +542,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **E14Q12:** reformulada para avaliar a aplicação da proibição a um automóvel ligeiro. A resposta correcta é que a proibição não se aplica ao automóvel, pois este não pertence às categorias indicadas pelo sinal. Nova chave B.
 - Imagem de E14Q12 preservada; mapas E1 e E14 actualizados. A correspondência exacta do código oficial continua para o fecho de sinais.
 - Quinze grupos corrigidos; 13 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
+
+
+## Grupo 27 — E1Q4 / E9Q25: CORRIGIDO
+
+- **Canónica — E1Q4:** mantém a identificação do sinal G11, área reservada a automóveis ligeiros.
+- **E9Q25:** reformulada para avaliar a aplicação da reserva a um veículo pesado de mercadorias. A resposta correcta é que não pode estacionar nessa área, por não pertencer à categoria indicada pelo sinal. Nova chave B.
+- Imagem original de E9Q25 preservada. Mapas E1 e E9 actualizados.
+- Dezasseis grupos corrigidos; 12 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.

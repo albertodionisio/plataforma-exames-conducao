@@ -670,3 +670,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E1Q21/E14Q12 — CORRIGIDO.** E1Q21 permanece canónica para identificar o significado do sinal E47. E14Q12 foi reformulada para avaliar a aplicação da proibição a um automóvel ligeiro: a proibição não se aplica ao automóvel, pois o sinal abrange peões, animais e veículos não automóveis. Nova chave B.
 - A imagem de E14Q12 foi preservada; não houve redistribuição. A correspondência exacta do código oficial continua para o fecho de sinais.
 - Quinze grupos corrigidos; 13 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
+
+
+### Actualização operacional — grupo 27 (09-12-2026)
+
+- **E1Q4/E9Q25 — CORRIGIDO.** E1Q4 permanece canónica para identificar o significado do sinal G11: área reservada a automóveis ligeiros. E9Q25 foi reformulada para avaliar a aplicação da reserva: um veículo pesado de mercadorias não pode estacionar nessa área. Nova chave B.
+- Imagem original de E9Q25 preservada; não houve redistribuição.
+- Dezasseis grupos corrigidos; 12 permanecem por corrigir ou justificar. A validação CI deste lote está pendente.
