@@ -345,23 +345,22 @@ window.EXAMES[19] = [
   },
   {
     "numero": 20,
-    "tema": "Sinalização e regras da via",
+    "tema": "Distância de segurança e circulação em fila",
     "dificuldade": "média",
-    "enunciado": "Que indica o sinal?",
+    "enunciado": "Ao circular numa fila de trânsito congestionado, que distância deve manter em relação ao veículo da frente?",
     "imagem": {
       "descricao": "Sinal A19 de congestionamento de tráfego, extraído do PDF oficial de sinais",
       "src": "public/sinais/A19-sinal-pdf-600dpi.png"
     },
     "opcoes": [
-      "Terreno falso à direita.",
-      "Cruzamento facilmente congestionável.",
-      "Congestionamento de tráfego.",
-      "Indica uma autorização geral, sem qualquer condição específica."
+      "Distância suficiente para parar sem colidir se o veículo da frente reduzir.",
+      "Distância curta para impedir a entrada de outros veículos na fila.",
+      "Um metro fixo, qualquer que seja a velocidade de circulação.",
+      "Espaço para acompanhar a fila, mantendo a distância mais curta possível."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Congestionamento de tráfego. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
-  },
-  {
+    "correta": 0,
+    "explicacao": "O condutor deve manter espaço suficiente para evitar uma colisão se o veículo da frente parar ou reduzir de repente. A distância deve ser ajustada às condições de circulação."
+  },  {
     "numero": 21,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",

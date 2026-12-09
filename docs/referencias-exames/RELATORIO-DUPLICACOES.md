@@ -280,3 +280,22 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **E20Q17:** corrigida a contradição da alternativa C. O enunciado pergunta se os jovens têm maior probabilidade de sofrer acidentes; a alternativa passou de «Não, normalmente fazem uma avaliação incorrecta dos riscos» para «Sim, normalmente fazem uma avaliação incorrecta dos riscos». A chave C foi preservada, pois já apontava para esta alternativa. A pergunta continua duplicada em relação à E14Q24 e o grupo permanece por diferenciar; a correcção elimina apenas a contradição lógica.
 - **Grupo 5 — E3Q24 / E22Q16 / E30Q16:** não foram alteradas as perguntas nesta passagem. As três testam a mesma regra do artigo 14.º, n.º 3. Mudar apenas a cor do semáforo ou parafrasear o enunciado não cria uma competência distinta. Para evitar uma diferenciação artificial, o grupo fica pendente de confronto visual dos três ficheiros APK e de eventual cenário original que permita avaliar uma aplicação realmente distinta. As imagens permanecem intactas.
 - Fonte legal consultada: Código da Estrada publicado pelo INATRO, artigo 14.º, n.º 3 — as ordens dos agentes prevalecem sobre as prescrições dos sinais e as regras de trânsito.
+
+
+## Actualização operacional — grupos 5 e 6 (09-12-2026)
+
+### Grupo 5 — E3Q24 / E22Q16 / E30Q16: mantido pendente
+
+- Foram abertas e comparadas as três imagens actualmente associadas às perguntas. Todas representam a mesma situação de um agente regulador a orientar veículos numa intersecção, com diferenças de enquadramento/qualidade, sem evidência suficiente para atribuir a cada imagem um gesto ou uma instrução distinta.
+- As três perguntas continuam a avaliar a prevalência das ordens do agente sobre os sinais luminosos. Uma simples paráfrase ou troca da cor do semáforo não criaria uma competência diferente.
+- O grupo fica pendente para a revisão final dos sinais/imagens. Não foram alterados os enunciados, alternativas, respostas ou imagens.
+
+### Grupo 6 — E19Q2 / E19Q20 / E20Q16: CORRIGIDO
+
+- **Canónica — E19Q2:** mantém a identificação do significado do sinal A19 (congestionamento de tráfego), com chave B.
+- **E20Q16:** reformulada para avaliar a reacção segura ao aproximar-se de um troço assinalado com A19: reduzir a velocidade e preparar-se para abrandar ou parar. Nova chave C. Fundamentação: artigo 29.º, n.º 1, que manda regular a velocidade considerando, entre outros factores, a intensidade do trânsito.
+- **E19Q20:** reformulada para avaliar a distância de segurança em fila congestionada: manter espaço suficiente para evitar colisão se o veículo da frente parar ou reduzir subitamente. Nova chave A. Fundamentação: artigo 20.º, n.º 1.
+- As imagens e os caminhos de imagem existentes foram preservados. Os mapas dos Exames 19 e 20 registam as chaves originais do APK e as novas chaves ESTRADA.
+- A comparação visual do ficheiro de origem de E19Q20 revelou uma terceira pergunta sobre o mesmo sinal A19, não incluída no par inicial do auditor. Esta descoberta acrescenta duas comparações manuais ao conjunto dos 70 candidatos automatizados: o conjunto expandido passa a 72 relações de pares, com 38 relações de duplicação agrupadas em 28 grupos e 34 distinções/falsos positivos. A contagem de 70 refere-se exclusivamente à lista automatizada original.
+
+**Estado após esta actualização:** cinco grupos corrigidos; 23 grupos por corrigir ou justificar, incluindo o grupo 5 pendente de decisão visual e o par E14Q24/E20Q17 ainda por diferenciar. E20Q17 já não tem a contradição textual, mas continua duplicado em competência com E14Q24. Nenhuma imagem ou sinal foi alterado.

@@ -711,3 +711,12 @@
 - A validação CI anterior ao presente commit, cfcc3393fe8938019fe7df72b04d57c2039350f6, passou nos workflows «Validar exames» (run 48289275971) e «Validar integração Firebase» (run 48289275593). A nova correcção requer nova execução dos dois workflows antes de ser considerada validada.
 
 - Complemento E20Q17: a explicação foi também reescrita para ficar coerente com a alternativa C afirmativa; a chave permanece C. Commit de conteúdo: dc5a8b577cf8cffe3d3305df043e2056fb6f297a.
+
+
+## DADOS-086 — decisão visual do grupo 5 e correcção do grupo 6 (2026-12-09)
+
+- Comparadas directamente as imagens de E3Q24, E22Q16 e E30Q16. As três mostram o mesmo agente a orientar veículos na mesma intersecção; não foi possível sustentar competências distintas apenas pela imagem. O grupo 5 fica pendente para a revisão final de sinais/imagens, sem alteração de conteúdo ou imagem.
+- O grupo 6 foi ampliado após comparação com a origem APK: E19Q2, E19Q20 e E20Q16 usam o mesmo sinal A19 e testavam a identificação de congestionamento. E19Q2 permanece canónica.
+- E20Q16 passou a avaliar a reacção segura perante o sinal A19, com nova chave C (art. 29.º, n.º 1). E19Q20 passou a avaliar a distância de segurança numa fila congestionada, com nova chave A (art. 20.º, n.º 1). As imagens existentes foram preservadas; mapas E19 e E20 actualizados.
+- A extensão manual acrescentou duas relações de pares fora dos 70 candidatos automatizados. O conjunto expandido tem 38 relações de duplicação em 28 grupos e 34 distinções/falsos positivos; cinco grupos estão corrigidos e 23 permanecem por corrigir ou justificar.
+- Fonte oficial: Código da Estrada publicado pelo INATRO, artigos 20.º e 29.º: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.

@@ -273,23 +273,22 @@ window.EXAMES[20] = [
   },
   {
     "numero": 16,
-    "tema": "Sinalização e regras da via",
+    "tema": "Comportamento e segurança perante congestionamento",
     "dificuldade": "média",
-    "enunciado": "O significado deste sinal é:",
+    "enunciado": "Ao aproximar-se de um troço assinalado com o sinal A19, que atitude deve adoptar?",
     "imagem": {
       "descricao": "Sinal A19 de congestionamento de tráfego, extraído do PDF oficial de sinais a 600 DPI",
       "src": "public/sinais/A19-sinal-pdf-600dpi.png"
     },
     "opcoes": [
-      "Congestionamento de tráfego.",
-      "Zona onde só podem passar três carros de cada vez.",
-      "Zona de estacionamento em fila.",
-      "Zona de paragem em fila"
+      "Manter a velocidade e só reduzir quando alcançar a fila.",
+      "Aumentar a velocidade para atravessar rapidamente o troço.",
+      "Reduzir a velocidade e preparar-se para abrandar ou parar.",
+      "Aproximar-se do veículo da frente para evitar entradas na fila."
     ],
-    "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Congestionamento de tráfego. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
-  },
-  {
+    "correta": 2,
+    "explicacao": "O sinal A19 adverte para a aproximação de um troço com congestionamento. O condutor deve adaptar a velocidade à intensidade do trânsito e preparar-se para abrandar ou parar, mantendo uma condução segura."
+  },  {
     "numero": 17,
     "tema": "Comportamento e segurança do condutor",
     "dificuldade": "média",

@@ -97,6 +97,9 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 - **Restante trabalho:** classificar os 80 candidatos; resolver os grupos confirmados restantes; rever juridicamente as respostas dos exames ainda não auditados; esclarecer a divergência normativa da E13Q23 e o enunciado incompleto E14Q5; actualizar mapas e relatório a cada lote.
 - Não alterar imagens/sinais nesta tarefa. Preservar a rastreabilidade ao APK nos Exames 1–30 e a identidade das perguntas.
 
+
+**Actualização DADOS-086 — 09-12-2026:** cinco grupos de duplicação confirmada já foram corrigidos. O grupo E3Q24/E22Q16/E30Q16 permanece pendente porque as três imagens representam a mesma situação do agente regulador e não sustentam diferenciação segura sem alteração de imagens. O grupo E19Q2/E19Q20/E20Q16 foi corrigido, preservando as imagens: E19Q2 mantém a identificação do sinal A19; E20Q16 avalia a reacção segura ao congestionamento (art. 29.º, n.º 1); E19Q20 avalia a distância de segurança na fila (art. 20.º, n.º 1). O inventário expandido conta 38 relações de duplicação em 28 grupos e 34 distinções/falsos positivos; 23 grupos continuam por corrigir ou justificar. A validação CI destas alterações será registada apenas após os workflows terminarem.
+
 ## Tarefa 2.2 — Reconciliação das tarefas antigas e do conteúdo
 
 **Estado: AUDITORIA DOCUMENTAL REALIZADA; actualização individual de entradas pendente quando as reservas forem libertadas.**
