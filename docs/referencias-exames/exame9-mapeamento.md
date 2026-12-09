@@ -36,7 +36,7 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. A revisão peda
 | 21 | C | C | Distrator D acrescentado. |
 | 22 | B | B | Chave mantida. |
 | 23 | A | A | Chave mantida. |
-| 24 | A | A | Chave mantida. |
+| 24 | A | A | Reformulada para testar a substituição por sinais luminosos fora das localidades, com luzes acesas por insuficiência de visibilidade; Código da Estrada, art. 27.º, n.º 1. Imagem original preservada. |
 | 25 | C | C | Distrator D acrescentado. |
 
 ## Notas
@@ -44,3 +44,11 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. A revisão peda
 - As perguntas 3, 5, 6, 7, 10, 12, 13, 17, 19, 21 e 25 tinham a alternativa D vazia; foi acrescentado um distrator.
 - Não foram acrescentados artigos nem valores de coimas.
 - Fonte: `original/extraido/exame9.json`; o recorte D64 da pergunta 6 está em `public/sinais/D64-sinal-pdf-600dpi.png` (PDF oficial, p. 24).
+
+
+## DADOS-086 — diferenciação de E9Q24 (09-12-2026)
+
+- E9Q24 deixou de repetir a regra de substituição obrigatória dentro das localidades durante a noite, que permanece canónica em E14Q4.
+- A nova pergunta testa o cenário fora das localidades, com luzes acesas por insuficiência de visibilidade, e a utilização alternada dos máximos e médios sem encandeamento.
+- Origem APK: `original/extraido/exame9.json`, pergunta 24; chave A mantida. Imagem original mantida sem alteração.
+- Base legal: Código da Estrada, artigo 27.º, n.º 1 (fonte oficial INATRO).
