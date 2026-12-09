@@ -416,3 +416,14 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Vercel Production:** deployment dpl_87U4h4T8D5jgw1ko7hgUhFrf8WA3 READY para o commit ba717a6d1ab0687998d72a1d198bd4f2ed755a23.
 - **Aviso de dependências temporárias:** a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
 - **Conclusão delimitada:** a etapa 4 está validada para o lote do grupo 12. A DADOS-086 permanece EM CURSO, com dez grupos corrigidos e 18 grupos por corrigir ou justificar.
+
+
+## Validação técnica e pedagógica após o grupo 13 — 09-12-2026
+
+- **Validar exames — SUCCESS:** run [48303303292](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48303303292), commit c2910b5f2b40c29ba4e93fee5cd3bd34c59ae931. Foram verificados 51 ficheiros/1.275 perguntas; zero perguntas com enunciado e quatro alternativas exactamente iguais. Sintaxe, redistribuição, fluxo, assinaturas, validador, estilo, auditoria de duplicações, barra inferior, PDFs e verificação de imagens passaram.
+- **Auditoria actual:** 56 candidatos semânticos, 49 nos Exames 1–30 e 7 envolvendo os Exames 31–51. Os 49 pares do âmbito DADOS-086 estão abrangidos pelas decisões manuais existentes; não surgiu par sem classificação. O grupo 10 (E16Q2/E19Q11) continua sinalizado; o grupo 13 (E17Q10/E21Q8) deixou de surgir como candidato.
+- **Imagens:** 142 imagens de sinais e 756 referências verificadas, sem cortes ou ausências.
+- **Firebase/emuladores — SUCCESS:** run [48303303334](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48303303334). Passaram configuração Firebase, ePay sem chamadas externas, sincronização, autenticação por telefone, Authentication Emulator e regras Firestore. As respostas PERMISSION_DENIED correspondem aos testes negativos esperados.
+- **Vercel Production:** deployment dpl_GVN5S5G7fUr6nspML99EeE3hdXem READY para o commit c2910b5f2b40c29ba4e93fee5cd3bd34c59ae931.
+- **Aviso de dependências temporárias:** a instalação usada apenas no workflow dos emuladores reportou 24 vulnerabilidades (18 moderadas, 6 altas). Nenhum ficheiro de dependências do projecto foi alterado.
+- **Conclusão delimitada:** a etapa 4 está validada para o lote do grupo 13. A DADOS-086 permanece EM CURSO, com onze grupos corrigidos e 17 grupos por corrigir ou justificar.
