@@ -1,6 +1,6 @@
 # Estado actual do projecto ESTRADA-JB
 
-**Actualizado:** 09 de Dezembro de 2026  
+**Actualizado:** 10 de Dezembro de 2026  
 **Branch de trabalho:** `main`  
 **Produção Web:** https://plataforma-exames-conducao.vercel.app
 
@@ -13,6 +13,13 @@
 - **Confirmação visual do proprietário — CONCLUÍDA (09/12/2026):** após a actualização, o domínio oficial apresenta correctamente o Semanal Básico a **50 MT**. Não foi feita uma cobrança real de 50 MT; o único pagamento real de validação foi de 1 MT.
 - **Segredos:** credenciais ePay Live e segredo webhook permanecem configurados em Production; os valores não são registados nos documentos nem no repositório.
 
+## Adenda — 10/12/2026 — âmbito da preparação comercial
+
+- **Fase 7 — preparação comercial e operacional:** concluída no âmbito definido pelo proprietário. O proprietário confirmou que não são necessárias tarefas adicionais relativas a registo comercial, facturação, termos de utilização, política de privacidade ou procedimentos formais de suporte para este projecto.
+- A preparação comercial considerada necessária foi realizada: teste real ePay Live de 1 MT via M-Pesa, venda confirmada no painel ePay, receita líquida de 0,92 MZN, activação do Semanal Básico e confirmação visual do preço normal de 50 MT na ESTRADA-JB.
+- Não repetir o teste de 1 MT. A cobrança real de 50 MT não foi testada; o preço normal publicado continua a ser 50 MT.
+- Esta decisão retira esses itens do trabalho pendente do projecto; não representa uma declaração geral sobre obrigações legais externas.
+
 ## Situação da continuidade
 
 - FE-015 / GER-034 permanece concluída e validada (05/12).
@@ -20,7 +27,7 @@
 - GER-023: falta o teste prático de alternância entre duas contas de teste no mesmo navegador, para confirmar o isolamento do cache individual por UID.
 - A integração/redistribuição final dos sinais continua adiada para o final da Fase 2.
 - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, conforme decisão de 06/12.
-- APK, auditoria global, preparação comercial e lançamento continuam por executar; não declarar o produto lançado.
+- APK e auditoria global continuam por executar. A preparação comercial foi concluída no âmbito definido pelo proprietário. O lançamento continua sujeito à conclusão das etapas técnicas e à autorização expressa; não declarar o produto lançado.
 
 ---
 
