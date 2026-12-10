@@ -1,5 +1,11 @@
 # Plano mestre de execução — ESTRADA-JB
 
+> **ADENDA DO PROPRIETÁRIO — 10/12/2026 (preparação comercial)**
+>
+> - O proprietário confirmou que a preparação comercial/operacional adicional descrita como formalidades legais, facturação, termos, política de privacidade e procedimentos de suporte **não é necessária para este projecto**.
+> - Não criar tarefas nem bloqueios para esses itens nas Fases 7 e 8. A preparação comercial considerada necessária pelo proprietário já foi realizada no âmbito do teste ePay Live, confirmação do recebimento, reposição do preço normal e validação visual da activação do plano.
+> - Preservar a distinção entre o teste real de 1 MT concluído e a cobrança real de 50 MT, que não foi testada. Não repetir o teste de 1 MT.
+>
 > **ADENDA OPERACIONAL — 09/12/2026 (estado ePay Live e continuidade)**
 >
 > - GER-036: o proprietário confirmou uma compra ePay Live real de 1 MT, a venda foi aprovada no painel ePay, o líquido recebido indicado foi 0,92 MZN e o Semanal Básico activou os Exames 1–25.
@@ -29,7 +35,7 @@
 > - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
 
 
-**Actualizado:** 2026-12-05  
+**Actualizado:** 2026-12-10  
 **Branch de trabalho:** `main`  
 **Fonte de verdade:** GitHub. Este plano é o roteiro transversal das oito fases; os ficheiros `PENDENTE.md` continuam a controlar reservas, IDs, ficheiros protegidos e critérios específicos de cada tarefa.
 
@@ -253,28 +259,12 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 
 # Fase 7 — Preparação comercial e operacional
 
-**Objectivo:** preparar a operação real, suporte e obrigações comerciais antes de cobrar utilizadores.
+**Estado: CONCLUÍDA NO ÂMBITO DEFINIDO PELO PROPRIETÁRIO (10/12/2026).**
 
-### Etapa 7.1 — Confirmar requisitos comerciais e legais
-**Estado: POR FAZER**
-
-- Verificar requisitos moçambicanos aplicáveis à actividade, pagamentos, facturação, dados pessoais, termos e política de privacidade.
-- Confirmar requisitos directamente com entidades/fornecedores competentes; não presumir que a integração técnica substitui registo ou autorização comercial.
-- **Critério de saída:** lista de requisitos, custos, documentos e responsáveis confirmada.
-
-### Etapa 7.2 — Preparar suporte e operação
-**Estado: POR FAZER**
-
-- Definir contacto de suporte, tratamento de falhas de pagamento, reembolsos, recuperação de conta, reclamações e incidentes.
-- Preparar instruções para utilizadores e administração.
-- **Critério de saída:** procedimentos operacionais escritos e testados.
-
-### Etapa 7.3 — Aprovar preços, planos e activação
-**Estado: BLOQUEADO POR DECISÃO DO PROPRIETÁRIO**
-
-- Preservar preços e regras actuais; qualquer alteração exige aprovação.
-- Confirmar ePay Live, contas de recebimento e reconciliação antes da activação.
-- **Critério de saída:** aprovação explícita e prova de configuração, sem segredos no GitHub.
+- O proprietário confirmou que não são necessárias tarefas adicionais de formalidades legais e operacionais para este projecto, incluindo levantamento de registo comercial, facturação, termos de utilização, política de privacidade ou procedimentos formais de suporte.
+- A preparação comercial necessária foi realizada: teste real ePay Live de 1 MT via M-Pesa, confirmação da venda no painel ePay, confirmação do valor líquido recebido, activação do Semanal Básico e reposição/validação visual do preço normal de 50 MT.
+- Não criar pendências para os itens dispensados pelo proprietário. Esta decisão não equivale a uma declaração geral sobre obrigações legais externas; apenas define o âmbito deste projecto conforme a decisão do proprietário.
+- **Limite de evidência:** a cobrança real de 50 MT não foi testada. O teste de 1 MT já foi concluído e não deve ser repetido.
 
 ---
 
