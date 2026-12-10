@@ -974,3 +974,12 @@
 - Imagem original de E27Q13 preservada. Mapas E14 e E27, relatório de duplicações e reserva DADOS-086 actualizados.
 - Dezoito grupos corrigidos; 10 permanecem por resolver/decidir: 5, 10, 16, 17, 18, 19, 20, 22, 24 e 25.
 - A validação automática do novo conteúdo fica pendente do CI deste commit.
+
+
+## DADOS-086 — correcção do grupo 17 (2026-12-10)
+
+- E6Q17 foi reformulada para avaliar a protecção e sinalização do local do acidente antes do auxílio directo, com o objectivo de evitar um segundo acidente.
+- E21Q23 e E27Q22 permanecem focadas na conduta perante feridos graves quando não se sabe prestar auxílio.
+- Imagem original de E6Q17 preservada. Mapa E6, relatório de duplicações e reserva DADOS-086 actualizados.
+- Estado da auditoria: 19 grupos corrigidos; 9 por resolver/decidir (5, 10, 16, 18, 19, 20, 22, 24 e 25).
+- A validação automática aguarda o CI do lote.
