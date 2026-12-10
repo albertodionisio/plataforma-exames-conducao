@@ -514,11 +514,12 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial. Mapa do Exame 30 actualizado. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
 
 
-## Grupo 23 — E14Q1 / E27Q13: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+## Grupo 23 — E14Q1 / E27Q13: CORRIGIDO
 
-- As extracções APK confirmam o mesmo enunciado («O que indica o sinal?»), a mesma resposta C («A existência de uma berma baixa à direita») e imagens da mesma cena rodoviária com o mesmo sinal. As diferenças são apenas de recorte/escala.
-- A correspondência exacta do código do sinal no Regulamento de Sinais de Trânsito continua por confirmar e será tratada no fecho final de sinais.
-- **Decisão:** não reformular por paráfrase nem alterar as imagens. O grupo fica pendente de decisão editorial e de confirmação do código oficial. Mapas E14 e E27 actualizados. Catorze grupos corrigidos; 14 permanecem por corrigir ou justificar.
+- **Canónica — E14Q1:** mantém a identificação do sinal A59, «Berma baixa à direita». A correspondência foi confirmada no Regulamento de Sinais de Trânsito, aprovado pelo Decreto n.º 51/2009; o quadro dos sinais de perigo identifica expressamente A59 como «Berma baixa à direita».
+- **E27Q13:** reformulada para avaliar a aplicação prática do aviso: manter uma trajectória segura dentro da faixa de rodagem e ajustar a velocidade às condições do troço. A resposta é uma orientação pedagógica de condução defensiva, não uma prescrição autónoma expressa no texto do sinal.
+- Imagem original de E27Q13 preservada. Mapas E14 e E27 actualizados; não foram alterados outros sinais.
+- Fonte de confirmação: [Regulamento de Sinais de Trânsito — Decreto n.º 51/2009](https://www.lexlink.eu/FileGet.aspx?FileId=2979846), quadro IV, sinal A59. Consulta de apoio: [CodEst — Sinais de Trânsito de Moçambique](https://codest.co.mz/st.php).
 
 
 ## Grupo 24 — E16Q10 / E27Q15: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
@@ -568,3 +569,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - Foram verificados 51 exames e 1.275 perguntas; zero perguntas com enunciado e quatro alternativas exactamente iguais. O auditor emitiu 50 candidatos semânticos: 43 nos Exames 1–30, todos abrangidos pelas decisões manuais, e 7 envolvendo os Exames 31–51, fora da reserva DADOS-086.
 - Foram verificadas 142 imagens de sinais e 756 referências, sem cortes ou imagens em falta. Passaram sintaxe, cache por UID, distribuição, assinaturas, fluxo completo, auditoria pedagógica, barra inferior e PDFs.
 - **Estado:** etapa 4 validada para o lote até ao grupo 28. DADOS-086 continua EM CURSO: 17 grupos corrigidos; 11 por corrigir ou justificar.
+
+
+## DADOS-086 — correcção do grupo 23 e validação pendente (2026-12-10)
+
+- E14Q1 permanece como identificação canónica do sinal A59 — berma baixa à direita.
+- E27Q13 passou a avaliar a aplicação prática do aviso, mantendo a imagem original. A formulação distingue a orientação de condução defensiva de uma prescrição legal expressa no regulamento.
+- O grupo 23 fica CORRIGIDO. Estado actualizado: 18 grupos corrigidos; 10 por resolver/decidir (5, 10, 16, 17, 18, 19, 20, 22, 24 e 25).
+- A validação automática deste commit ainda não foi executada/concluída.
