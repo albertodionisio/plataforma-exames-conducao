@@ -14,7 +14,7 @@
 > - **Preço ePay:** o proprietário confirmou visualmente em 09/12/2026 que o domínio oficial apresenta o Semanal Básico a 50 MT; esta validação está concluída. A cobrança real de 50 MT não foi testada.
 > - **Próxima prioridade da Fase 2:** continuar a Tarefa 2.2 (reconciliação individual das tarefas antigas e do conteúdo), respeitando as reservas de `data/exames/PENDENTE.md`. A auditoria documental de 03/12 identificou divergências, mas não autorizou remover reservas nem fechar tarefas por inferência.
 > - Em paralelo, manter GER-023 à espera da validação prática de alternância entre duas contas de teste no mesmo navegador. A integração final de sinais/imagens permanece adiada para o final da Fase 2.
-> - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, escolhida pelo proprietário em 06/12. APK, auditoria global, preparação comercial e lançamento continuam posteriores.
+> - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, escolhida pelo proprietário em 06/12. APK e auditoria global continuam posteriores; a preparação comercial foi concluída em 10/12/2026 e o lançamento permanece sujeito à autorização expressa.
 >
 
 > **ADENDA DE EXPERIÊNCIA — 06/12/2026**
@@ -31,7 +31,7 @@
 > - **Conteúdo dos exames:** o proprietário confirmou em 04/12 que a ordem do catálogo está embaralhada como pretendido e que as situações dos Exames 31–51 já estão ilustradas correctamente. Não alterar a ordem nem reabrir essa validação.
 > - **FE-001** (responsividade Web), **GER-031** (leitores internos) e **BE-001/BE-002** (base Firebase e integração ePay Sandbox) estão concluídas no âmbito registado. Regras Firestore reais continuam sem publicação e ePay Live continua desligado, por decisão de segurança/comercial.
 > - **GER-025** (Google Login em Preview) está superada: não haverá novos Preview. Validar Google apenas no domínio de produção autorizado.
-> - **Prioridade imediata (após FE-015/GER-034 concluídas em 05/12):** (1) reconciliação documental das tarefas antigas em `PENDENTE.md` e `data/exames/PENDENTE.md`, respeitando reservas; (2) validação prática GER-023 (alternância entre duas contas de teste no mesmo navegador); (3) integração final de sinais/imagens, adiada para o final da Fase 2; (4) concluir as validações ePay Sandbox; (5) APK, auditoria global, preparação comercial e lançamento.
+> - **Prioridade imediata (após FE-015/GER-034 concluídas em 05/12):** (1) reconciliação documental das tarefas antigas em `PENDENTE.md` e `data/exames/PENDENTE.md`, respeitando reservas; (2) validação prática GER-023 (alternância entre duas contas de teste no mesmo navegador); (3) integração final de sinais/imagens, adiada para o final da Fase 2; (4) concluir as validações ePay Sandbox; (5) APK e auditoria global; a preparação comercial foi entretanto concluída em 10/12/2026 e o lançamento continua sujeito à autorização expressa.
 > - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
 
 
@@ -69,8 +69,8 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 - 51 exames e 1.275 perguntas existentes não significam aprovação pedagógica/jurídica global.
 - Firebase/ePay implementados e testados em Sandbox não significam regras Firestore reais publicadas nem pagamentos Live activos.
 - PR #3 continua sem merge; `main` e produção permanecem protegidas por autorização expressa.
-- O APK, a auditoria técnica global, a preparação comercial e o lançamento continuam como fases próprias, posteriores à conclusão dos conteúdos e funcionalidades.
-- A prioridade do PDF — conteúdos, validações/documentação, consolidação Sandbox, APK, auditoria global, preparação comercial/lançamento — é compatível com este plano; a ordem imediata é concluir a reconciliação FE-001 e depois avançar nas validações e revisões da Fase 2.
+- O APK e a auditoria técnica global continuam como fases próprias. A preparação comercial foi concluída em 10/12/2026, no âmbito definido pelo proprietário; o lançamento continua sujeito à autorização expressa.
+- A prioridade histórica do PDF foi actualizada pelas decisões posteriores do proprietário: a preparação comercial foi concluída em 10/12/2026; a sequência activa continua a ser a conclusão dos conteúdos, validações técnicas, APK e auditoria global antes de qualquer lançamento.
 
 # Fase 1 — Responsividade e experiência Web
 
@@ -275,7 +275,7 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 ### Etapa 8.1 — Checklist final de lançamento
 **Estado: POR FAZER**
 
-- Confirmar Fases 1–7, CI, segurança, documentos, termos, suporte, domínio, backups e plano de rollback.
+- Confirmar Fases 1–7, CI, segurança técnica, documentação do projecto, domínio, backups e plano de rollback. A Fase 7 está concluída no âmbito definido pelo proprietário; não acrescentar termos, suporte formal ou formalidades legais como bloqueios.
 - **Critério de saída:** checklist assinada/aprovada pelo proprietário; sem bloqueios críticos.
 
 ### Etapa 8.2 — Publicação controlada
