@@ -293,19 +293,19 @@ window.EXAMES[6] = [
     "numero": 17,
     "tema": "Primeiros socorros",
     "dificuldade": "média",
-    "enunciado": "Num acidente há feridos muito graves e o condutor que chega ao local não sabe como os ajudar. O que deve fazer?",
+    "enunciado": "Ao chegar a um acidente rodoviário, antes de prestar auxílio directo às vítimas, qual deve ser a primeira preocupação?",
     "imagem": {
       "descricao": "Camião de caixa aberta imobilizado ao lado da estrada",
       "src": "public/exames/exame6/exame6_17.jpg"
     },
     "opcoes": [
-      "Não lhes tocar, sinalizar o local e ligar ao 112.",
-      "Abandonar o local e não fazer nada.",
-      "Retirar depressa os feridos do veículo e levá-los ao hospital mais próximo.",
-      "Dar-lhes água para beber e esperar que recuperem."
+      "Proteger e sinalizar o local, alertando os outros condutores para evitar outro acidente.",
+      "Aproximar-se imediatamente das vítimas, sem observar o trânsito.",
+      "Retirar os veículos da via, mesmo que isso coloque pessoas em perigo.",
+      "Continuar a viagem, porque a assistência cabe exclusivamente às autoridades."
     ],
     "correta": 0,
-    "explicacao": "Mexer num ferido grave sem saber pode agravar lesões na coluna ou no pescoço. O mais útil é proteger o local, evitar novos acidentes e chamar o 112, dando indicações claras para as equipas chegarem depressa."
+    "explicacao": "A primeira preocupação é tornar o local seguro e avisar os outros utentes da via, evitando um segundo acidente. Depois, deve pedir assistência de emergência e prestar apenas o auxílio que consiga realizar em segurança."
   },
   {
     "numero": 18,
