@@ -221,19 +221,19 @@ window.EXAMES[27] = [
     "numero": 13,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "Ao aproximar-se de um troço assinalado com o sinal A59 (berma baixa à direita), que atitude contribui para uma condução mais segura?",
     "imagem": {
       "src": "public/exames/exame27/exame27_13.jpg",
-      "descricao": "Imagem original da pergunta 13 do Exame 27"
+      "descricao": "Sinal A59 — berma baixa à direita"
     },
     "opcoes": [
-      "A existência de uma berma baixa à esquerda.",
-      "A existência de um terreno falso à direita.",
-      "A existência de uma berma baixa à direita.",
-      "A existência de uma berma alta à direita."
+      "Aumentar a velocidade para passar rapidamente pelo troço.",
+      "Aproximar as rodas direitas do limite da faixa para ganhar espaço.",
+      "Manter uma trajectória segura dentro da faixa de rodagem e ajustar a velocidade às condições do troço.",
+      "Desviar bruscamente para a esquerda, sem verificar o trânsito."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. A existência de uma berma baixa à direita. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O sinal A59 adverte para a existência de uma berma baixa à direita. Como aplicação prática de condução defensiva, o condutor deve manter o veículo na faixa de rodagem, evitar aproximar-se desnecessariamente da berma e adaptar a velocidade às condições do local. Esta é uma orientação de segurança, não uma prescrição autónoma escrita no sinal."
   },
   {
     "numero": 14,
