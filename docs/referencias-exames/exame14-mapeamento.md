@@ -19,7 +19,7 @@
 
 | Nº | Tema / competência | Resposta ESTRADA | Base legal / fonte | Estado |
 |---:|---|:---:|---|---|
-| 1 | Berma baixa à direita | C | `public/exames/exame14/exame14_1.jpg` | DUPLICAÇÃO CONFIRMADA — grupo 23 | Mesma imagem/cena, enunciado e chave que E27Q13. Correspondência exacta do código oficial continua para o fecho de sinais. |
+| 1 | Identificação do sinal A59 — berma baixa à direita | C | `public/exames/exame14/exame14_1.jpg` | CORRIGIDO — grupo 23 | Pergunta canónica de identificação do sinal A59, confirmado no Regulamento de Sinais de Trânsito (Decreto n.º 51/2009). E27Q13 passou a avaliar a aplicação prática do aviso, sem alterar a imagem. |
 | 2 | Idade mínima para transportar passageiro em motociclo | C | Código da Estrada, art. 94.º, n.º 1 — proibição abaixo de 7 anos, com excepção prevista no próprio artigo | Revisão jurídica concluída |
 | 3 | Sinal de máquinas | A | Regulamento de Sinais de Trânsito — código/designação por confirmar | Pendente de validação visual |
 | 4 | Substituição de sinais sonoros por luminosos à noite, dentro das localidades | B | Código da Estrada, art. 27.º, n.º 2 | Revisão jurídica concluída |
