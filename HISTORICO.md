@@ -7,6 +7,12 @@
 - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT; o script foi alinhado para 50 MT no commit `ebe755a`. O workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 - **Confirmação visual concluída (09/12/2026):** o proprietário confirmou que o domínio oficial apresenta o Semanal Básico a 50 MT após a actualização. Não foi feita uma cobrança real de 50 MT.
 - As credenciais ePay Live/segredo webhook permanecem configurados em Production e não foram alterados nem expostos.
+## 2026-12-10 — GER-040 — Imagens de sinais dos exames 1–30 em alta qualidade — CONCLUÍDA
+
+- A pedido do proprietário, 11 imagens com marca de água e pouca nitidez foram substituídas por recortes do PDF oficial dos sinais a 600 dpi (fundo branco, sem marca de água), nos mesmos caminhos: `exame10_22` (peões), `exame11_12` (fim de faixa), `exame15_2` e `exame21_6` (inversão de marcha, noite), `exame16_3` (via interrompida), `exame20_23` (N2/N4), `exame21_12` e `exame23_14` (AVR), `exame21_17` (TOUR R), `exame22_9` (P perigosas), `exame24_1` (P 10 t). Perguntas, respostas e caminhos não mudaram.
+- Ficaram como estavam, por não existirem no PDF dos sinais: a fotografia da estrada (`exame15_25`, `exame10_17`), o ecrã «INATRO» (pergunta sem imagem) e o sinal laranja das luzes (`exame13_25`), cuja versão do PDF é outra (placa amarela) e não foi aceite sem confirmação do proprietário.
+- `exame20_23`: no PDF as letras N2/N4 são brancas; na imagem antiga eram laranja.
+
 ## 2026-12-09 — GER-039 — Novo ícone da plataforma (estrada) — PUBLICADO
 
 - O proprietário enviou o ícone real (estrada em perspectiva, azul-marinho e verde). Gerados `icons/icon-192.png` e `icon-512.png` (cantos arredondados transparentes) e `icon-maskable-192/512.png` (sem cantos, para o Android). Usados no site, no ecrã de abertura e no manifesto da app Android.

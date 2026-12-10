@@ -4,11 +4,6 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
-## GER-040 — Substituir imagens de sinais de baixa qualidade (exames 1–30) por versões do PDF
-- Estado: EM CURSO — Claude-4 — 2026-12-10 03:00 UTC+02 — ficheiros: public/exames/exame{10,11,15,16,20,21,22,23,24}/ (apenas as 11 imagens listadas em HISTORICO), HISTORICO.md — último sinal: 2026-12-10 03:00 UTC+02
-- Pedido do dono (2026-12-10): imagens com marca de água e pouca nitidez, extraídas do PDF oficial `public/documentos/sinais-de-transito-otimizado.pdf` a 600 dpi, sem alterar perguntas, respostas nem caminhos.
-- Cuidados: não tocar nas perguntas (DADOS-086 trabalha em `data/exames/`); fotografias e imagens que não são sinais do PDF ficam como estão.
-
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
 - Estado: AGUARDA O DONO — tudo o que se faz sem o APK está na `main` (manifesto, ícone novo da estrada, assetlinks, guia). Próximo passo: o dono gera o APK com `docs/android/GUIA-GERAR-APK.md` e envia a SHA-256 (Claude-4).
 - Pedido: decisões de `docs/android/ESTRATEGIA-EMPACOTAMENTO.md` aprovadas pelo dono (TWA, APK directo, `mz.estradajb.app`, orientação do ecrã).
