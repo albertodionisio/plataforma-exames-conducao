@@ -469,12 +469,12 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - Mapas dos Exames 22 e 27 actualizados. Treze grupos corrigidos; 15 permanecem por corrigir ou justificar.
 
 
-## Grupo 17 — E6Q17 / E21Q23 / E27Q22: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
+## Grupo 17 — E6Q17 / E21Q23 / E27Q22: CORRIGIDO
 
-- As extracções APK confirmam a mesma situação de acidente com veículos pesados, o mesmo enunciado-base e a mesma resposta essencial: não mover os feridos sem saber prestar auxílio e chamar o 112. As três imagens representam a mesma fotografia/cena, com diferenças mínimas de recorte/escala.
-- E6Q17 acrescenta a sinalização do local, mas essa adição não configura uma competência autónoma suficiente para manter três perguntas sobre a mesma situação e imagem.
-- **Decisão:** não criar paráfrases nem alterar imagens. O grupo fica pendente de decisão editorial: retirar ocorrências redundantes ou substituí-las por perguntas com competências e imagens distintas. Mapas E6, E21 e E27 actualizados.
-- O estado global mantém-se: treze grupos corrigidos; 15 por corrigir ou justificar.
+- **E6Q17:** reformulada para avaliar a protecção e sinalização do local do acidente como primeira preocupação antes do auxílio directo, prevenindo um segundo acidente.
+- **E21Q23 e E27Q22:** mantêm-se focadas na conduta perante feridos graves quando o condutor não sabe prestar auxílio, incluindo evitar movimentá-los e chamar assistência.
+- A distinção é pedagógica e operacional: proteger o cenário e alertar o trânsito é diferente de decidir como agir perante as vítimas. A imagem original de E6Q17 foi preservada; não foram alteradas as imagens de E21/E27.
+- Mapa E6 actualizado. A revisão não acrescenta distâncias legais nem atribui ao Código uma sequência que não foi verificada.
 
 
 ## Grupo 18 — E19Q9 / E26Q16: DUPLICAÇÃO CONFIRMADA, MANTIDA PENDENTE
@@ -577,3 +577,11 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - E27Q13 passou a avaliar a aplicação prática do aviso, mantendo a imagem original. A formulação distingue a orientação de condução defensiva de uma prescrição legal expressa no regulamento.
 - O grupo 23 fica CORRIGIDO. Estado actualizado: 18 grupos corrigidos; 10 por resolver/decidir (5, 10, 16, 17, 18, 19, 20, 22, 24 e 25).
 - A validação automática deste commit ainda não foi executada/concluída.
+
+
+## DADOS-086 — correcção do grupo 17 (2026-12-10)
+
+- E6Q17 diferencia-se como pergunta sobre protecção/sinalização do local do acidente; E21Q23 e E27Q22 continuam a avaliar a conduta perante feridos graves.
+- Imagem original de E6Q17 preservada. O grupo 17 passa a CORRIGIDO.
+- Estado global após os grupos 23 e 17: 19 grupos corrigidos; 9 por resolver/decidir (5, 10, 16, 18, 19, 20, 22, 24 e 25).
+- A validação automática do conteúdo alterado depende do CI do commit mais recente.
