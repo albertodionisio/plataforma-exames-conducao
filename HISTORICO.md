@@ -965,3 +965,12 @@
 - GitHub Pages build/deployment run 48307262816: SUCCESS.
 - Auditoria semântica: 50 candidatos, 43 nos Exames 1–30 (abrangidos pelas decisões manuais) e 7 envolvendo Exames 31–51, fora da reserva. 142 imagens de sinais e 756 referências verificadas, sem cortes ou ausências.
 - Etapa 4 validada para o lote até ao grupo 28. DADOS-086 permanece EM CURSO: 17 grupos corrigidos; 11 por corrigir ou justificar.
+
+
+## DADOS-086 — correcção do grupo 23 (2026-12-10)
+
+- A identificação canónica E14Q1 foi confirmada como sinal A59 — berma baixa à direita, no Regulamento de Sinais de Trânsito aprovado pelo Decreto n.º 51/2009.
+- E27Q13 foi reformulada para avaliar a aplicação prática do aviso: manter trajectória segura dentro da faixa de rodagem e ajustar a velocidade às condições do troço. A explicação distingue a orientação de condução defensiva de uma prescrição legal expressa no sinal.
+- Imagem original de E27Q13 preservada. Mapas E14 e E27, relatório de duplicações e reserva DADOS-086 actualizados.
+- Dezoito grupos corrigidos; 10 permanecem por resolver/decidir: 5, 10, 16, 17, 18, 19, 20, 22, 24 e 25.
+- A validação automática do novo conteúdo fica pendente do CI deste commit.
