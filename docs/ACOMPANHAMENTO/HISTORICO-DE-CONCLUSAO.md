@@ -1,3 +1,10 @@
+## 2026-12-10 — Fase 7 — Preparação comercial e operacional — CONCLUÍDA NO ÂMBITO DEFINIDO PELO PROPRIETÁRIO
+
+- O proprietário confirmou que não são necessárias tarefas adicionais de formalidades legais/operacionais (registo comercial, facturação, termos de utilização, política de privacidade ou procedimentos formais de suporte) no âmbito deste projecto.
+- Preparação comercial realizada: teste real ePay Live de 1 MT via M-Pesa em 09/12; painel ePay confirmou a venda e receita líquida de 0,92 MZN; Semanal Básico activado com acesso aos Exames 1–25; preço normal de 50 MT reposto e confirmado visualmente na plataforma.
+- A cobrança real de 50 MT não foi testada. O teste de 1 MT está concluído e não deve ser repetido.
+- Âmbito e encerramento confirmados pelo proprietário em 10/12/2026. Não equivale a uma declaração geral sobre obrigações legais externas.
+
 ## 2026-12-09 — GER-036 — Teste ePay Live e reposição do preço
 
 - Compra real de 1 MT confirmada pelo proprietário; ePay registou estado Pago e receita líquida de 0,92 MZN; Semanal Básico activado com acesso aos Exames 1–25.
