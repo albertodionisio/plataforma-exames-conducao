@@ -10,8 +10,8 @@
 ## 2026-12-10 — GER-040 — Imagens de sinais dos exames 1–30 em alta qualidade — CONCLUÍDA
 
 - A pedido do proprietário, 11 imagens com marca de água e pouca nitidez foram substituídas por recortes do PDF oficial dos sinais a 600 dpi (fundo branco, sem marca de água), nos mesmos caminhos: `exame10_22` (peões), `exame11_12` (fim de faixa), `exame15_2` e `exame21_6` (inversão de marcha, noite), `exame16_3` (via interrompida), `exame20_23` (N2/N4), `exame21_12` e `exame23_14` (AVR), `exame21_17` (TOUR R), `exame22_9` (P perigosas), `exame24_1` (P 10 t). Perguntas, respostas e caminhos não mudaram.
-- Ficaram como estavam, por não existirem no PDF dos sinais: a fotografia da estrada (`exame15_25`, `exame10_17`), o ecrã «INATRO» (pergunta sem imagem) e o sinal laranja das luzes (`exame13_25`), cuja versão do PDF é outra (placa amarela) e não foi aceite sem confirmação do proprietário.
-- `exame20_23`: no PDF as letras N2/N4 são brancas; na imagem antiga eram laranja.
+- Ficaram como estavam, por não existirem no PDF dos sinais: a fotografia da estrada (`exame15_25`, `exame10_17`), o ecrã «INATRO» (pergunta sem imagem) e o sinal das luzes (`exame13_25`), que depois, com a confirmação do proprietário (2026-12-10), também passou à versão do PDF (placa amarela).
+- `exame20_23`: no PDF as letras N2/N4 são brancas; na imagem antiga eram laranja (aprovado pelo proprietário).
 
 ## 2026-12-09 — GER-039 — Novo ícone da plataforma (estrada) — PUBLICADO
 
