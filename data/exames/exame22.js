@@ -1,5 +1,3 @@
-// Exame 22 — 25 perguntas adaptadas do APK, com imagens do aplicativo original.
-window.EXAMES = window.EXAMES || {};
 window.EXAMES[22] = [
   {
     "numero": 1,
@@ -273,21 +271,21 @@ window.EXAMES[22] = [
   },
   {
     "numero": 16,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Aproximação segura a uma intersecção regulada",
     "dificuldade": "média",
-    "enunciado": "As ordens dos agentes reguladores do trânsito, prevalecem sobre os sinais luminosos:",
+    "enunciado": "Ao aproximar-se de uma intersecção onde um agente regula o trânsito, como deve proceder antes de avançar?",
     "imagem": {
       "descricao": "Imagem original da pergunta 16 do Exame 22",
       "src": "public/exames/exame22/exame22_16.jpg"
     },
     "opcoes": [
-      "Verde.",
-      "De qualquer cor.",
-      "Amarelos.",
-      "Vermelho."
+      "Seguir apenas a luz verde do semáforo, sem olhar para o agente.",
+      "Observar o agente e avançar só quando autorizado e em segurança.",
+      "Acelerar para atravessar antes dos veículos que se aproximam.",
+      "Parar sempre, mesmo depois de o agente autorizar a passagem."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. De qualquer cor. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A aproximação a uma intersecção exige prudência. O condutor deve observar a indicação do agente, moderar a velocidade e só entrar quando a passagem estiver autorizada e for segura."
   },
   {
     "numero": 17,
