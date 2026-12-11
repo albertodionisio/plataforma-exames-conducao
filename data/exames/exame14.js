@@ -427,7 +427,7 @@ window.EXAMES[14] = [
       "Não, porque a idade não influencia a avaliação dos riscos."
     ],
     "correta": 0,
-    "explicacao": "A inexperiência pode levar alguns jovens a avaliar mal a velocidade, a distância e as consequências de uma manobra arriscada. O risco não significa que todos os jovens tenham reflexos ou visão piores; a pergunta destaca a avaliação dos perigos.",
+    "explicacao": "O risco referido na pergunta está ligado à avaliação incorrecta dos perigos: por exemplo, subestimar a velocidade, a distância ou as consequências de uma manobra. Não significa que todos os jovens tenham falta de reflexos ou visão reduzida; a prevenção começa por reconhecer os riscos e decidir com prudência.",
     "imagem": {
       "descricao": "Imagem original da pergunta 24 do Exame 14",
       "src": "public/exames/exame14/exame14_24.jpg"
