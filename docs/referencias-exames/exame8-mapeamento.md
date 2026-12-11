@@ -75,3 +75,11 @@ Conteúdo adaptado das 25 perguntas recuperadas em `original/extraido/exame8.jso
 
 
 DADOS-079 (2026-11-22): a imagem da pergunta 3 (G13 — área reservada para táxis) foi substituída pela extracção vectorial do PDF oficial, página 35, a 600 DPI. Correspondência exacta confirmada; conteúdo da pergunta mantido.
+
+## Reconciliação DADOS-009 — 11-12-2026
+
+- Comparação com a extracção original: 25 perguntas no APK e 25 no código ESTRADA.
+- Verificação estrutural: quatro alternativas preenchidas e uma chave válida em cada pergunta; 25 imagens referenciadas e todos os ficheiros presentes no repositório, incluindo imagens de sinais partilhadas.
+- O script `scripts/testar-fluxo.js` passou a incluir o Exame 8 na verificação de início, respostas, submissão, resultado e revisão. `Validar exames` run [48785115855](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48785115855) SUCCESS.
+- A auditoria automática de duplicações não apresentou candidatos semânticos envolvendo E8 no run 48784132075 SUCCESS. As imagens reutilizadas em exames diferentes não constituem duplicação por si só.
+- A correspondência visual dos sinais continua sujeita à etapa DADOS-079 e à confirmação final do proprietário.
