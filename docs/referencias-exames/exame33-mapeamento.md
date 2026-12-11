@@ -11,7 +11,7 @@ Conteúdo original do ESTRADA, elaborado a partir do Código da Estrada de Moça
 
 ## Limites e decisões editoriais
 
-- As 25 perguntas são originais e baseiam-se nas disposições identificadas abaixo. Não dependem de imagens ou sinais gráficos; `imagem: null` é intencional em todas.
+- As 25 perguntas são originais e baseiam-se nas disposições identificadas abaixo. A Q4 utiliza o sinal M2 de paragem obrigatória; as Q9 e Q10 utilizam o semáforo de três luzes. Nas restantes perguntas, `imagem: null` é intencional.
 - Os Exames 31 e 32 já abordam algumas regras gerais de rotundas, prioridades e cruzamentos; os Exames 34, 35, 37 e 47 também abordam temas próximos de ultrapassagem, mudança de direcção, estacionamento e inversão/marcha atrás. Este exame procura testar situações e pormenores complementares, sem repetir literalmente perguntas existentes. A revisão integral de originalidade deve ser repetida quando os exames 1–30 estiverem todos publicados.
 - A pergunta 12 apresenta a proibição geral de ultrapassagem imediatamente antes e nos cruzamentos, mas assinala expressamente que o artigo 44.º prevê excepções nos n.os 3 e 4.
 - Não são incluídos valores de multas.
@@ -77,3 +77,6 @@ Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que
 - **E33Q4** foi diferenciada de E39Q18. Deixou de testar a ordem de chegada quando todas as vias têm STOP (art. 39.º, n.º 3) e passou a avaliar a obrigação de imobilizar o veículo perante o sinal M2, mesmo sem trânsito visível. A imagem M2 original foi preservada.
 - **E33Q13** foi diferenciada de E39Q20. Deixou de testar a cedência na mudança de direcção à direita (art. 39.º, n.º 1, al. c)) e passou a testar a cedência de passagem ao sair de parque de estacionamento (art. 39.º, n.º 1, al. a)).
 - As duas perguntas mantêm quatro alternativas e uma única chave correcta; não foram alteradas as restantes 23 perguntas.
+
+
+**Ajuste da chave e distribuição — 11-12-2026:** a Q4 passou a ter a alternativa correcta na posição D, mantendo a distribuição A=7/B=6/C=6/D=6. O texto das quatro alternativas não foi alterado nesta operação de equilíbrio; a posição correcta continua a ser a imobilização obrigatória perante o sinal M2.
