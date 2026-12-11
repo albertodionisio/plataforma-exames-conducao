@@ -68,7 +68,7 @@ window.EXAMES[38] = [
     "enunciado": "Uma escola organiza, com a autorização necessária, um cortejo a pé numa rua. Um monitor acompanha o grupo. Como devem deslocar-se?",
     "imagem": null,
     "opcoes": [
-      "Em grupo organizado, sob orientação do monitor.",
+      "Obter a autorização exigida e manter o grupo organizado sob orientação do monitor.",
       "Espalhar-se por toda a faixa, sem seguir orientação.",
       "Apenas se todos forem crianças.",
       "Nunca pode utilizar a faixa."
