@@ -726,3 +726,21 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - A comparação visual directa dos grupos 22, 24 e 25 confirmou que os pares E15Q15/E30Q24, E16Q10/E27Q15 e E14Q24/E20Q17 usam fotografias/cenas iguais (diferenças apenas de recorte/escala) e avaliam a mesma competência. No grupo 22, a fotografia não mostra bebé nem sistema de retenção; no grupo 24, a mesma intersecção com os mesmos veículos; no grupo 25, a mesma fotografia de um jovem ao volante. Não há base visual para inventar uma segunda competência.
 - O relatório docs/referencias-exames/RELATORIO-DUPLICACOES.md regista esta comparação e mantém os seis grupos 18, 19, 20, 22, 24 e 25 pendentes de decisão editorial fundamentada. Não foram alteradas perguntas, alternativas, chaves ou imagens nesses grupos.
 - CI no commit de conteúdo a97d68b20da73a1183ec2503aec1ea779821c7d4: Validar exames run 1455 SUCCESS (sintaxe, cache, distribuição, assinaturas, fluxo completo, validador oficial, auditoria pedagógica, duplicações/semelhanças e imagens); Validar integração Firebase run 2366 SUCCESS; Validar acompanhamento run 160 SUCCESS. DADOS-086 continua EM CURSO; não declarar concluída enquanto os seis grupos não tiverem resolução editorial fundamentada.
+
+
+### DADOS-086 — diferenciação efectiva dos seis grupos finais (11-12-2026)
+
+Foram substituídas seis ocorrências duplicadas por competências distintas, com enunciado situacional, quatro alternativas, chave coerente e explicação pedagógica. As imagens foram retiradas nos casos em que não ilustravam a nova situação, em vez de as manter como apoio enganador:
+
+| Grupo | Ocorrência diferenciada | Nova competência | Fundamentação no Código da Estrada |
+|---|---|---|---|
+| 18 | E26Q16 | Escolha da fila mais conveniente dentro das localidades | Art. 18.º, n.º 2 |
+| 19 | E30Q4 | Utilização das luzes de estrada quando não se verificam condições para médios | Arts. 60.º, n.º 1, al. a), e 61.º, n.º 1, al. c) |
+| 20 | E24Q6 | Luzes de perigo em imobilização forçada por acidente/avaria que represente perigo | Art. 63.º, n.º 3, al. a) |
+| 22 | E30Q24 | Proibição de exceder a lotação e transportar passageiros fora dos assentos/de modo inseguro | Art. 55.º, n.ºs 3 e 4 |
+| 24 | E27Q15 | Não entrar numa intersecção se o trânsito obrigar a ficar parado e bloquear a passagem | Art. 38.º, n.º 5 |
+| 25 | E20Q17 | Proibição de utilizar aparelho radiotelefónico durante a marcha, salvo sistemas permitidos | Art. 89.º, n.ºs 1 e 2 |
+
+As perguntas canónicas E19Q9, E3Q16, E18Q18, E15Q15, E16Q10 e E14Q24 foram preservadas. As perguntas substitutas mantêm 25 perguntas em cada exame e não reutilizam a imagem original quando ela não corresponde à nova situação. Os mapas dos Exames 20, 24, 26, 27 e 30 foram actualizados.
+
+**Estado de validação:** alterações de conteúdo e mapas gravadas directamente na main. A conclusão formal de DADOS-086 fica condicionada à validação automatizada integral dos 51 exames e à confirmação dos workflows aplicáveis; não declarar concluída antes desse resultado.
