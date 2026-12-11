@@ -53,3 +53,6 @@ Conteúdo elaborado a partir de `original/extraido/exame11.json`. Por decisão d
 - Corrigida a gralha «parra» para «para» na opção B de Q6, sem alterar a chave.
 - A validação legal nesta tarefa tinha sido dispensada na decisão original. Nesta passagem foram confirmadas fontes para Q5 (dois sinais de pré-sinalização e colete, art. 91.º, n.º 1), Q7 (transporte de criança com retenção adequada, art. 55.º), Q19 (luzes de cruzamento até 30 m, art. 60.º, n.º 1, al. b)) e Q24 (dever de auxílio, art. 154.º). Q15 (responsabilidade do examinando durante o exame) e Q22 (porte/transporte de bebidas alcoólicas na zona de passageiros) permanecem sem fonte normativa independente confirmada; não os apresentar como regra legal confirmada até verificação documental específica.
 - O script scripts/testar-fluxo.js passou a exercitar E11. CI pendente.
+
+
+**Actualização Q13 — 11-12-2026:** diferenciada de E9Q21. Passou a avaliar a categoria do sinal (proibição), enquanto E9Q21 pergunta qual manobra está proibida. A chave B corresponde à categoria de proibição.
