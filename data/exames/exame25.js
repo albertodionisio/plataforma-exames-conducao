@@ -48,12 +48,12 @@ window.EXAMES[25] = [
     },
     "opcoes": [
       "Aumentar a velocidade, se circula pela via de trânsito que delimita.",
-      "Abrandar a marcha, se circula pela via de trânsito que delimita.",
+      "Abrandar a marcha, se circula pela via de trânsito que termina.",
       "Parar.",
       "Abrandar a marcha, se circula pela via de trânsito da direita"
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Abrandar a marcha, se circula pela via de trânsito que delimita. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A marca assinala que a via de trânsito da esquerda termina adiante. Quem circula nessa via deve reduzir a velocidade e integrar-se na via que continua, sinalizando a manobra e cedendo passagem quando necessário, sem forçar a entrada."
   },
   {
     "numero": 4,
@@ -353,11 +353,11 @@ window.EXAMES[25] = [
       "src": "public/exames/exame25/exame25_20.jpg"
     },
     "opcoes": [
-        "Avançar, porque os peões devem aguardar que o veículo passe.",
-        "Ceder passagem aos peões que já iniciaram a travessia.",
-        "Buzinar para que os peões acelerem a travessia.",
-        "Virar antes de os peões alcançarem a via de destino."
-      ],
+      "Avançar, porque os peões devem aguardar que o veículo passe.",
+      "Ceder passagem aos peões que já iniciaram a travessia.",
+      "Buzinar para que os peões acelerem a travessia.",
+      "Virar antes de os peões alcançarem a via de destino."
+    ],
     "correta": 1,
     "explicacao": "Ao mudar de direcção, o condutor deve ceder passagem aos peões que já tenham iniciado a travessia da faixa de rodagem da via em que pretende entrar (art. 39.º, n.º 1, al. f))."
   },
