@@ -1,3 +1,11 @@
+## Adenda — catálogo imediato durante validação da subscrição — 11/12/2026
+
+- GER-035: após confirmação da sessão Firebase, a aplicação já não aguarda a leitura da subscrição Firestore para desenhar o catálogo; a consulta passa a decorrer em segundo plano.
+- Enquanto a subscrição está pendente, os exames pagos mostram «A verificar o plano...». Os exames gratuitos continuam identificados como grátis. A rota de exame mantém a barreira `subscriptionReady` e `temAcesso()` continua a negar acesso pago até confirmar o UID e a subscrição.
+- A recuperação de exame pendente e os redireccionamentos continuam dependentes da conclusão da leitura. A FE-002 não foi alterada.
+- Teste isolado `scripts/testar-catalogo-imediato.js` e workflow `Validar catálogo imediato`: run [48734921726](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48734921726) SUCCESS, incluindo `node --check app.js`.
+- **Limite:** falta validação real no navegador com conta e subscrição activas. Não há ainda medição de latência nem confirmação visual do utilizador.
+
 ## Adenda de experiência e performance — 11/12/2026
 
 - GER-035: scripts externos da página passaram a usar `defer`, preservando a ordem de dependências. Os 51 scripts dos exames representam 1.063.224 bytes. Testes `Validar cache ESTRADA` run 48730593947 e `Validar exames` run 48730679088 terminaram com SUCCESS.
