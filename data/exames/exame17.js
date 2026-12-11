@@ -305,7 +305,7 @@ window.EXAMES[17] = [
       "Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 50, fora das localidades 100."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Automóveis ligeiros de passageiros e mistos sem reboque dentro das localidades 60, fora das localidades 120. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Para automóveis ligeiros de passageiros e mistos sem reboque, a tabela do artigo 33.º, n.º 1, estabelece 60 km/h dentro das localidades e 120 km/h fora delas, salvo quando a sinalização imponha um limite inferior."
   },
   {
     "numero": 18,
