@@ -635,3 +635,16 @@ Foram revistas explicações das perguntas canónicas e das perguntas que contin
 - **E24Q6:** corrigido o lapso gramatical no enunciado («obriga a reduzir») e a opção B para explicitar a função de aviso das luzes de perigo. A chave B manteve-se. A opção C recebeu apenas correcção gramatical.
 - **E20Q17 e E14Q24:** explicações revistas para ensinar a avaliação dos riscos sem mencionar a letra da resposta nem atribuir genericamente aos jovens falta de reflexos ou visão.
 - Estas alterações não diferenciam as duplicações dos grupos 20 e 25; apenas corrigem a clareza e a qualidade pedagógica. Os grupos 18, 19, 20, 22, 24 e 25 permanecem pendentes.
+
+
+### DADOS-086 — limpeza de erros de transcrição nas opções (11-12-2026)
+
+A conferência das alternativas com as extracções em `original/extraido/` identificou erros de escrita que foram corrigidos sem alterar as chaves:
+
+- E19Q9: «Sinalizar e mudar de trânsito» passou a «Sinalizar e mudar de fila de trânsito».
+- E24Q6: «avistar os outros utentes» passou a «avisar os outros utentes»; foi também corrigida a concordância de «avisar os outros utentes» na alternativa sobre luzes de presença. A opção correcta continua a ser B (índice 1).
+- E27Q15: corrigidos «neste situação» e «chagar» para «nesta situação» e «chegar». A opção correcta continua a ser A (índice 0).
+- E30Q4: corrigido «á» para «à». A opção correcta continua a ser C (índice 2).
+- E30Q24: removido espaço indevido antes do ponto final. A opção correcta continua a ser A (índice 0).
+
+As alterações foram feitas nos ficheiros da `main`; não modificaram as imagens nem transformaram os grupos duplicados em grupos resolvidos.
