@@ -194,17 +194,17 @@ window.EXAMES[33] = [
   },
   {
     "numero": 13,
-    "tema": "Saída de parque de estacionamento",
+    "tema": "Entrada em auto-estrada por ramal",
     "dificuldade": "média",
-    "enunciado": "Ao sair de um parque de estacionamento para entrar numa via pública, que deve fazer o condutor?",
+    "enunciado": "Ao entrar numa auto-estrada por um ramal de acesso devidamente sinalizado, a quem deve ceder passagem o condutor?",
     "opcoes": [
-      "Avançar primeiro, desde que indique a direcção com antecedência.",
-      "Ceder passagem aos veículos que já circulam na via pública.",
-      "Ceder passagem apenas aos veículos que se aproximam pela direita.",
-      "Avançar se não houver peões no passeio, mesmo que se aproximem veículos."
+      "Aos veículos que entram pelo ramal mais cedo.",
+      "Aos veículos que já circulam na auto-estrada.",
+      "Apenas aos veículos pesados que circulam na faixa da direita.",
+      "A ninguém, porque o ramal de acesso dá prioridade a quem entra."
     ],
     "correta": 1,
-    "explicacao": "Quem sai de um parque de estacionamento, de uma zona de abastecimento ou de um prédio/caminho particular deve ceder passagem aos veículos que circulam na via pública. Indicar a manobra não lhe dá prioridade.",
+    "explicacao": "Quem entra numa auto-estrada por um ramal de acesso devidamente sinalizado deve ceder passagem aos veículos que já circulam nessa via. A existência do ramal não confere prioridade a quem entra.",
     "imagem": null
   },
   {
