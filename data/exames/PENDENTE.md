@@ -419,13 +419,13 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 
 
 ## DADOS-039 — Exame 38 (conteúdo original)
-- Estado: EM CURSO — ChatGPT-ESTRADA-6 — 2026-12-03 — correcção de chave Q16 e reconciliação de sobreposição com E32Q22; sem alteração de imagens.
+- Estado: EM CURSO — ChatGPT-1 — assumida em 11-12-2026 ao abrigo da autorização do proprietário para reservas antigas; correcção de chaves Q16 e Q7/Q10–Q15/Q18/Q19/Q22/Q24/Q25; reconciliação das sobreposições e validação funcional ainda pendentes.
 - Foco temático prioritário: Passagem de peões e convivência com utilizadores vulneráveis.
 - Pedido: criar um exame original de 25 perguntas sobre o foco indicado, fundamentado em legislação moçambicana vigente e fontes oficiais verificáveis.
 - Onde mexer: `data/exames/exame38.js` e `docs/referencias-exames/exame38-mapeamento.md`.
 - Pronto quando: 25 perguntas originais com quatro alternativas, uma resposta correcta, explicação e referência normativa específica; validador oficial aprovado; revisão legal/pedagógica concluída; teste funcional no navegador confirmado pelo dono.
 - Cuidados: não inventar artigos, sinais, multas ou procedimentos; documentar as limitações da verificação da vigência; não alterar ficheiros partilhados reservados.
-- Parcial: ficheiro do exame e mapa publicados no commit `bf8f8b29db2b1e103a2476debea6a83ccedfbac5`. GitHub Actions aprovado no run 43449364995 (sintaxe JS, teste de assinaturas e validador oficial). A comparação com os Exames 31–51 identificou sobreposição de seis competências com o bloco de peões do Exame 44 (perguntas 1, 2, 6, 8, 9 e 25); o Exame 38 mantém-se como exame dedicado a peões e a substituição será feita no Exame 44, tarefa DADOS-045. A tarefa fica LIVRE para retomar depois dessa harmonização; teste funcional no navegador pelo dono continua pendente.
+- Parcial: ficheiro do exame e mapa publicados no commit `bf8f8b29db2b1e103a2476debea6a83ccedfbac5`. GitHub Actions histórico run 43449364995 aprovado. Em 11-12-2026, auditoria directa encontrou 12 chaves incoerentes com as próprias explicações; foram corrigidas e a distribuição foi equilibrada para A=6/B=7/C=6/D=6. Q24 passou a apontar para a alternativa «Ao trânsito de peões», conforme art. 107.º, al. d). A sobreposição de seis competências com o Exame 44 (Q1, Q2, Q6, Q8, Q9 e Q25) continua encaminhada para DADOS-045; não alterar o Exame 44 nesta tarefa. Falta CI do novo commit, reconciliação de eventual sobreposição com E32Q22 e teste funcional no navegador pelo proprietário.
 
 
 
