@@ -3,6 +3,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const vm = require("node:vm");
 const root = path.join(__dirname, "..");
 const read = file => fs.readFileSync(path.join(root, file), "utf8");
 const sw = read("service-worker.js");
@@ -42,3 +43,53 @@ assert.ok(app.includes('sessionStorage.setItem(chaveUltimoResultadoConta()'), "o
 assert.doesNotMatch(app, /localStorage\.setItem\("hist"/, "o histórico não pode continuar numa chave global");
 assert.doesNotMatch(sw, /caches\.open\([^)]*api/i, "não pode existir cache de API");
 console.log("GER-023: testes estáticos de cache e isolamento aprovados.");
+
+// Teste funcional isolado: duas contas usam o mesmo armazenamento do navegador,
+// mas nunca lêem o histórico, a tentativa ou o último resultado uma da outra.
+function storageMock(initial) {
+  const values = new Map(Object.entries(initial || {}));
+  return {
+    get length() { return values.size; },
+    key(index) { return Array.from(values.keys())[index] ?? null; },
+    getItem(key) { return values.has(String(key)) ? values.get(String(key)) : null; },
+    setItem(key, value) { values.set(String(key), String(value)); },
+    removeItem(key) { values.delete(String(key)); }
+  };
+}
+const helperStart = app.indexOf("function chaveCacheConta(");
+const helperEnd = app.indexOf("  function historico()", helperStart);
+assert.ok(helperStart >= 0 && helperEnd > helperStart, "helpers reais de cache devem existir");
+const helperSource = app.slice(helperStart, helperEnd);
+const local = storageMock({
+  hist: JSON.stringify([{ id:"legado-hist", nota:18 }]),
+  "estrada.exame.em-curso.12": JSON.stringify({ n:12, i:4, resp:[1,2,3] })
+});
+const session = storageMock({ ultima: JSON.stringify({ id:"legado-resultado", nota:19 }) });
+const cacheContext = { localStorage:local, sessionStorage:session, authUser:{ uid:"uid-a" }, JSON, Number, String, encodeURIComponent };
+vm.createContext(cacheContext);
+vm.runInContext(helperSource, cacheContext);
+cacheContext.migrarCacheLegadoParaConta(cacheContext.authUser);
+const histA = cacheContext.chaveHistoricoConta();
+const examA = cacheContext.chaveCacheConta("uid-a", "exame.em-curso.12");
+const resultA = cacheContext.chaveUltimoResultadoContaPara("uid-a");
+assert.ok(local.getItem(histA), "a migração deve atribuir o histórico legado à primeira conta");
+assert.ok(local.getItem(examA), "a migração deve atribuir a tentativa legada à primeira conta");
+assert.ok(session.getItem(resultA), "a migração deve atribuir o último resultado à primeira conta");
+assert.equal(local.getItem("hist"), null, "o histórico global legado deve ser removido após migração");
+assert.equal(local.getItem("estrada.exame.em-curso.12"), null, "a tentativa global legada deve ser removida após migração");
+assert.equal(session.getItem("ultima"), null, "o último resultado global legado deve ser removido após migração");
+cacheContext.authUser = { uid:"uid-b" };
+cacheContext.migrarCacheLegadoParaConta(cacheContext.authUser);
+const histB = cacheContext.chaveHistoricoConta();
+const examB = cacheContext.chaveCacheConta("uid-b", "exame.em-curso.12");
+const resultB = cacheContext.chaveUltimoResultadoContaPara("uid-b");
+assert.notEqual(histA, histB, "as contas devem ter chaves de histórico distintas");
+assert.notEqual(examA, examB, "as contas devem ter chaves de tentativa distintas");
+assert.notEqual(resultA, resultB, "as contas devem ter chaves de resultado distintas");
+assert.equal(local.getItem(histB), null, "a segunda conta não pode ler o histórico da primeira");
+assert.equal(local.getItem(examB), null, "a segunda conta não pode ler a tentativa da primeira");
+assert.equal(session.getItem(resultB), null, "a segunda conta não pode ler o resultado da primeira");
+assert.ok(local.getItem(histA) && local.getItem(examA) && session.getItem(resultA),
+  "os dados da primeira conta devem permanecer intactos após a segunda conta entrar");
+console.log("GER-023: isolamento funcional entre duas contas no mesmo armazenamento aprovado.");
+
