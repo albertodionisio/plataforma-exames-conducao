@@ -719,3 +719,10 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - A correcção «avistar» → «avisar» em E24Q6 alinha a opção com a função real das luzes de perigo e com a formulação canónica E18Q18. As restantes correcções limpam erros gramaticais e tipográficos sem mudar o sentido das opções.
 - Os seis grupos 18, 19, 20, 22, 24 e 25 continuam sem diferenciação substantiva comprovável. As imagens e as competências repetidas não sustentam uma reformulação independente; permanecem pendentes, sem alterações de pergunta, chave ou imagem.
 - Alterações de conteúdo e registo documental na main; CI dos commits mais recentes ainda por concluir.
+
+
+### Verificação visual e CI — continuidade (11-12-2026)
+
+- A comparação visual directa dos grupos 22, 24 e 25 confirmou que os pares E15Q15/E30Q24, E16Q10/E27Q15 e E14Q24/E20Q17 usam fotografias/cenas iguais (diferenças apenas de recorte/escala) e avaliam a mesma competência. No grupo 22, a fotografia não mostra bebé nem sistema de retenção; no grupo 24, a mesma intersecção com os mesmos veículos; no grupo 25, a mesma fotografia de um jovem ao volante. Não há base visual para inventar uma segunda competência.
+- O relatório docs/referencias-exames/RELATORIO-DUPLICACOES.md regista esta comparação e mantém os seis grupos 18, 19, 20, 22, 24 e 25 pendentes de decisão editorial fundamentada. Não foram alteradas perguntas, alternativas, chaves ou imagens nesses grupos.
+- CI no commit de conteúdo a97d68b20da73a1183ec2503aec1ea779821c7d4: Validar exames run 1455 SUCCESS (sintaxe, cache, distribuição, assinaturas, fluxo completo, validador oficial, auditoria pedagógica, duplicações/semelhanças e imagens); Validar integração Firebase run 2366 SUCCESS; Validar acompanhamento run 160 SUCCESS. DADOS-086 continua EM CURSO; não declarar concluída enquanto os seis grupos não tiverem resolução editorial fundamentada.
