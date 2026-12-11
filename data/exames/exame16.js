@@ -179,7 +179,7 @@ window.EXAMES[16] = [
       "O veículo que circular a maior velocidade."
     ],
     "correta": 1,
-    "explicacao": "A prioridade depende da sinalização, das regras aplicáveis e da posição dos veículos. A resposta indicada na fonte é o veículo amarelo; a imagem é essencial para compreender a configuração concreta do cruzamento."
+    "explicacao": "Na imagem, o veículo amarelo aproxima-se pela direita do veículo vermelho. Na ausência de sinalização que determine outra ordem, o condutor deve ceder passagem ao veículo que se apresenta pela direita; a prioridade não depende de quem chega mais depressa."
   },
   {
     "numero": 11,
