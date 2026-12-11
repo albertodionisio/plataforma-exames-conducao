@@ -611,3 +611,20 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - Os mapas dos Exames 3, 16, 19, 22, 27 e 30 foram actualizados. Não foram alteradas imagens nem sinais.
 -- **Estado:** 22 grupos resolvidos; permanecem seis grupos deste lote por resolver/decidir: 18, 19, 20, 22, 24 e 25. A tarefa continua EM CURSO até à resolução e validação integral.
 - **Nota de execução (11-12-2026):** grupos 5, 10 e 16 diferenciados em `data/exames/exame22.js`, `exame30.js`, `exame19.js` e `exame27.js`; seis mapas de rastreabilidade revistos; quatro fotografias originais preservadas (sem alterações de ficheiros de imagem). As alterações de conteúdo e mapas foram relidas na `main`. Ainda falta executar/confirmar o CI sobre estes novos commits; não marcar como concluído antes dessa validação.
+
+
+## DADOS-086 — revisão pedagógica das explicações nos grupos 5, 10, 16, 18, 19, 20, 22, 24 e 25 (11-12-2026)
+
+Foram revistas explicações das perguntas canónicas e das perguntas que continuam duplicadas, sem alterar imagens, enunciados, alternativas ou chaves nos grupos ainda não diferenciados:
+
+- **Grupo 5:** E3Q24, E22Q16 e E30Q16 mantêm explicações alinhadas com a hierarquia das ordens do agente, a aproximação prudente e a ordem de paragem.
+- **Grupo 10:** E16Q2 passou a explicar a autorização de passagem ao tráfego da esquerda; E19Q11 explica que os restantes sentidos devem aguardar a indicação que lhes é dirigida.
+- **Grupo 16:** E22Q15 explica o posicionamento do veículo do seu lado da linha; E27Q17 explica a proibição de transpor a linha contínua dupla.
+- **Grupo 18:** E19Q9 e E26Q16 passaram a explicar por que a diferença de velocidade entre filas não justifica mudanças sucessivas de faixa.
+- **Grupo 19:** E3Q16 já tinha explicação pedagógica coerente; E30Q4 passou a explicar a finalidade das luzes de cruzamento e as situações de utilização.
+- **Grupo 20:** E18Q18 e E24Q6 passaram a explicar a função de aviso das luzes de perigo perante redução súbita da velocidade.
+- **Grupo 22:** E30Q24 passou a explicar por que um bebé não pode ser transportado ao colo e precisa de sistema de retenção adequado. A fotografia não mostra bebé nem cadeira, pelo que não sustenta uma competência alternativa.
+- **Grupo 24:** E16Q10 e E27Q15 passaram a explicar a prioridade do veículo amarelo que se apresenta pela direita, na ausência de sinalização que determine outra ordem. As imagens mostram a mesma configuração.
+- **Grupo 25:** E14Q24 passou a explicar que a competência avaliada é a apreciação dos riscos, e não uma suposta deficiência geral de reflexos ou visão. E20Q17 já apresentava explicação coerente.
+
+**Limite editorial:** a revisão das explicações não elimina as duplicações confirmadas dos grupos 18, 19, 20, 22, 24 e 25. As fotografias repetidas não sustentam uma segunda competência independente. Não foram criadas paráfrases para simular diferenciação nem alteradas as chaves desses grupos. Permanecem pendentes de decisão editorial fundamentada. A tarefa DADOS-086 continua EM CURSO.
