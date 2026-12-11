@@ -42,7 +42,7 @@ function gerar(root) {
     "> Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.",
     "",
     "**Gerado em:** "+new Date().toISOString().slice(0,10),
-    "**Tarefas activas:** "+unique.length,
+    "**Tarefas registadas nas pendências:** "+unique.length,
     "",
     "## Estado das oito fases",
     "",
@@ -56,7 +56,7 @@ function gerar(root) {
     const title=active?active.title:(done?"Registada no histórico":"—");
     lines.push("| "+n+" | "+status+" | "+title.replace(/\|/g,"\\|")+" |");
   }
-  lines.push("","## Tarefas em aberto","","| ID | Fase | Tarefa | Estado | Fonte | Último sinal |","|---|---|---|---|---|---|");
+  lines.push("","## Tarefas registadas nas pendências","","| ID | Fase | Tarefa | Estado | Fonte | Último sinal |","|---|---|---|---|---|---|");
   for(const t of unique){
     const clean=s=>String(s||"—").replace(/\|/g,"\\|").replace(/\s+/g," ").slice(0,150);
     lines.push("| "+t.id+" | "+clean(t.phase)+" | "+clean(t.title)+" | "+clean(t.state)+" | "+t.source+" | "+clean(t.signal)+" |");
