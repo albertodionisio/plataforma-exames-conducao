@@ -67,3 +67,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 - Q16 mantém a leitura da indicação do agente conforme a fotografia; a confirmação visual final do gesto continua pendente.
 - Q18 corrigiu a gralha «ela previsão» para «pela previsão» e mantém a chave D.
 - O script de fluxo passou a incluir E23; CI pendente.
+
+
+**Actualização Q16 — sinal do agente (11-12-2026):** a explicação foi alinhada com o art. 9.º, al. e), do Regulamento de Sinais de Trânsito, que descreve o sinal para fazer avançar o trânsito da direita.
