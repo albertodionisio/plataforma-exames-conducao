@@ -25,7 +25,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 | 13 | Veículos, ocupantes e deveres do condutor | Pode o condutor evitar um acidente devido ao mau estado do seu veículo? | C | imagens/exame26/exame26_13.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 14 | Sinalização e regras da via | O que indica o sinal de interesse turístico? | A | imagens/exame26/exame26_14.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 15 | Sinalização e regras da via | De dia e com boa visibilidade, que veículos estão obrigados a transitar com as luzes de cruzamento acesas? | B | imagens/exame26/exame26_15.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 16 | Circulação em filas de trânsito | O que deve fazer o condutor se a fila da esquerda estiver a circular mais rapidamente? | C | `public/exames/exame26/exame26_16.jpg` | DUPLICAÇÃO CONFIRMADA — grupo 18 | Mesma situação/fotografia que E19Q9; enunciado e resposta correcta coincidem. Mantida pendente, sem reformulação. |
+| 16 | Filas múltiplas dentro das localidades | Dentro de uma localidade, um condutor encontra duas filas a circular no mesmo sentido. Quando pode escolher a fila mais conveniente ao seu destino? | B | — | Reformulada — DADOS-086 | Diferenciada da pergunta sobre a fila vizinha mais rápida. Avalia a escolha da fila mais conveniente ao destino dentro das localidades; imagem retirada por não ilustrar esta regra. Base legal: art. 18.º, n.º 2. |
 | 17 | Veículos, ocupantes e deveres do condutor | O sistema de iluminação dos veículos automóveis... | D | imagens/exame26/exame26_17.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 18 | Proibição de parar/estacionar em passeios | É permitido parar ou estacionar sobre passeios ou noutros locais destinados ao trânsito de peões? | B | imagens/exame26/exame26_18.jpg | Revista | Não; art. 50.º, n.º 1, al. f). Distingue-se da proibição a menos de 5 m das passagens de peões em E24Q25. |
 | 19 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/G63-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G63 de parque de estacionamento para veículos de emergência, página 37. |
@@ -67,3 +67,8 @@ A pergunta foi alterada da categoria B (18 anos), que repetia E25Q13, para a sub
 - A resposta correcta passou a A, conforme artigo 24.º, n.º 4, do Código da Estrada.
 - A fotografia original foi preservada sem alteração.
 - Fonte oficial: Código da Estrada publicado pelo INATRO: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## Diferenciação pedagógica DADOS-086 — 11-12-2026
+
+- **Pergunta 16:** Diferenciada da pergunta sobre a fila vizinha mais rápida. Avalia a escolha da fila mais conveniente ao destino dentro das localidades; imagem retirada por não ilustrar esta regra. Base legal: art. 18.º, n.º 2.
