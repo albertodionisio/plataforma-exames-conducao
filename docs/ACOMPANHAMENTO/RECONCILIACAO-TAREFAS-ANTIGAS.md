@@ -82,7 +82,7 @@ Com autorização expressa do proprietário, a reserva DADOS-086 foi assumida po
 - **DADOS-025 / Exame 24:** as 25 associações de imagem e a referência ao script em `index.html` estão presentes. Em 09-12, a linha de estado em `data/exames/PENDENTE.md` foi corrigida para distinguir presença estrutural de validação visual. A confirmação visual continua adiada para o fecho de sinais; não houve alteração às imagens ou ao conteúdo.
 - **DADOS-084:** o estado «EM VALIDAÇÃO» com último sinal de 01-12 não reflecte os resultados CI registados no próprio bloco: 1.275 origens únicas, 25 perguntas por exame, determinismo, quotas e compatibilidade de tentativas antigas. A implementação e a validação automatizada estão concluídas segundo essa evidência; não confundir com a recuperação da sequência original do APK nem com a validação visual.
 - **DADOS-001:** o registo já inclui uma instrução explícita para não alterar tarefas/ficheiros reservados por outras sessões. As 25 imagens do Exame 2 estão presentes; a questão G13/Q13 e a classificação semântica continuam separadas. Não reabrir a integração das imagens.
-- **DADOS-002:** o próprio registo contém reconciliação de 03-12 a confirmar mapa existente, 25 perguntas e 25 imagens; a antiga nota «falta o mapa» está superada. As dúvidas de duplicação permanecem no âmbito DADOS-086.
+- **DADOS-002:** o registo confirma mapa existente, 25 perguntas e 25 imagens; a nota inicial «falta o mapa» está superada. A classificação de duplicações com E2/E4 foi concluída em DADOS-086; permanecem apenas dúvidas específicas de conteúdo e validação visual.
 - **DADOS-006:** 11/25 imagens associadas; as outras 14 referências de origem não devem ser apresentadas como 14 imagens já integradas. A associação/correspondência foi expressamente adiada para o final da Fase 2.
 - **DADOS-013 a DADOS-015 e DADOS-019 a DADOS-030:** os apontamentos mais recentes incluem várias alterações de perguntas, mas algumas linhas ainda dizem CI pendente apesar de haver registo posterior do run 47111948567 SUCCESS para alterações específicas. Não marcar o exame inteiro como concluído por isso: actualizar apenas a evidência do CI por alteração e manter dúvidas concretas (por exemplo E14Q5, E21Q21, E23Q8, E24Q20, E26Q1) até confirmação da respectiva execução no run indicado.
 
@@ -142,3 +142,8 @@ Esta passagem não declarou tarefas concluídas por inferência. A fase 1, a fas
 ### Fase 3.1 — base Firebase — concluída em 11/12/2026
 
 A etapa foi removida do Plano Mestre e registada em `HISTORICO-DE-CONCLUSAO.md`. Evidências: confirmação do proprietário de login Google e regras Firestore publicadas em 06/12; `Validar integração Firebase` run 48742349904 SUCCESS, incluindo os emuladores Authentication/Firestore e autenticação por telefone. GER-023, GER-037 e GER-035 continuam tarefas separadas e não foram encerradas por esta conclusão.
+
+
+## Adenda de estado — após conclusão DADOS-086 (11-12-2026)
+
+A DADOS-086 foi concluída, retirada de `data/exames/PENDENTE.md` e arquivada em `HISTORICO.md`. As referências antigas neste relatório que diziam que DADOS-086 estava activa, que nove grupos permaneciam por resolver ou que o ficheiro de pendências estava bloqueado são registos históricos da passagem anterior e ficam superadas. A GER-042 prossegue a reconciliação documental individual, preservando as reservas próprias de DADOS-034 e DADOS-039 e os adiamentos DADOS-079/080/082. Não se reabre a revisão pedagógica geral nem a classificação manual já concluída.
