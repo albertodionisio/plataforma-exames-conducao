@@ -601,3 +601,12 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - **Grupo 10 — E16Q2/E19Q11:** E16Q2 mantém a identificação do tráfego autorizado a avançar; E19Q11 avalia a conduta dos condutores que não receberam autorização, que devem aguardar a indicação dirigida ao seu sentido. A fotografia original foi preservada.
 - **Grupo 16 — E22Q15/E27Q17:** E22Q15 mantém a avaliação do posicionamento do veículo do seu lado da linha; E27Q17 avalia a proibição de transpor a linha longitudinal contínua dupla para ultrapassar. A imagem original foi preservada.
 - Os mapas dos Exames 3, 16, 19, 22, 27 e 30 foram actualizados. Não foram alteradas imagens. Os seis grupos restantes deste lote são 18, 19, 20, 22, 24 e 25. DADOS-086 continua EM CURSO até à sua resolução e validação integral.
+
+
+## DADOS-086 — diferenciação dos grupos 5, 10 e 16 (11-12-2026)
+
+- **Grupo 5 — E3Q24/E22Q16/E30Q16:** E3Q24 mantém a hierarquia entre agente e sinais luminosos; E22Q16 avalia a aproximação prudente à intersecção regulada; E30Q16 avalia o cumprimento seguro de uma ordem de paragem. As três fotografias originais foram preservadas. As perguntas avaliam competências distintas.
+- **Grupo 10 — E16Q2/E19Q11:** E16Q2 mantém a identificação do tráfego autorizado a avançar; E19Q11 avalia a conduta dos condutores que não receberam autorização, que devem aguardar a indicação dirigida ao seu sentido. A fotografia original foi preservada.
+- **Grupo 16 — E22Q15/E27Q17:** E22Q15 mantém a avaliação do posicionamento do veículo do seu lado da linha; E27Q17 avalia a proibição de transpor a linha longitudinal contínua dupla para ultrapassar. A imagem original foi preservada.
+- Os mapas dos Exames 3, 16, 19, 22, 27 e 30 foram actualizados. Não foram alteradas imagens nem sinais.
+- **Estado:** 22 grupos resolvidos; permanecem seis grupos deste lote por resolver/decidir: 18, 19, 20, 22, 24 e 25. A tarefa continua EM CURSO até à resolução e validação integral.
