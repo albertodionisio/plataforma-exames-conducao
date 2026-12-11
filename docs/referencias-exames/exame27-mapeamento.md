@@ -24,7 +24,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame27/` e associada
 | 12 | Sinalização e regras da via | O que indica o sinal de interesse turístico? | C | imagens/exame27/exame27_12.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 13 | Aplicação prática do sinal A59 — berma baixa à direita | C | `public/exames/exame27/exame27_13.jpg` | CORRIGIDO — grupo 23 | Reformulada para avaliar a condução segura perante a berma baixa: manter trajectória dentro da faixa e adaptar a velocidade. Orientação pedagógica de segurança, não nova prescrição legal. Imagem original preservada. |
 | 14 | Circulação e manobras | Devem utilizar os cintos de segurança os passageiros que viajam no veículo?? | C | imagens/exame27/exame27_14.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 15 | Não bloquear cruzamentos | O condutor tem prioridade num cruzamento, mas verifica que o trânsito à frente está parado e que poderá ficar imobilizado no meio da intersecção. Como deve proceder? | C | — | Reformulada — DADOS-086 | Diferenciada de E16Q10: avalia a proibição de entrar numa intersecção que ficará bloqueada, não a prioridade entre dois veículos. Imagem retirada por não mostrar congestionamento. Base legal: art. 38.º, n.º 5. |
+| 15 | Não bloquear cruzamentos | O condutor tem prioridade num cruzamento, mas verifica que o trânsito à frente está parado e que poderá ficar imobilizado no meio da intersecção. Como deve proceder? | C | — | Reformulada — DADOS-086 | Diferenciada de E16Q10: avalia a proibição de entrar numa intersecção que ficará bloqueada, não a prioridade entre dois veículos. Imagem ilustrativa original restaurada; a pergunta é resolvida pelo enunciado e pelas alternativas. Base legal: art. 38.º, n.º 5. |
 | 16 | Circulação e manobras | Dentro das localidades, é proibido parar ou estacionar? | B | imagens/exame27/exame27_16.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 17 | Proibição de transpor a linha longitudinal contínua dupla | Ao encontrar a linha longitudinal contínua dupla que separa os sentidos de trânsito, pode o condutor transpô-la para ultrapassar? | C | `public/exames/exame27/exame27_17.jpg` | Reformulada — grupo 16 | Avalia a decisão de não atravessar a marca para ultrapassar; E22Q15 avalia o posicionamento lateral perante a marcação. |
 | 18 | Comportamento, prevenção e segurança | Os direitos humanos:  | C | imagens/exame27/exame27_18.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
@@ -74,4 +74,7 @@ DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do 
 
 ## Diferenciação pedagógica DADOS-086 — 11-12-2026
 
-- **Pergunta 15:** Diferenciada de E16Q10: avalia a proibição de entrar numa intersecção que ficará bloqueada, não a prioridade entre dois veículos. Imagem retirada por não mostrar congestionamento. Base legal: art. 38.º, n.º 5.
+- **Pergunta 15:** Diferenciada de E16Q10: avalia a proibição de entrar numa intersecção que ficará bloqueada, não a prioridade entre dois veículos. Imagem ilustrativa original restaurada; a pergunta é resolvida pelo enunciado e pelas alternativas. Base legal: art. 38.º, n.º 5.
+
+
+**Nota editorial DADOS-086 (11-12-2026):** a imagem original de E27Q15 (`public/exames/exame27/exame27_15.jpg`) foi restaurada como ilustração, sem alterar a competência avaliada.
