@@ -75,3 +75,11 @@ A formulação anterior dizia «mais de 30 km/h», mas mantinha como correcta a 
 
 
 **Nota editorial DADOS-086 (11-12-2026):** a imagem original de E24Q6 (`public/exames/exame24/exame24_6.jpg`) foi restaurada como ilustração, sem alterar a nova competência avaliada.
+
+## Revisão pedagógica DADOS-025 — 11-12-2026
+
+- 19 explicações genéricas foram substituídas por justificações específicas para a regra, sinal ou comportamento avaliado.
+- Q5 foi fundamentada no art. 4.º, n.º 2: a colocação de obstáculos que embaraçam o trânsito é punida com multa de 1.000,00 MT.
+- Q21 foi reformulada para definir derrapagem como perda de aderência dos pneus que faz o veículo desviar-se da trajectória pretendida, sem depender de uma descrição tecnicamente imprecisa sobre velocidades diferentes das rodas.
+- Q2, Q11, Q14 e Q25 mantêm as referências legais já registadas; Q25 continua baseada no art. 50.º, n.º 1, al. d), sobre a proibição de parar/estacionar a menos de 5 m de passagens para peões e velocípedes.
+- O script de fluxo passou a incluir E24; CI pendente.
