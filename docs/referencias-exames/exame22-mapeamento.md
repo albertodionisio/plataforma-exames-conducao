@@ -66,3 +66,6 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 - Q18 corrigiu a grafia «Polícia»; Q25 foi fundamentada no art. 146.º, al. a), que classifica como média a contravenção de atirar ou abandonar objectos/substâncias na via.
 - Q14 (art. 41.º, n.º 3), Q19 (art. 24.º, n.º 1), Q20 (art. 102.º, n.º 4) e Q24 (art. 10.º, n.º 1) foram alinhadas com as disposições legais correspondentes.
 - O script de fluxo passou a incluir E22; CI pendente.
+
+
+**Actualização Q2/Q15 — 11-12-2026:** Q2 identifica especificamente o sinal G62; E28Q8 identifica G63, pelo que não são duplicações. Q15 foi clarificada para as duas linhas longitudinais contínuas, que não podem ser pisadas nem transpostas.
