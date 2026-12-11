@@ -143,3 +143,13 @@ Cada sessão deve proteger o trabalho já concluído, fazer verificações propo
 - `PENDENTE.md` e `data/exames/PENDENTE.md` continuam a ser a fonte de IDs, reservas, ficheiros protegidos e instruções detalhadas. O plano mestre não substitui o protocolo de reserva.
 - Após cada entrega, actualizar também `docs/ESTADO-ATUAL.md` quando os factos operacionais mudarem. Confirmar todas as alterações directamente no GitHub antes de informar o proprietário.
 
+
+
+## Validação automática do acompanhamento — GER-041
+
+Em cada push à `main`, o GitHub Actions executa:
+
+- `node scripts/testar-acompanhamento.js` — testes positivos e negativos do validador;
+- `node scripts/validar-acompanhamento.js` — verifica os documentos centrais, as oito fases, IDs activos duplicados, estados ausentes, tarefas concluídas ainda listadas como pendentes e referências do plano sem registo no histórico/pendências.
+
+Este controlo é apenas de consistência documental. Não actualiza nem fecha tarefas automaticamente, não altera reservas `EM CURSO` e não considera um commit de código como prova de conclusão. A sessão responsável continua obrigada a actualizar `PENDENTE.md`, `HISTORICO.md`, `PLANO-MESTRE.md` e o histórico de conclusão com evidências, no mesmo bloco de trabalho aplicável.
