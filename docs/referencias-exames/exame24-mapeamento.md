@@ -83,3 +83,6 @@ A formulação anterior dizia «mais de 30 km/h», mas mantinha como correcta a 
 - Q21 foi reformulada para definir derrapagem como perda de aderência dos pneus que faz o veículo desviar-se da trajectória pretendida, sem depender de uma descrição tecnicamente imprecisa sobre velocidades diferentes das rodas.
 - Q2, Q11, Q14 e Q25 mantêm as referências legais já registadas; Q25 continua baseada no art. 50.º, n.º 1, al. d), sobre a proibição de parar/estacionar a menos de 5 m de passagens para peões e velocípedes.
 - O script de fluxo passou a incluir E24; CI pendente.
+
+
+**Actualização Q22 — sinal turístico J80 (11-12-2026):** o enunciado identifica o símbolo H como hospital, distinguindo-o dos sinais turísticos J28 (reserva de caça) e J17 (reserva florestal).
