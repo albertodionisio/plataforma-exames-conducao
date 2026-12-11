@@ -1,3 +1,11 @@
+## Adenda — revisão progressiva da Fase 2 (11/12/2026)
+
+- A política de imagens ilustrativas foi registada em INSTRUCOES.md. As seis imagens removidas nas perguntas diferenciadas de DADOS-086 foram restauradas; é permitida reutilização entre exames diferentes, sem repetir a mesma imagem dentro de um exame.
+- Revisões pedagógicas efectuadas nos Exames 8–25: explicações genéricas foram substituídas por justificações específicas; corrigidos, entre outros, a classificação de contravenção no Exame 18, a interpretação de chuva no Exame 19, a hierarquia de sinais no Exame 21, a marca de cedência de passagem no Exame 22 e a definição de derrapagem no Exame 24.
+- DADOS-039/DADOS-045: comparação directa E38/E44 concluída sem duplicações; a dependência foi retirada.
+- O script testar-fluxo.js verifica o carregamento e a primeira imagem dos Exames 1–30, com testes dedicados para os Exames 2 e 5, e dos Exames 31–51.
+- `Validar acompanhamento` run 48789082434 SUCCESS. `Validar exames` run 48789082438 e `Validar integração Firebase` run 48789082461 ainda em execução na última consulta. Não declarar as alterações recentes totalmente validadas até ao fecho desses workflows.
+
 ## Adenda — reconciliação do Exame 5 (DADOS-006) — 11/12/2026
 
 - DADOS-006 foi assumida por ChatGPT-1 ao abrigo da autorização para reservas antigas. O Exame 5 mantém 25 perguntas, 11 imagens ilustrativas associadas e 14 imagens da extracção original ainda sem associação; estas 14 permanecem adiadas para a etapa final, sem remoção.
