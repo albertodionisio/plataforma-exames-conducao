@@ -20,3 +20,10 @@ Esta pasta é o ponto de continuidade entre conversas e sessões de trabalho.
 ## Branch e limites — decisão de 04/12/2026
 
 A única branch de trabalho é `main`. Não criar branches, PRs nem Preview; não fazer merges. As alterações aprovadas na `main` são publicadas automaticamente em produção Vercel. A branch antiga `feat/cache-dupla-estrada` fica preservada sem integração, por não conter código necessário. Não apagar branches sem autorização expressa. Activar ePay Live ou publicar regras Firebase reais continua a exigir autorização expressa.
+
+
+## Verificação automática — GER-041
+
+O workflow **Validar acompanhamento** executa em cada push à `main` e pode ser iniciado manualmente. Verifica a presença dos cinco documentos centrais, as oito fases, IDs duplicados nas listas activas, tarefas sem estado, tarefas concluídas ainda em pendências e referências do plano sem registo nas pendências/históricos.
+
+A verificação é deliberadamente não destrutiva: **não altera documentos, não fecha tarefas, não transfere reservas e não infere conclusão a partir de alterações de código**. Se falhar, corrigir os documentos com evidência, respeitando o proprietário de cada reserva, e voltar a publicar.
