@@ -35,6 +35,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Testes: `scripts/testar-cache.js` passou; `Validar exames` run [47323546307](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47323546307) SUCCESS (inclui fluxo completo, validador, estilo, duplicações e documentos); `Validar integração Firebase` run [47323546485](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47323546485) SUCCESS.
 - Vercel: deployment Production `dpl_5JvuBpo6QrmzVBe8L3LhCLU8WYYb`, commit `73fdd23`, READY; aliases de produção atribuídos.
 - Falta: validação funcional no navegador real, incluindo troca entre duas contas no mesmo dispositivo.
+- Actualização 2026-12-11: `scripts/testar-cache.js` passou a executar a lógica real de migração/cache com armazenamento simulado e duas contas (UID A e UID B) no mesmo perfil: migra legado para a primeira conta, remove chaves globais e prova que a segunda conta não lê histórico, tentativa nem último resultado da primeira. GitHub Actions `Validar cache ESTRADA` run [48728849212](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48728849212) SUCCESS. Continua pendente apenas a confirmação manual no navegador real com duas contas de teste.
 
 ## Interface (FE-)
 
