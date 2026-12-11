@@ -54,7 +54,7 @@
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
 | DADOS-086 | Fase 2 | Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK) | EM CURSO | data/exames/PENDENTE.md | 2026-12-11 (reconciliação do estado remoto: 70 candidatos automatizados classificados; 28 grupos de duplicação confirmada e 34 distinções/falsos posit |
 | FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM CURSO | PENDENTE.md | 2026-11-13 22:53 UTC+02 |
-| GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM CURSO | PENDENTE.md | 2026-11-13 14:09 UTC |
+| GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM CURSO | PENDENTE.md | 2026-12-11. |
 | GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
 | GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
