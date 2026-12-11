@@ -288,23 +288,21 @@ window.EXAMES[20] = [
     ],
     "correta": 2,
     "explicacao": "O sinal A19 adverte para a aproximação de um troço com congestionamento. O condutor deve adaptar a velocidade à intensidade do trânsito e preparar-se para abrandar ou parar, mantendo uma condução segura."
-  },  {
+  },
+  {
     "numero": 17,
-    "tema": "Comportamento e segurança do condutor",
+    "tema": "Atenção e segurança do condutor",
     "dificuldade": "média",
-    "enunciado": "Os jovens, têm mais possibilidades de ter acidentes rodoviários",
-    "imagem": {
-      "descricao": "Imagem original da pergunta 17 do Exame 20",
-      "src": "public/exames/exame20/exame20_17.jpg"
-    },
+    "enunciado": "Durante a marcha do automóvel, o condutor pretende utilizar um telemóvel ao ouvido para conversar. É permitido?",
+    "imagem": null,
     "opcoes": [
-      "Sim, devido à falta de reflexos.",
-      "Sim, a sua visão é mais reduzida.",
-      "Sim, normalmente fazem uma avaliação incorrecta dos riscos.",
-      "Não"
+      "Sim, desde que mantenha uma mão no volante.",
+      "Não; durante a marcha é proibido utilizar aparelhos radiotelefónicos, salvo os sistemas permitidos que não exijam manuseamento continuado.",
+      "Sim, se circular a baixa velocidade.",
+      "Sim, desde que a conversa seja breve."
     ],
-    "correta": 2,
-    "explicacao": "A avaliação incorrecta dos riscos pode levar a escolhas perigosas, como calcular mal a velocidade ou a distância e aceitar manobras arriscadas. A pergunta não atribui o risco a uma falta de reflexos ou a uma visão reduzida; destaca a importância de reconhecer os perigos antes de agir."
+    "correta": 1,
+    "explicacao": "O condutor deve manter a atenção na condução. A utilização manual de aparelhos radiotelefónicos durante a marcha é proibida; só são admitidos os sistemas previstos que não exijam manuseamento continuado."
   },
   {
     "numero": 18,
