@@ -249,3 +249,13 @@ As próximas entradas devem ser acrescentadas no topo desta secção, com data, 
 - Testes positivos/negativos e validação documental: GitHub Actions run [48729416388](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48729416388) SUCCESS.
 - Salvaguarda: o sistema não fecha tarefas nem transfere reservas automaticamente; o índice reflecte as fontes oficiais e a validação bloqueia incoerências. A conclusão de uma tarefa continua a exigir evidência e actualização explícita dos documentos de origem.
 
+
+
+## 2026-12-11 — Fase 2 / Tarefa 2.1 — DADOS-086 — Classificação manual de duplicações nos Exames 1–30 — CONCLUÍDA
+
+- Reconciliação manual dos candidatos semânticos dos Exames 1–30: 28 grupos de duplicação confirmada e 34 distinções/falsos positivos classificados; decisões e evidências preservadas em `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
+- Diferenciações dos seis grupos finais com enunciado, quatro alternativas, chave correcta e explicação pedagógica; mapas de rastreabilidade actualizados.
+- Imagens originais dos seis itens finais restauradas: seis removidas temporariamente, seis repostas, zero remoções mantidas. Reutilização permitida entre exames diferentes, nunca repetida dentro do mesmo exame.
+- CI: `Validar exames` run [48779967374](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779967374) SUCCESS; `Validar integração Firebase` run [48779967369](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779967369) SUCCESS; `Validar acompanhamento` run [48779976044](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779976044) SUCCESS; Pages build/deployment run [48779973486](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779973486) SUCCESS.
+- O par E17Q16/E25Q19 continua reservado à etapa final DADOS-079 de sinais/imagens, adiada por decisão do proprietário.
+- DADOS-086 retirada de `data/exames/PENDENTE.md`; a próxima prioridade é GER-042 (Tarefa 2.2).
