@@ -82,3 +82,5 @@ A pergunta 23 (painel de estacionamento para veículos de alta tonelagem, PDF p.
 
 
 **Actualização pedagógica Q17 — 11-12-2026:** a explicação da tabela de velocidade foi especificada: automóveis ligeiros de passageiros e mistos sem reboque — 60 km/h em localidades e 120 km/h fora, conforme art. 33.º, n.º 1. A semelhança automática com E20Q4/E20Q20 e E9Q8/Q14 decorre do formato comum das tabelas, mas as categorias de veículos e os limites são diferentes; não são perguntas duplicadas.
+
+**Actualização pedagógica Q7/Q19 — 11-12-2026:** Q7 deixou de sugerir uma hora exacta para conduzir após uma alcoolemia indicada e passou a avaliar a regra segura de que sono, café, banho frio e exercício não aceleram a eliminação do álcool; a pergunta não promete um tempo individual seguro. Fonte de apoio: NHTSA, manual DWI Detection and Standardized Field Sobriety Testing, secção de metabolismo do álcool. Q19 foi diferenciada das perguntas Q5/Q21 sobre postura e ajuste do banco: passou a avaliar especificamente a regulação dos espelhos e a redução de ângulos mortos.
