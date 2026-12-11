@@ -96,7 +96,10 @@ window.EXAMES[24] = [
     "tema": "Sinalização de perigo e segurança",
     "dificuldade": "média",
     "enunciado": "Após um acidente, o veículo fica imobilizado na faixa de rodagem e representa perigo para os outros utentes. Que deve fazer o condutor?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Imagem original da pergunta 6 do Exame 24",
+      "src": "public/exames/exame24/exame24_6.jpg"
+    },
     "opcoes": [
       "Manter todas as luzes apagadas para não distrair os outros condutores.",
       "Ligar as luzes de perigo para assinalar a imobilização perigosa.",
