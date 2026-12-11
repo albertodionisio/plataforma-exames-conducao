@@ -80,3 +80,6 @@ Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que
 
 
 **Ajuste da chave e distribuição — 11-12-2026:** a Q4 passou a ter a alternativa correcta na posição D, mantendo a distribuição A=7/B=6/C=6/D=6. O texto das quatro alternativas não foi alterado nesta operação de equilíbrio; a posição correcta continua a ser a imobilização obrigatória perante o sinal M2.
+
+
+**Refinamento E33Q13 — 11-12-2026:** a primeira alternativa de diferenciação (saída de parque) foi descartada após a auditoria identificar sobreposição com E32Q6. A pergunta passou a avaliar a cedência de passagem na entrada em auto-estrada por ramal devidamente sinalizado, nos termos do art. 39.º, n.º 1, al. b). A resposta mantém-se na posição B para preservar A=7/B=6/C=6/D=6.
