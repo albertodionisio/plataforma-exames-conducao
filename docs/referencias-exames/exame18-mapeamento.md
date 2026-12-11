@@ -51,3 +51,6 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 - Pergunta 3: a fotografia mostrava o sinal E37 (limite de peso por eixo múltiplo superior a 10 t); substituída pelo recorte vectorial E37 do PDF, página física 28, a 600 DPI.
 - Pergunta 9: fotografia preservada, porque o sinal A9 está combinado com um painel adicional «60 m» que não aparece junto do sinal no PDF; remover o painel faria perder a informação que distingue a resposta «paragem obrigatória a 60 metros».
 - Pergunta 12: fotografia do sinal de ponte estreita substituída pelo recorte vectorial A51 do PDF, página física 5, a 600 DPI.
+
+
+**Actualização pedagógica Q8 — 11-12-2026:** a explicação foi especificada para automóveis ligeiros de passageiros e mistos com reboque: 100 km/h fora das localidades, conforme art. 33.º, n.º 1. A semelhança com E15Q24 resulta do formato comum de perguntas de velocidade; E15Q24 trata de ligeiros sem reboque dentro das localidades (60 km/h), pelo que as competências e condições são distintas.
