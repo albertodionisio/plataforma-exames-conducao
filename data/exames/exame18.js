@@ -323,7 +323,7 @@ window.EXAMES[18] = [
       "Manter a condução sem ajustar a velocidade às condições da via."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Ligar as luzes de perigo para avisar os outros utentes da via. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Quando um obstáculo obriga a travar ou reduzir bruscamente, as luzes de perigo avisam os condutores que seguem atrás de uma situação anormal e ajudam a evitar uma colisão. Não substituem a redução da velocidade nem a condução prudente."
   },
   {
     "numero": 19,
