@@ -1,3 +1,11 @@
+## Adenda — conclusão da classificação manual de duplicações e retoma GER-042 — 11/12/2026
+
+- DADOS-086 foi concluída e retirada de `data/exames/PENDENTE.md`. Os seis grupos finais foram diferenciados, com enunciado, quatro alternativas, chave e explicação coerentes; as seis imagens ilustrativas removidas temporariamente foram restauradas.
+- Validações: `Validar exames` run 48779967374 SUCCESS; `Validar acompanhamento` run 48779976044 SUCCESS; `Validar integração Firebase` run 48779975903 SUCCESS; Pages build/deployment run 48779973486 SUCCESS.
+- A reutilização de imagens é permitida entre exames diferentes (até duas/três perguntas), nunca repetida dentro do mesmo exame. As imagens são ilustrações; a resolução depende do enunciado e das alternativas.
+- O par E17Q16/E25Q19 permanece adiado em DADOS-079, na integração final de sinais, por decisão anterior do proprietário.
+- GER-042 foi retomada como próxima tarefa da Fase 2. A reserva DADOS-086 deixou de bloquear a reconciliação de `data/exames/PENDENTE.md` e `HISTORICO.md`; permanecem válidas as reservas individuais ainda activas.
+
 
 ## Adenda — Fase 3.1 concluída — 11/12/2026
 
