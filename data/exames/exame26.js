@@ -239,7 +239,7 @@ window.EXAMES[26] = [
     "numero": 14,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal de interesse turístico?",
+    "enunciado": "O sinal turístico J28, que apresenta a figura de um antílope, indica:",
     "imagem": {
       "src": "public/sinais/J28-reserva-de-caca.png",
       "descricao": "Imagem original da pergunta 14 do Exame 26"
@@ -251,7 +251,7 @@ window.EXAMES[26] = [
       "Reserva de recreio e lazer."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Reserva de caça. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O sinal J28 identifica uma reserva de caça. A figura do animal é o símbolo distintivo que permite reconhecer esse local de interesse turístico."
   },
   {
     "numero": 15,
