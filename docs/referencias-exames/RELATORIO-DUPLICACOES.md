@@ -628,3 +628,10 @@ Foram revistas explicações das perguntas canónicas e das perguntas que contin
 - **Grupo 25:** E14Q24 passou a explicar que a competência avaliada é a apreciação dos riscos, e não uma suposta deficiência geral de reflexos ou visão. E20Q17 já apresentava explicação coerente.
 
 **Limite editorial:** a revisão das explicações não elimina as duplicações confirmadas dos grupos 18, 19, 20, 22, 24 e 25. As fotografias repetidas não sustentam uma segunda competência independente. Não foram criadas paráfrases para simular diferenciação nem alteradas as chaves desses grupos. Permanecem pendentes de decisão editorial fundamentada. A tarefa DADOS-086 continua EM CURSO.
+
+
+## DADOS-086 — acertos finais de coerência enunciado/opções/explicação (11-12-2026)
+
+- **E24Q6:** corrigido o lapso gramatical no enunciado («obriga a reduzir») e a opção B para explicitar a função de aviso das luzes de perigo. A chave B manteve-se. A opção C recebeu apenas correcção gramatical.
+- **E20Q17 e E14Q24:** explicações revistas para ensinar a avaliação dos riscos sem mencionar a letra da resposta nem atribuir genericamente aos jovens falta de reflexos ou visão.
+- Estas alterações não diferenciam as duplicações dos grupos 20 e 25; apenas corrigem a clareza e a qualidade pedagógica. Os grupos 18, 19, 20, 22, 24 e 25 permanecem pendentes.
