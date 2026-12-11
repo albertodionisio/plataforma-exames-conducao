@@ -1,5 +1,3 @@
-// Exame 27 — réplica do conteúdo extraído do APK; imagens pendentes.
-window.EXAMES = window.EXAMES || {};
 window.EXAMES[27] = [
   {
     "numero": 1,
@@ -29,11 +27,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 2 do Exame 27"
     },
     "opcoes": [
-        "Leve.",
-        "Média.",
-        "Grave.",
-        "Muito grave."
-      ],
+      "Leve.",
+      "Média.",
+      "Grave.",
+      "Muito grave."
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Grave. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -65,11 +63,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 4 do Exame 27"
     },
     "opcoes": [
-        "Seguir muito perto do camião para aproveitar o espaço que ele abre no trânsito.",
-        "Aumentar a distância para manter visibilidade e espaço de travagem.",
-        "Manter a mesma distância, mesmo quando a visibilidade fica reduzida e o trânsito abranda.",
-        "Mudar repetidamente de faixa para observar a estrada à frente do camião."
-      ],
+      "Seguir muito perto do camião para aproveitar o espaço que ele abre no trânsito.",
+      "Aumentar a distância para manter visibilidade e espaço de travagem.",
+      "Manter a mesma distância, mesmo quando a visibilidade fica reduzida e o trânsito abranda.",
+      "Mudar repetidamente de faixa para observar a estrada à frente do camião."
+    ],
     "correta": 1,
     "explicacao": "Um veículo pesado reduz a visibilidade da via à frente. Manter distância suficiente permite ver melhor, reagir e parar sem colisão. O condutor não deve seguir colado nem mudar de faixa sem segurança."
   },
@@ -101,11 +99,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 6 do Exame 27"
     },
     "opcoes": [
-        "Dando lhe a esquerda, se estão numa via de dois sentidos.",
-        "Pela direita ou pela esquerda, se estão numa via de dois sentidos.",
-        "Dando-lhes a direita, se estão numa via de dois sentidos.",
-        "Obrigatoriamente pela direita, se estão numa via de sentido único."
-      ],
+      "Dando lhe a esquerda, se estão numa via de dois sentidos.",
+      "Pela direita ou pela esquerda, se estão numa via de dois sentidos.",
+      "Dando-lhes a direita, se estão numa via de dois sentidos.",
+      "Obrigatoriamente pela direita, se estão numa via de sentido único."
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Dando-lhes a direita, se estão numa via de dois sentidos. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -155,11 +153,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 9 do Exame 27"
     },
     "opcoes": [
-        "Substituir o cinto nas colisões frontais.",
-        "Impedir qualquer movimento dos ocupantes em todos os acidentes.",
-        "Complementar o cinto e reduzir o impacto sobre os ocupantes.",
-        "Permitir dispensar o cinto em trajectos curtos."
-      ],
+      "Substituir o cinto nas colisões frontais.",
+      "Impedir qualquer movimento dos ocupantes em todos os acidentes.",
+      "Complementar o cinto e reduzir o impacto sobre os ocupantes.",
+      "Permitir dispensar o cinto em trajectos curtos."
+    ],
     "correta": 2,
     "explicacao": "O airbag é um sistema suplementar: trabalha em conjunto com o cinto de segurança e ajuda a reduzir o impacto sobre os ocupantes. Não substitui o cinto."
   },
@@ -245,11 +243,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 14 do Exame 27"
     },
     "opcoes": [
-        "Não, só é obrigatório para o condutor.",
-        "Só for a das localidades.",
-        "Sim, tanto os que ocupem o banco da frente como o da retaguarda.",
-        "Só os que ocupem o banco da frente."
-      ],
+      "Não, só é obrigatório para o condutor.",
+      "Só for a das localidades.",
+      "Sim, tanto os que ocupem o banco da frente como o da retaguarda.",
+      "Só os que ocupem o banco da frente."
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Sim, tanto os que ocupem o banco da frente como o da retaguarda. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -291,21 +289,21 @@ window.EXAMES[27] = [
   },
   {
     "numero": 17,
-    "tema": "Sinalização e regras da via",
+    "tema": "Proibição de transpor a linha longitudinal contínua dupla",
     "dificuldade": "média",
-    "enunciado": "Que deve fazer o condutor perante a marca rodoviária de cor branca?",
+    "enunciado": "Ao encontrar a linha longitudinal contínua dupla que separa os sentidos de trânsito, pode o condutor transpô-la para ultrapassar?",
     "imagem": {
       "src": "public/exames/exame27/exame27_17.jpg",
       "descricao": "Imagem original da pergunta 17 do Exame 27"
     },
     "opcoes": [
-      "Pisar ou transpor a linha.",
-      "Abrandar a marcha.",
-      "Circular à sua esquerda, quando a linha fizer a separação de sentidos de trânsito.",
-      "Transpor a linha sempre que não haja trânsito."
+      "Sim, se não vir veículos a aproximarem-se em sentido contrário.",
+      "Sim, desde que sinalize a manobra com antecedência.",
+      "Não; deve manter-se do seu lado e não atravessar a linha.",
+      "Sim, quando o veículo da frente circular muito devagar."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Circular à sua esquerda, quando a linha fizer a separação de sentidos de trânsito. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "A linha contínua dupla separa os sentidos de trânsito e não pode ser transposta nem utilizada para ultrapassar. A ausência de veículos em sentido contrário não elimina essa proibição."
   },
   {
     "numero": 18,
@@ -317,11 +315,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 18 do Exame 27"
     },
     "opcoes": [
-        "São universais, intransmissíveis e de reivindicação perante o estado.",
-        "São universais, naturais e de reivindicação.",
-        "São universais, individuais, inatos e de reivindicação.",
-        "São exclusivos de cidadãos adultos e nacionais."
-      ],
+      "São universais, intransmissíveis e de reivindicação perante o estado.",
+      "São universais, naturais e de reivindicação.",
+      "São universais, individuais, inatos e de reivindicação.",
+      "São exclusivos de cidadãos adultos e nacionais."
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. São universais, individuais, inatos e de reivindicação. A chave foi preservada para manter a correspondência com o exame de origem."
   },
@@ -407,11 +405,11 @@ window.EXAMES[27] = [
       "descricao": "Imagem original da pergunta 23 do Exame 27"
     },
     "opcoes": [
-        "Tem um tempo de reacção mais reduzido.",
-        "Tem o mesmo tempo de reacção que qualquer condutor.",
-        "Tem um tempo de reacção mais longo.",
-        "Tem um tempo de reacção normal."
-      ],
+      "Tem um tempo de reacção mais reduzido.",
+      "Tem o mesmo tempo de reacção que qualquer condutor.",
+      "Tem um tempo de reacção mais longo.",
+      "Tem um tempo de reacção normal."
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Tem um tempo de reacção mais longo. A chave foi preservada para manter a correspondência com o exame de origem."
   },
