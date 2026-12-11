@@ -25,7 +25,7 @@
 | DADOS-001 | Fase 2 | Exame 2 (grátis) | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-002 | Fase 2 | Exame 3 (grátis) | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-006 | Fase 2 | Exame 5 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-009 | Fase 2 | Exame 8 | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-009 | Fase 2 | Exame 8 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-010 | Fase 2 | Exame 9 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-011 | Fase 2 | Exame 10 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-012 | Fase 2 | Exame 11 | EM CURSO | data/exames/PENDENTE.md | — |
