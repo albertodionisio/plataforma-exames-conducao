@@ -216,3 +216,12 @@ As próximas entradas devem ser acrescentadas no topo desta secção, com data, 
 - O que foi concluído:
 - Evidência: commit, CI, Preview, teste ou confirmação do proprietário.
 - Documentos/IDs actualizados:
+
+
+## 2026-12-11 — DADOS-084 — Redistribuição global das 1.275 perguntas — CONCLUÍDA
+
+- Implementação presente na `main`: `data/exames/distribuicao-global.js` é carregado por `index.html`; os 51 ficheiros originais mantêm-se como fontes canónicas.
+- Testes automatizados `scripts/testar-distribuicao-global.js` ligados ao workflow `Validar exames`: 51 exames × 25 perguntas, 1.275 origens únicas, 25 perguntas por exame, quotas de imagens equilibradas, determinismo, objectos originais intactos e compatibilidade com tentativas antigas.
+- CI de referência: run [47092488058](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47092488058) SUCCESS.
+- Confirmação do proprietário: a versão apresentada na plataforma mostra a ordem global embaralhada, como pretendido; a ordem das perguntas dentro dos exames também está embaralhada. A confirmação visual complementa os testes de integridade e origem única.
+- O antigo apontamento de Preview/sem merge estava desactualizado: o script está efectivamente integrado e carregado na `main`. DADOS-084 retirada das pendências.
