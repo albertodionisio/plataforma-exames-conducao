@@ -26,3 +26,11 @@ Só foi aceite um recorte que correspondesse ao mesmo sinal e mantivesse o seu s
 - **E22Q16 — reformulada:** avalia a aproximação prudente a uma intersecção regulada, observando o agente e avançando apenas quando autorizado e em segurança (arts. 14.º, n.º 3, e 22.º, n.º 3). A imagem original do agente foi preservada.
 - **E30Q16 — reformulada:** avalia o cumprimento de uma ordem de paragem, com imobilização segura e espera por nova indicação (art. 14.º, n.º 3). A imagem original do agente foi preservada.
 - As três perguntas mantêm a situação visual do agente na intersecção, mas avaliam, respectivamente, hierarquia da sinalização, aproximação segura e cumprimento da ordem de paragem.
+
+
+## DADOS-086 — diferenciação do grupo 5
+
+- **E3Q24 — canónica:** mantém a hierarquia entre as ordens do agente e os sinais luminosos.
+- **E22Q16 — reformulada:** avalia a aproximação prudente a uma intersecção regulada, observando o agente e avançando apenas quando autorizado e em segurança. Imagem original preservada.
+- **E30Q16 — reformulada:** avalia o cumprimento de uma ordem de paragem, com imobilização segura e espera por nova indicação. Imagem original preservada.
+- As três perguntas mantêm o contexto visual do agente na intersecção, mas avaliam competências distintas.
