@@ -162,3 +162,6 @@ DADOS-039, cujo último sinal anterior era de 03/12/2026, foi assumida por ChatG
 
 
 **Actualização DADOS-002 — 11-12-2026:** a tarefa foi assumida por ChatGPT-1 ao abrigo da autorização para reservas antigas. O ficheiro de extracção original confirma 25 perguntas e o ficheiro actual contém 25 perguntas com quatro opções e chaves válidas. O mapa DADOS-079 foi ampliado com a rastreabilidade das 25 competências e bases normativas, distinguindo regras legais de recomendações gerais. A auditoria de duplicações DADOS-086 está concluída; o `Validar exames` run 48784132075 SUCCESS não apresenta candidatos semânticos envolvendo E3. Permanecem a validação visual e o teste funcional pelo proprietário.
+
+
+**Actualização DADOS-009 — 11-12-2026:** a tarefa foi assumida por ChatGPT-1. O ficheiro de extracção confirma 25 perguntas; o código actual tem 25 perguntas, quatro opções preenchidas em todas e 25 imagens existentes. O mapa já regista a resposta APK vs ESTRADA e as fontes. A auditoria automática não apresentou candidatos semânticos envolvendo E8 no run 48784132075 SUCCESS. O script de teste de fluxo foi actualizado para exercitar também o Exame 8, incluindo início, respostas, submissão, resultado e revisão; aguarda CI do novo commit e confirmação visual final.
