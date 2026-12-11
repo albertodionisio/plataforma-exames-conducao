@@ -83,3 +83,6 @@ Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que
 
 
 **Refinamento E33Q13 — 11-12-2026:** a primeira alternativa de diferenciação (saída de parque) foi descartada após a auditoria identificar sobreposição com E32Q6. A pergunta passou a avaliar a cedência de passagem na entrada em auto-estrada por ramal devidamente sinalizado, nos termos do art. 39.º, n.º 1, al. b). A resposta mantém-se na posição B para preservar A=7/B=6/C=6/D=6.
+
+
+**Refinamento E33Q13 — 11-12-2026:** a versão sobre entrada em auto-estrada foi descartada após a auditoria identificar sobreposição com E25Q12. A pergunta passou a avaliar a regra de recuo quando dois veículos não conseguem cruzar-se devido a obstáculo, incluindo a excepção nas vias de inclinação acentuada (art. 41.º, n.º 4). A chave permanece na posição B para preservar A=7/B=6/C=6/D=6.
