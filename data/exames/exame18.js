@@ -17,7 +17,7 @@ window.EXAMES[18] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Avaliar constantemente tudo que me rodeia. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Uma condução segura exige atenção contínua ao que acontece à frente, atrás e nas laterais do veículo. Observar o ambiente permite antecipar perigos e ajustar a velocidade ou a trajectória antes de surgir uma situação de risco."
   },
   {
     "numero": 2,
@@ -35,7 +35,7 @@ window.EXAMES[18] = [
       "É uma medida facultativa, sem influência na segurança."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Não, se para o fazer tiver que pisar ou transpor a linha contínua. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A linha longitudinal contínua não deve ser transposta nem pisada para efectuar uma ultrapassagem. Se a manobra exigir cruzar essa linha, o condutor deve aguardar por um local onde a ultrapassagem seja permitida e segura."
   },
   {
     "numero": 3,
@@ -53,7 +53,7 @@ window.EXAMES[18] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Trânsito proibido a veículos de peso por eixo múltiplo superior a 10t. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal proíbe a circulação de veículos cujo peso por eixo exceda 10 toneladas. O limite refere-se ao peso transmitido por cada eixo, não ao peso total do veículo."
   },
   {
     "numero": 4,
@@ -71,7 +71,7 @@ window.EXAMES[18] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Cadência de prioridade. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A marca rodoviária indica uma zona de cedência/prioridade. O condutor deve respeitar a ordem de passagem estabelecida pela sinalização e aproximar-se com prudência, sem presumir que pode avançar primeiro."
   },
   {
     "numero": 5,
@@ -89,7 +89,7 @@ window.EXAMES[18] = [
       "Só há perigo quando se formam poças."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Deve aumentar a distância de segurança para o veículo da frente. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A chuva reduz a aderência e pode aumentar a distância de travagem. Aumentar a distância para o veículo da frente dá mais espaço para reagir e parar sem colisão."
   },
   {
     "numero": 6,
@@ -107,7 +107,7 @@ window.EXAMES[18] = [
       "A carga pode ultrapassar os contornos do veículo."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. A carga deve estar arrumada por forma a que seja devidamente assegurada o equilíbrio do veículo. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Nos veículos de transporte de passageiros ou mistos, a carga deve ser arrumada e fixada de modo a preservar o equilíbrio do veículo. Uma carga mal distribuída pode alterar a estabilidade e comprometer a direcção e a travagem."
   },
   {
     "numero": 7,
@@ -125,7 +125,7 @@ window.EXAMES[18] = [
       "Tirar os feridos do veículo para verificar o seu estado."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Parar o veículo sem criar perigo e proteger a zona para evitar novos acidentes. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Perante um acidente, deve parar apenas num local seguro, proteger a zona para evitar novos acidentes e alertar os serviços de emergência. Só depois deve prestar auxílio dentro das suas capacidades, sem criar riscos adicionais."
   },
   {
     "numero": 8,
@@ -161,7 +161,7 @@ window.EXAMES[18] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Paragem obrigatória a 60 metros. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal anuncia uma paragem obrigatória mais adiante, a 60 metros. O condutor deve reduzir a velocidade e preparar-se para imobilizar o veículo no local indicado pelo sinal STOP, não no ponto onde está o aviso de distância."
   },
   {
     "numero": 10,
@@ -179,7 +179,7 @@ window.EXAMES[18] = [
       "Ao mesmo tempo com o pedal do acelerador."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Até o fundo, sem soltá-lo até que o veículo pare. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Num veículo com ABS, em travagem de emergência deve pressionar o pedal do travão firmemente até ao fundo e manter a pressão. O sistema regula a pressão nas rodas para evitar o bloqueio; não se deve bombear o pedal."
   },
   {
     "numero": 11,
@@ -197,7 +197,7 @@ window.EXAMES[18] = [
       "Pressionar o pedal de embraiagem e não acelerar dentro da curva."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Adaptar a velocidade, antes de entrar na curva. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A velocidade deve ser reduzida antes de entrar na curva. Entrar demasiado depressa pode exceder a aderência disponível; travagens ou movimentos bruscos durante a curva podem provocar perda de controlo."
   },
   {
     "numero": 12,
@@ -215,7 +215,7 @@ window.EXAMES[18] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ponte estreita. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal alerta para uma ponte estreita, onde o espaço pode não permitir o cruzamento simultâneo de veículos. O condutor deve aproximar-se com prudência e respeitar a prioridade e a sinalização existente."
   },
   {
     "numero": 13,
@@ -233,7 +233,7 @@ window.EXAMES[18] = [
       "Não altera a capacidade de condução nem o tempo de reacção."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Tensão mental diante de pressões ou exigências que ultrapassem os limites das suas próprias capacidades. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O stress é uma tensão mental que surge quando as exigências parecem ultrapassar os recursos ou capacidades da pessoa. Pode afectar a atenção, a tomada de decisões e a tolerância a situações de trânsito."
   },
   {
     "numero": 14,
@@ -251,7 +251,7 @@ window.EXAMES[18] = [
       "O consumo de combustível é menor."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Aumenta a probabilidade de ter um acidente. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A velocidade excessiva reduz o tempo disponível para detectar e reagir a um perigo e aumenta a distância necessária para parar. Por isso, eleva a probabilidade e a gravidade de um acidente."
   },
   {
     "numero": 15,
@@ -269,7 +269,7 @@ window.EXAMES[18] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Praticar uma condução defensiva. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Em tráfego intenso, a condução defensiva implica antecipar os movimentos dos outros, manter distância de segurança, evitar manobras bruscas e estar preparado para abrandar ou parar."
   },
   {
     "numero": 16,
@@ -287,7 +287,7 @@ window.EXAMES[18] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sinalização temporários de perigo. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Os sinais triangulares de perigo colocados em contexto temporário alertam para riscos ou alterações provisórias da via, como obras ou obstáculos. O condutor deve reduzir a velocidade e cumprir as indicações temporárias."
   },
   {
     "numero": 17,
@@ -305,7 +305,7 @@ window.EXAMES[18] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Passagem desnivelada para peões com rampas. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica uma passagem desnivelada para peões com rampas. Os peões devem utilizar essa passagem para atravessar sem entrar na faixa de rodagem; as rampas permitem o acesso sem escadas."
   },
   {
     "numero": 18,
@@ -341,7 +341,7 @@ window.EXAMES[18] = [
       "Prosseguir a marcha e deixar a situação sem sinalização."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Prevenir, alertar e socorrer. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Os princípios gerais do socorrismo são prevenir novos perigos, alertar os serviços de emergência e socorrer dentro da formação e das condições disponíveis. A segurança do local e do socorrista vem primeiro."
   },
   {
     "numero": 20,
@@ -359,7 +359,7 @@ window.EXAMES[18] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Transitar pelo lado direito, em relação ao seu sentido de marcha, a não ser que tal comprometa a sua segurança. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Em regra, os peões que circulam na faixa de rodagem devem seguir pelo lado direito relativamente ao seu sentido de marcha, excepto quando isso comprometa a sua segurança. Devem manter-se atentos ao trânsito e usar passeios sempre que existam."
   },
   {
     "numero": 21,
@@ -377,7 +377,7 @@ window.EXAMES[18] = [
       "Só quando haja grande intensidade de tráfego."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Nos cruzamentos ou entroncamentos de visibilidade reduzida. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A inversão do sentido de marcha é proibida em cruzamentos ou entroncamentos de visibilidade reduzida, porque o condutor pode não ver os veículos que se aproximam e bloquear ou surpreender o trânsito."
   },
   {
     "numero": 22,
@@ -389,13 +389,13 @@ window.EXAMES[18] = [
       "src": "public/exames/exame18/exame18_22.jpg"
     },
     "opcoes": [
-      "Contravenção média.",
       "Contravenção leve.",
+      "Contravenção média.",
       "Contravenção grave.",
       "É uma medida facultativa, sem influência na segurança."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Contravenção média. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O artigo 16.º, n.º 3, proíbe circular com qualquer parte do corpo fora do veículo. Como o n.º 4 prevê apenas multa e a infracção não está classificada como média ou grave, enquadra-se como contravenção leve, nos termos do artigo 141.º, n.º 2."
   },
   {
     "numero": 23,
@@ -413,7 +413,7 @@ window.EXAMES[18] = [
       "Utilizar os sinais sonoros para que o outro condutor pare."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Reduzir a velocidade ou parar, de modo a dar a passagem ao outro veículo. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Quando um obstáculo impede o cruzamento seguro, o condutor deve reduzir a velocidade ou parar para permitir a passagem do outro veículo, aplicando a regra de cedência prevista para a situação. Não deve forçar o cruzamento nem ocupar espaço insuficiente."
   },
   {
     "numero": 24,
@@ -431,7 +431,7 @@ window.EXAMES[18] = [
       "Consumir alguma substância psicotrópica como cannabis ou cocaína."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Não. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Não existe um truque que elimine rapidamente o álcool do organismo. Depois de absorvido, o álcool precisa de ser metabolizado pelo corpo; café, banho frio, exercício ou sono não aceleram esse processo. Não é seguro calcular uma hora de condução apenas por estimativa."
   },
   {
     "numero": 25,
@@ -449,6 +449,6 @@ window.EXAMES[18] = [
       "Usar o ar condicionado."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Conduzir por muito tempo sem parar para descansar. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Conduzir durante muito tempo sem pausas aumenta a fadiga, reduz a atenção e atrasa as reacções. Fazer pausas adequadas e só retomar a marcha quando estiver descansado ajuda a reduzir esse risco."
   }
 ];
