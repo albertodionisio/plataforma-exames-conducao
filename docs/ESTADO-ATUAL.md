@@ -2,7 +2,7 @@
 
 - GER-042 (Fase 2, Tarefa 2.2) foi reservada na `main` para a reconciliação das tarefas antigas, com autorização expressa do proprietário para assumir reservas sem actividade há mais de 24 horas.
 - GER-012: marca ESTRADA-JB alinhada no guia oficial; teste de nomenclatura reforçado; `Validar definições` run 48741418406 SUCCESS. Continua EM VALIDAÇÃO até confirmação visual final do proprietário.
-- FE-002: a confirmação visual de 05/12 cobre resultado, revisão e semáforo vermelho; o semáforo verde está coberto por teste/CSS, mas não foi confirmado visualmente pelo proprietário. O CI integral de exames run 48730679088 antecede a alteração de `app.js` da GER-035; o teste isolado do catálogo run 48734921726 passou. Continua EM VALIDAÇÃO.
+- FE-002: a confirmação visual de 05/12 cobre resultado, revisão e semáforo vermelho. O workflow `Validar exames` run 48734884485 SUCCESS, no commit `aacfeee`, executou novamente o fluxo integral após a alteração de `app.js`; testes e CSS confirmam o caminho de aprovação/verde. Falta apenas a confirmação visual do proprietário da luz verde. Continua EM VALIDAÇÃO.
 - DADOS-086 mantém a reserva recente de `data/exames/PENDENTE.md` e `HISTORICO.md`; esses ficheiros e os exames 1–30 não foram alterados nesta reconciliação.
 
 ## Adenda — catálogo imediato durante validação da subscrição — 11/12/2026
