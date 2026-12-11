@@ -4,6 +4,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
+## GER-041 — Limpar a marca de água do canto das imagens dos exames
+- Estado: EM CURSO — Claude-4 — 2026-12-11 16:20 UTC+02 — ficheiros: apenas as imagens `public/exames/exameN/exameN_K.jpg` com marca de água (lista no HISTORICO ao concluir) — último sinal: 2026-12-11 16:20 UTC+02
+- Pedido do dono (2026-12-10): deixar a branco (ou apagar) a marca de água do canto superior esquerdo, sem alterar mais nada nas imagens.
+- Cuidados: não tocar em perguntas, respostas, caminhos nem noutras imagens; antes/depois verificados visualmente.
+
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
 - Estado: AGUARDA O DONO — tudo o que se faz sem o APK está na `main` (manifesto, ícone novo da estrada, assetlinks, guia). Próximo passo: o dono gera o APK com `docs/android/GUIA-GERAR-APK.md` e envia a SHA-256 (Claude-4).
 - Pedido: decisões de `docs/android/ESTRATEGIA-EMPACOTAMENTO.md` aprovadas pelo dono (TWA, APK directo, `mz.estradajb.app`, orientação do ecrã).
