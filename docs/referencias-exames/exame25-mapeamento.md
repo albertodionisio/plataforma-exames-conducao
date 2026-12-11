@@ -74,3 +74,6 @@ Perguntas 4 (E65) e 16 (J40): imagem do APK (~440 px, com contorno desfocado e r
 ### Correcção pedagógica/jurídica E25Q13 — 03-12-2026
 
 O enunciado da fonte integrada estava incompleto («categoria ,»). Foi explicitada a categoria B, mantendo as alternativas e a chave C. A idade mínima de 18 anos corresponde ao art. 130.º, n.º 2, al. b), da republicação do Código da Estrada disponibilizada pelo INATRO.
+
+
+**Actualização pedagógica Q3 — 11-12-2026:** a marca na imagem assinala o fim da via de trânsito da esquerda. A opção foi clarificada para «Abrandar a marcha, se circula pela via de trânsito que termina», e a explicação indica a integração segura na via que continua, sem forçar a entrada.
