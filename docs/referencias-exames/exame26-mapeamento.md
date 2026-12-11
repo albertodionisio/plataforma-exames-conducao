@@ -79,3 +79,5 @@ A pergunta foi alterada da categoria B (18 anos), que repetia E25Q13, para a sub
 **Actualização Q11 — sinal do agente (11-12-2026):** a imagem mostra o braço direito levantado verticalmente, sinal de paragem do trânsito que vem de frente (Regulamento de Sinais de Trânsito, art. 9.º, al. a)). A chave foi corrigida de A («Avançar») para a opção A reescrita («Parar»), mantendo a posição da chave. O enunciado foi especificado para identificar o gesto.
 
 **Actualização Q20 — 11-12-2026:** a imagem mostra uma linha longitudinal contínua junto de uma descontínua. O enunciado passou a perguntar quando pode ser transposta; a resposta correcta exige que a linha descontínua esteja do lado do condutor e que a manobra seja permitida e segura.
+
+**Actualização Q14 — sinal turístico J28 (11-12-2026):** o enunciado identifica a figura do antílope e a explicação indica reserva de caça, distinguindo-a dos sinais J80 (hospital) e J17 (reserva florestal).
