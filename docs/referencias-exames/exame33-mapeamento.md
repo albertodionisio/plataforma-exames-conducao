@@ -70,3 +70,10 @@ Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que
 **Perguntas opcionais (decididas na DADOS-084, 2026-11-29):** P11, P18, P24 e P25 ficam sem imagem (regras gerais; a P24 depende da distância ao semáforo e não da sua indicação; a P25 não nomeia um sinal concreto). Motivo pergunta a pergunta em `docs/auditorias/sinais-exames-31-39.md`.
 
 **Nota de enunciado:** a P4 continua a dizer «sinal de paragem obrigatória». Na DADOS-079 (Exame 51, P14 e P24) a expressão passou a «o sinal da imagem». Cabe ao dono decidir se se faz o mesmo aqui.
+
+
+## Diferenciação de duplicações — DADOS-034 / 11-12-2026
+
+- **E33Q4** foi diferenciada de E39Q18. Deixou de testar a ordem de chegada quando todas as vias têm STOP (art. 39.º, n.º 3) e passou a avaliar a obrigação de imobilizar o veículo perante o sinal M2, mesmo sem trânsito visível. A imagem M2 original foi preservada.
+- **E33Q13** foi diferenciada de E39Q20. Deixou de testar a cedência na mudança de direcção à direita (art. 39.º, n.º 1, al. c)) e passou a testar a cedência de passagem ao sair de parque de estacionamento (art. 39.º, n.º 1, al. a)).
+- As duas perguntas mantêm quatro alternativas e uma única chave correcta; não foram alteradas as restantes 23 perguntas.
