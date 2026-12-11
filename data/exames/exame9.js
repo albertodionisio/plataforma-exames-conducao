@@ -139,7 +139,7 @@ window.EXAMES[9] = [
       "Motociclos com carro, dentro das localidades 60, fora das localidades 90."
     ],
     "correta": 2,
-    "explicacao": "Esta pergunta testa os limites de velocidade apresentados na fonte para motociclos com carro. A opção assinalada como correcta no APK é a C.",
+    "explicacao": "Os motociclos com carro lateral têm limite máximo de 50 km/h dentro das localidades e 70 km/h fora delas, nos termos da tabela do artigo 33.º, n.º 1. Se existir sinalização com limite inferior, prevalece o limite sinalizado.",
     "imagem": {
       "descricao": "Imagem original da pergunta 8 do Exame 9",
       "src": "public/exames/exame9/exame9_8.jpg"
@@ -247,7 +247,7 @@ window.EXAMES[9] = [
       "Ciclomotores e quadriciclos dentro das localidades, 40 e fora das localidades 55."
     ],
     "correta": 0,
-    "explicacao": "A opção A reproduz os valores de velocidade indicados como correctos na fonte do exame para ciclomotores e quadriciclos.",
+    "explicacao": "Para ciclomotores e quadriciclos, a tabela do artigo 33.º, n.º 1, fixa 40 km/h dentro das localidades e 45 km/h fora delas. Estes limites são específicos destas categorias e não devem ser confundidos com os dos motociclos.",
     "imagem": {
       "descricao": "Imagem original da pergunta 14 do Exame 9",
       "src": "public/exames/exame9/exame9_14.jpg"
