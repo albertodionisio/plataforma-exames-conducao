@@ -43,7 +43,7 @@ A reconciliação documental identificou quatro situações:
 - **DADOS-080:** integração portada e CI histórico aprovado, mas confirmação visual/correspondências J109 e G66 permanecem por validar. A tarefa está expressamente adiada e reservada; não executar agora.
 - **DADOS-082:** implementação e CI registados; validação visual adiada para o final da Fase 2. Não fechar como validação visual concluída nem executar agora.
 - **DADOS-084 — CONCLUÍDA em 11/12/2026:** a redistribuição está carregada na `main` por `index.html`; `scripts/testar-distribuicao-global.js` verifica 1.275 origens únicas, 25 perguntas por exame, quotas de imagens, determinismo e compatibilidade de tentativas antigas (CI run `47092488058` SUCCESS). O proprietário confirmou que a plataforma apresenta a ordem global e interna embaralhada como pretendido. A nota antiga de Preview/sem merge foi superada. Não confundir esta entrega com a integração final de sinais (DADOS-079/080/082).
-- **DADOS-086:** permanece EM CURSO. O CI mais recente consultado no estado operacional emitiu 71 pares candidatos nos Exames 1–30, incluindo pares já classificados; o relatório manual contém decisões anteriores e um grupo de sinais adiado. Não contar 71 como 71 duplicações por resolver. A lista final por decidir exige cruzamento individual entre o output actual e o relatório. Não reabrir nem repetir decisões já documentadas.
+- **DADOS-086 — CONCLUÍDA em 11/12/2026:** os 28 grupos confirmados e 34 distinções/falsos positivos foram classificados; os seis grupos finais foram diferenciados e validados no run 48779967374 SUCCESS. As seis imagens ilustrativas removidas temporariamente foram restauradas (6/6). O par E17Q16/E25Q19 permanece transferido para DADOS-079, adiada para o final da Fase 2. A reserva foi retirada de `data/exames/PENDENTE.md` e `HISTORICO.md`.
 
 ## Decisões transversais
 
@@ -69,7 +69,7 @@ Com autorização expressa do proprietário, a reserva DADOS-086 foi assumida po
 2. Corrigir a inconsistência DADOS-019 somente depois de confirmar o commit que introduziu a nota sobre `exame25.js`.
 3. Actualizar DADOS-025 quanto à presença das 25 associações de imagem, mantendo a validação visual pendente.
 4. Actualizar o estado de DADOS-084 para reflectir implementação e CI concluídos, preservando a ressalva sobre a ordem canónica e sem o confundir com sinais.
-5. Manter DADOS-086 em curso até a lista actual de candidatos estar reconciliada par a par com o relatório.
+5. DADOS-086 foi concluída e arquivada; não reabrir a classificação manual. Manter E17Q16/E25Q19 em DADOS-079, conforme o adiamento do proprietário.
 
 **Conclusão:** a auditoria identificou e documentou as divergências, mas não removeu em massa tarefas antigas. A actualização individual de entradas que ainda tenham reservas activas deve ocorrer quando as respectivas sessões as libertarem ou quando o proprietário autorizar expressamente a alteração. Nenhum conteúdo de exame foi modificado nesta reconciliação.
 
@@ -99,7 +99,7 @@ A entrada **DADOS-086** declara expressamente como ficheiros reservados `data/ex
 5. DADOS-013 a DADOS-030: substituir estados genéricos por critérios concretos e referências de CI que efectivamente cobrem a última alteração; não inferir conclusão integral de um exame a partir de um teste estrutural.
 6. Não alterar DADOS-034, DADOS-039, DADOS-079, DADOS-080, DADOS-082 ou DADOS-086 nesta limpeza; as reservas/adiamentos continuam vigentes.
 
-**Resultado desta passagem:** reconciliação individual mais precisa e lista exacta de correcções preparada. A actualização física do registo de tarefas antigas permanece bloqueada pela reserva explícita DADOS-086; não foi simulada como concluída.
+**Resultado desta passagem:** reconciliação individual mais precisa e lista exacta de correcções preparada. A actualização física do registo de tarefas antigas foi retomada após a conclusão DADOS-086; as entradas com reservas próprias, como DADOS-034 e DADOS-039, continuam protegidas.
 
 
 ## Terceira passagem — DADOS-020 a DADOS-031 (09-12-2026)
@@ -133,8 +133,8 @@ O proprietário autorizou expressamente a assunção de tarefas EM CURSO cujo ú
 
 - **GER-012:** reserva antiga assumida. O guia passou a identificar a marca ESTRADA-JB no título e na definição central; o teste dedicado verifica a marca exacta. Commit `73d087b5672190eec5a2bca0e77103c1ab1d918d`; `Validar definições` run 48741418406 SUCCESS e `Validar acompanhamento` run 48741418360 SUCCESS. A tarefa permanece EM VALIDAÇÃO até confirmação visual final do proprietário.
 - **FE-002:** reserva antiga assumida. O proprietário confirmou resultado, revisão e semáforo vermelho em 05/12. Após a alteração de `app.js`, o `Validar exames` run 48734884485 SUCCESS executou novamente `scripts/testar-fluxo.js` e passou no fluxo integral; o caminho de aprovação/verde também está coberto por testes e CSS. Falta apenas confirmação visual da luz verde pelo proprietário. A tarefa permanece EM VALIDAÇÃO.
-- **DADOS-034 e DADOS-039:** as reservas antigas foram identificadas, mas a actualização dos respectivos estados continua bloqueada porque DADOS-086, com actividade recente em 11/12, reserva o ficheiro inteiro `data/exames/PENDENTE.md` e `HISTORICO.md`. Não foram editados os exames 1–30, o relatório de duplicações, o script de auditoria, `data/exames/PENDENTE.md` nem `HISTORICO.md`.
-- **DADOS-086:** preservada sem alteração. Os nove grupos por resolver/decidir continuam sob responsabilidade da sessão activa.
+- **DADOS-034 e DADOS-039:** as reservas próprias destas tarefas continuam activas; não foram assumidas nem alterados os respectivos exames. A reserva geral DADOS-086 já foi libertada.
+- **DADOS-086:** concluída e arquivada em 11/12/2026; consultar o fecho em `HISTORICO.md` e `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
 
 Esta passagem não declarou tarefas concluídas por inferência. A fase 1, a fase 7 e a etapa 5.1 já estavam retiradas do plano e registadas no histórico de conclusão; não foram reintroduzidas.
 
