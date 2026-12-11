@@ -19,48 +19,48 @@ window.EXAMES[42] = [
   },
   {
     "numero": 2,
-    "tema": "Braço direito levantado verticalmente",
+    "tema": "Sinal manual de mudança de direcção para o lado do volante",
     "dificuldade": "fácil",
-    "enunciado": "Um agente está de frente para o trânsito e levanta verticalmente o braço direito, com a palma da mão voltada para a frente. O que significa?",
+    "enunciado": "Num veículo com o indicador de mudança de direcção avariado, o condutor pretende voltar para o lado do volante. Que sinal manual deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Acelerar para atravessar o cruzamento.",
-      "Paragem do trânsito da frente.",
-      "Avançar apenas para virar à esquerda.",
-      "Paragem dos peões."
+      "Estender horizontalmente o braço direito, com a palma voltada para o solo, e oscilar lentamente de cima para baixo.",
+      "Estender horizontalmente o braço do lado do volante, com a palma da mão voltada para a frente.",
+      "Estender o braço do lado do volante e oscilar de baixo para cima, com a palma voltada para o lado da mudança.",
+      "Estender horizontalmente o braço direito, com a palma da mão voltada para trás."
     ],
     "correta": 1,
-    "explicacao": "O braço direito levantado verticalmente, com a palma voltada para a frente, ordena a paragem do trânsito que vem de frente."
+    "explicacao": "Quando o indicador está avariado e o condutor pretende voltar para o lado do volante, deve estender horizontalmente o braço desse lado, com a palma voltada para a frente (Código da Estrada, art. 46.º, n.º 3, al. d))."
   },
   {
     "numero": 3,
-    "tema": "Braço esquerdo estendido para o lado",
+    "tema": "Sinal manual de mudança de direcção para o lado oposto ao volante",
     "dificuldade": "média",
-    "enunciado": "Um agente estende horizontalmente o braço esquerdo, do lado do trânsito a que o sinal se destina, com a palma voltada para a frente. Que ordem transmite?",
+    "enunciado": "Com o indicador de mudança de direcção avariado, o condutor pretende voltar para o lado oposto ao do volante. Qual é o sinal manual regulamentar?",
     "imagem": null,
     "opcoes": [
-      "Avançar para a frente.",
-      "Aproximar-se do passeio.",
-      "Paragem do trânsito de trás.",
-      "Virar obrigatoriamente à esquerda."
+      "Estender horizontalmente o braço do lado do volante, com a palma voltada para a frente.",
+      "Estender horizontalmente o braço direito, com a palma voltada para trás.",
+      "Estender horizontalmente o braço do lado do volante e oscilar de baixo para cima, com a palma voltada para o lado da mudança.",
+      "Estender horizontalmente o braço direito, com a palma voltada para o solo, e oscilar lentamente."
     ],
     "correta": 2,
-    "explicacao": "O braço esquerdo estendido horizontalmente do lado do trânsito, com a palma voltada para a frente, ordena a paragem do trânsito que vem da retaguarda."
+    "explicacao": "Para indicar a mudança para o lado oposto ao do volante, o condutor estende horizontalmente o braço do lado do volante e faz movimentos verticais repetidos de baixo para cima, com a palma voltada para o lado da mudança (art. 46.º, n.º 3, al. e))."
   },
   {
     "numero": 4,
-    "tema": "Paragem à frente e atrás",
+    "tema": "Sinal manual de redução da velocidade",
     "dificuldade": "média",
-    "enunciado": "O agente realiza simultaneamente os gestos de paragem previstos para o trânsito da frente e da retaguarda. O que determina?",
+    "enunciado": "Com os indicadores de mudança de direcção avariados, o condutor pretende reduzir a velocidade. Que sinal manual deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Paragem do trânsito da frente e da retaguarda.",
-      "Avanço simultâneo de todos os veículos.",
-      "Paragem apenas dos veículos pesados.",
-      "Autorização para os veículos atravessarem o cruzamento sem parar."
+      "Estender horizontalmente o braço direito, com a palma voltada para o solo, e oscilar lentamente de cima para baixo.",
+      "Estender horizontalmente o braço direito, com a palma voltada para trás.",
+      "Estender horizontalmente o braço do lado do volante, com a palma voltada para a frente.",
+      "Estender o braço direito e movê-lo repetidamente de trás para diante."
     ],
     "correta": 0,
-    "explicacao": "A combinação dos dois gestos de paragem determina que parem os veículos que se aproximam pela frente e pela retaguarda."
+    "explicacao": "Para indicar redução de velocidade, o condutor estende horizontalmente o braço direito com a palma voltada para o solo e faz movimentos lentos e repetidos de cima para baixo (art. 46.º, n.º 3, al. a))."
   },
   {
     "numero": 5,
@@ -79,18 +79,18 @@ window.EXAMES[42] = [
   },
   {
     "numero": 6,
-    "tema": "Avançar o trânsito da direita",
+    "tema": "Sinal manual de paragem do veículo",
     "dificuldade": "média",
-    "enunciado": "Numa intersecção, o agente pretende fazer avançar o trânsito que vem da direita. Que gesto deve utilizar?",
+    "enunciado": "Com os indicadores de mudança de direcção avariados, o condutor pretende parar o veículo. Que sinal manual deve fazer?",
     "imagem": null,
     "opcoes": [
-      "Braço esquerdo estendido horizontalmente, sem movimento.",
-      "Braço direito levantado, antebraço movido para a esquerda.",
-      "Ambos os braços levantados verticalmente.",
-      "Braço direito junto ao corpo, com a palma voltada para baixo."
+      "Estender horizontalmente o braço direito, com a palma voltada para o solo, e oscilar lentamente de cima para baixo.",
+      "Estender horizontalmente o braço direito, com a palma da mão voltada para trás.",
+      "Estender horizontalmente o braço do lado do volante, com a palma voltada para a frente.",
+      "Estender o braço do lado do volante e oscilar de baixo para cima."
     ],
     "correta": 1,
-    "explicacao": "Para fazer avançar o trânsito da direita, o agente levanta o braço direito e move o antebraço da direita para a esquerda, com a palma voltada para a esquerda."
+    "explicacao": "Para indicar que vai parar, o condutor estende horizontalmente o braço direito com a palma da mão voltada para trás (art. 46.º, n.º 3, al. c))."
   },
   {
     "numero": 7,
