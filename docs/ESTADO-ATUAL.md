@@ -1,3 +1,9 @@
+## Adenda — reconciliação do Exame 5 (DADOS-006) — 11/12/2026
+
+- DADOS-006 foi assumida por ChatGPT-1 ao abrigo da autorização para reservas antigas. O Exame 5 mantém 25 perguntas, 11 imagens ilustrativas associadas e 14 imagens da extracção original ainda sem associação; estas 14 permanecem adiadas para a etapa final, sem remoção.
+- O script de fluxo contém a verificação do Exame 5; `Validar exames` run 48785115855 SUCCESS inclui o teste de fluxo actualizado. A confirmação visual do proprietário no Preview Android continua pendente.
+- Q13 mantém a dúvida de categoria da carta sem inferir a resposta; não inventar dados ausentes da fonte.
+
 ## Adenda — reconciliação do Exame 8 (DADOS-009) — 11/12/2026
 
 - DADOS-009 foi assumida por ChatGPT-1 ao abrigo da autorização para reservas antigas. A extracção APK e o código ESTRADA contêm 25 perguntas cada; todas têm quatro alternativas preenchidas e chave válida.
