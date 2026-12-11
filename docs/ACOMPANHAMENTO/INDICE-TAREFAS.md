@@ -52,7 +52,7 @@
 | DADOS-079 | Fase 2 | Auditoria de correspondência e qualidade dos sinais nos Exames 1–30 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
-| DADOS-086 | Fase 2 | Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK) | EM CURSO | data/exames/PENDENTE.md | 2026-12-11 (reconciliação do estado remoto: 70 candidatos automatizados classificados; 28 grupos de duplicação confirmada e 34 distinções/falsos posit |
+| DADOS-086 | Fase 2 | Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK) | EM CURSO | data/exames/PENDENTE.md | 2026-12-11 (lote autorizado concluído nos grupos 5, 10 e 16; permanecem por resolver neste lote os grupos 18, 19, 20, 22, 24 e 25. O par E14Q24/E20Q17 |
 | FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
