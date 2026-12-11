@@ -712,3 +712,19 @@ As explicações de velocidade em E9Q8/Q14, E17Q17, E18Q8 e E20Q4/Q12/Q20 foram 
 - O CI encontrou E26Q11/E28Q9 com enunciado e opções idênticos. A comparação visual mostrou gestos distintos: E26Q11 (braço direito vertical) ordena parar o trânsito da frente; E28Q9 (braço esquerdo horizontal) ordena parar o trânsito da retaguarda. Os enunciados foram especificados para identificar cada gesto e E26Q11 teve a chave corrigida conforme art. 9.º, al. a), do Regulamento de Sinais de Trânsito.
 - E27Q7 (paragem frente e retaguarda), E29Q16 (paragem frente) e E23Q16 (avançar trânsito da direita) tiveram as explicações alinhadas com as alíneas correspondentes do art. 9.º.
 - A reutilização da fotografia do gesto de paragem à frente em E26Q11 e E29Q16 ocorre em exames diferentes e com alternativas/enquadramento distintos; não é duplicação por si só.
+
+
+## Revisão de candidatos semânticos adicionais do CI — 11-12-2026
+
+Foram resolvidos ou classificados os seguintes candidatos:
+
+- **E9Q21/E11Q13:** E9 pergunta qual manobra o sinal proíbe (inversão de marcha); E11 passou a perguntar a categoria do sinal (proibição).
+- **E29Q2/E30Q5:** sinais diferentes — E51 (paragem e estacionamento proibidos) versus sinal de estacionamento proibido. Os enunciados passaram a identificar cada sinal.
+- **E22Q2/E28Q8:** G62 versus G63; os enunciados passaram a identificar os códigos dos sinais.
+- **E22Q15/E26Q20:** duas linhas contínuas versus linha contínua junto de descontínua; perguntas e respostas passaram a descrever cada marca de forma específica.
+- **E21Q23/E27Q22:** a primeira pergunta mantém a conduta quando não se sabe prestar auxílio; a segunda passou a avaliar quando é justificável mover uma vítima grave (apenas perante perigo imediato).
+- **E24Q25/E27Q16:** a primeira mantém a distância mínima de 5 m de passagens para peões/velocípedes; a segunda passou a avaliar o posicionamento paralelo e no sentido do fluxo ao parar/estacionar (art. 56.º, n.º 4).
+- **E10Q18/E39Q14:** E10 mantém a cedência na entrada da rotunda; E39 passou a avaliar o uso do indicador direito para sair da rotunda (art. 23.º, n.º 1).
+- **E5Q5/E31Q16:** E5 mantém a precaução antes de travagem brusca; E31 passou a avaliar controlo de velocidade em descida longa com travão motor.
+
+Os enunciados foram tornados específicos quando o mesmo molde genérico aparecia associado a sinais ou situações diferentes. As alterações mantêm 25 perguntas por exame e quatro alternativas.
