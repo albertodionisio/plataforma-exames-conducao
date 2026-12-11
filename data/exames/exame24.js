@@ -65,11 +65,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_4.jpg"
     },
     "opcoes": [
-        "Conduzir com maior velocidade.",
-        "Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente.",
-        "Só é importante dentro das localidades para ver os peões que se propõem a atravessar a via e também toda a sinalização envolvente.",
-        "Que o condutor observe apenas o veículo que segue à sua frente."
-      ],
+      "Conduzir com maior velocidade.",
+      "Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente.",
+      "Só é importante dentro das localidades para ver os peões que se propõem a atravessar a via e também toda a sinalização envolvente.",
+      "Que o condutor observe apenas o veículo que segue à sua frente."
+    ],
     "correta": 1,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -93,21 +93,18 @@ window.EXAMES[24] = [
   },
   {
     "numero": 6,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Sinalização de perigo e segurança",
     "dificuldade": "média",
-    "enunciado": "Perante um obstáculo imprevisto que obriga a reduzir subitamente a velocidade, o condutor deve:",
-    "imagem": {
-      "descricao": "Imagem original da pergunta 6 do Exame 24",
-      "src": "public/exames/exame24/exame24_6.jpg"
-    },
+    "enunciado": "Após um acidente, o veículo fica imobilizado na faixa de rodagem e representa perigo para os outros utentes. Que deve fazer o condutor?",
+    "imagem": null,
     "opcoes": [
-        "Sinalizar a situação utilizando os máximos e médios alternadamente.",
-        "Ligar as luzes de perigo para avisar os outros utentes da via.",
-        "Ligar as luzes de presença para avisar os outros utentes da via.",
-        "Desligar todas as luzes e continuar a marcha normalmente."
-      ],
+      "Manter todas as luzes apagadas para não distrair os outros condutores.",
+      "Ligar as luzes de perigo para assinalar a imobilização perigosa.",
+      "Utilizar apenas os máximos, de forma contínua.",
+      "Ligar apenas as luzes de presença, mesmo que o veículo represente perigo."
+    ],
     "correta": 1,
-    "explicacao": "As luzes de perigo assinalam aos outros condutores que existe uma situação inesperada e que o veículo está a reduzir subitamente a velocidade. A sua finalidade é alertar os outros utentes, não melhorar a visibilidade do próprio condutor."
+    "explicacao": "Quando uma imobilização forçada por acidente ou avaria representa perigo para os demais utentes, devem ser ligadas as luzes de perigo. A sinalização alerta quem se aproxima para a situação anormal e reduz o risco de colisão."
   },
   {
     "numero": 7,
@@ -119,11 +116,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_7.jpg"
     },
     "opcoes": [
-        "Não ultrapassar os 30 km em zonas urbanas.",
-        "Ajustar a velocidade e a trajectória de forma a evitar acidentes.",
-        "Não efectuar manobras que possam colocar em perigo, independentemente dos outros condutores.",
-        "Circular sempre a 40 km/h para evitar ser surpreendido por algum perigo."
-      ],
+      "Não ultrapassar os 30 km em zonas urbanas.",
+      "Ajustar a velocidade e a trajectória de forma a evitar acidentes.",
+      "Não efectuar manobras que possam colocar em perigo, independentemente dos outros condutores.",
+      "Circular sempre a 40 km/h para evitar ser surpreendido por algum perigo."
+    ],
     "correta": 1,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ajustar a velocidade e a trajectória de forma a evitar acidentes. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -137,11 +134,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_8.jpg"
     },
     "opcoes": [
-        "O poder que o Homem tem de dominar a ciência e a técnica.",
-        "A condução de veículos automóveis por longos períodos de tempo.",
-        "O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento.",
-        "A faculdade de num cruzamento não sinalizado, avançar sem observar a regra de prioridade."
-      ],
+      "O poder que o Homem tem de dominar a ciência e a técnica.",
+      "A condução de veículos automóveis por longos períodos de tempo.",
+      "O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento.",
+      "A faculdade de num cruzamento não sinalizado, avançar sem observar a regra de prioridade."
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -155,11 +152,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_9.jpg"
     },
     "opcoes": [
-        "É aconselhável tomar bastante substâncias estimulantes para ficar acordado.",
-        "Deve dormir mais horas para conduzir.",
-        "Não se encontra em perfeitas condições para conduzir.",
-        "O seu estado não tem influência na condução"
-      ],
+      "É aconselhável tomar bastante substâncias estimulantes para ficar acordado.",
+      "Deve dormir mais horas para conduzir.",
+      "Não se encontra em perfeitas condições para conduzir.",
+      "O seu estado não tem influência na condução"
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Não se encontra em perfeitas condições para conduzir. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -209,11 +206,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_12.jpg"
     },
     "opcoes": [
-        "Errado.",
-        "Certo.",
-        "Depende do clima.",
-        "Certo, em todas as situações e sem necessidade de observar a via."
-      ],
+      "Errado.",
+      "Certo.",
+      "Depende do clima.",
+      "Certo, em todas as situações e sem necessidade de observar a via."
+    ],
     "correta": 1,
     "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Certo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
@@ -227,11 +224,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_13.jpg"
     },
     "opcoes": [
-        "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças após a colisão.",
-        "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites e independentemente da apólice.",
-        "Os danos pessoais e materiais causados a terceiros, dentro dos limites legais da cobertura.",
-        "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente e sem prova de responsabilidade."
-      ],
+      "Apenas os danos no próprio veículo seguro, incluindo reparações e substituição de peças após a colisão.",
+      "Os danos próprios do veículo e todos os prejuízos do seu condutor, sem limites e independentemente da apólice.",
+      "Os danos pessoais e materiais causados a terceiros, dentro dos limites legais da cobertura.",
+      "Qualquer prejuízo sofrido pelo proprietário, mesmo sem relação com o acidente e sem prova de responsabilidade."
+    ],
     "correta": 2,
     "explicacao": "A cobertura obrigatória protege terceiros lesados pelos danos pessoais e materiais causados pelo veículo segurado. Danos próprios e protecção dos ocupantes podem depender de coberturas facultativas contratadas à parte."
   },
@@ -335,11 +332,11 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_19.jpg"
     },
     "opcoes": [
-        "São forças que actuam no mesmo sentido e se acumulam uma à outra.",
-        "Só depende do raio da trajectória não tendo a velocidade nenhuma influência.",
-        "São forças que actuam em sentido contrário uma em relação à outra.",
-        "São forças que só ocorrem quando o veículo vai em linha recta."
-      ],
+      "São forças que actuam no mesmo sentido e se acumulam uma à outra.",
+      "Só depende do raio da trajectória não tendo a velocidade nenhuma influência.",
+      "São forças que actuam em sentido contrário uma em relação à outra.",
+      "São forças que só ocorrem quando o veículo vai em linha recta."
+    ],
     "correta": 2,
     "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. São forças que actuam em sentido contrário uma em relação à outra. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
   },
