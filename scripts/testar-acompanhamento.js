@@ -10,6 +10,7 @@ const task="## GER-041 — Teste\n- Estado: EM CURSO — Teste — 2026-12-11 �
 put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\nGER-041\n");put("PENDENTE.md",task);put("data/exames/PENDENTE.md","# Pendências de dados\n");put("HISTORICO.md","# Histórico\n");put("docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md",completed);
 let r=run();if(r.status!==0)throw Error("Caso válido falhou:\n"+r.stdout+r.stderr);
 put("data/exames/PENDENTE.md",task);r=run();if(r.status===0||!r.stderr.includes("ID duplicado"))throw Error("Não detectou ID duplicado.");
+put("data/exames/PENDENTE.md","# Pendências\\n## GER-042 — Teste superado\\n- Estado: SUPERADA\\n");r=run();if(r.status===0||!r.stderr.includes("marcada SUPERADA"))throw Error("Não detectou tarefa superada ainda nas pendências.");
 put("data/exames/PENDENTE.md","# Pendências de dados\n");put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases.replace("# Fase 8 — Fase 8","")+"\nGER-041\n");r=run();if(r.status===0||!r.stderr.includes("Fase 8"))throw Error("Não detectou fase em falta.");
 put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\n## Tarefa 2.3 — Teste\n**Estado: CONCLUÍDA E VALIDADA.**\n");
 r=run();if(r.status===0||!r.stderr.includes("Etapa concluída continua no plano activo"))throw Error("Não detectou tarefa concluída ainda no plano activo.");
