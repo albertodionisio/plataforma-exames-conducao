@@ -15,7 +15,7 @@ for(const rel of ["PENDENTE.md","data/exames/PENDENTE.md"])for(const t of sectio
  if(!/^- Estado:\s*.+/m.test(t.body))errors.push(t.id+": estado não declarado em "+rel);
  if(/^- Estado:\s*CONCLU[IÍ]DA\b/im.test(t.body))errors.push(t.id+" continua em PENDENTE mas está marcada CONCLUÍDA");
 }
-function historyPhaseNumbers(s){return [...s.matchAll(/^## .*?Fase (\d+) .*?CONCLU[IÍ]D[AO]/gmi)].map(m=>+m[1]);}
+function historyPhaseNumbers(s){return [...s.matchAll(/^## .*?Fase (\d+) — .*?CONCLU[IÍ]D[AO]/gmi)].map(m=>+m[1]);}
 const plan=docs["docs/ACOMPANHAMENTO/PLANO-MESTRE.md"],phases=[...plan.matchAll(/^# Fase (\d+) —/gm)].map(m=>+m[1]);
 if(phases.length===0)errors.push("Plano mestre sem fases activas.");
 for(let i=0;i<phases.length;i++){
