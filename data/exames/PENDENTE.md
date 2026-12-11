@@ -694,3 +694,12 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **Grupo 16 — E22Q15/E27Q17: CORRIGIDO.** E22Q15 mantém-se sobre o posicionamento do veículo do seu lado da linha. E27Q17 passou a avaliar a proibição de transpor a linha longitudinal contínua dupla para ultrapassar. A imagem original da marcação foi preservada; as perguntas avaliam decisões diferentes perante a mesma marca.
 - Não foram criadas imagens nem alteradas imagens existentes. As quatro reformulações mantêm quatro alternativas e uma chave correcta; os mapas dos Exames 3, 16, 19, 22, 27 e 30 foram actualizados.
 - **Restantes seis grupos deste lote:** 18, 19, 20, 22, 24 e 25. DADOS-086 permanece EM CURSO.
+
+
+### Revisão pedagógica das explicações — grupos 5, 10, 16, 18, 19, 20, 22, 24 e 25 (11-12-2026)
+
+- Foram melhoradas e verificadas explicações nos ficheiros dos Exames 14, 16, 18, 19, 22, 24, 26, 27 e 30.
+- E16Q2, E19Q9, E26Q16, E22Q15, E18Q18, E24Q6, E30Q4, E30Q24, E16Q10, E27Q15 e E14Q24 deixaram de apresentar explicações genéricas/de auditoria e passaram a justificar a resposta assinalada com raciocínio aplicável à situação.
+- E3Q16, E19Q11, E22Q16, E27Q17 e E30Q16 foram também conferidas; as explicações existentes estão coerentes com a respectiva chave.
+- A revisão não altera o estado das duplicações: os grupos 18, 19, 20, 22, 24 e 25 continuam confirmados como duplicações sem uma competência alternativa sustentada pelas imagens. Não foram alteradas perguntas, alternativas, chaves ou imagens nesses seis grupos.
+- A revisão das explicações foi registada em docs/referencias-exames/RELATORIO-DUPLICACOES.md. DADOS-086 permanece EM CURSO. A validação CI dos commits de conteúdo/documentação ainda está em execução e será confirmada antes de qualquer conclusão.
