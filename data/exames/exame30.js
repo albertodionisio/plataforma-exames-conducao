@@ -89,7 +89,7 @@ window.EXAMES[30] = [
       "Paragem proibida."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Estacionamento proibido. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O sinal circular azul com uma faixa vermelha diagonal proíbe o estacionamento. Distingue-se do sinal E51, que proíbe simultaneamente a paragem e o estacionamento."
   },
   {
     "numero": 6,
