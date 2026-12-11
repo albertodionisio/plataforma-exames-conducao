@@ -133,7 +133,8 @@ O proprietário autorizou expressamente a assunção de tarefas EM CURSO cujo ú
 
 - **GER-012:** reserva antiga assumida. O guia passou a identificar a marca ESTRADA-JB no título e na definição central; o teste dedicado verifica a marca exacta. Commit `73d087b5672190eec5a2bca0e77103c1ab1d918d`; `Validar definições` run 48741418406 SUCCESS e `Validar acompanhamento` run 48741418360 SUCCESS. A tarefa permanece EM VALIDAÇÃO até confirmação visual final do proprietário.
 - **FE-002:** reserva antiga assumida. O proprietário confirmou resultado, revisão e semáforo vermelho em 05/12. Após a alteração de `app.js`, o `Validar exames` run 48734884485 SUCCESS executou novamente `scripts/testar-fluxo.js` e passou no fluxo integral; o caminho de aprovação/verde também está coberto por testes e CSS. Falta apenas confirmação visual da luz verde pelo proprietário. A tarefa permanece EM VALIDAÇÃO.
-- **DADOS-034 e DADOS-039:** as reservas próprias destas tarefas continuam activas; não foram assumidas nem alterados os respectivos exames. A reserva geral DADOS-086 já foi libertada.
+- **DADOS-034:** a reserva própria continua activa; não foi assumida nem alterado o Exame 33.
+- **DADOS-039:** reserva antiga assumida por ChatGPT-1 em 11/12/2026 ao abrigo da autorização do proprietário. No Exame 38 foram corrigidas 12 chaves incoerentes, diferenciada E38Q10 de E32Q22, diferenciadas E38Q16/Q17 e alinhada a opção de Q5 com a autorização legal para cortejos. Mantêm-se por resolver a sobreposição com seis perguntas do Exame 44 (DADOS-045), CI dos commits finais e teste funcional do proprietário.
 - **DADOS-086:** concluída e arquivada em 11/12/2026; consultar o fecho em `HISTORICO.md` e `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
 
 Esta passagem não declarou tarefas concluídas por inferência. A fase 1, a fase 7 e a etapa 5.1 já estavam retiradas do plano e registadas no histórico de conclusão; não foram reintroduzidas.
@@ -147,3 +148,8 @@ A etapa foi removida do Plano Mestre e registada em `HISTORICO-DE-CONCLUSAO.md`.
 ## Adenda de estado — após conclusão DADOS-086 (11-12-2026)
 
 A DADOS-086 foi concluída, retirada de `data/exames/PENDENTE.md` e arquivada em `HISTORICO.md`. As referências antigas neste relatório que diziam que DADOS-086 estava activa, que nove grupos permaneciam por resolver ou que o ficheiro de pendências estava bloqueado são registos históricos da passagem anterior e ficam superadas. A GER-042 prossegue a reconciliação documental individual, preservando as reservas próprias de DADOS-034 e DADOS-039 e os adiamentos DADOS-079/080/082. Não se reabre a revisão pedagógica geral nem a classificação manual já concluída.
+
+
+## Adenda — assunção e revisão de DADOS-039 (11-12-2026)
+
+DADOS-039, cujo último sinal anterior era de 03/12/2026, foi assumida por ChatGPT-1 ao abrigo da autorização expressa do proprietário para retomar reservas antigas. A revisão do Exame 38 identificou 12 chaves incorrectas face às opções e explicações; as chaves foram corrigidas, as opções de Q10/Q11/Q18 reposicionadas para manter A=6/B=7/C=6/D=6, Q5 foi alinhada com a autorização de cortejos (art. 5.º, n.º 1), a sobreposição E38Q10/E32Q22 foi eliminada e a repetição E38Q16/E38Q17 foi diferenciada. O trabalho continua em validação; a sobreposição com o Exame 44 continua sob DADOS-045 e não foi alterada.
