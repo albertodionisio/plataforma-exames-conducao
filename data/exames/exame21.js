@@ -365,7 +365,7 @@ window.EXAMES[21] = [
     "numero": 21,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "A luz indicadora de mudança de direcção à direita accionada ao iniciar uma ultrapassagem, só deve ser ligada...",
+    "enunciado": "Antes de iniciar uma ultrapassagem e mudar para a via de trânsito adjacente, quando deve o condutor ligar o indicador de direcção?",
     "imagem": {
       "descricao": "Imagem original da pergunta 21 do Exame 21",
       "src": "public/exames/exame21/exame21_21.jpg"
@@ -377,7 +377,7 @@ window.EXAMES[21] = [
       "Só depois de percorrer uma distância de 500 metros."
     ],
     "correta": 2,
-    "explicacao": "A luz indicadora deve ser accionada antes de iniciar a mudança de via, com antecedência suficiente para avisar os outros utentes (art. 23.º, n.º 1). A opção A descreve o momento de desligar o indicador, não o de o ligar."
+    "explicacao": "O indicador deve ser accionado antes de iniciar a mudança de via, com antecedência suficiente para avisar os outros utentes (art. 23.º, n.º 1). Esta pergunta avalia o início da manobra, não o momento de desligar o indicador."
   },
   {
     "numero": 22,
