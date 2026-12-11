@@ -17,7 +17,7 @@ window.EXAMES[21] = [
       "Indica uma autorização geral, sem condição específica."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Estão ligadas as luzes de estrada (máximos). Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O símbolo azul do farol no painel indica que estão ligadas as luzes de estrada, também chamadas máximos. Estas iluminam a maior distância, mas devem ser substituídas pelos médios quando possam encandear outros utentes."
   },
   {
     "numero": 2,
@@ -53,7 +53,7 @@ window.EXAMES[21] = [
       "Entre as 15 e as 17 horas."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Durante a noite. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A fadiga é especialmente perigosa durante a noite, quando o ritmo biológico favorece o sono e a vigilância tende a diminuir. Bocejos, pálpebras pesadas e reacções lentas são sinais para parar e descansar."
   },
   {
     "numero": 4,
@@ -89,7 +89,7 @@ window.EXAMES[21] = [
       "Sim, já que não é obrigatório para os condutores de ciclomotores."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Não, porque não garante uma protecção eficaz em caso de acidente. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O capacete deve assentar correctamente na cabeça e ficar bem apertado pela correia. Um capacete mal ajustado pode sair ou deslocar-se no impacto, deixando de proteger eficazmente."
   },
   {
     "numero": 6,
@@ -107,7 +107,7 @@ window.EXAMES[21] = [
       "Indica uma autorização geral, sem condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. De noite. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A proibição de inversão do sentido de marcha aplica-se no período indicado pelo painel adicional do sinal. O condutor deve respeitar a restrição temporal e não efectuar a manobra durante esse período."
   },
   {
     "numero": 7,
@@ -125,7 +125,7 @@ window.EXAMES[21] = [
       "Indica uma autorização geral, sem condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. A presença de ponte móvel. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal alerta para a presença de uma ponte móvel. O condutor deve aproximar-se com prudência e obedecer aos semáforos, barreiras ou indicações que determinem a paragem antes da ponte."
   },
   {
     "numero": 8,
@@ -161,7 +161,7 @@ window.EXAMES[21] = [
       "Indica uma autorização geral, sem condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Via de sentido único para a direita. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica uma via de sentido único para a direita. O trânsito deve seguir apenas no sentido indicado; entrar ou circular em sentido contrário é proibido e cria risco de colisão frontal."
   },
   {
     "numero": 10,
@@ -179,7 +179,7 @@ window.EXAMES[21] = [
       "Indica uma autorização geral, sem condição específica."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Passagem para peões. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A marca rodoviária assinala uma passagem destinada à travessia de peões. O condutor deve aproximar-se com prudência e deixar passar os peões que tenham iniciado a travessia, ou que devam ser protegidos pela regra aplicável."
   },
   {
     "numero": 11,
@@ -197,7 +197,7 @@ window.EXAMES[21] = [
       "Superfície de via pública não especialmente destinada ao trânsito de automóveis e que ladeia a faixa de rodagem."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Superfície de via pública não especialmente destinada ao trânsito de veículos e que ladeia a faixa de rodagem. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A berma é a parte da via pública que ladeia a faixa de rodagem e não se destina normalmente ao trânsito de veículos. Pode servir de apoio ou segurança em situações previstas, mas não deve ser usada como faixa normal de circulação."
   },
   {
     "numero": 12,
@@ -215,7 +215,7 @@ window.EXAMES[21] = [
       "Indica uma autorização geral, sem condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Área reservada para veículos de pesos anormais. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal reserva a área aos veículos classificados como de pesos anormais. A reserva não se aplica a qualquer veículo pesado; depende da categoria específica indicada pelo sinal."
   },
   {
     "numero": 13,
@@ -251,7 +251,7 @@ window.EXAMES[21] = [
       "Indica uma autorização geral, sem condição específica."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Área reservada para automóveis ligeiros. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal identifica uma área reservada a automóveis ligeiros. Veículos de outras categorias não devem ocupar o espaço reservado, salvo indicação complementar que o permita."
   },
   {
     "numero": 15,
@@ -269,7 +269,7 @@ window.EXAMES[21] = [
       "Manter a manobra sem considerar as condições de segurança."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Não, porque não é possível assegurar-se que a manobra pode ser realizada sem perigo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Antes de mudar de direcção para a direita, o condutor deve verificar se a manobra pode ser feita sem perigo ou embaraço, incluindo para peões que estejam a atravessar a via em que vai entrar. Se não puder garantir segurança, deve aguardar."
   },
   {
     "numero": 16,
@@ -283,11 +283,11 @@ window.EXAMES[21] = [
     "opcoes": [
       "Prescrições resultantes dos sinais verticais e prescrições resultantes de sinalização temporária que modifique o regime normal de utilização.",
       "Prescrições resultantes das marcas rodoviárias e prescrições resultantes dos sinais verticais.",
-      "Prescrições resultantes dos sinalização temporária que modifique o regime normal de utilização da via e percrições resultantes dos sinais luminosos.",
+      "A sinalização temporária que altera o regime normal da via prevalece sobre os sinais luminosos; estes prevalecem sobre os verticais, que prevalecem sobre as marcas rodoviárias.",
       "Prescrições resultantes das marcas rodoviárias e prescrições resultantes de sinalização temporária que modifique o regime normal de utilização da via."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Prescrições resultantes dos sinalização temporária que modifique o regime normal de utilização da via e percrições resultantes dos sinais luminosos. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O art. 14.º, n.º 2, estabelece a ordem: primeiro a sinalização temporária que altera o regime normal da via; depois os sinais luminosos; em seguida os sinais verticais; por último, as marcas rodoviárias. As ordens dos agentes prevalecem sobre todos esses sinais, nos termos do n.º 3."
   },
   {
     "numero": 17,
@@ -305,7 +305,7 @@ window.EXAMES[21] = [
       "Área reservada para autocarros de turismo."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Área reservada para autocarros de excursão. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal identifica uma área reservada a autocarros de excursão. A reserva destina-se a essa categoria de veículos e não deve ser utilizada como parque geral."
   },
   {
     "numero": 18,
@@ -323,7 +323,7 @@ window.EXAMES[21] = [
       "Manter a manobra sem considerar as condições de segurança."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sim. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Ao mudar de direcção, o condutor deve deixar passar os peões que estejam a atravessar a faixa de rodagem da via em que vai entrar. Esta obrigação mantém-se mesmo quando não exista passagem de peões assinalada (art. 106.º, n.º 4)."
   },
   {
     "numero": 19,
@@ -341,7 +341,7 @@ window.EXAMES[21] = [
       "São as mais aconselháveis para garantir alguma distância."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Devem ser evitadas porque reflectem-se no nevoeiro impedindo a visibilidade a maior distância. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Os máximos devem ser evitados no nevoeiro porque a luz reflecte-se nas gotículas e pode criar encandeamento, reduzindo a visibilidade útil. Os médios são mais adequados nestas condições."
   },
   {
     "numero": 20,
@@ -359,7 +359,7 @@ window.EXAMES[21] = [
       "Deve ser inferior a 40 km/h."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Deve permitir que o condutor, consiga parar no espaço livre e visível. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Em nevoeiro, a velocidade deve permitir parar dentro do espaço livre e visível à frente. Se a visibilidade diminui, o condutor deve reduzir a velocidade para não ultrapassar a distância que consegue observar."
   },
   {
     "numero": 21,
@@ -413,7 +413,7 @@ window.EXAMES[21] = [
       "Prosseguir a marcha sem sinalizar nem proteger o local."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Não lhes tocar e ligar ao 112. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Perante feridos muito graves, não se deve movimentá-los nem tentar intervenções para as quais não se tem formação, salvo perigo imediato no local. Deve proteger-se a zona, ligar 112 e seguir as instruções dos profissionais de emergência."
   },
   {
     "numero": 24,
@@ -431,7 +431,7 @@ window.EXAMES[21] = [
       "Parte da faixa de rodagem, destinada exclusivamente ao trânsito de peões."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Parte que ladeia a faixa de rodagem, destinada exclusivamente ao trânsito de peões. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O passeio é a parte da via que ladeia a faixa de rodagem e se destina exclusivamente ao trânsito de peões. Os veículos não devem circular nem estacionar no passeio, salvo autorização regulamentar."
   },
   {
     "numero": 25,
@@ -449,6 +449,6 @@ window.EXAMES[21] = [
       "É uma medida facultativa, sem influência na segurança rodoviária."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. A obrigação moral de proceder de acordo com as normas e a consciência. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Dever é a obrigação de agir de acordo com as normas aplicáveis e com a consciência. No trânsito, traduz-se em respeitar as regras e proteger a segurança dos outros utentes."
   }
 ];
