@@ -682,3 +682,12 @@ As perguntas canónicas E19Q9, E3Q16, E18Q18, E15Q15, E16Q10 e E14Q24 foram pres
 ### Ajuste editorial — imagens ilustrativas restauradas (11-12-2026)
 
 A pedido do proprietário, foram restauradas as seis imagens originais removidas durante a diferenciação: E26Q16, E30Q4, E24Q6, E30Q24, E27Q15 e E20Q17. **Total removido anteriormente: 6 imagens; total restaurado agora: 6; remoções mantidas: 0.** Os seis ficheiros de imagem foram confirmados nas respectivas pastas do repositório. As imagens são ilustrações: a resposta deve resultar da leitura e interpretação do enunciado e das quatro alternativas, não da imagem. É permitido reutilizar a mesma imagem em duas ou três perguntas desde que estejam em exames diferentes; não repetir a mesma imagem dentro do mesmo exame. As seis diferenciações de conteúdo, alternativas, chaves e explicações mantêm-se inalteradas.
+
+
+## Fecho da DADOS-086 — 11-12-2026
+
+A classificação manual dos candidatos de semelhança dos Exames 1–30 fica concluída. As diferenciações dos seis grupos finais foram implementadas nos ficheiros de exame e nos mapas, com enunciados, quatro alternativas, chaves e explicações pedagógicas correspondentes. A validação integral de conteúdo passou no Validar exames run [48779967374](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779967374) SUCCESS.
+
+A pedido do proprietário, foram restauradas as seis imagens originais removidas durante a diferenciação: E26Q16, E30Q4, E24Q6, E30Q24, E27Q15 e E20Q17. **Seis removidas temporariamente, seis restauradas, zero remoções mantidas.** As imagens são ilustrações; a resposta resulta da leitura do enunciado e das alternativas. Uma imagem pode ser reutilizada em duas ou três perguntas de exames diferentes, mas não repetida dentro do mesmo exame. A reutilização da imagem não constitui duplicação por si só.
+
+O par E17Q16/E25Q19, que depende da validação final do gesto de operador de obras, mantém-se transferido para DADOS-079, adiada para o final da Fase 2 por decisão do proprietário. Esta pendência de integração de sinais não reabre a classificação manual DADOS-086.
