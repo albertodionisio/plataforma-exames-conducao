@@ -1,5 +1,3 @@
-// Exame 19 — 25 perguntas adaptadas do APK, com imagens do aplicativo original.
-window.EXAMES = window.EXAMES || {};
 window.EXAMES[19] = [
   {
     "numero": 1,
@@ -183,21 +181,21 @@ window.EXAMES[19] = [
   },
   {
     "numero": 11,
-    "tema": "Sinalização e regras da via",
+    "tema": "Obediência às indicações do agente",
     "dificuldade": "média",
-    "enunciado": "O agente de trânsito que aparece na fotografia, manda:",
+    "enunciado": "O agente da imagem autoriza a passagem do tráfego que vem da esquerda. Que devem fazer os condutores que não receberam essa indicação?",
     "imagem": {
       "descricao": "Imagem original da pergunta 11 do Exame 19",
       "src": "public/exames/exame19/exame19_11.jpg"
     },
     "opcoes": [
-      "Avançar o tráfego que venha da retaguarda.",
-      "Avançar o tráfego que venha da esquerda.",
-      "parar o tráfego que venha da esquerda.",
-      "Nenhuma das restantes opções deve ser considerada nesta situação."
+      "Avançar ao mesmo tempo, para aproveitar a passagem livre.",
+      "Aguardar pela indicação que lhes permita iniciar a marcha.",
+      "Seguir a luz verde, mesmo que o agente não autorize.",
+      "Buzinar para obter prioridade sobre os restantes veículos."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Avançar o tráfego que venha da esquerda. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A autorização para um sentido de trânsito não permite que os restantes avancem. Cada condutor deve aguardar pela indicação dirigida ao seu sentido antes de iniciar a marcha."
   },
   {
     "numero": 12,
@@ -360,7 +358,8 @@ window.EXAMES[19] = [
     ],
     "correta": 0,
     "explicacao": "O condutor deve manter espaço suficiente para evitar uma colisão se o veículo da frente parar ou reduzir de repente. A distância deve ser ajustada às condições de circulação."
-  },  {
+  },
+  {
     "numero": 21,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
