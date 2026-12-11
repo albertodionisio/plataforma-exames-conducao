@@ -21,4 +21,5 @@ const gerarIndice=require("./gerar-indice-acompanhamento.js");
 const index=gerarIndice(temp);
 if(!index.includes("| 1 | CONCLUÍDA | Registada no histórico |")||!index.includes("| 7 | CONCLUÍDA | Registada no histórico |"))throw Error("Não reflectiu fases concluídas.");
 if(!index.includes("GER-041")||!index.includes("EM CURSO")||!index.includes("DADOS-001"))throw Error("Não reflectiu tarefas e estados activos.");
+if(!index.includes("| GER-023 | Transversal / fase por mapear |"))throw Error("Não deve atribuir uma fase errada a tarefas transversais.");
 fs.rmSync(temp,{recursive:true,force:true});console.log("OK: testes positivos e negativos do validador de acompanhamento passaram.");
