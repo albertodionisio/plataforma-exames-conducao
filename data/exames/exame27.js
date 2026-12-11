@@ -203,7 +203,7 @@ window.EXAMES[27] = [
     "numero": 12,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal de interesse turístico?",
+    "enunciado": "O sinal turístico J17, que apresenta o símbolo de árvores, indica:",
     "imagem": {
       "src": "public/sinais/J17-reserva-florestal.png",
       "descricao": "Imagem original da pergunta 12 do Exame 27"
@@ -215,7 +215,7 @@ window.EXAMES[27] = [
       "Reserva de caça."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Reserva florestal. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O sinal J17 identifica uma reserva florestal. O símbolo de árvores representa a área de interesse florestal indicada."
   },
   {
     "numero": 13,
