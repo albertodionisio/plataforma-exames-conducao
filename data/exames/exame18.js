@@ -143,7 +143,7 @@ window.EXAMES[18] = [
       "120 km/h."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. 100 km/h. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Para automóveis ligeiros de passageiros e mistos com reboque, o limite fora das localidades é 100 km/h, conforme a tabela do artigo 33.º, n.º 1. Deve ainda respeitar qualquer limite inferior indicado na via."
   },
   {
     "numero": 9,
