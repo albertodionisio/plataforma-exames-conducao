@@ -585,3 +585,9 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 - Imagem original de E6Q17 preservada. O grupo 17 passa a CORRIGIDO.
 - Estado global após os grupos 23 e 17: 19 grupos corrigidos; 9 por resolver/decidir (5, 10, 16, 18, 19, 20, 22, 24 e 25).
 - A validação automática do conteúdo alterado depende do CI do commit mais recente.
+
+
+## Validação posterior — grupos 17 e 23 (11-12-2026)
+
+- As alterações dos grupos 17 e 23 já presentes na main foram abrangidas pelo CI `Validar exames` run [48728849226](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48728849226) SUCCESS. Passaram também o auditor de duplicações, auditoria pedagógica, fluxo completo, cache por UID, redistribuição global e verificação das imagens.
+- Estado actual da reserva DADOS-086, reconciliado em 10/12: 19 grupos corrigidos; 9 grupos ainda aguardam resolução/decisão editorial (5, 10, 16, 18, 19, 20, 22, 24 e 25). Não alterar imagens nem inventar competências para os diferenciar.
