@@ -15,8 +15,8 @@ put("data/exames/PENDENTE.md","# Pendências\n## GER-042 — Teste superado\n- E
 put("data/exames/PENDENTE.md","# Pendências de dados\n");put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases.replace("# Fase 8 — Fase 8","")+"\nGER-041\n");r=run();if(r.status===0||!r.stderr.includes("Fase 8"))throw Error("Não detectou fase em falta.");
 put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\n## Tarefa 2.3 — Teste\n**Estado: CONCLUÍDA E VALIDADA.**\n");
 r=run();if(r.status===0||!r.stderr.includes("Etapa concluída continua no plano activo"))throw Error("Não detectou tarefa concluída ainda no plano activo.");
-put("data/exames/PENDENTE.md","# Pendências de dados\\n"+dataTask);
-put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\\nGER-041\\n");
+put("data/exames/PENDENTE.md","# Pendências de dados\n"+dataTask);
+put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\nGER-041\n");
 const gerarIndice=require("./gerar-indice-acompanhamento.js");
 const index=gerarIndice(temp);
 if(!index.includes("| 1 | CONCLUÍDA | Registada no histórico |")||!index.includes("| 7 | CONCLUÍDA | Registada no histórico |"))throw Error("Não reflectiu fases concluídas.");
