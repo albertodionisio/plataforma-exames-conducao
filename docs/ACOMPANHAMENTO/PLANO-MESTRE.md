@@ -285,3 +285,9 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 - Se uma tarefa for bloqueada, indicar exactamente a dependência e quem pode desbloqueá-la.
 - Não apagar os registos antigos: o plano diminui, o histórico permanente cresce.
 - Este plano não substitui os IDs/reservas de `PENDENTE.md`; os dois devem ser actualizados de forma coerente.
+
+
+### GER-035 — validação da primeira correcção (11-12-2026)
+
+- A correcção de concorrência das leituras de subscrição foi validada no CI `Validar integração Firebase` run 48729771044 SUCCESS; deployment Production `dpl_He5DXXZn39xHtFHLerbbDtPGAYYs` READY no commit 33d5a870.
+- A auditoria progressiva de navegação, redireccionamentos, autenticação, catálogo, exames, cache e feedback continua pendente; não existem logs runtime de produção no intervalo consultado de 50 minutos, pelo que ainda não há amostra para medir latência real.
