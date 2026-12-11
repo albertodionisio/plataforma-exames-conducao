@@ -73,3 +73,9 @@ A auditoria cruzada identificou repetições nas antigas perguntas 1 (hierarquia
 - As bases legais permanecem neste mapa e foram confrontadas com o Código da Estrada (Decreto-Lei n.º 1/2011) e o Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), incluindo os arts. 6.º, 9.º, 13.º, 17.º–20.º.
 - A distribuição das respostas correctas mantém-se A=7, B=7, C=6, D=5; as alternativas foram ajustadas para que a correcta não seja a única mais longa.
 - CI e auditor pedagógico serão confirmados após os commits de revisão. A confirmação visual continua reservada ao proprietário.
+
+
+## Revisão de duplicações — 11-12-2026
+
+- Q2, Q3, Q4 e Q6 foram substituídas por sinais manuais utilizados pelo próprio condutor quando os indicadores estão avariados: mudança para o lado do volante (art. 46.º, n.º 3, al. d)), mudança para o lado oposto (al. e)), redução de velocidade (al. a)) e paragem (al. c)).
+- Esta alteração elimina repetições com sinais dos agentes já avaliados em E23Q16, E26Q11, E27Q7, E28Q9 e E29Q16. Os sinais dos agentes e os sinais manuais do condutor são competências distintas.
