@@ -44,7 +44,7 @@ window.EXAMES[9] = [
     "enunciado": "A tarefa de condução:",
     "opcoes": [
       "É uma actividade, de elevada responsabilidade que não exige muitos conhecimentos técnicos.",
-      "É uma actividade potencialmente perigosa, de elevada responsabilidade e que exige conhecimento técnicos e experiência adequada.",
+      "É uma actividade potencialmente perigosa, de elevada responsabilidade e que exige conhecimentos técnicos e experiência adequada.",
       "É uma actividade, de baixa responsabilidade e que exige conhecimentos técnicos e experiência.",
       "É uma actividade simples, que dispensa preparação e atenção permanente."
     ],
