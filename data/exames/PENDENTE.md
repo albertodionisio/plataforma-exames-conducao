@@ -683,4 +683,5 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **Validar integração Firebase:** [run 48307265137 — SUCCESS](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48307265137).
 - **Build e deployment GitHub Pages:** [run 48307262816 — SUCCESS](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48307262816).
 - 51 exames/1.275 perguntas validados; zero perguntas com enunciado e quatro alternativas exactamente iguais. Auditoria semântica: 50 candidatos, 43 nos Exames 1–30 (abrangidos pelas decisões manuais) e 7 envolvendo os Exames 31–51, fora do âmbito desta reserva. 142 imagens de sinais e 756 referências verificadas, sem cortes ou ausências.
-- Etapa 4 validada para o lote até ao grupo 28. DADOS-086 permanece EM CURSO: 17 grupos corrigidos; 11 aguardam decisão/correcção editorial.
+- Etapa 4 validada para o lote até ao grupo 28. DADOS-086 permanece EM CURSO: 17 grupos corrigidos; 11 aguardam decisão/correcção editorial.- CI integral mais recente após a actualização de 11/12: `Validar exames` run [48729765627](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48729765627) SUCCESS. Passaram auditor de duplicações/semelhanças, auditoria pedagógica, validação oficial dos 51 exames/1.275 perguntas, fluxo completo, cache, distribuição e imagens.
+
