@@ -50,11 +50,11 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 **Actualização 03-12-2026:** Q1 teve a alternativa correcta encurtada sem alterar o sentido; Q4 foi reformulada para avaliar o factor humano sem afirmação estatística; Q11 passou a situação prática e deixou de usar «Segundo o Código da Estrada». Auditor de estilo no CI run 47100910919: 0 artigos, 0 «Segundo o Código», 0 respostas correctas como única mais longa, 10 enunciados curtos. O CI completo passou.
 
-**Pendências reais:** a DADOS-086 ainda classifica candidatos semânticos entre E2 e E3/E4. Na Q13, o ficheiro G13 representa uma área reservada a táxis, enquanto a alternativa está escrita como «parque de estacionamento para táxis»; confirmar a distinção no PDF oficial e só alterar imagem/sinal na etapa final de sinais. Não repetir a integração das 25 imagens, que já estão presentes.
+**Pendência real:** a classificação manual de duplicações DADOS-086 foi concluída em 11-12-2026. Na Q13, o ficheiro G13 representa uma área reservada a táxis, enquanto a alternativa está escrita como «parque de estacionamento para táxis»; a correspondência visual exacta continua para a etapa final DADOS-079. Não repetir a integração das 25 imagens, que já estão presentes.
 
 ## DADOS-002 — Exame 3 (grátis)
-- Estado: EM CURSO — 25 perguntas, 25 imagens, mapa e script presentes; falta revisão pedagógica/jurídica, classificação de duplicações com E2/E4 e validação visual final.
-- Nota (Claude-DADOS005, 2026-11-14): por ordem do dono, `data/exames/exame3.js` foi ligado em `index.html` (validador 0 problemas; abre no navegador sem erros). Falta apenas o mapa `docs/referencias-exames/exame3-mapeamento.md` e a revisão de duplicados com os Exames 2 e 4.
+- Estado: EM CURSO — 25 perguntas, 25 imagens, mapa e script presentes; falta apenas resolver dúvidas jurídicas/concretas e concluir a validação visual final; a classificação de duplicações com E2/E4 foi tratada em DADOS-086.
+- Nota (Claude-DADOS005, 2026-11-14): por ordem do dono, `data/exames/exame3.js` foi ligado em `index.html` (validador 0 problemas; abre no navegador sem erros). Falta apenas o mapa `docs/referencias-exames/exame3-mapeamento.md` e a reconciliação de duplicações com os Exames 2 e 4 concluída no âmbito DADOS-086.
 - Pedido: extrair as 25 perguntas do Exame 3 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame3.js` (novo) e `docs/referencias-exames/exame3-mapeamento.md`. Para registar o exame na aplicação, avaliar primeiro os ficheiros partilhados e as reservas activas; não os alterar sem autorização e coordenação.
 - Pronto quando: as 25 perguntas correspondem às 25 do Exame 3 de origem, com adaptação leve e fiel; imagens correctas; quatro alternativas e resposta validada; explicação por pergunta; mapa completo; validação automática e teste no navegador sem erros. O exame deve respeitar integralmente o fluxo definido em `REGRAS.md`: sem feedback durante a realização; submissão manual no fim das 25 perguntas ou automática aos 60 minutos; resultado com nota, certas, erradas, em branco e semáforo gráfico real; revisão pós-submissão com pergunta, imagem, resposta escolhida, resposta correcta e explicação, preservando a ordem apresentada.
@@ -100,7 +100,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - As imagens ainda não foram copiadas nem associadas. Serão tratadas numa etapa posterior, conforme orientação do responsável.
 - O Exame 9 não foi ligado à aplicação. A sequência definida é concluir os Exames 9, 10, 11 e 12 antes de decidir a integração.
 - Commits: conteúdo `3c755910728ca92107b3b3f87b3826b1e8896197`; mapa `3b8c7dbbdef31b4c825289a6b1b88010ff8d48b5`.
-- Próximos passos: concluir revisão pedagógica/jurídica, classificar duplicações na DADOS-086 e aguardar validação visual dos sinais no fecho da Fase 2.
+- Próximos passos: manter as lacunas específicas de conteúdo identificadas e aguardar validação visual dos sinais no fecho da Fase 2. A classificação manual DADOS-086 está concluída.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 9 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A tarefa mantém-se aberta para confirmação visual, revisão jurídica e reconciliação de duplicações; esta nota não certifica a correspondência visual de cada imagem nem altera o conteúdo.
 ## DADOS-011 — Exame 10
@@ -111,7 +111,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Revisão jurídica: Q9 alinhada com o art. 80.º (condutores e peões intervenientes em acidentes); Q10 com o limite de 45 km/h do art. 33.º; Q11 corrigida para incluir veículos a motor e respectivos reboques, conforme art. 157.º; Q18 mantém a prioridade de quem já circula na rotunda, conforme art. 39.º, n.º 1, al. d).
 - Q8 foi actualizada para descrever um torniquete próprio e alertar que a aplicação exige formação e se reserva a hemorragia grave.
 - Q21 mantém resposta «Não», mas a leitura da marcação na fotografia precisa de confirmação visual no fecho de sinais. Nenhuma imagem foi alterada.
-- Duplicações entre exames continuam em classificação na DADOS-086.
+- Classificação manual de duplicações DADOS-086 concluída; manter apenas lacunas específicas de conteúdo e validação visual ainda abertas.
 - Reserva anterior: ChatGPT-ESTRADA-9 (14-11-2026). O proprietário autorizou expressamente a revisão dos 51 exames nesta sessão em 03-12-2026.
 - CI Validar exames run 47102121386 SUCCESS: sintaxe, distribuição, assinaturas, fluxo, validador, estilo, duplicações e pacote de publicação passaram. A confirmação visual final permanece pendente.
 
