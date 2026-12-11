@@ -257,7 +257,7 @@ window.EXAMES[27] = [
     "numero": 15,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "Qual dos veículos tem prioridade de passagem neste situação?",
+    "enunciado": "Qual dos veículos tem prioridade de passagem nesta situação?",
     "imagem": {
       "src": "public/exames/exame27/exame27_15.jpg",
       "descricao": "Imagem original da pergunta 15 do Exame 27"
@@ -265,7 +265,7 @@ window.EXAMES[27] = [
     "opcoes": [
       "O veículo amarelo.",
       "O veículo vermelho.",
-      "O primeiro que chagar ao cruzamento.",
+      "O primeiro a chegar ao cruzamento.",
       "O veículo que circule pela via principal."
     ],
     "correta": 0,
