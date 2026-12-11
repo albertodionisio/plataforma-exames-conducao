@@ -94,3 +94,5 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. A revisão peda
 
 
 **Actualização pedagógica Q8/Q14 — 11-12-2026:** as explicações foram reescritas para explicitar os limites específicos de motociclos com carro lateral (50/70 km/h) e de ciclomotores/quadriciclos (40/45 km/h), nos termos da tabela do art. 33.º, n.º 1. Os pares sinalizados pelo auditor com E11Q18/E13Q24/E20Q12 são falsos positivos: comparam categorias diferentes e limites distintos.
+
+**Actualização de duplicações — 11-12-2026:** E9Q21 mantém a pergunta sobre a manobra proibida pelo sinal de inversão de marcha. E11Q13 foi diferenciada para avaliar a categoria do sinal (proibição), deixando de repetir o mesmo enunciado e a mesma competência.
