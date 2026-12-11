@@ -5,12 +5,6 @@
 >
 # Plano mestre de execução — ESTRADA-JB
 
-> **ADENDA DO PROPRIETÁRIO — 10/12/2026 (preparação comercial)**
->
-> - O proprietário confirmou que a preparação comercial/operacional adicional descrita como formalidades legais, facturação, termos, política de privacidade e procedimentos de suporte **não é necessária para este projecto**.
-> - Não criar tarefas nem bloqueios para esses itens nas Fases 7 e 8. A preparação comercial considerada necessária pelo proprietário já foi realizada no âmbito do teste ePay Live, confirmação do recebimento, reposição do preço normal e validação visual da activação do plano.
-> - Preservar a distinção entre o teste real de 1 MT concluído e a cobrança real de 50 MT, que não foi testada. Não repetir o teste de 1 MT.
->
 > **ADENDA OPERACIONAL — 09/12/2026 (estado ePay Live e continuidade)**
 >
 > > - O preço normal do Semanal Básico foi reposto para 50 MT em `config.js` e `lib/epay.js`; os testes exigem 50 MT. Deployment Production do commit `99718bdb` ficou READY. O teste real de 1 MT está concluído e não deve ser repetido; a cobrança real de 50 MT não foi testada.
@@ -249,7 +243,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 ### Etapa 8.1 — Checklist final de lançamento
 **Estado: POR FAZER**
 
-- Confirmar Fases 1–7, CI, segurança técnica, documentação do projecto, domínio, backups e plano de rollback. A Fase 7 está concluída no âmbito definido pelo proprietário; não acrescentar termos, suporte formal ou formalidades legais como bloqueios.
+- Confirmar as fases anteriores, CI, segurança técnica, documentação do projecto, domínio, backups e plano de rollback. Não acrescentar termos, suporte formal ou formalidades legais/operacionais como bloqueios fora do âmbito definido pelo proprietário.
 - **Critério de saída:** checklist assinada/aprovada pelo proprietário; sem bloqueios críticos.
 
 ### Etapa 8.2 — Publicação controlada
