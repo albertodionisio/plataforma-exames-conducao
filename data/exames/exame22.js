@@ -17,7 +17,7 @@ window.EXAMES[22] = [
       "Aumentar a velocidade para reduzir o tempo de exposição ao risco."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Evitar ou reduzir as lesões que podem ocorrer no caso de sofrer um acidente. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Os sistemas de segurança passiva actuam durante ou depois de um acidente para reduzir as lesões dos ocupantes. Incluem, por exemplo, cintos de segurança, airbags e encostos de cabeça; não evitam por si só a ocorrência do acidente."
   },
   {
     "numero": 2,
@@ -35,7 +35,7 @@ window.EXAMES[22] = [
       "Área reservada exclusivamente a veículos de transporte de mercadorias."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Área reservada para veículos de emergência. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal identifica uma área reservada a veículos de emergência. A reserva permite que esses veículos estacionem ou acedam ao local quando estão em serviço, não sendo um parque geral."
   },
   {
     "numero": 3,
@@ -53,7 +53,7 @@ window.EXAMES[22] = [
       "Da capacidade de atenção, mantendo inalterados os reflexos."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Do tempo de reacção e da distância de paragem. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A fadiga provoca sonolência e atrasa as reacções. O condutor demora mais tempo a reagir e percorre uma distância maior antes de iniciar a travagem, aumentando a distância total de paragem."
   },
   {
     "numero": 4,
@@ -71,7 +71,7 @@ window.EXAMES[22] = [
       "Que veículo acelera bem."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Necessidade de regulação da bomba injectora. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Fumo negro excessivo num motor Diesel pode indicar combustão deficiente, frequentemente associada a uma regulação incorrecta da bomba injectora ou do sistema de injecção. O veículo deve ser verificado por técnico qualificado."
   },
   {
     "numero": 5,
@@ -89,7 +89,7 @@ window.EXAMES[22] = [
       "Tomar uma bebida com álcool."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Parar de conduzir, descansar e, se necessário, dormir um pouco. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O único modo seguro de combater a fadiga ao volante é interromper a condução num local seguro e descansar, dormindo se necessário. Café, música ou abrir a janela não substituem o repouso."
   },
   {
     "numero": 6,
@@ -107,25 +107,25 @@ window.EXAMES[22] = [
       "A execução de manobras sem observar o espaço envolvente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. O controlo de um veículo e do espaço envolvente. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A tarefa de condução envolve controlar o veículo e, simultaneamente, observar e interpretar o espaço envolvente. O condutor deve recolher informação, decidir e actuar sem perder o controlo do veículo."
   },
   {
     "numero": 7,
     "tema": "Veículos, ocupantes e deveres do condutor",
     "dificuldade": "média",
-    "enunciado": "Pode conduzir um automóvel ligeiro com reboque com a carta de condução da categoria B?",
+    "enunciado": "A categoria B permite conduzir um automóvel ligeiro com um reboque cujo peso bruto não exceda 750 kg?",
     "imagem": {
       "descricao": "Imagem original da pergunta 7 do Exame 22",
       "src": "public/exames/exame22/exame22_7.jpg"
     },
     "opcoes": [
-      "Sim, desde que o peso bruto do reboque não exceda 750 kg.",
+      "Sim, porque a categoria B abrange automóveis ligeiros com reboque de peso bruto até 750 kg.",
       "Não, é necessária a da categoria C1E.",
       "Sim, desde que o peso bruto do reboque não exceda 3500 kg.",
       "Não, é necessária a da categoria G."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Sim, desde que o peso bruto do reboque não exceda 750 kg. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A categoria B permite conduzir um automóvel ligeiro com reboque de peso bruto não superior a 750 kg. Para reboques acima desse peso existem condições adicionais relativas à tara do veículo e ao peso bruto do conjunto."
   },
   {
     "numero": 8,
@@ -143,7 +143,7 @@ window.EXAMES[22] = [
       "Controle de tráfego a 50 metros."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Controle de tráfego adiante. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal anuncia um posto ou zona de controlo de tráfego adiante. O condutor deve reduzir a velocidade, observar a sinalização e estar preparado para cumprir as instruções ou parar."
   },
   {
     "numero": 9,
@@ -161,7 +161,7 @@ window.EXAMES[22] = [
       "Parque de estacionamento para veículos que transportam material militar."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Parque de estacionamento para veículos que transportam substâncias perigosas. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal identifica um parque de estacionamento reservado a veículos que transportam substâncias perigosas. A reserva destina-se a esses veículos e não deve ser utilizada por outras categorias."
   },
   {
     "numero": 10,
@@ -179,7 +179,7 @@ window.EXAMES[22] = [
       "Por forma a manter os braços e as pernas completamente esticados."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Por forma a que as pernas e braços fiquem ligeiramente flectidos. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O banco deve ser regulado para que braços e pernas fiquem ligeiramente flectidos ao utilizar o volante e os pedais. Isso permite accionar os comandos com precisão, sem esticar excessivamente os membros nem perder apoio."
   },
   {
     "numero": 11,
@@ -197,7 +197,7 @@ window.EXAMES[22] = [
       "Fim da fila à esquerda."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Fim da fila à direita. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica o fim da fila de trânsito à direita. O condutor deve antecipar a redução ou interrupção da circulação e adaptar a velocidade para evitar uma colisão com veículos parados."
   },
   {
     "numero": 12,
@@ -215,7 +215,7 @@ window.EXAMES[22] = [
       "Pelos passeios, se empurram um veículo de tracção manual."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Pelos passeios, pistas ou passagens a eles destinados ou, se não existirem, pela bermas. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Os peões devem utilizar passeios, pistas ou passagens que lhes sejam destinados. Quando estes não existam, devem circular pela berma; só na falta desta se aplica a regra de circulação pela faixa de rodagem."
   },
   {
     "numero": 13,
@@ -229,11 +229,11 @@ window.EXAMES[22] = [
     "opcoes": [
       "Linha de paragem obrigatória.",
       "Linha descontinua de aviso.",
-      "Linha de cedência de prioridade.",
+      "Linha de cedência de passagem.",
       "Manter a condução sem adaptar o comportamento às condições da via."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Linha de cedência de prioridade. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A linha transversal descontínua é uma marca de cedência de passagem. O condutor deve reduzir a velocidade e ceder passagem aos veículos com prioridade, parando se necessário."
   },
   {
     "numero": 14,
@@ -251,7 +251,7 @@ window.EXAMES[22] = [
       "O veículo que chegou primeiro, independentemente da obstrução."
     ],
     "correta": 1,
-    "explicacao": "Quando o cruzamento não é possível porque a via está parcialmente obstruída, deve ceder passagem o condutor que tem de contornar o obstáculo, reduzindo a velocidade ou parando se necessário (art. 41.º, n.º 3)."
+    "explicacao": "Quando a via está parcialmente obstruída, deve ceder passagem o condutor que tem de contornar o obstáculo, reduzindo a velocidade ou parando se necessário (art. 41.º, n.º 3)."
   },
   {
     "numero": 15,
@@ -269,7 +269,7 @@ window.EXAMES[22] = [
       "Manter a condução sem adaptar o comportamento às condições da via."
     ],
     "correta": 2,
-    "explicacao": "Quando a marca branca separa os sentidos de circulação, o condutor deve manter-se do lado esquerdo correspondente ao seu sentido de marcha e respeitar a linha. Não deve atravessá-la para ocupar a faixa destinada ao trânsito em sentido contrário."
+    "explicacao": "A marca branca que separa os sentidos de trânsito delimita as faixas destinadas a cada sentido. O condutor deve manter-se do lado esquerdo correspondente ao seu sentido de marcha e não invadir a faixa contrária."
   },
   {
     "numero": 16,
@@ -282,12 +282,12 @@ window.EXAMES[22] = [
     },
     "opcoes": [
       "Seguir apenas a luz verde do semáforo, sem olhar para o agente.",
-      "Observar o agente e avançar só quando autorizado e em segurança.",
+      "Observar o agente e avançar apenas quando a sua indicação o autorizar e a passagem for segura.",
       "Acelerar para atravessar antes dos veículos que se aproximam.",
       "Parar sempre, mesmo depois de o agente autorizar a passagem."
     ],
     "correta": 1,
-    "explicacao": "A aproximação a uma intersecção exige prudência. O condutor deve observar a indicação do agente, moderar a velocidade e só entrar quando a passagem estiver autorizada e for segura."
+    "explicacao": "Ao aproximar-se de uma intersecção regulada por agente, o condutor deve observar a indicação do agente e só avançar quando autorizado. As ordens dos agentes prevalecem sobre os sinais luminosos e as regras gerais (art. 14.º, n.º 3)."
   },
   {
     "numero": 17,
@@ -305,7 +305,7 @@ window.EXAMES[22] = [
       "Só deve ser utilizado nos bancos da frente."
     ],
     "correta": 0,
-    "explicacao": "O encosto deve ser ajustado à altura do ocupante e ficar próximo da cabeça, de modo a reduzir o risco de lesões cervicais em caso de colisão. Esta pergunta avalia a posição correcta, não apenas a necessidade de o regular."
+    "explicacao": "O encosto de cabeça deve ficar ajustado à altura do ocupante, com a parte superior aproximadamente ao nível do topo da cabeça e próximo da nuca. Essa posição reduz o movimento brusco da cabeça e o risco de lesões cervicais."
   },
   {
     "numero": 18,
@@ -319,11 +319,11 @@ window.EXAMES[22] = [
     "opcoes": [
       "Parque de estacionamento para veículos do Governo.",
       "Parque de estacionamento para veículos do Ministério.",
-      "Parque de estacionamento para veículos do Policia.",
+      "Parque de estacionamento para veículos da Polícia.",
       "Parque de estacionamento para veículos do Parlamento."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Parque de estacionamento para veículos do Policia. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica um parque reservado a veículos da Polícia. A reserva destina-se aos veículos dessa entidade e não deve ser utilizada por veículos particulares."
   },
   {
     "numero": 19,
@@ -341,7 +341,7 @@ window.EXAMES[22] = [
       "Longos e insistentes, usados como forma de protesto contra interrupções do trânsito ou como meios de chamamento."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Breves, usados de forma moderada e em caso algum devem servir de meio de protesto contra interrupções do trânsito ou como meios de chamamento. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Os sinais sonoros devem ser breves e usados moderadamente. Não podem servir para protestar contra interrupções do trânsito nem para chamar pessoas (art. 24.º, n.º 1)."
   },
   {
     "numero": 20,
@@ -359,7 +359,7 @@ window.EXAMES[22] = [
       "Somente quando atravessam uma passagem assinalada."
     ],
     "correta": 1,
-    "explicacao": "Quando transitam na faixa de rodagem, os peões devem caminhar numa única fila desde o anoitecer até ao amanhecer e sempre que as condições de visibilidade ou a intensidade do trânsito o aconselhem (art. 102.º, n.º 4)."
+    "explicacao": "Os peões que circulam na faixa de rodagem devem caminhar em fila única desde o anoitecer até ao amanhecer e sempre que a visibilidade ou a intensidade do trânsito o aconselhem (art. 102.º, n.º 4)."
   },
   {
     "numero": 21,
@@ -377,7 +377,7 @@ window.EXAMES[22] = [
       "Manter a condução sem adaptar o comportamento às condições da via."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Passagem para peões. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A marca assinala uma passagem destinada à travessia de peões. O condutor deve aproximar-se com prudência e deixar os peões atravessar nos termos das regras de prioridade."
   },
   {
     "numero": 22,
@@ -395,7 +395,7 @@ window.EXAMES[22] = [
       "Manter a condução sem adaptar o comportamento às condições da via."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. As luzes de cruzamento (médios). Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O símbolo verde do farol no painel indica que estão ligadas as luzes de cruzamento, também chamadas médios. Estas iluminam a via a curta distância e devem ser usadas quando a situação legal o exige."
   },
   {
     "numero": 23,
@@ -413,7 +413,7 @@ window.EXAMES[22] = [
       "Sim, mas apenas para o condutor."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Não, e pode causar lesões graves. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O airbag é um sistema suplementar, concebido para funcionar em conjunto com o cinto. Sem o cinto, o ocupante pode ser projectado para a almofada durante a insuflação e sofrer lesões graves; o airbag não substitui o cinto."
   },
   {
     "numero": 24,
@@ -431,7 +431,7 @@ window.EXAMES[22] = [
       "Ser fim de semana."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Motivos de segurança, de emergência grave ou de obras, ou com o fim de realizar a conservação dos pavimentos, instalações e obras de arte. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A suspensão do trânsito só pode ser ordenada por motivos de segurança, emergência grave, obras ou conservação dos pavimentos, instalações e obras de arte (art. 10.º, n.º 1)."
   },
   {
     "numero": 25,
@@ -449,6 +449,6 @@ window.EXAMES[22] = [
       "Manter a condução sem adaptar o comportamento às condições da via."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Média. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Atirar do veículo ou abandonar objectos ou substâncias na via constitui contravenção média, conforme o art. 146.º, al. a). Além de punível, o comportamento pode provocar acidentes ou obrigar outros utentes a efectuar manobras bruscas."
   }
 ];
