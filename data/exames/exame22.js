@@ -257,19 +257,19 @@ window.EXAMES[22] = [
     "numero": 15,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "Que deve fazer o condutor perante a marca rodoviária de cor branca?",
+    "enunciado": "A imagem mostra duas linhas longitudinais contínuas no eixo da via. Que deve fazer o condutor?",
     "imagem": {
       "descricao": "Imagem original da pergunta 15 do Exame 22",
       "src": "public/exames/exame22/exame22_15.jpg"
     },
     "opcoes": [
-      "Pisar ou transpor a linha.",
-      "Abrandar a marcha.",
-      "Circular à sua esquerda, quando a linha fizer a separação de sentidos de trânsito.",
-      "Manter a condução sem adaptar o comportamento às condições da via."
+      "Pisar ou transpor as linhas para ultrapassar.",
+      "Abrandar a marcha, sem alterar a posição na via.",
+      "Não pisar nem transpor as linhas contínuas; manter-se na via correspondente ao seu sentido de marcha.",
+      "Transpor as linhas sempre que exista trânsito lento."
     ],
     "correta": 2,
-    "explicacao": "A marca branca que separa os sentidos de trânsito delimita as faixas destinadas a cada sentido. O condutor deve manter-se do lado esquerdo correspondente ao seu sentido de marcha e não invadir a faixa contrária."
+    "explicacao": "As duas linhas longitudinais contínuas separam os sentidos de trânsito e não podem ser pisadas nem transpostas para efectuar uma ultrapassagem ou outra manobra. O condutor deve manter-se na via correspondente ao seu sentido."
   },
   {
     "numero": 16,
