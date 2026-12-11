@@ -103,7 +103,7 @@ window.EXAMES[38] = [
       "Em fila única, se a visibilidade ou o trânsito o exigirem.",
       "Só em fila se um agente estiver presente."
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "Mesmo durante o dia, a pouca visibilidade ou o trânsito intenso podem tornar necessária a marcha em fila única, reduzindo a largura ocupada pelo grupo."
   },
   {
@@ -144,11 +144,11 @@ window.EXAMES[38] = [
     "imagem": null,
     "opcoes": [
       "Apenas a cor do veículo que se aproxima.",
-      "A distância e a velocidade dos veículos.",
       "Se o condutor olha na sua direcção, ignorando a velocidade.",
+      "A distância e a velocidade dos veículos.",
       "Apenas a existência de iluminação pública."
     ],
-    "correta": 0,
+    "correta": 2,
     "explicacao": "A pessoa deve avaliar a distância e a velocidade dos veículos. Só deve iniciar a travessia quando tiver a certeza de que consegue fazê-la sem perigo."
   },
   {
@@ -159,11 +159,11 @@ window.EXAMES[38] = [
     "imagem": null,
     "opcoes": [
       "Parar a meio da faixa para conversar.",
-      "Atravessar o mais rapidamente possível.",
+      "Permanecer na faixa até terminar uma conversa.",
       "Caminhar lentamente para obrigar os veículos a parar.",
-      "Permanecer na faixa até terminar uma conversa."
+      "Atravessar o mais rapidamente possível."
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "Depois de confirmar que a travessia é segura, deve atravessar sem demora desnecessária e sem permanecer na faixa."
   },
   {
@@ -178,7 +178,7 @@ window.EXAMES[38] = [
       "Atravessar entre veículos estacionados.",
       "Usar a passagem assinalada que fica a menos de 50 metros."
     ],
-    "correta": 1,
+    "correta": 3,
     "explicacao": "Quando existe uma passagem sinalizada a menos de 50 metros, o peão deve utilizá-la em vez de atravessar num ponto escolhido por conveniência."
   },
   {
@@ -193,7 +193,7 @@ window.EXAMES[38] = [
       "Atravessar sempre pela faixa mais larga.",
       "Atravessar em diagonal."
     ],
-    "correta": 3,
+    "correta": 0,
     "explicacao": "Na ausência de uma passagem sinalizada próxima, deve atravessar em linha perpendicular à via, depois de confirmar que os veículos não representam perigo."
   },
   {
@@ -208,7 +208,7 @@ window.EXAMES[38] = [
       "Obrigatória para observar os dois sentidos.",
       "Evitar parar na faixa sem necessidade."
     ],
-    "correta": 0,
+    "correta": 3,
     "explicacao": "O peão não deve parar na faixa sem necessidade. Paragens inesperadas podem surpreender os condutores e criar risco de atropelamento."
   },
   {
@@ -223,7 +223,7 @@ window.EXAMES[38] = [
       "Parar e deixar o peão terminar a travessia.",
       "Desviar pela passagem pedonal."
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "A luz verde não autoriza o condutor a avançar contra alguém que já iniciou a travessia. Deve esperar que a pessoa conclua a passagem."
   },
   {
@@ -264,11 +264,11 @@ window.EXAMES[38] = [
     "imagem": null,
     "opcoes": [
       "Continuar se o peão ainda não chegou ao centro.",
-      "Ceder passagem e parar, se necessário.",
       "Aguardar que outro veículo pare primeiro.",
+      "Ceder passagem e parar, se necessário.",
       "Buzinar e avançar."
     ],
-    "correta": 3,
+    "correta": 2,
     "explicacao": "Deve dar prioridade à pessoa com deficiência visual e parar, se for necessário, para que atravesse em segurança."
   },
   {
@@ -283,7 +283,7 @@ window.EXAMES[38] = [
       "Desligar os faróis.",
       "Mudar para a faixa contrária."
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "Aproximar-se de uma passagem pedonal exige velocidade especialmente moderada, para poder reagir se alguém começar a atravessar."
   },
   {
@@ -328,7 +328,7 @@ window.EXAMES[38] = [
       "Como condutor de automóvel ligeiro.",
       "Como veículo prioritário."
     ],
-    "correta": 2,
+    "correta": 0,
     "explicacao": "A pessoa que se desloca numa cadeira de rodas, com ou sem motor, é tratada como peão e deve utilizar os espaços pedonais adequados."
   },
   {
@@ -358,7 +358,7 @@ window.EXAMES[38] = [
       "Ao trânsito de peões.",
       "Como veículo de tracção animal."
     ],
-    "correta": 1,
+    "correta": 2,
     "explicacao": "Quem se desloca com patins ou meios semelhantes é equiparado a peão e deve ter os cuidados próprios da circulação pedonal."
   },
   {
@@ -373,7 +373,7 @@ window.EXAMES[38] = [
       "Duas luzes brancas dirigidas para trás.",
       "Apenas os telemóveis dos participantes."
     ],
-    "correta": 2,
+    "correta": 1,
     "explicacao": "Durante a noite, o cortejo deve estar visível à frente e atrás: usa uma luz branca dirigida para a frente e uma vermelha para a retaguarda, ambas do lado direito do grupo."
   }
 ];
