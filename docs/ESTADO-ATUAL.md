@@ -22,6 +22,8 @@
 
 ## Situação da continuidade
 
+- **Fase 1 / FE-001 — Responsividade Web: CONCLUÍDA (03/12/2026).** A conclusão está confirmada em `HISTORICO.md` e `docs/auditorias/interface-movel.md`; retirada do Plano Mestre activo em 11/12/2026. Não repetir testes visuais já confirmados.
+
 - FE-015 / GER-034 permanece concluída e validada (05/12).
 - Próxima prioridade documental/operacional: concluir a reconciliação individual das tarefas antigas de conteúdo (Tarefa 2.2), respeitando reservas activas em `data/exames/PENDENTE.md`.
 - GER-023: falta o teste prático de alternância entre duas contas de teste no mesmo navegador, para confirmar o isolamento do cache individual por UID.
