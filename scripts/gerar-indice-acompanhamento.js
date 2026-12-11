@@ -35,7 +35,7 @@ function gerar(root) {
       const stateMatch=body.match(/^- Estado:\s*([^\n]+)/m);
       const state=stateMatch?stateMatch[1].split(/\s+—\s+/)[0].trim():"SEM ESTADO";
       const signal=(body.match(/último sinal:\s*([^\n]+)/i)||[])[1]||"—";
-      return {id:m[1],title:m[2].trim(),state,signal:signal.trim(),source,phase:(phaseByTask.get(m[1])||["Transversal / fase por mapear"]).join(", ")};
+      return {id:m[1],title:m[2].trim(),state,signal:signal.trim(),source,phase:(/^(?:DADOS)-/.test(m[1])?"Fase 2":((m[2].match(/Fase\s+(\d+)/i)||[])[1]?"Fase "+m[2].match(/Fase\s+(\d+)/i)[1]:"Transversal / fase por mapear"))};
     });
   }
   const tasks=[...parseTasks(data.pending,"PENDENTE.md"),...parseTasks(data.dataPending,"data/exames/PENDENTE.md")];
