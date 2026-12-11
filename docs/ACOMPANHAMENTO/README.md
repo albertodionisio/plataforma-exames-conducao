@@ -27,3 +27,8 @@ A única branch de trabalho é `main`. Não criar branches, PRs nem Preview; nã
 O workflow **Validar acompanhamento** executa em cada push à `main` e pode ser iniciado manualmente. Verifica a presença dos cinco documentos centrais, as oito fases, IDs duplicados nas listas activas, tarefas sem estado, tarefas concluídas ainda em pendências e referências do plano sem registo nas pendências/históricos.
 
 A verificação é deliberadamente não destrutiva: **não altera documentos, não fecha tarefas, não transfere reservas e não infere conclusão a partir de alterações de código**. Se falhar, corrigir os documentos com evidência, respeitando o proprietário de cada reserva, e voltar a publicar.
+
+
+## Índice automático das fases e tarefas
+
+O ficheiro `INDICE-TAREFAS.md` é gerado pelo script `scripts/gerar-indice-acompanhamento.js` em cada push à `main`. Resume as oito fases, lista as tarefas abertas de `PENDENTE.md` e `data/exames/PENDENTE.md`, mostra o estado e a origem de cada ID e é actualizado automaticamente pelo workflow. Não editar o índice à mão. Os ficheiros de pendências e o Plano Mestre continuam a ser as fontes oficiais; o índice não fecha nem altera reservas.
