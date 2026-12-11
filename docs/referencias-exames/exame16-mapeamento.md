@@ -16,7 +16,7 @@ Conteúdo adaptado das 25 perguntas de `original/extraido/exame16.json`. As 25 i
 | Nº | Tema | Resposta APK | Resposta ESTRADA | Imagem / observação |
 |---:|---|:---:|:---:|---|
 | 1 | Sinalização de perigo em avaria | C | C | exame16_1.jpg |
-| 2 | Ordens do agente de trânsito | C | C | `public/exames/exame16/exame16_2.jpg` — D vazia no APK; distrator criado. Comparação visual confirma fotografia idêntica à E19Q11; E16Q2 fica como candidata canónica. Grupo 10: duplicação confirmada, mas sem reformulação segura aprovada; mantido pendente. |
+| 2 | Ordens do agente de trânsito — tráfego autorizado | C | C | `public/exames/exame16/exame16_2.jpg` — CANÓNICA do grupo 10. Avalia qual tráfego pode avançar (o que vem da esquerda); E19Q11 passou a avaliar a conduta dos restantes condutores, que aguardam a sua indicação. Imagem original preservada. |
 | 3 | Sinal de via temporariamente interrompida | A | A | exame16_3.jpg — Enunciado repetido na fonte; a imagem distingue o sinal. |
 | 4 | Seta verde luminosa | B | B | exame16_4.jpg — D vazia no APK; distrator criado. |
 | 5 | Equipamento obrigatório de segurança | C | C | exame16_5.jpg |
