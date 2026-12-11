@@ -133,7 +133,7 @@ O proprietário autorizou expressamente a assunção de tarefas EM CURSO cujo ú
 
 - **GER-012:** reserva antiga assumida. O guia passou a identificar a marca ESTRADA-JB no título e na definição central; o teste dedicado verifica a marca exacta. Commit `73d087b5672190eec5a2bca0e77103c1ab1d918d`; `Validar definições` run 48741418406 SUCCESS e `Validar acompanhamento` run 48741418360 SUCCESS. A tarefa permanece EM VALIDAÇÃO até confirmação visual final do proprietário.
 - **FE-002:** reserva antiga assumida. O proprietário confirmou resultado, revisão e semáforo vermelho em 05/12. Após a alteração de `app.js`, o `Validar exames` run 48734884485 SUCCESS executou novamente `scripts/testar-fluxo.js` e passou no fluxo integral; o caminho de aprovação/verde também está coberto por testes e CSS. Falta apenas confirmação visual da luz verde pelo proprietário. A tarefa permanece EM VALIDAÇÃO.
-- **DADOS-034:** a reserva própria continua activa; não foi assumida nem alterado o Exame 33.
+- **DADOS-034:** reserva antiga assumida por ChatGPT-1 em 11/12/2026 ao abrigo da autorização do proprietário. E33Q4 foi diferenciada de E39Q18 (cumprimento do sinal M2) e E33Q13 de E39Q20 (cedência ao sair de parque); mapas actualizados. CI e revisão legal/pedagógica/teste funcional continuam pendentes.
 - **DADOS-039:** reserva antiga assumida por ChatGPT-1 em 11/12/2026 ao abrigo da autorização do proprietário. No Exame 38 foram corrigidas 12 chaves incoerentes, diferenciada E38Q10 de E32Q22, diferenciadas E38Q16/Q17 e alinhada a opção de Q5 com a autorização legal para cortejos. Mantêm-se por resolver a sobreposição com seis perguntas do Exame 44 (DADOS-045), CI dos commits finais e teste funcional do proprietário.
 - **DADOS-086:** concluída e arquivada em 11/12/2026; consultar o fecho em `HISTORICO.md` e `docs/referencias-exames/RELATORIO-DUPLICACOES.md`.
 
@@ -156,3 +156,6 @@ DADOS-039, cujo último sinal anterior era de 03/12/2026, foi assumida por ChatG
 
 
 **Actualização DADOS-039 — 11/12/2026:** `Validar exames` run [48783230984](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48783230984) SUCCESS no commit `6fa2258a5b4b78bc280beeac1422eb927148c8a3`. A auditoria estrutural confirma 25 perguntas, quatro alternativas e chaves dentro do intervalo; as 12 chaves foram corrigidas, a distribuição ficou A=6/B=7/C=6/D=6, E38Q10 foi diferenciada de E32Q22 e E38Q16/Q17 foram separadas por competências. A tarefa permanece EM VALIDAÇÃO: a sobreposição com o Exame 44 está encaminhada para DADOS-045 e falta teste funcional no navegador pelo proprietário.
+
+
+**Actualização DADOS-034 — 11/12/2026:** a reserva de 13/11/2026 foi assumida ao abrigo da autorização do proprietário para tarefas antigas. A auditoria automática identificou dois pares reais com E39; E33Q4 passou a avaliar o cumprimento do sinal M2 e E33Q13 a cedência ao sair de parque. O mapa foi actualizado e a distribuição A=7/B=6/C=6/D=6 preservada. A validação integral do commit ainda está em execução; a revisão legal/profissional e teste funcional pelo proprietário permanecem por fazer.
