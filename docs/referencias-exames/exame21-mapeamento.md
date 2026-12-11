@@ -63,3 +63,11 @@ DADOS-079 (2026-11-22): a imagem G11 foi substituída pelo recorte vectorial do 
 - A chave foi corrigida de C para A: a opção «Não» é a juridicamente correcta, conforme artigo 22.º, n.º 4, do Código da Estrada.
 - Imagem original preservada. A presença de luz verde não afasta a proibição específica de ultrapassar na intersecção.
 - Fonte oficial: Código da Estrada, INATRO, artigos 14.º e 22.º: https://www.inatro.gov.mz/wp-content/uploads/2020/06/CODIGO-DA-ESTRADA-REPUBLICA%C3%87%C3%83O.pdf.
+
+
+## Revisão pedagógica DADOS-022 — 11-12-2026
+
+- 19 explicações genéricas foram substituídas por justificações específicas para símbolos, sinais, regras e comportamentos.
+- Q16 teve a alternativa correcta corrigida gramaticalmente e completada segundo a hierarquia do art. 14.º, n.º 2: sinalização temporária, sinais luminosos, sinais verticais e marcas rodoviárias; as ordens dos agentes prevalecem sobre todos (n.º 3).
+- Q18 foi fundamentada no art. 106.º, n.º 4: ao mudar de direcção, o condutor deve deixar passar os peões que estejam a atravessar a via em que vai entrar.
+- O teste de fluxo passou a incluir E21; CI pendente.
