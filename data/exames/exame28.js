@@ -149,7 +149,7 @@ window.EXAMES[28] = [
     "numero": 9,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O agente regulador de trânsito, manda:",
+    "enunciado": "O agente da fotografia estende o braço esquerdo horizontalmente, do lado do trânsito a que o sinal se destina, com a palma da mão voltada para a frente. Que ordem transmite?",
     "imagem": {
       "src": "public/exames/exame28/exame28_9.jpg",
       "descricao": "Imagem original da pergunta 9 do Exame 28"
@@ -161,7 +161,7 @@ window.EXAMES[28] = [
       "Avançar o tráfego que venha da retaguarda."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Parar o tráfego que venha da retaguarda. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O braço esquerdo estendido horizontalmente, do lado do trânsito a que o sinal se destina e com a palma voltada para a frente, ordena a paragem do trânsito que vem da retaguarda (Regulamento de Sinais de Trânsito, art. 9.º, al. b))."
   },
   {
     "numero": 10,
