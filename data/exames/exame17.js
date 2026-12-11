@@ -17,7 +17,7 @@ window.EXAMES[17] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Indica a existência de lombas. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A marca rodoviária branca representada assinala lombas. Ao aproximar-se, o condutor deve moderar a velocidade e atravessar a zona com controlo, evitando travagens ou mudanças bruscas de trajectória."
   },
   {
     "numero": 2,
@@ -35,7 +35,7 @@ window.EXAMES[17] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Área reservada para táxis. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal G13 identifica uma área reservada a táxis. Os restantes veículos não devem utilizar essa área como estacionamento, porque a reserva destina-se à categoria indicada pelo sinal."
   },
   {
     "numero": 3,
@@ -53,7 +53,7 @@ window.EXAMES[17] = [
       "Manter a condução sem ajustar a velocidade às condições da via."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Deve diminuir. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Quando a recolha de informação é difícil — por visibilidade limitada, obstáculos ou excesso de estímulos — o condutor deve reduzir a velocidade. Assim ganha tempo para detectar perigos e consegue parar dentro do espaço que consegue observar."
   },
   {
     "numero": 4,
@@ -71,7 +71,7 @@ window.EXAMES[17] = [
       "Prosseguir a marcha e deixar a situação sem sinalização."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Actue de imediato, desligando o motor do veículo e utilizando um extintor. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Perante o início de um incêndio, deve imobilizar o veículo e desligar o motor. Só deve utilizar o extintor se conseguir fazê-lo sem se expor a perigo; se o fogo se propagar, deve afastar-se e pedir auxílio."
   },
   {
     "numero": 5,
@@ -89,13 +89,13 @@ window.EXAMES[17] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. A distância do assento aos pedais, à inclinação das costas do banco e o encosto de cabeça. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A regulação do banco e do encosto de cabeça permite alcançar os pedais e o volante sem esforço excessivo e manter o tronco apoiado. O encosto de cabeça deve ficar ajustado para reduzir o risco de lesões cervicais em caso de colisão."
   },
   {
     "numero": 6,
     "tema": "Circulação, velocidade e manobras",
     "dificuldade": "média",
-    "enunciado": "A distância de segurança entre veículos em marcha depende:",
+    "enunciado": "Um dos factores fundamentais que influencia a distância de segurança entre veículos em marcha é:",
     "imagem": {
       "descricao": "Dois veículos todo-o-terreno numa estrada de terra batida.",
       "src": "public/exames/exame17/exame17_6.jpg"
@@ -103,11 +103,11 @@ window.EXAMES[17] = [
     "opcoes": [
       "Apenas da pressão do condutor.",
       "De que circulem em auto-estrada, podendo ser mais pequenas neste caso.",
-      "Sempre da velocidade.",
+      "A velocidade a que circulam.",
       "Da capacidade de travagem do veículo."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sempre da velocidade. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A velocidade é um factor fundamental: quanto maior for, maior será a distância percorrida durante a reacção e maior poderá ser a distância de travagem. O estado da via, os pneus e os travões também influenciam a distância necessária."
   },
   {
     "numero": 7,
@@ -143,7 +143,7 @@ window.EXAMES[17] = [
       "Com multa de 2.000,00 Mt e contravenção grave."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Com multa de 2.000,00 Mt e contravenção média. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O excesso de velocidade de 30 a 60 km/h fora das localidades, para automóveis ligeiros e motociclos, enquadra-se na contravenção média e corresponde à multa de 2.000,00 MT prevista na tabela legal aplicável."
   },
   {
     "numero": 9,
@@ -161,7 +161,7 @@ window.EXAMES[17] = [
       "Não, é proibido deixar qualquer luz acesa com o veículo estacionado"
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Não, é proibido. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Com o veículo estacionado durante a noite, as luzes de cruzamento não substituem as luzes de presença exigidas para assinalar o veículo. Os médios destinam-se à iluminação durante a circulação e podem causar encandeamento desnecessário."
   },
   {
     "numero": 10,
@@ -179,7 +179,7 @@ window.EXAMES[17] = [
       "Não altera a capacidade de condução nem o tempo de reacção."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. A dificuldade de manter o veículo, dentro dos limites da faixa de rodagem. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A fadiga reduz a atenção e a capacidade de manter uma trajectória estável. O condutor pode começar a sair dos limites da faixa de rodagem, reagir mais tarde e não detectar atempadamente os perigos."
   },
   {
     "numero": 11,
@@ -197,7 +197,7 @@ window.EXAMES[17] = [
       "Sim, apenas não ficar imobilizado nos cruzamentos ou entroncamentos."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, moderar a velocidade, especialmente nas vias marginadas por edificações. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Dentro das localidades existem mais peões, cruzamentos, acessos a edifícios e veículos que podem surgir de forma inesperada. Por isso, deve moderar a velocidade, sobretudo em vias ladeadas por edificações."
   },
   {
     "numero": 12,
@@ -215,7 +215,7 @@ window.EXAMES[17] = [
       "Indicação de aproximação de saída de via rápida."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Indicação de aproximação de saída de auto-estrada. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica a aproximação de uma saída de auto-estrada. O condutor deve preparar a manobra com antecedência, posicionar-se correctamente e utilizar a via de desaceleração, se existir, sem mudanças bruscas."
   },
   {
     "numero": 13,
@@ -233,7 +233,7 @@ window.EXAMES[17] = [
       "Prosseguir a marcha e deixar a situação sem sinalização."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Vestir o colete retro-reflector e colocar o triângulo de sinalização, no mínimo a 30 metros do local do acidente e de forma a ser visível a pelo menos 100 metros. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Em caso de acidente ou doença súbita, o condutor deve proteger-se e sinalizar o local: vestir o colete retrorreflector e colocar o triângulo a pelo menos 30 metros, de modo a ser visível a pelo menos 100 metros. Deve ainda pedir auxílio e não criar novos riscos."
   },
   {
     "numero": 14,
@@ -251,7 +251,7 @@ window.EXAMES[17] = [
       "Manter a velocidade."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Diminuir a velocidade. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Com menor aderência, os pneus precisam de mais espaço para travar. Reduzir a velocidade diminui a energia a dissipar e ajuda a evitar travagens bruscas ou perda de controlo."
   },
   {
     "numero": 15,
@@ -287,7 +287,7 @@ window.EXAMES[17] = [
       "Avance."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Paragem obrigatória. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal do operador da obra determina a paragem obrigatória. O condutor deve imobilizar o veículo e aguardar até receber indicação que permita retomar a marcha."
   },
   {
     "numero": 17,
@@ -323,7 +323,7 @@ window.EXAMES[17] = [
       "Se for um consumidor habitual têm pouca influência no seu acto de conduzir"
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Afecta o equilíbrio e a personalidade do condutor. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "As drogas podem alterar a percepção, o equilíbrio, a coordenação e o juízo crítico. Mesmo quando o consumidor pensa estar habituado, essas alterações podem comprometer a capacidade de conduzir com segurança."
   },
   {
     "numero": 19,
@@ -359,7 +359,7 @@ window.EXAMES[17] = [
       "Travessia para animais."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Animais. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal alerta para a presença ou possível atravessamento de animais. O condutor deve reduzir a velocidade, observar as bermas e estar preparado para parar, porque os animais podem surgir de forma imprevisível."
   },
   {
     "numero": 21,
@@ -377,7 +377,7 @@ window.EXAMES[17] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. A morfologia física, a utilização eficaz dos controles e comandos de segurança e o conforto do condutor. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A posição correcta deve adaptar-se à morfologia do condutor e permitir alcançar e utilizar os comandos com eficácia, mantendo conforto e controlo. Uma postura inadequada pode atrasar reacções e dificultar as manobras."
   },
   {
     "numero": 22,
@@ -413,7 +413,7 @@ window.EXAMES[17] = [
       "Parque de estacionamento para veículos de mais de 12 metros de comprimento."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Parque de estacionamento para veículos de alta tonelagem. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal identifica um parque de estacionamento reservado a veículos de alta tonelagem. A reserva é determinada pela classe indicada e não deve ser interpretada como parque geral para qualquer automóvel."
   },
   {
     "numero": 24,
@@ -431,7 +431,7 @@ window.EXAMES[17] = [
       "Trânsito proibido a velocípedes e peões."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Pista obrigatória para peões e velocípedes. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica uma pista obrigatória para peões e velocípedes. Os utilizadores dessas categorias devem usar a pista própria, e os restantes veículos não devem circular nela, salvo as excepções regulamentares."
   },
   {
     "numero": 25,
@@ -449,6 +449,6 @@ window.EXAMES[17] = [
       "Dar prioridade aos veículos automóveis pesados."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Paragem obrigatória. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal de paragem obrigatória exige que o condutor imobilize completamente o veículo antes de entrar no cruzamento, mesmo que não veja outros veículos. Só deve avançar depois de observar e confirmar que a passagem é segura."
   }
 ];
