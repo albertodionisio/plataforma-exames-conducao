@@ -35,7 +35,7 @@ window.EXAMES[16] = [
       "Parar o tráfego que venha da retaguarda."
     ],
     "correta": 2,
-    "explicacao": "Os gestos do agente regulam a passagem dos veículos conforme a posição e a orientação do seu corpo. Nesta pergunta, conserva-se a indicação de resposta da fonte; a imagem deve ser observada para interpretar correctamente o gesto."
+    "explicacao": "A indicação do agente autoriza a passagem dos veículos que vêm da esquerda. Os condutores dos outros sentidos devem aguardar pela ordem que lhes seja dirigida; a presença de um semáforo não permite contrariar a indicação do agente."
   },
   {
     "numero": 3,
