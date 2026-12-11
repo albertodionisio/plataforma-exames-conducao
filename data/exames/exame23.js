@@ -287,7 +287,7 @@ window.EXAMES[23] = [
       "Não se aplica em nenhuma circunstância."
     ],
     "correta": 2,
-    "explicacao": "A imagem mostra o agente com o braço direito estendido a autorizar o fluxo que se apresenta do lado indicado. Os condutores desse fluxo só devem avançar enquanto a indicação se mantiver e depois de confirmar que a intersecção está livre; os restantes devem aguardar."
+    "explicacao": "O sinal para fazer avançar o trânsito da direita é dado com o braço direito levantado e o movimento do antebraço da direita para a esquerda, com a palma voltada para a esquerda. A fotografia representa a posição do agente correspondente a essa indicação (Regulamento de Sinais de Trânsito, art. 9.º, al. e))."
   },
   {
     "numero": 17,
