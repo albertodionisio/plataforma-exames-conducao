@@ -185,19 +185,19 @@ window.EXAMES[26] = [
     "numero": 11,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O agente regulador de trânsito, manda:",
+    "enunciado": "O agente da fotografia levanta o braço direito verticalmente, com a palma da mão voltada para a frente. Que ordem transmite?",
     "imagem": {
       "src": "public/exames/exame26/exame26_11.jpg",
       "descricao": "Imagem original da pergunta 11 do Exame 26"
     },
     "opcoes": [
-      "Avançar o tráfego que venha da frente.",
       "Parar o tráfego que venha da frente.",
+      "Avançar o tráfego que venha da frente.",
       "Avançar o tráfego que venha da retaguarda.",
       "Parar o tráfego que venha da esquerda."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Avançar o tráfego que venha da frente. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O braço direito levantado verticalmente, com a palma da mão voltada para a frente, ordena a paragem do trânsito que vem de frente (Regulamento de Sinais de Trânsito, art. 9.º, al. a))."
   },
   {
     "numero": 12,
