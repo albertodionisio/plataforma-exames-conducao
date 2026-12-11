@@ -17,7 +17,7 @@ window.EXAMES[24] = [
       "Parque de estacionamento para  todos os automóveis de peso total superior a 10 Toneladas."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Parque de estacionamento para automóveis pesados de mercadorias de peso total superior a 10 Toneladas. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal reserva o parque a automóveis pesados de mercadorias cujo peso total exceda 10 toneladas. A indicação limita a utilização do espaço à categoria e ao peso especificados."
   },
   {
     "numero": 2,
@@ -35,7 +35,7 @@ window.EXAMES[24] = [
       "Sim, quando não houver outros veículos na faixa de rodagem."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Nunca. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Nas auto-estradas, a inversão do sentido de marcha é proibida. A manobra expõe o veículo ao trânsito em sentido contrário e cria risco grave de colisão (art. 47.º, n.º 2)."
   },
   {
     "numero": 3,
@@ -53,7 +53,7 @@ window.EXAMES[24] = [
       "Sinalização luminosa e de passagem de nível com uma via."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sinalização luminosa em manutenção. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal informa que a sinalização luminosa se encontra em manutenção. O condutor não deve presumir que o semáforo está a regular normalmente o trânsito; deve observar os sinais existentes, as indicações dos agentes e avançar apenas em segurança."
   },
   {
     "numero": 4,
@@ -71,7 +71,7 @@ window.EXAMES[24] = [
       "Que o condutor observe apenas o veículo que segue à sua frente."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Que o condutor tenha em sua posse a informação necessária para tomar as decisões adequadas e agir correctamente. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A exploração visual permite recolher informação sobre a via, os sinais, os outros utentes e os perigos. Com essa informação, o condutor pode decidir atempadamente e executar a manobra adequada."
   },
   {
     "numero": 5,
@@ -89,7 +89,7 @@ window.EXAMES[24] = [
       "Multa 3.000,00 Mt."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Multa 1.000,00 Mt. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A colocação de obstáculos que possam impedir ou embaraçar o trânsito e comprometer a segurança é proibida. O artigo 4.º, n.º 2, prevê multa de 1.000,00 MT para essa contravenção."
   },
   {
     "numero": 6,
@@ -125,7 +125,7 @@ window.EXAMES[24] = [
       "Circular sempre a 40 km/h para evitar ser surpreendido por algum perigo."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ajustar a velocidade e a trajectória de forma a evitar acidentes. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A condução defensiva consiste em antecipar situações de risco e adaptar a velocidade e a trajectória para evitar acidentes, em vez de reagir apenas quando o perigo já está iminente."
   },
   {
     "numero": 8,
@@ -143,7 +143,7 @@ window.EXAMES[24] = [
       "A faculdade de num cruzamento não sinalizado, avançar sem observar a regra de prioridade."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. O poder que o Homem tem de agir, de praticar uma acção sem qualquer pressão ou constrangimento. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Liberdade é a capacidade de agir sem pressão ou constrangimento, dentro dos limites que respeitam os direitos dos outros e as normas aplicáveis. No trânsito, a liberdade não permite ignorar as regras de segurança."
   },
   {
     "numero": 9,
@@ -161,7 +161,7 @@ window.EXAMES[24] = [
       "O seu estado não tem influência na condução"
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Não se encontra em perfeitas condições para conduzir. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Problemas de sono comprometem a atenção e o tempo de reacção. Um condutor sonolento não está em condições adequadas para conduzir e deve descansar antes de retomar a marcha."
   },
   {
     "numero": 10,
@@ -179,7 +179,7 @@ window.EXAMES[24] = [
       "Paragem obrigatória e estacionamento permitido."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Paragem e estacionamento proibidos. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal proíbe tanto a paragem como o estacionamento. O condutor não pode imobilizar voluntariamente o veículo no local, excepto nas situações de paragem forçada impostas pela circulação ou por emergência."
   },
   {
     "numero": 11,
@@ -215,7 +215,7 @@ window.EXAMES[24] = [
       "Certo, em todas as situações e sem necessidade de observar a via."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Certo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A condução exige breves observações aos espelhos, instrumentos e comandos, mas o condutor não deve desviar a atenção da via durante períodos prolongados. As consultas devem ser rápidas e feitas sem comprometer o controlo do veículo."
   },
   {
     "numero": 13,
@@ -269,7 +269,7 @@ window.EXAMES[24] = [
       "A capacidade de efectuar travagem sempre que necessário."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. A capacidade mental de prever os acontecimentos perante um estímulo visual. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A condução defensiva depende da capacidade de prever o que pode acontecer a partir dos estímulos visuais. Antecipar o movimento dos outros utentes permite escolher uma resposta segura antes de surgir o perigo."
   },
   {
     "numero": 16,
@@ -305,7 +305,7 @@ window.EXAMES[24] = [
       "Fim de via com prioridade."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Congestionamento de tráfego. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal D63 alerta para congestionamento de tráfego. O condutor deve reduzir a velocidade, aumentar a atenção e preparar-se para uma fila ou paragem adiante."
   },
   {
     "numero": 18,
@@ -323,7 +323,7 @@ window.EXAMES[24] = [
       "Passagem de peões a 50 metros"
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Passagem de peões. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica uma passagem para peões. O condutor deve aproximar-se com prudência e respeitar a prioridade dos peões que atravessam ou iniciam a travessia."
   },
   {
     "numero": 19,
@@ -341,7 +341,7 @@ window.EXAMES[24] = [
       "São forças que só ocorrem quando o veículo vai em linha recta."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. São forças que actuam em sentido contrário uma em relação à outra. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Na curva, a força centrípeta está dirigida para o centro da trajectória; a força centrífuga é a força aparente que parece actuar para fora. São representadas em sentidos opostos, razão pela qual a velocidade e o raio da curva influenciam a estabilidade."
   },
   {
     "numero": 20,
@@ -371,13 +371,13 @@ window.EXAMES[24] = [
       "src": "public/exames/exame24/exame24_21.jpg"
     },
     "opcoes": [
-      "Quando o veículo segue uma trajectória diferente da das rodas e estas em velocidades diferentes.",
+      "Quando os pneus perdem aderência e o veículo deixa de seguir a trajectória pretendida pelo condutor.",
       "Quando nas curvas o veículo a mesma trajectória das rodas e estas em velocidades diferentes.",
       "Sempre que o carro efectua uma curva.",
       "Quando o veículo mantém sempre a trajectória das rodas."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Quando o veículo segue uma trajectória diferente da das rodas e estas em velocidades diferentes. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Derrapagem ocorre quando os pneus perdem aderência e o veículo deixa de seguir a trajectória pretendida pelo condutor. A causa pode ser velocidade excessiva, piso escorregadio ou manobra brusca."
   },
   {
     "numero": 22,
@@ -395,7 +395,7 @@ window.EXAMES[24] = [
       "Área de repouso para condutores."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Hospital. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal turístico indica a localização de um hospital. Serve para orientar os utentes para um serviço de saúde e não deve ser confundido com um sinal de prioridade ou de estacionamento."
   },
   {
     "numero": 23,
@@ -413,7 +413,7 @@ window.EXAMES[24] = [
       "Não tem influência para os outros condutores."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Afecta em especial os veículos ligeiros e veículos de 2 rodas. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A passagem de um veículo pesado desloca uma massa de ar que pode afectar sobretudo veículos ligeiros e de duas rodas. O condutor deve segurar o volante com firmeza, manter a trajectória e evitar movimentos bruscos."
   },
   {
     "numero": 24,
@@ -431,7 +431,7 @@ window.EXAMES[24] = [
       "Passagem subterrânea obrigatória para veículos."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Passagem desnivelada para peões com rampas. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica uma passagem desnivelada para peões equipada com rampas. Os peões devem utilizar essa passagem para atravessar sem entrar na faixa de rodagem."
   },
   {
     "numero": 25,
@@ -449,6 +449,6 @@ window.EXAMES[24] = [
       "Na faixa de rodagem, em qualquer caso."
     ],
     "correta": 2,
-    "explicacao": "O Código da Estrada proíbe parar ou estacionar a menos de 5 metros das passagens assinaladas para a travessia de peões e velocípedes (art. 50.º, n.º 1, al. d). A distância conta-se em relação à passagem, não apenas antes dela."
+    "explicacao": "É proibido parar ou estacionar a menos de 5 metros das passagens assinaladas para peões e velocípedes (art. 50.º, n.º 1, al. d)). A distância protege a visibilidade e a segurança de quem atravessa."
   }
 ];
