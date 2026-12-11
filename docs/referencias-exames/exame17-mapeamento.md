@@ -79,3 +79,6 @@ A pergunta 23 (painel de estacionamento para veículos de alta tonelagem, PDF p.
 
 - E17Q9 mantém-se como pergunta sobre estacionamento nocturno e utilização das luzes de cruzamento; chave B e imagem original preservadas.
 - A distinção jurídica face à paragem temporária é tratada em E27Q5, à luz do artigo 61.º do Código da Estrada.
+
+
+**Actualização pedagógica Q17 — 11-12-2026:** a explicação da tabela de velocidade foi especificada: automóveis ligeiros de passageiros e mistos sem reboque — 60 km/h em localidades e 120 km/h fora, conforme art. 33.º, n.º 1. A semelhança automática com E20Q4/E20Q20 e E9Q8/Q14 decorre do formato comum das tabelas, mas as categorias de veículos e os limites são diferentes; não são perguntas duplicadas.
