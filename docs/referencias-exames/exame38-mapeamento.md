@@ -30,7 +30,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 14 | Não parar na faixa de rodagem | Concluir a travessia sem parar desnecessariamente na faixa. | Art. 104.º, n.º 4 |
 | 15 | Peão já iniciou a travessia | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 2 |
 | 16 | Peões ao mudar de direcção | Ceder passagem aos peões que atravessam a via em que o condutor vai entrar | Art. 106.º, n.º 4 |
-| 17 | Mudança de direcção e peões | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 4 |
+| 17 | Peão já iniciou a travessia numa passagem não regulada | Reduzir a velocidade e parar para deixar passar quem já iniciou a travessia. | Art. 106.º, n.º 3 |
 | 18 | Peão com deficiência visual | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 1 |
 | 19 | Aproximação de passagem pedonal | Aplicar a regra legal ao cenário descrito. | Art. 32.º, n.º 1, al. i) |
 | 20 | Aglomeração de pessoas | Aplicar a regra legal ao cenário descrito. | Art. 32.º, n.º 1, al. e) |
@@ -99,3 +99,6 @@ A comparação directa entre as quatro alternativas, a chave e a explicação id
 
 
 **Diferenciação da sobreposição com E32Q22 — 11-12-2026:** E38Q10 deixou de testar a avaliação da distância e velocidade dos veículos antes de atravessar (competência já presente em E32Q22). Passou a testar a obrigação de não utilizar o passeio de modo a prejudicar ou perturbar a circulação de outros peões, nos termos do art. 104.º, n.º 4. E38Q14 foi delimitada à proibição de parar desnecessariamente na faixa, também prevista no n.º 4, mas como conduta distinta. Mantêm-se 25 perguntas e quatro alternativas.
+
+
+**Diferenciação interna — Q16/Q17 (11-12-2026):** Q16 mantém a obrigação de ceder passagem ao peão que atravessa a via em que o condutor vai entrar ao mudar de direcção (art. 106.º, n.º 4). Q17 passou a avaliar a obrigação de reduzir a velocidade e parar perante peão que já iniciou a travessia numa passagem não regulada por semáforo nem agente (art. 106.º, n.º 3). Os enunciados, contextos e fundamentos são distintos.
