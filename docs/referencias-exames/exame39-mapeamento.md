@@ -87,3 +87,6 @@ Sinais recortados do PDF oficial a 600 ppp, sem legenda, e ligados ao campo `ima
 | 18 | `public/sinais/M2-paragem-obrigatoria-pdf.png` | M2 | Paragem obrigatória | 52 | Ficheiro já existente (DADOS-079). Acrescentado na DADOS-084: todas as vias têm o sinal de paragem obrigatória. |
 | 21 | `public/sinais/M11-paragem-obrigatoria-viragem-esquerda.png` | M11 | Paragem obrigatória | 52 | STOP com triângulo de cedência e seta à esquerda. |
 | 22 | `public/sinais/M7-M8-paragem-obrigatoria-e-avance.png` | M7 e M8 | Paragem obrigatória / Avance | 52 | Montagem dos dois sinais lado a lado, com a mesma técnica de outras sessões. |
+
+
+**Actualização Q14 — 11-12-2026:** diferenciada de E10Q18. E10Q18 mantém a regra de cedência de passagem ao entrar na rotunda; E39Q14 passou a avaliar a sinalização da saída com o indicador direito, nos termos do art. 23.º, n.º 1.
