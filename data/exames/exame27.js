@@ -258,7 +258,10 @@ window.EXAMES[27] = [
     "tema": "Circulação em cruzamentos",
     "dificuldade": "média",
     "enunciado": "O condutor tem prioridade num cruzamento, mas verifica que o trânsito à frente está parado e que poderá ficar imobilizado no meio da intersecção. Como deve proceder?",
-    "imagem": null,
+    "imagem": {
+      "src": "public/exames/exame27/exame27_15.jpg",
+      "descricao": "Imagem original da pergunta 15 do Exame 27"
+    },
     "opcoes": [
       "Avançar, porque a prioridade permite entrar sempre primeiro.",
       "Avançar e parar dentro do cruzamento até o trânsito andar.",
