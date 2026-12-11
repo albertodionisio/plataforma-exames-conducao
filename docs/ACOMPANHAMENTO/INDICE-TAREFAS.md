@@ -3,7 +3,7 @@
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
 **Gerado em:** 2026-12-11
-**Tarefas registadas nas pendências:** 37
+**Tarefas registadas nas pendências:** 38
 
 ## Estado das oito fases
 
@@ -59,6 +59,7 @@
 | GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
+| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | EM CURSO | PENDENTE.md | 2026-12-11. |
 
 ## Próxima acção indicada no plano
 
