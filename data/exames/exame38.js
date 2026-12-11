@@ -243,18 +243,18 @@ window.EXAMES[38] = [
   },
   {
     "numero": 17,
-    "tema": "Mudança de direcção e peões",
+    "tema": "Peão já iniciou a travessia numa passagem não regulada",
     "dificuldade": "média",
-    "enunciado": "Ao virar para uma rua, o condutor vê uma pessoa a atravessar a via de destino, mesmo sem passadeira. Como deve proceder?",
+    "enunciado": "Ao aproximar-se de uma passagem para peões sem semáforo nem agente regulador, o condutor vê uma pessoa que já iniciou a travessia. Como deve proceder?",
     "imagem": null,
     "opcoes": [
-      "Abranda e, se preciso, pára para o peão passar.",
-      "Manter a trajectória, porque não há passadeira marcada.",
-      "Buzinar e virar sem abrandar.",
-      "Dar prioridade apenas aos veículos que vêm atrás."
+      "Reduzir a velocidade e parar para deixar o peão terminar a travessia.",
+      "Manter a velocidade, porque o peão deve esperar pelo veículo.",
+      "Buzinar e continuar, desde que não exista semáforo.",
+      "Desviar para a faixa contrária para passar primeiro."
     ],
     "correta": 0,
-    "explicacao": "Ao mudar de direcção, o condutor deve observar a via em que vai entrar e deixar passar os peões que a atravessam. Se necessário, deve parar."
+    "explicacao": "Numa passagem para peões sem regulação luminosa ou por agente, o condutor deve reduzir a velocidade e parar para deixar passar os peões que já iniciaram a travessia."
   },
   {
     "numero": 18,
