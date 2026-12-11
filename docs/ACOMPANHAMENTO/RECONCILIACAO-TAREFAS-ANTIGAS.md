@@ -171,3 +171,6 @@ DADOS-039, cujo último sinal anterior era de 03/12/2026, foi assumida por ChatG
 
 
 **Actualização DADOS-006 — 11-12-2026:** a tarefa foi assumida por ChatGPT-1. Confirmadas 25 perguntas, 11 imagens associadas, 14 imagens de origem ainda não associadas e teste de fluxo do Exame 5 no script. O CI `Validar exames` run 48785115855 SUCCESS inclui o fluxo. A integração das 14 imagens e a confirmação visual Android continuam adiadas para a fase final, sem alterar imagens nesta passagem.
+
+
+**Actualização DADOS-039/DADOS-045 — 11-12-2026:** a comparação directa das 25 perguntas do Exame 38 com as 25 do Exame 44 foi concluída. As seis semelhanças inicialmente apontadas eram temáticas (grupos de peões/animais e segurança de passageiros/carga), não duplicações de competência e resposta. Não foi necessário alterar o Exame 44; a dependência DADOS-045 fica encerrada. DADOS-039 aguarda apenas teste funcional no navegador pelo proprietário.
