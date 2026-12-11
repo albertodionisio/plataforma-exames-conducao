@@ -23,7 +23,7 @@ window.EXAMES[16] = [
     "numero": 2,
     "tema": "Ordens do agente de trânsito",
     "dificuldade": "média",
-    "enunciado": "O agente de trânsito que aparece na fotografia manda:",
+    "enunciado": "O agente levanta o braço esquerdo e move o antebraço da esquerda para a direita, com a palma voltada para a direita. A que trânsito se destina o sinal?",
     "imagem": {
       "descricao": "Agente de trânsito a regular a circulação com um gesto de braço.",
       "src": "public/exames/exame16/exame16_2.jpg"
@@ -35,7 +35,7 @@ window.EXAMES[16] = [
       "Parar o tráfego que venha da retaguarda."
     ],
     "correta": 2,
-    "explicacao": "A indicação do agente autoriza a passagem dos veículos que vêm da esquerda. Os condutores dos outros sentidos devem aguardar pela ordem que lhes seja dirigida; a presença de um semáforo não permite contrariar a indicação do agente."
+    "explicacao": "O braço esquerdo levantado, com o antebraço a mover-se da esquerda para a direita e a palma voltada para a direita, manda avançar o trânsito que vem da esquerda (Regulamento de Sinais de Trânsito, art. 9.º, al. f))."
   },
   {
     "numero": 3,
