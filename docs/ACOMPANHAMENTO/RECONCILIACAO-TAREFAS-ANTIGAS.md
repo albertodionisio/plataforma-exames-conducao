@@ -153,3 +153,6 @@ A DADOS-086 foi concluída, retirada de `data/exames/PENDENTE.md` e arquivada em
 ## Adenda — assunção e revisão de DADOS-039 (11-12-2026)
 
 DADOS-039, cujo último sinal anterior era de 03/12/2026, foi assumida por ChatGPT-1 ao abrigo da autorização expressa do proprietário para retomar reservas antigas. A revisão do Exame 38 identificou 12 chaves incorrectas face às opções e explicações; as chaves foram corrigidas, as opções de Q10/Q11/Q18 reposicionadas para manter A=6/B=7/C=6/D=6, Q5 foi alinhada com a autorização de cortejos (art. 5.º, n.º 1), a sobreposição E38Q10/E32Q22 foi eliminada e a repetição E38Q16/E38Q17 foi diferenciada. O trabalho continua em validação; a sobreposição com o Exame 44 continua sob DADOS-045 e não foi alterada.
+
+
+**Actualização DADOS-039 — 11/12/2026:** `Validar exames` run [48783230984](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48783230984) SUCCESS no commit `6fa2258a5b4b78bc280beeac1422eb927148c8a3`. A auditoria estrutural confirma 25 perguntas, quatro alternativas e chaves dentro do intervalo; as 12 chaves foram corrigidas, a distribuição ficou A=6/B=7/C=6/D=6, E38Q10 foi diferenciada de E32Q22 e E38Q16/Q17 foram separadas por competências. A tarefa permanece EM VALIDAÇÃO: a sobreposição com o Exame 44 está encaminhada para DADOS-045 e falta teste funcional no navegador pelo proprietário.
