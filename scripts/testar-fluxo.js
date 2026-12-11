@@ -224,6 +224,11 @@ const vm = require("node:vm");
   assert.ok(indexSource.includes(tagDistribuicao),"A distribuição global deve estar registada no index.html");
   assert.ok(indexSource.indexOf(tagDistribuicao)<indexSource.indexOf(tagApp),
     "A distribuição global deve carregar antes de app.js");
+  for(let n=1;n<=30;n++){
+    const tag=`src="data/exames/exame${n}.js"`;
+    assert.ok(indexSource.includes(tag),"O Exame "+n+" deve estar registado no index.html");
+    assert.ok(indexSource.indexOf(tag)<indexSource.indexOf(tagApp),"O Exame "+n+" deve carregar antes de app.js");
+  }
   for(const n of [8,9,10,11,16,17,18,19,21,22,23,24,25,26,27,28,29,30]){
     const tag=`src="data/exames/exame${n}.js"`;
     assert.ok(indexSource.includes(tag), "O Exame "+n+" deve estar registado no index.html");
@@ -288,7 +293,7 @@ const vm = require("node:vm");
   assert.match(app.innerHTML,/Pergunta 1 de 25/,
     "A rota directa do Exame 51 deve abrir com um plano Completo");
 
-  for(const n of [8,26,27,28,29,30]){
+  for(let n=1;n<=30;n++){
     await navegar("#/exame/"+n);
     assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas");
     const estadoInicial=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso."+n));
