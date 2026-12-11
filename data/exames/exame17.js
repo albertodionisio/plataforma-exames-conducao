@@ -111,21 +111,21 @@ window.EXAMES[17] = [
   },
   {
     "numero": 7,
-    "tema": "Álcool, substâncias e comportamento",
+    "tema": "Eliminação do álcool e segurança na condução",
     "dificuldade": "média",
-    "enunciado": "Se um indivíduo atingir uma TAS de 1,2 g/l às 0 horas, só por volta das:",
+    "enunciado": "Depois de consumir álcool, um condutor pergunta se dormir, tomar café ou fazer exercício permite eliminar o álcool mais depressa e conduzir em segurança. Qual é a resposta correcta?",
     "imagem": {
       "descricao": "Aparelho de medição de álcool (etilómetro) na mão de uma pessoa, com a leitura 0,00.",
       "src": "public/exames/exame17/exame17_7.jpg"
     },
     "opcoes": [
-      "8 horas do dia seguinte é que terá eliminado completamente o álcool no seu sangue.",
-      "22 horas do dia seguinte é que terá eliminado completamente o álcool no seu sangue.",
-      "4 horas do dia seguinte é que terá eliminado completamente o álcool no seu sangue, se dormir bem.",
-      "Nenhuma das restantes opções deve ser considerada nesta situação."
+      "Sim. O café forte acelera a eliminação do álcool.",
+      "Sim. Dormir algumas horas faz o álcool desaparecer mais depressa.",
+      "Não. É necessário aguardar; dormir, tomar café, tomar banho frio ou fazer exercício não acelera a eliminação do álcool.",
+      "Sim. Uma refeição pesada depois de beber neutraliza o álcool."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. 4 horas do dia seguinte é que terá eliminado completamente o álcool no seu sangue, se dormir bem. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Depois de o álcool entrar na corrente sanguínea, não existe um método rápido para o eliminar. O organismo precisa de tempo para o metabolizar; café, sono, banho frio ou exercício não reduzem mais depressa a concentração de álcool. Não é possível fixar uma hora segura de condução apenas com base no tempo decorrido."
   },
   {
     "numero": 8,
@@ -327,21 +327,21 @@ window.EXAMES[17] = [
   },
   {
     "numero": 19,
-    "tema": "Veículos, ocupantes e carga",
+    "tema": "Regulação dos espelhos retrovisores",
     "dificuldade": "média",
-    "enunciado": "Deve ajustar o banco e o volante para:",
+    "enunciado": "Antes de iniciar a marcha, como devem ser regulados os espelhos retrovisores?",
     "imagem": {
       "descricao": "Condutor sentado ao volante, visto de lado, com o cinto de segurança.",
       "src": "public/exames/exame17/exame17_19.jpg"
     },
     "opcoes": [
-      "Que o condutor esteja posicionado o mais próximo do volante.",
-      "Que o condutor possa manusear o rádio, o GPS e o telemóvel em segurança.",
-      "Poder proporcionar um maior conforto ao condutor, tendo em atenção a sua estatura.",
-      "É uma medida facultativa, sem influência na segurança."
+      "Para permitir ver apenas o interior do veículo.",
+      "Para mostrar somente a lateral mais próxima do condutor.",
+      "Para observar a via atrás e nas laterais, reduzindo os ângulos mortos, sem dispensar a verificação directa antes das manobras.",
+      "Para reflectir principalmente os passageiros do banco traseiro."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Poder proporcionar um maior conforto ao condutor, tendo em atenção a sua estatura. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Os espelhos devem ser ajustados para proporcionar a melhor observação possível da via atrás e nas laterais e reduzir os ângulos mortos. Ainda assim, antes de mudar de via ou efectuar uma manobra, o condutor deve verificar directamente as zonas que os espelhos não mostram."
   },
   {
     "numero": 20,
