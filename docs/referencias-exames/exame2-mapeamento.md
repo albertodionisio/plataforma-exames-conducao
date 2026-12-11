@@ -19,7 +19,7 @@ Conteúdo adaptado das 25 perguntas do Exame 2 extraído do APK de referência e
 - Auditoria de extensão: **nenhuma resposta correcta é a única alternativa mais longa**. Na pergunta 15, as quatro alternativas têm a mesma extensão.
 - As alternativas vazias no APK foram preenchidas com distratores novos, sem alterar o objectivo da pergunta.
 - As perguntas 18 e 19 foram diferenciadas: a 18 testa as excepções à utilização da via mais à esquerda; a 19 aplica a regra à situação ilustrada. A classificação manual DADOS-086 das duplicações nos Exames 1–30 foi concluída em 11-12-2026.
-- **Correcções à chave/interpretação do APK:** pergunta 13 (o sinal representa parque para táxis, G14, e não área reservada, G13); pergunta 17 (a placa é um sinal de direcção, não um sinal de direcção para auto-estradas); pergunta 21 (o gesto mostrado indica redução de velocidade, não autorização de ultrapassagem). Na pergunta 8, a descrição foi ajustada para a categoria exacta do sinal E3: automóveis ligeiros, não apenas ligeiros de passageiros.
+- **Correcções à chave/interpretação do APK:** pergunta 17 (a placa é um sinal de direcção, não um sinal de direcção para auto-estradas); pergunta 21 (o gesto mostrado indica redução de velocidade, não autorização de ultrapassagem). Na pergunta 8, a descrição foi ajustada para a categoria exacta do sinal E3: automóveis ligeiros, não apenas ligeiros de passageiros. A Q13 permanece pendente porque o ficheiro G13 está associado a uma alternativa/explicação que descreve G14; não declarar a correspondência resolvida até à etapa DADOS-079.
 - Pergunta 10: o Código exige sistema de retenção homologado e banco traseiro, com excepções; a preferência pelo lugar central traseiro é uma recomendação de segurança quando a instalação é compatível, não uma obrigação expressa do Código.
 - Perguntas 4 e 24–25 são conhecimentos gerais de segurança/manutenção, não transcrições de uma regra específica do Código.
 
@@ -39,7 +39,7 @@ Conteúdo adaptado das 25 perguntas do Exame 2 extraído do APK de referência e
 | 10 | Instalação segura de sistema de retenção infantil | CE, art. 87.º, n.os 4–5; recomendação complementar de segurança | C | B | Sistemas de retenção infantil; ver ressalva legal acima |
 | 11 | Definição de automóvel ligeiro | CE, art. 109.º, n.º 1, al. a) | B | A | Automóveis ligeiros |
 | 12 | Identificar a carta de condução como título habilitante | CE, art. 127.º | A | A | Documento de carta de condução |
-| 13 | Distinguir parque de estacionamento para táxis (G14) de área reservada (G13) | RST, art. 30.º, G13–G14 | C | C | `public/sinais/G13-sinal-pdf-600dpi.png` — PDF oficial, p. 35; o pictograma táxi + R corresponde a G13; G14 apresenta P + táxi. |
+| 13 | Distinguir parque de estacionamento para táxis (G14) de área reservada (G13) | RST, art. 30.º, G13–G14 | C | C | `public/sinais/G13-sinal-pdf-600dpi.png` — PDF oficial, p. 35; o pictograma táxi + R corresponde a G13; G14 apresenta P + táxi. A correspondência com a alternativa C continua pendente em DADOS-079. |
 | 14 | Relação entre velocidade e distância de paragem | CE, arts. 29.º–30.º; princípio de condução defensiva | B | B | Veículo imobilizado junto à berma; imagem não mede a distância |
 | 15 | Identificar veículos incapazes de atingir 40 km/h em patamar e a sua proibição de acesso à auto-estrada | CE, art. 72.º, n.º 1 (com o limite mínimo do art. 33.º, n.º 3) | C | A | Velocímetro |
 | 16 | Sinalização luminosa de veículo rebocado | CE, art. 63.º, n.os 3, al. b), e 4 | B | D | Veículo a ser rebocado |
