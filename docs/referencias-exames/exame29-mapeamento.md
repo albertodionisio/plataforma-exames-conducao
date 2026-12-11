@@ -58,3 +58,5 @@ Perguntas 4 (F55), 22 (A69) e 24 (A48): imagem do APK (~440 px, com contorno des
 
 
 **Actualização Q16 — sinal do agente (11-12-2026):** a imagem mostra o braço direito levantado verticalmente, que ordena a paragem do trânsito que vem de frente; explicação alinhada com o art. 9.º, al. a), do Regulamento de Sinais de Trânsito.
+
+**Actualização Q2 — 11-12-2026:** o enunciado identifica o sinal E51 de paragem e estacionamento proibidos, distinguindo-o do sinal de estacionamento proibido usado em E30Q5.
