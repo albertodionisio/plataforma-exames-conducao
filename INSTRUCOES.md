@@ -187,3 +187,11 @@ Este controlo é apenas de consistência documental. Não actualiza nem fecha ta
 - O workflow `Validar acompanhamento` executa em cada push à `main`.
 - Depois de validar os documentos, executa `node scripts/gerar-indice-acompanhamento.js` e publica automaticamente `docs/ACOMPANHAMENTO/INDICE-TAREFAS.md` se houver alterações.
 - O índice é derivado das pendências e do Plano Mestre; não é fonte para fechar tarefas, não altera reservas e não infere conclusões. Nunca editar manualmente o ficheiro gerado.
+
+
+## Política editorial de imagens ilustrativas nos exames
+
+- As imagens dos exames são ilustrações de apoio; a resposta deve ser determinada pela leitura e interpretação do enunciado e das quatro alternativas. Não exigir que a imagem prove ou contenha todos os elementos da situação descrita.
+- É permitido reutilizar uma imagem em duas ou três perguntas, desde que estejam em exames diferentes. Não repetir a mesma imagem dentro do mesmo exame.
+- A reutilização de uma imagem, por si só, não constitui duplicação de perguntas. A auditoria de duplicações deve comparar competência/conhecimento avaliado, enunciado, alternativas e chave correcta.
+- Não remover uma imagem apenas porque não representa literalmente o cenário do enunciado. Só remover/substituir quando o ficheiro estiver ausente, corrompido, ilegível, enganador ou quando o proprietário solicitar.
