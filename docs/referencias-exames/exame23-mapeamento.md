@@ -70,3 +70,5 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 **Actualização Q16 — sinal do agente (11-12-2026):** a explicação foi alinhada com o art. 9.º, al. e), do Regulamento de Sinais de Trânsito, que descreve o sinal para fazer avançar o trânsito da direita.
+
+**Actualização Q16 — gesto de agente (11-12-2026):** o enunciado passou a identificar o braço direito levantado e o movimento do antebraço da direita para a esquerda, que autoriza o avanço do trânsito da direita.
