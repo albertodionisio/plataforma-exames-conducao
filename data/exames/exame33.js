@@ -56,10 +56,10 @@ window.EXAMES[33] = [
     "opcoes": [
       "Abrandar e avançar se não vir veículos.",
       "Parar apenas se outro condutor chegar ao cruzamento ao mesmo tempo.",
-      "Imobilizar o veículo antes de entrar no cruzamento e só prosseguir depois de verificar que é seguro.",
-      "Buzinar e avançar devagar, sem parar completamente."
+      "Buzinar e avançar devagar, sem parar completamente.",
+      "Imobilizar o veículo antes de entrar no cruzamento e só prosseguir depois de verificar que é seguro."
     ],
-    "correta": 2,
+    "correta": 3,
     "explicacao": "O sinal M2 de paragem obrigatória exige que o condutor imobilize o veículo antes de entrar no cruzamento, mesmo quando não vê outros veículos. Depois de observar as condições de circulação, só deve prosseguir quando for seguro.",
     "imagem": {
       "descricao": "Sinal octogonal vermelho com a palavra STOP",
