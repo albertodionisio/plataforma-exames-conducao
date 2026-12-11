@@ -125,7 +125,7 @@ window.EXAMES[27] = [
       "Avançar o tráfego que venha da frente e da retaguarda."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Parar o tráfego que venha da frente e da retaguarda. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "A combinação simultânea do braço direito levantado verticalmente e do braço esquerdo estendido horizontalmente transmite ordem de paragem ao trânsito que vem de frente e da retaguarda (Regulamento de Sinais de Trânsito, art. 9.º, al. c))."
   },
   {
     "numero": 8,
