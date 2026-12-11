@@ -648,3 +648,14 @@ A conferência das alternativas com as extracções em `original/extraido/` iden
 - E30Q24: removido espaço indevido antes do ponto final. A opção correcta continua a ser A (índice 0).
 
 As alterações foram feitas nos ficheiros da `main`; não modificaram as imagens nem transformaram os grupos duplicados em grupos resolvidos.
+
+
+### Verificação visual complementar — grupos 22, 24 e 25 (11-12-2026)
+
+Foi feita comparação directa dos seis ficheiros de imagem actualmente associados aos pares, além da leitura das perguntas e alternativas:
+
+- **Grupo 22 — E15Q15/E30Q24:** as duas imagens apresentam a mesma fotografia de uma rua com viaturas estacionadas e em circulação, com diferenças apenas de recorte/escala. Não mostram bebé, colo, cadeira ou sistema de retenção. As perguntas continuam a avaliar a mesma regra sobre não transportar bebés ao colo; a fotografia não fornece base visual para uma segunda competência.
+- **Grupo 24 — E16Q10/E27Q15:** as imagens mostram a mesma intersecção esquemática, com os mesmos veículos amarelo e vermelho nas mesmas posições relativas. Ambas as perguntas pedem a prioridade de passagem nessa configuração; a chave aponta para o veículo amarelo que se apresenta pela direita. Não há um segundo sinal ou elemento visual que permita avaliar outra regra.
+- **Grupo 25 — E14Q24/E20Q17:** as imagens são a mesma fotografia de um jovem ao volante. Os enunciados e as alternativas avaliam a maior probabilidade de acidentes associada à avaliação incorrecta dos riscos, não uma competência diferente demonstrável pela fotografia.
+
+**Decisão mantida:** os três grupos continuam duplicações confirmadas. Não foram alterados enunciados, alternativas, chaves ou imagens. Uma diferenciação só será válida com uma pergunta substituta sustentada por conteúdo original e contexto/imagem compatíveis, ou com uma decisão editorial explícita de retirar uma ocorrência e repor a contagem de 25 perguntas. A comparação visual não autoriza inventar uma situação nem atribuir à imagem elementos que não contém.
