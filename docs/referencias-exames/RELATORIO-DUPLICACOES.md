@@ -691,3 +691,17 @@ A classificação manual dos candidatos de semelhança dos Exames 1–30 fica co
 A pedido do proprietário, foram restauradas as seis imagens originais removidas durante a diferenciação: E26Q16, E30Q4, E24Q6, E30Q24, E27Q15 e E20Q17. **Seis removidas temporariamente, seis restauradas, zero remoções mantidas.** As imagens são ilustrações; a resposta resulta da leitura do enunciado e das alternativas. Uma imagem pode ser reutilizada em duas ou três perguntas de exames diferentes, mas não repetida dentro do mesmo exame. A reutilização da imagem não constitui duplicação por si só.
 
 O par E17Q16/E25Q19, que depende da validação final do gesto de operador de obras, mantém-se transferido para DADOS-079, adiada para o final da Fase 2 por decisão do proprietário. Esta pendência de integração de sinais não reabre a classificação manual DADOS-086.
+
+
+## Revisão manual de candidatos semânticos do CI — 11-12-2026
+
+A leitura directa dos enunciados, alternativas, explicações e bases legais confirmou que vários pares com pontuação automática elevada não são duplicações. Foram registadas as seguintes distinções:
+
+- **E11Q18 / E13Q24 / E20Q12:** limites de velocidade para ciclomotores/quadriciclos (40/45 km/h), motociclos dentro das localidades (50 km/h) e motociclos simples fora das localidades (90 km/h). Categorias e condições distintas.
+- **E15Q24 / E18Q8:** ligeiros de passageiros dentro das localidades (60 km/h) versus ligeiros com reboque fora das localidades (100 km/h).
+- **E17Q17 / E20Q4 / E20Q20 / E9Q8 / E9Q14:** tabela de velocidades para ligeiros sem reboque, pesados de passageiros, ligeiros de mercadorias com reboque, motociclos com carro lateral e ciclomotores/quadriciclos. O formato repetido não significa competência duplicada; as categorias e limites legais diferem.
+- **E12Q13 / E48Q8:** visibilidade mínima do triângulo a 100 m versus distância mínima de colocação de 30 m à frente e atrás do veículo; são requisitos complementares, não repetidos.
+- **E16Q2 / E27Q7 / E29Q16:** as imagens mostram gestos diferentes do agente e as perguntas referem fluxos distintos. As respostas foram confrontadas com as imagens originais: não são duplicações.
+- **E17Q22 / E38Q17:** E17Q22 apresenta uma pessoa em cadeira de rodas e avalia a cedência perante esse utente vulnerável; E38Q17 trata da obrigação de parar perante qualquer peão que já iniciou a travessia numa passagem não regulada. São contextos pedagógicos distintos, embora relacionados pela regra geral de prioridade aos peões.
+
+As explicações de velocidade em E9Q8/Q14, E17Q17, E18Q8 e E20Q4/Q12/Q20 foram melhoradas para explicitar categoria, valor e base legal (art. 33.º, n.º 1). O resultado automatizado continua a ser uma lista de candidatos para revisão humana, não uma decisão automática de duplicação.
