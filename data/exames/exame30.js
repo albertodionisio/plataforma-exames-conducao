@@ -414,21 +414,18 @@ window.EXAMES[30] = [
   },
   {
     "numero": 24,
-    "tema": "Veículos, ocupantes e deveres do condutor",
+    "tema": "Transporte de passageiros",
     "dificuldade": "média",
-    "enunciado": "É permitido levar um bebé nos braços quando o veículo está em circulação?",
-    "imagem": {
-      "src": "public/exames/exame30/exame30_24.jpg",
-      "descricao": "Imagem original da pergunta 24 do Exame 30"
-    },
+    "enunciado": "Um condutor pretende levar no automóvel mais passageiros do que o número de lugares previsto. Pode realizar a viagem?",
+    "imagem": null,
     "opcoes": [
-      "Não, deve sempre usar um dispositivo adequado ao tamanho e ao peso do bebé.",
-      "Sim, se a viagem é curta.",
-      "Sim, sempre que a velocidade seja muito reduzida",
-      "Sim, mas apenas nos assentos traseiros."
+      "Sim, se os passageiros forem crianças.",
+      "Sim, desde que a viagem seja curta.",
+      "Não; é proibido exceder a lotação ou transportar passageiros de modo que comprometa a segurança.",
+      "Sim, desde que todos consigam segurar-se."
     ],
-    "correta": 0,
-    "explicacao": "Um bebé não fica protegido nos braços de um adulto: numa travagem brusca, a força do movimento pode fazê-lo escapar, mesmo a baixa velocidade. Deve viajar num sistema de retenção adequado ao seu tamanho e peso, correctamente instalado."
+    "correta": 2,
+    "explicacao": "O número de ocupantes não pode ultrapassar a lotação do veículo. Também não é permitido transportar pessoas fora dos assentos ou de forma que comprometa a segurança dos passageiros e da condução."
   },
   {
     "numero": 25,
