@@ -62,3 +62,11 @@ Conteúdo elaborado a partir de `original/extraido/exame10.json`. Revisão pedag
 - Q16 (responsabilidade moral) e Q19 (distracção ao fumar) são conceitos gerais de segurança/ética, não artigos específicos.
 - Q21 depende da leitura visual da linha na imagem; a resposta «Não» foi preservada, mas a correspondência da marcação deve ser confirmada na etapa visual final.
 - CI Validar exames run 47102121386 SUCCESS após as alterações. Nenhuma imagem ou sinal foi alterado nesta revisão.
+
+
+## Reconciliação DADOS-011 — 11-12-2026
+
+- A comparação com a extracção original confirma 25 perguntas; o código mantém 25 perguntas, quatro alternativas e chaves válidas.
+- A revisão de 03-12 já havia validado as 25 explicações e corrigido Q18. Nesta passagem, foi encontrada e corrigida uma incoerência na explicação de Q24: o enunciado e a chave tratam da mudança de direcção, mas a explicação falava de limites de velocidade de motociclos. A explicação passou a justificar a necessidade de só executar a manobra quando não criar perigo ou embaraço, conforme art. 45.º, n.º 4.
+- O script de fluxo foi actualizado para exercitar também o Exame 10, incluindo carregamento, início, respostas, submissão, resultado e revisão. CI pendente.
+- A auditoria DADOS-086 dos Exames 1–30 está concluída; a validação automática integral mais recente do conjunto passou no run 48784132075 SUCCESS. As imagens dos sinais continuam preservadas para a etapa de confirmação visual final.
