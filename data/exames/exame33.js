@@ -194,17 +194,17 @@ window.EXAMES[33] = [
   },
   {
     "numero": 13,
-    "tema": "Entrada em auto-estrada por ramal",
+    "tema": "Recuo no cruzamento de veículos",
     "dificuldade": "média",
-    "enunciado": "Ao entrar numa auto-estrada por um ramal de acesso devidamente sinalizado, a quem deve ceder passagem o condutor?",
+    "enunciado": "Num troço estreito, dois veículos em sentidos opostos não conseguem cruzar-se devido a um obstáculo. Se for necessário recuar, que regra se aplica?",
     "opcoes": [
-      "Aos veículos que entram pelo ramal mais cedo.",
-      "Aos veículos que já circulam na auto-estrada.",
-      "Apenas aos veículos pesados que circulam na faixa da direita.",
-      "A ninguém, porque o ramal de acesso dá prioridade a quem entra."
+      "Recua sempre o veículo que está a subir, sem considerar as condições do local.",
+      "Recua o veículo mais próximo do local onde o cruzamento é possível; numa via de inclinação acentuada, recua o que sobe, salvo se for manifestamente mais fácil para o que desce.",
+      "Recua o veículo que chegou primeiro ao obstáculo.",
+      "Recua sempre o veículo mais pesado, por ser mais difícil de manobrar."
     ],
     "correta": 1,
-    "explicacao": "Quem entra numa auto-estrada por um ramal de acesso devidamente sinalizado deve ceder passagem aos veículos que já circulam nessa via. A existência do ramal não confere prioridade a quem entra.",
+    "explicacao": "Se o impedimento não puder ser resolvido com a cedência de passagem, recua o veículo que se encontre mais próximo do local onde o cruzamento é possível. Nas vias de inclinação acentuada, recua o que está a subir, excepto se essa manobra for manifestamente mais fácil para o veículo que desce.",
     "imagem": null
   },
   {
