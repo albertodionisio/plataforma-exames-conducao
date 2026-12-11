@@ -69,6 +69,13 @@
 
 # Histórico de conclusão — ESTRADA-JB
 
+## 2026-12-11 — Fase 1 — Responsividade e experiência Web — CONCLUÍDA
+
+- Retirada do plano activo após reconciliação das evidências existentes. FE-001 já estava concluída e registada em `HISTORICO.md`; a auditoria `docs/auditorias/interface-movel.md` documenta a confirmação final do proprietário de 03/12/2026 e os limites/âmbito da validação.
+- Evidência: confirmação do proprietário; verificação estática de `styles.css`; Preview Vercel READY no deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`.
+- O teste de acesso ao Exame 42 foi excluído do âmbito responsivo e tratado separadamente em FE-015/GER-034.
+
+
 Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e validadas. Não é uma lista de tarefas abertas. Uma etapa só entra aqui quando existe evidência verificável e, quando exigido, confirmação do proprietário.
 
 ## Registos de base importados para continuidade
@@ -84,7 +91,7 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 
 ### Experiência Web e documentos — estado de validação
 
-- **FE-001 — Responsividade Web — validação visual do proprietário confirmada; encerramento documental ainda pendente.** O proprietário confirmou que verificou a versão Web no telemóvel em vertical e horizontal e que estava correcta. Não declarar a tarefa formalmente concluída até reconciliar os critérios detalhados e actualizar `PENDENTE.md`, auditoria e histórico.
+- **Fase 1 / FE-001 — Responsividade Web — CONCLUÍDA (03/12/2026).** O proprietário confirmou a validação visual e funcional das restantes dimensões e componentes, sem necessidade de repetir testes. A auditoria registou os critérios de ecrãs estreitos, menu/cabeçalho, catálogo, planos, imagens, tabelas, alvos de toque, foco, PDFs e disposição horizontal do exame. Verificação estática de `styles.css` aprovada; Preview Vercel READY no deployment `dpl_D6Vp1tRQyuWcW4xT6aQwvexLYkWH`, commit `a018a65bfe2e2f441bd18268250e9cc3b4701b8f`. O teste do Exame 42 foi separado e tratado no FE-015/GER-034. FE-001 já consta como concluída em `HISTORICO.md` e `docs/ESTADO-ATUAL.md`; esta actualização elimina a contradição documental.
 - **GER-031 — Leitores internos dos Sinais e do Código da Estrada — CONCLUÍDA (2026-12-03).** O proprietário confirmou que ambos os leitores já tinham sido validados anteriormente. A pendência foi retirada de `PENDENTE.md`. Esta conclusão não inclui a integração/redistribuição de sinais nas perguntas dos exames, que permanece adiada para o final da Fase 2.
 
 ### Exames, sinais e distribuição — entregas técnicas em validação
