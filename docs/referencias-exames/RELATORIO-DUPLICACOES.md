@@ -731,3 +731,6 @@ Os enunciados foram tornados específicos quando o mesmo molde genérico apareci
 
 
 **Distinções adicionais confirmadas por imagem — 11-12-2026:** E24Q22 (J80, hospital), E26Q14 (J28, reserva de caça) e E27Q12 (J17, reserva florestal) mostram sinais turísticos diferentes; os enunciados passaram a identificar os respectivos símbolos/códigos. E21Q21 pergunta quando ligar o indicador antes da ultrapassagem; E29Q15 pergunta quando o desligar depois de regressar à via. Os dois enunciados foram especificados para não parecerem cópias do mesmo passo.
+
+
+**Exame 42 — sinais manuais (11-12-2026):** Q2/Q3/Q4/Q6 deixaram de repetir sinais dos agentes reguladores já presentes em exames anteriores. Foram substituídas por quatro sinais manuais do próprio condutor quando os indicadores estão avariados: virar para o lado do volante, virar para o lado oposto, reduzir velocidade e parar (Código da Estrada, art. 46.º, n.º 3, als. a), c), d) e e)).
