@@ -55,3 +55,6 @@ Perguntas 4 (F55), 22 (A69) e 24 (A48): imagem do APK (~440 px, com contorno des
 
 
 **Actualização 03-12-2026:** E29Q17 passou a avaliar quando é seguro movimentar uma vítima ferida, diferenciando-se da protecção do local do acidente em E18Q7. Imagem preservada.
+
+
+**Actualização Q16 — sinal do agente (11-12-2026):** a imagem mostra o braço direito levantado verticalmente, que ordena a paragem do trânsito que vem de frente; explicação alinhada com o art. 9.º, al. a), do Regulamento de Sinais de Trânsito.
