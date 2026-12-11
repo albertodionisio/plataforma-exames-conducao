@@ -56,3 +56,11 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 **Actualização pedagógica Q8 — 11-12-2026:** a explicação foi especificada para automóveis ligeiros de passageiros e mistos com reboque: 100 km/h fora das localidades, conforme art. 33.º, n.º 1. A semelhança com E15Q24 resulta do formato comum de perguntas de velocidade; E15Q24 trata de ligeiros sem reboque dentro das localidades (60 km/h), pelo que as competências e condições são distintas.
 
 **Correcção de terminologia Q4 — 11-12-2026:** a imagem mostra um triângulo invertido pintado no pavimento. A opção «Cadência de prioridade» foi corrigida para «Marca de cedência de passagem», que é a designação adequada; a explicação passou a indicar a obrigação de ceder passagem e abrandar/imobilizar se necessário.
+
+
+## Revisão pedagógica e jurídica DADOS-019 — 11-12-2026
+
+- 23 explicações genéricas foram substituídas por justificações específicas para a regra, sinal ou comportamento avaliado.
+- Q4: a fotografia mostra o triângulo invertido pintado no pavimento; a opção foi corrigida para «Marca de cedência de passagem» e a explicação indica a obrigação de ceder passagem.
+- Q22: o art. 16.º, n.º 3, proíbe circular com parte do corpo fora do veículo; o n.º 4 prevê apenas multa de 1.000 MT. Nos termos do art. 141.º, n.º 2, é contravenção leve, não média. A chave foi mantida na posição A, com a alternativa A corrigida para «Contravenção leve».
+- O teste de fluxo passou a incluir o Exame 18; CI pendente.
