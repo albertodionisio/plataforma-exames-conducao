@@ -77,7 +77,7 @@ window.EXAMES[30] = [
     "numero": 5,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "O sinal circular azul com uma faixa vermelha diagonal apresentado na imagem indica:",
     "imagem": {
       "src": "public/exames/exame30/exame30_5.jpg",
       "descricao": "Imagem original da pergunta 5 do Exame 30"
