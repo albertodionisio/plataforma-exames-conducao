@@ -15,9 +15,15 @@ for(const rel of ["PENDENTE.md","data/exames/PENDENTE.md"])for(const t of sectio
  if(!/^- Estado:\s*.+/m.test(t.body))errors.push(t.id+": estado não declarado em "+rel);
  if(/^- Estado:\s*CONCLU[IÍ]DA\b/im.test(t.body))errors.push(t.id+" continua em PENDENTE mas está marcada CONCLUÍDA");
 }
+function historyPhaseNumbers(s){return [...s.matchAll(/^## .*?Fase (\\d+) .*?CONCLU[IÍ]D[AO]/gmi)].map(m=>+m[1]);}
 const plan=docs["docs/ACOMPANHAMENTO/PLANO-MESTRE.md"],phases=[...plan.matchAll(/^# Fase (\d+) —/gm)].map(m=>+m[1]);
-for(let n=1;n<=8;n++){const count=phases.filter(x=>x===n).length;if(count!==1)errors.push("Plano mestre: Fase "+n+" aparece "+count+" vezes (esperado 1)");}
-for(const n of phases)if(n<1||n>8)errors.push("Plano mestre: fase fora do intervalo 1–8: "+n);
+if(phases.length===0)errors.push("Plano mestre sem fases activas.");
+for(let i=0;i<phases.length;i++){
+ if(phases[i]<1||phases[i]>8)errors.push("Plano mestre: fase fora do intervalo 1–8: "+phases[i]);
+ if(i>0&&phases[i]<=phases[i-1])errors.push("Plano mestre: fases repetidas ou fora de ordem ("+phases[i-1]+" seguida de "+phases[i]+")");
+}
+const completedPhaseHeadings=[...historyPhaseNumbers(docs["docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md"])];
+for(const n of completedPhaseHeadings)if(phases.includes(n))errors.push("Fase "+n+" consta simultaneamente no plano activo e no histórico de conclusão");
 const history=docs["HISTORICO.md"]+"\n"+docs["docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md"];
 const known=new Set([...active.keys(),...(history.match(idPattern)||[])]),refs=new Set(plan.match(idPattern)||[]);
 for(const id of refs)if(!known.has(id))errors.push("Plano mestre referencia "+id+", mas o ID não aparece nas pendências nem nos históricos");
