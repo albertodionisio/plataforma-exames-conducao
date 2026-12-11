@@ -95,15 +95,15 @@ window.EXAMES[24] = [
     "numero": 6,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "Perante um obstáculo imprevisto que obriga e reduz subitamente a velocidade, o condutor deve:",
+    "enunciado": "Perante um obstáculo imprevisto que obriga a reduzir subitamente a velocidade, o condutor deve:",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 24",
       "src": "public/exames/exame24/exame24_6.jpg"
     },
     "opcoes": [
         "Sinalizar a situação utilizando os máximos e médios alternadamente.",
-        "Ligar as luzes de perigo para avistar os outros utentes da via.",
-        "Ligar as luzes de presença para avisar aos outro utentes da via.",
+        "Ligar as luzes de perigo para avisar os outros utentes da via.",
+        "Ligar as luzes de presença para avisar os outros utentes da via.",
         "Desligar todas as luzes e continuar a marcha normalmente."
       ],
     "correta": 1,
