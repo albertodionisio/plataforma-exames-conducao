@@ -1,7 +1,7 @@
 > **ADENDA DE RAPIDEZ — 11/12/2026**
 >
-> - GER-035: a primeira correcção de isolamento das leituras de subscrição foi validada. A segunda optimização torna não bloqueante a inclusão dos scripts externos no HTML (`defer`), preservando a ordem de execução. Os 51 ficheiros de exames totalizam 1.063.224 bytes.
-> - Testes específicos de cache e fluxo completo, auditoria pedagógica, duplicações, PDFs e imagens passaram: runs 48730593947 e 48730679088 SUCCESS. O deployment Production do commit f41896dc está em BUILDING; manter GER-035 em validação até confirmar READY e, depois, continuar a auditoria dos tempos de espera reais.
+> - GER-035: as optimizações de isolamento das leituras de subscrição, carregamento não bloqueante dos scripts (`defer`) e catálogo imediato estão implementadas na `main`; CI específico do catálogo run 48734921726 SUCCESS. Os 51 ficheiros de exames totalizam 1.063.224 bytes.
+> - O proprietário confirmou visualmente em 11/12/2026 a sessão autenticada e o catálogo visível enquanto os exames pagos mostram «A verificar o plano...». Falta confirmar que a leitura da subscrição termina e que o acesso final corresponde ao plano. Manter GER-035 em validação; não declarar latência medida nem fluxo completo validado.
 >
 # Plano mestre de execução — ESTRADA-JB
 
