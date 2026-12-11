@@ -159,3 +159,6 @@ DADOS-039, cujo último sinal anterior era de 03/12/2026, foi assumida por ChatG
 
 
 **Actualização DADOS-034 — 11/12/2026:** a reserva de 13/11/2026 foi assumida ao abrigo da autorização do proprietário para tarefas antigas. A auditoria automática identificou dois pares reais com E39; E33Q4 passou a avaliar o cumprimento do sinal M2 e E33Q13 a regra de recuo em via estreita (art. 41.º, n.º 4). A distribuição A=7/B=6/C=6/D=6 foi preservada. `Validar exames` run 48784132075 SUCCESS, sem candidatos semânticos envolvendo E33. A revisão legal/profissional e o teste funcional pelo proprietário permanecem por fazer.
+
+
+**Actualização DADOS-002 — 11-12-2026:** a tarefa foi assumida por ChatGPT-1 ao abrigo da autorização para reservas antigas. O ficheiro de extracção original confirma 25 perguntas e o ficheiro actual contém 25 perguntas com quatro opções e chaves válidas. O mapa DADOS-079 foi ampliado com a rastreabilidade das 25 competências e bases normativas, distinguindo regras legais de recomendações gerais. A auditoria de duplicações DADOS-086 está concluída; o `Validar exames` run 48784132075 SUCCESS não apresenta candidatos semânticos envolvendo E3. Permanecem a validação visual e o teste funcional pelo proprietário.
