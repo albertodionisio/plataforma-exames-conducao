@@ -54,3 +54,5 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 
 
 **Actualização pedagógica Q8 — 11-12-2026:** a explicação foi especificada para automóveis ligeiros de passageiros e mistos com reboque: 100 km/h fora das localidades, conforme art. 33.º, n.º 1. A semelhança com E15Q24 resulta do formato comum de perguntas de velocidade; E15Q24 trata de ligeiros sem reboque dentro das localidades (60 km/h), pelo que as competências e condições são distintas.
+
+**Correcção de terminologia Q4 — 11-12-2026:** a imagem mostra um triângulo invertido pintado no pavimento. A opção «Cadência de prioridade» foi corrigida para «Marca de cedência de passagem», que é a designação adequada; a explicação passou a indicar a obrigação de ceder passagem e abrandar/imobilizar se necessário.
