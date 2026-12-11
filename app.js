@@ -76,7 +76,11 @@
               var uidActual = authUser.uid;
               sincronizarPerfil(authUser).catch(function (error) { console.warn("Perfil Firebase ainda não sincronizado:", error && error.code); });
               puxarSincronizacao();
-              carregarSubscricao(authUser).then(function () {
+              // GER-035: não bloquear o catálogo à espera da leitura Firestore.
+              // A rota do exame continua protegida por subscriptionReady.
+              var pedidoSubscricao = carregarSubscricao(authUser);
+              rota();
+              pedidoSubscricao.then(function () {
                 if (!authUser || authUser.uid !== uidActual) return;
                 var retomou = retomarExamePendente();
                 if (!retomou && location.hash === "#/entrar") { location.hash = "#/exames"; if (location.hash === "#/exames") rota(); }
@@ -904,8 +908,11 @@
       " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p><div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
       var pronto = Array.isArray(EX[n]), livre = pronto && temAcesso(n);
-      var rotulo = !pronto ? "Em preparação" : (n <= Number(A.gratuitos || 0) ? "Grátis" :
-        (livre ? "Desbloqueado pelo plano" : (n > 51 ? "Não disponível" : "Bloqueado — requer plano")));
+      var aVerificar = pronto && authUser && !subscriptionReady && n > Number(A.gratuitos || 0);
+      var rotulo = !pronto ? "Em preparação" : (n > 51 ? "Não disponível" :
+        (n <= Number(A.gratuitos || 0) ? "Grátis" :
+          (aVerificar ? "A verificar o plano..." :
+            (livre ? "Desbloqueado pelo plano" : "Bloqueado — requer plano"))));
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
