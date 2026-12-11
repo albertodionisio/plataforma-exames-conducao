@@ -107,7 +107,7 @@ window.EXAMES[24] = [
         "Desligar todas as luzes e continuar a marcha normalmente."
       ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Ligar as luzes de perigo para avistar os outros utentes da via. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "As luzes de perigo assinalam aos outros condutores que existe uma situação inesperada e que o veículo está a reduzir subitamente a velocidade. A sua finalidade é alertar os outros utentes, não melhorar a visibilidade do próprio condutor."
   },
   {
     "numero": 7,
