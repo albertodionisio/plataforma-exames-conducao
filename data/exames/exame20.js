@@ -294,7 +294,10 @@ window.EXAMES[20] = [
     "tema": "Atenção e segurança do condutor",
     "dificuldade": "média",
     "enunciado": "Durante a marcha do automóvel, o condutor pretende utilizar um telemóvel ao ouvido para conversar. É permitido?",
-    "imagem": null,
+    "imagem": {
+      "descricao": "Imagem original da pergunta 17 do Exame 20",
+      "src": "public/exames/exame20/exame20_17.jpg"
+    },
     "opcoes": [
       "Sim, desde que mantenha uma mão no volante.",
       "Não; durante a marcha é proibido utilizar aparelhos radiotelefónicos, salvo os sistemas permitidos que não exijam manuseamento continuado.",
