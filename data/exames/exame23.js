@@ -35,7 +35,7 @@ window.EXAMES[23] = [
       "Apenas os veículos de transporte colectivo de passageiros."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Aumenta a probabilidade de aquaplanagem (hidroplanagem). Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A chuva forte favorece a formação de uma película de água entre os pneus e o pavimento. Quando os pneus deixam de escoar a água, pode ocorrer aquaplanagem e perda de controlo; reduzir a velocidade diminui esse risco."
   },
   {
     "numero": 3,
@@ -71,7 +71,7 @@ window.EXAMES[23] = [
       "Sim, mais só quando necessitem atravessar."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, com prudência e por forma a não prejudicar o trânsito de veículos. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Os peões devem usar passeios, pistas ou passagens que lhes sejam destinados. Só quando estes não existam podem utilizar a berma ou, nos termos legais, a faixa de rodagem, sempre com prudência e sem prejudicar o trânsito (art. 102.º)."
   },
   {
     "numero": 5,
@@ -179,7 +179,7 @@ window.EXAMES[23] = [
       "Não se aplica em nenhuma circunstância."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Passagem de peões. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal identifica uma passagem para peões. O condutor deve aproximar-se com prudência e deixar atravessar os peões que tenham iniciado a travessia ou a quem deva ser dada prioridade."
   },
   {
     "numero": 11,
@@ -197,7 +197,7 @@ window.EXAMES[23] = [
       "Não se aplica em nenhuma circunstância."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Passagem de nível. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal anuncia uma passagem de nível. O condutor deve aproximar-se com prudência, observar a sinalização ferroviária e não entrar na passagem quando as barreiras estiverem a fechar ou o sinal proibir a passagem."
   },
   {
     "numero": 12,
@@ -215,7 +215,7 @@ window.EXAMES[23] = [
       "Pelo tempo multiplicado pela velocidade."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Pelo tempo multiplicado pela velocidade. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A distância de reacção corresponde à distância percorrida durante o tempo que o condutor demora a reconhecer o perigo e reagir. Calcula-se multiplicando a velocidade pela duração do tempo de reacção; aumenta se o condutor estiver fatigado ou distraído."
   },
   {
     "numero": 13,
@@ -229,11 +229,11 @@ window.EXAMES[23] = [
     "opcoes": [
       "Circular ao lado de um veículo pesado, se for possível.",
       "Acelerar mais para vencer a força do vento.",
-      "Moderar a velocidade e ajusta-los às circunstâncias.",
+      "Moderar a velocidade e ajustar a condução às circunstâncias.",
       "Parar o veículo e aguardar até que o vento passe."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Moderar a velocidade e ajusta-los às circunstâncias. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O vento lateral pode desviar o veículo da trajectória, sobretudo em zonas expostas e ao sair de locais abrigados. O condutor deve moderar a velocidade e ajustar a direcção de forma suave às condições, evitando movimentos bruscos."
   },
   {
     "numero": 14,
@@ -251,7 +251,7 @@ window.EXAMES[23] = [
       "Área reservada para veículos de dimensões anormais."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Área reservada para veículos de dimensões anormais. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "O sinal identifica uma área reservada a veículos de dimensões anormais. A reserva destina-se a veículos que excedem as dimensões comuns, não a qualquer veículo pesado."
   },
   {
     "numero": 15,
@@ -269,7 +269,7 @@ window.EXAMES[23] = [
       "Número de lugares que o veículo tem, não incluindo o condutor."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Número de lugares que o veículo tem, incluindo o condutor. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Lotação é o número máximo de lugares previsto para o veículo, incluindo o lugar do condutor. Não se confunde com o número de passageiros que o veículo consegue transportar fisicamente."
   },
   {
     "numero": 16,
@@ -287,7 +287,7 @@ window.EXAMES[23] = [
       "Não se aplica em nenhuma circunstância."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Avançar o tráfego que venha da direita. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A imagem mostra o agente com o braço direito estendido a autorizar o fluxo que se apresenta do lado indicado. Os condutores desse fluxo só devem avançar enquanto a indicação se mantiver e depois de confirmar que a intersecção está livre; os restantes devem aguardar."
   },
   {
     "numero": 17,
@@ -320,10 +320,10 @@ window.EXAMES[23] = [
       "Depende exclusivamente da sinalização que encontro no local.",
       "É consequência unicamente da intensidade do trânsito.",
       "Não é influenciada pelo estado físico em que me encontro.",
-      "É sempre influenciada ela previsão que faço"
+      "É sempre influenciada pela previsão que faço."
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. É sempre influenciada ela previsão que faço Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A decisão do condutor é influenciada pela previsão que faz do comportamento dos outros utentes e das consequências das suas próprias manobras. Antecipar perigos permite escolher uma resposta segura antes de a situação se tornar urgente."
   },
   {
     "numero": 19,
@@ -377,7 +377,7 @@ window.EXAMES[23] = [
       "Apenas quando se circula a velocidade elevada."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Em qualquer situação. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A distância de segurança deve ser mantida em qualquer situação de circulação. Deve aumentar quando a velocidade é maior, a visibilidade é reduzida, o piso está escorregadio ou o veículo da frente pode travar inesperadamente."
   },
   {
     "numero": 22,
@@ -395,7 +395,7 @@ window.EXAMES[23] = [
       "Sim e é muito importante que esteja bem colocado porque senão, tanto ela como a criança, podem sofrer lesões graves em caso de acidente"
     ],
     "correta": 3,
-    "explicacao": "A opção D é a resposta indicada na chave extraída do exame original. Sim e é muito importante que esteja bem colocado porque senão, tanto ela como a criança, podem sofrer lesões graves em caso de acidente Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "A gravidez não dispensa o uso do cinto de segurança. A faixa inferior deve ficar abaixo do abdómen, ajustada sobre as ancas, e a diagonal deve passar entre os seios e pelo ombro, sem comprimir a barriga."
   },
   {
     "numero": 23,
@@ -431,7 +431,7 @@ window.EXAMES[23] = [
       "Muito grave."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Grave. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Conduzir sob influência de álcool ou sob efeito de substâncias legalmente consideradas estupefacientes ou psicotrópicas constitui contravenção grave, nos termos do art. 147.º, n.º 1, al. a)."
   },
   {
     "numero": 25,
@@ -449,6 +449,6 @@ window.EXAMES[23] = [
       "Está a exercer um direito que lhe assiste perante a ignorância dos outros condutores"
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Manifesta agressividade e falta de civismo. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Gestos ou palavras agressivas revelam falta de civismo e podem provocar conflitos e distrair os condutores. A atitude segura é manter a calma, evitar confrontos e concentrar-se na condução."
   }
 ];
