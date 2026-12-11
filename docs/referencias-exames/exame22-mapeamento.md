@@ -55,3 +55,14 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 **Actualização 03-12-2026:** E22Q20 passou a avaliar a obrigação de caminhar numa única fila em condições de pouca visibilidade/intensidade de trânsito (art. 102.º, n.º 4), distinta do lado de circulação em E18Q20. Imagem preservada.
+
+
+## Revisão pedagógica e jurídica DADOS-023 — 11-12-2026
+
+- As 25 explicações foram reescritas para justificar a resposta correcta e distinguir sistemas de segurança, sinais, regras de circulação e comportamentos.
+- Q7 foi delimitada para perguntar especificamente sobre reboque de peso bruto até 750 kg, sem sugerir que a categoria B nunca permite reboques acima desse valor; a regra mais ampla depende dos limites adicionais legais.
+- Q13 passou a usar a designação correcta «linha de cedência de passagem».
+- Q16 foi corrigida para indicar a hierarquia integral do art. 14.º, n.º 2: sinalização temporária, sinais luminosos, sinais verticais e marcas rodoviárias; as ordens dos agentes prevalecem (n.º 3).
+- Q18 corrigiu a grafia «Polícia»; Q25 foi fundamentada no art. 146.º, al. a), que classifica como média a contravenção de atirar ou abandonar objectos/substâncias na via.
+- Q14 (art. 41.º, n.º 3), Q19 (art. 24.º, n.º 1), Q20 (art. 102.º, n.º 4) e Q24 (art. 10.º, n.º 1) foram alinhadas com as disposições legais correspondentes.
+- O script de fluxo passou a incluir E22; CI pendente.
