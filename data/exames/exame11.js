@@ -221,15 +221,15 @@ window.EXAMES[11] = [
     "numero": 13,
     "tema": "Sinais de proibição",
     "dificuldade": "fácil",
-    "enunciado": "Diante do sinal, é proibido:",
+    "enunciado": "A que categoria pertence o sinal representado na imagem?",
     "opcoes": [
-      "Mudar de direcção para à direita.",
-      "Inverter o sentido de marcha.",
-      "Mudar de direcção para à esquerda.",
-      "Parar junto ao sinal."
+      "Sinal de perigo.",
+      "Sinal de proibição.",
+      "Sinal de obrigação.",
+      "Sinal de informação."
     ],
     "correta": 1,
-    "explicacao": "O sinal proíbe a inversão do sentido de marcha. O condutor não deve realizar essa manobra no local sinalizado.",
+    "explicacao": "O sinal circular com orla vermelha e barra diagonal pertence à categoria dos sinais de proibição. Neste caso, o símbolo representa a proibição de inverter o sentido de marcha.",
     "imagem": {
       "descricao": "Imagem original da pergunta 13 do Exame 11",
       "src": "public/exames/exame11/exame11_13.jpg"
