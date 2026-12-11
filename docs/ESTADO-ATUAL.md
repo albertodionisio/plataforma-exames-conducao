@@ -1,3 +1,10 @@
+## Adenda — revisão do Exame 38 (DADOS-039) — 11/12/2026
+
+- DADOS-039 foi assumida por ChatGPT-1 ao abrigo da autorização do proprietário para retomar reservas antigas. A revisão directa encontrou 12 chaves incoerentes com as próprias alternativas/explicações; foram corrigidas, sem remover perguntas nem inventar novas imagens.
+- Distribuição final das respostas do Exame 38: A=6/B=7/C=6/D=6. Q10 foi diferenciada da sobreposição E32Q22; Q16/Q17 foram separadas por competências legais distintas; Q5 passou a explicitar a autorização exigida para cortejos (art. 5.º, n.º 1).
+- A validação `Validar exames` run 48783230984 terminou SUCCESS no commit `6fa2258a5b4b78bc280beeac1422eb927148c8a3`, incluindo as correcções e a diferenciação Q10/Q17/Q5. A tarefa permanece EM VALIDAÇÃO: a sobreposição de seis competências com o Exame 44 está encaminhada para DADOS-045 e falta teste funcional no navegador pelo proprietário.
+- DADOS-034 (Exame 33) mantém a reserva própria e não foi assumida nem alterada.
+
 ## Adenda — conclusão da classificação manual de duplicações e retoma GER-042 — 11/12/2026
 
 - DADOS-086 foi concluída e retirada de `data/exames/PENDENTE.md`. Os seis grupos finais foram diferenciados, com enunciado, quatro alternativas, chave e explicação coerentes; as seis imagens ilustrativas removidas temporariamente foram restauradas.
