@@ -225,18 +225,18 @@ window.EXAMES[39] = [
   },
   {
     "numero": 14,
-    "tema": "Entrada numa rotunda",
+    "tema": "Sinalização da saída de uma rotunda",
     "dificuldade": "fácil",
-    "enunciado": "Sem prejuízo da sinalização existente, quem deve ceder passagem ao entrar numa rotunda?",
+    "enunciado": "Ao preparar-se para sair de uma rotunda, que sinal deve utilizar o condutor para indicar a sua intenção?",
     "imagem": null,
     "opcoes": [
-      "Os veículos que já circulam na rotunda.",
-      "O veículo que circula mais lentamente.",
-      "O condutor que pretende entrar na rotunda.",
-      "Apenas os motociclos que entram."
+      "O indicador esquerdo, desde a entrada até à saída.",
+      "Nenhum indicador, porque a rotunda tem prioridade própria.",
+      "O indicador direito, com a antecedência necessária antes de sair.",
+      "Os quatro indicadores de mudança de direcção."
     ],
     "correta": 2,
-    "explicacao": "O Código da Estrada determina que os condutores que entram numa rotunda devem ceder passagem. (Art. 39.º, n.º 1, al. d))."
+    "explicacao": "A saída da rotunda corresponde a uma mudança de direcção para a direita. O condutor deve assinalar a manobra com o indicador direito, com a antecedência necessária, nos termos do art. 23.º, n.º 1, do Código da Estrada."
   },
   {
     "numero": 15,
