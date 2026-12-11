@@ -35,7 +35,7 @@ window.EXAMES[29] = [
       "Paragem proibida."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Paragem e estacionamento proibidos. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O sinal E51 proíbe tanto a paragem como o estacionamento no local sinalizado. O condutor não pode imobilizar voluntariamente o veículo nessa zona, salvo situações de imobilização forçada previstas na lei."
   },
   {
     "numero": 3,
