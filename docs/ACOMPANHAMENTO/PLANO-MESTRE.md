@@ -13,13 +13,12 @@
 >
 > **ADENDA OPERACIONAL — 09/12/2026 (estado ePay Live e continuidade)**
 >
-> - GER-036: o proprietário confirmou uma compra ePay Live real de 1 MT, a venda foi aprovada no painel ePay, o líquido recebido indicado foi 0,92 MZN e o Semanal Básico activou os Exames 1–25.
-> - O preço normal do Semanal Básico foi reposto para 50 MT em `config.js` e `lib/epay.js`; os testes exigem 50 MT. Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, está **READY**.
+> > - O preço normal do Semanal Básico foi reposto para 50 MT em `config.js` e `lib/epay.js`; os testes exigem 50 MT. Deployment Production do commit `99718bdb` ficou READY. O teste real de 1 MT está concluído e não deve ser repetido; a cobrança real de 50 MT não foi testada.
 > - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT. O script foi corrigido para exigir 50 MT no commit `ebe755a`; o workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 > - **Preço ePay:** o proprietário confirmou visualmente em 09/12/2026 que o domínio oficial apresenta o Semanal Básico a 50 MT; esta validação está concluída. A cobrança real de 50 MT não foi testada.
 > - **Próxima prioridade da Fase 2:** continuar a Tarefa 2.2 (reconciliação individual das tarefas antigas e do conteúdo), respeitando as reservas de `data/exames/PENDENTE.md`. A auditoria documental de 03/12 identificou divergências, mas não autorizou remover reservas nem fechar tarefas por inferência.
 > - Em paralelo, GER-023: teste automatizado de isolamento/migração entre dois UIDs no mesmo armazenamento aprovado em 11/12 (run `48728849212`); falta apenas confirmação prática no navegador real, alternando duas contas de teste. A integração final de sinais/imagens permanece adiada para o final da Fase 2.
-> - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, escolhida pelo proprietário em 06/12. APK e auditoria global continuam posteriores; a preparação comercial foi concluída em 10/12/2026 e o lançamento permanece sujeito à autorização expressa.
+> - A sincronização multi-dispositivo (Etapa 3.2 / GER-037) já está implementada na `main`; falta a validação real com dois telemóveis. O pacote Android e a auditoria global continuam posteriores; o lançamento permanece sujeito à autorização expressa.
 >
 
 > **ADENDA DE EXPERIÊNCIA — 06/12/2026**
@@ -34,13 +33,11 @@
 > - A auditoria da lixeira foi complementada. A única branch antiga preservada é `feat/cache-dupla-estrada`; a comparação confirmou que a sua implementação é anterior e está superada pela GER-023/Vercel. Não há conteúdo necessário a integrar. PR #9 está fechada sem merge e não há PRs abertas.
 > - **GER-023:** cache individual por UID, cache estática local e cache CDN Vercel implementadas na `main`. Teste de fluxo/cache no run `47337849437` SUCCESS e integração Firebase no run `47337850454` SUCCESS. Falta apenas o teste prático no mesmo navegador, alternando duas contas de teste.
 > - **Conteúdo dos exames:** o proprietário confirmou em 04/12 que a ordem do catálogo está embaralhada como pretendido e que as situações dos Exames 31–51 já estão ilustradas correctamente. Não alterar a ordem nem reabrir essa validação.
-> - **FE-001** (responsividade Web), **GER-031** (leitores internos) e **BE-001/BE-002** (base Firebase e integração ePay Sandbox) estão concluídas no âmbito registado. Regras Firestore reais continuam sem publicação e ePay Live continua desligado, por decisão de segurança/comercial.
-> - **GER-025** (Google Login em Preview) está superada: não haverá novos Preview. Validar Google apenas no domínio de produção autorizado.
-> - **Prioridade imediata (após FE-015/GER-034 concluídas em 05/12):** (1) reconciliação documental das tarefas antigas em `PENDENTE.md` e `data/exames/PENDENTE.md`, respeitando reservas; (2) validação prática GER-023 (alternância entre duas contas de teste no mesmo navegador); (3) integração final de sinais/imagens, adiada para o final da Fase 2; (4) concluir as validações ePay Sandbox; (5) APK e auditoria global; a preparação comercial foi entretanto concluída em 10/12/2026 e o lançamento continua sujeito à autorização expressa.
+> > > - **Prioridade activa:** reconciliação documental das tarefas antigas (GER-042), validação prática GER-023 com duas contas no mesmo navegador, integração final de sinais/imagens no fecho da Fase 2, prova de retry no ePay Sandbox, pacote Android e auditoria global. O lançamento continua sujeito à autorização expressa do proprietário.
 > - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
 
 
-**Actualizado:** 2026-12-10  
+**Actualizado:** 2026-12-11  
 **Branch de trabalho:** `main`  
 **Fonte de verdade:** GitHub. Este plano é o roteiro transversal das oito fases; os ficheiros `PENDENTE.md` continuam a controlar reservas, IDs, ficheiros protegidos e critérios específicos de cada tarefa.
 
@@ -83,14 +80,9 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 
 **Objectivo:** assegurar que os 51 exames são correctos, coerentes, juridicamente fundamentados e integrados num fluxo de avaliação fiável.
 
-## Autorização actual do proprietário — 03-12-2026
+## Âmbito activo definido pelo proprietário
 
-O proprietário definiu como trabalho imediato **duas tarefas**, nesta ordem:
-
-1. Validação dos planos, tentativas e fluxo completo dos exames (FE-015).
-2. Reconciliação das tarefas antigas de conteúdo.
-
-A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos 51 exames não são frentes activas nesta sequência; preservar apenas correcções e decisões já registadas, sem abrir uma nova revisão geral. A integração e redistribuição de sinais/imagens foi expressamente adiada para a parte final da Fase 2. Não executar agora DADOS-079, DADOS-080 ou DADOS-082, nem alterar campos de imagem/sinal durante estas duas tarefas. A redistribuição global das 1.275 perguntas (DADOS-084) já está implementada e não deve ser confundida com a integração de sinais.
+A revisão pedagógica/jurídica geral dos 51 exames não é uma frente geral activa; preservar apenas correcções e decisões já registadas, sem abrir uma nova auditoria. A integração/redistribuição final de sinais e imagens foi adiada para a parte final da Fase 2. Não executar agora DADOS-079, DADOS-080 ou DADOS-082, nem alterar campos de imagem/sinal antes dessa etapa. A redistribuição global das perguntas já está implementada e é distinta da integração final de sinais.
 
 ## Tarefa 2.1 — Revisão pedagógica, jurídica e de duplicação dos 51 exames
 
@@ -130,7 +122,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 - Retomar apenas depois de concluída a reconciliação documental individual da Tarefa 2.2 e de libertadas/fechadas as reservas aplicáveis.
 - Abrange DADOS-079 (sinais dos Exames 1–30), DADOS-080 (Exames 36/37/39) e DADOS-082 (Exames 39/40/41/42/47), respeitando reservas, mapas, correspondência exacta com o PDF oficial e validação visual.
-- Não confundir esta etapa com DADOS-084: a redistribuição global das 1.275 perguntas já está implementada e validada por CI.
+- A redistribuição global das 1.275 perguntas já está implementada; esta etapa trata apenas da integração final de sinais/imagens.
 
 # Fase 3 — Firebase, contas, dados e pagamentos
 
