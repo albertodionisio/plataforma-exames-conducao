@@ -9,6 +9,18 @@ const read = file => fs.readFileSync(path.join(root, file), "utf8");
 const sw = read("service-worker.js");
 const manager = read("public/cache-manager.js");
 const index = read("index.html");
+const scriptTags = [...index.matchAll(/<script\\b([^>]*)src="([^"]+)"([^>]*)><\\/script>/g)];
+assert.ok(scriptTags.length > 50, "todos os ficheiros JavaScript externos devem continuar incluídos");
+for (const [, before, src, after] of scriptTags) {
+  const attrs = before + " " + after;
+  if (!/\\basync\\b/.test(attrs)) assert.match(attrs, /\\bdefer\\b/, src + " deve usar defer para não bloquear o parser");
+}
+const scriptSources = scriptTags.map(match => match[2]);
+assert.ok(scriptSources.indexOf("config.js") < scriptSources.indexOf("data/exames/exame1.js"), "configuração deve executar antes dos exames");
+assert.ok(scriptSources.indexOf("data/exames/distribuicao-global.js") < scriptSources.indexOf("app.js"), "distribuição global deve executar antes da aplicação");
+assert.ok(scriptSources.indexOf("firebase-firestore-compat.js") < scriptSources.indexOf("app.js"), "Firebase deve estar disponível antes da aplicação");
+assert.ok(scriptSources.indexOf("app.js") < scriptSources.indexOf("public/cache-manager.js"), "gestor de cache deve manter a ordem depois da aplicação");
+
 const vercel = JSON.parse(read("vercel.json"));
 const app = read("app.js");
 
