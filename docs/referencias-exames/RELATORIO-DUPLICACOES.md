@@ -728,3 +728,6 @@ Foram resolvidos ou classificados os seguintes candidatos:
 - **E5Q5/E31Q16:** E5 mantém a precaução antes de travagem brusca; E31 passou a avaliar controlo de velocidade em descida longa com travão motor.
 
 Os enunciados foram tornados específicos quando o mesmo molde genérico aparecia associado a sinais ou situações diferentes. As alterações mantêm 25 perguntas por exame e quatro alternativas.
+
+
+**Distinções adicionais confirmadas por imagem — 11-12-2026:** E24Q22 (J80, hospital), E26Q14 (J28, reserva de caça) e E27Q12 (J17, reserva florestal) mostram sinais turísticos diferentes; os enunciados passaram a identificar os respectivos símbolos/códigos. E21Q21 pergunta quando ligar o indicador antes da ultrapassagem; E29Q15 pergunta quando o desligar depois de regressar à via. Os dois enunciados foram especificados para não parecerem cópias do mesmo passo.
