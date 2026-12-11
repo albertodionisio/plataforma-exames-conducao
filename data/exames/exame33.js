@@ -50,17 +50,17 @@ window.EXAMES[33] = [
   },
   {
     "numero": 4,
-    "tema": "Paragem obrigatória em todas as vias",
+    "tema": "Cumprimento do sinal de paragem obrigatória",
     "dificuldade": "média",
-    "enunciado": "Num cruzamento, todas as vias têm sinal de paragem obrigatória. Como se determina a prioridade?",
+    "enunciado": "Ao aproximar-se de um cruzamento com sinal de paragem obrigatória, mesmo sem ver outros veículos, o que deve fazer?",
     "opcoes": [
-      "Pela maior dimensão do veículo que chega ao cruzamento.",
-      "Pela regra de quem vem pela direita, sem considerar a ordem de chegada.",
-      "Pelo veículo que fizer primeiro sinal de luzes aos outros condutores.",
-      "Pela ordem sucessiva de chegada dos veículos ao cruzamento."
+      "Abrandar e avançar se não vir veículos.",
+      "Parar apenas se outro condutor chegar ao cruzamento ao mesmo tempo.",
+      "Imobilizar o veículo antes de entrar no cruzamento e só prosseguir depois de verificar que é seguro.",
+      "Buzinar e avançar devagar, sem parar completamente."
     ],
-    "correta": 3,
-    "explicacao": "Quando todas as vias do cruzamento têm sinal de paragem obrigatória, todos os condutores param e passam pela ordem em que chegaram. Nesta situação a regra da direita não decide.",
+    "correta": 2,
+    "explicacao": "O sinal M2 de paragem obrigatória exige que o condutor imobilize o veículo antes de entrar no cruzamento, mesmo quando não vê outros veículos. Depois de observar as condições de circulação, só deve prosseguir quando for seguro.",
     "imagem": {
       "descricao": "Sinal octogonal vermelho com a palavra STOP",
       "src": "public/sinais/M2-paragem-obrigatoria-pdf.png"
@@ -194,17 +194,17 @@ window.EXAMES[33] = [
   },
   {
     "numero": 13,
-    "tema": "Mudança à direita no cruzamento",
+    "tema": "Saída de parque de estacionamento",
     "dificuldade": "média",
-    "enunciado": "Num cruzamento, um condutor pretende virar à direita. Na mesma via aproxima-se um veículo em sentido contrário que segue em frente. Quem deve ceder?",
+    "enunciado": "Ao sair de um parque de estacionamento para entrar numa via pública, que deve fazer o condutor?",
     "opcoes": [
-      "O veículo que segue em frente deve ceder sempre ao que vira.",
-      "Quem vira à direita cede ao veículo que vem em sentido contrário e segue em frente.",
-      "Ambos devem avançar ao mesmo tempo, de forma a não perder tempo.",
-      "Tem prioridade o condutor que iniciar primeiro a manobra de viragem."
+      "Avançar primeiro, desde que indique a direcção com antecedência.",
+      "Ceder passagem aos veículos que já circulam na via pública.",
+      "Ceder passagem apenas aos veículos que se aproximam pela direita.",
+      "Avançar se não houver peões no passeio, mesmo que se aproximem veículos."
     ],
     "correta": 1,
-    "explicacao": "Quem vira à direita atravessa a trajectória dos veículos que vêm em sentido contrário. Por isso deve ceder passagem aos que seguem em frente ou viram à esquerda na mesma via.",
+    "explicacao": "Quem sai de um parque de estacionamento, de uma zona de abastecimento ou de um prédio/caminho particular deve ceder passagem aos veículos que circulam na via pública. Indicar a manobra não lhe dá prioridade.",
     "imagem": null
   },
   {
