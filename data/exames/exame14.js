@@ -427,7 +427,7 @@ window.EXAMES[14] = [
       "Não, porque a idade não influencia a avaliação dos riscos."
     ],
     "correta": 0,
-    "explicacao": "A opção indicada associa o maior risco rodoviário entre jovens a uma avaliação incorrecta dos perigos e das situações de trânsito.",
+    "explicacao": "A inexperiência pode levar alguns jovens a avaliar mal a velocidade, a distância e as consequências de uma manobra arriscada. O risco não significa que todos os jovens tenham reflexos ou visão piores; a pergunta destaca a avaliação dos perigos.",
     "imagem": {
       "descricao": "Imagem original da pergunta 24 do Exame 14",
       "src": "public/exames/exame14/exame14_24.jpg"
