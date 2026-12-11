@@ -29,24 +29,24 @@
 | DADOS-010 | Fase 2 | Exame 9 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-011 | Fase 2 | Exame 10 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-012 | Fase 2 | Exame 11 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-013 | Fase 2 | Exame 12 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-014 | Fase 2 | Exame 13 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-015 | Fase 2 | Exame 14 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-017 | Fase 2 | Exame 16 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-018 | Fase 2 | Exame 17 | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-013 | Fase 2 | Exame 12 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-014 | Fase 2 | Exame 13 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-015 | Fase 2 | Exame 14 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-017 | Fase 2 | Exame 16 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-018 | Fase 2 | Exame 17 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-019 | Fase 2 | Exame 18 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
-| DADOS-020 | Fase 2 | Exame 19 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-021 | Fase 2 | Exame 20 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-020 | Fase 2 | Exame 19 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-021 | Fase 2 | Exame 20 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-022 | Fase 2 | Exame 21 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
 | DADOS-023 | Fase 2 | Exame 22 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
 | DADOS-024 | Fase 2 | Exame 23 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-025 | Fase 2 | Exame 24 | CONTEÚDO, 25 ASSOCIAÇÕES DE IMAGEM E INTEGRAÇÃO ESTRUTURAL PRESENTES | data/exames/PENDENTE.md | — |
-| DADOS-026 | Fase 2 | Exame 25 | CONTEÚDO E IMAGENS PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-027 | Fase 2 | Exame 26 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-028 | Fase 2 | Exame 27 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-029 | Fase 2 | Exame 28 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-030 | Fase 2 | Exame 29 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-031 | Fase 2 | Exame 30 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-025 | Fase 2 | Exame 24 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-026 | Fase 2 | Exame 25 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-027 | Fase 2 | Exame 26 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-028 | Fase 2 | Exame 27 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-029 | Fase 2 | Exame 28 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-030 | Fase 2 | Exame 29 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-031 | Fase 2 | Exame 30 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-034 | Fase 2 | Exame 33 (conteúdo original) | EM VALIDAÇÃO | data/exames/PENDENTE.md | 11-12-2026 |
 | DADOS-039 | Fase 2 | Exame 38 (conteúdo original) | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-079 | Fase 2 | Auditoria de correspondência e qualidade dos sinais nos Exames 1–30 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
