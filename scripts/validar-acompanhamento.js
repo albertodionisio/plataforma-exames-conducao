@@ -1,0 +1,26 @@
+#!/usr/bin/env node
+"use strict";
+const fs=require("fs"),path=require("path");
+const root=path.resolve(process.argv[2]||path.join(__dirname,".."));
+const required=["docs/ACOMPANHAMENTO/PLANO-MESTRE.md","PENDENTE.md","data/exames/PENDENTE.md","HISTORICO.md","docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md"];
+const errors=[],docs={};
+for(const rel of required){const f=path.join(root,rel);if(!fs.existsSync(f))errors.push("Ficheiro obrigatório em falta: "+rel);else docs[rel]=fs.readFileSync(f,"utf8");}
+function fail(){for(const e of errors)console.error("ERRO: "+e);console.error("Falhas encontradas: "+errors.length+". Nenhum ficheiro foi alterado.");process.exit(1);}
+if(errors.length)fail();
+const idPattern=/\b(?:GER|FE|DADOS)-\d{3}\b/g,heading=/^##\s+((?:GER|FE|DADOS)-\d{3})\s+—/gm;
+function sections(s){const ms=[...s.matchAll(heading)];return ms.map((m,i)=>({id:m[1],body:s.slice(m.index,i+1<ms.length?ms[i+1].index:s.length)}));}
+const active=new Map();
+for(const rel of ["PENDENTE.md","data/exames/PENDENTE.md"])for(const t of sections(docs[rel])){
+ if(active.has(t.id))errors.push("ID duplicado nas pendências: "+t.id+" ("+active.get(t.id)+" e "+rel+")");else active.set(t.id,rel);
+ if(!/^- Estado:\s*.+/m.test(t.body))errors.push(t.id+": estado não declarado em "+rel);
+ if(/^- Estado:\s*CONCLU[IÍ]DA\b/im.test(t.body))errors.push(t.id+" continua em PENDENTE mas está marcada CONCLUÍDA");
+}
+const plan=docs["docs/ACOMPANHAMENTO/PLANO-MESTRE.md"],phases=[...plan.matchAll(/^# Fase (\d+) —/gm)].map(m=>+m[1]);
+for(let n=1;n<=8;n++){const count=phases.filter(x=>x===n).length;if(count!==1)errors.push("Plano mestre: Fase "+n+" aparece "+count+" vezes (esperado 1)");}
+for(const n of phases)if(n<1||n>8)errors.push("Plano mestre: fase fora do intervalo 1–8: "+n);
+const history=docs["HISTORICO.md"]+"\n"+docs["docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md"];
+const known=new Set([...active.keys(),...(history.match(idPattern)||[])]),refs=new Set(plan.match(idPattern)||[]);
+for(const id of refs)if(!known.has(id))errors.push("Plano mestre referencia "+id+", mas o ID não aparece nas pendências nem nos históricos");
+console.log("Acompanhamento: "+phases.length+" cabeçalhos de fase; "+active.size+" IDs activos únicos; "+refs.size+" IDs referenciados no plano.");
+if(errors.length)fail();
+console.log("OK: estrutura e referências do acompanhamento coerentes.");
