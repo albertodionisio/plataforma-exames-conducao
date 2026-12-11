@@ -27,6 +27,12 @@ for(const n of completedPhaseHeadings)if(phases.includes(n))errors.push("Fase "+
 const phaseCoverage=new Set([...phases,...completedPhaseHeadings]);
 for(let n=1;n<=8;n++)if(!phaseCoverage.has(n))errors.push("Fase "+n+" não consta nem no plano activo nem no histórico");
 for(const n of phaseCoverage)if(n<1||n>8)errors.push("Histórico contém fase fora do intervalo 1–8: "+n);
+const planSections=[...plan.matchAll(/^##?\s+([^\n]+)\n([\s\S]*?)(?=^##?\s+|$)/gm)];
+for(const section of planSections){
+ const heading=section[1],body=section[2];
+ if(/^(?:Tarefa\s+\d+\.\d+|Etapa\s+\d+\.\d+)/i.test(heading)&&/\*\*Estado:\s*CONCLU[IÍ]D[AO]/i.test(body))
+  errors.push("Etapa concluída continua no plano activo: "+heading);
+}
 const history=docs["HISTORICO.md"]+"\n"+docs["docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md"];
 const known=new Set([...active.keys(),...(history.match(idPattern)||[])]),refs=new Set(plan.match(idPattern)||[]);
 for(const id of refs)if(!known.has(id))errors.push("Plano mestre referencia "+id+", mas o ID não aparece nas pendências nem nos históricos");
