@@ -383,7 +383,7 @@ window.EXAMES[24] = [
     "numero": 22,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal de interesse turístico?",
+    "enunciado": "O sinal turístico J80, representado por uma letra H, indica:",
     "imagem": {
       "descricao": "Imagem original da pergunta 22 do Exame 24",
       "src": "public/sinais/J80-sinal-pdf.png"
@@ -395,7 +395,7 @@ window.EXAMES[24] = [
       "Área de repouso para condutores."
     ],
     "correta": 1,
-    "explicacao": "O sinal turístico indica a localização de um hospital. Serve para orientar os utentes para um serviço de saúde e não deve ser confundido com um sinal de prioridade ou de estacionamento."
+    "explicacao": "O sinal J80 identifica um hospital. A letra H permite reconhecer o serviço de saúde e orientar os utentes para a sua localização."
   },
   {
     "numero": 23,
