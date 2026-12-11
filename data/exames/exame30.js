@@ -67,7 +67,7 @@ window.EXAMES[30] = [
     "opcoes": [
       "Só no cruzamento com pessoas ou animais.",
       "Durante a paragem ou estacionamento do veículo.",
-      "No cruzamento com outros veículos ou quando esteja a menos de 100 metros do veículo que segue á sua frente.",
+      "No cruzamento com outros veículos ou quando esteja a menos de 100 metros do veículo que segue à sua frente.",
       "Fora das localidades, nos locais em que a iluminação permita uma visibilidade inferior a 25 metros."
     ],
     "correta": 2,
@@ -425,7 +425,7 @@ window.EXAMES[30] = [
       "descricao": "Imagem original da pergunta 24 do Exame 30"
     },
     "opcoes": [
-      "Não, deve sempre usar um dispositivo adequado ao tamanho e ao peso do bebé .",
+      "Não, deve sempre usar um dispositivo adequado ao tamanho e ao peso do bebé.",
       "Sim, se a viagem é curta.",
       "Sim, sempre que a velocidade seja muito reduzida",
       "Sim, mas apenas nos assentos traseiros."
