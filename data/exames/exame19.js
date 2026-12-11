@@ -77,7 +77,7 @@ window.EXAMES[19] = [
     "numero": 5,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "As luzes de travagem dos automóveis tem a cor:",
+    "enunciado": "As luzes de travagem dos automóveis têm a cor:",
     "imagem": {
       "descricao": "Imagem original da pergunta 5 do Exame 19",
       "src": "public/exames/exame19/exame19_5.jpg"
@@ -95,7 +95,7 @@ window.EXAMES[19] = [
     "numero": 6,
     "tema": "Álcool, substâncias e comportamento",
     "dificuldade": "média",
-    "enunciado": "Como é frito o processo de eliminação de álcool no organismo?",
+    "enunciado": "Como é feito o processo de eliminação do álcool no organismo?",
     "imagem": {
       "descricao": "Imagem original da pergunta 6 do Exame 19",
       "src": "public/exames/exame19/exame19_6.jpg"
@@ -167,7 +167,7 @@ window.EXAMES[19] = [
     "numero": 10,
     "tema": "Veículos, ocupantes e carga",
     "dificuldade": "média",
-    "enunciado": "O condutor de veículo utilizado n transporte colectivo de passageiros, só pode parar nas faixas de rodagem para:",
+    "enunciado": "O condutor de veículo utilizado no transporte colectivo de passageiros só pode parar na faixa de rodagem para:",
     "imagem": {
       "descricao": "Imagem original da pergunta 10 do Exame 19",
       "src": "public/exames/exame19/exame19_10.jpg"
@@ -215,7 +215,7 @@ window.EXAMES[19] = [
       "É a força aparente que só ocorre quando o veículo vai em linha recta."
     ],
     "correta": 1,
-    "explicacao": "A força centrífuga é a força aparente que, durante uma curva, parece empurrar o veículo para o exterior. O efeito aumenta com a velocidade e com a maior acentuacão da curva, pelo que a velocidade deve ser reduzida antes de entrar."
+    "explicacao": "A força centrífuga é a força aparente que, durante uma curva, parece empurrar o veículo para o exterior. O efeito aumenta com a velocidade e com a maior acentuação da curva, pelo que a velocidade deve ser reduzida antes de entrar."
   },
   {
     "numero": 13,
@@ -251,7 +251,7 @@ window.EXAMES[19] = [
       "Só os condutores que sejam intervenientes em acidentes de trânsito"
     ],
     "correta": 0,
-    "explicacao": "As provas de detecção podem abranger condutores e peões que sejam intervenientes em acidentes de trânsito, nos termos do Código. A possibilidade de teste não se limita aos condutores de automóveis."
+    "explicacao": "O artigo 80.º, n.º 1, permite submeter às provas de detecção os condutores e também os peões quando sejam intervenientes em acidentes de trânsito. A regra não se limita aos condutores de automóveis."
   },
   {
     "numero": 15,
@@ -269,7 +269,7 @@ window.EXAMES[19] = [
       "Os animais atrelados ou não, devem seguir a passo de corrida."
     ],
     "correta": 0,
-    "explicacao": "Nas pontes, túneis e passagens de nível, os animais devem seguir a passo, estejam ou não atrelados. A marcha lenta permite ao condutor controlar melhor o animal e reduzir o risco de acidente."
+    "explicacao": "O artigo 100.º, n.º 2, determina que, nas pontes, túneis e passagens de nível, os animais, estejam ou não atrelados, devem seguir a passo. A marcha lenta reduz o risco de perda de controlo e de acidente nesses locais."
   },
   {
     "numero": 16,
