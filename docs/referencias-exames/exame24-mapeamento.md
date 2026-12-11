@@ -15,7 +15,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 3 | Sinalização e regras da via | O significado deste sinal é? | B | imagens/exame24/exame24_3.jpg | Pendente | Quatro alternativas disponíveis na fonte. Enunciado repetido assinalado na extracção. |
 | 4 | Comportamento, prevenção e segurança | A correcta exploração visual permite: | B | imagens/exame24/exame24_4.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 5 | Circulação e manobras | Como é punida a colocação de obstáculos que possam impedir ou embaraçar o trânsito e comprometer a segurança e comodidade dos utentes da via? | A | imagens/exame24/exame24_5.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 6 | Sinalização de imobilização forçada | Após um acidente, o veículo fica imobilizado na faixa de rodagem e representa perigo para os outros utentes. Que deve fazer o condutor? | B | — | Reformulada — DADOS-086 | Diferenciada de E18Q18: avalia a sinalização de imobilização forçada por acidente/avaria, não a redução súbita da velocidade. Imagem retirada por não ilustrar claramente a imobilização descrita. Base legal: art. 63.º, n.º 3, al. a). |
+| 6 | Sinalização de imobilização forçada | Após um acidente, o veículo fica imobilizado na faixa de rodagem e representa perigo para os outros utentes. Que deve fazer o condutor? | B | — | Reformulada — DADOS-086 | Diferenciada de E18Q18: avalia a sinalização de imobilização forçada por acidente/avaria, não a redução súbita da velocidade. Imagem ilustrativa original restaurada; a pergunta é resolvida pelo enunciado e pelas alternativas. Base legal: art. 63.º, n.º 3, al. a). |
 | 7 | Comportamento, prevenção e segurança | Considera-se 'condução defensiva': | B | imagens/exame24/exame24_7.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 8 | Comportamento, prevenção e segurança | Que entende-se por liberdade? | C | imagens/exame24/exame24_8.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 9 | Comportamento, prevenção e segurança | O condutor deve ter atenção que, se tem problemas de sono... | C | imagens/exame24/exame24_9.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -71,4 +71,7 @@ A formulação anterior dizia «mais de 30 km/h», mas mantinha como correcta a 
 
 ## Diferenciação pedagógica DADOS-086 — 11-12-2026
 
-- **Pergunta 6:** Diferenciada de E18Q18: avalia a sinalização de imobilização forçada por acidente/avaria, não a redução súbita da velocidade. Imagem retirada por não ilustrar claramente a imobilização descrita. Base legal: art. 63.º, n.º 3, al. a).
+- **Pergunta 6:** Diferenciada de E18Q18: avalia a sinalização de imobilização forçada por acidente/avaria, não a redução súbita da velocidade. Imagem ilustrativa original restaurada; a pergunta é resolvida pelo enunciado e pelas alternativas. Base legal: art. 63.º, n.º 3, al. a).
+
+
+**Nota editorial DADOS-086 (11-12-2026):** a imagem original de E24Q6 (`public/exames/exame24/exame24_6.jpg`) foi restaurada como ilustração, sem alterar a nova competência avaliada.
