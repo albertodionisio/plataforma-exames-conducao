@@ -287,7 +287,7 @@ window.EXAMES[29] = [
       "Avançar o tráfego que venha da frente."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Parar o tráfego que venha da frente. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O braço direito levantado verticalmente, com a palma da mão voltada para a frente, ordena a paragem do trânsito que vem de frente (Regulamento de Sinais de Trânsito, art. 9.º, al. a))."
   },
   {
     "numero": 17,
