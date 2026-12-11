@@ -53,8 +53,8 @@
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
 | DADOS-086 | Fase 2 | Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK) | EM CURSO | data/exames/PENDENTE.md | 2026-12-11 (reconciliação do estado remoto: 70 candidatos automatizados classificados; 28 grupos de duplicação confirmada e 34 distinções/falsos posit |
-| FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM CURSO | PENDENTE.md | 2026-11-13 22:53 UTC+02 |
-| GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM CURSO | PENDENTE.md | 2026-12-11. |
+| FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM VALIDAÇÃO | PENDENTE.md | — |
+| GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
 | GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
@@ -63,5 +63,5 @@
 
 ## Próxima acção indicada no plano
 
-**Fase 2 — continuar a Tarefa 2.2: reconciliação individual das tarefas antigas e do conteúdo**, respeitando as reservas em `data/exames/PENDENTE.md`. A auditoria documental já foi realizada, mas as entradas só devem ser corrigidas/retiradas quando a evidência individual permitir e a reserva estiver libertada ou o proprietário autorizar. A Tarefa 2.3 (FE-015 / GER-034) está concluída e validada em 05/12. A revisão pedagógica/jurídica e de duplicações mantém apenas as lacunas específicas já registadas, sem reabrir uma auditoria geral não autorizada. A integração/redistribuição final de sinais e imagens continua para o final da Fase 2.
+**Fase 2 — continuar GER-042 (Tarefa 2.2): reconciliação individual das tarefas antigas e do conteúdo.** A autorização do proprietário permite assumir reservas com último sinal comprovadamente superior a 24 horas. GER-012 e FE-002 foram retomadas e passaram a EM VALIDAÇÃO, sem serem declaradas concluídas enquanto faltarem as confirmações indicadas em `PENDENTE.md`. A edição de `data/exames/PENDENTE.md` e `HISTORICO.md` continua bloqueada pela reserva activa DADOS-086; não contornar essa protecção. A revisão pedagógica geral não será reaberta e a integração final de sinais/imagens permanece para o fecho da Fase 2.
 
