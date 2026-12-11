@@ -15,7 +15,7 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 | 3 | Sinalização e regras da via | O significado deste sinal é? | B | imagens/exame24/exame24_3.jpg | Pendente | Quatro alternativas disponíveis na fonte. Enunciado repetido assinalado na extracção. |
 | 4 | Comportamento, prevenção e segurança | A correcta exploração visual permite: | B | imagens/exame24/exame24_4.jpg | Pendente | Foi criado um distrator para completar a quarta alternativa. |
 | 5 | Circulação e manobras | Como é punida a colocação de obstáculos que possam impedir ou embaraçar o trânsito e comprometer a segurança e comodidade dos utentes da via? | A | imagens/exame24/exame24_5.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
-| 6 | Sinalização de perigo e segurança | Perante um obstáculo imprevisto que obriga a reduzir subitamente a velocidade, o condutor deve: | B | `public/exames/exame24/exame24_6.jpg` | DUPLICAÇÃO CONFIRMADA — grupo 20 | Mesma imagem/cena, enunciado e resposta correcta que E18Q18. Mantida pendente, sem reformulação. |
+| 6 | Sinalização de imobilização forçada | Após um acidente, o veículo fica imobilizado na faixa de rodagem e representa perigo para os outros utentes. Que deve fazer o condutor? | B | — | Reformulada — DADOS-086 | Diferenciada de E18Q18: avalia a sinalização de imobilização forçada por acidente/avaria, não a redução súbita da velocidade. Imagem retirada por não ilustrar claramente a imobilização descrita. Base legal: art. 63.º, n.º 3, al. a). |
 | 7 | Comportamento, prevenção e segurança | Considera-se 'condução defensiva': | B | imagens/exame24/exame24_7.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 8 | Comportamento, prevenção e segurança | Que entende-se por liberdade? | C | imagens/exame24/exame24_8.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
 | 9 | Comportamento, prevenção e segurança | O condutor deve ter atenção que, se tem problemas de sono... | C | imagens/exame24/exame24_9.jpg | Pendente | Quatro alternativas disponíveis na fonte. |
@@ -67,3 +67,8 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 ### Correcção jurídica de E24Q20 — 03-12-2026
 
 A formulação anterior dizia «mais de 30 km/h», mas mantinha como correcta a contravenção leve. O quadro do artigo 33.º, n.º 2, para automóvel ligeiro fora das localidades classifica o excesso até 30 km/h como leve e o escalão de 30–60 km/h como médio. A pergunta foi delimitada a um excesso de 20 km/h, sem valores de coima, e a chave passou para A («Leve»). A imagem original foi preservada; a validação CI desta alteração fica pendente.
+
+
+## Diferenciação pedagógica DADOS-086 — 11-12-2026
+
+- **Pergunta 6:** Diferenciada de E18Q18: avalia a sinalização de imobilização forçada por acidente/avaria, não a redução súbita da velocidade. Imagem retirada por não ilustrar claramente a imobilização descrita. Base legal: art. 63.º, n.º 3, al. a).
