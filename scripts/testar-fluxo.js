@@ -177,17 +177,18 @@ const vm = require("node:vm");
   assert.match(appSource, /pedido !== subscriptionRequestId \|\| !authUser \|\| authUser\.uid !== uidPedido/,
     "Resultados antigos ou de outra conta devem ser ignorados antes de alterar o estado");
   const indexSource=fs.readFileSync(path.join(root,"index.html"),"utf8");
-  const tagLegado='<script src="data/exames/perguntas-legado-dados082.js"></script>';
-  const tagDistribuicao='<script src="data/exames/distribuicao-global.js"></script>';
+  const tagLegado='src="data/exames/perguntas-legado-dados082.js"';
+  const tagDistribuicao='src="data/exames/distribuicao-global.js"';
+  const tagApp='src="app.js"';
   assert.ok(indexSource.includes(tagLegado),"O snapshot das perguntas antigas deve estar registado no index.html");
   assert.ok(indexSource.indexOf(tagLegado)<indexSource.indexOf(tagDistribuicao),"O snapshot legado deve carregar antes da distribuição global");
   assert.ok(indexSource.includes(tagDistribuicao),"A distribuição global deve estar registada no index.html");
-  assert.ok(indexSource.indexOf(tagDistribuicao)<indexSource.indexOf('<script src="app.js"></script>'),
+  assert.ok(indexSource.indexOf(tagDistribuicao)<indexSource.indexOf(tagApp),
     "A distribuição global deve carregar antes de app.js");
   for(let n=26;n<=30;n++){
-    const tag=`<script src="data/exames/exame${n}.js"></script>`;
+    const tag=`src="data/exames/exame${n}.js"`;
     assert.ok(indexSource.includes(tag), "O Exame "+n+" deve estar registado no index.html");
-    assert.ok(indexSource.indexOf(tag)<indexSource.indexOf('<script src="app.js"></script>'), "O Exame "+n+" deve carregar antes de app.js");
+    assert.ok(indexSource.indexOf(tag)<indexSource.indexOf(tagApp), "O Exame "+n+" deve carregar antes de app.js");
   }
   vm.runInContext(fs.readFileSync(path.join(root,"config.js"),"utf8"),context);
   assert.equal(context.window.APP.modoTesteAcessoPago,false,
