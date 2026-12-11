@@ -49,3 +49,5 @@ Perguntas 11 (J12) e 22 (E25): imagem do APK (~440 px, com contorno desfocado e 
 
 
 DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do PDF oficial, página 37, a 600 DPI; corresponde ao parque de estacionamento para veículos de emergência.
+
+**Actualização Q9 — sinal do agente (11-12-2026):** a imagem mostra o braço esquerdo estendido horizontalmente do lado do trânsito a que o sinal se destina, com a palma voltada para a frente; a ordem é parar o trânsito que vem da retaguarda (Regulamento de Sinais de Trânsito, art. 9.º, al. b)). O enunciado foi especificado para distinguir este gesto de outros sinais do agente.
