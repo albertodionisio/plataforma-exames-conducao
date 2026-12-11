@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: validar-acompanhamento-main
@@ -29,3 +29,16 @@ jobs:
         run: node scripts/testar-acompanhamento.js
       - name: Validar plano mestre, pendências e históricos
         run: node scripts/validar-acompanhamento.js
+      - name: Gerar índice automático das fases e tarefas
+        run: node scripts/gerar-indice-acompanhamento.js
+      - name: Publicar índice actualizado na main
+        run: |
+          if git diff --quiet -- docs/ACOMPANHAMENTO/INDICE-TAREFAS.md; then
+            echo "Índice sem alterações."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ACOMPANHAMENTO/INDICE-TAREFAS.md
+          git commit -m "docs: sincronizar índice automático de tarefas"
+          git push origin main
