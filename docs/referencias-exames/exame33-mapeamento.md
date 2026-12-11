@@ -12,7 +12,7 @@ Conteúdo original do ESTRADA, elaborado a partir do Código da Estrada de Moça
 ## Limites e decisões editoriais
 
 - As 25 perguntas são originais e baseiam-se nas disposições identificadas abaixo. A Q4 utiliza o sinal M2 de paragem obrigatória; as Q9 e Q10 utilizam o semáforo de três luzes. Nas restantes perguntas, `imagem: null` é intencional.
-- Os Exames 31 e 32 já abordam algumas regras gerais de rotundas, prioridades e cruzamentos; os Exames 34, 35, 37 e 47 também abordam temas próximos de ultrapassagem, mudança de direcção, estacionamento e inversão/marcha atrás. Este exame procura testar situações e pormenores complementares, sem repetir literalmente perguntas existentes. A revisão integral de originalidade deve ser repetida quando os exames 1–30 estiverem todos publicados.
+- Os Exames 31 e 32 já abordam algumas regras gerais de rotundas, prioridades e cruzamentos; os Exames 34, 35, 37 e 47 também abordam temas próximos. A comparação automática dos 51 exames foi repetida após as diferenciações: `Validar exames` run 48784132075 SUCCESS, sem candidatos semânticos envolvendo perguntas do Exame 33. A triagem automatizada não substitui a revisão profissional e funcional indicada abaixo.
 - A pergunta 12 apresenta a proibição geral de ultrapassagem imediatamente antes e nos cruzamentos, mas assinala expressamente que o artigo 44.º prevê excepções nos n.os 3 e 4.
 - Não são incluídos valores de multas.
 
@@ -86,3 +86,6 @@ Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que
 
 
 **Refinamento E33Q13 — 11-12-2026:** a versão sobre entrada em auto-estrada foi descartada após a auditoria identificar sobreposição com E25Q12. A pergunta passou a avaliar a regra de recuo quando dois veículos não conseguem cruzar-se devido a obstáculo, incluindo a excepção nas vias de inclinação acentuada (art. 41.º, n.º 4). A chave permanece na posição B para preservar A=7/B=6/C=6/D=6.
+
+
+**Validação de originalidade — 11-12-2026:** `Validar exames` run [48784132075](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48784132075) SUCCESS; zero enunciados e alternativas exactamente iguais em todo o conjunto; nenhum candidato semântico envolvendo E33 após as diferenciações de Q4 e Q13. O auditor continua a apresentar candidatos noutros exames, que não devem ser interpretados automaticamente como duplicações confirmadas.
