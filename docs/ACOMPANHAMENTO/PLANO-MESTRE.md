@@ -72,12 +72,6 @@ O PDF foi incorporado como contexto complementar, não como substituto dos regis
 - O APK e a auditoria técnica global continuam como fases próprias. A preparação comercial foi concluída em 10/12/2026, no âmbito definido pelo proprietário; o lançamento continua sujeito à autorização expressa.
 - A prioridade histórica do PDF foi actualizada pelas decisões posteriores do proprietário: a preparação comercial foi concluída em 10/12/2026; a sequência activa continua a ser a conclusão dos conteúdos, validações técnicas, APK e auditoria global antes de qualquer lançamento.
 
-# Fase 1 — Responsividade e experiência Web
-
-**Objectivo:** entregar uma única versão Web que se adapte automaticamente ao tamanho e à orientação do ecrã.
-
-> **Reconciliação com o PDF «ESTRADA-JB — Estado actual do projecto» (15 capturas, 03/12/2026):** a confirmação do proprietário cobre a observação da Web num telemóvel em vertical e horizontal. Não equivale, por si só, à matriz completa de larguras 320/360/390/600 px e à inspecção de todos os componentes enumerados na tarefa. A implementação e a adaptação horizontal estão documentadas; a conclusão formal continua condicionada à evidência de CI/Preview e à confirmação dos critérios detalhados. O selector manual de orientação permanece exclusivo da futura APK. O PDF é fonte complementar de contexto; os estados, reservas e critérios do GitHub prevalecem quando mais recentes ou específicos.
-
 # Fase 2 — Exames, perguntas, imagens e conteúdo pedagógico
 
 **Objectivo:** assegurar que os 51 exames são correctos, coerentes, juridicamente fundamentados e integrados num fluxo de avaliação fiável.
