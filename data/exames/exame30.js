@@ -1,5 +1,3 @@
-// Exame 30 — réplica do conteúdo extraído do APK; imagens pendentes.
-window.EXAMES = window.EXAMES || {};
 window.EXAMES[30] = [
   {
     "numero": 1,
@@ -273,21 +271,21 @@ window.EXAMES[30] = [
   },
   {
     "numero": 16,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Cumprimento da ordem de paragem do agente",
     "dificuldade": "média",
-    "enunciado": "As ordens dos agentes reguladores de trânsito, prevalecem sobre os sinais luminosos:",
+    "enunciado": "Ao receber uma ordem de paragem do agente que regula a intersecção, o que deve fazer?",
     "imagem": {
       "src": "public/exames/exame30/exame30_16.jpg",
       "descricao": "Imagem original da pergunta 16 do Exame 30"
     },
     "opcoes": [
-      "Verdes.",
-      "Amarelos.",
-      "De qualquer cor.",
-      "Vermelho."
+      "Imobilizar antes da intersecção e aguardar nova indicação.",
+      "Avançar devagar e manter o veículo dentro da intersecção.",
+      "Parar apenas se o semáforo também estiver vermelho.",
+      "Contornar os veículos imobilizados e prosseguir a marcha."
     ],
-    "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. De qualquer cor. A chave foi preservada para manter a correspondência com o exame de origem."
+    "correta": 0,
+    "explicacao": "O condutor deve imobilizar o veículo de forma segura e aguardar nova indicação. Não deve avançar enquanto a ordem de paragem se mantiver, mesmo que o semáforo permita a marcha."
   },
   {
     "numero": 17,
