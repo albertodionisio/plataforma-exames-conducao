@@ -4,6 +4,33 @@ Ponto de partida para qualquer sessão (pessoa ou IA: Claude, Codex, ChatGPT, Pe
 O dono (Borja) só precisa de enviar o **link do repositório**. Este ficheiro existe para que **nenhuma tarefa seja feita duas vezes**
 e para que cada sessão saiba **o que já foi feito, o que está em curso e o que falta**.
 
+## AUTORIZAÇÃO PERMANENTE DO PROPRIETÁRIO — execução autónoma de tarefas (11/12/2026)
+
+O proprietário autoriza antecipadamente a sessão ChatGPT-1 a executar, sem pedir uma nova autorização a cada passo, as tarefas necessárias à conclusão da ESTRADA-JB que estejam registadas no `PENDENTE.md`, no `data/exames/PENDENTE.md` ou no `docs/ACOMPANHAMENTO/PLANO-MESTRE.md), bem como as correcções directamente necessárias para cumprir os critérios dessas tarefas.
+
+Esta autorização fica registada neste ficheiro versionado na `main`, para consulta por sessões futuras. Deve ser tratada como autorização operacional permanente do proprietário, e não como autorização presumida a partir de uma conversa.
+
+### O que fica autorizado sem nova pergunta
+
+- Escolher a próxima tarefa pendente pela prioridade e dependências do plano, verificar o histórico, reservar a tarefa e executá-la directamente na `main`.
+- Fazer alterações necessárias em código, documentação, testes, perguntas, alternativas, explicações e associações de imagens/sinais, desde que pertençam ao âmbito de uma tarefa pendente e respeitem as regras pedagógicas e de rastreabilidade do projecto.
+- Investigar, corrigir e validar duplicações reais nos exames, incluindo a continuação da DADOS-086 e os grupos que o proprietário já indicou.
+- Assumir tarefas `EM CURSO` cujo último sinal tenha mais de 24 horas, sem voltar a pedir autorização, desde que se consulte o histórico/commits, se preserve o trabalho já feito e se actualize a reserva antes de editar. A autorização expressa do proprietário para uma tarefa ou grupo específico também permite retomá-lo sem nova pergunta.
+- Resolver dependências documentais e actualizar PENDENTE, plano e histórico segundo o protocolo, sem pedir aprovação para cada commit.
+- Executar testes automatizados, validações e verificações de publicação necessárias ao trabalho autorizado; comunicar apenas resultados confirmados no GitHub.
+
+### Limites que continuam obrigatórios
+
+- Trabalhar directamente na `main`, uma tarefa de cada vez; consultar e respeitar reservas recentes de outras sessões e ficheiros partilhados. Esta autorização não permite sobrescrever trabalho concorrente nem ignorar conflitos.
+- Não inventar perguntas, respostas, imagens de origem, referências legais, evidências, resultados de testes ou estados de deployment. Não declarar uma tarefa concluída sem cumprir os critérios e confirmar o estado remoto.
+- Não lançar comercialmente a plataforma, activar cobranças reais, alterar credenciais/segredos, incorrer em custos, contratar serviços, eliminar dados de forma irreversível ou assumir compromissos legais/financeiros externos sem autorização específica adicional.
+- Não contornar requisitos de segurança, privacidade, isolamento por UID, regras Firebase, ePay ou validação de acesso.
+- Se uma decisão de conteúdo não puder ser fundamentada na origem ou se duas tarefas activas entrarem em conflito, preservar os dados e registar o bloqueio concreto; não adivinhar nem pedir autorização repetidamente para o trabalho normal.
+
+### Registo e prevalência
+
+A autorização foi dada pelo proprietário em 11/12/2026 e aplica-se às sessões futuras que consultem este ficheiro na `main`. Em caso de dúvida sobre o âmbito, prevalecem os limites acima e as decisões mais específicas do proprietário. Uma revogação ou alteração futura do proprietário deve ser registada aqui e passa a prevalecer sobre esta autorização.
+
 ## REGRA FIXA DE INTEGRAÇÃO — só a `main` (decisão do dono, 04/12/2026)
 
 **Todo o trabalho vai directamente para a `main`.** Não se criam branches, não se abrem pull requests e não existe «preview».
