@@ -276,7 +276,10 @@ window.EXAMES[26] = [
     "tema": "Circulação em filas de trânsito",
     "dificuldade": "média",
     "enunciado": "Dentro de uma localidade, um condutor encontra duas filas a circular no mesmo sentido. Quando pode escolher a fila mais conveniente ao seu destino?",
-    "imagem": null,
+    "imagem": {
+      "src": "public/exames/exame26/exame26_16.jpg",
+      "descricao": "Imagem original da pergunta 16 do Exame 26"
+    },
     "opcoes": [
       "Nunca; deve circular sempre na fila mais à esquerda.",
       "Pode escolher a fila mais conveniente e só mudar para outra depois de tomar as precauções necessárias.",
