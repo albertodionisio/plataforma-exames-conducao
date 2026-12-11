@@ -18,7 +18,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 2 | Falta de passeio | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. b) |
 | 3 | Atravessamento da faixa | Aplicar a regra legal ao cenário descrito. | Arts. 102.º, n.º 2, al. a), e 104.º |
 | 4 | Objectos volumosos | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. c) |
-| 5 | Cortejo organizado e autorizado | Utilizar a via pública em formação organizada, sob orientação do monitor. | Art. 5.º, n.º 1; art. 102.º, n.º 2, al. e), e art. 105.º |
+| 5 | Cortejo organizado e autorizado | Obter autorização para a utilização da via pública e manter formação organizada sob orientação do monitor. | Art. 5.º, n.º 1; art. 102.º, n.º 2, al. e), e art. 105.º |
 | 6 | Peões na faixa à noite | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 7 | Fila única e visibilidade | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 8 | Peão junto ao limite da faixa | Aplicar a regra legal ao cenário descrito. | Art. 103.º, n.º 2 |
@@ -102,3 +102,6 @@ A comparação directa entre as quatro alternativas, a chave e a explicação id
 
 
 **Diferenciação interna — Q16/Q17 (11-12-2026):** Q16 mantém a obrigação de ceder passagem ao peão que atravessa a via em que o condutor vai entrar ao mudar de direcção (art. 106.º, n.º 4). Q17 passou a avaliar a obrigação de reduzir a velocidade e parar perante peão que já iniciou a travessia numa passagem não regulada por semáforo nem agente (art. 106.º, n.º 3). Os enunciados, contextos e fundamentos são distintos.
+
+
+**Ajuste de coerência Q5 — 11-12-2026:** a alternativa correcta passou a explicitar a autorização exigida para actividades que possam afectar o trânsito normal, além da organização do cortejo sob orientação do monitor. Base legal: art. 5.º, n.º 1, e art. 102.º, n.º 2, al. e).
