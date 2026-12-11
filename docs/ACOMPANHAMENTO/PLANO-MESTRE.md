@@ -122,14 +122,6 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 **Objectivo:** deixar autenticação e pagamentos tecnicamente preparados, seguros e testados, sem activar serviços reais sem autorização.
 
-### Etapa 3.1 — Preservar e validar a base Firebase
-**Estado: IMPLEMENTADA; validação operacional contínua**
-
-- Firebase Authentication e perfil mínimo Firestore estão implementados; Google, email/palavra-passe e telefone/palavra-passe sem SMS foram testados conforme documentação.
-- **Actualização 06/12/2026:** login Google confirmado pelo proprietário no Chrome Android (botão oficial Google Identity Services, commit `ddc0566`; correcções de acabamento `19ac480`). Regras Firestore reais confirmadas pelo proprietário na consola Firebase: o texto publicado é idêntico a `firestore.rules` da `main` (86 linhas).
-- **Como executar:** validar autenticação e recuperação apenas no domínio de produção autorizado e nos emuladores locais; não criar Preview nem expor credenciais.
-- **Critério de saída:** testes de autenticação e regras no Emulator aprovados e documentação alinhada.
-
 ### Etapa 3.2 — Decidir e implementar sincronização multi-dispositivo de tentativas
 **Estado: IMPLEMENTADA NA `main` (GER-037); falta validação real com dois telemóveis**
 

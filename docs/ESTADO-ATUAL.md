@@ -1,3 +1,9 @@
+
+## Adenda — Fase 3.1 concluída — 11/12/2026
+
+- A base Firebase, autenticação e regras Firestore foram retiradas do plano activo e arquivadas em `docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md` após confirmação do proprietário e CI integral `Validar integração Firebase` run 48742349904 SUCCESS.
+- Permanecem separadas e abertas as validações práticas GER-023 (duas contas), GER-037 (dois dispositivos) e GER-035 (conclusão da leitura Firestore/acesso conforme plano); não confundir essas tarefas com a conclusão da base de autenticação/regras.
+
 ## Adenda — reconciliação documental e estados de validação — 11/12/2026
 
 - GER-042 (Fase 2, Tarefa 2.2) foi reservada na `main` para a reconciliação das tarefas antigas, com autorização expressa do proprietário para assumir reservas sem actividade há mais de 24 horas.

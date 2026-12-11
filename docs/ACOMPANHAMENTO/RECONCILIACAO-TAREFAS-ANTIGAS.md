@@ -137,3 +137,8 @@ O proprietário autorizou expressamente a assunção de tarefas EM CURSO cujo ú
 - **DADOS-086:** preservada sem alteração. Os nove grupos por resolver/decidir continuam sob responsabilidade da sessão activa.
 
 Esta passagem não declarou tarefas concluídas por inferência. A fase 1, a fase 7 e a etapa 5.1 já estavam retiradas do plano e registadas no histórico de conclusão; não foram reintroduzidas.
+
+
+### Fase 3.1 — base Firebase — concluída em 11/12/2026
+
+A etapa foi removida do Plano Mestre e registada em `HISTORICO-DE-CONCLUSAO.md`. Evidências: confirmação do proprietário de login Google e regras Firestore publicadas em 06/12; `Validar integração Firebase` run 48742349904 SUCCESS, incluindo os emuladores Authentication/Firestore e autenticação por telefone. GER-023, GER-037 e GER-035 continuam tarefas separadas e não foram encerradas por esta conclusão.

@@ -240,3 +240,12 @@ As próximas entradas devem ser acrescentadas no topo desta secção, com data, 
 - O índice foi efectivamente gerado e confirmado no commit automático `168b39c0d02b7db8c495f2339e8f6933727fdf20`; apresenta as oito fases, tarefas abertas, estado e origem. A atribuição de fase é conservadora para não inventar relações.
 - Testes positivos/negativos e validação documental: GitHub Actions run [48729416388](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48729416388) SUCCESS.
 - Salvaguarda: o sistema não fecha tarefas nem transfere reservas automaticamente; o índice reflecte as fontes oficiais e a validação bloqueia incoerências. A conclusão de uma tarefa continua a exigir evidência e actualização explícita dos documentos de origem.
+
+
+## 2026-12-11 — Fase 3 / Etapa 3.1 — Base Firebase, autenticação e regras Firestore — CONCLUÍDA
+
+- Firebase Authentication e perfil mínimo Firestore implementados na `main`; autenticação Google, email/palavra-passe e telefone/palavra-passe sem SMS testados conforme a configuração/documentação do projecto.
+- Confirmação do proprietário em 06/12/2026: login Google funcional no Chrome Android e regras Firestore reais publicadas, com conteúdo idêntico ao ficheiro `firestore.rules` (86 linhas) na consola Firebase.
+- GitHub Actions `Validar integração Firebase` run [48742349904](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48742349904) SUCCESS no commit `98cee7d4da863158219c26ca9ec7928f11c60c49`. Todos os passos passaram: sintaxe das APIs, testes ePay, sincronização, validação de emails, configuração Firebase, autenticação por telefone e testes Authentication/Firestore nos emuladores isolados.
+- **Limites:** esta conclusão cobre a base Firebase, autenticação e regras. Não encerra GER-023 (teste prático da cache entre duas contas), GER-037 (teste real em dois dispositivos), GER-035 (validação final de desempenho/subscrição) nem as tarefas ePay de retry/produção.
+- Etapa retirada do Plano Mestre; as validações operacionais contínuas e os módulos separados permanecem nas respectivas tarefas activas.
