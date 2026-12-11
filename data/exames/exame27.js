@@ -255,21 +255,18 @@ window.EXAMES[27] = [
   },
   {
     "numero": 15,
-    "tema": "Circulação e manobras",
+    "tema": "Circulação em cruzamentos",
     "dificuldade": "média",
-    "enunciado": "Qual dos veículos tem prioridade de passagem nesta situação?",
-    "imagem": {
-      "src": "public/exames/exame27/exame27_15.jpg",
-      "descricao": "Imagem original da pergunta 15 do Exame 27"
-    },
+    "enunciado": "O condutor tem prioridade num cruzamento, mas verifica que o trânsito à frente está parado e que poderá ficar imobilizado no meio da intersecção. Como deve proceder?",
+    "imagem": null,
     "opcoes": [
-      "O veículo amarelo.",
-      "O veículo vermelho.",
-      "O primeiro a chegar ao cruzamento.",
-      "O veículo que circule pela via principal."
+      "Avançar, porque a prioridade permite entrar sempre primeiro.",
+      "Avançar e parar dentro do cruzamento até o trânsito andar.",
+      "Aguardar antes de entrar, até poder atravessar sem bloquear a passagem.",
+      "Buzinar para obrigar os outros veículos a abrir espaço."
     ],
-    "correta": 0,
-    "explicacao": "Na situação ilustrada, o veículo amarelo aproxima-se pela direita do veículo vermelho. Não havendo sinalização ou outra regra que altere a prioridade, o condutor deve ceder passagem ao veículo que se apresenta pela direita."
+    "correta": 2,
+    "explicacao": "Mesmo tendo prioridade, o condutor não deve entrar numa intersecção se for previsível que ficará parado dentro dela e impedirá a passagem. Deve aguardar até existir espaço para a atravessar por completo."
   },
   {
     "numero": 16,
