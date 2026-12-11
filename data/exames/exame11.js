@@ -98,7 +98,7 @@ window.EXAMES[11] = [
     "enunciado": "O condutor do veículo amarelo ao mudar de direcção para a direita, quem deve ceder a passagem?",
     "opcoes": [
       "Apenas aos condutores que se apresentem pela direita.",
-      "Aos que circulam em sentido contrário e pretendam seguir em frente ou mudar de direcção parra a esquerda.",
+      "Aos que circulam em sentido contrário e pretendam seguir em frente ou mudar de direcção para a esquerda.",
       "A todos os condutores que circulem pela via transversal.",
       "Só aos condutores que circulam em sentido contrário e sigam em frente."
     ],
