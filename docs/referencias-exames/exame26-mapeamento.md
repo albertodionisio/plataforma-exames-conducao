@@ -77,3 +77,5 @@ A pergunta foi alterada da categoria B (18 anos), que repetia E25Q13, para a sub
 **Nota editorial DADOS-086 (11-12-2026):** a imagem original de E26Q16 (`public/exames/exame26/exame26_16.jpg`) foi restaurada como ilustração. A pergunta é avaliada pelo enunciado e pelas alternativas; a imagem não é tratada como prova visual da regra.
 
 **Actualização Q11 — sinal do agente (11-12-2026):** a imagem mostra o braço direito levantado verticalmente, sinal de paragem do trânsito que vem de frente (Regulamento de Sinais de Trânsito, art. 9.º, al. a)). A chave foi corrigida de A («Avançar») para a opção A reescrita («Parar»), mantendo a posição da chave. O enunciado foi especificado para identificar o gesto.
+
+**Actualização Q20 — 11-12-2026:** a imagem mostra uma linha longitudinal contínua junto de uma descontínua. O enunciado passou a perguntar quando pode ser transposta; a resposta correcta exige que a linha descontínua esteja do lado do condutor e que a manobra seja permitida e segura.
