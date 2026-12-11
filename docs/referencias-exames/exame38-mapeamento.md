@@ -23,11 +23,11 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 7 | Fila única e visibilidade | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 8 | Peão junto ao limite da faixa | Aplicar a regra legal ao cenário descrito. | Art. 103.º, n.º 2 |
 | 9 | Lado da faixa usado pelo peão | Aplicar a regra legal ao cenário descrito. | Art. 103.º, n.º 3 |
-| 10 | Avaliação antes de atravessar | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 1 |
+| 10 | Circulação pedonal no passeio | Não utilizar o passeio de modo a prejudicar ou perturbar a passagem de outros peões. | Art. 104.º, n.º 4 |
 | 11 | Rapidez da travessia | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 2 |
 | 12 | Passagem sinalizada | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 3 |
 | 13 | Ausência de passagem próxima | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.ºs 1 e 3 |
-| 14 | Paragem na faixa | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 4 |
+| 14 | Não parar na faixa de rodagem | Concluir a travessia sem parar desnecessariamente na faixa. | Art. 104.º, n.º 4 |
 | 15 | Peão já iniciou a travessia | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 2 |
 | 16 | Peões ao mudar de direcção | Ceder passagem aos peões que atravessam a via em que o condutor vai entrar | Art. 106.º, n.º 4 |
 | 17 | Mudança de direcção e peões | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 4 |
@@ -96,3 +96,6 @@ A comparação directa entre as quatro alternativas, a chave e a explicação id
 | 25 | C | B | Art. 105.º, n.º 1 — luz branca para a frente e vermelha para a retaguarda, à direita |
 
 **Distribuição final:** A=6, B=7, C=6, D=6. Os enunciados e as explicações pedagógicas foram preservados; a alteração alinha a resposta assinalada com a alternativa que a explicação já justificava.
+
+
+**Diferenciação da sobreposição com E32Q22 — 11-12-2026:** E38Q10 deixou de testar a avaliação da distância e velocidade dos veículos antes de atravessar (competência já presente em E32Q22). Passou a testar a obrigação de não utilizar o passeio de modo a prejudicar ou perturbar a circulação de outros peões, nos termos do art. 104.º, n.º 4. E38Q14 foi delimitada à proibição de parar desnecessariamente na faixa, também prevista no n.º 4, mas como conduta distinta. Mantêm-se 25 perguntas e quatro alternativas.
