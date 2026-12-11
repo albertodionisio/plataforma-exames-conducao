@@ -60,7 +60,10 @@ window.EXAMES[30] = [
     "tema": "Iluminação",
     "dificuldade": "média",
     "enunciado": "Numa estrada escura, sem veículos, pessoas ou animais próximos que possam ser encandeados, que luz deve o condutor utilizar para iluminar a maior distância possível?",
-    "imagem": null,
+    "imagem": {
+      "src": "public/exames/exame30/exame30_4.jpg",
+      "descricao": "Imagem original da pergunta 4 do Exame 30"
+    },
     "opcoes": [
       "As luzes de presença.",
       "As luzes de cruzamento.",
@@ -417,7 +420,10 @@ window.EXAMES[30] = [
     "tema": "Transporte de passageiros",
     "dificuldade": "média",
     "enunciado": "Um condutor pretende levar no automóvel mais passageiros do que o número de lugares previsto. Pode realizar a viagem?",
-    "imagem": null,
+    "imagem": {
+      "src": "public/exames/exame30/exame30_24.jpg",
+      "descricao": "Imagem original da pergunta 24 do Exame 30"
+    },
     "opcoes": [
       "Sim, se os passageiros forem crianças.",
       "Sim, desde que a viagem seja curta.",
