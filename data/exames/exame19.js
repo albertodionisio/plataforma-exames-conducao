@@ -157,7 +157,7 @@ window.EXAMES[19] = [
     "opcoes": [
       "Manter-se na fila de trânsito em que se encontra.",
       "Mudar de fila de trânsito.",
-      "Sinalizar e mudar de trânsito.",
+      "Sinalizar e mudar de fila de trânsito.",
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 0,
