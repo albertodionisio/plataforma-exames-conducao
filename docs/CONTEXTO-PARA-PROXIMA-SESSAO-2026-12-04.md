@@ -1,5 +1,20 @@
 # Contexto para a próxima sessão — leia primeiro (04/12/2026)
 
+## Adenda de estado actual — 11/12/2026 (prevalece sobre a fotografia de 04/12)
+
+- **Fonte de verdade:** a única linha de trabalho continua a ser a `main`; produção Web é Vercel. Não criar branches, PRs ou Preview nem apagar branches sem autorização expressa.
+- **Próximo trabalho:** GER-042 — Fase 2, Tarefa 2.2 — reconciliação documental das tarefas antigas. O proprietário autorizou assumir reservas com último sinal comprovadamente superior a 24 horas.
+- **Protecção activa:** DADOS-086 teve actividade recente em 11/12 e reserva `data/exames/PENDENTE.md`, `HISTORICO.md`, os exames 1–30 e os ficheiros da auditoria. Não editar nem transferir essa reserva. Permanecem nove grupos de duplicação por resolver/justificar; consultar a entrada actual em `data/exames/PENDENTE.md`.
+- **Conclusões já arquivadas:** Fase 1 (FE-001), Fase 7 no âmbito definido pelo proprietário, etapa 5.1 (GER-038) e FE-015/GER-034 estão concluídas e registadas em `docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md`. Não as reabrir como trabalho pendente.
+- **GER-012:** guia e teste da marca oficial ESTRADA-JB actualizados; `Validar definições` run 48741418406 SUCCESS. Continua EM VALIDAÇÃO até confirmação visual final do proprietário.
+- **FE-002:** o proprietário confirmou resultado, revisão e semáforo vermelho. `Validar exames` run 48734884485 SUCCESS no commit `aacfeee` depois da alteração de catálogo em `app.js`; o fluxo integral voltou a passar. O caminho de aprovação/verde está coberto por testes e CSS, mas falta a confirmação visual do proprietário.
+- **GER-035:** catálogo imediato e scripts `defer` estão implementados; falta confirmar que a leitura Firestore termina e que o acesso final corresponde ao plano. Não afirmar latência medida sem dados.
+- **GER-023 / GER-037:** cache por UID e sincronização multi-dispositivo estão implementadas; faltam os testes reais do proprietário com duas contas no mesmo navegador e dois telemóveis, respectivamente.
+- **Nomenclatura e teste de fluxo:** a nota antiga desta fotografia que dizia que `testar-fluxo.js` esperava «ESTRADA» está superada; o teste actual verifica `ESTRADA-JB` (linha 228) e o CI integral passou no run 48734884485. A antiga referência à falha de «80 km/h» também não descreve o estado actual: o workflow integral de exames terminou SUCCESS.
+- **Exames 38–51:** as notas antigas de DADOS-065 a DADOS-078 são fotografia histórica; várias tarefas foram concluídas e arquivadas. Consultar apenas as pendências actuais e o histórico, sem reabrir lotes concluídos. A integração final de sinais/imagens continua adiada para o fecho da Fase 2.
+
+
+
 > Escrito a pedido do dono (B), com as palavras e decisões dele, para que qualquer sessão futura (Claude, ChatGPT ou outra) perceba **o que aconteceu, o que ele quer e o que não deve repetir-se**.
 > Complementa `INSTRUCOES.md` (regra curta) e `docs/DECISAO-INTEGRACAO-SO-MAIN-2026-12-04.md` (decisão e plano).
 
@@ -42,7 +57,7 @@
 - Não alterar a ordem nem a distribuição dos exames por causa dessa dúvida.
 - Esta confirmação não acrescenta regras sobre a origem do conteúdo ou a numeração individual dos exames.
 
-## 6. Estado por resolver (resumo)
+## 6. Estado por resolver — fotografia de 04/12/2026 (superada pela adenda de 11/12)
 
 - Auditoria final da lixeira (e depois, com ordem do dono, apagar as 15 branches e fechar a PR #9).
 - Confirmação visual dos Sinais de Trânsito no telemóvel.
