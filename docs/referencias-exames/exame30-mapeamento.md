@@ -72,3 +72,5 @@ DADOS-079 (2026-11-22): a pergunta 1 passou a usar o recorte vectorial do sinal 
 
 
 **Nota editorial DADOS-086 (11-12-2026):** foram restauradas as imagens originais de E30Q4 (`public/exames/exame30/exame30_4.jpg`) e E30Q24 (`public/exames/exame30/exame30_24.jpg`). São ilustrações e não condicionam a resposta.
+
+**Actualização Q5 — 11-12-2026:** o enunciado descreve o sinal circular azul com faixa vermelha diagonal, que proíbe o estacionamento; E29Q2 identifica o sinal E51, que proíbe paragem e estacionamento.
