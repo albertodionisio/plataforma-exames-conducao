@@ -269,7 +269,7 @@ window.EXAMES[22] = [
       "Manter a condução sem adaptar o comportamento às condições da via."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Circular à sua esquerda, quando a linha fizer a separação de sentidos de trânsito. Esta opção corresponde ao conceito ou comportamento que a pergunta pretende avaliar."
+    "explicacao": "Quando a marca branca separa os sentidos de circulação, o condutor deve manter-se do lado esquerdo correspondente ao seu sentido de marcha e respeitar a linha. Não deve atravessá-la para ocupar a faixa destinada ao trânsito em sentido contrário."
   },
   {
     "numero": 16,
