@@ -47,7 +47,7 @@
 | DADOS-029 | Fase 2 | Exame 28 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
 | DADOS-030 | Fase 2 | Exame 29 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
 | DADOS-031 | Fase 2 | Exame 30 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-034 | Fase 2 | Exame 33 (conteúdo original) | EM CURSO | data/exames/PENDENTE.md | 11-12-2026 |
+| DADOS-034 | Fase 2 | Exame 33 (conteúdo original) | EM VALIDAÇÃO | data/exames/PENDENTE.md | 11-12-2026 |
 | DADOS-039 | Fase 2 | Exame 38 (conteúdo original) | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-079 | Fase 2 | Auditoria de correspondência e qualidade dos sinais nos Exames 1–30 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
