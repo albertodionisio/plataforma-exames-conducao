@@ -21,12 +21,6 @@ function gerar(root) {
     body:data.plan.slice(m.index,i+1<phaseMatches.length?phaseMatches[i+1].index:data.plan.length)
   }));
   const completedPhases=new Set([...data.completion.matchAll(/^## .*?Fase (\d+) — .*?CONCLU[IÍ]D[AO]/gmi)].map(m=>Number(m[1])));
-  const phaseByTask=new Map();
-  for(const phase of activePhases){
-    for(const id of new Set(phase.body.match(/\b(?:GER|FE|DADOS)-\d{3}\b/g)||[])){
-      const arr=phaseByTask.get(id)||[];arr.push("Fase "+phase.n);phaseByTask.set(id,arr);
-    }
-  }
   function parseTasks(text,source){
     const re=/^##\s+((?:GER|FE|DADOS)-\d{3})\s+—\s+([^\n]+)$/gm,ms=[...text.matchAll(re)];
     return ms.map((m,i)=>{
@@ -47,7 +41,7 @@ function gerar(root) {
     "",
     "> Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.",
     "",
-    "**Gerado em:** "+new Date().toISOString(),
+    "**Gerado em:** "+new Date().toISOString().slice(0,10),
     "**Tarefas activas:** "+unique.length,
     "",
     "## Estado das oito fases",
