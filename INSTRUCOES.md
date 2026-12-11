@@ -153,3 +153,10 @@ Em cada push à `main`, o GitHub Actions executa:
 - `node scripts/validar-acompanhamento.js` — verifica os documentos centrais, as oito fases, IDs activos duplicados, estados ausentes, tarefas concluídas ainda listadas como pendentes e referências do plano sem registo no histórico/pendências.
 
 Este controlo é apenas de consistência documental. Não actualiza nem fecha tarefas automaticamente, não altera reservas `EM CURSO` e não considera um commit de código como prova de conclusão. A sessão responsável continua obrigada a actualizar `PENDENTE.md`, `HISTORICO.md`, `PLANO-MESTRE.md` e o histórico de conclusão com evidências, no mesmo bloco de trabalho aplicável.
+
+
+## Índice automático de acompanhamento
+
+- O workflow `Validar acompanhamento` executa em cada push à `main`.
+- Depois de validar os documentos, executa `node scripts/gerar-indice-acompanhamento.js` e publica automaticamente `docs/ACOMPANHAMENTO/INDICE-TAREFAS.md` se houver alterações.
+- O índice é derivado das pendências e do Plano Mestre; não é fonte para fechar tarefas, não altera reservas e não infere conclusões. Nunca editar manualmente o ficheiro gerado.
