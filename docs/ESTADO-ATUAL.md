@@ -4,7 +4,7 @@
 - Revisões pedagógicas efectuadas nos Exames 8–25: explicações genéricas foram substituídas por justificações específicas; corrigidos, entre outros, a classificação de contravenção no Exame 18, a interpretação de chuva no Exame 19, a hierarquia de sinais no Exame 21, a marca de cedência de passagem no Exame 22 e a definição de derrapagem no Exame 24.
 - DADOS-039/DADOS-045: comparação directa E38/E44 concluída sem duplicações; a dependência foi retirada.
 - O script testar-fluxo.js verifica o carregamento e a primeira imagem dos Exames 1–30, com testes dedicados para os Exames 2 e 5, e dos Exames 31–51.
-- `Validar acompanhamento` run 48789082434 SUCCESS. `Validar exames` run 48789082438 e `Validar integração Firebase` run 48789082461 ainda em execução na última consulta. Não declarar as alterações recentes totalmente validadas até ao fecho desses workflows.
+- `Validar acompanhamento` run 48789082434 SUCCESS; `Validar exames` run 48789082438 SUCCESS; `Validar integração Firebase` run 48789082461 SUCCESS. Estes workflows validam o código e o fluxo dos 51 exames; a confirmação visual final e os workflows documentais do commit posterior continuam separados.
 
 ## Adenda — reconciliação do Exame 5 (DADOS-006) — 11/12/2026
 
