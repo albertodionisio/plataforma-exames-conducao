@@ -71,7 +71,7 @@ window.EXAMES[20] = [
       "Automóveis pesados de passageiros dentro das localidades 50, fora das localidades 120."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Automóveis pesados de passageiros dentro das localidades 60, fora das localidades 100. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Para automóveis pesados de passageiros, a tabela do artigo 33.º, n.º 1, estabelece 60 km/h dentro das localidades e 100 km/h fora delas, salvo limite inferior sinalizado."
   },
   {
     "numero": 5,
@@ -215,7 +215,7 @@ window.EXAMES[20] = [
       "80 km/h."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. 90 km/h. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Para motociclos simples, o limite máximo fora das localidades é 90 km/h, conforme a tabela do artigo 33.º, n.º 1. O valor não deve ser confundido com o limite dos motociclos com carro lateral."
   },
   {
     "numero": 13,
@@ -359,7 +359,7 @@ window.EXAMES[20] = [
       "Automóveis ligeiros de mercadoria com reboque dentro das localidades 40, fora das localidades 90."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Automóveis ligeiros de mercadoria com reboque dentro das localidades 60, fora das localidades 100. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Para automóveis ligeiros de mercadorias com reboque, a tabela do artigo 33.º, n.º 1, fixa 60 km/h dentro das localidades e 100 km/h fora delas, salvo limite inferior sinalizado."
   },
   {
     "numero": 21,
