@@ -17,7 +17,7 @@ window.EXAMES[19] = [
       "É a capacidade de um veículo economizar no combustível"
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. É a capacidade de adaptação do equipamento às particularidades de cada ser humano. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A ergonomia procura adaptar o equipamento às características físicas e às necessidades de quem o utiliza. Num veículo, isso ajuda o condutor a alcançar os comandos, manter uma postura adequada e conduzir com conforto e controlo."
   },
   {
     "numero": 2,
@@ -35,7 +35,7 @@ window.EXAMES[19] = [
       "Zona de paragem em fila."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Congestionamento. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal alerta para congestionamento de trânsito à frente. O condutor deve moderar a velocidade, aumentar a atenção e preparar-se para uma eventual redução ou paragem da fila."
   },
   {
     "numero": 3,
@@ -53,7 +53,7 @@ window.EXAMES[19] = [
       "Peso do veículo mais o condutor."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Peso de veículo vazio. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Tara é o peso do veículo vazio, sem carga. Não deve ser confundida com o peso bruto, que inclui o veículo e a carga transportada."
   },
   {
     "numero": 4,
@@ -71,7 +71,7 @@ window.EXAMES[19] = [
       "Só veículos pesados de mercadorias."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Um veículo de cada vez. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica que o troço estreito deve ser atravessado por um veículo de cada vez. O condutor deve observar a aproximação, aguardar se necessário e não entrar quando o espaço já está ocupado."
   },
   {
     "numero": 5,
@@ -89,7 +89,7 @@ window.EXAMES[19] = [
       "Manter a condução sem ajustar a velocidade às condições da via."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Vermelha. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "As luzes de travagem são vermelhas para serem facilmente reconhecidas pelos condutores que seguem atrás como aviso de redução de velocidade ou paragem. A cor não deve ser confundida com as luzes de marcha-atrás, que são brancas."
   },
   {
     "numero": 6,
@@ -107,7 +107,7 @@ window.EXAMES[19] = [
       "Pela quantidade de café e água que tome depois de beber"
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Pelo fígado, pelo ar expirado, pela urina e pela transpiração. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A maior parte do álcool é metabolizada pelo fígado. Pequenas quantidades também são eliminadas pelo ar expirado, pela urina e pelo suor; beber café ou água não acelera a metabolização."
   },
   {
     "numero": 7,
@@ -179,7 +179,7 @@ window.EXAMES[19] = [
       "A entrada e saída de passageiros, em qualquer lugar que lhe dê mais jeito."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. A entrada e saída de passageiros nos locais especialmente destinados a esse fim. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Os veículos de transporte colectivo de passageiros devem parar para a entrada e saída de passageiros nos locais especialmente destinados a esse fim. Parar em qualquer ponto pode criar perigo e perturbar a circulação."
   },
   {
     "numero": 11,
@@ -197,7 +197,7 @@ window.EXAMES[19] = [
       "Buzinar para obter prioridade sobre os restantes veículos."
     ],
     "correta": 1,
-    "explicacao": "A autorização para um sentido de trânsito não permite que os restantes avancem. Cada condutor deve aguardar pela indicação dirigida ao seu sentido antes de iniciar a marcha."
+    "explicacao": "A indicação do agente aplica-se ao sentido de trânsito que está a autorizar. Os condutores dos outros sentidos devem aguardar pelo sinal que lhes permita avançar, mesmo que a via pareça livre."
   },
   {
     "numero": 12,
@@ -215,7 +215,7 @@ window.EXAMES[19] = [
       "É a força aparente que só ocorre quando o veículo vai em linha recta."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. É a força aparente que 'empurra' os veículos para o exterior das curvas. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A força centrífuga é a força aparente que, durante uma curva, parece empurrar o veículo para o exterior. O efeito aumenta com a velocidade e com a maior acentuacão da curva, pelo que a velocidade deve ser reduzida antes de entrar."
   },
   {
     "numero": 13,
@@ -251,7 +251,7 @@ window.EXAMES[19] = [
       "Só os condutores que sejam intervenientes em acidentes de trânsito"
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Os peões, sempre que sejam intervenientes em acidentes de trânsito e os condutores. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "As provas de detecção podem abranger condutores e peões que sejam intervenientes em acidentes de trânsito, nos termos do Código. A possibilidade de teste não se limita aos condutores de automóveis."
   },
   {
     "numero": 15,
@@ -269,7 +269,7 @@ window.EXAMES[19] = [
       "Os animais atrelados ou não, devem seguir a passo de corrida."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Os animais atrelados ou não, devem seguir a passo. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Nas pontes, túneis e passagens de nível, os animais devem seguir a passo, estejam ou não atrelados. A marcha lenta permite ao condutor controlar melhor o animal e reduzir o risco de acidente."
   },
   {
     "numero": 16,
@@ -287,7 +287,7 @@ window.EXAMES[19] = [
       "O condutor relaxa-se e conduz melhor"
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. A condução torna-se perigosa. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal de perigo alerta para a aproximação de sinalização luminosa. O condutor deve reduzir a velocidade e preparar-se para obedecer ao semáforo que encontrará adiante."
   },
   {
     "numero": 17,
@@ -323,7 +323,7 @@ window.EXAMES[19] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sinalização luminosa. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal de perigo indica a aproximação de sinalização luminosa. O condutor deve antecipar a possível paragem e ajustar a velocidade, sem confundir o aviso com uma ordem de paragem imediata."
   },
   {
     "numero": 19,
@@ -341,7 +341,7 @@ window.EXAMES[19] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. O álcool entra rapidamente no sistema circulatório. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Depois de ingerido, o álcool é absorvido e passa para a corrente sanguínea, afectando a condução. A concentração pode continuar a aumentar algum tempo após a última bebida; por isso, não se deve conduzir depois de beber."
   },
   {
     "numero": 20,
@@ -377,7 +377,7 @@ window.EXAMES[19] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Direcção para auto-estradas. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal pertence ao grupo de sinais de direcção para auto-estradas. A sua função é orientar o condutor para o acesso ou percurso da auto-estrada indicado, não impor por si só uma manobra de prioridade."
   },
   {
     "numero": 22,
@@ -395,7 +395,7 @@ window.EXAMES[19] = [
       "Veículo automóvel exclusivamente construído para desenvolver esforço de tracção, comportando alguma carga."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Veículo automóvel exclusivamente construído para desenvolver esforço de tracção, sem comportar carga útil. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Tractor é o veículo automóvel construído especificamente para desenvolver esforço de tracção, sem ser destinado ao transporte de carga útil. A sua função principal é rebocar ou impulsionar outros equipamentos."
   },
   {
     "numero": 23,
@@ -413,7 +413,7 @@ window.EXAMES[19] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Estacionamento proibido. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal proíbe o estacionamento no local indicado. O condutor deve procurar um espaço onde o estacionamento seja permitido e respeitar eventuais painéis adicionais."
   },
   {
     "numero": 24,
@@ -425,13 +425,13 @@ window.EXAMES[19] = [
       "src": "public/exames/exame19/exame19_24.jpg"
     },
     "opcoes": [
-      "Maior visibilidade, menor aderência e maior stress físico.",
+      "Menor visibilidade, menor aderência e maior distância de travagem.",
       "Maior tempo de reacção e menor tempo de paragem.",
       "Piso mais escorregadio e menor distância de paragem.",
       "Diminuição do tempo de reacção por falta de visibilidade."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Maior visibilidade, menor aderência e maior stress físico. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A chuva pode reduzir a visibilidade e a aderência dos pneus, aumentando a distância de travagem. O condutor deve moderar a velocidade, aumentar a distância de segurança e evitar manobras bruscas."
   },
   {
     "numero": 25,
