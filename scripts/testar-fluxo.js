@@ -181,6 +181,9 @@ const vm = require("node:vm");
   const tagDistribuicao='src="data/exames/distribuicao-global.js"';
   const tagApp='src="app.js"';
   const tagExame8='src="data/exames/exame8.js"';
+  const tagExame9='src="data/exames/exame9.js"';
+  assert.ok(indexSource.includes(tagExame9),"O Exame 9 deve estar registado no index.html");
+  assert.ok(indexSource.indexOf(tagExame9)<indexSource.indexOf(tagApp),"O Exame 9 deve carregar antes de app.js");
   assert.ok(indexSource.includes(tagExame8),"O Exame 8 deve estar registado no index.html");
   assert.ok(indexSource.indexOf(tagExame8)<indexSource.indexOf(tagApp),"O Exame 8 deve carregar antes de app.js");
   assert.ok(indexSource.includes(tagLegado),"O snapshot das perguntas antigas deve estar registado no index.html");
@@ -188,7 +191,7 @@ const vm = require("node:vm");
   assert.ok(indexSource.includes(tagDistribuicao),"A distribuição global deve estar registada no index.html");
   assert.ok(indexSource.indexOf(tagDistribuicao)<indexSource.indexOf(tagApp),
     "A distribuição global deve carregar antes de app.js");
-  for(const n of [8,26,27,28,29,30]){
+  for(const n of [8,9,26,27,28,29,30]){
     const tag=`src="data/exames/exame${n}.js"`;
     assert.ok(indexSource.includes(tag), "O Exame "+n+" deve estar registado no index.html");
     assert.ok(indexSource.indexOf(tag)<indexSource.indexOf(tagApp), "O Exame "+n+" deve carregar antes de app.js");
