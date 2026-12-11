@@ -273,21 +273,21 @@ window.EXAMES[27] = [
   },
   {
     "numero": 16,
-    "tema": "Circulação e manobras",
+    "tema": "Paragem e estacionamento em localidades",
     "dificuldade": "média",
-    "enunciado": "Dentro das localidades, é proibido parar ou estacionar?",
+    "enunciado": "Nas localidades, quando o condutor pára ou estaciona junto ao passeio, como deve posicionar o veículo?",
     "imagem": {
       "src": "public/exames/exame27/exame27_16.jpg",
       "descricao": "Imagem original da pergunta 16 do Exame 27"
     },
     "opcoes": [
-      "Durante a noite.",
-      "Só em caso de manifestar necessidade, como um perigo iminente.",
-      "Na aproximação de uma curva.",
-      "Para protestar contra interrupções do trânsito"
+      "Em sentido contrário ao fluxo, junto ao centro da faixa de rodagem.",
+      "No sentido do fluxo, paralelo ao bordo da faixa de rodagem e junto ao lancil.",
+      "Na diagonal, ocupando a maior largura possível.",
+      "Em qualquer sentido, desde que ligue as luzes de perigo."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Só em caso de manifestar necessidade, como um perigo iminente. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Nas operações de paragem e estacionamento, o veículo deve ficar no sentido do fluxo, paralelo ao bordo da faixa de rodagem e junto ao lancil, salvo excepções devidamente sinalizadas (Código da Estrada, art. 56.º, n.º 4)."
   },
   {
     "numero": 17,
