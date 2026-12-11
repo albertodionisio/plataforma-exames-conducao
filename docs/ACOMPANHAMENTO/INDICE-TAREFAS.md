@@ -2,7 +2,7 @@
 
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
-**Gerado em:** 2026-12-11T06:33:57.678Z
+**Gerado em:** 2026-12-11T06:34:59.881Z
 **Tarefas activas:** 38
 
 ## Estado das oito fases
@@ -26,36 +26,36 @@
 | DADOS-002 | Fase 2 | Exame 3 (grátis) | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-006 | Fase 2 | Exame 5 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-009 | Fase 2 | Exame 8 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-010 | Transversal / fase por mapear | Exame 9 | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-010 | Fase 2 | Exame 9 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-011 | Fase 2 | Exame 10 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-012 | Fase 2 | Exame 11 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-013 | Transversal / fase por mapear | Exame 12 | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-013 | Fase 2 | Exame 12 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-014 | Fase 2 | Exame 13 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-015 | Transversal / fase por mapear | Exame 14 | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-015 | Fase 2 | Exame 14 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-017 | Fase 2 | Exame 16 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-018 | Transversal / fase por mapear | Exame 17 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-019 | Transversal / fase por mapear | Exame 18 | CONTEÚDO, 25 ASSOCIAÇÕES DE IMAGEM E INTEGRAÇÃO ESTRUTURAL PRESENTES | data/exames/PENDENTE.md | — |
-| DADOS-020 | Transversal / fase por mapear | Exame 19 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-021 | Transversal / fase por mapear | Exame 20 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-022 | Transversal / fase por mapear | Exame 21 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-023 | Transversal / fase por mapear | Exame 22 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-024 | Transversal / fase por mapear | Exame 23 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-025 | Transversal / fase por mapear | Exame 24 | CONTEÚDO, 25 ASSOCIAÇÕES DE IMAGEM E INTEGRAÇÃO ESTRUTURAL PRESENTES | data/exames/PENDENTE.md | — |
+| DADOS-018 | Fase 2 | Exame 17 | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-019 | Fase 2 | Exame 18 | CONTEÚDO, 25 ASSOCIAÇÕES DE IMAGEM E INTEGRAÇÃO ESTRUTURAL PRESENTES | data/exames/PENDENTE.md | — |
+| DADOS-020 | Fase 2 | Exame 19 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-021 | Fase 2 | Exame 20 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-022 | Fase 2 | Exame 21 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-023 | Fase 2 | Exame 22 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-024 | Fase 2 | Exame 23 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-025 | Fase 2 | Exame 24 | CONTEÚDO, 25 ASSOCIAÇÕES DE IMAGEM E INTEGRAÇÃO ESTRUTURAL PRESENTES | data/exames/PENDENTE.md | — |
 | DADOS-026 | Fase 2 | Exame 25 | CONTEÚDO E IMAGENS PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-027 | Transversal / fase por mapear | Exame 26 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-028 | Transversal / fase por mapear | Exame 27 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-029 | Transversal / fase por mapear | Exame 28 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-030 | Transversal / fase por mapear | Exame 29 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-031 | Transversal / fase por mapear | Exame 30 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-034 | Transversal / fase por mapear | Exame 33 (conteúdo original) | EM CURSO | data/exames/PENDENTE.md | 2026-11-13 18:34 UTC+02 |
-| DADOS-039 | Transversal / fase por mapear | Exame 38 (conteúdo original) | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-027 | Fase 2 | Exame 26 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-028 | Fase 2 | Exame 27 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-029 | Fase 2 | Exame 28 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-030 | Fase 2 | Exame 29 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-031 | Fase 2 | Exame 30 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-034 | Fase 2 | Exame 33 (conteúdo original) | EM CURSO | data/exames/PENDENTE.md | 2026-11-13 18:34 UTC+02 |
+| DADOS-039 | Fase 2 | Exame 38 (conteúdo original) | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-079 | Fase 2 | Auditoria de correspondência e qualidade dos sinais nos Exames 1–30 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
 | DADOS-086 | Fase 2 | Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK) | EM CURSO | data/exames/PENDENTE.md | 2026-12-10 (reconciliação do estado remoto: 70 candidatos automatizados classificados; 28 grupos de duplicação confirmada e 34 distinções/falsos posit |
 | FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM CURSO | PENDENTE.md | 2026-11-13 22:53 UTC+02 |
 | GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM CURSO | PENDENTE.md | 2026-11-13 14:09 UTC |
-| GER-023 | Fase 8 | Cache individual por UID e cache partilhada da aplicação | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
+| GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
 | GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
