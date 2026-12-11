@@ -5,8 +5,9 @@ Conteúdo elaborado a partir de `original/extraido/exame11.json`. Por decisão d
 ## Estado
 - 25 perguntas estruturadas, quatro alternativas preenchidas e explicações incluídas.
 - Alternativa D vazia na extracção: perguntas 1, 2, 3, 9, 10, 12, 13, 15, 17, 19 e 23; foram acrescentados distratores.
-- Imagens adiadas para etapa posterior; ainda não associadas no JavaScript.
-- O exame não foi ligado à aplicação.
+- As 25 imagens estão associadas no JavaScript e os 25 ficheiros foram confirmados no repositório.
+- O Exame 11 está ligado em index.html antes de app.js.
+- O teste de fluxo foi actualizado para incluir E11; CI pendente.
 
 ## Respostas
 
@@ -43,3 +44,12 @@ Conteúdo elaborado a partir de `original/extraido/exame11.json`. Por decisão d
 - A chave do APK foi mantida sem revisão jurídica independente, conforme orientação do responsável.
 - Não foram acrescentados artigos nem valores de coimas.
 - Fonte: `original/extraido/exame11.json`; imagens originais previstas em `original/extraido/imagens/exame11/`.
+
+
+## Reconciliação DADOS-012 — 11-12-2026
+
+- Comparação com a extracção original: 25 perguntas; o código actual mantém 25 perguntas, quatro alternativas preenchidas e chaves válidas.
+- Confirmadas 25 imagens associadas e presentes no repositório; index.html carrega data/exames/exame11.js.
+- Corrigida a gralha «parra» para «para» na opção B de Q6, sem alterar a chave.
+- A validação legal nesta tarefa tinha sido dispensada na decisão original. Nesta passagem foram confirmadas fontes para Q5 (dois sinais de pré-sinalização e colete, art. 91.º, n.º 1), Q7 (transporte de criança com retenção adequada, art. 55.º), Q19 (luzes de cruzamento até 30 m, art. 60.º, n.º 1, al. b)) e Q24 (dever de auxílio, art. 154.º). Q15 (responsabilidade do examinando durante o exame) e Q22 (porte/transporte de bebidas alcoólicas na zona de passageiros) permanecem sem fonte normativa independente confirmada; não os apresentar como regra legal confirmada até verificação documental específica.
+- O script scripts/testar-fluxo.js passou a exercitar E11. CI pendente.
