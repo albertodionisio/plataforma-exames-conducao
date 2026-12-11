@@ -1,6 +1,6 @@
 # Exame 2 — mapa de rastreabilidade (DADOS-001)
 
-Conteúdo adaptado das 25 perguntas do Exame 2 extraído do APK de referência em `original/extraido/exame2.json`. As imagens originais foram preservadas e copiadas para `public/exames/exame2/`. Sessão responsável: ChatGPT-ESTRADA-6, 13-11-2026.
+Conteúdo adaptado das 25 perguntas do Exame 2 extraído do APK de referência em `original/extraido/exame2.json`. As imagens originais foram preservadas e copiadas para `public/exames/exame2/`. Sessão responsável inicial: ChatGPT-ESTRADA-6, 13-11-2026. Reconciliação documental retomada por ChatGPT-1 em 11-12-2026.
 
 ## Fontes e enquadramento
 
@@ -11,14 +11,14 @@ Conteúdo adaptado das 25 perguntas do Exame 2 extraído do APK de referência e
 
 ## Estado da validação
 
-- As 25 perguntas do APK foram localizadas e associadas às 25 imagens correspondentes.
+- As 25 perguntas do APK foram localizadas e associadas às 25 imagens correspondentes; a presença dos 25 ficheiros e das associações no código foi confirmada.
 - Todas as perguntas têm quatro alternativas preenchidas, uma única resposta correcta e explicação para a revisão.
-- O validador oficial e o workflow CI passaram no commit `2b081dcd1a2dcecfe646bdc371f1bd7b9e0c0631`: sintaxe JavaScript, componente de assinaturas, fluxo geral, validador oficial e build Netlify. Run: <https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/43513191604>.
+- O validador oficial e os workflows CI históricos passaram. A validação integral mais recente do conjunto dos 51 exames passou no `Validar exames` run 48784132075 SUCCESS; este resultado confirma estrutura, chaves válidas, estilo pedagógico, auditoria semântica e imagens de sinais, mas não substitui a confirmação visual específica da Q13.
 - A verificação automática confirmou 25 perguntas, quatro opções não vazias, índices válidos, explicações completas e imagens existentes. Nenhuma explicação contém números de artigos; as referências legais permanecem apenas neste mapa.
 - A posição das respostas correctas foi redistribuída: **A=7, B=6, C=6, D=6**.
 - Auditoria de extensão: **nenhuma resposta correcta é a única alternativa mais longa**. Na pergunta 15, as quatro alternativas têm a mesma extensão.
 - As alternativas vazias no APK foram preenchidas com distratores novos, sem alterar o objectivo da pergunta.
-- As perguntas 18 e 19 foram diferenciadas: a 18 testa as excepções à utilização da via mais à esquerda; a 19 aplica a regra à situação ilustrada.
+- As perguntas 18 e 19 foram diferenciadas: a 18 testa as excepções à utilização da via mais à esquerda; a 19 aplica a regra à situação ilustrada. A classificação manual DADOS-086 das duplicações nos Exames 1–30 foi concluída em 11-12-2026.
 - **Correcções à chave/interpretação do APK:** pergunta 13 (o sinal representa parque para táxis, G14, e não área reservada, G13); pergunta 17 (a placa é um sinal de direcção, não um sinal de direcção para auto-estradas); pergunta 21 (o gesto mostrado indica redução de velocidade, não autorização de ultrapassagem). Na pergunta 8, a descrição foi ajustada para a categoria exacta do sinal E3: automóveis ligeiros, não apenas ligeiros de passageiros.
 - Pergunta 10: o Código exige sistema de retenção homologado e banco traseiro, com excepções; a preferência pelo lugar central traseiro é uma recomendação de segurança quando a instalação é compatível, não uma obrigação expressa do Código.
 - Perguntas 4 e 24–25 são conhecimentos gerais de segurança/manutenção, não transcrições de uma regra específica do Código.
@@ -55,7 +55,7 @@ Conteúdo adaptado das 25 perguntas do Exame 2 extraído do APK de referência e
 
 ## Comparação com exames já publicados
 
-Foram comparadas as competências e os enunciados com os Exames 1–4 e 31–51. A antiga pergunta 1 repetia a competência de veículos prioritários já avaliada no Exame 4, pergunta 3, e no Exame 32, pergunta 14. Para eliminar essa repetição, foi substituída por uma pergunta distinta sobre como os restantes condutores devem facilitar a passagem de um veículo prioritário numa via congestionada, com base no artigo 39.º, n.º 2, do Código da Estrada. A nova pergunta não testa a possibilidade de ignorar sinais nem a prevalência das ordens dos agentes.
+Foram comparadas as competências e os enunciados com os Exames 1–51 após a conclusão da DADOS-086. A antiga pergunta 1 repetia a competência de veículos prioritários já avaliada no Exame 4, pergunta 3, e no Exame 32, pergunta 14. Para eliminar essa repetição, foi substituída por uma pergunta distinta sobre como os restantes condutores devem facilitar a passagem de um veículo prioritário numa via congestionada, com base no artigo 39.º, n.º 2, do Código da Estrada. A nova pergunta não testa a possibilidade de ignorar sinais nem a prevalência das ordens dos agentes.
 
 A pergunta 25 (reconhecer que doenças e medicamentos podem afectar a condução) e o Exame 3, pergunta 22 (precauções antes de conduzir), partilham o tema geral, mas avaliam competências diferentes: reconhecimento do risco e decisão preventiva. As restantes proximidades identificadas foram diferenciadas pela situação ou competência específica: pergunta 2 (utentes obrigados a utilizar a pista F13) vs. Exame 40, pergunta 22 (finalidade do sinal); pergunta 3 (avaria do semáforo) vs. Exame 32, pergunta 3 (cruzamento sem sinalização); pergunta 10 (recomendação de segurança do lugar central) vs. Exame 49, perguntas 19–20 (obrigações legais de retenção e banco traseiro); pergunta 15 (aptidão do veículo para circular em auto-estrada) vs. Exame 36, pergunta 23 (limite mínimo de velocidade); perguntas 18–19 (regra geral e excepção para utilização de outra via) vs. Exame 31, pergunta 4 (regra geral da via mais à esquerda); pergunta 21 (gesto manual para redução de velocidade) vs. Exame 1, pergunta 15 (interpretação de um gesto já executado); pergunta 22 (sinal D62 de visibilidade reduzida) vs. Exame 1, pergunta 9 (distância mínima de visibilidade reduzida).
 ## Resposta correcta por posição
@@ -64,7 +64,7 @@ Posições (A=1.ª … D=4.ª): **A=7, B=6, C=6, D=6**.
 
 ## Divergências relevantes face ao APK
 
-1. **Pergunta 13:** a imagem corresponde ao sinal G14, parque de estacionamento para táxis. A opção do APK marcada como correcta descrevia G13, área reservada para táxis. A resposta foi corrigida.
+1. **Pergunta 13 — pendente:** o ficheiro actualmente associado é G13 (táxi + R), mas a alternativa e a explicação referem G14 (P + táxi). A correspondência exacta deve ser confirmada no PDF oficial durante DADOS-079; a imagem não foi alterada nesta reconciliação.
 2. **Pergunta 17:** a placa verde indica direcção/acesso a destinos identificados; não indica direcção para auto-estrada. A resposta foi corrigida para «Direcção».
 3. **Pergunta 21:** o gesto ilustrado corresponde ao sinal regulamentar de redução de velocidade (braço horizontal, palma voltada para o solo, movimento vertical). A resposta foi corrigida para «Que pretende reduzir a velocidade».
 4. **Pergunta 8:** o sinal E3 proíbe o trânsito de automóveis ligeiros em geral. A formulação do APK, limitada a ligeiros de passageiros, era demasiado estreita.
@@ -72,7 +72,7 @@ Posições (A=1.ª … D=4.ª): **A=7, B=6, C=6, D=6**.
 
 ## Integração na aplicação
 
-O ficheiro `data/exames/exame2.js` já é copiado pelo build estático, que recolhe todos os ficheiros `exameN.js`. Contudo, no momento desta revisão, `index.html` ainda não contém a tag que carrega o Exame 2 antes de `app.js`. A integração foi deixada pendente para coordenar com a tarefa activa FE-008, que também está a alterar `index.html` e `app.js`. Por isso, a validação estrutural e o build passaram, mas **o Exame 2 ainda não está acessível no catálogo da aplicação publicada**.
+A integração do Exame 2 foi feita pela FE-009: o script está ligado em `index.html`, o catálogo apresenta o Exame 2 como «Grátis» e a verificação headless anterior confirmou o carregamento das 25 imagens. A nota antiga que dizia faltar a tag e que o exame não estava acessível fica superada. A validação integral mais recente dos 51 exames passou; a confirmação visual do ecrã e a revisão da correspondência do sinal G13 na Q13 permanecem pendentes.
 
 ## Ficheiros e imagens
 
@@ -83,7 +83,7 @@ O ficheiro `data/exames/exame2.js` já é copiado pelo build estático, que reco
 
 ## Auditoria de qualidade dos sinais (DADOS-079, 2026-11-21)
 
-As perguntas 2 (F13, p. 31), 8 (E3, p. 26), 9 (sinal combinado de 120 km/h durante o dia, p. 18), 20 (D27, p. 22), 22 (D62, p. 24) e 23 (E50, p. 29) foram substituídas por recortes isolados do PDF oficial, renderizados directamente a 600 DPI. As imagens mantêm o desenho, as cores e as proporções do documento; não houve ampliação artificial nem redesenho. A pergunta 13 foi confirmada como G13 (táxi + R), e não G14 (P + táxi); passou a usar o recorte vectorial oficial a 600 DPI (`G13-sinal-pdf-600dpi.png`, PDF p. 35). A pergunta 17 mantém a fotografia da situação rodoviária e o painel direccional específico, pois o contexto/destinos não têm correspondência integral num sinal isolado.
+As perguntas 2 (F13, p. 31), 8 (E3, p. 26), 9 (sinal combinado de 120 km/h durante o dia, p. 18), 20 (D27, p. 22), 22 (D62, p. 24) e 23 (E50, p. 29) foram substituídas por recortes isolados do PDF oficial, renderizados directamente a 600 DPI. As imagens mantêm o desenho, as cores e as proporções do documento; não houve ampliação artificial nem redesenho. A pergunta 13 continua com a imagem G13 (táxi + R), enquanto o enunciado/opção e a explicação referem parque de estacionamento para táxis (G14, P + táxi). A correspondência entre sinal, alternativa e explicação permanece por resolver na etapa final DADOS-079; não alterar a imagem nem a alternativa antes dessa verificação. A pergunta 17 mantém a fotografia da situação rodoviária e o painel direccional específico, pois o contexto/destinos não têm correspondência integral num sinal isolado.
 
 
 ## Revisão pedagógica complementar — 03-12-2026
@@ -94,7 +94,12 @@ As perguntas 2 (F13, p. 31), 8 (E3, p. 26), 9 (sinal combinado de 120 km/h duran
 - A distribuição de respostas mantém-se A=7/B=6/C=6/D=6. A validação CI da revisão aguarda conclusão.
 
 
-## Revisão visual pendente — 03-12-2026
+## Revisão visual pendente — actualizada em 11-12-2026
 
 - A Q13 utiliza actualmente o ficheiro G13. A imagem representa uma área reservada a táxis (veículo com identificação de táxi e letra R), enquanto a alternativa correcta está redigida como «parque de estacionamento para táxis». A distinção entre área reservada/paragem e parque de estacionamento deve ser confrontada com o PDF oficial antes de alterar imagem ou alternativa.
 - Não foi alterado o sinal nesta etapa, por decisão do proprietário de adiar a integração/redistribuição de sinais para o final da Fase 2.
+
+
+## Reconciliação DADOS-001 — 11-12-2026
+
+A reserva antiga foi assumida por ChatGPT-1 ao abrigo da autorização do proprietário para retomar tarefas sem actividade recente. A classificação de duplicações com os Exames 3 e 4 foi concluída em DADOS-086; não foi necessário alterar perguntas nesta passagem. A integração FE-009 e a presença das 25 imagens estão confirmadas por registos anteriores e CI. A única divergência visual/conceptual ainda identificada neste mapa é a Q13 (imagem G13 vs alternativa/explicação G14), que permanece intencionalmente reservada a DADOS-079. Não foi alterada qualquer imagem nesta reconciliação.
