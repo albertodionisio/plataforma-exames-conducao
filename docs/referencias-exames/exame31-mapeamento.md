@@ -65,3 +65,6 @@ Extraída de `original/referencia/sinais.pdf`, sem a legenda (a legenda dá o no
 Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que depende a resposta, como em DADOS-079 e DADOS-081, e só quando a pergunta o pede ou o indica (indicação do dono, 26/11/2026). Enunciado, alternativas, resposta e explicação não foram alterados.
 
 **Perguntas opcionais (decididas na DADOS-084, 2026-11-29):** P10, P19 e P22 ficam sem imagem. São regras de circulação que não pedem um sinal concreto, ou em que o sinal revelaria a resposta. Motivo pergunta a pergunta em `docs/auditorias/sinais-exames-31-39.md`.
+
+
+**Actualização Q16 — 11-12-2026:** diferenciada de E5Q5. Passou a avaliar o controlo da velocidade numa descida longa, com selecção prévia de mudança adequada e utilização do travão motor, em vez de repetir a precaução antes de uma travagem brusca.
