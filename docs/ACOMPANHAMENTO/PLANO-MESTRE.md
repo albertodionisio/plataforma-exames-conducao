@@ -93,14 +93,16 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 
 ## Tarefa 2.1 — Revisão pedagógica, jurídica e de duplicação dos 51 exames
 
-**Estado: EM CURSO — revisão integral por lotes.**
+**Estado: NÃO ACTIVA COMO REVISÃO GERAL — manter apenas correcções e tarefas individuais já autorizadas.**
+
+A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagógica/jurídica integral como frente geral nesta sequência. O trabalho efectivamente reservado de duplicações é a DADOS-086, cujo estado individual e evidências estão registados abaixo e em `data/exames/PENDENTE.md`. Não usar este título geral para reabrir uma auditoria não autorizada.
 
 - Rever enunciado, competência avaliada, alternativas, chave correcta e explicação das 1.275 perguntas; confrontar as respostas legais com o Código da Estrada e os regulamentos aplicáveis.
 - As perguntas devem apresentar situações claras do quotidiano; as explicações ensinam o que fazer e porquê, sem artigos no texto apresentado ao candidato. A fundamentação legal fica nos mapas de rastreabilidade.
 - Distinguir duplicação exacta, repetição semântica da mesma competência e falsos positivos por pontuação, acentuação, imagens ou sinais diferentes. Não tratar os candidatos do auditor como duplicações confirmadas.
 - **Concluídas nesta sessão:** DADOS-069 (Exame 42), DADOS-070 (Exame 43) e DADOS-074 (Exame 47). Os três exames foram reformulados, os mapas actualizados e as validações do CI passaram. O Exame 5 (DADOS-006) também recebeu revisão pedagógica/jurídica e passou no auditor, mas permanece aberto porque a Q13 não identifica a categoria de carta na origem APK; não inferir a categoria sem decisão do proprietário. O Exame 2 (DADOS-001) recebeu revisão de Q1, Q4 e Q11 e passou no auditor; permanece aberto para classificação de duplicações com E3/E4 e para confirmar, no final dos sinais, a distinção visual G13/«parque de estacionamento para táxis» na Q13. O Exame 25 (DADOS-026) recebeu revisão de 23 perguntas; Q3 (marca longitudinal) e Q13 (categoria da carta omitida no APK) permanecem pendentes. E25Q20 foi reformulada para testar a cedência de passagem a peões que já iniciaram a travessia numa mudança à direita (art. 39.º, n.º 1, al. f), mantendo a imagem. O Exame 10 (DADOS-011) recebeu revisão pedagógica/jurídica, distribuição A=6/B=6/C=6/D=7 e auditor de estilo limpo; a Q21 aguarda confirmação visual da marca na imagem. CI `Validar exames` run `47111948567` terminou com SUCCESS após as alterações aos Exames 13, 14, 25 e 32, incluindo a etapa legada de pacote Netlify.
 - **DADOS-086 — nota histórica:** a primeira passagem aos 17 grupos de maior confiança identificou 14 grupos de duplicação, 2 falsos positivos e a questão juridicamente defeituosa E23Q3, já corrigida. Os números e candidatos descritos no restante deste parágrafo são um retrato daquela fase inicial, não o estado actual da reserva; consultar a actualização de 10/12/2026 abaixo. Foram corrigidos quatro grupos da primeira passagem (prevenção de acidentes, seguro obrigatório, transporte de crianças com menos de 3 anos e transporte de crianças de 6 anos). Foram também diferenciados três pares exactos adicionais identificados na leitura dos ficheiros: E10Q19/E20Q1, E18Q11/E19Q25 e E19Q16/E25Q6; assim, sete grupos estão resolvidos e dez dos 14 grupos da primeira passagem aguardam reformulação. O CI mais recente, run `47111948567`, detectou 80 candidatos semânticos ainda por classificar nos Exames 1–30, zero perguntas integralmente iguais e um único par cruzado E12Q13/E48Q8, classificado como falso positivo por testar distâncias legais diferentes. As reformulações recentes de E13Q3, E13Q14, E14Q11, E14Q19, E25Q20 e E32Q20 já não surgem como candidatos cruzados.
-- **Restante trabalho:** classificar os 80 candidatos; resolver os grupos confirmados restantes; rever juridicamente as respostas dos exames ainda não auditados; esclarecer a divergência normativa da E13Q23 e o enunciado incompleto E14Q5; actualizar mapas e relatório a cada lote.
+- **Nota histórica:** a lista de 80 candidatos e as contagens deste bloco pertencem à fase inicial da auditoria; foram substituídas pela reconciliação manual e pelo estado actualizado de DADOS-086 datado de 10/12/2026. Não retomar essa lista como trabalho actual.
 - Não alterar imagens/sinais nesta tarefa. Preservar a rastreabilidade ao APK nos Exames 1–30 e a identidade das perguntas.
 
 
@@ -141,15 +143,15 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 
 - Firebase Authentication e perfil mínimo Firestore estão implementados; Google, email/palavra-passe e telefone/palavra-passe sem SMS foram testados conforme documentação.
 - **Actualização 06/12/2026:** login Google confirmado pelo proprietário no Chrome Android (botão oficial Google Identity Services, commit `ddc0566`; correcções de acabamento `19ac480`). Regras Firestore reais confirmadas pelo proprietário na consola Firebase: o texto publicado é idêntico a `firestore.rules` da `main` (86 linhas).
-- **Como executar:** antes de cada Preview, confirmar domínio estável autorizado em `docs/firebase/README.md`; testar registo/login/recuperação no ambiente permitido; não expor credenciais.
+- **Como executar:** validar autenticação e recuperação apenas no domínio de produção autorizado e nos emuladores locais; não criar Preview nem expor credenciais.
 - **Critério de saída:** testes de autenticação e regras no Emulator aprovados e documentação alinhada.
 
 ### Etapa 3.2 — Decidir e implementar sincronização multi-dispositivo de tentativas
 **Estado: IMPLEMENTADA NA `main` (GER-037); falta validação real com dois telemóveis**
 
 - Implementada em 09/12/2026: `/api/sync/state`, cliente em `app.js`, testes e `docs/firebase/SINCRONIZACAO.md`. Contrato: por UID, ganha o mais recente.
-- O estado de exame permanece local no browser; existe estrutura e regras preparadas, mas não existe endpoint Admin para sincronizar tentativas/resultados.
-- **Como executar:** definir contrato de sincronização e conflitos; implementar endpoint seguro com Firebase Admin; limitar acesso por UID; testar isolamento, recuperação e concorrência; documentar retenção e falhas.
+- A sincronização servidor/cliente está implementada na `main` (GER-037), com armazenamento por UID, resolução pelo registo mais recente, recuperação do exame e envio de resultados. O armazenamento local continua a permitir funcionamento quando a rede falha.
+- **Validação ainda pendente:** o proprietário deve iniciar um exame no telemóvel A, responder algumas perguntas, abrir o mesmo exame no telemóvel B com a mesma conta e confirmar a recuperação; depois terminar o exame e confirmar que o resultado/histórico regressa ao dispositivo A. Não reimplementar o endpoint antes desse teste.
 - **Critério de saída:** um utilizador consegue retomar o seu exame em outro dispositivo sem aceder aos dados de terceiros; testes de segurança e recuperação aprovados.
 
 ### Etapa 3.3 — Validar ePay Sandbox após reforço da idempotência
@@ -281,7 +283,7 @@ A revisão pedagógica/jurídica geral e a auditoria global de duplicações dos
 ### Etapa 8.2 — Publicação controlada
 **Estado: BLOQUEADO POR AUTORIZAÇÃO EXPRESSA**
 
-- Fazer merge e deploy de produção apenas depois da autorização do proprietário.
+- Publicar a versão aprovada directamente a partir da `main`, apenas depois da autorização expressa do proprietário. Não fazer merge, criar branches ou usar Preview.
 - Publicar APK no canal de distribuição escolhido apenas após aprovação.
 - **Critério de saída:** versão publicada, instalada e testada pelo proprietário.
 
