@@ -120,3 +120,8 @@ Foram consultados `index.html`, os ficheiros `data/exames/exame19.js` a `exame30
 - Não foram alteradas perguntas, respostas, imagens, sinais, mapas individuais ou lógica da aplicação nesta passagem.
 
 **Resultado:** a documentação já não apresenta as notas iniciais de publicação como se fossem o estado actual. A reconciliação de conteúdo e a validação das alterações posteriores continuam pendentes, sem apagar a rastreabilidade.
+
+
+## Actualização de 11/12/2026 — tarefas superadas retiradas
+
+- GER-025 e FE-005 estavam ainda listadas em `PENDENTE.md`, apesar de já estarem marcadas como SUPERADAS e registadas em `HISTORICO.md`. Foram retiradas das pendências e arquivadas nesta reconciliação. GER-025 não autoriza novos Preview; FE-005 não autoriza regressar ao Netlify.
