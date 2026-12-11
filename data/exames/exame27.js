@@ -269,7 +269,7 @@ window.EXAMES[27] = [
       "O veículo que circule pela via principal."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. O veículo amarelo. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Na situação ilustrada, o veículo amarelo aproxima-se pela direita do veículo vermelho. Não havendo sinalização ou outra regra que altere a prioridade, o condutor deve ceder passagem ao veículo que se apresenta pela direita."
   },
   {
     "numero": 16,
