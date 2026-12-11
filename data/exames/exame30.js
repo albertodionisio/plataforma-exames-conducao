@@ -71,7 +71,7 @@ window.EXAMES[30] = [
       "Fora das localidades, nos locais em que a iluminação permita uma visibilidade inferior a 25 metros."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. No cruzamento com outros veículos ou quando esteja a menos de 100 metros do veículo que segue á sua frente. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "As luzes de cruzamento permitem iluminar a via sem encandear quem circula em sentido contrário ou à frente. Por isso, devem ser usadas ao cruzar com outros veículos e quando se segue a menos de 100 metros do veículo da frente."
   },
   {
     "numero": 5,
