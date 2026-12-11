@@ -36,18 +36,6 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Vercel: deployment Production `dpl_5JvuBpo6QrmzVBe8L3LhCLU8WYYb`, commit `73fdd23`, READY; aliases de produção atribuídos.
 - Falta: validação funcional no navegador real, incluindo troca entre duas contas no mesmo dispositivo.
 
-## GER-025 — Estabilizar o Google Login nos Preview deployments Vercel
-- Estado: SUPERADA EM 2026-12-04 — a plataforma deixou de usar branches Preview por decisão do proprietário; o trabalho futuro é feito directamente na main. O Google Login deve ser validado no domínio de produção autorizado, sem criar Preview nem autorizar o domínio amplo vercel.app.
-- Pedido: corrigir o fluxo de Google Login nos Preview deployments, evitando dependência de URLs temporários por commit.
-- Onde mexer: configuração do domínio estável da branch, redireccionamento transparente de URLs de Preview efémeras e mensagens de erro OAuth.
-- Pronto quando: URLs de deployment Preview desta branch são encaminhadas para o alias estável da branch antes do OAuth, preservando rota/query/hash; produção e localhost não são redireccionados; o authDomain Firebase mantém a configuração correcta por ambiente; testes cobrem a selecção do domínio e o fluxo; CI passa.
-- Cuidados: autorização expressa do dono nesta conversa para intervenção limitada em app.js e config.js apesar da reserva BE-002; não alterar outras partes da migração, contas, regras Firebase, providers, preços, exames, produção ou segredos. A autorização de domínio no Firebase continua a ser uma condição de segurança externa; não tentar contorná-la nem autorizar o domínio amplo vercel.app.
-- Parcial (2026-11-20): Vercel confirmou o alias estável da branch de integração `plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app`. `config.js` define esse host para OAuth nos Preview; `app.js` encaminha URLs efémeras de deployment para o alias, preservando caminho, query e hash, e identifica o hostname em `auth/unauthorized-domain`. `scripts/testar-firebase.js` recebeu asserts. CI run 44742371762 detectou que o mock de testes não fornece `window.location`; a detecção foi protegida no commit `85f735bc3f5498a6cb4aed0f7a2c125e7da4fea9`. Ainda falta uma execução CI posterior a essa correcção e validar o Google Login real no alias estável; se o Firebase não o tiver autorizado, será necessária a inclusão pontual desse hostname em Authorized domains. PR draft #8, sem merge nem deploy de produção.
-
-
-
-
-
 ## Interface (FE-)
 
 ## GER-012 — Uniformizar a nomenclatura oficial da plataforma
@@ -67,11 +55,6 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Cuidados: verificar primeiro se `app.js` e `styles.css` estão livres; não alterar dados de perguntas nem regras de pontuação; não mostrar um estado de aprovação sem nota.
 
 - Parcial: corrigido o bloqueio de início causado por `location.hash = "#/realizar"`; o exame permanece no ecrã e o cronómetro inicia sem rota fictícia. `scripts/testar-fluxo.js` agora dispara `hashchange` em microtask e valida cronómetro, foco, ausência de feedback, submissão automática na 25.ª resposta, confirmação de brancas na submissão manual, notas 20,0/18,4/17,6, semáforo, revisão comentada e recuperação após recarregar. `app.js` guarda `res.aprovado` e o último resultado em `sessionStorage`; usa `q.imagem.descricao` no texto alternativo. Commits FE-002: 511e39c, 3cacc36, 6c48c01, 8bda622, c046abe, 8fe3f33, 385d101, 7b798b1, a91863e e d98fc06. O teste confirma também que o catálogo encaminha os exames pagos para os planos quando o modo de teste está desactivado. O teste confirma que a configuração publicada começa com `modoTesteAcessoPago: false`; o acesso temporário aos Exames 31–51 é activado apenas dentro do ambiente isolado do teste, nunca no site. Catálogo pago bloqueado verificado. GitHub Actions run 43502622708 aprovado em todos os passos, incluindo validador oficial e build Netlify. Regra de submissão automática confirmada em `REGRAS.md`; não foi alterada. Semáforo CSS verificado: verde activa no aprovado e vermelha no reprovado, as restantes luzes ficam apagadas. Continua EM CURSO: falta validação visual num telemóvel real e teste completo no site Netlify publicado. `modoTesteAcessoPago` já está false na configuração destinada à publicação. Consequência: o Netlify público bloqueará os Exames 31–51; a FE-005 deve ser alinhada com esta regra, pois a meta anterior de os deixar abertos para testes entra em conflito com a protecção do catálogo. Os Exames 2 e 3 não existem no repositório; recomenda-se aguardar pela sua conclusão antes de manter os três exames gratuitos. Lacunas do ponto 8 ficam apenas registadas, sem resolução nesta tarefa.
-## FE-005 — Publicação web no Netlify dos Exames 31–51 (SUPERADA)
-- Estado: SUPERADA — o proprietário abandonou Netlify e definiu Vercel como plataforma de alojamento e publicação.
-- Nota: manter os registos antigos apenas como histórico. Não reactivar `netlify.toml`, builds Netlify ou deployments Netlify. A configuração activa está em `vercel.json`.
-
-
 ## GER-041 — Sincronização verificável do plano mestre e das tarefas
 - Estado: EM CURSO — ChatGPT-1 — 2026-12-11 08:16 UTC+02 — ficheiros: .github/workflows/, scripts/, INSTRUCOES.md, docs/ACOMPANHAMENTO/README.md, docs/ACOMPANHAMENTO/PLANO-MESTRE.md, PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md, docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md — último sinal: 2026-12-11 08:16 UTC+02
 - Pedido: criar um mecanismo automático e seguro para manter o plano mestre das oito fases coerente com as tarefas, reservas e histórico sempre que houver alterações relevantes no repositório, evitando duplicações e estados contraditórios.
