@@ -304,7 +304,7 @@ window.EXAMES[20] = [
       "Não"
     ],
     "correta": 2,
-    "explicacao": "A alternativa C indica que o maior risco associado aos jovens está relacionado com uma avaliação incorrecta dos riscos rodoviários. A resposta é afirmativa: esse comportamento pode aumentar a probabilidade de acidentes."
+    "explicacao": "A avaliação incorrecta dos riscos pode levar a escolhas perigosas, como calcular mal a velocidade ou a distância e aceitar manobras arriscadas. A pergunta não atribui o risco a uma falta de reflexos ou a uma visão reduzida; destaca a importância de reconhecer os perigos antes de agir."
   },
   {
     "numero": 18,
