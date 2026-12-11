@@ -1,6 +1,11 @@
+## Adenda de experiência e performance — 11/12/2026
+
+- GER-035: scripts externos da página passaram a usar `defer`, preservando a ordem de dependências. Os 51 scripts dos exames representam 1.063.224 bytes. Testes `Validar cache ESTRADA` run 48730593947 e `Validar exames` run 48730679088 terminaram com SUCCESS.
+- Deployment Vercel Production do commit f41896dc está em BUILDING no momento desta actualização; não declarar publicação concluída até estado READY.
+
 # Estado actual do projecto ESTRADA-JB
 
-**Actualizado:** 10 de Dezembro de 2026  
+**Actualizado:** 11 de Dezembro de 2026  
 **Branch de trabalho:** `main`  
 **Produção Web:** https://plataforma-exames-conducao.vercel.app
 
