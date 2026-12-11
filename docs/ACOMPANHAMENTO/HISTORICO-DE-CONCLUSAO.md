@@ -69,6 +69,12 @@
 
 # Histórico de conclusão — ESTRADA-JB
 
+## 2026-12-11 — Fase 5.1 — Estratégia de empacotamento Android — CONCLUÍDA
+
+- GER-038 foi concluída em 09/12/2026, com a estratégia TWA aprovada e documentada em `docs/android/ESTRATEGIA-EMPACOTAMENTO.md`.
+- Decisões registadas: pacote `mz.estradajb.app`, APK directo/TWA e orientação dependente do ecrã. A implementação Android continua na Etapa 5.2 (GER-039); não confundir decisão estratégica com APK concluído.
+
+
 ## 2026-12-11 — Fase 1 — Responsividade e experiência Web — CONCLUÍDA
 
 - Retirada do plano activo após reconciliação das evidências existentes. FE-001 já estava concluída e registada em `HISTORICO.md`; a auditoria `docs/auditorias/interface-movel.md` documenta a confirmação final do proprietário de 03/12/2026 e os limites/âmbito da validação.
