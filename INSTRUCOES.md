@@ -6,7 +6,7 @@ e para que cada sessão saiba **o que já foi feito, o que está em curso e o qu
 
 ## AUTORIZAÇÃO PERMANENTE DO PROPRIETÁRIO — execução autónoma de tarefas (11/12/2026)
 
-O proprietário autoriza antecipadamente a sessão ChatGPT-1 a executar, sem pedir uma nova autorização a cada passo, as tarefas necessárias à conclusão da ESTRADA-JB que estejam registadas no `PENDENTE.md`, no `data/exames/PENDENTE.md` ou no `docs/ACOMPANHAMENTO/PLANO-MESTRE.md), bem como as correcções directamente necessárias para cumprir os critérios dessas tarefas.
+O proprietário autoriza antecipadamente as sessões ChatGPT que trabalhem neste repositório a executar, sem pedir uma nova autorização a cada passo, as tarefas necessárias à conclusão da ESTRADA-JB que estejam registadas no `PENDENTE.md`, no `data/exames/PENDENTE.md` ou no `docs/ACOMPANHAMENTO/PLANO-MESTRE.md`, bem como as correcções directamente necessárias para cumprir os critérios dessas tarefas.
 
 Esta autorização fica registada neste ficheiro versionado na `main`, para consulta por sessões futuras. Deve ser tratada como autorização operacional permanente do proprietário, e não como autorização presumida a partir de uma conversa.
 
