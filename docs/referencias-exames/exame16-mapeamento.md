@@ -56,3 +56,6 @@ DADOS-079 (2026-11-22): a pergunta 23 passou a usar a versão vectorial extraíd
 
 
 **Actualização 03-12-2026:** E16Q5 passou a avaliar o uso do colete reflector antes de sair do veículo para colocar o triângulo; E11Q5 mantém o equipamento obrigatório que o automóvel deve transportar. Chave C e imagem preservadas.
+
+
+**Actualização Q2 — gesto de agente (11-12-2026):** o enunciado especifica o braço esquerdo levantado e o movimento do antebraço da esquerda para a direita, com a palma voltada para a direita; o sinal autoriza o avanço do trânsito da esquerda (Regulamento de Sinais de Trânsito, art. 9.º, al. f)).
