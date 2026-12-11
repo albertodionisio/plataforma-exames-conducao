@@ -34,7 +34,7 @@
 | DADOS-015 | Fase 2 | Exame 14 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-017 | Fase 2 | Exame 16 | EM CURSO | data/exames/PENDENTE.md | — |
 | DADOS-018 | Fase 2 | Exame 17 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-019 | Fase 2 | Exame 18 | CONTEÚDO, 25 ASSOCIAÇÕES DE IMAGEM E INTEGRAÇÃO ESTRUTURAL PRESENTES | data/exames/PENDENTE.md | — |
+| DADOS-019 | Fase 2 | Exame 18 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-020 | Fase 2 | Exame 19 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
 | DADOS-021 | Fase 2 | Exame 20 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
 | DADOS-022 | Fase 2 | Exame 21 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
