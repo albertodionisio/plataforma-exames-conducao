@@ -705,3 +705,10 @@ A leitura directa dos enunciados, alternativas, explicações e bases legais con
 - **E17Q22 / E38Q17:** E17Q22 apresenta uma pessoa em cadeira de rodas e avalia a cedência perante esse utente vulnerável; E38Q17 trata da obrigação de parar perante qualquer peão que já iniciou a travessia numa passagem não regulada. São contextos pedagógicos distintos, embora relacionados pela regra geral de prioridade aos peões.
 
 As explicações de velocidade em E9Q8/Q14, E17Q17, E18Q8 e E20Q4/Q12/Q20 foram melhoradas para explicitar categoria, valor e base legal (art. 33.º, n.º 1). O resultado automatizado continua a ser uma lista de candidatos para revisão humana, não uma decisão automática de duplicação.
+
+
+## Revisão adicional de sinais manuais — 11-12-2026
+
+- O CI encontrou E26Q11/E28Q9 com enunciado e opções idênticos. A comparação visual mostrou gestos distintos: E26Q11 (braço direito vertical) ordena parar o trânsito da frente; E28Q9 (braço esquerdo horizontal) ordena parar o trânsito da retaguarda. Os enunciados foram especificados para identificar cada gesto e E26Q11 teve a chave corrigida conforme art. 9.º, al. a), do Regulamento de Sinais de Trânsito.
+- E27Q7 (paragem frente e retaguarda), E29Q16 (paragem frente) e E23Q16 (avançar trânsito da direita) tiveram as explicações alinhadas com as alíneas correspondentes do art. 9.º.
+- A reutilização da fotografia do gesto de paragem à frente em E26Q11 e E29Q16 ocorre em exames diferentes e com alternativas/enquadramento distintos; não é duplicação por si só.
