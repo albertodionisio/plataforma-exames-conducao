@@ -1,3 +1,10 @@
+## Adenda — reconciliação do Exame 8 (DADOS-009) — 11/12/2026
+
+- DADOS-009 foi assumida por ChatGPT-1 ao abrigo da autorização para reservas antigas. A extracção APK e o código ESTRADA contêm 25 perguntas cada; todas têm quatro alternativas preenchidas e chave válida.
+- As 25 imagens referenciadas existem no repositório, incluindo cinco ficheiros partilhados de sinais. `index.html` carrega `exame8.js` antes de `app.js`.
+- `scripts/testar-fluxo.js` foi actualizado para exercitar também o Exame 8. `Validar exames` run 48785115855 SUCCESS; `Validar acompanhamento` run 48785115843 SUCCESS.
+- A auditoria automática não apresentou candidatos semânticos envolvendo E8 no run 48784132075 SUCCESS. A confirmação visual final e a correspondência dos sinais permanecem para o proprietário/DADOS-079.
+
 ## Adenda — revisão do Exame 38 (DADOS-039) — 11/12/2026
 
 - DADOS-039 foi assumida por ChatGPT-1 ao abrigo da autorização do proprietário para retomar reservas antigas. A revisão directa encontrou 12 chaves incoerentes com as próprias alternativas/explicações; foram corrigidas, sem remover perguntas nem inventar novas imagens.
