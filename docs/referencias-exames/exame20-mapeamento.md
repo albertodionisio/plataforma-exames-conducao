@@ -26,7 +26,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 | 14 | Sinalização e regras da via | As luzes de máximos, com nevoeiro (cacimba): | B | imagens/exame20/exame20_14.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 15 | Álcool, substâncias e comportamento | Se o condutor consome álcool, em que momento aumenta o risco de acidente? | A | imagens/exame20/exame20_15.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 16 | Reacção perante congestionamento | Ao aproximar-se de um troço assinalado com o sinal A19, que atitude deve adoptar? | A (APK) | `public/sinais/A19-sinal-pdf-600dpi.png` | CONFIRMADO | Reformulada para avaliar a adaptação da velocidade à intensidade do trânsito e a preparação para abrandar/parar (art. 29.º, n.º 1); nova chave ESTRADA C. Imagem preservada; E19Q2 mantém a identificação do sinal. |
-| 17 | Aparelhos radiotelefónicos durante a marcha | Durante a marcha do automóvel, o condutor pretende utilizar um telemóvel ao ouvido para conversar. É permitido? | B | — | Reformulada — DADOS-086 | Diferenciada de E14Q24: avalia a proibição de utilização manual de aparelhos radiotelefónicos durante a marcha. Imagem retirada por não mostrar utilização de telemóvel. Base legal: art. 89.º, n.ºs 1 e 2. |
+| 17 | Aparelhos radiotelefónicos durante a marcha | Durante a marcha do automóvel, o condutor pretende utilizar um telemóvel ao ouvido para conversar. É permitido? | B | — | Reformulada — DADOS-086 | Diferenciada de E14Q24: avalia a proibição de utilização manual de aparelhos radiotelefónicos durante a marcha. Imagem ilustrativa original restaurada; a pergunta é resolvida pelo enunciado e pelas alternativas. Base legal: art. 89.º, n.ºs 1 e 2. |
 | 18 | Limite de velocidade com reboque | Fora das localidades, qual é o limite geral para automóveis ligeiros de passageiros que circulem com reboque? | B | imagens/exame20/exame20_18.jpg | Revista | 100 km/h, nos termos da tabela do art. 33.º, n.º 1. Distingue-se do limite de 60 km/h dentro das localidades em E15Q24. |
 | 19 | Veículos, ocupantes e carga | A definição de estacionamento é: | C | imagens/exame20/exame20_19.jpg | Pendente | Quatro alternativas existentes na fonte. |
 | 20 | Circulação, velocidade e manobras | Os condutores não podem exceder as seguintes velocidades instantâneas (em km/h) | C | imagens/exame20/exame20_20.jpg | Pendente | Quatro alternativas existentes na fonte. |
@@ -54,4 +54,7 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 
 ## Diferenciação pedagógica DADOS-086 — 11-12-2026
 
-- **Pergunta 17:** Diferenciada de E14Q24: avalia a proibição de utilização manual de aparelhos radiotelefónicos durante a marcha. Imagem retirada por não mostrar utilização de telemóvel. Base legal: art. 89.º, n.ºs 1 e 2.
+- **Pergunta 17:** Diferenciada de E14Q24: avalia a proibição de utilização manual de aparelhos radiotelefónicos durante a marcha. Imagem ilustrativa original restaurada; a pergunta é resolvida pelo enunciado e pelas alternativas. Base legal: art. 89.º, n.ºs 1 e 2.
+
+
+**Nota editorial DADOS-086 (11-12-2026):** a imagem original de E20Q17 (`public/exames/exame20/exame20_17.jpg`) foi restaurada como ilustração, sem alterar a competência avaliada.
