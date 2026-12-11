@@ -80,3 +80,5 @@ DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do 
 **Nota editorial DADOS-086 (11-12-2026):** a imagem original de E27Q15 (`public/exames/exame27/exame27_15.jpg`) foi restaurada como ilustração, sem alterar a competência avaliada.
 
 **Actualização Q7 — sinal do agente (11-12-2026):** a imagem mostra a combinação dos sinais de paragem do trânsito que vem de frente e da retaguarda; explicação alinhada com o art. 9.º, al. c), do Regulamento de Sinais de Trânsito.
+
+**Actualização Q16/Q22 — 11-12-2026:** Q16 passou a avaliar o posicionamento correcto do veículo ao parar/estacionar nas localidades (art. 56.º, n.º 4), em vez de repetir uma pergunta genérica sobre proibição de paragem/estacionamento. Q22 passou a avaliar a única circunstância em que se deve mover uma vítima grave antes da chegada do socorro: perigo imediato no local.
