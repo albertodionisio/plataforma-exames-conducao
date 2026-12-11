@@ -57,7 +57,7 @@ window.EXAMES[18] = [
   },
   {
     "numero": 4,
-    "tema": "Sinalização e regras da via",
+    "tema": "Marcas rodoviárias e cedência de passagem",
     "dificuldade": "média",
     "enunciado": "O que indica a marca rodoviária?",
     "imagem": {
@@ -67,11 +67,11 @@ window.EXAMES[18] = [
     "opcoes": [
       "Aproximação de passagem de nível.",
       "Faixa de sentido reversível.",
-      "Cadência de prioridade.",
+      "Marca de cedência de passagem.",
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A marca rodoviária indica uma zona de cedência/prioridade. O condutor deve respeitar a ordem de passagem estabelecida pela sinalização e aproximar-se com prudência, sem presumir que pode avançar primeiro."
+    "explicacao": "O triângulo invertido pintado no pavimento é uma marca de cedência de passagem. O condutor deve abrandar e ceder passagem ao trânsito com prioridade, imobilizando o veículo se for necessário para o fazer em segurança."
   },
   {
     "numero": 5,
