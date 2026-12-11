@@ -143,7 +143,7 @@ window.EXAMES[28] = [
       "Área reservada para veículos de transporte de mercadorias."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Área reservada para veículos de emergência. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O sinal G63 identifica um parque de estacionamento reservado a veículos de emergência. Distingue-se do G62, que indica uma área reservada a esses veículos, sem a mesma formulação específica de parque."
   },
   {
     "numero": 9,
