@@ -257,7 +257,7 @@ window.EXAMES[29] = [
     "numero": 15,
     "tema": "Circulação e manobras",
     "dificuldade": "média",
-    "enunciado": "A luz indicadora de mudança de direcção à direita accionada ao iniciar uma ultrapassagem, só deve ser desligada...",
+    "enunciado": "Depois de concluir a ultrapassagem e regressar à sua via, quando deve o condutor desligar o indicador de direcção?",
     "imagem": {
       "src": "public/exames/exame29/exame29_15.jpg",
       "descricao": "Imagem original da pergunta 15 do Exame 29"
@@ -269,7 +269,7 @@ window.EXAMES[29] = [
       "Só depois de percorrer uma distância de 500 metros."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Quando termine de mudar de via de trânsito. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O indicador deve ser desligado quando a manobra de mudança de via estiver concluída e o veículo estiver novamente na sua via, sem continuar a emitir uma indicação que já não corresponde à manobra (art. 23.º, n.º 1). Esta pergunta avalia o fim da manobra, ao contrário de E21Q21, que avalia o início."
   },
   {
     "numero": 16,
