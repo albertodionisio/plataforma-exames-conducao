@@ -165,3 +165,6 @@ DADOS-039, cujo último sinal anterior era de 03/12/2026, foi assumida por ChatG
 
 
 **Actualização DADOS-009 — 11-12-2026:** a tarefa foi assumida por ChatGPT-1. O ficheiro de extracção confirma 25 perguntas; o código actual tem 25 perguntas, quatro opções preenchidas em todas e 25 imagens existentes. O mapa já regista a resposta APK vs ESTRADA e as fontes. A auditoria automática não apresentou candidatos semânticos envolvendo E8 no run 48784132075 SUCCESS. O script de teste de fluxo foi actualizado para exercitar também o Exame 8, incluindo início, respostas, submissão, resultado e revisão; aguarda CI do novo commit e confirmação visual final.
+
+
+**Actualização DADOS-009 — 11-12-2026:** a tarefa foi assumida por ChatGPT-1. O ficheiro de extracção confirma 25 perguntas; o código actual tem 25 perguntas, quatro opções preenchidas em todas e 25 imagens existentes. O mapa regista a resposta APK vs ESTRADA e as fontes. A auditoria automática não apresentou candidatos semânticos envolvendo E8 no run 48784132075 SUCCESS. O script de teste de fluxo foi actualizado para exercitar também o Exame 8, incluindo início, respostas, submissão, resultado e revisão; `Validar exames` run 48785115855 SUCCESS. Permanece pendente a confirmação visual final e a revisão de sinais reservada a DADOS-079.
