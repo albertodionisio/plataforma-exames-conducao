@@ -161,7 +161,7 @@ window.EXAMES[19] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Manter-se na fila de trânsito em que se encontra. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Uma fila vizinha pode avançar mais depressa sem que isso justifique mudanças sucessivas de faixa. O condutor deve manter-se na sua fila e só mudar de via quando exista uma necessidade legítima, depois de observar e confirmar que a manobra é segura."
   },
   {
     "numero": 10,
