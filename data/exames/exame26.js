@@ -273,21 +273,18 @@ window.EXAMES[26] = [
   },
   {
     "numero": 16,
-    "tema": "Circulação e manobras",
+    "tema": "Circulação em filas de trânsito",
     "dificuldade": "média",
-    "enunciado": "O que deve fazer o condutor se a fila da esquerda estiver a circular mais rapidamente?",
-    "imagem": {
-      "src": "public/exames/exame26/exame26_16.jpg",
-      "descricao": "Imagem original da pergunta 16 do Exame 26"
-    },
+    "enunciado": "Dentro de uma localidade, um condutor encontra duas filas a circular no mesmo sentido. Quando pode escolher a fila mais conveniente ao seu destino?",
+    "imagem": null,
     "opcoes": [
-      "Mudar de fila de trânsito.",
-      "Sinalizar e mudar de fila de trânsito.",
-      "Manter-se na fila de trânsito em que se encontra.",
-      "Mudar para a fila mais rápida sempre que possível."
+      "Nunca; deve circular sempre na fila mais à esquerda.",
+      "Pode escolher a fila mais conveniente e só mudar para outra depois de tomar as precauções necessárias.",
+      "Pode mudar de fila livremente, sem observar o trânsito.",
+      "Deve escolher sempre a fila que estiver a circular mais depressa."
     ],
-    "correta": 2,
-    "explicacao": "O facto de a fila da esquerda circular mais depressa não autoriza mudanças sucessivas de faixa. O condutor deve manter a sua posição e só mudar de via quando a manobra for necessária e puder ser feita em segurança, após observar o trânsito."
+    "correta": 1,
+    "explicacao": "Dentro das localidades, o condutor pode utilizar a fila mais conveniente ao destino. A mudança para outra fila deve ser feita apenas depois de verificar que não cria perigo ou embaraço para os restantes utentes."
   },
   {
     "numero": 17,
