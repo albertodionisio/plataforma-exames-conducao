@@ -131,7 +131,7 @@ window.EXAMES[28] = [
     "numero": 8,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "O sinal G63 apresentado na imagem indica:",
     "imagem": {
       "src": "public/sinais/G63-sinal-pdf-600dpi.png",
       "descricao": "Sinal G63 de parque de estacionamento para veículos de emergência, extraído do PDF oficial"
