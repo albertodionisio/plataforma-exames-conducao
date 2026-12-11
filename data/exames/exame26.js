@@ -347,19 +347,19 @@ window.EXAMES[26] = [
     "numero": 20,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "Que deve fazer o condutor perante a marca rodoviária de cor branca?",
+    "enunciado": "A imagem mostra uma linha longitudinal contínua junto de uma linha descontínua. Em que condição pode o condutor transpor essa marca?",
     "imagem": {
       "src": "public/exames/exame26/exame26_20.jpg",
       "descricao": "Imagem original da pergunta 20 do Exame 26"
     },
     "opcoes": [
-      "Manter-se na via de trânsito que ela delimita, só podendo ser pisada ou transposta para efectuar manobras.",
-      "Manter-se na via de trânsito que ela delimita, não podendo ser pisada ou transposta.",
-      "Manter-se na via de trânsito que ela delimita, devendo abrandar a marcha.",
-      "Transpor a linha sempre que exista trânsito lento."
+      "Quando a linha descontínua estiver do seu lado e a manobra for permitida e segura.",
+      "Nunca, independentemente do lado em que se encontre.",
+      "Sempre que pretenda ultrapassar, mesmo com a linha contínua do seu lado.",
+      "Apenas quando o trânsito estiver lento."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Manter-se na via de trânsito que ela delimita, só podendo ser pisada ou transposta para efectuar manobras. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Quando uma linha contínua está junto de uma linha descontínua, a possibilidade de transpor depende do lado em que o veículo circula: só pode fazê-lo quem tem a linha descontínua do seu lado, e apenas se a manobra for permitida e segura."
   },
   {
     "numero": 21,
