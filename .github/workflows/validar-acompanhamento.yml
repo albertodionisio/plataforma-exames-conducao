@@ -1,0 +1,31 @@
+name: Validar acompanhamento
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validar-acompanhamento-main
+  cancel-in-progress: true
+
+jobs:
+  validar:
+    name: Consistência do plano e das tarefas
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Testar o próprio validador
+        run: node scripts/testar-acompanhamento.js
+      - name: Validar plano mestre, pendências e históricos
+        run: node scripts/validar-acompanhamento.js
