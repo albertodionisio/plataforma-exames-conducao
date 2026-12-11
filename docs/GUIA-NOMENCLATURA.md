@@ -1,4 +1,4 @@
-# Guia de nomenclatura oficial — ESTRADA
+# Guia de nomenclatura oficial — ESTRADA-JB
 
 Este documento define os nomes a utilizar de forma consistente na interface Web, na aplicação móvel, nas mensagens, na ajuda e na documentação do produto.
 
@@ -6,7 +6,7 @@ Este documento define os nomes a utilizar de forma consistente na interface Web,
 
 **Designação oficial das avaliações: exame/exames.** Cada avaliação deve ser apresentada como «Exame 1», «Exame 2» e assim sucessivamente. As unidades dentro de um exame chamam-se «perguntas» e as opções chamam-se «alternativas de resposta».
 
-Não usar «teste», «prova» ou «simulado» como nome da avaliação do ESTRADA. As palavras «teste» e «testes» continuam permitidas em contexto técnico de desenvolvimento, controlo de qualidade, scripts, testes automatizados e ambientes de validação; não são nomes de funcionalidades para o utilizador.
+Não usar «teste», «prova» ou «simulado» como nome da avaliação da plataforma ESTRADA-JB. As palavras «teste» e «testes» continuam permitidas em contexto técnico de desenvolvimento, controlo de qualidade, scripts, testes automatizados e ambientes de validação; não são nomes de funcionalidades para o utilizador.
 
 ## Nomes oficiais por área
 

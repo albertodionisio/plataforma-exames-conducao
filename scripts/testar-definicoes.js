@@ -110,9 +110,12 @@ const vercel = JSON.parse(fs.readFileSync(path.join(root, "vercel.json"), "utf8"
 assert.match(menu, /href="public\/definicoes\//);
 assert.ok(menu.includes("<span>Código da Estrada</span>"), "A navegação deve usar o nome completo Código da Estrada");
 assert.ok(menu.includes("<span>Sinais de Trânsito</span>"), "A navegação deve usar o nome completo Sinais de Trânsito");
+assert.ok(html.includes("Sobre o ESTRADA-JB"), "A página Definições deve apresentar a marca oficial ESTRADA-JB");
 assert.ok(appJs.includes("Resultado do exame"), "O resultado deve usar a nomenclatura oficial");
 assert.ok(appJs.includes("Revisão do exame"), "A revisão deve usar a nomenclatura oficial");
 const guiaNomenclatura = fs.readFileSync(path.join(root, "docs", "GUIA-NOMENCLATURA.md"), "utf8");
+assert.ok(guiaNomenclatura.startsWith("# Guia de nomenclatura oficial — ESTRADA-JB"), "O guia deve identificar a marca oficial ESTRADA-JB");
+assert.ok(guiaNomenclatura.includes("nome da avaliação da plataforma ESTRADA-JB"), "O guia deve usar a marca oficial ao definir a nomenclatura");
 assert.ok(guiaNomenclatura.includes("Designação oficial das avaliações: exame/exames"), "O guia deve definir exame/exames como designação oficial");
 assert.ok(guiaNomenclatura.includes("Não usar «teste», «prova» ou «simulado» como nome da avaliação"), "O guia deve distinguir avaliações de testes técnicos");
 assert.match(html, /Algumas opções já funcionam neste dispositivo/);
