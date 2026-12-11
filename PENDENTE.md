@@ -20,7 +20,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Cuidados: não alterar preços, subscrições, regras Firestore nem conteúdo dos exames. `app.js` é partilhado: a reserva antiga FE-002 está parada desde 2026-11-13; edição limitada à sincronização.
 
 ## GER-035 — Rapidez, flexibilidade e consistência transversal
-- Estado: EM VALIDAÇÃO — implementação inicial na `main` em 2026-12-06; commit `3756a11` (código) e `5f6abce` (teste aprovado).
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-11 — ficheiros: app.js, scripts/testar-catalogo-imediato.js — último sinal: 2026-12-11 — bloco pontual autorizado pelo proprietário apesar da reserva FE-002; não altera a reserva nem o âmbito dessa tarefa.
+- Bloco autorizado pelo proprietário (11/12): renderizar o catálogo imediatamente após confirmar a sessão, enquanto a leitura da subscrição Firestore decorre em segundo plano; mostrar estado de verificação nos exames pagos e manter a rota do exame bloqueada até `subscriptionReady`. Preservar retoma de exame pendente e redireccionamentos. Não editar `scripts/testar-fluxo.js` nem os restantes ficheiros reservados à FE-002; teste isolado em `scripts/testar-catalogo-imediato.js`.
 - Princípio do proprietário: navegação, redireccionamentos, autenticação, catálogo, exames, cache e feedback devem ser rápidos e flexíveis, sem sacrificar segurança, exactidão nem consistência.
 - Implementado neste bloco: controlo de geração nas leituras de subscrição Firebase. Uma resposta Firestore atrasada de uma sessão/conta anterior deixa de poder marcar a subscrição actual como pronta nem alterar o acesso; a rota do exame aguarda a validação correspondente ao UID actual.
 - Testes: acrescentadas verificações automatizadas para a geração das leituras e a rejeição de respostas antigas. Aguardar CI e deployment.
