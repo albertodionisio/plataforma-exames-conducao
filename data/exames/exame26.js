@@ -287,7 +287,7 @@ window.EXAMES[26] = [
       "Mudar para a fila mais rápida sempre que possível."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do APK original. Manter-se na fila de trânsito em que se encontra. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "O facto de a fila da esquerda circular mais depressa não autoriza mudanças sucessivas de faixa. O condutor deve manter a sua posição e só mudar de via quando a manobra for necessária e puder ser feita em segurança, após observar o trânsito."
   },
   {
     "numero": 17,
