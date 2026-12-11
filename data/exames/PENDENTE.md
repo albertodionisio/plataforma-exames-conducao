@@ -744,3 +744,12 @@ Foram substituídas seis ocorrências duplicadas por competências distintas, co
 As perguntas canónicas E19Q9, E3Q16, E18Q18, E15Q15, E16Q10 e E14Q24 foram preservadas. As perguntas substitutas mantêm 25 perguntas em cada exame e não reutilizam a imagem original quando ela não corresponde à nova situação. Os mapas dos Exames 20, 24, 26, 27 e 30 foram actualizados.
 
 **Estado de validação:** alterações de conteúdo e mapas gravadas directamente na main. A conclusão formal de DADOS-086 fica condicionada à validação automatizada integral dos 51 exames e à confirmação dos workflows aplicáveis; não declarar concluída antes desse resultado.
+
+
+### Ajuste editorial — imagens ilustrativas restauradas (11-12-2026)
+
+- Por orientação do proprietário, restauradas as seis imagens originais das perguntas diferenciadas: E26Q16, E30Q4, E24Q6, E30Q24, E27Q15 e E20Q17.
+- **Contagem:** 6 imagens tinham sido removidas; 6 foram repostas; nenhuma remoção foi mantida.
+- As imagens são ilustrações, não evidência necessária para resolver a pergunta. O estudante deve ler o enunciado, compreender o contexto e escolher entre as quatro alternativas.
+- Reutilização permitida da mesma imagem em até duas ou três perguntas, desde que em exames diferentes. Não repetir a mesma imagem dentro do mesmo exame. A reutilização não torna perguntas duplicadas se enunciados, alternativas, chave e competência avaliada forem distintos.
+- A restauração não reverte as diferenciações pedagógicas nem altera as chaves/explicações.
