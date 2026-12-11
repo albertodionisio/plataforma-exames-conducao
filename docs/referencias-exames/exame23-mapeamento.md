@@ -57,3 +57,13 @@ A chave foi mantida conforme `resposta_correcta` da extracção do APK. Não foi
 
 
 **Actualização 03-12-2026:** E23Q8 passou a avaliar o limite geral de 0,3 mg/l (art. 81.º, n.º 3), distinguindo-se do limite de 0,0 mg/l dos condutores profissionais em E13Q7.
+
+
+## Revisão pedagógica DADOS-024 — 11-12-2026
+
+- 14 explicações genéricas foram substituídas por justificações específicas para a regra, sinal ou comportamento avaliado.
+- Q12 explica a fórmula da distância de reacção (velocidade × tempo de reacção).
+- Q13 foi corrigida gramaticalmente para «moderar a velocidade e ajustar a condução às circunstâncias».
+- Q16 mantém a leitura da indicação do agente conforme a fotografia; a confirmação visual final do gesto continua pendente.
+- Q18 corrigiu a gralha «ela previsão» para «pela previsão» e mantém a chave D.
+- O script de fluxo passou a incluir E23; CI pendente.
