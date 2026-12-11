@@ -431,7 +431,7 @@ window.EXAMES[30] = [
       "Sim, mas apenas nos assentos traseiros."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do APK original. Não, deve sempre usar um dispositivo adequado ao tamanho e ao peso do bebé . A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Um bebé não fica protegido nos braços de um adulto: numa travagem brusca, a força do movimento pode fazê-lo escapar, mesmo a baixa velocidade. Deve viajar num sistema de retenção adequado ao seu tamanho e peso, correctamente instalado."
   },
   {
     "numero": 25,
