@@ -127,7 +127,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 11 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A revisão de duplicações DADOS-086 está concluída. Em 11-12-2026, Q3 foi clarificada para identificar a via de trânsito que termina e a obrigação de integrar-se sem forçar a entrada. O script de fluxo passou a incluir E25; a confirmação visual e revisão jurídica profissional permanecem pendentes.
 ## DADOS-013 — Exame 12
-- Estado: EM CURSO — revisão pedagógica/jurídica registada; Q25 detalhada quanto à posição do cinto na gravidez; CI de exames run 47108691969 SUCCESS; classificação de duplicações e validação visual dos sinais pendentes.
+- Estado: EM VALIDAÇÃO — ChatGPT-1 — assumida em 11-12-2026; 25 perguntas, 25 imagens, mapa e integração presentes; DADOS-086 concluiu a classificação de duplicações; CI integral run 48784132075 SUCCESS; confirmação visual dos sinais e revisão profissional pendentes.
 - Conteúdo: data/exames/exame12.js tem 25 perguntas, quatro alternativas preenchidas e explicações; docs/referencias-exames/exame12-mapeamento.md actualizado.
 - Reconciliação factual (03-12-2026): as 25 imagens estão associadas no código e o exame está carregado em index.html. As antigas notas «imagens pendentes» e «não integrado» estão superadas quanto à presença no código; a correspondência visual final dos sinais fica para o fim da Fase 2.
 - Revisão pedagógica: os 25 enunciados foram contextualizados e as explicações reescritas sem artigos. Distribuição A=6/B=6/C=6/D=7; zero artigos, zero «Segundo o Código» e zero respostas correctas como únicas mais longas.
@@ -138,7 +138,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - CI Validar exames run 47108691969: SUCCESS após as alterações aos Exames 12, 13, 14, 25 e 32.
 
 ## DADOS-014 — Exame 13
-- Estado: EM CURSO — revisão pedagógica/jurídica parcial; Q23 juridicamente esclarecida; validação visual dos sinais fica para o final da Fase 2; CI após a última alteração da Q23 pendente.
+- Estado: EM VALIDAÇÃO — ChatGPT-1 — assumida em 11-12-2026; 25 perguntas, 25 imagens, mapa e integração presentes; Q23 juridicamente esclarecida; DADOS-086 concluiu a classificação de duplicações; CI integral run 48784132075 SUCCESS; confirmação visual dos sinais e revisão profissional pendentes.
 - Autorização: revisão dos 51 exames expressamente autorizada pelo proprietário em 2026-12-03; a reserva antiga ChatGPT-ESTRADA-9 não impede esta revisão autorizada.
 - Estrutura: 25 perguntas, quatro alternativas, explicações e 25 referências de imagem no código; script carregado em `index.html`. As imagens e sinais não foram alterados.
 - Revisão pedagógica (03-12-2026): reformuladas as perguntas 2, 3, 5, 8, 11, 13, 14, 18, 19, 20, 21 e 25; corrigidas alternativas repetidas/malformadas nas Q15 e Q16 e a gralha da Q17. Q14 passou a avaliar o planeamento de pausas regulares, distinguindo-a da resposta imediata à fadiga em E22Q5.
@@ -149,7 +149,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Duplicações: E13Q14/E22Q5 foi diferenciada; E13Q23/E23Q20 mantém competências distintas após a reformulação de E23Q20; a Q23 está agora juridicamente fundamentada com a excepção limitada do art. 87.º, n.º 5, al. b).
 - Mapa actualizado em `docs/referencias-exames/exame13-mapeamento.md`; conteúdo actualizado em `data/exames/exame13.js`. Não retirar a tarefa até resolver Q23 e concluir a validação visual reservada.
 ## DADOS-015 — Exame 14
-- Estado: EM CURSO — revisão pedagógica/jurídica parcial; Q5 e sinais visuais pendentes; CI de exames run 47108691969 SUCCESS.
+- Estado: EM VALIDAÇÃO — ChatGPT-1 — assumida em 11-12-2026; 25 perguntas, 25 imagens, mapa e integração presentes; Q5 e confirmação visual dos sinais permanecem pendentes; DADOS-086 concluiu a classificação de duplicações; CI integral run 48784132075 SUCCESS.
 - Autorização: revisão dos 51 exames expressamente autorizada pelo proprietário em 2026-12-03; a reserva antiga ChatGPT-ESTRADA-9 não impede esta revisão autorizada.
 - Estrutura: 25 perguntas, quatro alternativas, explicações e 25 referências de imagem no código; script carregado em `index.html`. Os caminhos passaram na validação estrutural; não houve confirmação visual das imagens.
 - Revisão pedagógica/jurídica (03-12-2026): Q9 corrigida para pressão directa sobre hemorragia e pedido de ajuda; Q11 reformulada para avaliar efeito de problemas de sono na atenção; Q19 reformulada para avaliar limites de reboque da categoria B. Q2 confirmada pelo art. 94.º, Q4 pelo art. 27.º, Q8 e Q22 pelo art. 55.º, Q14 pelo art. 89.º, Q15 pelo glossário/art. 47.º, Q19 pelo art. 127.º e Q21 pelo art. 56.º do Código da Estrada.
@@ -159,7 +159,7 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - Código: `data/exames/exame14.js`; mapa actualizado: `docs/referencias-exames/exame14-mapeamento.md`. Nenhuma imagem foi alterada. Não retirar a tarefa até esclarecer Q5 e concluir a validação visual reservada.
 
 ## DADOS-017 — Exame 16
-- Estado: EM CURSO — conteúdo, mapa, imagens e integração presentes; revisão pedagógica/jurídica, duplicações e validação visual final pendentes.
+- Estado: EM VALIDAÇÃO — ChatGPT-1 — assumida em 11-12-2026; 25 perguntas, imagens, mapa e integração presentes; 21 explicações genéricas substituídas, Q7 e Q19 diferenciadas; fluxo E16 incluído no script, aguardando CI; confirmação visual e revisão profissional pendentes.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame16.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame16/` para `public/exames/exame16/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
 - Pedido: extrair as 25 perguntas do Exame 16 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame16.js` (novo) e `docs/referencias-exames/exame16-mapeamento.md`. Para registar o exame na aplicação, avaliar primeiro os ficheiros partilhados e as reservas activas; não os alterar sem autorização e coordenação.
