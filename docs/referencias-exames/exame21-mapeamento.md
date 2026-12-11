@@ -71,3 +71,6 @@ DADOS-079 (2026-11-22): a imagem G11 foi substituída pelo recorte vectorial do 
 - Q16 teve a alternativa correcta corrigida gramaticalmente e completada segundo a hierarquia do art. 14.º, n.º 2: sinalização temporária, sinais luminosos, sinais verticais e marcas rodoviárias; as ordens dos agentes prevalecem sobre todos (n.º 3).
 - Q18 foi fundamentada no art. 106.º, n.º 4: ao mudar de direcção, o condutor deve deixar passar os peões que estejam a atravessar a via em que vai entrar.
 - O teste de fluxo passou a incluir E21; CI pendente.
+
+
+**Actualização Q21 — indicador na ultrapassagem (11-12-2026):** o enunciado especifica o momento de ligar o indicador antes de mudar de via; E29Q15 passou a avaliar o momento de o desligar depois de concluir a manobra. São etapas distintas.
