@@ -591,3 +591,5 @@ A lista principal da DADOS-086 foi reconciliada em 70 pares: 36 pares de duplica
 
 - As alterações dos grupos 17 e 23 já presentes na main foram abrangidas pelo CI `Validar exames` run [48728849226](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48728849226) SUCCESS. Passaram também o auditor de duplicações, auditoria pedagógica, fluxo completo, cache por UID, redistribuição global e verificação das imagens.
 - Estado actual da reserva DADOS-086, reconciliado em 10/12: 19 grupos corrigidos; 9 grupos ainda aguardam resolução/decisão editorial (5, 10, 16, 18, 19, 20, 22, 24 e 25). Não alterar imagens nem inventar competências para os diferenciar.
+
+- Confirmação adicional em 11/12: `Validar exames` run [48729765627](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48729765627) SUCCESS, com auditor de duplicações, auditoria pedagógica, validação dos 51 exames/1.275 perguntas, fluxo completo e imagens aprovados.
