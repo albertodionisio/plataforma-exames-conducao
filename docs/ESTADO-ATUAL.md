@@ -22,6 +22,8 @@
 
 ## Situação da continuidade
 
+- GER-041 — validação automática e índice de acompanhamento concluídos em 11/12/2026; o índice é regenerado em cada push à `main` e não altera reservas nem fecha tarefas automaticamente.
+
 - **Fase 1 / FE-001 — Responsividade Web: CONCLUÍDA (03/12/2026).** A conclusão está confirmada em `HISTORICO.md` e `docs/auditorias/interface-movel.md`; retirada do Plano Mestre activo em 11/12/2026. Não repetir testes visuais já confirmados.
 
 - FE-015 / GER-034 permanece concluída e validada (05/12).
