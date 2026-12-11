@@ -58,9 +58,9 @@
 | GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
-| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | PAUSADA | PENDENTE.md | 2026-12-11; retoma após concluir o lote autorizado da DADOS-086. |
+| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | EM CURSO | PENDENTE.md | 11-12-2026. |
 
 ## Próxima acção indicada no plano
 
-**Fase 2 — continuar GER-042 (Tarefa 2.2): reconciliação individual das tarefas antigas e do conteúdo.** A autorização do proprietário permite assumir reservas com último sinal comprovadamente superior a 24 horas. GER-012 e FE-002 foram retomadas e passaram a EM VALIDAÇÃO, sem serem declaradas concluídas enquanto faltarem as confirmações indicadas em `PENDENTE.md`. A edição de `data/exames/PENDENTE.md` e `HISTORICO.md` continua bloqueada pela reserva activa DADOS-086; não contornar essa protecção. A revisão pedagógica geral não será reaberta e a integração final de sinais/imagens permanece para o fecho da Fase 2.
+**Fase 2 — continuar GER-042 (Tarefa 2.2): reconciliação individual das tarefas antigas e do conteúdo.** A autorização do proprietário permite assumir reservas com último sinal comprovadamente superior a 24 horas. GER-012 e FE-002 foram retomadas e passaram a EM VALIDAÇÃO, sem serem declaradas concluídas enquanto faltarem as confirmações indicadas em `PENDENTE.md`. A reserva DADOS-086 foi libertada após conclusão e arquivamento. GER-042 pode agora reconciliar `data/exames/PENDENTE.md` e `HISTORICO.md`, respeitando as reservas específicas ainda activas. A revisão pedagógica geral não será reaberta e a integração final de sinais/imagens permanece para o fecho da Fase 2.
 
