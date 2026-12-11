@@ -711,3 +711,11 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - **E20Q17:** explicação reescrita para ensinar a relação entre avaliação de risco, velocidade, distância e decisões arriscadas, sem referir a letra da alternativa.
 - **E14Q24:** explicação afinada para não generalizar falta de reflexos/visão entre jovens nem afirmar causalidade não sustentada pelo enunciado.
 - As duas perguntas de cada grupo continuam com as respectivas chaves originais (excepto correcções anteriores já documentadas); as duplicações 18, 19, 20, 22, 24 e 25 continuam pendentes de diferenciação sustentada. Não foram alteradas imagens.
+
+
+### Sinal de continuidade — DADOS-086 (11-12-2026)
+
+- Continuação da revisão pedagógica: foram conferidas as alternativas com os ficheiros APK extraídos. Corrigidos erros de transcrição/ortografia em E19Q9, E24Q6, E27Q15, E30Q4 e E30Q24, sem alterar as chaves (índices 0, 1, 0, 2 e 0, respectivamente).
+- A correcção «avistar» → «avisar» em E24Q6 alinha a opção com a função real das luzes de perigo e com a formulação canónica E18Q18. As restantes correcções limpam erros gramaticais e tipográficos sem mudar o sentido das opções.
+- Os seis grupos 18, 19, 20, 22, 24 e 25 continuam sem diferenciação substantiva comprovável. As imagens e as competências repetidas não sustentam uma reformulação independente; permanecem pendentes, sem alterações de pergunta, chave ou imagem.
+- Alterações de conteúdo e registo documental na main; CI dos commits mais recentes ainda por concluir.
