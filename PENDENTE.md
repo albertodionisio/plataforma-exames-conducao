@@ -70,3 +70,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## FE-005 — Publicação web no Netlify dos Exames 31–51 (SUPERADA)
 - Estado: SUPERADA — o proprietário abandonou Netlify e definiu Vercel como plataforma de alojamento e publicação.
 - Nota: manter os registos antigos apenas como histórico. Não reactivar `netlify.toml`, builds Netlify ou deployments Netlify. A configuração activa está em `vercel.json`.
+
+
+## GER-041 — Sincronização verificável do plano mestre e das tarefas
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-11 08:16 UTC+02 — ficheiros: .github/workflows/, scripts/, INSTRUCOES.md, docs/ACOMPANHAMENTO/README.md, docs/ACOMPANHAMENTO/PLANO-MESTRE.md, PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md, docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md — último sinal: 2026-12-11 08:16 UTC+02
+- Pedido: criar um mecanismo automático e seguro para manter o plano mestre das oito fases coerente com as tarefas, reservas e histórico sempre que houver alterações relevantes no repositório, evitando duplicações e estados contraditórios.
+- Onde mexer: GitHub Actions e scripts de validação/sincronização; documentação do protocolo e do plano mestre.
+- Pronto quando: (1) cada alteração relevante nos documentos/código dispara verificações; (2) IDs duplicados/reutilizados, tarefas sem estado/critério, tarefas concluídas ainda em pendências, estados contraditórios e referências a IDs inexistentes são detectados; (3) o plano mestre é validado contra PENDENTE.md, data/exames/PENDENTE.md e históricos; (4) nenhuma tarefa EM CURSO é fechada, transferida ou apagada automaticamente; (5) automação não inventa conclusões a partir de alterações de código, exigindo evidência e validação humana; (6) resultados e instruções de correcção ficam claros no CI; (7) testes negativos e positivos passam.
+- Cuidados: trabalhar apenas na main; não criar branches/PRs/Preview; não alterar nem assumir reservas de outras sessões; não reclassificar GER-012, FE-002 ou tarefas DADOS-* protegidas; não activar serviços, alterar dados dos exames ou publicar mudanças funcionais. GER-040 já foi usada e não pode ser reutilizada.
