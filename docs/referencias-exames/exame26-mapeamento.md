@@ -25,7 +25,7 @@ As 25 imagens originais foram copiadas para `public/exames/exame26/` e associada
 | 13 | Veículos, ocupantes e deveres do condutor | Pode o condutor evitar um acidente devido ao mau estado do seu veículo? | C | imagens/exame26/exame26_13.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 14 | Sinalização e regras da via | O que indica o sinal de interesse turístico? | A | imagens/exame26/exame26_14.jpg | Copiada e associada | Alternativa D vazia na fonte; distrator acrescentado. |
 | 15 | Sinalização e regras da via | De dia e com boa visibilidade, que veículos estão obrigados a transitar com as luzes de cruzamento acesas? | B | imagens/exame26/exame26_15.jpg | Copiada e associada | Alternativas da fonte preservadas. |
-| 16 | Filas múltiplas dentro das localidades | Dentro de uma localidade, um condutor encontra duas filas a circular no mesmo sentido. Quando pode escolher a fila mais conveniente ao seu destino? | B | — | Reformulada — DADOS-086 | Diferenciada da pergunta sobre a fila vizinha mais rápida. Avalia a escolha da fila mais conveniente ao destino dentro das localidades; imagem retirada por não ilustrar esta regra. Base legal: art. 18.º, n.º 2. |
+| 16 | Filas múltiplas dentro das localidades | Dentro de uma localidade, um condutor encontra duas filas a circular no mesmo sentido. Quando pode escolher a fila mais conveniente ao seu destino? | B | — | Reformulada — DADOS-086 | Diferenciada da pergunta sobre a fila vizinha mais rápida. Avalia a escolha da fila mais conveniente ao destino dentro das localidades; imagem ilustrativa original restaurada; a mesma imagem pode ser reutilizada noutro exame, mas não repetida dentro deste exame. Base legal: art. 18.º, n.º 2. |
 | 17 | Veículos, ocupantes e deveres do condutor | O sistema de iluminação dos veículos automóveis... | D | imagens/exame26/exame26_17.jpg | Copiada e associada | Alternativas da fonte preservadas. |
 | 18 | Proibição de parar/estacionar em passeios | É permitido parar ou estacionar sobre passeios ou noutros locais destinados ao trânsito de peões? | B | imagens/exame26/exame26_18.jpg | Revista | Não; art. 50.º, n.º 1, al. f). Distingue-se da proibição a menos de 5 m das passagens de peões em E24Q25. |
 | 19 | Sinalização e regras da via | O que indica o sinal? | B | `public/sinais/G63-sinal-pdf-600dpi.png` | CONFIRMADO | Sinal G63 de parque de estacionamento para veículos de emergência, página 37. |
@@ -71,4 +71,7 @@ A pergunta foi alterada da categoria B (18 anos), que repetia E25Q13, para a sub
 
 ## Diferenciação pedagógica DADOS-086 — 11-12-2026
 
-- **Pergunta 16:** Diferenciada da pergunta sobre a fila vizinha mais rápida. Avalia a escolha da fila mais conveniente ao destino dentro das localidades; imagem retirada por não ilustrar esta regra. Base legal: art. 18.º, n.º 2.
+- **Pergunta 16:** Diferenciada da pergunta sobre a fila vizinha mais rápida. Avalia a escolha da fila mais conveniente ao destino dentro das localidades; imagem ilustrativa original restaurada; a mesma imagem pode ser reutilizada noutro exame, mas não repetida dentro deste exame. Base legal: art. 18.º, n.º 2.
+
+
+**Nota editorial DADOS-086 (11-12-2026):** a imagem original de E26Q16 (`public/exames/exame26/exame26_16.jpg`) foi restaurada como ilustração. A pergunta é avaliada pelo enunciado e pelas alternativas; a imagem não é tratada como prova visual da regra.
