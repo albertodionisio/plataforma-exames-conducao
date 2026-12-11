@@ -2,8 +2,8 @@
 
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
-**Gerado em:** 2026-12-11T06:36:09.891Z
-**Tarefas activas:** 37
+**Gerado em:** 2026-12-11
+**Tarefas registadas nas pendências:** 37
 
 ## Estado das oito fases
 
@@ -18,7 +18,7 @@
 | 7 | CONCLUÍDA | Registada no histórico |
 | 8 | ACTIVA | Lançamento e acompanhamento |
 
-## Tarefas em aberto
+## Tarefas registadas nas pendências
 
 | ID | Fase | Tarefa | Estado | Fonte | Último sinal |
 |---|---|---|---|---|---|
@@ -52,7 +52,7 @@
 | DADOS-079 | Fase 2 | Auditoria de correspondência e qualidade dos sinais nos Exames 1–30 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
-| DADOS-086 | Fase 2 | Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK) | EM CURSO | data/exames/PENDENTE.md | 2026-12-10 (reconciliação do estado remoto: 70 candidatos automatizados classificados; 28 grupos de duplicação confirmada e 34 distinções/falsos posit |
+| DADOS-086 | Fase 2 | Classificação manual dos candidatos de semelhança nos Exames 1–30 (APK) | EM CURSO | data/exames/PENDENTE.md | 2026-12-11 (reconciliação do estado remoto: 70 candidatos automatizados classificados; 28 grupos de duplicação confirmada e 34 distinções/falsos posit |
 | FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM CURSO | PENDENTE.md | 2026-11-13 22:53 UTC+02 |
 | GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM CURSO | PENDENTE.md | 2026-11-13 14:09 UTC |
 | GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
