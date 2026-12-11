@@ -23,7 +23,7 @@ window.EXAMES[29] = [
     "numero": 2,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "O sinal E51 apresentado na imagem indica:",
     "imagem": {
       "src": "public/sinais/E51-sinal-pdf-600dpi.png",
       "descricao": "Sinal E51 de paragem e estacionamento proibidos, extraído do PDF oficial a 600 DPI"
