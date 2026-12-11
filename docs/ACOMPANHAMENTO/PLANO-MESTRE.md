@@ -13,7 +13,7 @@
 > - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT. O script foi corrigido para exigir 50 MT no commit `ebe755a`; o workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 > - **Preço ePay:** o proprietário confirmou visualmente em 09/12/2026 que o domínio oficial apresenta o Semanal Básico a 50 MT; esta validação está concluída. A cobrança real de 50 MT não foi testada.
 > - **Próxima prioridade da Fase 2:** continuar a Tarefa 2.2 (reconciliação individual das tarefas antigas e do conteúdo), respeitando as reservas de `data/exames/PENDENTE.md`. A auditoria documental de 03/12 identificou divergências, mas não autorizou remover reservas nem fechar tarefas por inferência.
-> - Em paralelo, manter GER-023 à espera da validação prática de alternância entre duas contas de teste no mesmo navegador. A integração final de sinais/imagens permanece adiada para o final da Fase 2.
+> - Em paralelo, GER-023: teste automatizado de isolamento/migração entre dois UIDs no mesmo armazenamento aprovado em 11/12 (run `48728849212`); falta apenas confirmação prática no navegador real, alternando duas contas de teste. A integração final de sinais/imagens permanece adiada para o final da Fase 2.
 > - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, escolhida pelo proprietário em 06/12. APK e auditoria global continuam posteriores; a preparação comercial foi concluída em 10/12/2026 e o lançamento permanece sujeito à autorização expressa.
 >
 
