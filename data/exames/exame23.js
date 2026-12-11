@@ -275,7 +275,7 @@ window.EXAMES[23] = [
     "numero": 16,
     "tema": "Comportamento, prevenção e segurança",
     "dificuldade": "média",
-    "enunciado": "O agente regulador de trânsito que apareça na fotografia, manda:",
+    "enunciado": "O agente levanta o braço direito e move o antebraço da direita para a esquerda, com a palma voltada para a esquerda. A que trânsito se destina o sinal?",
     "imagem": {
       "descricao": "Imagem original da pergunta 16 do Exame 23",
       "src": "public/exames/exame23/exame23_16.jpg"
