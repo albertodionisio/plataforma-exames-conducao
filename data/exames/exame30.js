@@ -1,3 +1,5 @@
+// Exame 30 — 25 perguntas adaptadas do APK, com imagens do aplicativo original.
+window.EXAMES = window.EXAMES || {};
 window.EXAMES[30] = [
   {
     "numero": 1,
