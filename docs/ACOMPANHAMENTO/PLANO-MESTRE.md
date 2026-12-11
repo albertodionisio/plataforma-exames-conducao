@@ -39,6 +39,8 @@
 **Branch de trabalho:** `main`  
 **Fonte de verdade:** GitHub. Este plano é o roteiro transversal das oito fases; os ficheiros `PENDENTE.md` continuam a controlar reservas, IDs, ficheiros protegidos e critérios específicos de cada tarefa.
 
+**Índice de acompanhamento actualizado automaticamente:** `docs/ACOMPANHAMENTO/INDICE-TAREFAS.md` (não editar manualmente).
+
 > **Regra principal:** este documento é uma lista viva do que ainda falta. Quando uma etapa estiver concluída **e validada**, ela sai daqui e entra em `HISTORICO-DE-CONCLUSAO.md`, com data, evidência e commit. O plano deve diminuir à medida que o projecto avança; não se mantém trabalho concluído como pendência.
 
 ## Como uma sessão nova deve retomar
