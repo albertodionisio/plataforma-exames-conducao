@@ -70,3 +70,12 @@ DADOS-079 (2026-11-22): a imagem A47 foi substituída pelo recorte vectorial do 
 - A resposta C foi mantida na mesma posição; a imagem original `public/exames/exame19/exame19_13.jpg` foi preservada sem alteração.
 - Origem APK: `original/extraido/exame19.json`, pergunta 13.
 - Base legal indicada para validação pedagógica/jurídica: Código da Estrada, artigo 26.º, n.º 1. A revisão jurídica global da pergunta continua dentro da DADOS-086.
+
+
+## Revisão pedagógica e jurídica DADOS-020 — 11-12-2026
+
+- 18 explicações genéricas foram substituídas por justificações específicas; a Q24 foi corrigida para indicar os efeitos reais da chuva: menor visibilidade, menor aderência e maior distância de travagem.
+- Corrigidas gralhas de formulação em Q5 («têm»), Q6 («feito») e Q10 («no transporte colectivo»).
+- Q14 foi alinhada com o art. 80.º, n.º 1, alíneas a) e b): podem ser testados condutores e peões intervenientes em acidentes.
+- Q15 foi alinhada com o art. 100.º, n.º 2: animais, atrelados ou não, devem seguir a passo em pontes, túneis e passagens de nível.
+- A revisão de Q24 mantém a chave A e substitui a opção incorrecta sobre «maior visibilidade» por «menor visibilidade, menor aderência e maior distância de travagem».
