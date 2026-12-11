@@ -14,6 +14,7 @@ for(const rel of ["PENDENTE.md","data/exames/PENDENTE.md"])for(const t of sectio
  if(active.has(t.id))errors.push("ID duplicado nas pendências: "+t.id+" ("+active.get(t.id)+" e "+rel+")");else active.set(t.id,rel);
  if(!/^- Estado:\s*.+/m.test(t.body))errors.push(t.id+": estado não declarado em "+rel);
  if(/^- Estado:\s*CONCLU[IÍ]DA\b/im.test(t.body))errors.push(t.id+" continua em PENDENTE mas está marcada CONCLUÍDA");
+ if(/^- Estado:\s*SUPERADA\b/im.test(t.body))errors.push(t.id+" continua em PENDENTE mas está marcada SUPERADA");
 }
 function historyPhaseNumbers(s){return [...s.matchAll(/^## .*?Fase (\d+) — .*?CONCLU[IÍ]D[AO]/gmi)].map(m=>+m[1]);}
 const plan=docs["docs/ACOMPANHAMENTO/PLANO-MESTRE.md"],phases=[...plan.matchAll(/^# Fase (\d+) —/gm)].map(m=>+m[1]);
