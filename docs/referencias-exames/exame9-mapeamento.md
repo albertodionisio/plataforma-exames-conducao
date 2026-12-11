@@ -91,3 +91,6 @@ Conteúdo elaborado a partir de `original/extraido/exame9.json`. A revisão peda
 - A periodicidade da inspecção da Q20 decorre do Diploma Ministerial n.º 74/2019, art. 5.º, n.ºs 2, al. c), e 3 — não apenas do Código da Estrada.
 - O script de fluxo foi actualizado para exercitar também o Exame 9. CI pendente no momento desta alteração.
 - A auditoria DADOS-086 dos Exames 1–30 está concluída; a auditoria automática não apresentou candidatos semânticos envolvendo E9 no run 48784132075 SUCCESS.
+
+
+**Actualização pedagógica Q8/Q14 — 11-12-2026:** as explicações foram reescritas para explicitar os limites específicos de motociclos com carro lateral (50/70 km/h) e de ciclomotores/quadriciclos (40/45 km/h), nos termos da tabela do art. 33.º, n.º 1. Os pares sinalizados pelo auditor com E11Q18/E13Q24/E20Q12 são falsos positivos: comparam categorias diferentes e limites distintos.
