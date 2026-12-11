@@ -26,7 +26,7 @@
 
 - FE-015 / GER-034 permanece concluída e validada (05/12).
 - Próxima prioridade documental/operacional: concluir a reconciliação individual das tarefas antigas de conteúdo (Tarefa 2.2), respeitando reservas activas em `data/exames/PENDENTE.md`.
-- GER-023: falta o teste prático de alternância entre duas contas de teste no mesmo navegador, para confirmar o isolamento do cache individual por UID.
+- GER-023: testes automatizados de isolamento entre dois UIDs no mesmo armazenamento passaram em 11/12 (run `48728849212`); falta apenas confirmação prática no navegador real, alternando duas contas de teste.
 - A redistribuição global das 1.275 perguntas (DADOS-084) está concluída e validada; a integração final dos sinais continua adiada para o final da Fase 2.
 - A etapa 3.2 (sincronização multi-dispositivo de tentativas) continua por fazer e é a próxima etapa de programação da Fase 3, conforme decisão de 06/12.
 - APK e auditoria global continuam por executar. A preparação comercial foi concluída no âmbito definido pelo proprietário. O lançamento continua sujeito à conclusão das etapas técnicas e à autorização expressa; não declarar o produto lançado.
