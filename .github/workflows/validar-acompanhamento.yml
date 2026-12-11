@@ -33,7 +33,7 @@ jobs:
         run: node scripts/gerar-indice-acompanhamento.js
       - name: Publicar índice actualizado na main
         run: |
-          if git diff --quiet -- docs/ACOMPANHAMENTO/INDICE-TAREFAS.md; then
+          if [ -z "$(git status --porcelain -- docs/ACOMPANHAMENTO/INDICE-TAREFAS.md)" ]; then
             echo "Índice sem alterações."
             exit 0
           fi
