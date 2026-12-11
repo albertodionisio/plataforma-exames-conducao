@@ -43,9 +43,9 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 ## Distribuição das respostas correctas
 
 - A: 6
-- B: 8
+- B: 7
 - C: 6
-- D: 5
+- D: 6
 
 As posições não seguem sequência cíclica deliberada. As alternativas foram redigidas para evitar que a resposta correcta seja sistematicamente a mais longa.
 
@@ -74,3 +74,25 @@ Não foram introduzidas multas, dimensões, distâncias ou procedimentos não co
 ## Linguagem pedagógica
 
 Os enunciados foram apresentados como situações do quotidiano e as explicações passaram a orientar a conduta prática, sem referências a artigos ou diplomas. A base normativa de cada pergunta permanece indicada exclusivamente no mapa acima.
+
+
+## Auditoria de coerência das chaves — 11-12-2026
+
+A comparação directa entre as quatro alternativas, a chave e a explicação identificou 12 índices incorrectos. Foram corrigidas apenas as chaves quando a alternativa correcta já existia; em Q10, Q11 e Q18 a ordem das alternativas foi também ajustada para manter a distribuição equilibrada, sem alterar o texto das opções.
+
+| Pergunta | Chave anterior | Chave correcta | Fundamento |
+|---:|:---:|:---:|---|
+| 7 | B | C | Art. 102.º, n.º 4 — fila única quando a visibilidade ou intensidade do trânsito o aconselhem |
+| 10 | A | C | Art. 104.º, n.º 1 — avaliar distância e velocidade dos veículos |
+| 11 | C | D | Art. 104.º, n.º 2 — atravessar o mais rapidamente possível |
+| 12 | B | D | Art. 104.º, n.º 3 — utilizar passagem sinalizada quando existente a menos de 50 m |
+| 13 | D | A | Art. 104.º, n.º 3 — atravessar perpendicularmente quando não houver passagem próxima |
+| 14 | A | D | Art. 104.º, n.º 4 — não parar na faixa nem perturbar o trânsito |
+| 15 | B | C | Art. 106.º, n.º 2 — deixar concluir a travessia já iniciada |
+| 18 | D | C | Art. 106.º, n.º 1 — ceder prioridade à pessoa com deficiência visual |
+| 19 | C | B | Art. 32.º, n.º 1, al. i) — moderar especialmente a velocidade na aproximação à passagem pedonal |
+| 22 | C | A | Art. 107.º, al. e) — cadeira de rodas equiparada ao trânsito de peões |
+| 24 | B | C | Art. 107.º, al. d) — utilização de patins equiparada ao trânsito de peões |
+| 25 | C | B | Art. 105.º, n.º 1 — luz branca para a frente e vermelha para a retaguarda, à direita |
+
+**Distribuição final:** A=6, B=7, C=6, D=6. Os enunciados e as explicações pedagógicas foram preservados; a alteração alinha a resposta assinalada com a alternativa que a explicação já justificava.
