@@ -1,0 +1,30 @@
+name: Validar catálogo imediato
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "app.js"
+      - "scripts/testar-catalogo-imediato.js"
+      - ".github/workflows/validar-catalogo-imediato.yml"
+  pull_request:
+    paths:
+      - "app.js"
+      - "scripts/testar-catalogo-imediato.js"
+      - ".github/workflows/validar-catalogo-imediato.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Verificar sintaxe da aplicação
+        run: node --check app.js
+      - name: Testar catálogo imediato e segurança de acesso
+        run: node scripts/testar-catalogo-imediato.js
