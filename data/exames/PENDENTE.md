@@ -703,3 +703,11 @@ Ver `docs/referencias-exames/RELATORIO-DUPLICACOES.md` para as decisões e evid�
 - E3Q16, E19Q11, E22Q16, E27Q17 e E30Q16 foram também conferidas; as explicações existentes estão coerentes com a respectiva chave.
 - A revisão não altera o estado das duplicações: os grupos 18, 19, 20, 22, 24 e 25 continuam confirmados como duplicações sem uma competência alternativa sustentada pelas imagens. Não foram alteradas perguntas, alternativas, chaves ou imagens nesses seis grupos.
 - A revisão das explicações foi registada em docs/referencias-exames/RELATORIO-DUPLICACOES.md. DADOS-086 permanece EM CURSO. A validação CI dos commits de conteúdo/documentação ainda está em execução e será confirmada antes de qualquer conclusão.
+
+
+### Ajustes de coerência após conferência das alternativas — 11-12-2026
+
+- **E24Q6:** corrigido o lapso «obriga e reduz» para «obriga a reduzir» e alinhada a alternativa B com a finalidade real das luzes de perigo: «avisar os outros utentes da via». A chave B foi preservada; a alternativa C foi corrigida gramaticalmente, sem mudar o seu sentido incorrecto.
+- **E20Q17:** explicação reescrita para ensinar a relação entre avaliação de risco, velocidade, distância e decisões arriscadas, sem referir a letra da alternativa.
+- **E14Q24:** explicação afinada para não generalizar falta de reflexos/visão entre jovens nem afirmar causalidade não sustentada pelo enunciado.
+- As duas perguntas de cada grupo continuam com as respectivas chaves originais (excepto correcções anteriores já documentadas); as duplicações 18, 19, 20, 22, 24 e 25 continuam pendentes de diferenciação sustentada. Não foram alteradas imagens.
