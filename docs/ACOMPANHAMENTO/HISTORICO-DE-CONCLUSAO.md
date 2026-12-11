@@ -225,3 +225,9 @@ As próximas entradas devem ser acrescentadas no topo desta secção, com data, 
 - CI de referência: run [47092488058](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47092488058) SUCCESS.
 - Confirmação do proprietário: a versão apresentada na plataforma mostra a ordem global embaralhada, como pretendido; a ordem das perguntas dentro dos exames também está embaralhada. A confirmação visual complementa os testes de integridade e origem única.
 - O antigo apontamento de Preview/sem merge estava desactualizado: o script está efectivamente integrado e carregado na `main`. DADOS-084 retirada das pendências.
+
+
+## Itens superados retirados das pendências — 2026-12-11
+
+- **GER-025 — Login em Preview:** superada pela decisão de trabalhar exclusivamente na `main` e validar Google Login apenas no domínio de produção autorizado. Registo anterior preservado em `HISTORICO.md`; não reactivar Preview nem autorizar `vercel.app` amplo.
+- **FE-005 — Publicação Netlify:** superada pela decisão de abandonar Netlify e usar Vercel. Registo anterior preservado em `HISTORICO.md`; não reactivar `netlify.toml` nem builds Netlify.
