@@ -294,6 +294,7 @@ const vm = require("node:vm");
     "A rota directa do Exame 51 deve abrir com um plano Completo");
 
   for(let n=1;n<=30;n++){
+    if(n===5)continue; // O Exame 5 tem teste de fluxo e submissão automática dedicado abaixo.
     await navegar("#/exame/"+n);
     assert.match(app.innerHTML,/Pergunta 1 de 25/,"Exame "+n+" deve abrir com 25 perguntas");
     const estadoInicial=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso."+n));
