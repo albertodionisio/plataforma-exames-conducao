@@ -275,7 +275,7 @@ window.EXAMES[29] = [
     "numero": 16,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O agente regulador de trânsito da fotografia manda:",
+    "enunciado": "O agente levanta o braço direito verticalmente, com a palma da mão voltada para a frente. Que ordem transmite ao trânsito que vem de frente?",
     "imagem": {
       "src": "public/exames/exame29/exame29_16.jpg",
       "descricao": "Imagem original da pergunta 16 do Exame 29"
