@@ -113,7 +113,7 @@ window.EXAMES[27] = [
     "numero": 7,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O agente regulador de trânsito que aparece na fotografia, manda",
+    "enunciado": "O agente levanta verticalmente o braço direito e estende horizontalmente o braço esquerdo, com a palma voltada para a frente. Que ordem transmite?",
     "imagem": {
       "src": "public/exames/exame27/exame27_7.jpg",
       "descricao": "Imagem original da pergunta 7 do Exame 27"
