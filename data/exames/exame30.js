@@ -57,21 +57,18 @@ window.EXAMES[30] = [
   },
   {
     "numero": 4,
-    "tema": "Sinalização e regras da via",
+    "tema": "Iluminação",
     "dificuldade": "média",
-    "enunciado": "Durante a noite, quando deve o condutor utilizar as luzes de cruzamento?",
-    "imagem": {
-      "src": "public/exames/exame30/exame30_4.jpg",
-      "descricao": "Imagem original da pergunta 4 do Exame 30"
-    },
+    "enunciado": "Numa estrada escura, sem veículos, pessoas ou animais próximos que possam ser encandeados, que luz deve o condutor utilizar para iluminar a maior distância possível?",
+    "imagem": null,
     "opcoes": [
-      "Só no cruzamento com pessoas ou animais.",
-      "Durante a paragem ou estacionamento do veículo.",
-      "No cruzamento com outros veículos ou quando esteja a menos de 100 metros do veículo que segue à sua frente.",
-      "Fora das localidades, nos locais em que a iluminação permita uma visibilidade inferior a 25 metros."
+      "As luzes de presença.",
+      "As luzes de cruzamento.",
+      "As luzes de estrada (máximos).",
+      "As luzes de perigo."
     ],
     "correta": 2,
-    "explicacao": "As luzes de cruzamento permitem iluminar a via sem encandear quem circula em sentido contrário ou à frente. Por isso, devem ser usadas ao cruzar com outros veículos e quando se segue a menos de 100 metros do veículo da frente."
+    "explicacao": "Quando não se verificam as situações que exigem luzes de cruzamento, podem utilizar-se as luzes de estrada para iluminar a via a maior distância. O condutor deve passar aos médios sempre que os máximos possam encandear outros utentes."
   },
   {
     "numero": 5,
