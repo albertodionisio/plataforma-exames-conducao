@@ -992,3 +992,12 @@
 - CI de referência: run [47092488058](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/47092488058) SUCCESS.
 - Confirmação do proprietário: a versão apresentada na plataforma mostra a ordem global embaralhada, como pretendido; a ordem das perguntas dentro dos exames também está embaralhada. A confirmação visual complementa os testes de integridade e origem única.
 - O antigo apontamento de Preview/sem merge estava desactualizado: o script está efectivamente integrado e carregado na `main`. DADOS-084 retirada das pendências.
+
+
+## 2026-12-11 — GER-041 — Validação e índice automático do acompanhamento — CONCLUÍDA
+
+- Criado `scripts/validar-acompanhamento.js` com testes positivos/negativos: verifica os documentos centrais, IDs duplicados nas pendências, estados ausentes, tarefas CONCLUÍDAS/SUPERADAS ainda pendentes, referências do plano sem registo e cobertura das oito fases entre plano activo e histórico. Detecta também subtarefas concluídas deixadas no plano activo.
+- Criado `scripts/gerar-indice-acompanhamento.js`; o workflow `.github/workflows/validar-acompanhamento.yml` executa em cada push à `main`, valida os documentos e gera/publica automaticamente `docs/ACOMPANHAMENTO/INDICE-TAREFAS.md` quando o índice muda.
+- O índice foi efectivamente gerado e confirmado no commit automático `168b39c0d02b7db8c495f2339e8f6933727fdf20`; apresenta as oito fases, tarefas abertas, estado e origem. A atribuição de fase é conservadora para não inventar relações.
+- Testes positivos/negativos e validação documental: GitHub Actions run [48729416388](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48729416388) SUCCESS.
+- Salvaguarda: o sistema não fecha tarefas nem transfere reservas automaticamente; o índice reflecte as fontes oficiais e a validação bloqueia incoerências. A conclusão de uma tarefa continua a exigir evidência e actualização explícita dos documentos de origem.
