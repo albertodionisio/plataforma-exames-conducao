@@ -84,9 +84,9 @@
 
 Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e validadas. Não é uma lista de tarefas abertas. Uma etapa só entra aqui quando existe evidência verificável e, quando exigido, confirmação do proprietário.
 
-## Registos de base importados para continuidade
+## Fotografia histórica importada para continuidade — 03/12/2026
 
-> Estes registos resumem entregas anteriores consultadas no GitHub e na memória de trabalho. Quando um registo histórico mais antigo tiver evidência incompleta, a limitação fica explícita. Não transforma tarefas ainda abertas em concluídas.
+> Esta secção preserva o retrato documental consultado em 03/12/2026; **não representa o estado actual das tarefas**. Registos de conclusão posteriores, incluindo os que aparecem acima ou abaixo desta fotografia, prevalecem. O estado actual das tarefas abertas deve ser consultado em `PENDENTE.md` e `data/exames/PENDENTE.md`.
 
 ### Base funcional e de infraestrutura
 
@@ -104,11 +104,11 @@ Este ficheiro preserva as etapas retiradas do plano vivo depois de concluídas e
 
 - **DADOS-080 — Integração de imagens dos Exames 36, 37 e 39 — implementação portada para a branch.** Commit de integração anteriormente registado: `fe1161ff961fcf45a15f813fcbac01ea9c4eeb21`; CI histórico aprovado. Permanecem confirmação visual e confirmação das correspondências J109/G66, bem como auditoria oficial do Exame 39. Não concluída.
 - **DADOS-082 — Auditoria transversal e integração de sinais oficiais — implementação e CI registados como concluídos; validação visual/funcional do proprietário pendente.** Exames 39, 40, 41, 42 e 47; correcções confrontadas com PDF oficial; compatibilidade com tentativas antigas. Runs registados: 46702621588 e 46702621658. Não concluída até validação do proprietário.
-- **DADOS-084 — Redistribuição determinística das 1.275 perguntas — implementação e CI registados; validação do proprietário pendente.** 51 exames × 25 perguntas, 1.275 origens únicas, quotas de imagens equilibradas e compatibilidade de tentativas antigas. Runs registados: 46702621588 e 46702621658. Não concluída até validação do proprietário.
-- **FE-015 — Planos completos 1–51 e ordem aleatória por tentativa — implementação e CI anteriores aprovados; validação visual/funcional do proprietário pendente.** Free 1–3, Básicos 1–25, Completos 1–51; persistência da ordem e revisão. Não concluída.
-- **DADOS-066 — Reformulação do Exame 39 — texto reformulado e publicado parcialmente; auditor oficial e sobreposições com Exame 33 ainda por resolver.** Não concluída.
+- **DADOS-084 — fotografia de 03/12:** a validação do proprietário ainda estava pendente nessa data. O registo de 11/12 mais abaixo confirma a conclusão e substitui expressamente este estado antigo.
+- **FE-015 / GER-034 — fotografia de 03/12:** a validação visual/funcional ainda estava pendente nessa data. O registo de conclusão de 05/12 no início deste ficheiro substitui este estado antigo; a tarefa não é trabalho activo.
+- **DADOS-066 — fotografia de 03/12:** o estado parcial aqui registado foi superado pelo registo de conclusão de 03/12 mais abaixo. Não é trabalho activo.
 - **DADOS-079 — Auditoria de sinais dos Exames 1–30 — trabalho parcial histórico; reserva pertence a outra sessão.** Não concluída; requer autorização do proprietário para eventual transferência.
-- **DADOS-034 — Exame 33 — tarefa reservada a outra sessão e com sinal antigo.** Não assumir sem autorização do proprietário; há sobreposições a coordenar com Exame 39.
+- **DADOS-034 — fotografia de 03/12:** a tarefa estava reservada a outra sessão. Em 11/12, o proprietário autorizou a assunção de reservas antigas; contudo, a actualização do estado na lista de dados continua bloqueada pela reserva activa DADOS-086 sobre o ficheiro inteiro `data/exames/PENDENTE.md` e `HISTORICO.md`. Não tratar como concluída nem editar esses ficheiros enquanto a reserva se mantiver.
 
 ### GitHub, CI e Preview — fotografia da consulta de 2026-12-03
 
