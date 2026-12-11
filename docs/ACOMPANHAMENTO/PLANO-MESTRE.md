@@ -253,17 +253,6 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 ---
 
-# Fase 7 — Preparação comercial e operacional
-
-**Estado: CONCLUÍDA NO ÂMBITO DEFINIDO PELO PROPRIETÁRIO (10/12/2026).**
-
-- O proprietário confirmou que não são necessárias tarefas adicionais de formalidades legais e operacionais para este projecto, incluindo levantamento de registo comercial, facturação, termos de utilização, política de privacidade ou procedimentos formais de suporte.
-- A preparação comercial necessária foi realizada: teste real ePay Live de 1 MT via M-Pesa, confirmação da venda no painel ePay, confirmação do valor líquido recebido, activação do Semanal Básico e reposição/validação visual do preço normal de 50 MT.
-- Não criar pendências para os itens dispensados pelo proprietário. Esta decisão não equivale a uma declaração geral sobre obrigações legais externas; apenas define o âmbito deste projecto conforme a decisão do proprietário.
-- **Limite de evidência:** a cobrança real de 50 MT não foi testada. O teste de 1 MT já foi concluído e não deve ser repetido.
-
----
-
 # Fase 8 — Lançamento e acompanhamento
 
 **Objectivo:** disponibilizar a Web e o APK de forma controlada e acompanhar a operação.
