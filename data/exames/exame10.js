@@ -427,7 +427,7 @@ window.EXAMES[10] = [
       "Não, até conseguir efectuar a manobra em segurança."
     ],
     "correta": 3,
-    "explicacao": "Fora das localidades, os motociclos simples não devem exceder 90 km/h, salvo se existir um limite inferior devidamente sinalizado.",
+    "explicacao": "Antes de mudar de direcção, o condutor deve certificar-se de que a manobra não cria perigo ou embaraço para o restante trânsito. Se não consegue garantir que a pode realizar em segurança, deve aguardar até estarem reunidas as condições necessárias.",
     "imagem": {
       "descricao": "Imagem original da pergunta 24 do Exame 10",
       "src": "public/exames/exame10/exame10_24.jpg"
