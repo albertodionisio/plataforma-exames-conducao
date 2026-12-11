@@ -84,3 +84,5 @@ DADOS-079 (2026-11-22): a imagem G63 foi substituída pelo recorte vectorial do 
 **Actualização Q16/Q22 — 11-12-2026:** Q16 passou a avaliar o posicionamento correcto do veículo ao parar/estacionar nas localidades (art. 56.º, n.º 4), em vez de repetir uma pergunta genérica sobre proibição de paragem/estacionamento. Q22 passou a avaliar a única circunstância em que se deve mover uma vítima grave antes da chegada do socorro: perigo imediato no local.
 
 **Actualização Q12 — sinal turístico J17 (11-12-2026):** o enunciado identifica o símbolo de árvores e a explicação indica reserva florestal, distinguindo-a dos sinais J80 (hospital) e J28 (reserva de caça).
+
+**Actualização Q7 — gesto de agente (11-12-2026):** o enunciado passou a identificar a combinação do braço direito vertical com o braço esquerdo horizontal, que ordena a paragem do trânsito da frente e da retaguarda.
