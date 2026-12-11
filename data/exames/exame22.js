@@ -23,7 +23,7 @@ window.EXAMES[22] = [
     "numero": 2,
     "tema": "Sinalização e regras da via",
     "dificuldade": "média",
-    "enunciado": "O que indica o sinal?",
+    "enunciado": "O sinal G62 apresentado na imagem indica:",
     "imagem": {
       "descricao": "Sinal G62 de área reservada para veículos de emergência, extraído do PDF oficial de sinais",
       "src": "public/sinais/G62-sinal-pdf-600dpi.png"
