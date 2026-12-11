@@ -4,7 +4,7 @@
 - Enquanto a subscrição está pendente, os exames pagos mostram «A verificar o plano...». Os exames gratuitos continuam identificados como grátis. A rota de exame mantém a barreira `subscriptionReady` e `temAcesso()` continua a negar acesso pago até confirmar o UID e a subscrição.
 - A recuperação de exame pendente e os redireccionamentos continuam dependentes da conclusão da leitura. A FE-002 não foi alterada.
 - Teste isolado `scripts/testar-catalogo-imediato.js` e workflow `Validar catálogo imediato`: run [48734921726](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48734921726) SUCCESS, incluindo `node --check app.js`.
-- **Limite:** falta validação real no navegador com conta e subscrição activas. Não há ainda medição de latência nem confirmação visual do utilizador.
+- **Validação visual do proprietário (11/12/2026):** captura após autenticação confirma sessão iniciada, catálogo apresentado e exames pagos temporariamente identificados como «A verificar o plano...», enquanto os gratuitos permanecem visíveis. Confirma o comportamento inicial esperado; ainda falta aguardar a conclusão da leitura Firestore e verificar o estado final de acesso conforme o plano. A captura do ecrã de abertura não valida a subscrição. Não há medição de latência.
 
 ## Adenda de experiência e performance — 11/12/2026
 
