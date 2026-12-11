@@ -381,21 +381,21 @@ window.EXAMES[27] = [
   },
   {
     "numero": 22,
-    "tema": "Comportamento, prevenção e segurança",
+    "tema": "Protecção de vítimas em acidentes",
     "dificuldade": "média",
-    "enunciado": "Num acidente há feridos muitos graves. Que deve fazer-se não sabe como os ajudar?",
+    "enunciado": "Em que circunstância deve o condutor mover uma vítima com ferimentos graves antes da chegada dos serviços de emergência?",
     "imagem": {
       "src": "public/exames/exame27/exame27_22.jpg",
       "descricao": "Imagem original da pergunta 22 do Exame 27"
     },
     "opcoes": [
-      "Abandonar o local e não fazer nada.",
-      "Não lhes tocar e ligar ao 112.",
-      "Retirar rapidamente os feridos do veículo e levá-los para o hospital mais próximo.",
-      "Sinalizar o acidente e prestar auxílio dentro das suas capacidades."
+      "Sempre que a vítima esteja inconsciente.",
+      "Apenas se existir perigo imediato no local e a remoção for indispensável para afastá-la desse perigo.",
+      "Sempre que o transporte para o hospital pareça mais rápido.",
+      "Para libertar a via o mais depressa possível."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do APK original. Não lhes tocar e ligar ao 112. A chave foi preservada para manter a correspondência com o exame de origem."
+    "explicacao": "Uma vítima com ferimentos graves não deve ser movimentada sem necessidade, pois isso pode agravar lesões. A remoção só se justifica quando existe perigo imediato no local e é indispensável afastar a vítima desse perigo; deve chamar-se o 112 e seguir as instruções dos profissionais."
   },
   {
     "numero": 23,
