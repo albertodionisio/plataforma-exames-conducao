@@ -138,18 +138,18 @@ window.EXAMES[38] = [
   },
   {
     "numero": 10,
-    "tema": "Avaliação antes de atravessar",
+    "tema": "Circulação pedonal no passeio",
     "dificuldade": "fácil",
-    "enunciado": "Antes de atravessar uma estrada movimentada, o que deve verificar para decidir se pode passar?",
+    "enunciado": "Num passeio estreito, uma pessoa pára a conversar e bloqueia a passagem, obrigando outros peões a sair para a faixa de rodagem. Como deve proceder?",
     "imagem": null,
     "opcoes": [
-      "Apenas a cor do veículo que se aproxima.",
-      "Se o condutor olha na sua direcção, ignorando a velocidade.",
-      "A distância e a velocidade dos veículos.",
-      "Apenas a existência de iluminação pública."
+      "Pode permanecer, porque o passeio é destinado exclusivamente aos peões.",
+      "Pode ficar se pedir licença aos outros peões para passarem pela faixa.",
+      "Deve deixar a passagem livre e não perturbar a circulação pedonal.",
+      "Os outros peões devem contornar o obstáculo pela faixa de rodagem."
     ],
     "correta": 2,
-    "explicacao": "A pessoa deve avaliar a distância e a velocidade dos veículos. Só deve iniciar a travessia quando tiver a certeza de que consegue fazê-la sem perigo."
+    "explicacao": "O peão não deve utilizar o passeio de modo a prejudicar ou perturbar o trânsito de outras pessoas. Deve deixar passagem livre e não obrigar os outros a sair para a faixa de rodagem."
   },
   {
     "numero": 11,
@@ -200,7 +200,7 @@ window.EXAMES[38] = [
     "numero": 14,
     "tema": "Paragem na faixa",
     "dificuldade": "média",
-    "enunciado": "Uma pessoa pára no meio da faixa para responder a uma mensagem, embora não exista perigo nem necessidade. Essa atitude é:",
+    "enunciado": "Durante a travessia, um peão pára no meio da faixa de rodagem para conversar. Qual é a conduta correcta?",
     "imagem": null,
     "opcoes": [
       "Permitida em estradas com duas vias.",
@@ -209,7 +209,7 @@ window.EXAMES[38] = [
       "Evitar parar na faixa sem necessidade."
     ],
     "correta": 3,
-    "explicacao": "O peão não deve parar na faixa sem necessidade. Paragens inesperadas podem surpreender os condutores e criar risco de atropelamento."
+    "explicacao": "O peão não deve parar na faixa de rodagem sem necessidade. Deve concluir a travessia sem permanecer na via, evitando surpreender os condutores e criar risco de atropelamento."
   },
   {
     "numero": 15,
