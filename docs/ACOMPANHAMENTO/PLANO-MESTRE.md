@@ -1,7 +1,7 @@
-> **ADENDA DE RAPIDEZ — 11/12/2026**
+> **ADENDA DE RAPIDEZ — 12/12/2026**
 >
-> - GER-035: as optimizações de isolamento das leituras de subscrição, carregamento não bloqueante dos scripts (`defer`) e catálogo imediato estão implementadas na `main`; CI específico do catálogo run 48734921726 SUCCESS. Os 51 ficheiros de exames totalizam 1.063.224 bytes.
-> - O proprietário confirmou visualmente em 11/12/2026 a sessão autenticada e o catálogo visível enquanto os exames pagos mostram «A verificar o plano...». Falta confirmar que a leitura da subscrição termina e que o acesso final corresponde ao plano. Manter GER-035 em validação; não declarar latência medida nem fluxo completo validado.
+> - GER-035: as optimizações de isolamento das leituras de subscrição, `defer`, catálogo imediato e splash de cerca de 3,2 segundos estão na `main`. A auditoria estática confirma que cada um dos 51 ficheiros de exames existe e aparece uma única vez; o total é 1.069.142 bytes. `Validar catálogo imediato` run 49028072160 SUCCESS. Este total é o tamanho dos ficheiros no repositório, não uma medição de transferência ou latência.
+> - O proprietário confirmou visualmente a sessão autenticada, o catálogo imediato e a nova duração do splash. Continua por confirmar o fim da leitura Firestore/acesso final e o desempenho real em dispositivo, a validar depois de a aplicação estar completa e compilada. O carregamento progressivo não foi implementado porque exige alteração coordenada de `app.js`, ficheiro partilhado reservado.
 >
 # Plano mestre de execução — ESTRADA-JB
 
@@ -31,7 +31,7 @@
 > - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
 
 
-**Actualizado:** 2026-12-11  
+**Actualizado:** 2026-12-12  
 **Branch de trabalho:** `main`  
 **Fonte de verdade:** GitHub. Este plano é o roteiro transversal das oito fases; os ficheiros `PENDENTE.md` continuam a controlar reservas, IDs, ficheiros protegidos e critérios específicos de cada tarefa.
 
