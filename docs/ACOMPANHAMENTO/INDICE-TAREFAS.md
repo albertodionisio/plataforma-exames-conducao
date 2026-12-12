@@ -3,7 +3,7 @@
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
 **Gerado em:** 2026-12-12
-**Tarefas registadas nas pendências:** 38
+**Tarefas registadas nas pendências:** 37
 
 ## Estado das oito fases
 
@@ -59,9 +59,8 @@
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
 | GER-041 | Transversal / fase por mapear | Limpar a marca de água do canto das imagens dos exames | EM CURSO | PENDENTE.md | 2026-12-11 16:20 UTC+02 |
-| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | EM CURSO | PENDENTE.md | 12-12-2026 10:04 UTC+02. |
 
 ## Próxima acção indicada no plano
 
-**Fase 2 — continuar GER-042 (Tarefa 2.2): reconciliação individual das tarefas antigas e do conteúdo.** A autorização do proprietário permite assumir reservas com último sinal comprovadamente superior a 24 horas. GER-012 e FE-002 foram retomadas e passaram a EM VALIDAÇÃO, sem serem declaradas concluídas enquanto faltarem as confirmações indicadas em `PENDENTE.md`. A reserva DADOS-086 foi libertada após conclusão e arquivamento. GER-042 pode agora reconciliar `data/exames/PENDENTE.md` e `HISTORICO.md`, respeitando as reservas específicas ainda activas. A revisão pedagógica geral não será reaberta e a integração final de sinais/imagens permanece para o fecho da Fase 2.
+**Fase 2 — Tarefa 2.2 / GER-042 concluída em 12/12/2026.** As entradas antigas foram reconciliadas com a `main`; as instruções de integração já superadas foram assinaladas como históricas; os estados EM VALIDAÇÃO mantêm bloqueios específicos; e o índice automático foi regenerado. Não foi reaberta a revisão pedagógica geral nem antecipada a integração final de sinais/imagens. As tarefas DADOS-001 a DADOS-031 e DADOS-034/039 continuam abertas apenas pelos bloqueios individuais registados em `data/exames/PENDENTE.md`; DADOS-079/080/082 permanecem adiadas.
 
