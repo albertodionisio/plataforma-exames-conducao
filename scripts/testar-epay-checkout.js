@@ -88,7 +88,8 @@ function seed(key, planCode, status, updatedAt) {
     amount: plans[planCode].amount.toFixed(2), currency: "MZN",
     durationDays: plans[planCode].days, graceDays: plans[planCode].graceDays,
     status, provider: "epay", providerEnvironment: "sandbox",
-    externalReference: "estrada_" + id, idempotencyKey: key, updatedAt
+    externalReference: "estrada_" + id, idempotencyKey: key,
+    updatedAt: { toMillis: () => updatedAt.getTime() }
   });
   return id;
 }
