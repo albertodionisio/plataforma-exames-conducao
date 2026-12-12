@@ -53,7 +53,7 @@ window.EXAMES[20] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. A faculdade de a pessoa distinguir entre o bem e o mal, de julgar os seus actos e de adoptar uma determinada forma de conduta. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Consciência moral é a capacidade de avaliar os próprios actos, distinguindo o que se considera correcto do que é incorrecto, e orientar a conduta em função desse juízo. Não se confunde com interpretar sinais nem com executar uma manobra de trânsito."
   },
   {
     "numero": 4,
@@ -107,7 +107,7 @@ window.EXAMES[20] = [
       "subida de inclinação acentuada para camiões."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. subida de inclinação acentuada. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal de perigo representado anuncia uma subida acentuada. A advertência permite ao condutor antecipar o esforço exigido ao veículo e adaptar a velocidade e a mudança de caixa antes de iniciar a inclinação."
   },
   {
     "numero": 7,
@@ -125,7 +125,7 @@ window.EXAMES[20] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Visibilidade reduzida. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal adverte para visibilidade reduzida. Perante essa condição, o condutor deve moderar a velocidade, aumentar a distância de segurança e utilizar iluminação adequada, de modo a conseguir parar dentro do espaço visível."
   },
   {
     "numero": 8,
@@ -143,7 +143,7 @@ window.EXAMES[20] = [
       "Não, se o veículo tiver cintos de segurança"
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Sim, porque pode evitar lesões na zona do pescoço. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O encosto de cabeça deve ser regulado à altura do ocupante e ficar próximo da cabeça. Quando correctamente ajustado, limita o movimento brusco para trás num choque traseiro e reduz o risco de lesões cervicais."
   },
   {
     "numero": 9,
@@ -161,7 +161,7 @@ window.EXAMES[20] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Descida de inclinação acentuada ao longo da distância indicada. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal indica uma descida acentuada que se prolonga pela distância indicada no próprio sinal. A informação refere-se à extensão do troço em declive, não apenas à existência de uma descida pontual."
   },
   {
     "numero": 10,
@@ -179,7 +179,7 @@ window.EXAMES[20] = [
       "Não podem ser punidas."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. São punidas com pena de prisão de três dias a seis meses e multa de 5000 Mt. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A condução de veículo na via pública exige habilitação legal adequada à categoria. A falta de carta não é uma simples irregularidade documental: significa que a pessoa não demonstrou possuir o título legal exigido para conduzir. A sanção concreta deve ser conferida na legislação vigente antes de ser usada como referência de estudo."
   },
   {
     "numero": 11,
@@ -197,7 +197,7 @@ window.EXAMES[20] = [
       "Nenhuma das restantes opções deve ser considerada nesta situação."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Sim, de segurança passiva. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O airbag é um dispositivo de segurança passiva: actua para reduzir as consequências das lesões quando ocorre uma colisão. Não evita, por si só, que o acidente aconteça; por isso não é um elemento de segurança activa."
   },
   {
     "numero": 12,
@@ -233,7 +233,7 @@ window.EXAMES[20] = [
       "Quando detecta um perigo."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Quando age sobre o veículo. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "No processo de condução, o condutor recolhe informação, interpreta-a e decide a resposta. O acto motor seleccionado materializa-se quando executa a acção sobre os comandos do veículo, como travar, acelerar ou mudar a direcção."
   },
   {
     "numero": 14,
@@ -251,7 +251,7 @@ window.EXAMES[20] = [
       "Só devem ser usados de dia"
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Devem ser evitadas, em especial à noite. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Com nevoeiro, as luzes de máximos podem reflectir-se nas gotículas suspensas e provocar encandeamento, prejudicando a própria visibilidade. Por isso devem ser evitadas, sobretudo à noite; deve usar-se iluminação adequada às condições e às regras aplicáveis."
   },
   {
     "numero": 15,
@@ -269,7 +269,7 @@ window.EXAMES[20] = [
       "Só quando é tomado com medicamento."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Antes de superar o limite legal permitido. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O álcool pode prejudicar a atenção, a percepção, o julgamento e o tempo de reacção mesmo antes de ser ultrapassado o limite legal. Estar abaixo do limite não significa estar livre de risco nem torna seguro conduzir depois de beber."
   },
   {
     "numero": 16,
@@ -323,7 +323,7 @@ window.EXAMES[20] = [
       "70 km/h"
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. 60 km/h. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Para automóveis ligeiros de passageiros com reboque, a opção indicada no exame estabelece o limite de 60 km/h fora das localidades. A presença do reboque altera o limite aplicável em relação ao automóvel ligeiro sem reboque; o condutor deve ainda respeitar qualquer limite inferior sinalizado."
   },
   {
     "numero": 19,
@@ -341,7 +341,7 @@ window.EXAMES[20] = [
       "Imobilização de um veículo que constitua paragem e que seja motivada por circunstâncias de excesso de tráfego."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. Imobilização de um veículo que não constitua paragem e que não seja motivada por circunstâncias próprias da circulação. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "Estacionamento é a imobilização do veículo que não constitui paragem nem resulta de circunstâncias próprias da circulação. A definição distingue o estacionamento de uma paragem breve e de uma imobilização imposta pelo trânsito."
   },
   {
     "numero": 20,
@@ -377,7 +377,7 @@ window.EXAMES[20] = [
       "Melhora a apreciação das distâncias."
     ],
     "correta": 0,
-    "explicacao": "A opção A é a resposta indicada na chave extraída do exame original. Reduz o campo de visão do condutor. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O álcool afecta a capacidade de condução, incluindo a visão: pode estreitar o campo visual e reduzir a percepção do que acontece lateralmente. Também prejudica a avaliação e a reacção, ao contrário das opções que sugerem melhoria das capacidades."
   },
   {
     "numero": 22,
@@ -413,7 +413,7 @@ window.EXAMES[20] = [
       "Indica uma autorização geral, sem qualquer condição específica."
     ],
     "correta": 1,
-    "explicacao": "A opção B é a resposta indicada na chave extraída do exame original. Pré-advertência da direcção de saída. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "O sinal é de pré-aviso: informa antecipadamente a direcção a seguir para alcançar uma saída. Não indica que o veículo já chegou ao ponto de saída nem substitui a sinalização colocada no local da manobra."
   },
   {
     "numero": 24,
@@ -449,6 +449,6 @@ window.EXAMES[20] = [
       "A via pública destinada a trânsito rápido, com separação física de faixas de rodagem, com cruzamentos de nível nem acesso a propriedades marginais, com acessos condicionados e sinalizada como tal."
     ],
     "correta": 2,
-    "explicacao": "A opção C é a resposta indicada na chave extraída do exame original. A via pública destinada a trânsito rápido, com separação física de faixas de rodagem, sem cruzamentos de nível nem acesso a propriedades marginais, com acessos condicionados e sinalizada como tal. Esta opção corresponde ao comportamento, conceito ou sinal que a pergunta pretende avaliar."
+    "explicacao": "A definição apresentada identifica uma auto-estrada pelas suas características essenciais: trânsito rápido, faixas de rodagem fisicamente separadas, ausência de cruzamentos de nível, acessos condicionados e sinalização própria. A ausência de acessos directos a propriedades marginais contribui para reduzir conflitos de circulação."
   }
 ];
