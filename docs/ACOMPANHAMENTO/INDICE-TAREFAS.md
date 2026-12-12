@@ -59,7 +59,7 @@
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
 | GER-041 | Transversal / fase por mapear | Limpar a marca de água do canto das imagens dos exames | EM CURSO | PENDENTE.md | 2026-12-11 16:20 UTC+02 |
-| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | EM CURSO | PENDENTE.md | 12-12-2026 10:02 UTC+02. |
+| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | EM CURSO | PENDENTE.md | 12-12-2026 10:04 UTC+02. |
 
 ## Próxima acção indicada no plano
 
