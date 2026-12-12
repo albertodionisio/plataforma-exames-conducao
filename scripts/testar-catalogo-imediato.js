@@ -56,7 +56,7 @@ assert.match(depoisLeitura, /Exame 5<\/b><small>Bloqueado — requer plano<\/sma
 // Executa a função real de subscrição com duas leituras Firestore sobrepostas.
 // A resposta da conta anterior nunca pode concluir nem desbloquear a conta actual.
 (async function testarCorridaDeSubscricoes() {
-  const match = app.match(/  function carregarSubscricao\\(user\\) \\{[\\s\\S]*?\\n  \\}/);
+  const match = app.match(/  function carregarSubscricao\(user\) \{[\s\S]*?\n  \}/);
   assert.ok(match, "a função real carregarSubscricao deve existir");
   function adiada() {
     let resolve, reject;
