@@ -32,7 +32,7 @@ assert.ok(fimMaisTardio <= 1800,
 const examScripts = [...html.matchAll(/<script\b[^>]*src="(data\/exames\/exame\d+\.js)"[^>]*><\/script>/g)]
   .map(match => match[1]);
 assert.equal(examScripts.length, 51, "a optimização não pode retirar nenhum dos 51 exames");
-const numerosExames = examScripts.map(source => Number(source.match(/exame(\\d+)\\.js$/)[1])).sort((a, b) => a - b);
+const numerosExames = examScripts.map(source => Number(source.match(/exame(\d+)\.js$/)[1])).sort((a, b) => a - b);
 assert.deepEqual(numerosExames, Array.from({ length: 51 }, (_, i) => i + 1),
   "cada exame de 1 a 51 deve ser carregado exactamente uma vez");
 let totalBytes = 0;
