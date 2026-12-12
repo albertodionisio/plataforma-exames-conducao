@@ -53,4 +53,62 @@ assert.match(depoisLeitura, /Exame 4<\/b><small>Desbloqueado pelo plano<\/small>
   "um plano confirmado deve desbloquear o exame correspondente");
 assert.match(depoisLeitura, /Exame 5<\/b><small>Bloqueado — requer plano<\/small>/,
   "um exame acima do limite do plano deve continuar bloqueado");
-console.log("GER-035: catálogo imediato, estado de verificação e bloqueio de acesso aprovados.");
+// Executa a função real de subscrição com duas leituras Firestore sobrepostas.
+// A resposta da conta anterior nunca pode concluir nem desbloquear a conta actual.
+(async function testarCorridaDeSubscricoes() {
+  const match = app.match(/  function carregarSubscricao\\(user\\) \\{[\\s\\S]*?\\n  \\}/);
+  assert.ok(match, "a função real carregarSubscricao deve existir");
+  function adiada() {
+    let resolve, reject;
+    const promise = new Promise((ok, falhar) => { resolve = ok; reject = falhar; });
+    return { promise, resolve, reject };
+  }
+  const leituras = { "uid-a": adiada(), "uid-b": adiada() };
+  const contaA = { uid: "uid-a" }, contaB = { uid: "uid-b" };
+  const contexto = {
+    subscriptionRequestId: 0,
+    subscriptionData: null,
+    subscriptionReady: false,
+    authUser: contaA,
+    firestoreDb: {
+      collection(nome) {
+        assert.equal(nome, "subscriptions");
+        return { doc(uid) { return { get() { return leituras[uid].promise; } }; } };
+      }
+    },
+    console: { warn() {} }
+  };
+  vm.createContext(contexto);
+  const carregar = vm.runInContext("(" + match[0].trim() + ")", contexto);
+
+  const pedidoA = carregar(contaA);
+  assert.equal(contexto.subscriptionReady, false);
+  contexto.authUser = contaB;
+  const pedidoB = carregar(contaB);
+  assert.equal(contexto.subscriptionReady, false);
+
+  leituras["uid-a"].resolve({ exists: true, data: () => ({ uid: "uid-a", status: "active" }) });
+  await pedidoA;
+  assert.equal(contexto.subscriptionReady, false,
+    "a resposta atrasada da primeira conta não pode concluir a leitura da segunda");
+  assert.equal(contexto.subscriptionData, null,
+    "a resposta atrasada não pode injectar a subscrição da primeira conta");
+
+  leituras["uid-b"].resolve({ exists: true, data: () => ({ uid: "uid-b", status: "active" }) });
+  await pedidoB;
+  assert.equal(contexto.subscriptionReady, true,
+    "a leitura da conta actual deve concluir normalmente");
+  assert.equal(contexto.subscriptionData.uid, "uid-b",
+    "só a subscrição da conta actual pode ficar activa");
+
+  const falha = adiada();
+  leituras["uid-b"] = falha;
+  const pedidoComFalha = carregar(contaB);
+  falha.reject(new Error("Firestore indisponível"));
+  await pedidoComFalha;
+  assert.equal(contexto.subscriptionReady, true,
+    "uma falha da leitura actual deve terminar o estado de espera");
+  assert.equal(contexto.subscriptionData, null,
+    "uma falha de leitura deve manter o acesso pago fechado");
+  console.log("GER-035: catálogo imediato, bloqueio seguro e concorrência de subscrições por UID aprovados.");
+})().catch(error => { console.error(error); process.exitCode = 1; });
