@@ -32,7 +32,7 @@ html.splash-ativo body > :not(#splash-abertura) {
   opacity: 0;
   transform: translateY(22px) scale(.82);
   filter: blur(8px);
-  animation: splash-revelar-marca 1.05s cubic-bezier(.2,.75,.25,1) .12s forwards;
+  animation: splash-revelar-marca .75s cubic-bezier(.2,.75,.25,1) .05s forwards;
 }
 .splash-assinatura {
   position: fixed;
@@ -60,7 +60,7 @@ html.splash-ativo body > :not(#splash-abertura) {
   font-size: 12px;
   font-weight: 400;
   letter-spacing: .04em;
-  animation: splash-subir-revelar .65s ease-out .72s forwards;
+  animation: splash-subir-revelar .45s ease-out .25s forwards;
 }
 .splash-borja {
   margin-top: 3px;
@@ -70,7 +70,7 @@ html.splash-ativo body > :not(#splash-abertura) {
   font-weight: 850;
   letter-spacing: .34em;
   line-height: 1.2;
-  animation: splash-revelar-borja 1.05s cubic-bezier(.16,.8,.2,1) 1.02s forwards;
+  animation: splash-revelar-borja .7s cubic-bezier(.16,.8,.2,1) .45s forwards;
 }
 .splash-tagline {
   margin-top: 5px;
@@ -78,7 +78,7 @@ html.splash-ativo body > :not(#splash-abertura) {
   font-size: 12px;
   font-weight: 700;
   letter-spacing: .015em;
-  animation: splash-subir-revelar .7s ease-out 1.72s forwards;
+  animation: splash-subir-revelar .45s ease-out .95s forwards;
 }
 .splash-legal {
   display: flex;
@@ -91,7 +91,7 @@ html.splash-ativo body > :not(#splash-abertura) {
   font-size: 10.5px;
   line-height: 1.4;
   letter-spacing: .01em;
-  animation: splash-revelar-linha .9s cubic-bezier(.2,.7,.2,1) 2.25s forwards;
+  animation: splash-revelar-linha .5s cubic-bezier(.2,.7,.2,1) 1.25s forwards;
 }
 .splash-produto { color: #a0a0a0; font-weight: 650; }
 .splash-separador { color: #777; }
