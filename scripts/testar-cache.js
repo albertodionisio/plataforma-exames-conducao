@@ -36,6 +36,33 @@ assert.match(sw, /url\.origin !== self\.location\.origin/, "recursos externos n�
 assert.ok(sw.includes('path.startsWith("/api")'), "API deve ser excluída");
 assert.match(sw, /firestore|identitytoolkit|securetoken|payment|callback|webhook|auth/, "serviços privados devem ser excluídos");
 assert.match(sw, /request\.headers\.has\("authorization"\)/, "pedidos autenticados devem ser excluídos");
+const privadoMatch = sw.match(/function isPrivateOrDynamic\(url\) \{[\s\S]*?\n\}/);
+const cacheavelMatch = sw.match(/function isCacheableStatic\(request, url\) \{[\s\S]*?\n\}/);
+assert.ok(privadoMatch && cacheavelMatch, "as funções reais de política da cache devem existir");
+const politicaCache = vm.runInNewContext(privadoMatch[0] + "\n" + cacheavelMatch[0] +
+  "\n({ isPrivateOrDynamic, isCacheableStatic })", { self: { location: { origin: "https://estrada.test" } } });
+function pedidoTeste(options) {
+  const o = options || {};
+  const url = new URL(o.url || "https://estrada.test/app.js");
+  return { request: { method: o.method || "GET", destination: o.destination || "script",
+      cache: o.cache || "default", headers: { has: name => Boolean(o.authorization && String(name).toLowerCase() === "authorization") } },
+    url };
+}
+let pedido = pedidoTeste();
+assert.equal(politicaCache.isCacheableStatic(pedido.request, pedido.url), true,
+  "um script GET da mesma origem pode entrar na cache");
+for (const options of [
+  { method: "POST" },
+  { url: "https://externo.example/app.js" },
+  { url: "https://estrada.test/app.js?v=2" },
+  { url: "https://estrada.test/api/sync/state" },
+  { authorization: true },
+  { cache: "no-store" }
+]) {
+  pedido = pedidoTeste(options);
+  assert.equal(politicaCache.isCacheableStatic(pedido.request, pedido.url), false,
+    "pedido privado, dinâmico ou não elegível deve ficar fora da cache: " + JSON.stringify(options));
+}
 assert.match(sw, /Cache-Control.*no-store/s, "respostas no-store não devem ser guardadas");
 const guardaMatch = sw.match(/function respostaPodeSerGuardada\(response\) \{[\s\S]*?\n\}/);
 assert.ok(guardaMatch, "a validação comum de respostas da cache deve existir");
