@@ -2,7 +2,7 @@
 
 - A Tarefa 2.2 / GER-042 foi concluída e arquivada. As pendências antigas foram reconciliadas com a `main`; estados EM VALIDAÇÃO e bloqueios específicos permanecem nas tarefas DADOS individuais.
 - DADOS-079/080/082 continuam adiadas; DADOS-034/039 e as restantes tarefas de conteúdo não foram declaradas concluídas sem as validações pendentes.
-- CI: `Validar acompanhamento` run 48950261592 SUCCESS; `Validar exames` run 48950126845 SUCCESS; `Validar integração Firebase` run 48950127308 SUCCESS. O índice automático foi actualizado no commit `10eee7e1`.
+- CI: `Validar acompanhamento` run 48950474794 SUCCESS; `Validar exames` run 48950126845 SUCCESS; `Validar integração Firebase` run 48950261603 SUCCESS. O índice automático foi actualizado no commit `dae1c8f4`.
 - Não houve alterações ao conteúdo dos exames nem ao código funcional durante GER-042. Próximas validações activas: GER-023 (duas contas), GER-037 (dois dispositivos), GER-035 (leitura Firestore/acesso final) e retry ePay Sandbox; a integração final de sinais permanece adiada.
 
 ## Adenda — reconciliação documental GER-042 (12/12/2026)

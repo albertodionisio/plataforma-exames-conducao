@@ -2,8 +2,8 @@
 
 - Reconciliados os estados e instruções das tarefas antigas com a `main`, os mapas, scripts, evidências de CI e histórico. As tarefas incompletas permanecem EM VALIDAÇÃO com bloqueios concretos; nenhuma tarefa de conteúdo foi encerrada por inferência.
 - As notas iniciais sobre imagens não copiadas/não integradas e o bloqueio antigo do Exame 16 foram marcadas como históricas/superadas nos itens reconciliados. DADOS-079/080/082 mantêm-se adiadas; DADOS-034/039 continuam em validação.
-- CI: `Validar acompanhamento` run [48950261592](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950261592) SUCCESS; `Validar exames` run [48950126845](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950126845) SUCCESS; `Validar integração Firebase` run [48950127308](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950127308) SUCCESS.
-- O índice automático foi actualizado no commit `10eee7e1`. GER-042 retirada das pendências e do Plano Mestre; as tarefas DADOS que aguardam confirmação visual/profissional permanecem abertas.
+- CI: `Validar acompanhamento` run [48950474794](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950474794) SUCCESS; `Validar exames` run [48950126845](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950126845) SUCCESS; `Validar integração Firebase` run [48950261603](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950261603) SUCCESS.
+- O índice automático foi actualizado no commit `dae1c8f4`. GER-042 retirada das pendências e do Plano Mestre; as tarefas DADOS que aguardam confirmação visual/profissional permanecem abertas.
 
 ## 2026-12-11 — Fase 3 / Etapa 3.1 — Base Firebase, autenticação e regras Firestore — CONCLUÍDA
 
