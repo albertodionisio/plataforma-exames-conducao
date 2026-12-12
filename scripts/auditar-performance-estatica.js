@@ -1,0 +1,42 @@
+#!/usr/bin/env node
+"use strict";
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+
+const root = path.join(__dirname, "..");
+const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const css = fs.readFileSync(path.join(root, "splash.css"), "utf8");
+
+const duracao = html.match(/const duracao = movimentoReduzido \? (\d+) : (\d+);/);
+assert.ok(duracao, "a duração do splash deve estar declarada de forma verificável");
+assert.equal(Number(duracao[1]), 450, "com movimento reduzido, a abertura deve terminar em 450 ms");
+assert.equal(Number(duracao[2]), 2000, "a abertura normal não deve bloquear por mais de 2 segundos");
+
+const animacoes = [...css.matchAll(/animation:\s*([^;]+);/g)].map(match => match[1]);
+assert.ok(animacoes.length >= 5, "as animações da marca devem continuar presentes");
+function tempoMs(token) {
+  if (/^\d+(?:\.\d+)?ms$/.test(token)) return Number.parseFloat(token);
+  if (/^\d+(?:\.\d+)?s$/.test(token)) return Number.parseFloat(token) * 1000;
+  return null;
+}
+let fimMaisTardio = 0;
+for (const animacao of animacoes) {
+  const tempos = animacao.split(/\s+/).map(tempoMs).filter(value => value !== null);
+  assert.ok(tempos.length >= 2, "cada animação deve declarar duração e atraso");
+  fimMaisTardio = Math.max(fimMaisTardio, tempos[0] + tempos[1]);
+}
+assert.ok(fimMaisTardio <= 1800,
+  "todas as animações devem terminar antes do fim da abertura (máximo 1,8 s)");
+
+const examScripts = [...html.matchAll(/<script\b[^>]*src="(data\/exames\/exame\d+\.js)"[^>]*><\/script>/g)]
+  .map(match => match[1]);
+assert.equal(examScripts.length, 51, "a optimização não pode retirar nenhum dos 51 exames");
+let totalBytes = 0;
+for (const source of examScripts) {
+  const file = path.join(root, source);
+  assert.ok(fs.existsSync(file), "ficheiro de exame em falta: " + source);
+  totalBytes += fs.statSync(file).size;
+}
+console.log("GER-035 — abertura normal: " + duracao[2] + " ms; movimento reduzido: " + duracao[1] + " ms.");
+console.log("GER-035 — animações concluídas até " + fimMaisTardio + " ms; 51 ficheiros de exames: " + totalBytes + " bytes.");
