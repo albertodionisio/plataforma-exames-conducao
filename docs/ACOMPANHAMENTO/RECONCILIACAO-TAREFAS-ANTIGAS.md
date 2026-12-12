@@ -195,3 +195,6 @@ A consulta foi repetida directamente na `main`, depois da conclusão e libertaç
 - **DADOS-001, DADOS-002, DADOS-006, DADOS-013 a DADOS-021 e DADOS-025 a DADOS-031:** mantêm-se abertas em validação pelos bloqueios específicos já descritos. Não foram encerradas por inferência nem foi reaberta uma revisão geral dos 51 exames.
 
 **Publicações desta passagem:** `d9ca334c7212dd6714b145fe1e8d74ca08350536` (estados DADOS-010 a DADOS-024) e `a6173e616e3c131133d64c796c9684afe7e83e0e` (marcação de instruções iniciais superadas). As validações automáticas decorrentes destes commits ainda têm de ser consultadas antes de declarar a passagem validada.
+
+
+**Complemento da quinta passagem — 12-12-2026:** a leitura das entradas DADOS-017, DADOS-018 e DADOS-027 a DADOS-031 identificou descrições de publicação inicial que ainda podiam sugerir imagens ausentes ou bloqueio de integração pelo Exame 16. Essas notas foram preservadas como registos históricos, mas explicitamente marcadas como superadas pela reconciliação factual de 03-12 (25 associações de imagem e inclusão dos scripts no catálogo). As validações visuais e profissionais que continuam pendentes foram mantidas. Nenhuma imagem, pergunta ou código foi alterado. Commit: `4af0dfeeffde5a92126c08708c2ded5004bce53a`.
