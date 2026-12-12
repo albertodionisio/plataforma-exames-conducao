@@ -173,13 +173,13 @@ window.EXAMES[20] = [
       "src": "public/exames/exame20/exame20_10.jpg"
     },
     "opcoes": [
-      "São punidas com pena de prisão de três dias a seis meses e multa de 5000 Mt.",
-      "São punidas apenas com uma multa de 500 Mt.",
-      "São punidas com pena de prisão de um a três dias e multa de 5000 Mt.",
-      "Não podem ser punidas."
+      "Constitui uma infracção e o condutor fica sujeito às sanções previstas na legislação aplicável.",
+      "É permitida, desde que o condutor conheça as regras de trânsito.",
+      "É permitida quando o veículo pertence a um familiar.",
+      "Não constitui infracção se o percurso for curto."
     ],
     "correta": 0,
-    "explicacao": "A condução de veículo na via pública exige habilitação legal adequada à categoria. A falta de carta não é uma simples irregularidade documental: significa que a pessoa não demonstrou possuir o título legal exigido para conduzir. A sanção concreta deve ser conferida na legislação vigente antes de ser usada como referência de estudo."
+    "explicacao": "A condução na via pública exige título de habilitação válido e adequado à categoria do veículo. Conduzir sem carta não se torna permitido por conhecer as regras, usar veículo de familiar ou percorrer uma distância curta; a infracção é sancionada nos termos da legislação aplicável."
   },
   {
     "numero": 11,
