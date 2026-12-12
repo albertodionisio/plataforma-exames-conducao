@@ -9,4 +9,4 @@ Permite retomar o exame em curso e ver histórico/último resultado noutro dispo
 - **Retenção:** 20 resultados no histórico; um exame em curso por número de exame (1–51); o exame em curso é apagado quando o resultado chega. Não há apagamento automático por tempo.
 - **Falhas:** se a rede ou o servidor falharem, o exame continua a funcionar e guardado no dispositivo; o cliente volta a tentar no envio seguinte e ao voltar ao separador. Mensagens de erro nunca incluem dados de outras contas.
 - **Cliente:** `app.js` (secção «Sincronização multi-dispositivo»). Envia 1,5 s depois de cada resposta, envia o resultado ao terminar e lê o estado ao iniciar sessão e ao voltar ao separador.
-- **Testes:** `scripts/testar-sync.js` (servidor) e asserts GER-037 em `scripts/testar-fluxo.js` (cliente).
+- **Testes:** `scripts/testar-sync.js` (validação do modelo, isolamento por UID, conflitos, idempotência e limites) e `scripts/testar-sync-api.js` (autenticação pelo token, rejeição de UID injectado no corpo, método, tamanho e JSON); asserts GER-037 em `scripts/testar-fluxo.js` (cliente).
