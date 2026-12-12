@@ -37,6 +37,28 @@ assert.ok(sw.includes('path.startsWith("/api")'), "API deve ser excluída");
 assert.match(sw, /firestore|identitytoolkit|securetoken|payment|callback|webhook|auth/, "serviços privados devem ser excluídos");
 assert.match(sw, /request\.headers\.has\("authorization"\)/, "pedidos autenticados devem ser excluídos");
 assert.match(sw, /Cache-Control.*no-store/s, "respostas no-store não devem ser guardadas");
+const guardaMatch = sw.match(/function respostaPodeSerGuardada\(response\) \{[\s\S]*?\n\}/);
+assert.ok(guardaMatch, "a validação comum de respostas da cache deve existir");
+const respostaPodeSerGuardada = vm.runInNewContext("(" + guardaMatch[0] + ")");
+function respostaTeste(headers, status, type) {
+  const values = Object.fromEntries(Object.entries(headers || {}).map(([k, v]) => [k.toLowerCase(), v]));
+  const code = status === undefined ? 200 : status;
+  return { ok: code >= 200 && code < 300, type: type || "basic",
+    headers: { get: key => values[String(key).toLowerCase()] || null,
+      has: key => Object.prototype.hasOwnProperty.call(values, String(key).toLowerCase()) } };
+}
+assert.equal(respostaPodeSerGuardada(respostaTeste({ "Cache-Control": "public, max-age=300" })), true,
+  "uma resposta estática pública e válida pode ser guardada");
+assert.equal(respostaPodeSerGuardada(respostaTeste({ "Cache-Control": "No-Store" })), false,
+  "no-store deve ser reconhecido sem depender de maiúsculas/minúsculas");
+assert.equal(respostaPodeSerGuardada(respostaTeste({ "Set-Cookie": "sessao=privada" })), false,
+  "respostas com Set-Cookie nunca podem entrar na cache");
+assert.equal(respostaPodeSerGuardada(respostaTeste({}, 404)), false,
+  "respostas HTTP falhadas não podem entrar na cache");
+assert.equal(respostaPodeSerGuardada(respostaTeste({}, 200, "opaque")), false,
+  "respostas opacas não podem entrar na cache");
+assert.match(sw, /if \(respostaPodeSerGuardada\(response\)\) \{[\s\S]*?await cache\.put\(request, response\.clone\(\)\)/,
+  "scripts e estilos devem usar a mesma validação de cabeçalhos da cache");
 assert.match(sw, /startsWith\(CACHE_PREFIX\).*name !== CACHE_NAME/s, "versões antigas devem ser removidas");
 assert.ok(vercel.rewrites.some(rule => rule.source === "/__/auth/:path*"), "proxy Firebase Auth deve permanecer no Vercel");
 assert.ok(vercel.headers.some(rule => rule.source === "/service-worker.js"), "Vercel deve definir cabeçalhos para o Service Worker");
