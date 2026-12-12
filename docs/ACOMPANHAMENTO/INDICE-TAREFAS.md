@@ -62,5 +62,5 @@
 
 ## Próxima acção indicada no plano
 
-**Fase 2 — Tarefa 2.2 / GER-042 concluída em 12/12/2026.** As entradas antigas foram reconciliadas com a `main`; as instruções de integração já superadas foram assinaladas como históricas; os estados EM VALIDAÇÃO mantêm bloqueios específicos; e o índice automático foi regenerado. Não foi reaberta a revisão pedagógica geral nem antecipada a integração final de sinais/imagens. As tarefas DADOS-001 a DADOS-031 e DADOS-034/039 continuam abertas apenas pelos bloqueios individuais registados em `data/exames/PENDENTE.md`; DADOS-079/080/082 permanecem adiadas.
+**Próxima prioridade — validações técnicas e bloqueios pendentes da Fase 2.** A Tarefa 2.2 / GER-042 foi concluída e arquivada em 12/12/2026: as entradas antigas foram reconciliadas com a `main`, as instruções de integração superadas foram assinaladas como históricas e os estados EM VALIDAÇÃO mantêm bloqueios específicos. Não foi reaberta a revisão pedagógica geral nem antecipada a integração final de sinais/imagens. As tarefas DADOS-001 a DADOS-031 e DADOS-034/039 continuam abertas apenas pelos bloqueios individuais registados em `data/exames/PENDENTE.md`; DADOS-079/080/082 permanecem adiadas.
 
