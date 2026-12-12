@@ -6,6 +6,9 @@ on:
     paths:
       - "app.js"
       - "scripts/testar-catalogo-imediato.js"
+      - "index.html"
+      - "splash.css"
+      - "scripts/auditar-performance-estatica.js"
       - ".github/workflows/validar-catalogo-imediato.yml"
   pull_request:
     paths:
@@ -28,3 +31,5 @@ jobs:
         run: node --check app.js
       - name: Testar catálogo imediato e segurança de acesso
         run: node scripts/testar-catalogo-imediato.js
+      - name: Auditar tempo de abertura e peso dos exames
+        run: node scripts/auditar-performance-estatica.js
