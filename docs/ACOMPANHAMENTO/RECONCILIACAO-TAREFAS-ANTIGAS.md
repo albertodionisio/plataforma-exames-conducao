@@ -212,3 +212,8 @@ A consulta foi repetida directamente na `main`, depois da conclusão e libertaç
 - A validação não encerra as tarefas de conteúdo subjacentes: DADOS-001 a DADOS-031 e DADOS-034/039 continuam abertas onde ainda falta confirmação visual, revisão profissional/jurídica ou teste do proprietário. DADOS-079/080/082 permanecem adiadas.
 - Não foram alteradas perguntas, alternativas, respostas, explicações, imagens, sinais, pagamentos, autenticação ou código funcional durante GER-042.
 - Evidência final: `Validar acompanhamento` run 48950474794 SUCCESS; `Validar exames` run 48950126845 SUCCESS; `Validar integração Firebase` run 48950261603 SUCCESS; índice automático publicado no commit `dae1c8f4`.
+
+
+## Correcção de identidade de tarefa — 12-12-2026
+
+Durante a verificação pós-conclusão da GER-042 foi detectada uma colisão histórica de identificador: `GER-041` já identifica a tarefa concluída de validação/índice automático do acompanhamento (11-12-2026), mas a pendência activa de limpeza da marca de água também estava indevidamente identificada como `GER-041`. Para não alterar o registo histórico nem a atribuição de trabalho a Claude-4, apenas a pendência activa foi renumerada para **GER-043**. O conteúdo, responsável, âmbito, estado e restrições da tarefa de marca de água não foram alterados. A pesquisa no repositório não encontrou uso prévio de GER-043. As referências a GER-041 em README, INSTRUCOES, estado actual e históricos continuam correctas e referem-se à validação automática já concluída.
