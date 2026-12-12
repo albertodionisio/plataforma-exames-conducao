@@ -16,8 +16,8 @@ assert.equal(Number(duracao[2]), 2000, "a abertura normal não deve bloquear por
 const animacoes = [...css.matchAll(/animation:\s*([^;]+);/g)].map(match => match[1]);
 assert.ok(animacoes.length >= 5, "as animações da marca devem continuar presentes");
 function tempoMs(token) {
-  if (/^\d+(?:\.\d+)?ms$/.test(token)) return Number.parseFloat(token);
-  if (/^\d+(?:\.\d+)?s$/.test(token)) return Number.parseFloat(token) * 1000;
+  if (/^(?:\\d+(?:\\.\\d+)?|\\.\\d+)ms$/.test(token)) return Number.parseFloat(token);
+  if (/^(?:\\d+(?:\\.\\d+)?|\\.\\d+)s$/.test(token)) return Number.parseFloat(token) * 1000;
   return null;
 }
 let fimMaisTardio = 0;
