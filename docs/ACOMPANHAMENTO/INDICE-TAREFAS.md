@@ -58,7 +58,7 @@
 | GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
-| GER-041 | Transversal / fase por mapear | Limpar a marca de água do canto das imagens dos exames | EM CURSO | PENDENTE.md | 2026-12-11 16:20 UTC+02 |
+| GER-043 | Transversal / fase por mapear | Limpar a marca de água do canto das imagens dos exames | EM CURSO | PENDENTE.md | 2026-12-11 16:20 UTC+02 |
 
 ## Próxima acção indicada no plano
 
