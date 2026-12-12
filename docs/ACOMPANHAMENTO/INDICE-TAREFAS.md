@@ -26,9 +26,9 @@
 | DADOS-002 | Fase 2 | Exame 3 (grátis) | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-006 | Fase 2 | Exame 5 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-009 | Fase 2 | Exame 8 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
-| DADOS-010 | Fase 2 | Exame 9 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-011 | Fase 2 | Exame 10 | EM CURSO | data/exames/PENDENTE.md | — |
-| DADOS-012 | Fase 2 | Exame 11 | EM CURSO | data/exames/PENDENTE.md | — |
+| DADOS-010 | Fase 2 | Exame 9 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-011 | Fase 2 | Exame 10 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-012 | Fase 2 | Exame 11 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-013 | Fase 2 | Exame 12 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-014 | Fase 2 | Exame 13 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-015 | Fase 2 | Exame 14 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
@@ -37,9 +37,9 @@
 | DADOS-019 | Fase 2 | Exame 18 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-020 | Fase 2 | Exame 19 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-021 | Fase 2 | Exame 20 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
-| DADOS-022 | Fase 2 | Exame 21 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-023 | Fase 2 | Exame 22 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
-| DADOS-024 | Fase 2 | Exame 23 | CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO | data/exames/PENDENTE.md | — |
+| DADOS-022 | Fase 2 | Exame 21 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-023 | Fase 2 | Exame 22 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
+| DADOS-024 | Fase 2 | Exame 23 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-025 | Fase 2 | Exame 24 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-026 | Fase 2 | Exame 25 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
 | DADOS-027 | Fase 2 | Exame 26 | EM VALIDAÇÃO | data/exames/PENDENTE.md | — |
@@ -59,7 +59,7 @@
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
 | GER-041 | Transversal / fase por mapear | Limpar a marca de água do canto das imagens dos exames | EM CURSO | PENDENTE.md | 2026-12-11 16:20 UTC+02 |
-| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | EM CURSO | PENDENTE.md | 12-12-2026 09:58 UTC+02. |
+| GER-042 | Fase 2 | Reconciliação documental das tarefas antigas (Fase 2, Tarefa 2.2) | EM CURSO | PENDENTE.md | 12-12-2026 10:00 UTC+02. |
 
 ## Próxima acção indicada no plano
 
