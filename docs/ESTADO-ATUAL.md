@@ -1,3 +1,15 @@
+## Adenda — validações técnicas GER-035, GER-023, GER-037 e Etapa 3.3 (12/12/2026)
+
+- **GER-035:** a auditoria estática foi reforçada para confirmar que os 51 ficheiros de exames existem e que cada número de 1 a 51 aparece exactamente uma vez. `Validar catálogo imediato` run [49028072160](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49028072160) SUCCESS. Continua por resolver o carregamento progressivo, que exige alteração coordenada de `app.js`, ficheiro partilhado/reservado; não foram inventadas medições de latência. A validação real do acesso após leitura Firestore e o desempenho em dispositivo ficam para depois da aplicação completa e compilada.
+
+- **GER-023:** o Service Worker passou a usar uma única validação de cabeçalhos para todos os caminhos de cache. `scripts/testar-cache.js` testa respostas públicas, `No-Store`, `Set-Cookie`, HTTP 404, respostas opacas e elegibilidade real de pedidos (GET, mesma origem, sem query nem Authorization). `Validar exames` run [49028265909](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49028265909) e `Validar cache ESTRADA` run [49028347249](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49028347249) SUCCESS. Falta a troca real entre duas contas no mesmo navegador.
+
+- **GER-037:** `lib/sync.js` limita a sincronização aos 51 exames e exige exactamente 25 perguntas por estado/resultado. Criado `scripts/testar-sync-api.js` para verificar UID derivado do token, rejeição de UID injectado no corpo, autenticação, método, tamanho e JSON. `Validar integração Firebase` run [49028457871](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49028457871) SUCCESS, incluindo Auth/Firestore Emulator. A validação real com dois telemóveis continua pendente.
+
+- **Etapa 3.3 / ePay Sandbox:** criado `scripts/testar-epay-checkout.js` e integrado no CI. Testa criação, reutilização da mesma chave, conflito de plano, retry após falha, retry de `creating` parado há mais de dois minutos e bloqueio de `creating` recente, sem chamadas externas nem pagamentos. `Validar integração Firebase` run [49028767655](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49028767655) SUCCESS. A prova manual de retry no Sandbox continua pendente e não foi executada.
+
+- **Publicação:** a última consulta encontrou o deployment Production do commit `1e93640db0cd6bc9f2c0e8d08db8f351272d53eb` em BUILDING (`dpl_4ejs1coHg3dFJs5DQLMbcAYUwG1Z`); não o declarar READY até confirmação posterior.
+
 ## Adenda — optimização de abertura GER-035 (12/12/2026)
 
 - Na `main`, o ecrã de abertura passou de 3.400 ms para 2.840 ms antes do fade (cerca de 3,2 segundos no total) no modo normal e de 650 ms para 450 ms quando o dispositivo pede movimento reduzido. As cinco animações da marca foram ajustadas para concluir até 1.750 ms, mantendo a identidade visual. O proprietário confirmou visualmente a nova duração em 12/12/2026.
