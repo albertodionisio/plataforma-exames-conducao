@@ -142,9 +142,7 @@ self.addEventListener("fetch", event => {
     const cached = await cache.match(request);
     try {
       const response = await fetch(request);
-      if (response.ok && response.type === "basic" &&
-          !response.headers.has("Set-Cookie") &&
-          !response.headers.get("Cache-Control")?.includes("no-store")) {
+      if (respostaPodeSerGuardada(response)) {
         await cache.put(request, response.clone());
         await trimCache(cache);
       }
