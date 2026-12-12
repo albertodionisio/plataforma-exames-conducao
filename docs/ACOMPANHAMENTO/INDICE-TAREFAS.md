@@ -55,7 +55,7 @@
 | FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
-| GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM VALIDAÇÃO | PENDENTE.md | — |
+| GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal | EM CURSO | PENDENTE.md | 2026-12-12 UTC+01 |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
 | GER-043 | Transversal / fase por mapear | Limpar a marca de água do canto das imagens dos exames | EM CURSO | PENDENTE.md | 2026-12-11 16:20 UTC+02 |
