@@ -54,7 +54,7 @@
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
 | FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM VALIDAÇÃO | PENDENTE.md | — |
-| GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação\n- Decisão do proprietário (12/12/2026): continuar agora toda a implementação, correcção e va | IMPLEMENTAÇÃO REFORÇADA NA MAIN | PENDENTE.md | — |
+| GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação\n- Decisão do proprietário (12/12/2026): continuar agora toda a implementação, correcção e va | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal\n- Decisão do proprietário (12/12/2026): continuar agora toda a implementação, correcção e validação | EM CURSO | PENDENTE.md | 2026-12-12 22:40 UTC+02. A confirmação visual da apresentação inicial foi dada pelo proprietário; prossegue a auditoria técnica GER-035, sem tocar em  |
 | GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados\n- Decisão do proprietário (12/12/2026): continuar agora toda a implement | EM VALIDAÇÃO | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
