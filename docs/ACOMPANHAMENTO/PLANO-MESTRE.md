@@ -10,7 +10,7 @@
 > > - O preço normal do Semanal Básico foi reposto para 50 MT em `config.js` e `lib/epay.js`; os testes exigem 50 MT. Deployment Production do commit `99718bdb` ficou READY. O teste real de 1 MT está concluído e não deve ser repetido; a cobrança real de 50 MT não foi testada.
 > - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT. O script foi corrigido para exigir 50 MT no commit `ebe755a`; o workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 > - **Preço ePay:** o proprietário confirmou visualmente em 09/12/2026 que o domínio oficial apresenta o Semanal Básico a 50 MT; esta validação está concluída. A cobrança real de 50 MT não foi testada.
-> - **Próxima prioridade da Fase 2:** continuar a Tarefa 2.2 (reconciliação individual das tarefas antigas e do conteúdo), respeitando as reservas de `data/exames/PENDENTE.md`. A auditoria documental de 03/12 identificou divergências, mas não autorizou remover reservas nem fechar tarefas por inferência.
+> - **Tarefa 2.2 / GER-042:** CONCLUÍDA em 12/12/2026 após reconciliação documental das pendências, estados e evidências. As tarefas DADOS incompletas permanecem em EM VALIDAÇÃO com bloqueios específicos; DADOS-079/080/082 continuam adiadas.
 > - Em paralelo, GER-023: teste automatizado de isolamento/migração entre dois UIDs no mesmo armazenamento aprovado em 11/12 (run `48728849212`); falta apenas confirmação prática no navegador real, alternando duas contas de teste. A integração final de sinais/imagens permanece adiada para o final da Fase 2.
 > - A sincronização multi-dispositivo (Etapa 3.2 / GER-037) já está implementada na `main`; falta a validação real com dois telemóveis. O pacote Android e a auditoria global continuam posteriores; o lançamento permanece sujeito à autorização expressa.
 >
@@ -27,7 +27,7 @@
 > - A auditoria da lixeira foi complementada. A única branch antiga preservada é `feat/cache-dupla-estrada`; a comparação confirmou que a sua implementação é anterior e está superada pela GER-023/Vercel. Não há conteúdo necessário a integrar. PR #9 está fechada sem merge e não há PRs abertas.
 > - **GER-023:** cache individual por UID, cache estática local e cache CDN Vercel implementadas na `main`. Teste de fluxo/cache no run `47337849437` SUCCESS e integração Firebase no run `47337850454` SUCCESS. Falta apenas o teste prático no mesmo navegador, alternando duas contas de teste.
 > - **Conteúdo dos exames:** o proprietário confirmou em 04/12 que a ordem do catálogo está embaralhada como pretendido e que as situações dos Exames 31–51 já estão ilustradas correctamente. Não alterar a ordem nem reabrir essa validação.
-> > > - **Prioridade activa:** reconciliação documental das tarefas antigas (GER-042), validação prática GER-023 com duas contas no mesmo navegador, integração final de sinais/imagens no fecho da Fase 2, prova de retry no ePay Sandbox, pacote Android e auditoria global. O lançamento continua sujeito à autorização expressa do proprietário.
+> > > - **Prioridades activas:** validação prática GER-023 com duas contas no mesmo navegador, GER-037 com dois dispositivos, GER-035 (leitura Firestore/acesso final), prova de retry no ePay Sandbox, pacote Android e auditoria global. A integração final DADOS-079/080/082 continua adiada para o fecho da Fase 2. O lançamento continua sujeito à autorização expressa do proprietário.
 > - As etapas de APK, regras Firebase reais, ePay Live e lançamento comercial dependem de validação/decisão do proprietário; não as marcar como concluídas por estarem tecnicamente preparadas.
 
 
@@ -92,29 +92,12 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 **Fecho DADOS-086 — 11-12-2026:** os 28 grupos de duplicação confirmada e as 34 distinções/falsos positivos foram classificados. Os seis grupos finais foram validados no `Validar exames` run 48779967374 SUCCESS. As seis imagens removidas temporariamente foram restauradas (6/6). A integração final do par E17Q16/E25Q19 permanece em DADOS-079, adiada para o fecho de sinais. DADOS-086 foi retirada das pendências e registada em `HISTORICO.md`.
 
-## Tarefa 2.2 — Reconciliação das tarefas antigas e do conteúdo (GER-042)
-
-**Estado: EM CURSO — ChatGPT-1 — retomada autorizada pelo proprietário em 12/12/2026; última actualização documental: 12/12/2026.**
-
-**Progresso 12/12/2026:** GER-012 continua EM VALIDAÇÃO até confirmação visual final; FE-002 continua EM VALIDAÇÃO, faltando confirmação visual da luz verde. DADOS-086 foi concluída e arquivada. DADOS-034 e DADOS-039 já foram reconciliadas individualmente e permanecem EM VALIDAÇÃO pelos bloqueios próprios (CI/revisão profissional em DADOS-034; teste funcional do proprietário em DADOS-039). Nesta passagem, DADOS-010, DADOS-011 e DADOS-012 foram actualizadas para EM VALIDAÇÃO; DADOS-022, DADOS-023 e DADOS-024 também foram reclassificadas. O CI transversal `Validar exames` run 48949834598 SUCCESS cobre as alterações de conteúdo presentes na `main` até ao commit a6173e61, incluindo os Exames 16 e 20 e os Exames 21–30; foram retiradas as referências desactualizadas a CI pendente em DADOS-017, DADOS-021 a DADOS-024 e DADOS-027 a DADOS-031. Permanecem confirmação visual, revisão profissional/jurídica e dúvidas de fonte específicas. As notas antigas sobre imagens não copiadas/não integradas foram marcadas como superadas também em DADOS-017/018 e DADOS-027 a DADOS-031, preservando a rastreabilidade e os bloqueios reais de validação. Não foram alterados dados dos exames.
-
-**Adenda de execução — 11/12/2026:** a auditoria individual foi retomada com autorização expressa do proprietário. As reservas antigas com último sinal comprovadamente anterior a 24 horas podem ser assumidas; a DADOS-086 foi concluída e arquivada nesta sessão; permanecem protegidas apenas as reservas específicas ainda activas. O objectivo é reconciliar cada entrada com a `main`, fechar apenas o que tiver evidência completa e manter no plano apenas validações ou trabalho realmente pendentes.
-
-- Relatório desta passagem: `docs/ACOMPANHAMENTO/RECONCILIACAO-TAREFAS-ANTIGAS.md`.
-- Foram identificadas notas superadas (mapas/scripts já presentes), dúvidas específicas ainda abertas, referências contraditórias e tarefas adiadas/reservadas. Não foram alterados dados dos exames.
-- A limpeza de cada entrada em `data/exames/PENDENTE.md` deve respeitar as reservas activas; não remover tarefas nem reservas por inferência.
-
-- Comparar cada entrada de data/exames/PENDENTE.md, PENDENTE.md e HISTORICO.md com os ficheiros reais, mapas, carregamento em index.html, imagens existentes, CI e estado actual da tarefa.
-- Classificar cada tarefa antiga como concluída, parcialmente concluída, obsoleta/duplicada, ainda necessária ou reservada a outra sessão. Corrigir estados e instruções desactualizados; retirar de PENDENTE apenas tarefas comprovadamente concluídas e registar o fecho em HISTORICO.
-- Não apagar reservas válidas nem declarar imagens visualmente confirmadas apenas porque o caminho existe no código.
-- DADOS-069, DADOS-070 e DADOS-074 estão concluídas e arquivadas; DADOS-084 e DADOS-086 também estão concluídas. O inventário estrutural de 51 exames e 51 mapas foi confirmado, mas isso não certifica validação visual. DADOS-001, DADOS-002, DADOS-006, DADOS-009 a DADOS-015 e DADOS-017 a DADOS-031 permanecem abertas em validação pelas lacunas específicas descritas em `data/exames/PENDENTE.md`; não reabrir auditoria geral nem repetir integrações. DADOS-010/011/012 e DADOS-022/023/024 foram reclassificadas em 12-12-2026 com bloqueios concretos; DADOS-034 e DADOS-039 também permanecem em validação, não concluídas. DADOS-079/080/082 continuam adiadas para o final da Fase 2.
-- DADOS-079, DADOS-080 e DADOS-082 permanecem adiadas para o final da Fase 2, por decisão do proprietário.
 
 ## Parte final da Fase 2 — Integração e redistribuição de sinais
 
 **Estado: ADIADA, por decisão do proprietário em 03-12-2026.**
 
-- Retomar apenas depois de concluída a reconciliação documental individual da Tarefa 2.2 e de libertadas/fechadas as reservas aplicáveis.
+- A reconciliação documental da Tarefa 2.2 foi concluída em 12/12/2026. Manter esta etapa adiada até à autorização e disponibilidade das reservas DADOS-079, DADOS-080 e DADOS-082.
 - Abrange DADOS-079 (sinais dos Exames 1–30), DADOS-080 (Exames 36/37/39) e DADOS-082 (Exames 39/40/41/42/47), respeitando reservas, mapas, correspondência exacta com o PDF oficial e validação visual.
 - A redistribuição global das 1.275 perguntas já está implementada; esta etapa trata apenas da integração final de sinais/imagens.
 
@@ -256,7 +239,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 ## Próxima acção recomendada
 
-**Fase 2 — continuar GER-042 (Tarefa 2.2): reconciliação individual das tarefas antigas e do conteúdo.** A autorização do proprietário permite assumir reservas com último sinal comprovadamente superior a 24 horas. GER-012 e FE-002 foram retomadas e passaram a EM VALIDAÇÃO, sem serem declaradas concluídas enquanto faltarem as confirmações indicadas em `PENDENTE.md`. A reserva DADOS-086 foi libertada após conclusão e arquivamento. GER-042 pode agora reconciliar `data/exames/PENDENTE.md` e `HISTORICO.md`, respeitando as reservas específicas ainda activas. A revisão pedagógica geral não será reaberta e a integração final de sinais/imagens permanece para o fecho da Fase 2.
+**Fase 2 — Tarefa 2.2 / GER-042 concluída em 12/12/2026.** As entradas antigas foram reconciliadas com a `main`; as instruções de integração já superadas foram assinaladas como históricas; os estados EM VALIDAÇÃO mantêm bloqueios específicos; e o índice automático foi regenerado. Não foi reaberta a revisão pedagógica geral nem antecipada a integração final de sinais/imagens. As tarefas DADOS-001 a DADOS-031 e DADOS-034/039 continuam abertas apenas pelos bloqueios individuais registados em `data/exames/PENDENTE.md`; DADOS-079/080/082 permanecem adiadas.
 
 **Validações técnicas em paralelo, sem reimplementar:** GER-023 aguarda teste no mesmo navegador com duas contas; GER-037 aguarda teste com dois dispositivos; GER-035 aguarda confirmação do fim da leitura Firestore e do acesso final conforme o plano; a Etapa 3.3 aguarda prova de retry no ePay Sandbox. A sincronização multi-dispositivo (Etapa 3.2 / GER-037) já está implementada na `main`; não é uma nova tarefa de programação. O teste real ePay Live de 1 MT foi concluído e o preço normal de 50 MT foi reposto e confirmado; não repetir o teste de 1 MT.
 

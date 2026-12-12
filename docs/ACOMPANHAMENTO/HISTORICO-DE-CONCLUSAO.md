@@ -1,3 +1,10 @@
+## 2026-12-12 — Fase 2 / Tarefa 2.2 — GER-042 — Reconciliação documental das tarefas antigas — CONCLUÍDA
+
+- Reconciliados os estados e instruções das tarefas antigas com a `main`, os mapas, scripts, evidências de CI e histórico. As tarefas incompletas permanecem EM VALIDAÇÃO com bloqueios concretos; nenhuma tarefa de conteúdo foi encerrada por inferência.
+- As notas iniciais sobre imagens não copiadas/não integradas e o bloqueio antigo do Exame 16 foram marcadas como históricas/superadas nos itens reconciliados. DADOS-079/080/082 mantêm-se adiadas; DADOS-034/039 continuam em validação.
+- CI: `Validar acompanhamento` run [48950261592](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950261592) SUCCESS; `Validar exames` run [48950126845](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950126845) SUCCESS; `Validar integração Firebase` run [48950127308](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48950127308) SUCCESS.
+- O índice automático foi actualizado no commit `10eee7e1`. GER-042 retirada das pendências e do Plano Mestre; as tarefas DADOS que aguardam confirmação visual/profissional permanecem abertas.
+
 ## 2026-12-11 — Fase 3 / Etapa 3.1 — Base Firebase, autenticação e regras Firestore — CONCLUÍDA
 
 - Firebase Authentication e perfil mínimo Firestore implementados na `main`; autenticação Google, email/palavra-passe e telefone/palavra-passe sem SMS testados conforme a configuração/documentação do projecto.
@@ -258,4 +265,4 @@ As próximas entradas devem ser acrescentadas no topo desta secção, com data, 
 - Imagens originais dos seis itens finais restauradas: seis removidas temporariamente, seis repostas, zero remoções mantidas. Reutilização permitida entre exames diferentes, nunca repetida dentro do mesmo exame.
 - CI: `Validar exames` run [48779967374](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779967374) SUCCESS; `Validar integração Firebase` run [48779967369](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779967369) SUCCESS; `Validar acompanhamento` run [48779976044](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779976044) SUCCESS; Pages build/deployment run [48779973486](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48779973486) SUCCESS.
 - O par E17Q16/E25Q19 continua reservado à etapa final DADOS-079 de sinais/imagens, adiada por decisão do proprietário.
-- DADOS-086 retirada de `data/exames/PENDENTE.md`; a próxima prioridade é GER-042 (Tarefa 2.2).
+- DADOS-086 retirada de `data/exames/PENDENTE.md`; GER-042 (Tarefa 2.2) foi concluída em 12/12/2026 e está registada na entrada própria deste histórico.
