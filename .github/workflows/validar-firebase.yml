@@ -31,6 +31,8 @@ jobs:
         run: node scripts/testar-epay.js
       - name: Testar sincronização multi-dispositivo (sem chamadas externas)
         run: node scripts/testar-sync.js
+      - name: Testar autenticação, isolamento e limites da API de sincronização
+        run: node scripts/testar-sync-api.js
       - name: Testar validação de emails (sem chamadas externas)
         run: node scripts/testar-email-validation.js
       - name: Validar configuração e integração Firebase
