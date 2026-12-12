@@ -29,6 +29,8 @@ jobs:
           node --check api/sync/state.js
       - name: Testar integração ePay (sem chamadas externas)
         run: node scripts/testar-epay.js
+      - name: Testar retries idempotentes do checkout (sem chamadas externas)
+        run: node scripts/testar-epay-checkout.js
       - name: Testar sincronização multi-dispositivo (sem chamadas externas)
         run: node scripts/testar-sync.js
       - name: Testar autenticação, isolamento e limites da API de sincronização
