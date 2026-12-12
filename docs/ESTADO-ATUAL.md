@@ -3,7 +3,7 @@
 - A GER-042 foi retomada com autorização expressa do proprietário e reserva confirmada na `main` (commit `64851e51c8f064c1884ba1d75c3f399c6b12cded`).
 - Foram reconciliados os estados de DADOS-010, DADOS-011, DADOS-012 e DADOS-022 a DADOS-024: passaram a EM VALIDAÇÃO com bloqueios concretos; notas antigas de imagens não copiadas/não integradas foram marcadas como superadas. A limpeza histórica foi alargada a DADOS-017/018 e DADOS-027 a DADOS-031, sem alterar dados dos exames. DADOS-079/080/082 e reservas específicas continuam protegidas.
 - Relatório detalhado: `docs/ACOMPANHAMENTO/RECONCILIACAO-TAREFAS-ANTIGAS.md`. Commits desta passagem: `d9ca334c`, `a6173e61`, `799eacbe` e `a96a7780`.
-- Não foram alterados perguntas, alternativas, respostas, explicações, imagens, sinais nem código funcional. Os workflows desencadeados por estes commits documentais ainda têm de ser confirmados; não declarar esta passagem validada até consultar o CI da `main`.
+- Não foram alterados perguntas, alternativas, respostas, explicações, imagens, sinais nem código funcional. `Validar exames` run 48949834598 terminou SUCCESS no commit `a6173e61`, cobrindo o código dos 51 exames e as últimas revisões de conteúdo; os commits posteriores nesta passagem são documentais. `Validar acompanhamento` e `Validar integração Firebase` da última revisão documental ainda precisam de confirmação no HEAD mais recente.
 
 ## Adenda — revisão progressiva da Fase 2 (11/12/2026)
 
