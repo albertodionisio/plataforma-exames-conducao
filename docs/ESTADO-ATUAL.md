@@ -1,6 +1,6 @@
 ## Adenda — optimização de abertura GER-035 (12/12/2026)
 
-- Na `main`, o ecrã de abertura passou de 3.400 ms para 2.000 ms no modo normal e de 650 ms para 450 ms quando o dispositivo pede movimento reduzido. As cinco animações da marca foram ajustadas para concluir até 1.750 ms, mantendo a identidade visual.
+- Na `main`, o ecrã de abertura passou de 3.400 ms para 2.840 ms antes do fade (cerca de 3,2 segundos no total) no modo normal e de 650 ms para 450 ms quando o dispositivo pede movimento reduzido. As cinco animações da marca foram ajustadas para concluir até 1.750 ms, mantendo a identidade visual. O proprietário confirmou visualmente a nova duração em 12/12/2026.
 - `scripts/auditar-performance-estatica.js` mede os recursos locais dos exames e confirma a presença dos 51 ficheiros: 1.069.142 bytes no total. É uma medição estática do tamanho dos ficheiros, não uma medição de transferência ou latência real.
 - CI no commit `61b6b0ca`: catálogo run 48954089437 SUCCESS; integração Firebase run 48954089432 SUCCESS; acompanhamento run 48954089451 SUCCESS.
 - Vercel Production deployment `dpl_5qgjGjdbZSARiEKXV68bk5J6yxxb` READY, commit `61b6b0ca`, aliases oficiais atribuídos.
