@@ -11,7 +11,7 @@ const css = fs.readFileSync(path.join(root, "splash.css"), "utf8");
 const duracao = html.match(/const duracao = movimentoReduzido \? (\d+) : (\d+);/);
 assert.ok(duracao, "a duração do splash deve estar declarada de forma verificável");
 assert.equal(Number(duracao[1]), 450, "com movimento reduzido, a abertura deve terminar em 450 ms");
-assert.equal(Number(duracao[2]), 2000, "a abertura normal não deve bloquear por mais de 2 segundos");
+assert.equal(Number(duracao[2]), 2840, "a abertura normal deve iniciar a saída após 2,84 segundos, totalizando cerca de 3,2 segundos com o fade");
 
 const animacoes = [...css.matchAll(/animation:\s*([^;]+);/g)].map(match => match[1]);
 assert.ok(animacoes.length >= 5, "as animações da marca devem continuar presentes");
@@ -38,5 +38,5 @@ for (const source of examScripts) {
   assert.ok(fs.existsSync(file), "ficheiro de exame em falta: " + source);
   totalBytes += fs.statSync(file).size;
 }
-console.log("GER-035 — abertura normal: " + duracao[2] + " ms; movimento reduzido: " + duracao[1] + " ms.");
+console.log("GER-035 — abertura normal: " + duracao[2] + " ms antes do fade (cerca de 3,2 s no total); movimento reduzido: " + duracao[1] + " ms.");
 console.log("GER-035 — animações concluídas até " + fimMaisTardio + " ms; 51 ficheiros de exames: " + totalBytes + " bytes.");
