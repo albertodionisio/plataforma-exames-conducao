@@ -4,7 +4,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
-## GER-041 — Limpar a marca de água do canto das imagens dos exames
+## GER-043 — Limpar a marca de água do canto das imagens dos exames
 - Estado: EM CURSO — Claude-4 — 2026-12-11 16:20 UTC+02 — ficheiros: apenas as imagens `public/exames/exameN/exameN_K.jpg` com marca de água (lista no HISTORICO ao concluir) — último sinal: 2026-12-11 16:20 UTC+02
 - Pedido do dono (2026-12-10): deixar a branco (ou apagar) a marca de água do canto superior esquerdo, sem alterar mais nada nas imagens.
 - Cuidados: não tocar em perguntas, respostas, caminhos nem noutras imagens; antes/depois verificados visualmente.
