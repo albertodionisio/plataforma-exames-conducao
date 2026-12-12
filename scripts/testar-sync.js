@@ -51,7 +51,7 @@ const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, 
   assert.equal((await sync.ler(db, A)).progress[9], undefined);
   // validação: tudo o que é inválido é rejeitado sem escrever
   const invalidos = [
-    prog(0, t0), prog(52, t0), prog(61, t0), prog(5, t0, { ordem: [0, 0, 1] }), prog(5, t0, { resp: { 0: 4 } }), prog(5, t0, { resp: { 30: 1 } }),
+    prog(0, t0), prog(52, t0), prog(61, t0), prog(5, t0, { ordem: [0, 0, 1] }), prog(5, t0, { ordem: Array.from({ length: 24 }, (_, i) => i) }), prog(5, t0, { ordem: Array.from({ length: 26 }, (_, i) => i) }), Object.assign(resultado(5, t0), { result: { certas: 20, erradas: 2, branco: 2, total: 24, nota: 16, aprovado: false, n: 5, motivo: "manual", respostas: Array(24).fill(1) } }), prog(5, t0, { resp: { 0: 4 } }), prog(5, t0, { resp: { 30: 1 } }),
     prog(5, t0, { i: 25 }), prog(5, t0, { origens: ["x"] }), { type: "outro", n: 1, updatedAt: t0 }, prog(5, "agora"),
     Object.assign(resultado(5, t0), { id: "!" }), Object.assign(resultado(5, t0), { n: 6 })
   ];
