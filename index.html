@@ -181,7 +181,7 @@
       }
       const inicio = Number(splash.dataset.inicio) || Date.now();
       const movimentoReduzido = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const duracao = movimentoReduzido ? 650 : 3400;
+      const duracao = movimentoReduzido ? 450 : 2000;
       const espera = Math.max(0, duracao - (Date.now() - inicio));
       window.setTimeout(() => {
         splash.classList.add("a-sair");
