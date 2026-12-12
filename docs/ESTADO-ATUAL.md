@@ -4,7 +4,7 @@
 - `scripts/auditar-performance-estatica.js` mede os recursos locais dos exames e confirma a presença dos 51 ficheiros: 1.069.142 bytes no total. É uma medição estática do tamanho dos ficheiros, não uma medição de transferência ou latência real.
 - CI no commit `61b6b0ca`: catálogo run 48954089437 SUCCESS; integração Firebase run 48954089432 SUCCESS; acompanhamento run 48954089451 SUCCESS.
 - Vercel Production deployment `dpl_5qgjGjdbZSARiEKXV68bk5J6yxxb` READY, commit `61b6b0ca`, aliases oficiais atribuídos.
-- GER-035 permanece EM VALIDAÇÃO. A leitura Firestore/acesso final e a confirmação visual do splash ainda exigem verificação real. A auditoria mediu também 1.069.142 bytes de scripts dos 51 exames; o carregamento sob procura não foi implementado porque exigiria alterações em `app.js`, ficheiro partilhado reservado à FE-002.
+- GER-035 permanece EM VALIDAÇÃO. A leitura Firestore/acesso final e as medições reais de desempenho ficam para validação em dispositivo depois de a aplicação estar completa e compilada; a confirmação visual do splash já foi dada pelo proprietário em 12/12/2026. A auditoria mediu também 1.069.142 bytes de scripts dos 51 exames; o carregamento sob procura não foi implementado porque exigiria alterações em `app.js`, ficheiro partilhado reservado à FE-002.
 
 ## Adenda — conclusão da GER-042 (12/12/2026)
 
