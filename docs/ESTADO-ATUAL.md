@@ -1,3 +1,10 @@
+## Adenda — reconciliação documental GER-042 (12/12/2026)
+
+- A GER-042 foi retomada com autorização expressa do proprietário e reserva confirmada na `main` (commit `64851e51c8f064c1884ba1d75c3f399c6b12cded`).
+- Foram reconciliados os estados de DADOS-010, DADOS-011, DADOS-012 e DADOS-022 a DADOS-024: passaram a EM VALIDAÇÃO com bloqueios concretos; notas antigas de imagens não copiadas/não integradas foram marcadas como superadas. DADOS-079/080/082 e reservas específicas continuam protegidas.
+- Relatório detalhado: `docs/ACOMPANHAMENTO/RECONCILIACAO-TAREFAS-ANTIGAS.md`. Commits desta passagem: `d9ca334c`, `a6173e61`, `799eacbe` e `a96a7780`.
+- Não foram alterados perguntas, alternativas, respostas, explicações, imagens, sinais nem código funcional. Os workflows desencadeados por estes commits documentais ainda têm de ser confirmados; não declarar esta passagem validada até consultar o CI da `main`.
+
 ## Adenda — revisão progressiva da Fase 2 (11/12/2026)
 
 - A política de imagens ilustrativas foi registada em INSTRUCOES.md. As seis imagens removidas nas perguntas diferenciadas de DADOS-086 foram restauradas; é permitida reutilização entre exames diferentes, sem repetir a mesma imagem dentro de um exame.
@@ -62,7 +69,7 @@
 
 # Estado actual do projecto ESTRADA-JB
 
-**Actualizado:** 11 de Dezembro de 2026  
+**Actualizado:** 12 de Dezembro de 2026  
 **Branch de trabalho:** `main`  
 **Produção Web:** https://plataforma-exames-conducao.vercel.app
 
