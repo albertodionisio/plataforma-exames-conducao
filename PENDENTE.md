@@ -4,6 +4,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## Geral (GER-)
 
+**Sequência operacional acordada pelo proprietário (12/12/2026): GER-035 → GER-023 → GER-037.** Continuar nesta ordem, sem pedir autorização entre tarefas; manter cada uma em EM VALIDAÇÃO enquanto faltar a confirmação real reservada para depois da aplicação completa e compilada.
+
 ## GER-043 — Limpar a marca de água do canto das imagens dos exames
 - Estado: EM CURSO — Claude-4 — 2026-12-11 16:20 UTC+02 — ficheiros: apenas as imagens `public/exames/exameN/exameN_K.jpg` com marca de água (lista no HISTORICO ao concluir) — último sinal: 2026-12-11 16:20 UTC+02
 - Pedido do dono (2026-12-10): deixar a branco (ou apagar) a marca de água do canto superior esquerdo, sem alterar mais nada nas imagens.
