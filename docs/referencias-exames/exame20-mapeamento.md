@@ -64,5 +64,5 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 ## Revisão pedagógica DADOS-021 — 12-12-2026
 
 - Substituídas 15 explicações genéricas (Q3, Q6–Q11, Q13–Q15, Q18–Q19, Q21, Q23 e Q25) por justificações específicas, ligadas ao conceito, sinal ou comportamento avaliado.
-- Q10 mantém a alternativa original da chave, mas a explicação assinala que a sanção concreta deve ser conferida na legislação vigente; não se apresenta o valor da pena/multa como confirmado sem fonte normativa actual.
+- Q10 foi reformulada para retirar a pena e a multa numéricas não confirmadas em fonte normativa actual. A chave continua a ser a opção A, agora formulada como sujeição às sanções previstas na legislação aplicável.
 - As restantes alternativas, chaves e imagens foram preservadas.
