@@ -92,19 +92,19 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 8 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A revisão pedagógica foi retomada em 11-12-2026: 14 explicações genéricas foram substituídas, Q13/Q18 corrigidas e o teste de fluxo passou a incluir E23. A tarefa permanece em validação até CI, confirmação visual do gesto em Q16 e revisão de duplicações.
 ## DADOS-010 — Exame 9
-- Estado: EM CURSO — 25 perguntas, 25 associações de imagem, mapa e script presentes; revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
+- Estado: EM VALIDAÇÃO — 25 perguntas, quatro alternativas, 25 associações de imagem, mapa e integração presentes; revisão pedagógica de 11-12 e classificação de duplicações DADOS-086 concluídas; permanecem a revisão jurídica profissional e a confirmação visual dos sinais.
 - Conteúdo criado em `data/exames/exame9.js`: 25 perguntas, quatro alternativas preenchidas e explicações pedagógicas.
 - Mapa criado em `docs/referencias-exames/exame9-mapeamento.md`.
 - Decisão antiga (14-11-2026) de não realizar revisão legal: SUPERADA pela autorização expressa do proprietário em 03-12-2026 para revisão pedagógica, jurídica e de duplicações dos 51 exames.
 - As perguntas 3, 5, 6, 7, 10, 12, 13, 17, 19, 21 e 25 tinham a alternativa D vazia; foram acrescentados distratores.
-- As imagens ainda não foram copiadas nem associadas. Serão tratadas numa etapa posterior, conforme orientação do responsável.
-- O Exame 9 não foi ligado à aplicação. A sequência definida é concluir os Exames 9, 10, 11 e 12 antes de decidir a integração.
+- Nota histórica de publicação inicial (SUPERADA em 03-12-2026): as 25 associações `imagem.src` estão presentes; a correspondência visual permanece adiada para a etapa final de sinais.
+- Nota histórica de publicação inicial (SUPERADA em 03-12-2026): `index.html` já inclui o script do Exame 9; não repetir a integração.
 - Commits: conteúdo `3c755910728ca92107b3b3f87b3826b1e8896197`; mapa `3b8c7dbbdef31b4c825289a6b1b88010ff8d48b5`.
 - Próximos passos: manter as lacunas específicas de conteúdo identificadas e aguardar validação visual dos sinais no fecho da Fase 2. A classificação manual DADOS-086 está concluída.
 
 - Reconciliação factual (03-12-2026): o ficheiro actual do Exame 9 tem 25 perguntas, 25 associações `imagem.src` e mapa de rastreabilidade presente; `index.html` inclui o script do exame. O CI `Validar exames` run `47093649822` confirmou que os caminhos de imagem existentes passam a verificação estrutural. As notas antigas que diziam «imagens pendentes» ou «não integrado» ficam superadas quanto à presença no código. A revisão pedagógica de 11-12-2026 substituiu 19 explicações genéricas e corrigiu a definição de derrapagem na Q21. A revisão de duplicações DADOS-086 está concluída; a confirmação visual final e revisão jurídica profissional permanecem pendentes. O teste de fluxo passou a incluir E24, aguardando CI.
 ## DADOS-011 — Exame 10
-- Estado: EM CURSO — revisão pedagógica/jurídica e CI concluídos; validação visual final e classificação de duplicações pendentes.
+- Estado: EM VALIDAÇÃO — revisão pedagógica/jurídica e CI `Validar exames` run 47102121386 SUCCESS; classificação de duplicações concluída em DADOS-086; permanece a confirmação visual da Q21/marcação e dos sinais.
 - Conteúdo: data/exames/exame10.js tem 25 perguntas e quatro alternativas preenchidas; docs/referencias-exames/exame10-mapeamento.md actualizado.
 - Reconciliação factual (03-12-2026): as 25 associações imagem.src já existem no código e o script do exame está carregado em index.html. As antigas notas «imagens pendentes» e «não integrado» estão superadas quanto à presença no código; a correspondência visual dos sinais continua para o final da Fase 2.
 - Revisão pedagógica: os 25 enunciados foram contextualizados e as explicações reescritas sem artigos no texto do candidato. Distribuição A=6/B=6/C=6/D=7; zero artigos, zero «Segundo o Código» e zero respostas correctas como únicas mais longas no cálculo local.
@@ -116,12 +116,12 @@ Use `exame1.js` como modelo do formato e do nível de adaptação.
 - CI Validar exames run 47102121386 SUCCESS: sintaxe, distribuição, assinaturas, fluxo, validador, estilo, duplicações e pacote de publicação passaram. A confirmação visual final permanece pendente.
 
 ## DADOS-012 — Exame 11
-- Estado: EM CURSO — 25 perguntas, 25 associações de imagem, mapa e script presentes; revisão jurídica, pedagógica, duplicações e confirmação visual ainda pendentes.
+- Estado: EM VALIDAÇÃO — 25 perguntas, 25 associações de imagem, mapa e integração presentes; a classificação de duplicações foi concluída em DADOS-086 e Q3 foi clarificada em 11-12; permanecem revisão jurídica profissional e confirmação visual.
 - Conteúdo criado em `data/exames/exame11.js`: 25 perguntas, quatro alternativas preenchidas e explicações pedagógicas.
 - Mapa criado em `docs/referencias-exames/exame11-mapeamento.md`.
 - Por decisão do responsável, não foi feita revisão legal nesta fase; as respostas seguem a chave extraída do APK, sem alegação de validação jurídica independente.
 - As perguntas 1, 2, 3, 9, 10, 12, 13, 15, 17, 19 e 23 tinham a alternativa D vazia; foram acrescentados distratores.
-- As imagens ainda não foram copiadas nem associadas; serão tratadas numa etapa posterior.
+- Nota histórica de publicação inicial (SUPERADA em 03-12-2026): as 25 associações `imagem.src` estão presentes; a correspondência visual permanece adiada para a etapa final de sinais.
 - O Exame 11 não foi ligado à aplicação. A sequência definida é concluir os Exames 9, 10, 11 e 12 antes de decidir a integração.
 - Commits: conteúdo `83c4c6da34d25a0d3bad264cbb0fdc66fd1b2009`; mapa `cbfff4503d73337f2814b88985c766052ab8b201`.
 
@@ -232,7 +232,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 20.
 **Actualização 03-12-2026:** E20Q18 passou a avaliar o limite fora das localidades para automóveis ligeiros de passageiros com reboque (100 km/h), diferenciando-se de E15Q24 (60 km/h dentro das localidades). Imagem preservada; CI `Validar exames` run `47111948567` SUCCESS.
 
 ## DADOS-022 — Exame 21
-- Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
+- Estado: EM VALIDAÇÃO — conteúdo, 25 associações de imagem, mapa e integração presentes; DADOS-086 concluiu a classificação de duplicações; Q21 foi corrigida juridicamente, mas o CI posterior à alteração e a confirmação visual da marcação/sinais continuam pendentes.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame21.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame21/` para `public/exames/exame21/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
 - Pedido: extrair as 25 perguntas do Exame 21 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
 - Onde mexer: `data/exames/exame21.js` (novo) e `docs/referencias-exames/exame21-mapeamento.md`. Para registar o exame na aplicação, avaliar primeiro os ficheiros partilhados e as reservas activas; não os alterar sem autorização e coordenação.
@@ -249,7 +249,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 20.
 **Actualização 03-12-2026:** E21Q21 corrigida juridicamente: o indicador de mudança de via deve ser ligado antes de iniciar a manobra (art. 23.º, n.º 1), opção C. E29Q15 mantém a pergunta sobre quando desligar o indicador. Imagem preservada; CI pendente.
 
 ## DADOS-023 — Exame 22
-- Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
+- Estado: EM VALIDAÇÃO — conteúdo, 25 associações de imagem, mapa e integração presentes; as explicações foram revistas em 11-12 e a classificação de duplicações foi concluída em DADOS-086; CI posterior à alteração de Q20 e confirmação visual dos sinais continuam pendentes.
 - Nota histórica — publicação inicial (estado posteriormente superado pela reconciliação factual de 03-12-2026): `data/exames/exame22.js` e `docs/referencias-exames/exame22-mapeamento.md` — 25 perguntas; quatro alternativas por pergunta; explicações incluídas. 11 perguntas tinham alternativa D vazia e receberam distratores. Imagens pendentes; não integrado nem testado no navegador. Chave mantida conforme extracção do APK, sem revisão jurídica independente.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. A comparação actual confirma 25 perguntas, quatro alternativas preenchidas e imagens associadas no código. A revisão pedagógica de 11-12-2026 substituiu as explicações genéricas e corrigiu a terminologia da marca de cedência de passagem e a hierarquia da sinalização. O script de fluxo passou a incluir E22; CI pendente. A confirmação visual final e revisão de sinais seguem a etapa DADOS-079.
 - Pedido: extrair as 25 perguntas do Exame 22 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
@@ -263,7 +263,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 20.
 **Actualização 03-12-2026:** E22Q20 passou a avaliar a obrigação de os peões caminharem numa única fila desde o anoitecer até ao amanhecer e quando a visibilidade/intensidade do trânsito o aconselhem (art. 102.º, n.º 4), diferenciando-se do lado de circulação em E18Q20. Imagem preservada; CI pendente.
 
 ## DADOS-024 — Exame 23
-- Estado: CONTEÚDO, IMAGENS E INTEGRAÇÃO PRESENTES NO CÓDIGO — revisão pedagógica/jurídica, duplicações e confirmação visual ainda pendentes.
+- Estado: EM VALIDAÇÃO — conteúdo, 25 associações de imagem, mapa e integração presentes; DADOS-086 concluiu a classificação de duplicações; Q8 foi corrigida em 03-12, com CI posterior à alteração ainda por confirmar; permanecem revisão jurídica/pedagógica final e confirmação visual.
 - Nota histórica — publicação inicial (estado posteriormente superado pela reconciliação factual de 03-12-2026): `data/exames/exame23.js` e `docs/referencias-exames/exame23-mapeamento.md` — 25 perguntas; quatro alternativas por pergunta; explicações incluídas. 8 perguntas tinham alternativa D vazia e receberam distratores. Imagens pendentes; não integrado nem testado no navegador. Chave mantida conforme extracção do APK, sem revisão jurídica independente.
 - **Fonte já extraída (2026-11-14):** NÃO abrir nem descodificar o APK. Ler `original/extraido/exame23.json` (enunciado, 4 alternativas, resposta do APK, ficheiro de imagem) e copiar as imagens de `original/extraido/imagens/exame23/` para `public/exames/exame23/`. 341 das 750 perguntas têm a 4.ª alternativa vazia (criar distrator novo) e algumas chaves do APK estão erradas: confirmar cada resposta e registar no mapa «resposta APK vs ESTRADA». Sinal desfocado ou pixelizado: extrair do PDF `original/referencia/sinais.pdf` (código no nome do ficheiro, em `public/sinais/`). Artigos: conferir em `original/referencia/codigodeestrada.pdf`. Modelo a copiar: Exame 4 (`data/exames/exame4.js`, `docs/referencias-exames/exame4-mapeamento.md`). Sem artigos nem valores de coimas nos textos.
 - Pedido: extrair as 25 perguntas do Exame 23 do aplicativo original e modelá-las fielmente para o ESTRADA, seguindo a referência comum e o modelo do Exame 1.
