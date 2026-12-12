@@ -37,6 +37,7 @@ A integração individual ePay está implementada e os testes automatizados pass
 - `node scripts/validar-exames.js` — valida os dados dos exames.
 - `node scripts/testar-fluxo.js` — testa o fluxo dos exames (há uma asserção conhecida por actualizar para o caminho actual da imagem do Exame 27).
 - `node scripts/testar-epay.js` — testes locais da integração ePay sem chamadas externas.
+- `node scripts/testar-epay-checkout.js` — testa criação, repetição e retry idempotente do checkout sem chamadas externas.
 - `node scripts/testar-firebase.js` e workflows do Firebase — validação da configuração e dos emuladores.
 - `node scripts/testar-cache.js` — valida cache e exclusões de dados privados.
 
