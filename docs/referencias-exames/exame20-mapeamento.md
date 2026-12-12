@@ -60,3 +60,9 @@ A chave de resposta foi mantida conforme o campo `resposta_correcta` da extracç
 **Nota editorial DADOS-086 (11-12-2026):** a imagem original de E20Q17 (`public/exames/exame20/exame20_17.jpg`) foi restaurada como ilustração, sem alterar a competência avaliada.
 
 **Actualização pedagógica Q4/Q12/Q20 — 11-12-2026:** as explicações foram reescritas para indicar a categoria e o limite legal exacto: pesados de passageiros (60/100 km/h), motociclos simples fora das localidades (90 km/h) e ligeiros de mercadorias com reboque (60/100 km/h), nos termos da tabela do art. 33.º, n.º 1. As semelhanças automáticas com E11Q18, E13Q24, E9Q8/Q14 e E17Q17 são falsos positivos por categorias e condições distintas.
+
+## Revisão pedagógica DADOS-021 — 12-12-2026
+
+- Substituídas 15 explicações genéricas (Q3, Q6–Q11, Q13–Q15, Q18–Q19, Q21, Q23 e Q25) por justificações específicas, ligadas ao conceito, sinal ou comportamento avaliado.
+- Q10 mantém a alternativa original da chave, mas a explicação assinala que a sanção concreta deve ser conferida na legislação vigente; não se apresenta o valor da pena/multa como confirmado sem fonte normativa actual.
+- As restantes alternativas, chaves e imagens foram preservadas.
