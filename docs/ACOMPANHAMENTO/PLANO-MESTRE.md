@@ -298,3 +298,9 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 - A deduplicação por ID foi reforçada com hash SHA-256 do conteúdo. Retries exactos não alteram histórico/último resultado; colisões de ID com outro conteúdo ou exame são rejeitadas (409).
 - Testes positivos/negativos em `scripts/testar-sync.js`; no commit `bba9123`, os testes de sincronização, API, ePay e configuração Firebase passaram. A execução completa dos emuladores e a publicação correspondente continuam a ser confirmadas.
+
+
+### GER-037 — verificação defensiva do UID (2026-12-13)
+
+- A leitura e escrita confirmam o UID interno dos documentos Firestore, não apenas o nome do documento. Dados com UID divergente não são expostos, sobrescritos ou apagados; o teste cobre histórico e progresso contaminados.
+- `Validar integração Firebase` run `49077334439` SUCCESS, incluindo Authentication/Firestore nos emuladores; `Validar acompanhamento` run `49077334451` SUCCESS. Falta apenas a prova real com dois telemóveis.
