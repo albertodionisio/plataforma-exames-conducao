@@ -44,7 +44,7 @@ Conteúdo original do ESTRADA, elaborado a partir do Código da Estrada de Moça
 | 22 | Paragem fora das localidades | Respeitar a distância de cinquenta metros em locais de visibilidade reduzida | Art. 50.º, n.º 2, al. a) | 19 | Regra/situação | Nenhuma |
 | 23 | Ilhéu central da rotunda | Reconhecer a proibição de parar/estacionar na placa central | Art. 50.º, n.º 1, al. f) | 19 | Regra/situação | Nenhuma |
 | 24 | Visibilidade dos semáforos | Não parar/estacionar a menos de vinte metros se o veículo encobrir o sinal | Art. 50.º, n.º 1, al. e) | 19 | Regra/situação | Nenhuma |
-| 25 | Publicidade e visibilidade | Evitar anúncios que confundam sinais ou prejudiquem a visibilidade | Art. 13.º, n.º 2 | 4 | Regra/situação | Nenhuma |
+| 25 | Publicidade e visibilidade das intersecções | Evitar anúncios que confundam sinais ou prejudiquem a visibilidade | Art. 13.º, n.º 2 | 4 | Regra/situação | Nenhuma |
 
 ## Distribuição das respostas correctas
 
