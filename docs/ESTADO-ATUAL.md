@@ -236,3 +236,11 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - **GER-023:** cache individual por UID, cache partilhada e exclusões de segurança mantêm os testes automatizados aprovados. A correcção do shell offline que inclui `/splash.css` foi validada nos workflows de cache, exames e acompanhamento. A troca prática entre duas contas no mesmo navegador continua pendente.
 - **GER-037:** a análise dos erros runtime Vercel encontrou uma falha concreta na ordem das operações de uma transacção Firestore: uma leitura era executada depois de uma escrita. A função `aplicar` foi corrigida para efectuar a leitura do progresso antes das escritas; o fake Firestore em `scripts/testar-sync.js` agora impõe a mesma regra e protege contra regressão. `Validar integração Firebase` run [49065191153](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49065191153) SUCCESS. Commit `e3eb08af799db0bd9eca0049cefb64ae266970ed`; deployment Production `dpl_2bKCbbqKreDNCHG1SXCqubpG4enT` READY. Após a publicação, não foram encontrados erros runtime nos 30 minutos consultados; a validação entre dois telemóveis continua pendente.
 - **Estado de validação:** as três tarefas permanecem em EM VALIDAÇÃO até aos testes reais definidos pelo proprietário. Nenhum pagamento real foi efectuado nesta etapa.
+
+
+## Adenda — integridade de notificações ePay (2026-12-13)
+
+- Foi corrigido um caso de regressão de estado: notificações atrasadas pending, failed ou cancelled já não podem rebaixar uma transacção cujo pagamento foi confirmado como paid. Um novo evento paid ainda pode concluir a activação quando a primeira tentativa de gravar a subscrição falhou.
+- O teste dinâmico scripts/testar-epay-estado-terminal.js simula o Firestore e cobre os três estados atrasados, bem como o estado paid ainda sem activação. O teste está integrado no workflow Validar integração Firebase.
+- CI no commit d2a2aa0004d567f2bc6a545212cc40c4392fb26c: Validar integração Firebase run 49070468500 SUCCESS; Validar acompanhamento run 49070468446 SUCCESS.
+- Nenhum pagamento foi efectuado nem foi chamada a ePay. A prova manual no Sandbox continua pendente e não será executada sem autorização específica.
