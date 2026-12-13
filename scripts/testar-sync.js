@@ -57,8 +57,14 @@ const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, 
   await sync.aplicar(db, A, prog(9, t0 + 6000), t0 + 7000);
   await sync.aplicar(db, A, { type: "clear", n: 9, updatedAt: t0 + 6500 }, t0 + 7000);
   assert.equal((await sync.ler(db, A)).progress[9], undefined);
-  // validação: tudo o que é inválido é rejeitado sem escrever
+  // origens legítimas da distribuição global são aceites no progresso e no último resultado.
   const origensValidas = Array.from({ length: 25 }, (_, i) => "1:" + (i + 1));
+  assert.equal((await sync.aplicar(db, B, prog(3, t0 + 8000, { origens: origensValidas }), t0 + 9000)).status, 200);
+  const resultadoComOrigens = Object.assign(resultado(3, t0 + 9001, "origenes0001"), {
+    last: { ordem: estado().ordem, origens: origensValidas, versaoDistribuicao: 2 }
+  });
+  assert.equal((await sync.aplicar(db, B, resultadoComOrigens, t0 + 9000)).status, 200);
+  assert.deepEqual((await sync.ler(db, B)).progress, {}, "o resultado válido limpa o progresso associado");
   const lastCom = (extra) => Object.assign({ ordem: estado().ordem, origens: origensValidas,
     versaoDistribuicao: 2 }, extra || {});
   const invalidos = [
