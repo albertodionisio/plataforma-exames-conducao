@@ -38,8 +38,19 @@ const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, 
   assert.deepEqual((await sync.ler(db, B)).history, []);
   // resultado: idempotente, fecha o exame em curso e bloqueia dispositivo atrasado
   assert.equal((await sync.aplicar(db, A, resultado(5, t0 + 100), agora)).status, 200);
-  await sync.aplicar(db, A, resultado(5, t0 + 100), agora);
+  const repetido = await sync.aplicar(db, A, resultado(5, t0 + 100), agora);
+  assert.equal(repetido.status, 200);
+  assert.equal(repetido.body.duplicate, true, "a repetição exacta deve ser idempotente");
+  const ultimoOriginal = (await sync.ler(db, A)).last;
+  const colisao = resultado(5, t0 + 100);
+  colisao.last.ordem = colisao.last.ordem.slice().reverse();
+  const conflito = await sync.aplicar(db, A, colisao, agora);
+  assert.equal(conflito.status, 409, "a mesma chave não pode reutilizar-se com outro conteúdo");
+  assert.equal(conflito.body.reason, "id_conflict");
+  const outroExameMesmoId = await sync.aplicar(db, A, resultado(6, t0 + 101), agora);
+  assert.equal(outroExameMesmoId.status, 409, "a mesma chave não pode representar outro exame");
   let r = await sync.ler(db, A);
+  assert.deepEqual(r.last, ultimoOriginal, "um retry ou colisão não pode substituir o último resultado");
   assert.equal(r.history.length, 1, "o mesmo id não duplica");
   assert.deepEqual(r.progress, {}, "o exame em curso é apagado ao terminar");
   assert.equal(r.last.res.nota, 16);
