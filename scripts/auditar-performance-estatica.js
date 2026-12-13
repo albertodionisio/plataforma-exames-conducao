@@ -41,5 +41,31 @@ for (const source of examScripts) {
   assert.ok(fs.existsSync(file), "ficheiro de exame em falta: " + source);
   totalBytes += fs.statSync(file).size;
 }
+// A política de carregamento não pode voltar a introduzir scripts externos bloqueantes.
+const tagsScript = [...html.matchAll(/<script\\b([^>]*)><\\/script>/g)].map(match => match[1]);
+const fontesScript = tagsScript.filter(attrs => /\\bsrc=/.test(attrs));
+const fontesVistas = new Set();
+for (const attrs of fontesScript) {
+  const src = attrs.match(/\\bsrc="([^"]+)"/);
+  assert.ok(src, "scripts externos devem usar src entre aspas para auditoria");
+  assert.ok(!fontesVistas.has(src[1]), "script carregado mais de uma vez: " + src[1]);
+  fontesVistas.add(src[1]);
+  if (src[1] === "https://accounts.google.com/gsi/client") {
+    assert.match(attrs, /\\basync\\b/, "Google Identity Services deve continuar assíncrono");
+    assert.match(attrs, /\\bdefer\\b/, "Google Identity Services deve manter defer");
+  } else {
+    assert.match(attrs, /\\bdefer\\b/, "script externo deve usar defer: " + src[1]);
+    assert.doesNotMatch(attrs, /\\basync\\b/, "não usar async em scripts cuja ordem de dependência deve ser preservada: " + src[1]);
+  }
+}
+assert.ok(fontesScript.length > 55, "a auditoria deve abranger scripts da aplicação, Firebase, cache e exames");
+const indiceDistribuicao = html.indexOf('src="data/exames/distribuicao-global.js"');
+const indicePlanos = html.indexOf('src="public/assinaturas/planos.js"');
+const indiceFirebase = html.indexOf('src="https://www.gstatic.com/firebasejs/13.3.0/firebase-app-compat.js"');
+const indiceApp = html.indexOf('src="app.js"');
+const indiceCache = html.indexOf('src="public/cache-manager.js"');
+assert.ok(indiceDistribuicao < indicePlanos && indicePlanos < indiceFirebase && indiceFirebase < indiceApp && indiceApp < indiceCache,
+  "a ordem dos scripts com dependências deve ser preservada");
+
 console.log("GER-035 — abertura normal: " + duracao[2] + " ms antes do fade (cerca de 3,2 s no total); movimento reduzido: " + duracao[1] + " ms.");
 console.log("GER-035 — animações concluídas até " + fimMaisTardio + " ms; 51 ficheiros de exames: " + totalBytes + " bytes.");
