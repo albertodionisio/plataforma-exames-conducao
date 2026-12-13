@@ -21,7 +21,8 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="splash.css">
   <link rel="stylesheet" href="styles-resultados.css">
-  <link rel="stylesheet" href="public/assinaturas/planos.css">\n  <link rel="stylesheet" href="public/install-prompt.css">
+  <link rel="stylesheet" href="public/assinaturas/planos.css">
+  <link rel="stylesheet" href="public/install-prompt.css">
 </head>
 <body>
   <section id="splash-abertura" class="splash-abertura" role="img" aria-label="From BORJA — Technology and Innovation — ESTRADA-JB">
@@ -38,7 +39,24 @@
     </div>
   </section>
   <script>document.getElementById("splash-abertura").dataset.inicio = String(Date.now());</script>
-  <aside id="estrada-install-banner" class="estrada-install-banner" aria-label="Instalar aplicação ESTRADA-JB">\n    <img class="estrada-install-icon" src="/icons/icon-192.png" alt="">\n    <div class="estrada-install-copy">\n      <span class="estrada-install-title">Instale a aplicação ESTRADA-JB</span>\n      <span class="estrada-install-subtitle" id="estrada-install-subtitle">Acesso rápido à plataforma no seu telemóvel.</span>\n    </div>\n    <button id="estrada-install-button" class="estrada-install-button" type="button">Instalar</button>\n    <button id="estrada-install-close" class="estrada-install-close" type="button" aria-label="Fechar">×</button>\n  </aside>\n  <header class="topo">
+  <section id="estrada-install-overlay" class="estrada-install-overlay" aria-label="Instalar ESTRADA-JB" aria-hidden="true">
+    <div id="estrada-install-card" class="estrada-install-card" role="dialog" aria-modal="true" aria-labelledby="estrada-install-title">
+      <button id="estrada-install-close" class="estrada-install-close" type="button" aria-label="Fechar">×</button>
+      <div class="estrada-install-heading">
+        <img class="estrada-install-icon" src="/icons/icon-192.png" alt="ESTRADA-JB">
+        <div class="estrada-install-copy">
+          <strong id="estrada-install-title">Prepara-te para o exame, onde estiveres</strong>
+          <p id="estrada-install-subtitle">Instala a ESTRADA-JB no teu telemóvel para aceder mais rapidamente aos exames de condução e continuar a estudar com facilidade.</p>
+        </div>
+      </div>
+      <button id="estrada-install-button" class="estrada-install-button" type="button"><span aria-hidden="true">↓</span> Instalar a app</button>
+      <div class="estrada-install-actions">
+        <button id="estrada-install-later" type="button">Agora não</button>
+        <button id="estrada-install-never" type="button">Não voltar a mostrar</button>
+      </div>
+    </div>
+  </section>
+  <header class="topo">
     <a class="marca" href="#/" aria-label="Início">
       <svg class="icone-nav icone-marca" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/>
@@ -170,7 +188,8 @@
   <script defer src="https://www.gstatic.com/firebasejs/13.3.0/firebase-firestore-compat.js"></script>
   <script src="https://accounts.google.com/gsi/client" async defer></script>
   <script defer src="app.js"></script>
-  <script defer src="public/cache-manager.js"></script>\n  <script defer src="public/install-prompt.js"></script>
+  <script defer src="public/cache-manager.js"></script>
+  <script defer src="public/install-prompt.js"></script>
   <script>
     (() => {
       const splash = document.getElementById("splash-abertura");
