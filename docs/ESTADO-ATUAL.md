@@ -261,3 +261,11 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - `scripts/testar-fluxo.js` passou a verificar também o CSS responsivo desta disposição (três colunas até 600 px e o último botão da revisão a ocupar a linha inteira). `Validar exames` run 49072789132 SUCCESS; os testes de fluxo, validador oficial, auditoria pedagógica, duplicações, barra inferior, PDFs e imagens/sinais terminaram SUCCESS.
 - CI no commit `db0a2187f7b5c38e947d3d41b85bf842112fff87`: `Validar acompanhamento` run 49072789129 SUCCESS e `Validar integração Firebase` run 49072789185 SUCCESS. Depois da actualização documental, no commit `6632eabb0d89f9c65e3e4ea7adaad7b58bbd4ef8`, `Validar acompanhamento` run 49072868084 SUCCESS, `Validar integração Firebase` run 49072868108 SUCCESS e Pages run 49072866972 SUCCESS.
 - Production deployment `dpl_2U7Wzin93UuJ9aSmTxHQTpjuyvyT` ficou READY no commit `6632eabb`; os aliases oficiais foram atribuídos. FE-002 permanece EM VALIDAÇÃO apenas porque falta a confirmação visual da luz verde de aprovação; não foi reimplementado o fluxo.
+
+
+## Adenda — teste automatizado do endpoint de estado ePay (2026-12-13)
+
+- Criado `scripts/testar-epay-status.js` para testar `GET /api/payments/status` sem chamadas externas: método e referência inválidos, autenticação, isolamento por UID, transacção inexistente, pagamento já activado, recuperação de activação pendente, resposta divergente da ePay e transacção ainda sem identificador do fornecedor.
+- O teste foi integrado em `.github/workflows/validar-firebase.yml`. `Validar integração Firebase` run 49073038293 SUCCESS, incluindo o novo teste, ePay, retries idempotentes, notificações atrasadas, sincronização, Auth por telefone e emuladores Authentication/Firestore. `Validar acompanhamento` run 49073038320 SUCCESS; Pages run 49073037274 SUCCESS.
+- Documentação ePay e README foram actualizados para reflectir os testes actuais, a configuração Live confirmada e os limites de autorização. Nenhum pagamento ou chamada externa foi efectuado.
+- A prova manual de retry no Sandbox continua pendente; não efectuar pagamentos reais sem autorização específica.
