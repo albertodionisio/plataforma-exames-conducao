@@ -862,12 +862,28 @@ body:has(#app > .estado) main#app{
   border-top:1px solid var(--linha);
   border-bottom:0;
 }
-@media(max-width:480px){
-  .acoes-resultado{gap:8px}
+@media(max-width:600px){
+  /* Três acções principais na mesma linha; Menu inicial ocupa a linha seguinte. */
+  .acoes-resultado{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    align-items:stretch;
+    gap:8px;
+  }
   .acoes-resultado .btn{
-    flex:0 1 auto;
-    width:auto;
-    max-width:100%;
-    white-space:nowrap;
+    display:flex;
+    width:100%;
+    min-width:0;
+    max-width:none;
+    min-height:44px;
+    padding:8px 6px;
+    font-size:clamp(.78rem,3.2vw,.94rem);
+    line-height:1.2;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    text-align:center;
+  }
+  .acoes-revisao .btn:last-child{
+    grid-column:1 / -1;
   }
 }
