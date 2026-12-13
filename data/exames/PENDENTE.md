@@ -421,7 +421,7 @@ CI `Validar exames` run `47110788332` SUCCESS após as alterações ao Exame 30.
 
 
 ## DADOS-039 — Exame 38 (conteúdo original)
-- Estado: EM VALIDAÇÃO — ChatGPT-1 — assumida em 11-12-2026 ao abrigo da autorização do proprietário para reservas antigas; auditoria de chaves e diferenciações pedagógicas executadas; CI `Validar exames` run 48783230984 SUCCESS. A comparação directa com o Exame 44 (DADOS-045) foi concluída em 11-12-2026: não foram encontradas perguntas duplicadas; as semelhanças são apenas temáticas (grupos de peões/animais e segurança de passageiros/carga). Falta o teste funcional no navegador pelo proprietário.
+- Estado: EM VALIDAÇÃO — ChatGPT-1 — assumida em 11-12-2026 ao abrigo da autorização do proprietário para reservas antigas; auditoria de chaves e diferenciações pedagógicas executadas; CI `Validar exames` run 48783230984 SUCCESS. A comparação directa com o Exame 44 (DADOS-045) foi concluída em 11-12-2026: não foram encontradas perguntas duplicadas; as semelhanças são apenas temáticas (grupos de peões/animais e segurança de passageiros/carga). Falta o teste funcional no navegador pelo proprietário. Em 13-12-2026, os títulos das linhas Q5, Q14 e Q25 do mapa foram alinhados aos temas exactos do ficheiro do exame; não houve alteração ao conteúdo das perguntas.
 - Foco temático prioritário: Passagem de peões e convivência com utilizadores vulneráveis.
 - Pedido: criar um exame original de 25 perguntas sobre o foco indicado, fundamentado em legislação moçambicana vigente e fontes oficiais verificáveis.
 - Onde mexer: `data/exames/exame38.js` e `docs/referencias-exames/exame38-mapeamento.md`.
