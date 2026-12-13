@@ -1352,18 +1352,17 @@
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>" +
-      acoesResultado(r.n, false);
+      h += acoesResultado(r.n, false);
     app.innerHTML = h;
   }
   function acoesResultado(numeroExame, revisao) {
     var classe = revisao ? "acoes-resultado acoes-revisao" : "acoes-resultado";
     var rotulo = revisao ? "Navegação da revisão" : "Acções do resultado";
     return "<nav class='" + classe + "' aria-label='" + rotulo + "'>" +
-      (revisao ? "<a class='btn' href='#/resultado'>Voltar ao resultado</a> " : "") +
+      (revisao ? "<a class='btn' href='#/resultado'>Voltar ao resultado</a> " : "<a class='btn' href='#/rever'>Rever exame</a> ") +
       "<a class='btn sec' href='#/exames'>Ver exames</a> " +
       "<a class='btn' href='#/exame/" + Number(numeroExame) + "'>Fazer novamente</a> " +
       (revisao ? "<a class='btn sec' href='#/'>Menu inicial</a>" : "") +
-      (revisao ? "" : "<a class='btn sec' href='#/rever'>Rever exame</a>") +
       "</nav>";
   }
   function rever() {
