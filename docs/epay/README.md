@@ -10,7 +10,7 @@ O estado geral e as evidências estão em [Estado actual](../ESTADO-ATUAL.md). E
 
 - O checkout individual é criado pelo backend; a aplicação não utiliza o checkout fixo do produto do painel como fluxo normal.
 - O proprietário testou no Preview o pagamento Sandbox, a confirmação, a activação da assinatura e o desbloqueio dos exames.
-- O teste automatizado `scripts/testar-epay.js` passou no run `47278054672`; o run `47278351540` voltou a executar a bateria de testes depois da integração dos comportamentos dos cartões de planos.
+- Os testes ePay actuais são executados no workflow `Validar integração Firebase`; as execuções recentes e o seu estado estão disponíveis directamente no GitHub Actions.
 - Em 04/12/2026 foram corrigidos dois bloqueios encontrados na `main`: a função `checkoutTransactionId` era chamada mas não existia/exportava na biblioteca; o frontend não enviava o header `Idempotency-Key` exigido pelo endpoint. Também foi reforçada a recuperação de pagamentos `paid` cuja subscrição ainda não estivesse gravada. A interface agora só anuncia activação após `subscriptionActivated === true`.
 - O proprietário já tinha confirmado um pagamento Sandbox ponta a ponta numa versão anterior. Ainda não foi repetido um pagamento Sandbox manual depois destas correcções.
 - A chave Live já foi configurada em Production e houve uma compra de teste de 1 MT autorizada pelo proprietário. Não voltar a trocar credenciais, efectuar cobranças reais ou lançar comercialmente sem autorização expressa.
