@@ -292,3 +292,9 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 - O proprietário confirmou em capturas de produção a luz vermelha na reprovação e a disposição aprovada: três botões na linha do resultado; na revisão, três botões na primeira linha e «Menu inicial» na linha inteira seguinte, com comandos repetidos no topo e no final.
 - `scripts/testar-fluxo.js` agora protege também a disposição responsiva: grelha de três colunas até 600 px e último botão da revisão em toda a linha. `Validar exames` run 49072789132 SUCCESS. `Validar acompanhamento` run 49072868084 SUCCESS; `Validar integração Firebase` run 49072868108 SUCCESS; Pages run 49072866972 SUCCESS.
 - Production deployment `dpl_2U7Wzin93UuJ9aSmTxHQTpjuyvyT` READY no commit `6632eabb0d89f9c65e3e4ea7adaad7b58bbd4ef8`. FE-002 mantém-se EM VALIDAÇÃO apenas para confirmação visual da luz verde de aprovação.
+
+
+### GER-037 — idempotência de resultados reforçada (2026-12-13)
+
+- A deduplicação por ID foi reforçada com hash SHA-256 do conteúdo. Retries exactos não alteram histórico/último resultado; colisões de ID com outro conteúdo ou exame são rejeitadas (409).
+- Testes positivos/negativos em `scripts/testar-sync.js`; no commit `bba9123`, os testes de sincronização, API, ePay e configuração Firebase passaram. A execução completa dos emuladores e a publicação correspondente continuam a ser confirmadas.
