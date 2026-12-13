@@ -1352,14 +1352,25 @@
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>" +
-      "<p><a class='btn' href='#/rever'>Rever exame</a> " +
-      "<a class='btn sec' href='#/exames'>Outros exames</a></p>";
+      acoesResultado(r.n, false);
     app.innerHTML = h;
+  }
+  function acoesResultado(numeroExame, revisao) {
+    var classe = revisao ? "acoes-resultado acoes-revisao" : "acoes-resultado";
+    var rotulo = revisao ? "Navegação da revisão" : "Acções do resultado";
+    return "<nav class='" + classe + "' aria-label='" + rotulo + "'>" +
+      (revisao ? "<a class='btn' href='#/resultado'>Voltar ao resultado</a> " : "") +
+      "<a class='btn sec' href='#/exames'>Ver exames</a> " +
+      "<a class='btn' href='#/exame/" + Number(numeroExame) + "'>Fazer novamente</a> " +
+      (revisao ? "<a class='btn sec' href='#/'>Menu inicial</a>" : "") +
+      (revisao ? "" : "<a class='btn sec' href='#/rever'>Rever exame</a>") +
+      "</nav>";
   }
   function rever() {
     if (estado === null) restaurarUltimo();
     if (!estado || !estado.res) return resultado();
-    var h = "<h1>Revisão do exame " + estado.n + "</h1>" +
+    var h = acoesResultado(estado.n, true) +
+      "<h1>Revisão do exame " + estado.n + "</h1>" +
       "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>";
     estado.Q.forEach(function (q, i) {
       var sel = estado.res.respostas[i], acertou = sel === q.correta;
@@ -1379,8 +1390,7 @@
         (acertou ? "<b>Resposta correcta.</b> " : "<b>Resposta incorrecta.</b> ")) +
         esc(q.explicacao) + "</p></article>";
     });
-    h += "<p><a class='btn' href='#/resultado'>Voltar ao resultado</a> " +
-      "<a class='btn sec' href='#/exames'>Ver exames</a></p>";
+    h += acoesResultado(estado.n, true);
     app.innerHTML = h;
   }
   app.addEventListener("submit", terminarAutenticacao);
