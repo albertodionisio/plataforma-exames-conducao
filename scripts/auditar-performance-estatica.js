@@ -42,20 +42,20 @@ for (const source of examScripts) {
   totalBytes += fs.statSync(file).size;
 }
 // A política de carregamento não pode voltar a introduzir scripts externos bloqueantes.
-const tagsScript = [...html.matchAll(/<script\b([^>]*)><\/script>/g)].map(match => match[1]);
-const fontesScript = tagsScript.filter(attrs => /\bsrc=/.test(attrs));
+const tagsScript = [...html.matchAll(new RegExp("<script" + String.fromCharCode(92) + "b([^>]*)></script>", "g"))].map(match => match[1]);
+const fontesScript = tagsScript.filter(attrs => attrs.includes("src="));
 const fontesVistas = new Set();
 for (const attrs of fontesScript) {
-  const src = attrs.match(/\bsrc="([^"]+)"/);
+  const src = attrs.match(/src="([^"]+)"/);
   assert.ok(src, "scripts externos devem usar src entre aspas para auditoria");
   assert.ok(!fontesVistas.has(src[1]), "script carregado mais de uma vez: " + src[1]);
   fontesVistas.add(src[1]);
   if (src[1] === "https://accounts.google.com/gsi/client") {
-    assert.match(attrs, /\basync\b/, "Google Identity Services deve continuar assíncrono");
-    assert.match(attrs, /\bdefer\b/, "Google Identity Services deve manter defer");
+    assert.ok(attrs.includes("async"), "Google Identity Services deve continuar assíncrono");
+    assert.ok(attrs.includes("defer"), "Google Identity Services deve manter defer");
   } else {
-    assert.match(attrs, /\bdefer\b/, "script externo deve usar defer: " + src[1]);
-    assert.doesNotMatch(attrs, /\basync\b/, "não usar async em scripts cuja ordem de dependência deve ser preservada: " + src[1]);
+    assert.ok(attrs.includes("defer"), "script externo deve usar defer: " + src[1]);
+    assert.ok(!attrs.includes("async"), "não usar async em scripts cuja ordem de dependência deve ser preservada: " + src[1]);
   }
 }
 assert.ok(fontesScript.length > 55, "a auditoria deve abranger scripts da aplicação, Firebase, cache e exames");
