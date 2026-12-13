@@ -835,3 +835,34 @@ body:has(#app > .estado) main#app{
   transform:translate(1px, 1px) rotate(-45deg);
 }
 .auth-google-gsi{display:flex;justify-content:center;margin-top:10px;min-height:44px}
+
+
+/* FE-002 — navegação rápida no resultado e na revisão pedagógica */
+.acoes-resultado{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px;
+  margin:18px 0;
+}
+.acoes-resultado .btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  text-align:center;
+}
+.acoes-revisao{
+  padding:12px 0;
+  border-bottom:1px solid var(--linha);
+}
+.acoes-revisao:last-child{
+  margin-top:22px;
+  padding-top:16px;
+  border-top:1px solid var(--linha);
+  border-bottom:0;
+}
+@media(max-width:480px){
+  .acoes-resultado{gap:8px}
+  .acoes-resultado .btn{flex:1 1 145px}
+}
