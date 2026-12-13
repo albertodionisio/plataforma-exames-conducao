@@ -278,3 +278,10 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 - Criado scripts/testar-epay-estado-terminal.js, com simulação de Firestore, para cobrir os três estados atrasados após pagamento confirmado e o caso em que o pagamento está marcado como pago mas a activação ainda não foi concluída. O teste foi ligado a .github/workflows/validar-firebase.yml.
 - Commit de correcção: 58873d3204043b16a2160c7299146576a47f1101; teste: c38a65272ce091f105babd813e1d89fa45e2afea; integração CI: d2a2aa0004d567f2bc6a545212cc40c4392fb26c. Validar integração Firebase run 49070468500 SUCCESS; Validar acompanhamento run 49070468446 SUCCESS.
 - Não foram feitas chamadas externas à ePay nem pagamentos. Continua pendente a prova manual no Sandbox, que exige autorização específica.
+
+
+### GER-037 — validação adicional de integridade do resultado (2026-12-13)
+
+- A API de sincronização valida agora as contagens derivadas do array de respostas, a nota calculada por 0,8 valores por resposta certa (máximo 20) e a aprovação a partir de 18 valores. Dados inconsistentes são rejeitados antes da gravação.
+- Testes negativos acrescentados em `scripts/testar-sync.js`; documentação actualizada em `docs/firebase/SINCRONIZACAO.md`. `Validar integração Firebase` run 49072484845 SUCCESS (inclui testes da API, ePay, Auth por telefone e emuladores Authentication/Firestore); `Validar acompanhamento` run 49072484897 SUCCESS; Pages build run 49072483852 SUCCESS.
+- Commits de código/testes `5e22ed7` e `9460a2e`. A tarefa mantém-se EM VALIDAÇÃO até ao teste real entre dois telemóveis; não foi alterado `app.js` nem qualquer dado dos exames.
