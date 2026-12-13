@@ -106,7 +106,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 **Objectivo:** deixar autenticação e pagamentos tecnicamente preparados, seguros e testados, sem activar serviços reais sem autorização.
 
 ### Etapa 3.2 — Decidir e implementar sincronização multi-dispositivo de tentativas
-**Estado: IMPLEMENTADA NA `main` (GER-037); falta validação real com dois telemóveis**
+**Estado: CONCLUÍDA POR ACEITAÇÃO DO PROPRIETÁRIO (GER-037); confirmação prática entre dispositivos adiada para depois do APK**
 
 - Implementada em 09/12/2026: `/api/sync/state`, cliente em `app.js`, testes e `docs/firebase/SINCRONIZACAO.md`. Contrato: por UID, ganha o mais recente.
 - A sincronização servidor/cliente está implementada na `main` (GER-037), com armazenamento por UID, resolução pelo registo mais recente, recuperação do exame e envio de resultados. O armazenamento local continua a permitir funcionamento quando a rede falha.
@@ -114,7 +114,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 - **Critério de saída:** um utilizador consegue retomar o seu exame em outro dispositivo sem aceder aos dados de terceiros; testes de segurança e recuperação aprovados.
 
 ### Etapa 3.3 — Validar ePay Sandbox após reforço da idempotência
-**Estado: IMPLEMENTADA; falta novo teste manual Sandbox**
+**Estado: IMPLEMENTADA; faltam dois testes manuais Sandbox: fluxo e retry/idempotência**
 
 - Backend, callback HMAC, associação ao UID e idempotência têm testes automatizados.
 - Reforço automatizado (12–13/12/2026): `scripts/testar-epay-checkout.js` testa criação, repetição da mesma chave, conflito de plano e retries seguros; `scripts/testar-epay-status.js` cobre consulta do estado, isolamento por UID e recuperação da activação; `scripts/testar-epay-estado-terminal.js` impede que eventos atrasados revertam pagamentos já confirmados. Os três testes estão integrados no workflow `Validar integração Firebase`; run [49073038293](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49073038293) SUCCESS, incluindo Auth por telefone e emuladores Authentication/Firestore. Isto não substitui a prova manual de retry no Sandbox, que continua pendente e não foi executada nesta sessão.
@@ -167,7 +167,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 **Objectivo:** empacotar a versão Web estabilizada como aplicação Android instalável e testável.
 
 ### Etapa 5.2 — Implementar a experiência Android
-**Estado: AGUARDA O PROPRIETÁRIO (GER-039) — falta apenas gerar o APK e fornecer a SHA-256; assetlinks será gerado pela equipa após receber a impressão digital**
+**Estado: AGUARDA O PROPRIETÁRIO (GER-039) — falta apenas compilar/gerar o APK e fornecer a SHA-256; assetlinks será gerado pela equipa após receber a impressão digital**
 
 - Criar pacote Android com identidade ESTRADA-JB, ícone, ecrã inicial e navegação adequados.
 - Implementar selector de orientação Automático/Vertical/Horizontal, guardando preferência, conforme melhoria futura já decidida.
@@ -308,7 +308,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 ## Adenda — aceitação das tarefas e foco final antes do APK (13/12/2026)
 
-Por decisão expressa do proprietário, **GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 ficam aceites como válidas/concluídas**. As verificações práticas que o proprietário pretende fazer ficam adiadas para depois da compilação do APK e deixam de ser bloqueios activos de implementação. Esta decisão prevalece sobre os estados anteriores EM VALIDAÇÃO/EM CURSO descritos nas secções históricas deste plano.
+Por decisão expressa do proprietário, **GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 ficam aceites como válidas/concluídas**. As verificações práticas que o proprietário pretende fazer ficam adiadas para depois da compilação do APK e deixam de ser bloqueios activos de implementação. Esta lista refere-se ao conjunto técnico/visual tratado nesta adenda; as tarefas de conteúdo que continuam em `data/exames/PENDENTE.md` mantêm os seus estados próprios. Esta decisão prevalece sobre os estados anteriores EM VALIDAÇÃO/EM CURSO descritos nas secções históricas deste plano.
 
 As únicas pendências activas são:
 1. Teste manual do fluxo Sandbox da ePay.
