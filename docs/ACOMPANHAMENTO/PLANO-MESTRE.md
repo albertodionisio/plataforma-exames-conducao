@@ -285,3 +285,10 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 - A API de sincronização valida agora as contagens derivadas do array de respostas, a nota calculada por 0,8 valores por resposta certa (máximo 20) e a aprovação a partir de 18 valores. Dados inconsistentes são rejeitados antes da gravação.
 - Testes negativos acrescentados em `scripts/testar-sync.js`; documentação actualizada em `docs/firebase/SINCRONIZACAO.md`. `Validar integração Firebase` run 49072484845 SUCCESS (inclui testes da API, ePay, Auth por telefone e emuladores Authentication/Firestore); `Validar acompanhamento` run 49072484897 SUCCESS; Pages build run 49072483852 SUCCESS.
 - Commits de código/testes `5e22ed7` e `9460a2e`. A tarefa mantém-se EM VALIDAÇÃO até ao teste real entre dois telemóveis; não foi alterado `app.js` nem qualquer dado dos exames.
+
+
+### FE-002 — navegação do resultado e revisão (2026-12-13)
+
+- O proprietário confirmou em capturas de produção a luz vermelha na reprovação e a disposição aprovada: três botões na linha do resultado; na revisão, três botões na primeira linha e «Menu inicial» na linha inteira seguinte, com comandos repetidos no topo e no final.
+- `scripts/testar-fluxo.js` agora protege também a disposição responsiva: grelha de três colunas até 600 px e último botão da revisão em toda a linha. `Validar exames` run 49072789132 SUCCESS. `Validar acompanhamento` run 49072868084 SUCCESS; `Validar integração Firebase` run 49072868108 SUCCESS; Pages run 49072866972 SUCCESS.
+- Production deployment `dpl_2U7Wzin93UuJ9aSmTxHQTpjuyvyT` READY no commit `6632eabb0d89f9c65e3e4ea7adaad7b58bbd4ef8`. FE-002 mantém-se EM VALIDAÇÃO apenas para confirmação visual da luz verde de aprovação.
