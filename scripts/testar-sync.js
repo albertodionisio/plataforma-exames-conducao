@@ -9,7 +9,15 @@ function fakeDb() {
   return { store, collection: () => ({ doc }),
     async runTransaction(fn) {
       const ops = [];
-      const t = { get: (r) => r.get(), set: (r, v) => ops.push(() => store.set(r.id, JSON.parse(JSON.stringify(v)))), delete: (r) => ops.push(() => store.delete(r.id)) };
+      let iniciouEscrita = false;
+      const t = {
+        get(r) {
+          if (iniciouEscrita) throw new Error("Firestore: todas as leituras devem ocorrer antes das escritas.");
+          return r.get();
+        },
+        set(r, v) { iniciouEscrita = true; ops.push(() => store.set(r.id, JSON.parse(JSON.stringify(v)))); },
+        delete(r) { iniciouEscrita = true; ops.push(() => store.delete(r.id)); }
+      };
       const out = await fn(t); ops.forEach((o) => o()); return out;
     } };
 }
