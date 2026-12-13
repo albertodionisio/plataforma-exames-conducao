@@ -347,6 +347,14 @@ const vm = require("node:vm");
   assert.ok(cssResultados.includes(".semaforo.aprovado .luz.verde"));
   assert.ok(cssResultados.includes(".semaforo.reprovado .luz.vermelha"));
   assert.ok(cssResultados.includes("background:#555"));
+  const cssGlobal=fs.readFileSync(path.join(root,"styles.css"),"utf8");
+  const inicioAcoes=cssGlobal.indexOf("/* FE-002 — navegação rápida no resultado e na revisão pedagógica */");
+  assert.ok(inicioAcoes>=0,"O estilo de navegação do resultado e da revisão deve existir");
+  const cssAcoes=cssGlobal.slice(inicioAcoes);
+  assert.match(cssAcoes,/@media\\(max-width:600px\\)[\\s\\S]*?\\.acoes-resultado\\s*\\{[\\s\\S]*?display:grid;[\\s\\S]*?grid-template-columns:repeat\\(3,minmax\\(0,1fr\\)\\)/,
+    "No telemóvel, resultado e revisão devem organizar três acções por linha");
+  assert.match(cssAcoes,/\\.acoes-revisao \\.btn:last-child\\s*\\{\\s*grid-column:1 \\/ -1;/,
+    "Na revisão, o quarto botão Menu inicial deve ocupar toda a linha inferior");
   assert.match(app.innerHTML,/Rever exame/);
   assert.equal(intervalCallback,null,"O cronómetro deve parar após a submissão automática");
   assert.equal(JSON.parse(sessionStorage.getItem("estrada.conta.uid-teste.ultima")).res.aprovado,true);
