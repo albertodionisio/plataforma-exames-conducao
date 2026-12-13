@@ -16,5 +16,4 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## ePay — validações manuais Sandbox
 - **Pendente:** teste manual do fluxo Sandbox da ePay e teste manual específico de retry/idempotência, confirmando que a repetição não cria cobrança nem extensão duplicada. Os testes automatizados já estão integrados no CI; não executar pagamentos Live nem alterar preços/credenciais.
 
-## Interface (FE-)
 
