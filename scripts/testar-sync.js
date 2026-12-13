@@ -69,7 +69,7 @@ const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, 
     versaoDistribuicao: 2 }, extra || {});
   const invalidos = [
     prog(0, t0), prog(52, t0), prog(61, t0), prog(5, t0, { ordem: [0, 0, 1] }), prog(5, t0, { ordem: Array.from({ length: 24 }, (_, i) => i) }), prog(5, t0, { ordem: Array.from({ length: 26 }, (_, i) => i) }), Object.assign(resultado(5, t0), { result: { certas: 20, erradas: 2, branco: 2, total: 24, nota: 16, aprovado: false, n: 5, motivo: "manual", respostas: Array(24).fill(1) } }), prog(5, t0, { resp: { 0: 4 } }), prog(5, t0, { resp: { 30: 1 } }),
-    prog(5, t0, { i: 25 }), prog(5, t0, { origens: ["x"] }),
+    prog(5, t0, { i: 25 }), prog(5, t0, { versaoDistribuicao: 0 }), prog(5, t0, { origens: ["x"] }),
     prog(5, t0, { origens: Array(25).fill("0:1") }),
     prog(5, t0, { origens: ["1:1", ...Array.from({ length: 24 }, (_, i) => "1:" + (i + 1))] }),
     prog(5, t0, { origens: ["1:1", "01:1", ...Array.from({ length: 23 }, (_, i) => "1:" + (i + 2))] }),
