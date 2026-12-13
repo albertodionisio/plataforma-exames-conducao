@@ -253,3 +253,11 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - `Validar integração Firebase` run 49072484845: testes de sincronização, API, ePay, Auth por telefone e emuladores Authentication/Firestore SUCCESS. `Validar acompanhamento` run 49072484897 SUCCESS. `pages build and deployment` run 49072483852 SUCCESS.
 - Commits de código/testes: `5e22ed7197023c454baf10c7688e8239329a5ee3` e `9460a2e3ca3fa4b987d461b4029cfce066853ba0`; documentação da sincronização `fd69ac0`; acompanhamento `0a7d986`.
 - A GER-037 permanece EM VALIDAÇÃO: a correcção e os testes automatizados estão publicados; falta a confirmação prática com dois telemóveis e a mesma conta. Nenhum dado de candidato foi alterado.
+
+
+## Adenda — FE-002: navegação do resultado e revisão (2026-12-13)
+
+- O proprietário confirmou visualmente em produção a luz vermelha na reprovação e a disposição dos botões: resultado com três acções lado a lado; revisão com três acções na primeira linha e «Menu inicial» a ocupar toda a linha seguinte, repetindo a navegação no topo e no fim.
+- `scripts/testar-fluxo.js` passou a verificar também o CSS responsivo desta disposição (três colunas até 600 px e o último botão da revisão a ocupar a linha inteira). `Validar exames` run 49072789132 SUCCESS; os testes de fluxo, validador oficial, auditoria pedagógica, duplicações, barra inferior, PDFs e imagens/sinais terminaram SUCCESS.
+- CI no commit `db0a2187f7b5c38e947d3d41b85bf842112fff87`: `Validar acompanhamento` run 49072789129 SUCCESS e `Validar integração Firebase` run 49072789185 SUCCESS. Depois da actualização documental, no commit `6632eabb0d89f9c65e3e4ea7adaad7b58bbd4ef8`, `Validar acompanhamento` run 49072868084 SUCCESS, `Validar integração Firebase` run 49072868108 SUCCESS e Pages run 49072866972 SUCCESS.
+- Production deployment `dpl_2U7Wzin93UuJ9aSmTxHQTpjuyvyT` ficou READY no commit `6632eabb`; os aliases oficiais foram atribuídos. FE-002 permanece EM VALIDAÇÃO apenas porque falta a confirmação visual da luz verde de aprovação; não foi reimplementado o fluxo.
