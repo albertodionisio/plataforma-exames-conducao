@@ -284,3 +284,10 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - `lib/sync.js` valida o campo `uid` guardado nos documentos de histórico e progresso, além do ID do documento derivado do UID do token. Leituras com UID divergente devolvem estado vazio; escritas são recusadas com 409 e a operação de limpeza não apaga documentos de outro UID.
 - `scripts/testar-sync.js` simula documentos contaminados e comprova que o histórico/progresso não são expostos, sobrescritos ou apagados por outra conta. `Validar integração Firebase` run `49077334439` SUCCESS (incluindo emuladores Authentication/Firestore); `Validar acompanhamento` run `49077334451` SUCCESS.
 - A GER-037 permanece EM VALIDAÇÃO apenas pela prova prática entre dois telemóveis; não foram alterados `app.js`, regras Firestore, preços, pagamentos ou dados dos exames.
+
+
+## Bloqueio de publicação Vercel — 2026-12-13
+
+- O deployment Production para a versão actual da `main` foi solicitado com o commit `6a7f6db` e recusado pela API Vercel com HTTP 402: `api-deployments-free-per-day`, limite de mais de 100 deployments no dia, com `retryAfter: 86400`.
+- Não foi possível usar uma alternativa CLI sem criar/usar um sandbox com potencial custo; não foram alterados plano, billing ou configurações da equipa. O último deployment Production READY confirmado é `dpl_Eq3jrdAGAzUQQNoD4KCcjbF4v8Gp` no commit `a19925a`. Os commits actuais continuam na `main` e os testes de sincronização, API, ePay, Auth e emuladores passaram no run `49077334439` do commit `6a7f6db`.
+- Acção necessária: aguardar a reposição do limite diário ou o proprietário resolver o bloqueio de quota/billing na Vercel. Não repetir a criação antes disso.
