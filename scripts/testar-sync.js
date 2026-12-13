@@ -58,9 +58,18 @@ const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, 
   await sync.aplicar(db, A, { type: "clear", n: 9, updatedAt: t0 + 6500 }, t0 + 7000);
   assert.equal((await sync.ler(db, A)).progress[9], undefined);
   // validação: tudo o que é inválido é rejeitado sem escrever
+  const origensValidas = Array.from({ length: 25 }, (_, i) => "1:" + (i + 1));
+  const lastCom = (extra) => Object.assign({ ordem: estado().ordem, origens: origensValidas,
+    versaoDistribuicao: 2 }, extra || {});
   const invalidos = [
     prog(0, t0), prog(52, t0), prog(61, t0), prog(5, t0, { ordem: [0, 0, 1] }), prog(5, t0, { ordem: Array.from({ length: 24 }, (_, i) => i) }), prog(5, t0, { ordem: Array.from({ length: 26 }, (_, i) => i) }), Object.assign(resultado(5, t0), { result: { certas: 20, erradas: 2, branco: 2, total: 24, nota: 16, aprovado: false, n: 5, motivo: "manual", respostas: Array(24).fill(1) } }), prog(5, t0, { resp: { 0: 4 } }), prog(5, t0, { resp: { 30: 1 } }),
-    prog(5, t0, { i: 25 }), prog(5, t0, { origens: ["x"] }), { type: "outro", n: 1, updatedAt: t0 }, prog(5, "agora"),
+    prog(5, t0, { i: 25 }), prog(5, t0, { origens: ["x"] }),
+    prog(5, t0, { origens: Array(25).fill("0:1") }),
+    prog(5, t0, { origens: ["1:1", ...Array.from({ length: 24 }, (_, i) => "1:" + (i + 1))] }),
+    prog(5, t0, { origens: Array.from({ length: 25 }, (_, i) => "52:" + (i + 1)) }),
+    Object.assign(resultado(5, t0), { last: lastCom({ versaoDistribuicao: 10 }) }),
+    Object.assign(resultado(5, t0), { last: lastCom({ versaoDistribuicao: 0 }) }),
+    { type: "outro", n: 1, updatedAt: t0 }, prog(5, "agora"),
     Object.assign(resultado(5, t0), { id: "!" }), Object.assign(resultado(5, t0), { n: 6 }),
     Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, nota: 100 } }),
     Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, aprovado: true } }),
