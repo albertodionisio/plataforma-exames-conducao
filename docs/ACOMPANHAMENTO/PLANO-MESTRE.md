@@ -316,3 +316,8 @@ As únicas pendências activas são:
 3. **GER-039:** o proprietário gera/compila o APK e envia a SHA-256 do certificado; depois disso, a equipa gera/publica `assetlinks.json` e prossegue com a validação no dispositivo.
 
 GER-047 não consta com esse identificador nos documentos actuais da `main`; não foi associado por suposição a DADOS-047 nem a qualquer outra tarefa.
+
+
+## Adenda — prioridade única antes da validação no APK (13/12/2026)
+
+A decisão mais recente do proprietário clarifica a sequência: **a única acção imediata do proprietário é compilar/gerar o APK instalável e enviar a SHA-256 do certificado (GER-039)**. Depois da instalação, fará as verificações práticas de GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043, além dos dois testes manuais ePay Sandbox (fluxo completo e retry/idempotência). Estas verificações ficam agrupadas para a fase pós-compilação e não são bloqueios a executar agora. Ao receber a SHA-256, a equipa gera/publica `assetlinks.json` e prossegue com a validação Android. Esta adenda substitui, quanto à sequência e ao momento de execução, as listas anteriores que apresentavam os testes manuais ePay como pendências imediatas.
