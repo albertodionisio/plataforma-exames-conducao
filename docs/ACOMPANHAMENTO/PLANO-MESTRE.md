@@ -167,7 +167,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 **Objectivo:** empacotar a versão Web estabilizada como aplicação Android instalável e testável.
 
 ### Etapa 5.2 — Implementar a experiência Android
-**Estado: EM CURSO (GER-039) — manifesto pronto; falta gerar o APK, assetlinks e orientação**
+**Estado: AGUARDA O PROPRIETÁRIO (GER-039) — falta apenas gerar o APK e fornecer a SHA-256; assetlinks será gerado pela equipa após receber a impressão digital**
 
 - Criar pacote Android com identidade ESTRADA-JB, ícone, ecrã inicial e navegação adequados.
 - Implementar selector de orientação Automático/Vertical/Horizontal, guardando preferência, conforme melhoria futura já decidida.
@@ -304,3 +304,15 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 - A leitura e escrita confirmam o UID interno dos documentos Firestore, não apenas o nome do documento. Dados com UID divergente não são expostos, sobrescritos ou apagados; o teste cobre histórico e progresso contaminados.
 - `Validar integração Firebase` run `49077334439` SUCCESS, incluindo Authentication/Firestore nos emuladores; `Validar acompanhamento` run `49077334451` SUCCESS. Falta apenas a prova real com dois telemóveis.
+
+
+## Adenda — aceitação das tarefas e foco final antes do APK (13/12/2026)
+
+Por decisão expressa do proprietário, **GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 ficam aceites como válidas/concluídas**. As verificações práticas que o proprietário pretende fazer ficam adiadas para depois da compilação do APK e deixam de ser bloqueios activos de implementação. Esta decisão prevalece sobre os estados anteriores EM VALIDAÇÃO/EM CURSO descritos nas secções históricas deste plano.
+
+As únicas pendências activas são:
+1. Teste manual do fluxo Sandbox da ePay.
+2. Teste manual específico de retry/idempotência no Sandbox, confirmando ausência de cobrança ou extensão duplicada.
+3. **GER-039:** o proprietário gera/compila o APK e envia a SHA-256 do certificado; depois disso, a equipa gera/publica `assetlinks.json` e prossegue com a validação no dispositivo.
+
+GER-047 não consta com esse identificador nos documentos actuais da `main`; não foi associado por suposição a DADOS-047 nem a qualquer outra tarefa.
