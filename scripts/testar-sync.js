@@ -103,5 +103,28 @@ const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, 
   assert.ok((await sync.ler(db, B)).progress[2].updatedAt <= agora + 300000);
   // dados de uma conta nunca ficam em documentos de outra
   for (const [id, v] of db.store) assert.ok(id.startsWith(v.uid + "__"), "id " + id + " pertence ao UID do documento");
+  // Documentos com UID interno divergente nunca podem ser lidos, sobrescritos ou apagados.
+  const historicoContaminado = fakeDb();
+  historicoContaminado.store.set(sync.idHistorico("uidC"), {
+    uid: "uidD", kind: "history", items: [{ id: "privado0001", n: 1, certas: 25, total: 25, nota: 20 }],
+    last: null, finished: {}
+  });
+  const leituraHistoricoContaminado = await sync.ler(historicoContaminado, "uidC");
+  assert.deepEqual(leituraHistoricoContaminado.history, [], "um histórico com UID divergente não pode ser exposto");
+  assert.equal((await sync.aplicar(historicoContaminado, "uidC", prog(1, t0 + 100))).status, 409,
+    "uma escrita não pode reutilizar um documento de histórico pertencente a outro UID");
+
+  const progressoContaminado = fakeDb();
+  progressoContaminado.store.set(sync.idProgresso("uidC", 2), {
+    uid: "uidD", kind: "progress", n: 2, state: estado(), updatedAt: t0
+  });
+  assert.deepEqual((await sync.ler(progressoContaminado, "uidC")).progress, {},
+    "um progresso com UID divergente não pode ser exposto");
+  assert.equal((await sync.aplicar(progressoContaminado, "uidC", prog(2, t0 + 100))).status, 409,
+    "um progresso de outro UID não pode ser sobrescrito");
+  assert.equal((await sync.aplicar(progressoContaminado, "uidC", { type: "clear", n: 2, updatedAt: t0 + 200 })).status, 200);
+  assert.equal(progressoContaminado.store.get(sync.idProgresso("uidC", 2)).uid, "uidD",
+    "limpar o progresso não pode apagar um documento com UID divergente");
+
   console.log("testar-sync: OK");
 })().catch((e) => { console.error(e); process.exit(1); });
