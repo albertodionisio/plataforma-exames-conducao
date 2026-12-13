@@ -228,3 +228,11 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - Não publicar regras Firestore nem fazer deploy de produção sem autorização expressa.
 - Não apagar, pausar ou alterar o projecto Supabase antigo.
 - Nunca guardar segredos no repositório nem copiar secrets Preview para Production.
+
+
+## Adenda técnica — 2026-12-13 (GER-035, GER-023 e GER-037)
+
+- **GER-035:** a auditoria estática de abertura foi reforçada para verificar `defer`, ordem de execução dos scripts dependentes, ausência de duplicados e configuração assíncrona do Google Identity Services. Teste isolado, catálogo imediato, integração Firebase e acompanhamento passaram no commit `a218246c4b87fd6239e911931df3463781805dd2`; deployment Production `dpl_9ve4Ai5zNLcioRfQAdV5C4DaQNQ6` READY. A tarefa fica pronta para validação do proprietário. Não há medição real de latência; a leitura final da subscrição e o desempenho em dispositivo continuam a exigir verificação real depois da aplicação completa e compilada. O carregamento dos 51 scripts permanece; lazy-loading exigiria alteração de `app.js`, que continua reservado.
+- **GER-023:** cache individual por UID, cache partilhada e exclusões de segurança mantêm os testes automatizados aprovados. A correcção do shell offline que inclui `/splash.css` foi validada nos workflows de cache, exames e acompanhamento. A troca prática entre duas contas no mesmo navegador continua pendente.
+- **GER-037:** a análise dos erros runtime Vercel encontrou uma falha concreta na ordem das operações de uma transacção Firestore: uma leitura era executada depois de uma escrita. A função `aplicar` foi corrigida para efectuar a leitura do progresso antes das escritas; o fake Firestore em `scripts/testar-sync.js` agora impõe a mesma regra e protege contra regressão. `Validar integração Firebase` run [49065191153](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49065191153) SUCCESS. Commit `e3eb08af799db0bd9eca0049cefb64ae266970ed`; deployment Production `dpl_2bKCbbqKreDNCHG1SXCqubpG4enT` READY. Após a publicação, não foram encontrados erros runtime nos 30 minutos consultados; a validação entre dois telemóveis continua pendente.
+- **Estado de validação:** as três tarefas permanecem em EM VALIDAÇÃO até aos testes reais definidos pelo proprietário. Nenhum pagamento real foi efectuado nesta etapa.
