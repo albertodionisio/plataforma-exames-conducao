@@ -270,3 +270,11 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 - GER-023: cache e exclusões de segurança mantêm os testes automatizados aprovados; shell offline inclui `/splash.css`. Falta apenas a troca prática entre duas contas no mesmo navegador, após a aplicação completa e compilada.
 - GER-037: corrigida a ordem de operações na transacção Firestore após erro observado em produção; teste simulado agora proíbe leituras depois de escritas. CI Firebase run `49065191153` SUCCESS e Production `dpl_2bKCbbqKreDNCHG1SXCqubpG4enT` READY. Falta a prova real entre dois telemóveis.
 - As três tarefas permanecem EM VALIDAÇÃO. A sequência operacional GER-035 → GER-023 → GER-037 foi respeitada; o próximo passo é a validação do proprietário, não uma declaração prematura de conclusão.
+
+
+### Etapa 3.3 — reforço de integridade ePay (2026-12-13)
+
+- A auditoria detectou que eventos atrasados pending, failed ou cancelled podiam substituir o estado paid já confirmado na transacção, apesar de a subscrição permanecer activa. lib/epay.js passou a tratar paid como estado terminal: notificações não pagas posteriores são ignoradas; se a activação da subscrição ainda não tiver sido confirmada, um novo evento paid continua a poder repetir a activação.
+- Criado scripts/testar-epay-estado-terminal.js, com simulação de Firestore, para cobrir os três estados atrasados após pagamento confirmado e o caso em que o pagamento está marcado como pago mas a activação ainda não foi concluída. O teste foi ligado a .github/workflows/validar-firebase.yml.
+- Commit de correcção: 58873d3204043b16a2160c7299146576a47f1101; teste: c38a65272ce091f105babd813e1d89fa45e2afea; integração CI: d2a2aa0004d567f2bc6a545212cc40c4392fb26c. Validar integração Firebase run 49070468500 SUCCESS; Validar acompanhamento run 49070468446 SUCCESS.
+- Não foram feitas chamadas externas à ePay nem pagamentos. Continua pendente a prova manual no Sandbox, que exige autorização específica.
