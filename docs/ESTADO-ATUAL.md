@@ -291,3 +291,17 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - O deployment Production para a versão actual da `main` foi solicitado com o commit `6a7f6db` e recusado pela API Vercel com HTTP 402: `api-deployments-free-per-day`, limite de mais de 100 deployments no dia, com `retryAfter: 86400`.
 - Não foi possível usar uma alternativa CLI sem criar/usar um sandbox com potencial custo; não foram alterados plano, billing ou configurações da equipa. O último deployment Production READY confirmado é `dpl_Eq3jrdAGAzUQQNoD4KCcjbF4v8Gp` no commit `a19925a`. Os commits actuais continuam na `main` e os testes de sincronização, API, ePay, Auth e emuladores passaram no run `49077334439` do commit `6a7f6db`.
 - Acção necessária: aguardar a reposição do limite diário ou o proprietário resolver o bloqueio de quota/billing na Vercel. Não repetir a criação antes disso.
+
+
+## Adenda — decisão do proprietário sobre validações e pendências (13/12/2026)
+
+O proprietário determinou que as seguintes tarefas passam a ser consideradas válidas/concluídas, ficando a confirmação prática para depois da compilação do APK: **GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043**. Esta decisão substitui os estados anteriores EM VALIDAÇÃO/EM CURSO e as notas históricas que as mantinham como bloqueios activos. A confirmação posterior no APK será uma verificação do proprietário, não uma pendência de implementação.
+
+- GER-035: aceite; confirmação da leitura Firestore/acesso final e observação de desempenho ficam para depois do APK.
+- GER-023: aceite; alternância de contas e comportamento da cache serão verificados depois do APK.
+- GER-037: aceite; sincronização entre dispositivos será verificada depois do APK.
+- FE-002: aceite; o fluxo de resultado/revisão e o semáforo serão confirmados depois do APK.
+- GER-012: aceite; nomenclatura considerada válida.
+- GER-043: aceite pelo proprietário como concluída.
+- **Pendências activas únicas neste bloco:** (1) teste manual do fluxo Sandbox da ePay; (2) teste manual específico de retry/idempotência no Sandbox; (3) GER-039 — o proprietário compilar/gerar o APK e fornecer a SHA-256 do certificado. Após receber a SHA-256, a equipa executa a geração/publicação de `assetlinks.json`.
+- **GER-047:** não existe registo com este identificador nos documentos consultados da `main`; não foi inferido que corresponda a outra tarefa.
