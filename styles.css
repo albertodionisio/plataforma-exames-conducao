@@ -864,5 +864,10 @@ body:has(#app > .estado) main#app{
 }
 @media(max-width:480px){
   .acoes-resultado{gap:8px}
-  .acoes-resultado .btn{flex:1 1 145px}
+  .acoes-resultado .btn{
+    flex:0 1 auto;
+    width:auto;
+    max-width:100%;
+    white-space:nowrap;
+  }
 }
