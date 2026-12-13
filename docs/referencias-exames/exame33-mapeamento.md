@@ -23,7 +23,7 @@ Conteúdo original do ESTRADA, elaborado a partir do Código da Estrada de Moça
 | 1 | Intersecções sem sinalização | Aplicar a prioridade de quem se apresenta pela direita | Art. 38.º, n.º 3, al. a) | 13 | Regra/situação | Nenhuma |
 | 2 | Efeito da prioridade | Identificar o dever dos restantes condutores | Art. 38.º, n.º 2 | 13 | Regra/situação | Nenhuma |
 | 3 | Sinalização nas intersecções | Reconhecer a prevalência da sinalização especial | Art. 38.º, n.º 4; 14.º, n.º 1 | 13; 5 | Regra/situação | Nenhuma |
-| 4 | Paragem obrigatória em todas as vias | Aplicar a ordem sucessiva de chegada | Art. 39.º, n.º 3 | 14 | Regra/situação | `public/sinais/M2-paragem-obrigatoria-pdf.png` |
+| 4 | Cumprimento do sinal de paragem obrigatória | Imobilizar o veículo antes de entrar no cruzamento perante o sinal M2 | Sinal M2 — Quadro XII, sinais de cedência de passagem | 52 | Regra/situação | `public/sinais/M2-paragem-obrigatoria-pdf.png` |
 | 5 | Entrada numa rotunda | Ceder passagem ao entrar na rotunda | Art. 39.º, n.º 1, al. d) | 14 | Regra/situação | Nenhuma |
 | 6 | Ilhéu central | Dar a direita à parte central da rotunda | Art. 22.º, n.º 1 | 7 | Regra/situação | Nenhuma |
 | 7 | Ilhéu em via de sentido único | Escolher o lado do dispositivo conforme o destino | Art. 22.º, n.º 2 | 7 | Regra/situação | Nenhuma |
@@ -32,7 +32,7 @@ Conteúdo original do ESTRADA, elaborado a partir do Código da Estrada de Moça
 | 10 | Saída de cruzamento regulado por semáforos | Sair de cruzamento bloqueado sem embaraçar o sentido aberto | Art. 69.º, n.º 2 | 28 | Regra/situação | `public/sinais/temp-semaforo-tres-luzes.png` |
 | 11 | Intersecção e peões | Aproximar-se com prudência e capacidade de parar | Art. 22.º, n.º 3 | 7 | Regra/situação | Nenhuma |
 | 12 | Ultrapassagem em cruzamentos | Reconhecer a proibição geral e as excepções legais | Art. 44.º, n.º 1, al. d); n.os 3 e 4 | 16 | Regra/situação | Nenhuma |
-| 13 | Mudança à direita no cruzamento | Ceder ao tráfego contrário que segue em frente ou vira à esquerda | Art. 39.º, n.º 1, al. c) | 14 | Regra/situação | Nenhuma |
+| 13 | Recuo no cruzamento de veículos | Identificar qual dos veículos deve recuar quando um obstáculo impede o cruzamento, incluindo a excepção em via de inclinação acentuada | Art. 41.º, n.º 4 | 15 | Regra/situação | Nenhuma |
 | 14 | Preparação da mudança à direita | Aproximar-se do eixo e deixar à esquerda a parte central | Art. 45.º, n.º 2 | 17 | Regra/situação | Nenhuma |
 | 15 | Mudança à esquerda | Aproximar-se da margem esquerda e seguir o trajecto mais curto | Art. 46.º, n.º 1 | 18 | Regra/situação | Nenhuma |
 | 16 | Mudança em via de sentido único | Posicionar-se junto ao limite adequado ao destino | Art. 45.º, n.º 3 | 17 | Regra/situação | Nenhuma |
@@ -89,3 +89,10 @@ Critério: recebem imagem as perguntas que nomeiam o sinal ou o semáforo de que
 
 
 **Validação de originalidade — 11-12-2026:** `Validar exames` run [48784132075](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/48784132075) SUCCESS; zero enunciados e alternativas exactamente iguais em todo o conjunto; nenhum candidato semântico envolvendo E33 após as diferenciações de Q4 e Q13. O auditor continua a apresentar candidatos noutros exames, que não devem ser interpretados automaticamente como duplicações confirmadas.
+
+
+## Reconciliação do mapa após diferenciação das perguntas — 13-12-2026
+
+- A linha Q4 foi alinhada com o enunciado, a chave e a explicação actualmente publicados: cumprimento do sinal M2 de paragem obrigatória. A referência anterior ao art. 39.º, n.º 3, descrevia a versão anterior da pergunta (ordem de chegada em cruzamento com STOP em todas as vias) e estava desactualizada.
+- A linha Q13 foi alinhada com a versão final publicada: regra de recuo entre veículos impedidos de se cruzar por obstáculo, incluindo a excepção em via de inclinação acentuada. A base indicada no registo de diferenciação é o art. 41.º, n.º 4. As versões intermédias sobre saída de parque e entrada em auto-estrada foram descartadas e não representam o conteúdo actual.
+- Não foram alteradas perguntas, alternativas, respostas, explicações nem imagens nesta reconciliação documental.
