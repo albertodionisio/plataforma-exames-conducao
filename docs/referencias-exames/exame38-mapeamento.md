@@ -18,7 +18,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 2 | Falta de passeio | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. b) |
 | 3 | Atravessamento da faixa | Aplicar a regra legal ao cenário descrito. | Arts. 102.º, n.º 2, al. a), e 104.º |
 | 4 | Objectos volumosos | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 2, al. c) |
-| 5 | Cortejo organizado e autorizado | Obter autorização para a utilização da via pública e manter formação organizada sob orientação do monitor. | Art. 5.º, n.º 1; art. 102.º, n.º 2, al. e), e art. 105.º |
+| 5 | Cortejo organizado | Obter autorização para a utilização da via pública e manter formação organizada sob orientação do monitor. | Art. 5.º, n.º 1; art. 102.º, n.º 2, al. e), e art. 105.º |
 | 6 | Peões na faixa à noite | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 7 | Fila única e visibilidade | Aplicar a regra legal ao cenário descrito. | Art. 102.º, n.º 4 |
 | 8 | Peão junto ao limite da faixa | Aplicar a regra legal ao cenário descrito. | Art. 103.º, n.º 2 |
@@ -27,7 +27,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 11 | Rapidez da travessia | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 2 |
 | 12 | Passagem sinalizada | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.º 3 |
 | 13 | Ausência de passagem próxima | Aplicar a regra legal ao cenário descrito. | Art. 104.º, n.ºs 1 e 3 |
-| 14 | Não parar na faixa de rodagem | Concluir a travessia sem parar desnecessariamente na faixa. | Art. 104.º, n.º 4 |
+| 14 | Paragem na faixa | Concluir a travessia sem parar desnecessariamente na faixa. | Art. 104.º, n.º 4 |
 | 15 | Peão já iniciou a travessia | Aplicar a regra legal ao cenário descrito. | Art. 106.º, n.º 2 |
 | 16 | Peões ao mudar de direcção | Ceder passagem aos peões que atravessam a via em que o condutor vai entrar | Art. 106.º, n.º 4 |
 | 17 | Peão já iniciou a travessia numa passagem não regulada | Reduzir a velocidade e parar para deixar passar quem já iniciou a travessia. | Art. 106.º, n.º 3 |
@@ -38,7 +38,7 @@ Conteúdo original do ESTRADA, não extraído do APK. Foco: passagem de peões e
 | 22 | Cadeira de rodas | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. e) |
 | 23 | Bicicleta conduzida à mão | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. c) |
 | 24 | Patins | Aplicar a regra legal ao cenário descrito. | Art. 107.º, al. d) |
-| 25 | Formação organizada e autorizada à noite | Assinalar a presença do cortejo com iluminação dianteira e traseira. | Art. 5.º, n.º 1; art. 105.º, n.º 1 |
+| 25 | Formação organizada à noite | Assinalar a presença do cortejo com iluminação dianteira e traseira. | Art. 5.º, n.º 1; art. 105.º, n.º 1 |
 
 ## Distribuição das respostas correctas
 
@@ -105,3 +105,8 @@ A comparação directa entre as quatro alternativas, a chave e a explicação id
 
 
 **Ajuste de coerência Q5 — 11-12-2026:** a alternativa correcta passou a explicitar a autorização exigida para actividades que possam afectar o trânsito normal, além da organização do cortejo sob orientação do monitor. Base legal: art. 5.º, n.º 1, e art. 102.º, n.º 2, al. e).
+
+## Reconciliação dos títulos do mapa — 13-12-2026
+
+- Os títulos das perguntas 5, 14 e 25 foram alinhados aos temas exactos dos objectos publicados em `data/exames/exame38.js`. A competência avaliada e as bases legais não foram alteradas: o enunciado continua a explicitar a autorização do cortejo e a explicação mantém o dever de não parar na faixa.
+- Não foram alteradas perguntas, alternativas, chaves, explicações ou imagens.
