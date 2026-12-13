@@ -13,7 +13,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - **Pendente do proprietário:** gerar o APK e fornecer a SHA-256. Não guardar keystore nem palavras-passe no repositório.
 - Cuidados: nunca guardar a chave de assinatura (keystore) nem palavras-passe no repositório; sem Google Play nem custos sem autorização.
 
-## ePay — validações manuais Sandbox
-- **Pendente:** teste manual do fluxo Sandbox da ePay e teste manual específico de retry/idempotência, confirmando que a repetição não cria cobrança nem extensão duplicada. Os testes automatizados já estão integrados no CI; não executar pagamentos Live nem alterar preços/credenciais.
+## Validações práticas — depois da compilação do APK
+- Os testes manuais e a confirmação prática de GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 ficam agrupados para execução pelo proprietário directamente na versão APK instalada.
+- Incluem: alternância de contas/cache, sincronização entre dispositivos, acesso e desempenho, apresentação visual e os dois testes ePay Sandbox (fluxo completo e retry/idempotência).
+- Estas verificações não são tarefas para executar agora nem bloqueiam a compilação. Não efectuar pagamentos Live nem alterar preços/credenciais.
+
+
 
 
