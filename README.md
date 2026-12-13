@@ -7,7 +7,7 @@ Aplicação de preparação para exames de condução em Moçambique.
 ## Versão de validação
 
 - 51 exames integrados nesta branch; 25 perguntas por exame.
-- 3 exames gratuitos. A disponibilidade temporária dos Exames 31–51 nesta versão de validação não define a política comercial final.
+- Exames 1–3 gratuitos; Exames 4–51 dependem de plano activo. O plano Completo dá acesso aos 51 exames.
 - 60 minutos por exame; 0,8 valores por resposta certa; aprovação a partir de 18 valores.
 - A correcção e a explicação pedagógica são apresentadas depois da submissão, na revisão.
 - O modo de bypass de acesso pago está desligado em `config.js`.
@@ -35,7 +35,7 @@ A integração individual ePay está implementada e os testes automatizados pass
 ## Desenvolvimento
 
 - `node scripts/validar-exames.js` — valida os dados dos exames.
-- `node scripts/testar-fluxo.js` — testa o fluxo dos exames (há uma asserção conhecida por actualizar para o caminho actual da imagem do Exame 27).
+- `node scripts/testar-fluxo.js` — testa o fluxo integral dos exames, resultados, revisão e navegação.
 - `node scripts/testar-epay.js` — testes locais da integração ePay sem chamadas externas.
 - `node scripts/testar-epay-checkout.js` — testa criação, repetição e retry idempotente do checkout sem chamadas externas.
 - `node scripts/testar-firebase.js` e workflows do Firebase — validação da configuração e dos emuladores.
@@ -58,4 +58,4 @@ O GitHub é a fonte principal do projecto e `main` é a referência única. O al
 
 ## Segurança
 
-Não guardar chaves, tokens, passwords, service accounts nem ficheiros `.env` no repositório. Segredos devem existir apenas no ambiente de servidor apropriado. Manter as credenciais ePay de teste até à decisão de comercialização; nessa altura, rever as variáveis de Preview e Production. Nunca guardar segredos no repositório.
+Não guardar chaves, tokens, passwords, service accounts nem ficheiros `.env` no repositório. Segredos devem existir apenas no ambiente de servidor apropriado. As credenciais ePay são mantidas apenas nas variáveis de ambiente do servidor. Não trocar ambientes, activar cobranças nem repetir pagamentos reais sem autorização específica. Nunca guardar segredos no repositório.
