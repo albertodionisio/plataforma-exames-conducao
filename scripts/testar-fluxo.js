@@ -351,9 +351,9 @@ const vm = require("node:vm");
   const inicioAcoes=cssGlobal.indexOf("/* FE-002 — navegação rápida no resultado e na revisão pedagógica */");
   assert.ok(inicioAcoes>=0,"O estilo de navegação do resultado e da revisão deve existir");
   const cssAcoes=cssGlobal.slice(inicioAcoes);
-  assert.match(cssAcoes,/@media\\(max-width:600px\\)[\\s\\S]*?\\.acoes-resultado\\s*\\{[\\s\\S]*?display:grid;[\\s\\S]*?grid-template-columns:repeat\\(3,minmax\\(0,1fr\\)\\)/,
+  assert.match(cssAcoes,/@media\(max-width:600px\)[\s\S]*?\.acoes-resultado\s*\{[\s\S]*?display:grid;[\s\S]*?grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/,
     "No telemóvel, resultado e revisão devem organizar três acções por linha");
-  assert.match(cssAcoes,/\\.acoes-revisao \\.btn:last-child\\s*\\{\\s*grid-column:1 \\/ -1;/,
+  assert.match(cssAcoes,/\.acoes-revisao \.btn:last-child\s*\{\s*grid-column:1 \/ -1;/,
     "Na revisão, o quarto botão Menu inicial deve ocupar toda a linha inferior");
   assert.match(app.innerHTML,/Rever exame/);
   assert.equal(intervalCallback,null,"O cronómetro deve parar após a submissão automática");
