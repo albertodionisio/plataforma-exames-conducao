@@ -1351,8 +1351,8 @@
       (aprovado ? "APROVADO" : "REPROVADO") + "</h2>") +
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
-      "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>" +
-      h += acoesResultado(r.n, false);
+      "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
+    h += acoesResultado(r.n, false);
     app.innerHTML = h;
   }
   function acoesResultado(numeroExame, revisao) {
