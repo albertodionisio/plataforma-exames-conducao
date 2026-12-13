@@ -25,7 +25,7 @@ const estado = (extra) => Object.assign({ versao: 4, versaoDistribuicao: 2, orde
   origens: null, i: 3, fim: Date.now() + 3600000, resp: { 0: 1, 2: 3 } }, extra || {});
 const prog = (n, at, extra) => ({ type: "progress", n, updatedAt: at, state: estado(extra) });
 const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, at, last: { ordem: estado().ordem, origens: null, versaoDistribuicao: 2 },
-  result: { certas: 20, erradas: 3, branco: 2, total: 25, nota: 16, aprovado: false, n, motivo: "manual", respostas: Array(25).fill(1) } });
+  result: { certas: 20, erradas: 3, branco: 2, total: 25, nota: 16, aprovado: false, n, motivo: "manual", respostas: [...Array(23).fill(1), null, null] } });
 (async () => {
   const db = fakeDb(), A = "uidA", B = "uidB", t0 = 1700000000000, agora = t0 + 1000;
   // gravar e ler; isolamento por UID
@@ -61,7 +61,13 @@ const resultado = (n, at, id) => ({ type: "result", id: id || "abc12345xyz", n, 
   const invalidos = [
     prog(0, t0), prog(52, t0), prog(61, t0), prog(5, t0, { ordem: [0, 0, 1] }), prog(5, t0, { ordem: Array.from({ length: 24 }, (_, i) => i) }), prog(5, t0, { ordem: Array.from({ length: 26 }, (_, i) => i) }), Object.assign(resultado(5, t0), { result: { certas: 20, erradas: 2, branco: 2, total: 24, nota: 16, aprovado: false, n: 5, motivo: "manual", respostas: Array(24).fill(1) } }), prog(5, t0, { resp: { 0: 4 } }), prog(5, t0, { resp: { 30: 1 } }),
     prog(5, t0, { i: 25 }), prog(5, t0, { origens: ["x"] }), { type: "outro", n: 1, updatedAt: t0 }, prog(5, "agora"),
-    Object.assign(resultado(5, t0), { id: "!" }), Object.assign(resultado(5, t0), { n: 6 })
+    Object.assign(resultado(5, t0), { id: "!" }), Object.assign(resultado(5, t0), { n: 6 }),
+    Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, nota: 100 } }),
+    Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, aprovado: true } }),
+    Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, branco: 0 } }),
+    Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, erradas: 1 } }),
+    Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, respostas: Array(25).fill(1) } }),
+    Object.assign(resultado(5, t0), { result: { ...resultado(5, t0).result, aprovado: null } })
   ];
   for (const p of invalidos) await assert.rejects(() => sync.aplicar(db, B, p, agora), (e) => e.status === 400);
   assert.deepEqual((await sync.ler(db, B)).progress, {}, "pedidos inválidos não gravam nada");
