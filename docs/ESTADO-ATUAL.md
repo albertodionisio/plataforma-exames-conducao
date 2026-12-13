@@ -277,3 +277,10 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - `lib/sync.js` passou a calcular uma impressão digital SHA-256 do resultado completo (exame, instante, resumo, respostas e distribuição). Um retry com o mesmo ID e conteúdo é aceite sem qualquer nova escrita; o mesmo ID com conteúdo/exame diferente recebe HTTP 409 (`id_conflict`). Registos anteriores sem hash continuam compatíveis mediante conferência do resumo existente.
 - `scripts/testar-sync.js` cobre retry exacto, alteração da ordem com o mesmo ID, reutilização do ID noutro exame e preservação do último resultado. O passo «Testar sincronização multi-dispositivo» passou no workflow `Validar integração Firebase` do commit `bba9123`; os testes API, ePay e configuração Firebase também passaram. A execução completa dos emuladores Authentication/Firestore ainda estava em curso na última consulta.
 - Não foram alterados `app.js`, regras Firestore, preços, dados de exames ou credenciais; não foi efectuado qualquer pagamento.
+
+
+## Adenda técnica — isolamento defensivo dos documentos GER-037 (2026-12-13)
+
+- `lib/sync.js` valida o campo `uid` guardado nos documentos de histórico e progresso, além do ID do documento derivado do UID do token. Leituras com UID divergente devolvem estado vazio; escritas são recusadas com 409 e a operação de limpeza não apaga documentos de outro UID.
+- `scripts/testar-sync.js` simula documentos contaminados e comprova que o histórico/progresso não são expostos, sobrescritos ou apagados por outra conta. `Validar integração Firebase` run `49077334439` SUCCESS (incluindo emuladores Authentication/Firestore); `Validar acompanhamento` run `49077334451` SUCCESS.
+- A GER-037 permanece EM VALIDAÇÃO apenas pela prova prática entre dois telemóveis; não foram alterados `app.js`, regras Firestore, preços, pagamentos ou dados dos exames.
