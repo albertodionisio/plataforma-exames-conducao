@@ -30,7 +30,7 @@ assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro
 assert.match(sw, /CACHE_VERSION = "v4-20261213"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
-assert.match(shellMatch[1], /"\\/splash\\.css"/, "os estilos da apresentação inicial devem estar disponíveis no shell offline");
+assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
 assert.match(sw, /request\.method !== "GET"/, "apenas pedidos GET podem ser considerados");
 assert.match(sw, /url\.search/, "URLs com parâmetros não devem entrar na cache");
 assert.match(sw, /MAX_ENTRIES = 800/, "a cache deve ter limite de entradas");
