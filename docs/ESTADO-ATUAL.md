@@ -244,3 +244,12 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - O teste dinâmico scripts/testar-epay-estado-terminal.js simula o Firestore e cobre os três estados atrasados, bem como o estado paid ainda sem activação. O teste está integrado no workflow Validar integração Firebase.
 - CI no commit d2a2aa0004d567f2bc6a545212cc40c4392fb26c: Validar integração Firebase run 49070468500 SUCCESS; Validar acompanhamento run 49070468446 SUCCESS.
 - Nenhum pagamento foi efectuado nem foi chamada a ePay. A prova manual no Sandbox continua pendente e não será executada sem autorização específica.
+
+
+## Adenda — validação de resultados na sincronização (2026-12-13)
+
+- A API de sincronização passou a validar a coerência entre o array de respostas e as contagens de certas, erradas e em branco; a nota é calculada/validada a 0,8 valores por resposta certa, na escala 0–20, e o campo de aprovação tem de corresponder ao limiar de 18 valores. Resultados inconsistentes são rejeitados antes de serem gravados no histórico.
+- `scripts/testar-sync.js` acrescenta casos negativos para nota fora da escala, estado de aprovação incoerente, contagens incompatíveis e divergência entre respostas em branco e o resumo. `docs/firebase/SINCRONIZACAO.md` documenta o contrato reforçado.
+- `Validar integração Firebase` run 49072484845: testes de sincronização, API, ePay, Auth por telefone e emuladores Authentication/Firestore SUCCESS. `Validar acompanhamento` run 49072484897 SUCCESS. `pages build and deployment` run 49072483852 SUCCESS.
+- Commits de código/testes: `5e22ed7197023c454baf10c7688e8239329a5ee3` e `9460a2e3ca3fa4b987d461b4029cfce066853ba0`; documentação da sincronização `fd69ac0`; acompanhamento `0a7d986`.
+- A GER-037 permanece EM VALIDAÇÃO: a correcção e os testes automatizados estão publicados; falta a confirmação prática com dois telemóveis e a mesma conta. Nenhum dado de candidato foi alterado.
