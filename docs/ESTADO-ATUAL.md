@@ -269,3 +269,11 @@ A criação de checkout exige uma chave de idempotência do cliente. O backend c
 - O teste foi integrado em `.github/workflows/validar-firebase.yml`. `Validar integração Firebase` run 49073038293 SUCCESS, incluindo o novo teste, ePay, retries idempotentes, notificações atrasadas, sincronização, Auth por telefone e emuladores Authentication/Firestore. `Validar acompanhamento` run 49073038320 SUCCESS; Pages run 49073037274 SUCCESS.
 - Documentação ePay e README foram actualizados para reflectir os testes actuais, a configuração Live confirmada e os limites de autorização. Nenhum pagamento ou chamada externa foi efectuado.
 - A prova manual de retry no Sandbox continua pendente; não efectuar pagamentos reais sem autorização específica.
+
+
+## Adenda técnica — idempotência forte na sincronização (2026-12-13)
+
+- A auditoria da GER-037 identificou que a deduplicação apenas pelo ID impedia a criação de uma segunda linha no histórico, mas não impedia que uma repetição com conteúdo diferente alterasse o último resultado ou a data de fecho.
+- `lib/sync.js` passou a calcular uma impressão digital SHA-256 do resultado completo (exame, instante, resumo, respostas e distribuição). Um retry com o mesmo ID e conteúdo é aceite sem qualquer nova escrita; o mesmo ID com conteúdo/exame diferente recebe HTTP 409 (`id_conflict`). Registos anteriores sem hash continuam compatíveis mediante conferência do resumo existente.
+- `scripts/testar-sync.js` cobre retry exacto, alteração da ordem com o mesmo ID, reutilização do ID noutro exame e preservação do último resultado. O passo «Testar sincronização multi-dispositivo» passou no workflow `Validar integração Firebase` do commit `bba9123`; os testes API, ePay e configuração Firebase também passaram. A execução completa dos emuladores Authentication/Firestore ainda estava em curso na última consulta.
+- Não foram alterados `app.js`, regras Firestore, preços, dados de exames ou credenciais; não foi efectuado qualquer pagamento.
