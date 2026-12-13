@@ -262,3 +262,11 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 - A correcção de concorrência das leituras de subscrição foi validada no CI `Validar integração Firebase` run 48729771044 SUCCESS; deployment Production `dpl_He5DXXZn39xHtFHLerbbDtPGAYYs` READY no commit 33d5a870.
 - A auditoria progressiva de navegação, redireccionamentos, autenticação, catálogo, exames, cache e feedback continua pendente; não existem logs runtime de produção no intervalo consultado de 50 minutos, pelo que ainda não há amostra para medir latência real.
+
+
+### Adenda de execução — 2026-12-13
+
+- GER-035: auditoria estrutural do carregamento reforçada; CI de catálogo, Firebase e acompanhamento SUCCESS no commit `a218246c`; Production READY. A tarefa fica pronta para validação real de leitura Firestore/acesso final e desempenho em dispositivo. Não foi alterado `app.js`, que permanece reservado.
+- GER-023: cache e exclusões de segurança mantêm os testes automatizados aprovados; shell offline inclui `/splash.css`. Falta apenas a troca prática entre duas contas no mesmo navegador, após a aplicação completa e compilada.
+- GER-037: corrigida a ordem de operações na transacção Firestore após erro observado em produção; teste simulado agora proíbe leituras depois de escritas. CI Firebase run `49065191153` SUCCESS e Production `dpl_2bKCbbqKreDNCHG1SXCqubpG4enT` READY. Falta a prova real entre dois telemóveis.
+- As três tarefas permanecem EM VALIDAÇÃO. A sequência operacional GER-035 → GER-023 → GER-037 foi respeitada; o próximo passo é a validação do proprietário, não uma declaração prematura de conclusão.
