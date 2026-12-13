@@ -305,3 +305,8 @@ O proprietário determinou que as seguintes tarefas passam a ser consideradas v�
 - GER-043: aceite pelo proprietário como concluída.
 - **Pendências activas únicas neste bloco:** (1) teste manual do fluxo Sandbox da ePay; (2) teste manual específico de retry/idempotência no Sandbox; (3) GER-039 — o proprietário compilar/gerar o APK e fornecer a SHA-256 do certificado. Após receber a SHA-256, a equipa executa a geração/publicação de `assetlinks.json`.
 - **GER-047:** não existe registo com este identificador nos documentos consultados da `main`; não foi inferido que corresponda a outra tarefa.
+
+
+## Adenda operacional — única acção imediata antes da validação em APK (13/12/2026)
+
+Por decisão do proprietário, a única acção que lhe cabe agora é gerar/compilar o APK instalável (GER-039) e fornecer a impressão digital SHA-256 do certificado de assinatura. As verificações práticas já aceites — GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 — serão feitas pelo proprietário depois da instalação do APK. Os dois testes manuais ePay Sandbox (fluxo completo e retry/idempotência) também ficam para essa fase. Não os tratar como tarefas imediatas anteriores à compilação; não efectuar pagamentos Live nem alterar credenciais/preços. Depois de receber a SHA-256, a equipa prepara/publica `assetlinks.json` e acompanha a validação Android.
