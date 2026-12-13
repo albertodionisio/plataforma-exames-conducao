@@ -600,8 +600,27 @@ const vm = require("node:vm");
   app.click("submeter");
   await new Promise(resolve=>setImmediate(resolve));
   assert.match(app.innerHTML,/Resultado do exame 5/);
+  assert.match(app.innerHTML,/href='#\/rever'>Rever exame/,"O resultado deve permitir rever o exame");
+  assert.match(app.innerHTML,/href='#\/exames'>Ver exames/,"O resultado deve permitir abrir o catálogo");
+  assert.match(app.innerHTML,/href='#\/exame\/5'>Fazer novamente/,"O resultado deve permitir repetir o mesmo exame");
   await navegar("#/rever");
   for(const q of imagens5)assert.ok(app.innerHTML.includes("src='"+q.imagem.src+"'"),"A revisão deve apresentar a imagem "+q.imagem.src);
+  assert.equal((app.innerHTML.match(/class='acoes-resultado acoes-revisao'/g)||[]).length,2,
+    "A revisão deve apresentar os mesmos comandos no topo e no final");
+  assert.equal((app.innerHTML.match(/href='#\/resultado'>Voltar ao resultado/g)||[]).length,2,
+    "O retorno ao resultado deve estar disponível no topo e no final");
+  assert.equal((app.innerHTML.match(/href='#\/exames'>Ver exames/g)||[]).length,2,
+    "O catálogo deve estar disponível no topo e no final da revisão");
+  assert.equal((app.innerHTML.match(/href='#\/exame\/5'>Fazer novamente/g)||[]).length,2,
+    "A repetição do mesmo exame deve estar disponível no topo e no final");
+  assert.equal((app.innerHTML.match(/href='#\/'>Menu inicial/g)||[]).length,2,
+    "O menu inicial deve estar disponível no topo e no final");
+  await navegar("#/exame/5");
+  assert.match(app.innerHTML,/Exame 5 · Pergunta 1 de 25/,
+    "Fazer novamente deve iniciar o mesmo exame desde a pergunta 1");
+  const novaTentativa5=JSON.parse(localStorage.getItem("estrada.conta.uid-teste.exame.em-curso.5"));
+  assert.equal(novaTentativa5.i,0,"A nova tentativa deve começar na primeira pergunta");
+  assert.deepEqual(novaTentativa5.resp,{},"A nova tentativa não pode reutilizar respostas anteriores");
 
   // FE-015: ordem aleatória persistente e nova ordem numa nova tentativa.
   await definirSubscricao(assinatura("monthly_full",51,agora+86400000,agora+86400000));
