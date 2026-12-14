@@ -21,3 +21,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 
 
+
+## GER-048 — Verificação do pacote Google Play enviado pelo dono (sem segredos)
+- Estado: EM CURSO — Claude-GER048 — 2026-12-14 09:45 UTC+02 — ficheiros: docs/android/verificacao-pacote-google-play-2026-12-14.md (novo) — último sinal: 2026-12-14 09:45 UTC+02
+- Pedido do dono (2026-12-14): publicar no repositório, para outra sessão verificar, o conteúdo dos dois pacotes «ESTRADA-JB - Google Play package». Os pacotes incluem a chave de assinatura (`signing.keystore`) e as palavras-passe, que **não** podem ir para um repositório público; o `.gitignore` também bloqueia `*.keystore`, `*.aab` e `.apk` do Android. Publica-se só um relatório com dados verificáveis e sem segredos.
+- Onde mexer: só o ficheiro novo acima e o histórico.
+- Pronto quando: o relatório está no repositório, sem chaves, palavras-passe nem binários, e confirmado no GitHub.
