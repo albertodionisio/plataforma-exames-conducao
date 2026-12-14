@@ -2,8 +2,8 @@
 
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
-**Gerado em:** 2026-12-13
-**Tarefas registadas nas pendências:** 37
+**Gerado em:** 2026-12-14
+**Tarefas registadas nas pendências:** 31
 
 ## Estado das oito fases
 
@@ -52,13 +52,7 @@
 | DADOS-079 | Fase 2 | Auditoria de correspondência e qualidade dos sinais nos Exames 1–30 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
-| FE-002 | Transversal / fase por mapear | Resultado final com semáforo e revisão pedagógica | EM VALIDAÇÃO | PENDENTE.md | — |
-| GER-012 | Transversal / fase por mapear | Uniformizar a nomenclatura oficial da plataforma | EM VALIDAÇÃO | PENDENTE.md | — |
-| GER-023 | Transversal / fase por mapear | Cache individual por UID e cache partilhada da aplicação\n- Decisão do proprietário (12/12/2026): continuar agora toda a implementação, correcção e va | EM VALIDAÇÃO | PENDENTE.md | — |
-| GER-035 | Transversal / fase por mapear | Rapidez, flexibilidade e consistência transversal\n- Decisão do proprietário (12/12/2026): continuar agora toda a implementação, correcção e validação | EM VALIDAÇÃO | PENDENTE.md | 2026-12-13 04:11 UTC — ficheiros: `scripts/auditar-performance-estatica.js`, `scripts/testar-catalogo-imediato.js`, `PENDENTE.md`, `docs/ESTADO-ATUAL. |
-| GER-037 | Fase 3 | Fase 3.2: sincronização multi-dispositivo do exame em curso e dos resultados\n- Decisão do proprietário (12/12/2026): continuar agora toda a implement | EM VALIDAÇÃO | PENDENTE.md | — |
-| GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O DONO | PENDENTE.md | — |
-| GER-043 | Transversal / fase por mapear | Limpar a marca de água do canto das imagens dos exames | EM CURSO | PENDENTE.md | 2026-12-11 16:20 UTC+02 |
+| GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | — |
 
 ## Próxima acção indicada no plano
 
