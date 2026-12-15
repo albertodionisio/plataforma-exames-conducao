@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.plataforma_exames_conducao.twa",
+      "sha256_cert_fingerprints": [
+        "52:76:E4:A3:85:16:BD:BA:BE:77:BF:BA:1E:BF:D8:B5:6D:0E:58:92:72:4E:B8:EC:F0:45:04:3F:A8:DB:D5:E0"
+      ]
+    }
+  }
+]
