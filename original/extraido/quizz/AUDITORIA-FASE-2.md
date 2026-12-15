@@ -231,3 +231,8 @@ Foram corrigidas na cópia `quizz-corrigido.json` as perguntas **200, 202 e 203*
 As quatro alternativas de cada pergunta foram atualizadas para incluir uma resposta correta e três opções plausíveis. `quizz.json` permanece intacto. A fonte regulamentar online reproduz o texto das designações, mas não é o portal oficial do INATRO; manter a nota de confirmação da edição oficial.
 
 **Contagem da cópia auditada:** 7 alterações substantivas de resposta (52, 53, 86, 87, 200, 202, 203) e 1 normalização textual (314). Permanecem pendentes as perguntas com imagem em falta, categoria em falta, número irregular ou alternativas repetidas, além da validação semântica/legal das restantes perguntas.
+
+
+## Classificação da pergunta 417 — 2026-12-15
+
+A pergunta 417 estava sem categoria na extração original. A imagem `h60` é um sinal direcional verde que indica várias direcções; foi atribuída à categoria `indicacao` na cópia auditada. `quizz.json` permanece intacto. A classificação é uma inferência fundamentada no tipo de sinal, não uma alteração à resposta correta.
