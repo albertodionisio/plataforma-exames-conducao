@@ -254,3 +254,8 @@ A pergunta 417 estava sem categoria na extração original. A imagem `h60` é um
 | Revisão semântica/legal das restantes categorias | Continua pendente; não declarar o conjunto de 417 como integralmente certificado |
 
 A cópia `quizz-corrigido.json` contém 7 alterações substantivas de resposta, 1 normalização textual e 1 correção de categoria. As alterações foram documentadas; a fonte original não foi sobrescrita. As perguntas com alternativas irregulares/repetidas não foram completadas por invenção.
+
+
+## Fecho da pergunta 9 — 2026-12-15
+
+A dúvida de nomenclatura da pergunta 9 foi resolvida com o Guia de Projectos de Estradas Urbanas Municipais publicado no portal do PDUL: o sinal triangular com triângulo invertido no interior corresponde a **D3 — Estrada com prioridade**; M1 é o triângulo invertido isolado, «Aproximação de estrada com prioridade». A resposta atual da pergunta 9 está correta e foi mantida. A dúvida deixa de constar das pendências.
