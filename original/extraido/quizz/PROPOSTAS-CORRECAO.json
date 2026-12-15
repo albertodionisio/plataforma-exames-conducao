@@ -1,0 +1,197 @@
+{
+  "title": "Propostas de correção — Quiz de sinais",
+  "source": "original/extraido/quizz/quizz.json",
+  "source_integrity": "O ficheiro original permanece intocado. Este documento contém apenas propostas; não aplicar automaticamente à aplicação.",
+  "total_questions": 417,
+  "proposed_answer_key_changes": [
+    {
+      "numero": 52,
+      "categoria": "perigo",
+      "imagem": "imagens/curvaadireita.jpg",
+      "resposta_original": "Curva à esquerda",
+      "indice_original": 0,
+      "alternativas": [
+        "Curva à esquerda",
+        "Curva à direita",
+        "Curva acentuada à direita",
+        "Curva acentuada à esquerda"
+      ],
+      "resposta_proposta": "Curva à direita",
+      "indice_proposto": 1,
+      "justificacao": "Imagem curvaadireita.jpg indica curva à direita; opção 2.",
+      "status": "proposta_visual_ainda_sem_validacao_juridica"
+    },
+    {
+      "numero": 53,
+      "categoria": "perigo",
+      "imagem": "imagens/curvaaesquerda.jpg",
+      "resposta_original": "Curva à direita",
+      "indice_original": 0,
+      "alternativas": [
+        "Curva à direita",
+        "Curva à esquerda",
+        "Curva acentuada à direita",
+        "Curva acentuada à esquerda"
+      ],
+      "resposta_proposta": "Curva à esquerda",
+      "indice_proposto": 1,
+      "justificacao": "Imagem curvaaesquerda.jpg indica curva à esquerda; opção 2.",
+      "status": "proposta_visual_ainda_sem_validacao_juridica"
+    },
+    {
+      "numero": 86,
+      "categoria": "perigo",
+      "imagem": "imagens/baiadireccionalparaadireita.jpg",
+      "resposta_original": "Baia direccional para a esquerda",
+      "indice_original": 0,
+      "alternativas": [
+        "Baia direccional para a esquerda",
+        "Baia indicadora de direcção à esquerda",
+        "Baia indicadora de direcção à direita",
+        "Baia direccional para a direita"
+      ],
+      "resposta_proposta": "Baia direccional para a direita",
+      "indice_proposto": 3,
+      "justificacao": "Imagem baiadireccionalparaadireita.jpg aponta para a direita; opção 4.",
+      "status": "proposta_visual_ainda_sem_validacao_juridica"
+    },
+    {
+      "numero": 87,
+      "categoria": "perigo",
+      "imagem": "imagens/baiadireccionalparaesquerda.jpg",
+      "resposta_original": "Baia direccional para a direita",
+      "indice_original": 0,
+      "alternativas": [
+        "Baia direccional para a direita",
+        "Baia indicadora de direcção à esquerda",
+        "Baia indicadora de direcção à direita",
+        "Baia direccional para a esquerda"
+      ],
+      "resposta_proposta": "Baia direccional para a esquerda",
+      "indice_proposto": 3,
+      "justificacao": "Imagem baiadireccionalparaesquerda.jpg aponta para a esquerda; opção 4.",
+      "status": "proposta_visual_ainda_sem_validacao_juridica"
+    }
+  ],
+  "proposed_text_normalization": [
+    {
+      "numero": 314,
+      "categoria": "informacao",
+      "imagem": "imagens/g42.jpg",
+      "resposta_original": "Área reservada para autocarros, para trens e mini-autocarros",
+      "indice_original": null,
+      "alternativas": [
+        "Área reservada para autocarros, trens e mini-autocarros",
+        "Faixa reservada para todo tipo de autocarros e trens",
+        "Área reservada para trens e mini-autocarros",
+        "Faixa reservada para autocarros, trens"
+      ],
+      "resposta_proposta": "Área reservada para autocarros, trens e mini-autocarros",
+      "indice_proposto": 0,
+      "justificacao": "A resposta extraída contém as mesmas palavras da alternativa 1, com o termo adicional «para»; normalização textual, sem mudança do sentido.",
+      "status": "normalizacao_textual_proposta"
+    }
+  ],
+  "unresolved_cases": [
+    {
+      "numero": 44,
+      "categoria": "perigo",
+      "alternativas": [
+        "Entroncamento agudo da direita",
+        "Entroncamento agudo para à esquerda",
+        "Entroncamento agudo da direita",
+        "Entroncamento agudo da esquerda"
+      ],
+      "resposta": "Entroncamento agudo da direita",
+      "imagem": "imagens/entrocamentoagudodadireita.jpg",
+      "avisos": [],
+      "decision": "não corrigir sem fonte original adicional"
+    },
+    {
+      "numero": 45,
+      "categoria": "perigo",
+      "alternativas": [
+        "Entroncamento agudo da esquerda",
+        "Entroncamento agudo para à direita",
+        "Entroncamento agudo da direita",
+        "Entroncamento agudo da esquerda"
+      ],
+      "resposta": "Entroncamento agudo da esquerda",
+      "imagem": "imagens/entrocamentoagudodaesquerda.jpg",
+      "avisos": [],
+      "decision": "não corrigir sem fonte original adicional"
+    },
+    {
+      "numero": 57,
+      "categoria": "perigo",
+      "alternativas": [
+        "Curva fechada à direita",
+        "Inversão de sentido de marcha à direita",
+        "Inversão de sentido de marcha à direita"
+      ],
+      "resposta": "Curva fechada à direita",
+      "imagem": "imagens/curvafechadaadireita.jpg",
+      "avisos": [
+        "alternativas:3"
+      ],
+      "decision": "não corrigir sem fonte original adicional"
+    },
+    {
+      "numero": 223,
+      "categoria": "afeccaoavia",
+      "alternativas": [
+        "Trânsito proibido a automóveis de mercadoria na fila à direita",
+        "Trânsito proibido a automóveis de dimensões anormais na fila à esquerda",
+        "Trânsito proibido a automóveis pesados na fila à direita",
+        "Trânsito proibido a automóveis pesados mercadoria na fila à esquerda"
+      ],
+      "resposta": "Trânsito proibido a automóveis de mercadoria na fila à direita",
+      "imagem": null,
+      "avisos": [
+        "imagem_nao_encontrada_no_apk"
+      ],
+      "decision": "não corrigir sem fonte original adicional"
+    },
+    {
+      "numero": 367,
+      "categoria": "indicacao",
+      "alternativas": [
+        "Direcção de saída",
+        "Complemento da direcção de saída",
+        "Pré-advertência da direcção de saída",
+        "Advertência da direcção de saída",
+        "Via de direcção de saída"
+      ],
+      "resposta": "Direcção de saída",
+      "imagem": "imagens/h7.jpg",
+      "avisos": [
+        "alternativas:5"
+      ],
+      "decision": "não corrigir sem fonte original adicional"
+    },
+    {
+      "numero": 417,
+      "categoria": null,
+      "alternativas": [
+        "Indicação de várias direcções",
+        "Indicação de vias de acesso com três faixas",
+        "Indicação de três direcções",
+        "Indicação de sentidos possíveis"
+      ],
+      "resposta": "Indicação de várias direcções",
+      "imagem": "imagens/h60.jpg",
+      "avisos": [
+        "sem_categoria_no_apk"
+      ],
+      "decision": "não corrigir sem fonte original adicional"
+    }
+  ],
+  "validation_notes": [
+    "As quatro alterações de chave 52, 53, 86 e 87 resultam do confronto visual entre o sentido/orientação da imagem e o texto da resposta extraída. Devem ainda ser confirmadas contra o Código da Estrada e a prancha oficial antes de publicação.",
+    "A pergunta 314 tem uma resposta extraída que não coincide literalmente com uma alternativa, mas coincide lexicalmente com a alternativa 1 com a inserção de «para». A normalização proposta não altera o conteúdo substantivo.",
+    "As perguntas 44 e 45 têm alternativas duplicadas. Não foi inventada uma alternativa substituta.",
+    "A pergunta 57 tem apenas três alternativas; a pergunta 367 tem cinco. Não há dados suficientes para reconstruir as alternativas em falta ou excedentes.",
+    "A pergunta 223 não tem imagem recuperada no APK extraído; não se deve reutilizar uma imagem presumida.",
+    "A pergunta 417 não tem categoria no APK; a categoria deve permanecer em aberto até ser confirmada pela fonte."
+  ]
+}
