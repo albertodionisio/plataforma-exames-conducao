@@ -219,3 +219,15 @@ As perguntas 1–6 foram comparadas individualmente com as imagens extraídas e 
 A fonte consultada para o artigo 9 reproduz o texto regulamentar, mas não é o portal oficial do INATRO. Assim, a correspondência técnica está validada nesta revisão, mas a certificação formal da versão regulamentar permanece recomendada. O registo detalhado está em `INSPECAO-VISUAL-416-IMAGENS.md`.
 
 **Progresso desta revisão por categorias:** Agente regulador de trânsito: concluída (6/6). As outras categorias permanecem por validar semanticamente, embora a inspeção visual dos ficheiros de imagem esteja registada como concluída no relatório anterior.
+
+
+## Correções adicionais de respostas e alternativas — 2026-12-15
+
+Foram corrigidas na cópia `quizz-corrigido.json` as perguntas **200, 202 e 203**, após inspeção direta das imagens e confronto com as designações F46, F48 e F49 do Regulamento de Sinalização Rodoviária consultado:
+- 200 / F46: **Via obrigatória para táxis**.
+- 202 / F48: **Via obrigatória para veículos de tracção animal**.
+- 203 / F49: **Via obrigatória para autocarros de excursão**.
+
+As quatro alternativas de cada pergunta foram atualizadas para incluir uma resposta correta e três opções plausíveis. `quizz.json` permanece intacto. A fonte regulamentar online reproduz o texto das designações, mas não é o portal oficial do INATRO; manter a nota de confirmação da edição oficial.
+
+**Contagem da cópia auditada:** 7 alterações substantivas de resposta (52, 53, 86, 87, 200, 202, 203) e 1 normalização textual (314). Permanecem pendentes as perguntas com imagem em falta, categoria em falta, número irregular ou alternativas repetidas, além da validação semântica/legal das restantes perguntas.
