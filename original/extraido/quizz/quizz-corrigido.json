@@ -1835,10 +1835,10 @@
           "alineaCorrecta": "alineaCorrecta[51]"
         }
       },
-      "revisao": {
-        "estado": "corrigida_em_copia_auditada",
-        "fonte": "INSPECAO-VISUAL-416.md",
-        "justificacao": "Imagem curvaadireita.jpg aponta a curva para a direita; corresponde à alternativa 2."
+      "revisao_manual": {
+        "estado": "corrigida_por_conferencia_visual",
+        "justificacao": "A imagem curvaadireita.jpg representa curva à direita; opção 2.",
+        "fonte": "INSPECAO-VISUAL-416.md"
       }
     },
     {
@@ -1875,10 +1875,10 @@
           "alineaCorrecta": "alineaCorrecta[52]"
         }
       },
-      "revisao": {
-        "estado": "corrigida_em_copia_auditada",
-        "fonte": "INSPECAO-VISUAL-416.md",
-        "justificacao": "Imagem curvaaesquerda.jpg aponta a curva para a esquerda; corresponde à alternativa 2."
+      "revisao_manual": {
+        "estado": "corrigida_por_conferencia_visual",
+        "justificacao": "A imagem curvaaesquerda.jpg representa curva à esquerda; opção 2.",
+        "fonte": "INSPECAO-VISUAL-416.md"
       }
     },
     {
@@ -3036,10 +3036,10 @@
           "alineaCorrecta": "alineaCorrecta[85]"
         }
       },
-      "revisao": {
-        "estado": "corrigida_em_copia_auditada",
-        "fonte": "INSPECAO-VISUAL-416.md",
-        "justificacao": "Imagem baiadireccionalparaadireita.jpg apresenta chevrons para a direita; corresponde à alternativa 4."
+      "revisao_manual": {
+        "estado": "corrigida_por_conferencia_visual",
+        "justificacao": "A imagem baiadireccionalparaadireita.jpg indica a direita; opção 4.",
+        "fonte": "INSPECAO-VISUAL-416.md"
       }
     },
     {
@@ -3076,10 +3076,10 @@
           "alineaCorrecta": "alineaCorrecta[86]"
         }
       },
-      "revisao": {
-        "estado": "corrigida_em_copia_auditada",
-        "fonte": "INSPECAO-VISUAL-416.md",
-        "justificacao": "Imagem baiadireccionalparaesquerda.jpg apresenta chevrons para a esquerda; corresponde à alternativa 4."
+      "revisao_manual": {
+        "estado": "corrigida_por_conferencia_visual",
+        "justificacao": "A imagem baiadireccionalparaesquerda.jpg indica a esquerda; opção 4.",
+        "fonte": "INSPECAO-VISUAL-416.md"
       }
     },
     {
@@ -11011,9 +11011,7 @@
         "desvio_cinza": 93,
         "provavel_em_branco": false
       },
-      "avisos": [
-        "resposta_correcta_nao_coincide_com_nenhuma_alternativa"
-      ],
+      "avisos": [],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
         "classe": "Lcom/app/codigoesinaisdetransito/BaseDadosQuizz;",
@@ -11024,10 +11022,10 @@
           "alineaCorrecta": "alineaCorrecta[313]"
         }
       },
-      "revisao": {
-        "estado": "corrigida_em_copia_auditada",
-        "fonte": "INSPECAO-VISUAL-416.md",
-        "justificacao": "Normalização do texto para coincidir literalmente com a alternativa 1, sem alterar o sentido."
+      "revisao_manual": {
+        "estado": "normalizada_por_correspondencia_textual",
+        "justificacao": "A resposta extraída difere da opção 1 apenas pela repetição da preposição «para»; a opção 1 preserva o sentido.",
+        "fonte": "PROPOSTAS-CORRECAO.json"
       }
     },
     {
@@ -14642,60 +14640,21 @@
     }
   ],
   "revisao_respostas": {
-    "titulo": "Cópia auditada — correções fundamentadas",
+    "versao": "1.0",
     "fonte_original": "original/extraido/quizz/quizz.json",
-    "integridade_fonte_original": "preservada; este ficheiro é uma cópia derivada",
-    "data": "2026-12-15",
+    "fonte_original_sha": "d379d14f63e59b8cebd1538be200f96860807548",
+    "politica": "Cópia de trabalho corrigida; o JSON de extração original permanece inalterado. Só se alteram respostas com fundamento documentado.",
     "total_perguntas": 417,
-    "correcoes_aplicadas": [
-      {
-        "numero": 52,
-        "resposta_anterior": "Curva à esquerda",
-        "indice_anterior": 0,
-        "resposta_corrigida": "Curva à direita",
-        "indice_corrigido": 1,
-        "justificacao": "Imagem curvaadireita.jpg aponta a curva para a direita; corresponde à alternativa 2."
-      },
-      {
-        "numero": 53,
-        "resposta_anterior": "Curva à direita",
-        "indice_anterior": 0,
-        "resposta_corrigida": "Curva à esquerda",
-        "indice_corrigido": 1,
-        "justificacao": "Imagem curvaaesquerda.jpg aponta a curva para a esquerda; corresponde à alternativa 2."
-      },
-      {
-        "numero": 86,
-        "resposta_anterior": "Baia direccional para a esquerda",
-        "indice_anterior": 0,
-        "resposta_corrigida": "Baia direccional para a direita",
-        "indice_corrigido": 3,
-        "justificacao": "Imagem baiadireccionalparaadireita.jpg apresenta chevrons para a direita; corresponde à alternativa 4."
-      },
-      {
-        "numero": 87,
-        "resposta_anterior": "Baia direccional para a direita",
-        "indice_anterior": 0,
-        "resposta_corrigida": "Baia direccional para a esquerda",
-        "indice_corrigido": 3,
-        "justificacao": "Imagem baiadireccionalparaesquerda.jpg apresenta chevrons para a esquerda; corresponde à alternativa 4."
-      },
-      {
-        "numero": 314,
-        "resposta_anterior": "Área reservada para autocarros, para trens e mini-autocarros",
-        "indice_anterior": null,
-        "resposta_corrigida": "Área reservada para autocarros, trens e mini-autocarros",
-        "indice_corrigido": 0,
-        "justificacao": "Normalização do texto para coincidir literalmente com a alternativa 1, sem alterar o sentido."
-      }
-    ],
-    "limitacoes": [
-      "As correções visuais das perguntas 52, 53, 86 e 87 não constituem certificação jurídica do INATRO.",
-      "A pergunta 314 recebeu apenas normalização textual para coincidir com a alternativa equivalente.",
-      "As perguntas 44, 45, 57, 58, 166, 167, 179, 180, 308, 357 e 374 mantêm alternativas repetidas; não foi inventada nenhuma opção.",
-      "A pergunta 57 continua com três alternativas; a pergunta 367 continua com cinco.",
-      "A pergunta 223 continua sem imagem recuperada; a categoria da pergunta 417 continua ausente.",
-      "Não foram alteradas respostas nos casos em que a fonte disponível não permite concluir com segurança."
+    "alteracoes_chave": 4,
+    "normalizacoes_textuais": 1,
+    "perguntas_sem_alteracao": 412,
+    "pendencias": [
+      "A validação semântica/legal das restantes 412 chaves não está certificada individualmente.",
+      "Pergunta 223 sem imagem extraída.",
+      "Pergunta 57 tem três alternativas e uma repetição.",
+      "Perguntas 44 e 45 têm alternativas repetidas.",
+      "Pergunta 367 tem cinco alternativas.",
+      "Pergunta 417 sem categoria."
     ]
   }
 }
