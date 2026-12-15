@@ -1,0 +1,16 @@
+{
+  "por_pergunta": [
+    {
+      "pergunta": 223,
+      "elemento": "imagem"
+    },
+    {
+      "pergunta": 417,
+      "elemento": "categoria"
+    }
+  ],
+  "estrutural": [
+    "explicacao",
+    "tema"
+  ]
+}

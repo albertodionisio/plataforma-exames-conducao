@@ -44,18 +44,18 @@ def analisar_exames_pedidos(texto):
     return sorted(pedidos)
 
 
-def interpretar_bytecode(apk, DEX):
+def interpretar_bytecode(apk, DEX, sufixo="/BaseDadosExame;"):
     """Devolve (campos, estatisticas). campos[nome] = {indice_global: valor}."""
     metodo = None
     for raw in apk.get_all_dex():
         dex = DEX(raw)
         for classe in dex.get_classes():
-            if classe.get_name().endswith("/BaseDadosExame;"):
+            if classe.get_name().endswith(sufixo):
                 for m in classe.get_methods():
                     if m.get_name() == "<init>":
                         metodo, nome_classe = m, classe.get_name()
     if metodo is None:
-        sys.exit("Não encontrei BaseDadosExame.<init> no APK.")
+        sys.exit("Não encontrei %s.<init> no APK." % sufixo)
 
     val = {}          # registo -> valor (int ou str)
     arrays = {}       # registo -> {"tipo": str, "itens": {indice: valor}}
