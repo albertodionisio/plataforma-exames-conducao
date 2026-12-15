@@ -170,3 +170,28 @@ Foram identificados ainda:
 Estes grupos entre perguntas diferentes são apenas pistas de revisão: não provam duplicação de perguntas, porque sinais distintos podem legitimamente usar as mesmas alternativas.
 
 O detalhe completo, com os números das perguntas e as opções, está em [AUDITORIA-ALTERNATIVAS.json](AUDITORIA-ALTERNATIVAS.json).
+
+
+## Correções fundamentadas aplicadas em cópia auditada — 2026-12-15
+
+Foi criado `original/extraido/quizz/quizz-corrigido.json`, sem substituir a extração original `quizz.json`.
+
+### Alterações aplicadas
+| Pergunta | Antes | Depois | Índice |
+|---|---|---|---:|
+| 52 | Curva à esquerda | Curva à direita | 1 |
+| 53 | Curva à direita | Curva à esquerda | 1 |
+| 86 | Baia direccional para a esquerda | Baia direccional para a direita | 3 |
+| 87 | Baia direccional para a direita | Baia direccional para a esquerda | 3 |
+| 314 | Texto extraído não coincidia literalmente | Texto normalizado para a alternativa 1 | 0 |
+
+As perguntas 52, 53, 86 e 87 foram corrigidas por correspondência visual clara entre a imagem e a alternativa disponível. A pergunta 314 recebeu apenas normalização textual, sem alteração substantiva.
+
+### Integridade e limites
+- `quizz.json` permanece inalterado e continua a representar a extração original do APK.
+- A cópia auditada contém 417 perguntas e regista as justificações das cinco alterações.
+- Não foram inventadas alternativas nem respostas para os casos sem evidência suficiente.
+- Permanecem pendentes: alternativas duplicadas nas perguntas 44, 45, 57, 58, 166, 167, 179, 180, 308, 357 e 374; três alternativas na pergunta 57; cinco na 367; imagem em falta na 223; categoria em falta na 417.
+- As correções visuais ainda não equivalem a certificação legal ou pedagógica pelo INATRO.
+
+**Estado:** correções fundamentadas aplicadas à cópia auditada; revisão integral do conteúdo continua pendente.
