@@ -1,0 +1,38 @@
+# Registo de inspeção visual — Quiz de Sinais
+
+**Fonte:** `original/extraido/quizz/quizz.json` e imagens em `original/extraido/quizz/imagens/`.
+**Âmbito:** 417 perguntas; 416 ficheiros de imagem existentes. As imagens foram abertas e examinadas individualmente nesta sessão, na sequência numérica, incluindo todas as categorias e os registos finais.
+
+## Contagem
+- Perguntas: 417
+- Imagens visualmente abertas: 416
+- Pergunta sem imagem: 223
+
+## Divergências visuais claras — não corrigidas no original
+| Pergunta | Imagem apresentada | Resposta atualmente marcada | Resultado da inspeção |
+|---|---|---|---|
+| 52 | Curva à direita | Curva à esquerda | Divergência clara; a imagem mostra curva à direita. |
+| 53 | Curva à esquerda | Curva à direita | Divergência clara; a imagem mostra curva à esquerda. |
+| 86 | Baia direccional para a direita (setas apontam para a direita) | Baia direccional para a esquerda | Divergência clara. |
+| 87 | Baia direccional para a esquerda (setas apontam para a esquerda) | Baia direccional para a direita | Divergência clara. |
+| 200 | Imagem frontal de veículo com sinal luminoso no tejadilho (aparência de táxi) | Fim da via obrigatória para mini-autocarros | Imagem não corresponde à resposta marcada; confirmar imagem correta na fonte. |
+| 202 | Veículo de tracção animal/carroça | Via para portagem | Imagem não corresponde à resposta marcada. |
+| 203 | Autocarro com inscrição “TOUR” | Via obrigatória para veículos de tracção animal | Imagem não corresponde à resposta marcada. |
+| 223 | Ficheiro de imagem ausente | Trânsito proibido a automóveis de mercadoria na fila à direita | Não foi possível fazer inspeção visual. |
+
+## Ocorrências estruturais que a inspeção visual não resolve
+- Pergunta 57: apenas 3 alternativas; a imagem mostra curva fechada à direita. Falta criar/confirmar uma quarta alternativa a partir da fonte original.
+- Pergunta 58: alternativa repetida; a imagem mostra curva fechada à esquerda.
+- Pergunta 314: o texto da resposta correta não coincide com nenhuma alternativa.
+- Pergunta 367: 5 alternativas.
+- Pergunta 417: categoria não preenchida.
+
+## Caso para validação especializada
+- Pergunta 9: o triângulo contém um sinal de cedência de passagem; a formulação “Estrada com prioridade” merece confirmação contra a legenda exata do Código da Estrada/PDF, pois a imagem parece representar uma aproximação/intersecção com via prioritária, não simplesmente uma estrada com prioridade.
+
+## Resultado
+- 416/416 ficheiros de imagem disponíveis foram abertos e inspecionados visualmente.
+- 7 divergências claras entre imagem e resposta marcada identificadas (52, 53, 86, 87, 200, 202, 203).
+- 1 pergunta sem imagem (223).
+- As imagens originais e as respostas originais permanecem intactas.
+- Esta inspeção é uma verificação visual de consistência; não constitui certificação oficial nem substitui a validação legal especializada de nomenclaturas e regras.
