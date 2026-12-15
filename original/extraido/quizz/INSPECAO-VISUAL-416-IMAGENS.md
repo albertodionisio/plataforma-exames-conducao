@@ -67,3 +67,8 @@ A inspeção das imagens `f46`, `f48` e `f49` revelou que as respostas e alterna
 | 203 | F49 — autocarro de excursão | Via obrigatória para veículos de tracção animal | Via obrigatória para autocarros de excursão | Regulamento, sinal F49 |
 
 As alternativas foram reconstruídas com quatro opções, uma correta e três distratores próximos, usando as designações F45–F49 do texto regulamentar consultado. A fonte online consultada reproduz o Regulamento de Sinalização Rodoviária, mas não é o portal oficial do INATRO; por isso, estas correções estão documentadas como fundamentadas na imagem e no texto regulamentar reproduzido, sujeitas à confirmação da edição oficial antes de certificação jurídica.
+
+
+## Classificação corrigida na pergunta 417
+
+A pergunta 417 estava sem categoria na extração original. A imagem `h60` mostra um sinal direcional verde com indicação de várias direcções; na cópia auditada foi atribuída a categoria `indicacao`. A classificação é uma inferência fundamentada no tipo de sinal e na organização das categorias existentes. O JSON original continua intacto.
