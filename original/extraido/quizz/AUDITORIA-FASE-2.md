@@ -153,9 +153,24 @@ Foram também encontrados pontos para revisão de português e consistência edi
 
 Estas são ocorrências editoriais a rever; não foram aplicadas substituições automáticas porque a formulação deve ser confrontada com a legenda oficial e a imagem correspondente.
 
+
+## Resultado da inspeção visual individual das imagens
+A inspeção visual individual dos **416/416 ficheiros de imagem existentes** foi concluída e registada em `original/extraido/quizz/INSPECAO-VISUAL-416-IMAGENS.md`.
+
+Foram identificadas sete divergências claras entre a imagem apresentada e a resposta marcada:
+- 52 e 53: curvas direita/esquerda trocadas.
+- 86 e 87: baias direcionais direita/esquerda trocadas.
+- 200: imagem frontal de veículo com aspeto de táxi, mas resposta indica fim de via obrigatória para mini-autocarros.
+- 202: imagem de veículo de tração animal/carroça, mas resposta indica via para portagem.
+- 203: imagem de autocarro “TOUR”, mas resposta indica via obrigatória para veículos de tração animal.
+A pergunta 223 continua sem imagem e não pôde ser inspecionada visualmente. A pergunta 9 foi marcada para confirmação de nomenclatura legal.
+
+**Importante:** inspeção visual dos ficheiros não equivale a validação legal final de todas as designações. As sete divergências e as dúvidas identificadas exigem correção com recurso ao PDF/fonte legal, sem substituir a fonte original por suposições.
+
 ## Estado atualizado
 - **Parcialmente concluída:** auditoria estrutural, consistência de índices/textos, alternativas repetidas, categorias e presença de imagens.
-- **Pendente:** inspeção visual individual das 416 imagens, cotejo das 417 respostas com o PDF e fonte legal, revisão editorial e correções fundamentadas.
+- **Concluído:** inspeção visual individual dos 416 ficheiros de imagem existentes; registo separado das divergências.
+- **Pendente:** recuperar/substituir a imagem da pergunta 223; cotejo legal das nomenclaturas; corrigir as divergências confirmadas e os problemas de alternativas; revisão editorial e aprovação especializada.
 - O ficheiro original `quizz.json` permanece intacto.
 
 
