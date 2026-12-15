@@ -7007,12 +7007,12 @@
       "indice_global": 199,
       "categoria": "obrigacao",
       "alternativas": [
-        "Fim da via obrigatória para mini-autocarros",
-        "Fim da via obrigatória para autocarros",
-        "Fim da via obrigatória para autocarros médios",
-        "Fim da via obrigatória para autocarros e autocarros médios"
+        "Via obrigatória para táxis",
+        "Via obrigatória para mini-autocarros",
+        "Via para portagem",
+        "Via obrigatória para veículos de tracção animal"
       ],
-      "resposta_correcta_texto": "Fim da via obrigatória para mini-autocarros",
+      "resposta_correcta_texto": "Via obrigatória para táxis",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231690,
@@ -7025,7 +7025,9 @@
         "desvio_cinza": 101.8,
         "provavel_em_branco": false
       },
-      "avisos": [],
+      "avisos": [
+        "Resposta e alternativas corrigidas em cópia auditada: A imagem f46 representa um táxi; a designação F46 no regulamento é via obrigatória para táxis."
+      ],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
         "classe": "Lcom/app/codigoesinaisdetransito/BaseDadosQuizz;",
@@ -7077,12 +7079,12 @@
       "indice_global": 201,
       "categoria": "obrigacao",
       "alternativas": [
+        "Via obrigatória para veículos de tracção animal",
         "Via para portagem",
-        "Via de acesso ao trânsito",
-        "Via para entroncamento",
-        "Via para auto-estrada"
+        "Via obrigatória para táxis",
+        "Via obrigatória para autocarros de excursão"
       ],
-      "resposta_correcta_texto": "Via para portagem",
+      "resposta_correcta_texto": "Via obrigatória para veículos de tracção animal",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231692,
@@ -7095,7 +7097,9 @@
         "desvio_cinza": 101.6,
         "provavel_em_branco": false
       },
-      "avisos": [],
+      "avisos": [
+        "Resposta e alternativas corrigidas em cópia auditada: A imagem f48 representa um veículo de tracção animal; a designação F48 é via obrigatória para veículos de tracção animal."
+      ],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
         "classe": "Lcom/app/codigoesinaisdetransito/BaseDadosQuizz;",
@@ -7112,12 +7116,12 @@
       "indice_global": 202,
       "categoria": "obrigacao",
       "alternativas": [
+        "Via obrigatória para autocarros de excursão",
         "Via obrigatória para veículos de tracção animal",
         "Via obrigatória para veículos de tracção manual",
-        "Via obrigatória para cavaleiros",
-        "Via obrigatória para veículos de mercadorias"
+        "Via obrigatória para táxis"
       ],
-      "resposta_correcta_texto": "Via obrigatória para veículos de tracção animal",
+      "resposta_correcta_texto": "Via obrigatória para autocarros de excursão",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231693,
@@ -7130,7 +7134,9 @@
         "desvio_cinza": 101.6,
         "provavel_em_branco": false
       },
-      "avisos": [],
+      "avisos": [
+        "Resposta e alternativas corrigidas em cópia auditada: A imagem f49 representa um autocarro de excursão; a designação F49 é via obrigatória para autocarros de excursão."
+      ],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
         "classe": "Lcom/app/codigoesinaisdetransito/BaseDadosQuizz;",
@@ -14645,16 +14651,38 @@
     "fonte_original_sha": "d379d14f63e59b8cebd1538be200f96860807548",
     "politica": "Cópia de trabalho corrigida; o JSON de extração original permanece inalterado. Só se alteram respostas com fundamento documentado.",
     "total_perguntas": 417,
-    "alteracoes_chave": 4,
+    "alteracoes_chave": 7,
     "normalizacoes_textuais": 1,
-    "perguntas_sem_alteracao": 412,
+    "perguntas_sem_alteracao": 409,
     "pendencias": [
-      "A validação semântica/legal das restantes 412 chaves não está certificada individualmente.",
+      "A validação semântica/legal das restantes 409 perguntas sem alteração não está certificada individualmente.",
       "Pergunta 223 sem imagem extraída.",
-      "Pergunta 57 tem três alternativas e uma repetição.",
+      "Pergunta 57 tem três alternativas e uma repetição; falta confirmar uma quarta alternativa na fonte.",
       "Perguntas 44 e 45 têm alternativas repetidas.",
+      "Pergunta 58 tem alternativa repetida.",
+      "Perguntas 166, 167, 179, 180, 308, 357 e 374 têm alternativas repetidas.",
       "Pergunta 367 tem cinco alternativas.",
       "Pergunta 417 sem categoria."
+    ],
+    "correcoes_adicionais": [
+      {
+        "pergunta": 200,
+        "resposta": "Via obrigatória para táxis",
+        "justificacao": "A imagem f46 representa um táxi; a designação F46 no regulamento é via obrigatória para táxis.",
+        "alternativa_correta_indice": 0
+      },
+      {
+        "pergunta": 202,
+        "resposta": "Via obrigatória para veículos de tracção animal",
+        "justificacao": "A imagem f48 representa um veículo de tracção animal; a designação F48 é via obrigatória para veículos de tracção animal.",
+        "alternativa_correta_indice": 0
+      },
+      {
+        "pergunta": 203,
+        "resposta": "Via obrigatória para autocarros de excursão",
+        "justificacao": "A imagem f49 representa um autocarro de excursão; a designação F49 é via obrigatória para autocarros de excursão.",
+        "alternativa_correta_indice": 0
+      }
     ]
   }
 }
