@@ -210,3 +210,12 @@ As perguntas 52, 53, 86 e 87 foram corrigidas por correspondência visual clara 
 - As correções visuais ainda não equivalem a certificação legal ou pedagógica pelo INATRO.
 
 **Estado:** correções fundamentadas aplicadas à cópia auditada; revisão integral do conteúdo continua pendente.
+
+
+## Revisão normativa da categoria Agente regulador — 2026-12-15
+
+As perguntas 1–6 foram comparadas individualmente com as imagens extraídas e com as seis alíneas do artigo 9 do Regulamento de Sinalização Rodoviária consultado. Resultado: **6/6 coerentes; nenhuma resposta ou alternativa alterada**. O artigo 14 do Código da Estrada confirma a prevalência das ordens dos agentes reguladores.
+
+A fonte consultada para o artigo 9 reproduz o texto regulamentar, mas não é o portal oficial do INATRO. Assim, a correspondência técnica está validada nesta revisão, mas a certificação formal da versão regulamentar permanece recomendada. O registo detalhado está em `INSPECAO-VISUAL-416-IMAGENS.md`.
+
+**Progresso desta revisão por categorias:** Agente regulador de trânsito: concluída (6/6). As outras categorias permanecem por validar semanticamente, embora a inspeção visual dos ficheiros de imagem esteja registada como concluída no relatório anterior.
