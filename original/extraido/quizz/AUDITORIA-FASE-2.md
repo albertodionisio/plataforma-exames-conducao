@@ -157,3 +157,16 @@ Estas são ocorrências editoriais a rever; não foram aplicadas substituições
 - **Parcialmente concluída:** auditoria estrutural, consistência de índices/textos, alternativas repetidas, categorias e presença de imagens.
 - **Pendente:** inspeção visual individual das 416 imagens, cotejo das 417 respostas com o PDF e fonte legal, revisão editorial e correções fundamentadas.
 - O ficheiro original `quizz.json` permanece intacto.
+
+
+## Atualização quantitativa — alternativas duplicadas
+
+A recontagem direta do ficheiro `quizz.json` identificou **11 perguntas** com alternativas repetidas dentro da própria pergunta: 44, 45, 57, 58, 166, 167, 179, 180, 308, 357 e 374. O número anterior de 12 estava incorreto e fica substituído por esta contagem.
+
+Foram identificados ainda:
+- **54 grupos** de perguntas que partilham o mesmo conjunto de alternativas, independentemente da ordem;
+- **14 grupos** com alternativas exatamente na mesma ordem.
+
+Estes grupos entre perguntas diferentes são apenas pistas de revisão: não provam duplicação de perguntas, porque sinais distintos podem legitimamente usar as mesmas alternativas.
+
+O detalhe completo, com os números das perguntas e as opções, está em [AUDITORIA-ALTERNATIVAS.json](AUDITORIA-ALTERNATIVAS.json).
