@@ -195,7 +195,8 @@
       }
       const inicio = Number(splash.dataset.inicio) || Date.now();
       const movimentoReduzido = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const duracao = movimentoReduzido ? 450 : 2840;
+      // Mesmo com movimento reduzido, manter tempo suficiente para ler a assinatura e os créditos.
+      const duracao = 3000;
       const espera = Math.max(0, duracao - (Date.now() - inicio));
       window.setTimeout(() => {
         splash.classList.add("a-sair");
