@@ -14610,7 +14610,7 @@
     {
       "numero": 417,
       "indice_global": 416,
-      "categoria": null,
+      "categoria": "indicacao",
       "alternativas": [
         "Indicação de várias direcções",
         "Indicação de vias de acesso com três faixas",
@@ -14631,7 +14631,7 @@
         "provavel_em_branco": false
       },
       "avisos": [
-        "sem_categoria_no_apk"
+        "Categoria atribuída na cópia auditada após inspeção do sinal direcional verde: indicacao."
       ],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
@@ -14653,7 +14653,7 @@
     "total_perguntas": 417,
     "alteracoes_chave": 7,
     "normalizacoes_textuais": 1,
-    "perguntas_sem_alteracao": 409,
+    "perguntas_sem_alteracao": 408,
     "pendencias": [
       "A validação semântica/legal das restantes 409 perguntas sem alteração não está certificada individualmente.",
       "Pergunta 223 sem imagem extraída.",
@@ -14661,8 +14661,7 @@
       "Perguntas 44 e 45 têm alternativas repetidas.",
       "Pergunta 58 tem alternativa repetida.",
       "Perguntas 166, 167, 179, 180, 308, 357 e 374 têm alternativas repetidas.",
-      "Pergunta 367 tem cinco alternativas.",
-      "Pergunta 417 sem categoria."
+      "Pergunta 367 tem cinco alternativas."
     ],
     "correcoes_adicionais": [
       {
@@ -14682,7 +14681,13 @@
         "resposta": "Via obrigatória para autocarros de excursão",
         "justificacao": "A imagem f49 representa um autocarro de excursão; a designação F49 é via obrigatória para autocarros de excursão.",
         "alternativa_correta_indice": 0
+      },
+      {
+        "pergunta": 417,
+        "categoria": "indicacao",
+        "justificacao": "A imagem h60 é um sinal direcional verde com indicação de várias direcções; classificado na categoria indicacao."
       }
-    ]
+    ],
+    "alteracoes_categoria": 1
   }
 }
