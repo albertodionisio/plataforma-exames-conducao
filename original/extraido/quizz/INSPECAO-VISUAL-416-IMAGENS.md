@@ -36,3 +36,21 @@
 - 1 pergunta sem imagem (223).
 - As imagens originais e as respostas originais permanecem intactas.
 - Esta inspeção é uma verificação visual de consistência; não constitui certificação oficial nem substitui a validação legal especializada de nomenclaturas e regras.
+
+
+## Validação normativa da categoria «Agente regulador de trânsito» — perguntas 1 a 6
+
+A categoria foi revista individualmente, comparando as seis imagens do APK, as alternativas/respostas extraídas e a descrição dos sinais do agente no artigo 9 do Regulamento de Sinalização Rodoviária de Moçambique, consultado em fonte secundária que reproduz o texto regulamentar. O Código da Estrada, artigo 14, confirma que as ordens dos agentes prevalecem sobre os sinais e as regras gerais.
+
+| Pergunta | Gesto visível na imagem | Resposta extraída | Correspondência | Decisão |
+|---|---|---|---|---|
+| 1 | Braço levantado verticalmente | Paragem do tráfego que venha de frente | Art. 9, alínea a) | Manter |
+| 2 | Braço estendido horizontalmente | Paragem do tráfego que venha da retaguarda | Art. 9, alínea b) | Manter |
+| 3 | Um braço vertical e outro horizontal | Paragem do tráfego que venha de frente e da retaguarda | Art. 9, alínea c) | Manter |
+| 4 | Gesto de avanço com o braço direito | Avançar tráfego de frente | Art. 9, alínea d) | Manter |
+| 5 | Gesto de avanço com o braço direito, orientado ao trânsito da direita | Avançar tráfego da direita | Art. 9, alínea e) | Manter |
+| 6 | Gesto de avanço com o braço esquerdo, orientado ao trânsito da esquerda | Avançar tráfego da esquerda | Art. 9, alínea f) | Manter |
+
+**Resultado:** 6/6 respostas e imagens coerentes com a descrição regulamentar consultada. Não foi necessária qualquer correção nesta categoria. A redação original foi preservada; recomenda-se apenas normalizar editorialmente «Agente regulador de transito» para «Agente regulador de trânsito» no nome da categoria, sem alterar o identificador interno até confirmar impacto na aplicação.
+
+**Limite da fonte:** o PDF de sinais do projeto não contém a legenda normativa dos seis gestos; para esta validação foi necessário recorrer ao texto do artigo 9 do Regulamento de Sinalização Rodoviária. A fonte consultada online não é o portal oficial do INATRO, pelo que a confirmação formal da edição regulamentar continua recomendada antes de certificação jurídica.
