@@ -236,3 +236,21 @@ As quatro alternativas de cada pergunta foram atualizadas para incluir uma respo
 ## Classificação da pergunta 417 — 2026-12-15
 
 A pergunta 417 estava sem categoria na extração original. A imagem `h60` é um sinal direcional verde que indica várias direcções; foi atribuída à categoria `indicacao` na cópia auditada. `quizz.json` permanece intacto. A classificação é uma inferência fundamentada no tipo de sinal, não uma alteração à resposta correta.
+
+
+## Quadro consolidado mais recente — 2026-12-15
+
+| Frente | Estado atual |
+|---|---|
+| Extração original | 417 perguntas preservadas em `quizz.json`; não alterado |
+| Inspeção visual das imagens existentes | 416/416 registadas; pergunta 223 sem imagem |
+| Categoria Agente regulador (1–6) | 6/6 confrontadas com o artigo 9 regulamentar consultado; sem correções necessárias |
+| Divergências imagem/resposta | 7 casos (52, 53, 86, 87, 200, 202, 203) corrigidos na cópia auditada |
+| Resposta sem correspondência literal | Pergunta 314 normalizada para a alternativa existente |
+| Categoria ausente | Pergunta 417 classificada como `indicacao` na cópia auditada |
+| Alternativas repetidas | 11 perguntas ainda pendentes: 44, 45, 57, 58, 166, 167, 179, 180, 308, 357, 374 |
+| Número irregular de alternativas | Pergunta 57 tem 3; pergunta 367 tem 5 |
+| Dúvida de nomenclatura | Pergunta 9 pendente de confirmação da legenda oficial |
+| Revisão semântica/legal das restantes categorias | Continua pendente; não declarar o conjunto de 417 como integralmente certificado |
+
+A cópia `quizz-corrigido.json` contém 7 alterações substantivas de resposta, 1 normalização textual e 1 correção de categoria. As alterações foram documentadas; a fonte original não foi sobrescrita. As perguntas com alternativas irregulares/repetidas não foram completadas por invenção.
