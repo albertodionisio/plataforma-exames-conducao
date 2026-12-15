@@ -141,6 +141,18 @@ A extração do JSON e os metadados permitem auditar estrutura, consistência te
 - Correção de respostas e alternativas: não aplicada, para preservar a fonte original.
 - Aprovação jurídica/pedagógica independente: não realizada.
 
+
+### Revisão editorial preliminar dos textos
+Foram também encontrados pontos para revisão de português e consistência editorial:
+- Perguntas 35–45: os nomes dos recursos usam a grafia abreviada `entrocamento`, mas os textos das respostas usam `Entroncamento`; manter a grafia correta e uniforme no catálogo de recursos/documentação.
+- Perguntas 36–37 e outras: construções como `oblíquo a direita/esquerda` devem ser revistas para a forma gramatical adequada (`à direita/à esquerda`), sem alterar o significado técnico.
+- Perguntas 118–119: `voltar a esquerda/direita` carece de revisão de acentuação e formulação.
+- Perguntas 208, 311–313 e 328–329: aparece a forma `Requeixo`; confirmar se o termo pretendido é `riquixó` no contexto do sinal e uniformizar apenas depois de confirmar a legenda da prancha.
+- Perguntas 101, 102 e 155: os enunciados usam marcadores de valor (`...`) e unidades com formatação variável; conferir se a imagem mostra um valor concreto ou se o marcador faz parte do sinal genérico.
+- A expressão `a direita/a esquerda` surge em vários textos (incluindo 35–39, 84–87, 115–119, 159–164 e outros); revisão editorial deve normalizar a crase quando a construção indicar direção.
+
+Estas são ocorrências editoriais a rever; não foram aplicadas substituições automáticas porque a formulação deve ser confrontada com a legenda oficial e a imagem correspondente.
+
 ## Estado atualizado
 - **Parcialmente concluída:** auditoria estrutural, consistência de índices/textos, alternativas repetidas, categorias e presença de imagens.
 - **Pendente:** inspeção visual individual das 416 imagens, cotejo das 417 respostas com o PDF e fonte legal, revisão editorial e correções fundamentadas.
