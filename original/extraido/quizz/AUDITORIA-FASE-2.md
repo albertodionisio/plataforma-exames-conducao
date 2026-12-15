@@ -116,14 +116,32 @@ Perguntas: 44, 45, 57, 58, 166, 167, 179, 180, 255, 308, 357, 374 (12 registos).
 - Nos sinais combinados, a resposta deve considerar todos os elementos do conjunto (sinal principal, painel adicional, distância, direção e restrições).
 - O Código da Estrada estabelece a hierarquia das prescrições no artigo 14; ordens dos agentes reguladores prevalecem sobre sinais e regras gerais.
 
-## Estado
-- **Concluído:** inventário estrutural dos 417 registos, contagem de alternativas, correspondência do texto da resposta com a alternativa indicada, presença de imagem/categoria, deteção de alternativas repetidas e grupos de alternativas iguais.
-- **Pendente antes de fechar a Fase 2:** validação semântica individual das 417 imagens/respostas contra as pranchas do PDF; substituição fundamentada da imagem em falta; correção das perguntas 57, 314, 367 e 417; revisão pedagógica/ortográfica dos enunciados e alternativas; aprovação de cada alteração.
-- **Integridade:** `quizz.json` original não foi alterado.
 
-## Fontes do projeto
-- `original/extraido/quizz/quizz.json`
-- `original/extraido/quizz/mapeamento.csv`
-- `original/extraido/quizz/RELATORIO.md`
-- `sinais (5).pdf` (biblioteca de ficheiros)
-- `CODIGO-DA-ESTRADA-REPUBLICAÇÃO.pdf` (biblioteca de ficheiros)
+## Complemento de auditoria — revisão cruzada dos metadados
+
+### Verificações adicionais
+- Foram comparados os 417 textos de resposta, alternativas, categorias e nomes dos recursos de imagem.
+- Os nomes dos recursos são metadados de extração e não substituem a inspeção visual dos pixels de cada imagem.
+- Foram identificados quatro casos prioritários para conferência visual, pois o nome do recurso indica uma orientação oposta ao texto da resposta:
+  - Pergunta 52: recurso `curvaadireita`; resposta marcada `Curva à esquerda`.
+  - Pergunta 53: recurso `curvaaesquerda`; resposta marcada `Curva à direita`.
+  - Pergunta 86: recurso `baiadireccionalparaadireita`; resposta marcada `Baia direccional para a esquerda`.
+  - Pergunta 87: recurso `baiadireccionalparaesquerda`; resposta marcada `Baia direccional para a direita`.
+- Estes quatro casos são **suspeitas fortes**, não correções confirmadas: antes de trocar respostas é necessário abrir a imagem extraída de cada pergunta e comparar a orientação real com a prancha do PDF.
+- As perguntas 44 e 45 têm alternativas repetidas e também exigem revisão da terminologia; as perguntas 57 e 58 repetem uma alternativa, mas não é seguro inventar a alternativa em falta.
+- As 54 famílias com conjuntos de alternativas iguais não foram classificadas automaticamente como duplicações: sinais diferentes podem legitimamente ter as mesmas alternativas.
+
+### Limite da validação semântica nesta etapa
+A extração do JSON e os metadados permitem auditar estrutura, consistência textual e gerar casos prioritários. Contudo, não foi possível confirmar visualmente os 416 ficheiros de imagem extraídos do APK, um a um, nesta execução. Por isso, não se declara que as 417 respostas estejam validadas juridicamente ou visualmente. A revisão integral das imagens e o cotejo legal individual permanecem pendentes.
+
+### Estado atualizado da Fase 2
+- Estrutura e integridade do conjunto: auditadas.
+- Alternativas repetidas e famílias de opções iguais: identificadas.
+- Quatro possíveis inversões de orientação: sinalizadas para confirmação visual.
+- Correção de respostas e alternativas: não aplicada, para preservar a fonte original.
+- Aprovação jurídica/pedagógica independente: não realizada.
+
+## Estado atualizado
+- **Parcialmente concluída:** auditoria estrutural, consistência de índices/textos, alternativas repetidas, categorias e presença de imagens.
+- **Pendente:** inspeção visual individual das 416 imagens, cotejo das 417 respostas com o PDF e fonte legal, revisão editorial e correções fundamentadas.
+- O ficheiro original `quizz.json` permanece intacto.
