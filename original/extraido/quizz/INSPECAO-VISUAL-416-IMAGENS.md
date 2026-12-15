@@ -54,3 +54,16 @@ A categoria foi revista individualmente, comparando as seis imagens do APK, as a
 **Resultado:** 6/6 respostas e imagens coerentes com a descrição regulamentar consultada. Não foi necessária qualquer correção nesta categoria. A redação original foi preservada; recomenda-se apenas normalizar editorialmente «Agente regulador de transito» para «Agente regulador de trânsito» no nome da categoria, sem alterar o identificador interno até confirmar impacto na aplicação.
 
 **Limite da fonte:** o PDF de sinais do projeto não contém a legenda normativa dos seis gestos; para esta validação foi necessário recorrer ao texto do artigo 9 do Regulamento de Sinalização Rodoviária. A fonte consultada online não é o portal oficial do INATRO, pelo que a confirmação formal da edição regulamentar continua recomendada antes de certificação jurídica.
+
+
+## Correções fundamentadas na categoria «Obrigação» — perguntas 200, 202 e 203
+
+A inspeção das imagens `f46`, `f48` e `f49` revelou que as respostas e alternativas extraídas não descreviam os símbolos. A cópia auditada `quizz-corrigido.json` foi atualizada, sem modificar `quizz.json`:
+
+| Pergunta | Imagem | Resposta anterior | Resposta corrigida | Base |
+|---|---|---|---|---|
+| 200 | F46 — táxi | Fim da via obrigatória para mini-autocarros | Via obrigatória para táxis | Regulamento, sinal F46 |
+| 202 | F48 — veículo de tracção animal | Via para portagem | Via obrigatória para veículos de tracção animal | Regulamento, sinal F48 |
+| 203 | F49 — autocarro de excursão | Via obrigatória para veículos de tracção animal | Via obrigatória para autocarros de excursão | Regulamento, sinal F49 |
+
+As alternativas foram reconstruídas com quatro opções, uma correta e três distratores próximos, usando as designações F45–F49 do texto regulamentar consultado. A fonte online consultada reproduz o Regulamento de Sinalização Rodoviária, mas não é o portal oficial do INATRO; por isso, estas correções estão documentadas como fundamentadas na imagem e no texto regulamentar reproduzido, sujeitas à confirmação da edição oficial antes de certificação jurídica.
