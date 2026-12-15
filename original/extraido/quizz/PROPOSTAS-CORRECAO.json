@@ -193,5 +193,18 @@
     "A pergunta 57 tem apenas três alternativas; a pergunta 367 tem cinco. Não há dados suficientes para reconstruir as alternativas em falta ou excedentes.",
     "A pergunta 223 não tem imagem recuperada no APK extraído; não se deve reutilizar uma imagem presumida.",
     "A pergunta 417 não tem categoria no APK; a categoria deve permanecer em aberto até ser confirmada pela fonte."
-  ]
+  ],
+  "application": {
+    "file": "original/extraido/quizz/quizz-corrigido.json",
+    "commit": "6156772dc0a7833a298b7821656814fc107abed0",
+    "status": "aplicado_em_copia_auditada",
+    "applied_questions": [
+      52,
+      53,
+      86,
+      87,
+      314
+    ],
+    "original_quizz_json": "inalterado"
+  }
 }
