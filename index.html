@@ -187,22 +187,23 @@
   <script defer src="public/install-prompt.js"></script>
   <script>
     (() => {
-      const splash = document.getElementById("splash-abertura");
-      if (!splash || !document.documentElement.classList.contains("splash-ativo")) {
-        if (splash) splash.remove();
-        document.documentElement.classList.remove("splash-ativo");
-        return;
-      }
-      const inicio = Number(splash.dataset.inicio) || Date.now();
-      const movimentoReduzido = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      // Mesmo com movimento reduzido, manter tempo suficiente para ler a assinatura e os créditos.
-      const duracao = 3000;
-      const espera = Math.max(0, duracao - (Date.now() - inicio));
-      window.setTimeout(() => {
-        splash.classList.add("a-sair");
-        document.documentElement.classList.remove("splash-ativo");
-        window.setTimeout(() => splash.remove(), 360);
-      }, espera);
+      const iniciarSaida = () => {
+        const splash = document.getElementById("splash-abertura");
+        if (!splash || !document.documentElement.classList.contains("splash-ativo")) {
+          if (splash) splash.remove();
+          document.documentElement.classList.remove("splash-ativo");
+          return;
+        }
+        // Contar os 3 segundos só depois de a página e os scripts da aplicação terminarem de carregar.
+        // Assim a apresentação não desaparece enquanto o TWA ainda prepara a plataforma.
+        window.setTimeout(() => {
+          splash.classList.add("a-sair");
+          document.documentElement.classList.remove("splash-ativo");
+          window.setTimeout(() => splash.remove(), 360);
+        }, 3000);
+      };
+      if (document.readyState === "complete") iniciarSaida();
+      else window.addEventListener("load", iniciarSaida, { once: true });
     })();
   </script>
 </body>
