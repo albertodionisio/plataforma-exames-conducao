@@ -1,10 +1,11 @@
 "use strict";
 (function () {
   var deferredPrompt = null;
-  var overlay, installButton, closeButton, laterButton, neverButton, subtitle;
+  var overlay, installButton, closeButton, laterButton, neverButton;
   var isAndroid = /Android/i.test(navigator.userAgent);
+  var isTwa = document.referrer.indexOf("android-app://app.vercel.plataforma_exames_conducao.twa") === 0;
   var isStandalone = window.matchMedia("(display-mode: standalone)").matches ||
-    window.navigator.standalone === true;
+    window.navigator.standalone === true || isTwa;
   var dismissedKey = "estrada.install.dismissed.v1";
   var neverKey = "estrada.install.never.v1";
 
@@ -14,7 +15,7 @@
     overlay.setAttribute("aria-hidden", "true");
   }
   function showPrompt() {
-    if (!overlay || !isAndroid || isStandalone) return;
+    if (!overlay || !isAndroid || isStandalone || !deferredPrompt) return;
     try {
       if (localStorage.getItem(neverKey) === "1" || sessionStorage.getItem(dismissedKey) === "1") return;
     } catch (_) {}
@@ -25,6 +26,7 @@
   window.addEventListener("beforeinstallprompt", function (event) {
     event.preventDefault();
     deferredPrompt = event;
+    showPrompt();
   });
   window.addEventListener("appinstalled", function () {
     deferredPrompt = null;
@@ -38,21 +40,23 @@
     closeButton = document.getElementById("estrada-install-close");
     laterButton = document.getElementById("estrada-install-later");
     neverButton = document.getElementById("estrada-install-never");
-    subtitle = document.getElementById("estrada-install-subtitle");
     if (!overlay || !isAndroid || isStandalone) return;
 
-    window.setTimeout(showPrompt, 1400);
+    // Só mostrar o convite quando o navegador disponibilizar uma instalação real.
+    // Evita um botão aparentemente ativo que não consegue abrir o diálogo de instalação.
+    showPrompt();
 
     installButton.addEventListener("click", async function () {
       if (!deferredPrompt) {
-        if (subtitle) subtitle.textContent = "Se o pedido de instalação do navegador não estiver disponível, abre o menu ⋮ do Chrome e escolhe «Instalar aplicação», se essa opção aparecer.";
+        hidePrompt();
         return;
       }
-      deferredPrompt.prompt();
-      var choice = await deferredPrompt.userChoice;
+      var promptEvent = deferredPrompt;
       deferredPrompt = null;
+      promptEvent.prompt();
+      var choice = await promptEvent.userChoice;
       if (choice && choice.outcome === "accepted") hidePrompt();
-      else if (subtitle) subtitle.textContent = "Podes instalar mais tarde. A plataforma continuará disponível no navegador.";
+      else hidePrompt();
     });
 
     function dismissForSession() {
