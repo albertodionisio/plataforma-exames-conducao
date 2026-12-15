@@ -12,9 +12,12 @@ class TestQuizz(unittest.TestCase):
         self.assertEqual([p["numero"] for p in P], list(range(1, 418)))
         self.assertEqual([p["indice_global"] for p in P], list(range(417)))
     def test_imagens_ligadas_e_integras(self):
+        sem = [p["numero"] for p in P if not p["imagem"]["ficheiro"]]
+        self.assertEqual(sem, [223], "só a pergunta 223 não tem ficheiro de imagem no APK (registado)")
         for p in P:
             im = p["imagem"]
-            self.assertTrue(im["ficheiro"], p["numero"])
+            if not im["ficheiro"]:
+                continue
             with open(os.path.join(Q, im["ficheiro"]), "rb") as f:
                 self.assertEqual(hashlib.sha256(f.read()).hexdigest(), im["sha256"])
         self.assertEqual(len({p["imagem"]["recurso"] for p in P}), 417)
