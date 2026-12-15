@@ -72,3 +72,8 @@ As alternativas foram reconstruídas com quatro opções, uma correta e três di
 ## Classificação corrigida na pergunta 417
 
 A pergunta 417 estava sem categoria na extração original. A imagem `h60` mostra um sinal direcional verde com indicação de várias direcções; na cópia auditada foi atribuída a categoria `indicacao`. A classificação é uma inferência fundamentada no tipo de sinal e na organização das categorias existentes. O JSON original continua intacto.
+
+
+## Fecho da dúvida de nomenclatura — pergunta 9
+
+A pergunta 9 foi confrontada com o Guia de Projectos de Estradas Urbanas Municipais publicado no portal do PDUL. O guia identifica o sinal triangular com o símbolo de cedência no interior como **D3 — Estrada com prioridade**. Distingue-o do sinal M1, que é o triângulo invertido isolado e significa **Aproximação de estrada com prioridade**. A imagem da pergunta 9 corresponde ao D3; a resposta «Estrada com prioridade» mantém-se. A dúvida de nomenclatura fica encerrada, sem alteração do JSON.
