@@ -567,3 +567,24 @@ As onze imagens foram abertas individualmente e comparadas com o Quadro IV, sina
 | 56 | D50 — Trânsito nos dois sentidos | Imagem e resposta correspondem |
 
 Não foi necessária nova alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Perigo — perguntas 59 a 69 — 2026-12-16
+
+As onze imagens foram abertas individualmente e comparadas com o Quadro IV, sinais D53 a D63 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 59 | D53 — Curva à direita e contracurva | Imagem e resposta correspondem |
+| 60 | D54 — Curva à esquerda e contracurva | Imagem e resposta correspondem |
+| 61 | D55 — Curvas sucessivas, primeira à direita | Imagem e resposta correspondem |
+| 62 | D56 — Curvas sucessivas, primeira à esquerda | Imagem e resposta correspondem |
+| 63 | D57 — Fim da fila à esquerda | Imagem e resposta correspondem |
+| 64 | D58 — Fim da fila à direita | Imagem e resposta correspondem |
+| 65 | D59 — Depressão | Imagem e resposta correspondem |
+| 66 | D60 — Tractor agrícola | Imagem e resposta correspondem |
+| 67 | D61 — Pista de aviação | Imagem e resposta correspondem |
+| 68 | D62 — Visibilidade reduzida | Imagem e resposta correspondem |
+| 69 | D63 — Congestionamento de tráfego | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
