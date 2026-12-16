@@ -382,3 +382,19 @@ As restantes respostas e opções foram mantidas. Referências: E1–E20, págin
 ### Rectificação de controlo — 2026-12-16
 
 A primeira atualização de alternativas incluiu por engano a pergunta 255, que não pertence à lista final de perguntas com alternativas duplicadas. A pergunta 255 foi restaurada integralmente a partir de `quizz.json` na cópia `quizz-corrigido.json`. Assim, o total correto desta regularização é **12 perguntas**: 11 com alternativas repetidas e a pergunta 367 com cinco alternativas. A pergunta 255 não conta como corrigida nesta tarefa. A extração original permanece intacta.
+
+
+## Continuação da categoria «Proibição» — perguntas 110 a 129 — 2026-12-16
+
+As 20 imagens das perguntas 110–129 foram abertas e confrontadas com as legendas E21–E40 do PDF. **20/20 imagens correspondem ao sinal indicado.**
+
+Correcções fundamentadas:
+- Q110: limite de comprimento preenchido para **15 m**.
+- Q111: limite de largura preenchido para **2 m**.
+- Q112: limite de altura preenchido para **4,42 m**.
+- Q115–116: normalizada a crase («voltar à esquerda/direita»).
+- **Q118–119: respostas corrigidas.** As imagens são E29/E30 («Proibição de mudar de direcção para a esquerda/direita»), e não E26/E27 («Proibição de voltar à esquerda/direita»). A resposta correcta passou para a alternativa correspondente, com índice 2 na Q118 e índice 3 na Q119.
+- Q121: limite de peso total preenchido para **10 t**.
+- Q126: limite de peso por eixo múltiplo preenchido para **10 t**.
+
+As restantes respostas e opções foram mantidas. Referências: E21–E40, páginas 28–29 do PDF de sinais.
