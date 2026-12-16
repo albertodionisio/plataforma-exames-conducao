@@ -105,7 +105,8 @@
       "resposta": "Entroncamento agudo da direita",
       "imagem": "imagens/entrocamentoagudodadireita.jpg",
       "avisos": [],
-      "decision": "não corrigir sem fonte original adicional"
+      "decision": "Regularizado em quizz-corrigido.json; ver AUDITORIA-FASE-2.md e INSPECAO-VISUAL-416-IMAGENS.md",
+      "status": "resolvido_na_copia_auditada_2026-12-16"
     },
     {
       "numero": 45,
@@ -119,7 +120,8 @@
       "resposta": "Entroncamento agudo da esquerda",
       "imagem": "imagens/entrocamentoagudodaesquerda.jpg",
       "avisos": [],
-      "decision": "não corrigir sem fonte original adicional"
+      "decision": "Regularizado em quizz-corrigido.json; ver AUDITORIA-FASE-2.md e INSPECAO-VISUAL-416-IMAGENS.md",
+      "status": "resolvido_na_copia_auditada_2026-12-16"
     },
     {
       "numero": 57,
@@ -134,7 +136,8 @@
       "avisos": [
         "alternativas:3"
       ],
-      "decision": "não corrigir sem fonte original adicional"
+      "decision": "Regularizado em quizz-corrigido.json; ver AUDITORIA-FASE-2.md e INSPECAO-VISUAL-416-IMAGENS.md",
+      "status": "resolvido_na_copia_auditada_2026-12-16"
     },
     {
       "numero": 223,
@@ -167,7 +170,8 @@
       "avisos": [
         "alternativas:5"
       ],
-      "decision": "não corrigir sem fonte original adicional"
+      "decision": "Regularizado em quizz-corrigido.json; ver AUDITORIA-FASE-2.md e INSPECAO-VISUAL-416-IMAGENS.md",
+      "status": "resolvido_na_copia_auditada_2026-12-16"
     },
     {
       "numero": 417,
@@ -183,7 +187,8 @@
       "avisos": [
         "sem_categoria_no_apk"
       ],
-      "decision": "não corrigir sem fonte original adicional"
+      "decision": "Regularizado em quizz-corrigido.json; ver AUDITORIA-FASE-2.md e INSPECAO-VISUAL-416-IMAGENS.md",
+      "status": "resolvido_na_copia_auditada_2026-12-16"
     }
   ],
   "validation_notes": [
@@ -193,7 +198,8 @@
     "A pergunta 57 tem apenas três alternativas; a pergunta 367 tem cinco. Não há dados suficientes para reconstruir as alternativas em falta ou excedentes.",
     "A pergunta 223 não tem imagem recuperada no APK extraído; não se deve reutilizar uma imagem presumida.",
     "A pergunta 417 não tem categoria no APK; a categoria deve permanecer em aberto até ser confirmada pela fonte.",
-    "As quatro alterações de chave e a normalização da pergunta 314 foram aplicadas apenas à cópia original/extraido/quizz/quizz-corrigido.json. O ficheiro de extração quizz.json permanece inalterado."
+    "As quatro alterações de chave e a normalização da pergunta 314 foram aplicadas apenas à cópia original/extraido/quizz/quizz-corrigido.json. O ficheiro de extração quizz.json permanece inalterado.",
+    "Actualização 2026-12-16: perguntas 44, 45, 57, 58, 166, 167, 179, 180, 255, 308, 357, 367 e 374 foram regularizadas na cópia auditada e confrontadas com as legendas do PDF. A pergunta 308 teve a resposta corrigida para «Área reservada para trens»; a pergunta 255 passou a explicitar 10 t. A pergunta 223 continua sem imagem recuperada."
   ],
   "application": {
     "file": "original/extraido/quizz/quizz-corrigido.json",
@@ -207,5 +213,20 @@
       314
     ],
     "original_quizz_json": "inalterado"
-  }
+  },
+  "resolved_structural_cases": [
+    44,
+    45,
+    57,
+    58,
+    166,
+    167,
+    179,
+    180,
+    255,
+    308,
+    357,
+    367,
+    374
+  ]
 }
