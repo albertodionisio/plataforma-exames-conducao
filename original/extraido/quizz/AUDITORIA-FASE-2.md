@@ -415,3 +415,10 @@ As restantes respostas foram mantidas. Referências: E41–E61, páginas 29–30
 ### Verificação da nomenclatura das perguntas 44 e 45 — 2026-12-16
 
 As imagens extraídas foram abertas e comparadas com o Quadro II do PDF `sinais (5).pdf`. A pergunta 44 corresponde ao sinal A36, cuja legenda é «Entroncamento agudo da direita»; a pergunta 45 corresponde ao sinal A6, «Entroncamento agudo da esquerda». As respostas corretas foram alinhadas com estas legendas. As alternativas distratoras foram redigidas com base em outros tipos de entroncamento presentes no mesmo quadro. A conferência da imagem confirma a correspondência dos dois sinais; a validação legal final continua dependente da edição oficial aplicável.
+
+
+## Fecho da categoria «Proibição» — perguntas 150 a 154 — 2026-12-16
+
+As cinco imagens das perguntas 150–154 foram abertas e comparadas com as legendas E62–E66 do PDF. **5/5 imagens correspondem à resposta identificada.** As respostas foram mantidas.
+
+**Categoria Proibição concluída nesta revisão: 65/65 perguntas (90–154).** A conclusão refere-se ao confronto visual das imagens e às correcções de nomenclatura, valores e distratores registadas nas secções anteriores; não constitui certificação jurídica oficial.
