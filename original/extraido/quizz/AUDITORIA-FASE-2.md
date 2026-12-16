@@ -980,3 +980,26 @@ As quatro imagens foram abertas individualmente e os textos foram alinhados com 
 | 258 | Velocidade mínima obrigatória de 50 km/h para veículos de mercadorias | Resposta e quatro opções reformuladas |
 
 **Resultado estrutural da categoria Combinados:** perguntas 225–258, 34/34 com quatro opções distintas e resposta correcta presente. A leitura visual dos sinais foi feita; a nomenclatura oficial de todos os sinais combinados N1–N33 continua dependente de uma prancha regulamentar que cubra integralmente estes conjuntos.
+
+
+## Categoria Cedência de passagem — perguntas 259 a 271 — 2026-12-16
+
+As imagens foram abertas e comparadas com os Quadros XII e XIII do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 259 | N34 — Via com portagem a 400 m | Imagem e resposta correspondem |
+| 260 | M1 — Aproximação de estrada com prioridade | Imagem e resposta correspondem |
+| 261 | M2 — Paragem obrigatória | Imagem e resposta correspondem |
+| 262 | M3 — Dar prioridade nas passagens estreitas | Imagem e resposta correspondem; distratores normalizados |
+| 263 | M4 — Prioridade nas passagens estreitas | Imagem e resposta correspondem |
+| 264 | M5 — Estrada com prioridade | Imagem e resposta correspondem |
+| 265 | M6 — Dar prioridade na rotunda | Imagem e resposta correspondem |
+| 266 | M7 — Paragem obrigatória | Imagem e resposta correspondem |
+| 267 | M8 — Avance | Imagem e resposta correspondem |
+| 268 | M9 — Paragem obrigatória em 3 vias | Imagem e resposta correspondem |
+| 269 | M10 — Paragem obrigatória em 4 vias | Imagem e resposta correspondem |
+| 270 | M11 — Paragem obrigatória | Imagem e resposta correspondem; distratores normalizados |
+| 271 | M12 — Sentidos obrigatórios | Imagem e resposta correspondem |
+
+**Resultado da categoria Cedência de passagem:** 13/13 imagens abertas e confrontadas com as legendas dos Quadros XII/XIII. Não foram encontradas divergências de resposta neste lote.
