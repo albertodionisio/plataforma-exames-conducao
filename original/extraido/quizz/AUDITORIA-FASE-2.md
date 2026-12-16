@@ -469,3 +469,22 @@ A imagem N30 mostra um sinal combinado com sentido obrigatório em frente e uma 
 - A extração original `quizz.json` permanece intacta.
 
 **Limite:** esta revisão resolve a estrutura e confirma este lote de correspondências. Não representa validação semântica/legal das restantes 404 perguntas nem aprovação formal do INATRO.
+
+
+## Continuação da categoria Perigo — perguntas 35 a 43 — 2026-12-16
+
+As nove imagens foram abertas individualmente e comparadas com o Quadro IV (sinais de perigo), sinais D29 a D37 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 35 | D29 — Entroncamento com estrada com prioridade em T | Imagem e resposta correspondem |
+| 36 | D30 — Entroncamento oblíquo à direita | Imagem e resposta correspondem |
+| 37 | D31 — Entroncamento oblíquo à esquerda | Imagem e resposta correspondem |
+| 38 | D32 — Entroncamento lateral à esquerda | Imagem e resposta correspondem |
+| 39 | D33 — Entroncamento lateral à direita | Imagem e resposta correspondem |
+| 40 | D34 — Entroncamentos sucessivos contrários à direita e à esquerda | Imagem e resposta correspondem |
+| 41 | D35 — Entroncamentos sucessivos contrários à esquerda e à direita | Imagem e resposta correspondem |
+| 42 | D36 — Entroncamento agudo para a direita | Imagem e resposta correspondem |
+| 43 | D37 — Entroncamento agudo para a esquerda | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas corretas. Foi uniformizada a acentuação «à direita/à esquerda» nas alternativas das perguntas 38 e 39. As quatro opções de cada pergunta permanecem distintas.
