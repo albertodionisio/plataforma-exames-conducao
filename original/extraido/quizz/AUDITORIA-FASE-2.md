@@ -688,3 +688,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais
 | 119 | E30 — Proibição de mudar de direcção para a direita | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Proibição — perguntas 120 a 129 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais E31 a E40 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 120 | E31 — Trânsito proibido a tractores agrícolas | Imagem e resposta correspondem |
+| 121 | E32 — Trânsito proibido a veículos de mercadorias de peso total superior a 10 t | Imagem e resposta correspondem |
+| 122 | E33 — Trânsito proibido a veículos de tracção animal | Imagem e resposta correspondem |
+| 123 | E34 — Trânsito proibido a veículos de tracção manual | Imagem e resposta correspondem |
+| 124 | E35 — Trânsito proibido a táxis | Imagem e resposta correspondem |
+| 125 | E36 — Trânsito proibido a veículos que transportam substâncias perigosas | Imagem e resposta correspondem |
+| 126 | E37 — Trânsito proibido a veículos de peso por eixo múltiplo superior a 10 t | Imagem e resposta correspondem |
+| 127 | E38 — Trânsito proibido a veículos com reboque | Imagem e resposta correspondem |
+| 128 | E39 — Trânsito proibido a autocarros médios | Imagem e resposta correspondem |
+| 129 | E40 — Trânsito proibido a autocarros | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
