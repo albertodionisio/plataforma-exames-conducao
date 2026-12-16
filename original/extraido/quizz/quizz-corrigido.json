@@ -7817,12 +7817,12 @@
       "indice_global": 222,
       "categoria": "afeccaoavia",
       "alternativas": [
-        "Trânsito proibido a automóveis de mercadoria na fila à direita",
-        "Trânsito proibido a automóveis de dimensões anormais na fila à esquerda",
-        "Trânsito proibido a automóveis pesados na fila à direita",
-        "Trânsito proibido a automóveis pesados mercadoria na fila à esquerda"
+        "Trânsito proibido a veículos de mercadorias na fila à direita",
+        "Trânsito proibido a veículos de mercadorias na fila à esquerda",
+        "Trânsito proibido a veículos pesados de passageiros na fila à direita",
+        "Trânsito proibido a veículos de dimensões anormais na fila à direita"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a automóveis de mercadoria na fila à direita",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de mercadorias na fila à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231899,
