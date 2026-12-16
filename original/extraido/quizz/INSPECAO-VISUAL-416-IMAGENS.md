@@ -200,3 +200,16 @@ Foram melhorados os distratores das Q130 e Q133–137, retirando opções vagas,
 - Q143–146: mantidas as designações «Estacionamento condicionado» e «Estacionamento limitado», conforme as legendas E54–E57 e os painéis visíveis.
 
 As restantes respostas foram mantidas. Referências: E41–E61, páginas 29–30 do PDF.
+
+
+## Início da categoria «Obrigação» — perguntas 155 a 174 — 2026-12-16
+
+As 20 imagens das perguntas 155–174 foram abertas e confrontadas com as legendas F1–F20 do Quadro VI do PDF. **20/20 imagens correspondem à resposta identificada.**
+
+Correcções:
+- Q155: valor do sinal F1 preenchido para **50 km/h**.
+- Q156: valor do sinal F2 preenchido para **10 t** e formulação normalizada para «Via obrigatória para veículos de peso total de 10 t».
+- Q164: correcção gramatical para «Sentidos obrigatórios possíveis», conforme F10.
+- Q173–174: valor do sinal F19/F20 preenchido para **10 t**, mantendo «peso total não superior a 10 t» e a respectiva indicação de fim.
+
+As restantes respostas foram mantidas. Referências: F1–F20, páginas 31–33 do PDF de sinais.
