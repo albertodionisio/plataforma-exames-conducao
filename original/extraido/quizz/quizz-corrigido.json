@@ -9878,12 +9878,12 @@
       "indice_global": 281,
       "categoria": "informacao",
       "alternativas": [
-        "Parque de estacionamento para motociclos ",
-        "Parque de estacionamento para motociclos com carro ",
-        "Parque de estacionamento para velocípedes ",
-        "Parque de estacionamento para bicicletas motorizadas "
+        "Parque de estacionamento para motociclos",
+        "Parque de estacionamento para motociclos com carro",
+        "Parque de estacionamento para velocípedes",
+        "Parque de estacionamento para bicicletas motorizadas"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento para motociclos ",
+      "resposta_correcta_texto": "Parque de estacionamento para motociclos",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231719,
@@ -9913,12 +9913,12 @@
       "indice_global": 282,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para automóveis ligeiros ",
-        "Parque de estacionamento para automóveis ligeiros ",
-        "Parque de estacionamento para automóveis pesados ",
-        "Área reservada para automóveis "
+        "Área reservada para automóveis ligeiros",
+        "Parque de estacionamento para automóveis ligeiros",
+        "Parque de estacionamento para automóveis pesados",
+        "Área reservada para automóveis"
       ],
-      "resposta_correcta_texto": "Área reservada para automóveis ligeiros ",
+      "resposta_correcta_texto": "Área reservada para automóveis ligeiros",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231720,
@@ -9948,12 +9948,12 @@
       "indice_global": 283,
       "categoria": "informacao",
       "alternativas": [
-        "Parque de estacionamento para automóveis ligeiros ",
-        "Parque de estacionamento para automóveis ",
-        "Parque de estacionamento para automóveis pesados ",
-        "Área reservada para automóveis "
+        "Parque de estacionamento para automóveis ligeiros",
+        "Parque de estacionamento para automóveis",
+        "Parque de estacionamento para automóveis pesados",
+        "Área reservada para automóveis"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento para automóveis ligeiros ",
+      "resposta_correcta_texto": "Parque de estacionamento para automóveis ligeiros",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231721,
@@ -9983,12 +9983,12 @@
       "indice_global": 284,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para táxis ",
-        "Área reservada para automóveis ligeiros ",
-        "Parque de estacionamento para automóveis ligeiros ",
-        "Área reservada para automóveis "
+        "Área reservada para táxis",
+        "Área reservada para automóveis ligeiros",
+        "Parque de estacionamento para automóveis ligeiros",
+        "Área reservada para automóveis"
       ],
-      "resposta_correcta_texto": "Área reservada para táxis ",
+      "resposta_correcta_texto": "Área reservada para táxis",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231722,
@@ -10018,12 +10018,12 @@
       "indice_global": 285,
       "categoria": "informacao",
       "alternativas": [
-        "Parque de estacionamento para táxis ",
-        "Área reservada para automóveis ligeiros ",
-        "Parque de estacionamento para automóveis ligeiros ",
-        "Área reservada para automóveis "
+        "Parque de estacionamento para táxis",
+        "Área reservada para automóveis ligeiros",
+        "Parque de estacionamento para automóveis ligeiros",
+        "Área reservada para automóveis"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento para táxis ",
+      "resposta_correcta_texto": "Parque de estacionamento para táxis",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231723,
