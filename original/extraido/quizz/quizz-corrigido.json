@@ -14468,12 +14468,12 @@
       "indice_global": 412,
       "categoria": "indicacao",
       "alternativas": [
-        "Luís Cabral a...m a norte",
-        "Luís Cabral a...m a sul",
-        "Luís Cabral a...m a este",
-        "Luís Cabral a...m a oeste"
+        "Luís Cabral a 150 m, a norte",
+        "Luís Cabral a 150 m, a sul",
+        "Luís Cabral a 150 m, a este",
+        "Luís Cabral a 150 m, a oeste"
       ],
-      "resposta_correcta_texto": "Luís Cabral a...m a norte",
+      "resposta_correcta_texto": "Luís Cabral a 150 m, a norte",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231854,
