@@ -10298,12 +10298,12 @@
       "indice_global": 293,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para automóveis de mercadorias de peso total superior a...t",
-        "Área reservada para automóveis de mercadorias de peso total inferior a...t",
-        "Parque de estacionamento para veículos de mercadorias de peso bruto superior a...t",
-        "Parque de estacionamento para veículos pesados de mercadorias de peso por eixo inferior a...t"
+        "Parque de estacionamento para automóveis de mercadorias de peso total superior a... t",
+        "Área reservada para automóveis de mercadorias de peso total superior a... t",
+        "Parque de estacionamento para veículos de mercadorias de peso por eixo superior a... t",
+        "Parque de estacionamento para automóveis pesados de passageiros de peso total superior a... t"
       ],
-      "resposta_correcta_texto": "Área reservada para automóveis de mercadorias de peso total superior a...t",
+      "resposta_correcta_texto": "Parque de estacionamento para automóveis de mercadorias de peso total superior a... t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231732,
@@ -10333,12 +10333,12 @@
       "indice_global": 294,
       "categoria": "informacao",
       "alternativas": [
-        "Parque de estacionamento para veículos pesados de mercadorias de peso total superior a...t",
-        "Parque de estacionamento para veículos pesados de mercadorias de peso total inferior a...t",
-        "Parque de estacionamento para veículos pesados de mercadorias de peso bruto superior a...t",
-        "Parque de estacionamento para veículos pesados de mercadorias de peso bruto inferior a...t"
+        "Área reservada para automóveis de mercadorias de peso total superior a... t",
+        "Parque de estacionamento para automóveis de mercadorias de peso total superior a... t",
+        "Área reservada para veículos de mercadorias de peso por eixo superior a... t",
+        "Área reservada para automóveis pesados de passageiros de peso total superior a... t"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento para veículos pesados de mercadorias de peso total superior a...t",
+      "resposta_correcta_texto": "Área reservada para automóveis de mercadorias de peso total superior a... t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231733,
@@ -10368,12 +10368,12 @@
       "indice_global": 295,
       "categoria": "informacao",
       "alternativas": [
+        "Parque de estacionamento para automóveis pesados de mercadorias de peso total superior a... t",
         "Área reservada para veículos de obras",
-        "Parque reservado para veículos de obras",
-        "Área reservada para veículos pesados",
-        "Área reservada para veículos ligeiros"
+        "Parque de estacionamento para veículos de obras",
+        "Área reservada para automóveis de mercadorias"
       ],
-      "resposta_correcta_texto": "Área reservada para veículos de obras",
+      "resposta_correcta_texto": "Parque de estacionamento para automóveis pesados de mercadorias de peso total superior a... t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231734,
@@ -10403,12 +10403,12 @@
       "indice_global": 296,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para autocarros e autocarros médios",
-        "Área reservada para todos os tipos de autocarros",
-        "Área reservada para mini-autocarros e autocarros médios",
-        "Área reservada para mini-autocarros e autocarros"
+        "Área reservada para veículos de obras",
+        "Parque de estacionamento para veículos de obras",
+        "Área reservada para tractores agrícolas",
+        "Área reservada para veículos de mercadorias"
       ],
-      "resposta_correcta_texto": "Área reservada para autocarros e autocarros médios",
+      "resposta_correcta_texto": "Área reservada para veículos de obras",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231735,
@@ -10508,12 +10508,12 @@
       "indice_global": 299,
       "categoria": "informacao",
       "alternativas": [
+        "Faixa reservada para autocarros e autocarros médios do lado esquerdo",
         "Início de faixa reservada para autocarros e autocarros médios do lado esquerdo",
-        "Área reservada para autocarros e autocarros médios do lado esquerdo",
-        "Parque de estacionamento para autocarros e autocarros médios do lado direito",
-        "Faixa para autocarros e autocarros médios do lado direito"
+        "Faixa reservada para autocarros e autocarros médios do lado direito",
+        "Parque de estacionamento para autocarros e autocarros médios do lado esquerdo"
       ],
-      "resposta_correcta_texto": "Início de faixa reservada para autocarros e autocarros médios do lado esquerdo",
+      "resposta_correcta_texto": "Faixa reservada para autocarros e autocarros médios do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231738,
@@ -10543,12 +10543,12 @@
       "indice_global": 300,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para qualquer tipo de autocarro",
-        "Área reservada para autocarros e autocarros médios",
-        "Área reservada para autocarros médios e autocarros grandes",
-        "Faixa reservada para autocarros"
+        "Início de faixa reservada para autocarros e autocarros médios do lado esquerdo",
+        "Faixa reservada para autocarros e autocarros médios do lado esquerdo",
+        "Início de faixa reservada para autocarros e autocarros médios do lado direito",
+        "Parque de estacionamento para autocarros e autocarros médios do lado esquerdo"
       ],
-      "resposta_correcta_texto": "Área reservada para qualquer tipo de autocarro",
+      "resposta_correcta_texto": "Início de faixa reservada para autocarros e autocarros médios do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231739,
