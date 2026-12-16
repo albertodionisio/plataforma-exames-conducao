@@ -9178,12 +9178,12 @@
       "indice_global": 261,
       "categoria": "cedencia",
       "alternativas": [
-        "Dar prioridades nas passagens estreitas",
-        "Estrada com duplo sentido, um temporariamente interdito",
-        "Estrada com duplo sentido",
-        "Estrada com sentido único"
+        "Dar prioridade nas passagens estreitas",
+        "Dar prioridade nas passagens largas",
+        "Prioridade nas passagens estreitas",
+        "Sentido obrigatório nas passagens estreitas"
       ],
-      "resposta_correcta_texto": "Dar prioridades nas passagens estreitas",
+      "resposta_correcta_texto": "Dar prioridade nas passagens estreitas",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231922,
@@ -9459,9 +9459,9 @@
       "categoria": "cedencia",
       "alternativas": [
         "Paragem obrigatória",
-        "Paragem obrigatória a esquerda ",
-        "Paragem obrigatória a direita ",
-        "Paragem obrigatória na faixa a esquerda"
+        "Paragem obrigatória à esquerda",
+        "Paragem obrigatória à direita",
+        "Paragem obrigatória na faixa da esquerda"
       ],
       "resposta_correcta_texto": "Paragem obrigatória",
       "resposta_correcta_indice": 0,
