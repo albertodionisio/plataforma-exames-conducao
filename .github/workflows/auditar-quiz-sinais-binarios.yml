@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: auditoria-quiz-sinais-binarios-main
@@ -30,9 +30,20 @@ jobs:
           python-version: "3.12"
       - name: Instalar dependências
         run: python -m pip install --disable-pip-version-check androguard Pillow PyMuPDF
-      - name: Extrair recurso L14 e renderizar PDF
+      - name: Extrair recurso L14, reparar Q223 e auditar banco
         run: python tools/auditar_quiz_sinais_binarios.py
-      - name: Publicar imagens e relatório para revisão
+      - name: Guardar imagem recuperada e banco corrigido na main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add original/extraido/quizz/imagens/l14.jpg original/extraido/quizz/quizz-corrigido.json
+          if git diff --cached --quiet; then
+            echo "Sem alterações para guardar."
+          else
+            git commit -m "QUIZ: recuperar imagem L14 da Q223"
+            git push origin HEAD:main
+          fi
+      - name: Publicar relatório e páginas do PDF
         uses: actions/upload-artifact@v4
         with:
           name: auditoria-binarios-quiz-sinais-main
