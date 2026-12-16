@@ -1072,9 +1072,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Outros perigos",
-        "Alerta",
-        "Perigo",
-        "Sentido proibido"
+        "Cruzamento",
+        "Pavimento escorregadio",
+        "Queda de pedras à direita"
       ],
       "resposta_correcta_texto": "Outros perigos",
       "resposta_correcta_indice": 0,
@@ -1246,12 +1246,12 @@
       "indice_global": 35,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento oblíquo a direita",
-        "Entroncamento com estrada com prioridade em T",
-        "Entroncamento oblíquo a esquerda",
-        "Entroncamento com estrada sem prioridade em T"
+        "Entroncamento oblíquo à direita",
+        "Entroncamento oblíquo à esquerda",
+        "Entroncamento lateral à direita",
+        "Entroncamento lateral à esquerda"
       ],
-      "resposta_correcta_texto": "Entroncamento oblíquo a direita",
+      "resposta_correcta_texto": "Entroncamento oblíquo à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230887,
@@ -1281,12 +1281,12 @@
       "indice_global": 36,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento oblíquo a esquerda",
-        "Entroncamento com estrada com prioridade em T",
-        "Entroncamento oblíquo a direita",
-        "Entroncamento com estrada sem prioridade em T"
+        "Entroncamento oblíquo à esquerda",
+        "Entroncamento oblíquo à direita",
+        "Entroncamento lateral à esquerda",
+        "Entroncamento lateral à direita"
       ],
-      "resposta_correcta_texto": "Entroncamento oblíquo a esquerda",
+      "resposta_correcta_texto": "Entroncamento oblíquo à esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230888,
@@ -1386,12 +1386,12 @@
       "indice_global": 39,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento sucessivos contrários à direita e à esquerda",
-        "Entroncamento sucessivos contrários à esquerda e à direita",
-        "Entroncamento sucessivos à direita e à esquerda",
-        "Entroncamento sucessivos à esquerda e à direita"
+        "Entroncamentos sucessivos contrários à direita e à esquerda",
+        "Entroncamentos sucessivos contrários à esquerda e à direita",
+        "Entroncamentos sucessivos primeiro à direita",
+        "Entroncamentos sucessivos primeiro à esquerda"
       ],
-      "resposta_correcta_texto": "Entroncamento sucessivos contrários à direita e à esquerda",
+      "resposta_correcta_texto": "Entroncamentos sucessivos contrários à direita e à esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230889,
@@ -1421,12 +1421,12 @@
       "indice_global": 40,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento sucessivos contrários à esquerda e à direita",
-        "Entroncamento sucessivos contrários à direita e à esquerda",
-        "Entroncamento sucessivos à direita e à esquerda",
-        "Entroncamento sucessivos à esquerda e à direita"
+        "Entroncamentos sucessivos contrários à esquerda e à direita",
+        "Entroncamentos sucessivos contrários à direita e à esquerda",
+        "Entroncamentos sucessivos primeiro à esquerda",
+        "Entroncamentos sucessivos primeiro à direita"
       ],
-      "resposta_correcta_texto": "Entroncamento sucessivos contrários à esquerda e à direita",
+      "resposta_correcta_texto": "Entroncamentos sucessivos contrários à esquerda e à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230890,
@@ -1456,12 +1456,12 @@
       "indice_global": 41,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento agudo para à direita",
-        "Entroncamento agudo para à esquerda",
+        "Entroncamento agudo para a direita",
+        "Entroncamento agudo para a esquerda",
         "Entroncamento agudo da direita",
         "Entroncamento agudo da esquerda"
       ],
-      "resposta_correcta_texto": "Entroncamento agudo para à direita",
+      "resposta_correcta_texto": "Entroncamento agudo para a direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230881,
@@ -1491,12 +1491,12 @@
       "indice_global": 42,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento agudo para à esquerda",
-        "Entroncamento agudo para à direita",
-        "Entroncamento agudo da direita",
-        "Entroncamento agudo da esquerda"
+        "Entroncamento agudo para a esquerda",
+        "Entroncamento agudo para a direita",
+        "Entroncamento agudo da esquerda",
+        "Entroncamento agudo da direita"
       ],
-      "resposta_correcta_texto": "Entroncamento agudo para à esquerda",
+      "resposta_correcta_texto": "Entroncamento agudo para a esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230882,
