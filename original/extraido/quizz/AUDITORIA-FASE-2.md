@@ -708,3 +708,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais
 | 129 | E40 — Trânsito proibido a autocarros | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Proibição — perguntas 130 a 139 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais E41 a E50 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 130 | E41 — Trânsito proibido a veículos de construção | Imagem e resposta correspondem |
+| 131 | E42 — Portagem | Imagem e resposta correspondem |
+| 132 | E43 — Paragem obrigatória na alfândega | Imagem e resposta correspondem |
+| 133 | E44 — Posto de controlo | Imagem e resposta correspondem |
+| 134 | E45 — Trânsito proibido a veículos de dimensões anormais | Imagem e resposta correspondem |
+| 135 | E46 — Trânsito proibido a carros de mão | Imagem e resposta correspondem |
+| 136 | E47 — Trânsito proibido a peões, animais e veículos não automóveis | Imagem e resposta correspondem |
+| 137 | E48 — Trânsito proibido a veículos de mercadorias e reboques | Imagem e resposta correspondem |
+| 138 | E49 — Trânsito proibido ao conjunto de veículos de mercadorias de peso total superior a 30 t | Imagem e resposta correspondem |
+| 139 | E50 — Estacionamento proibido | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
