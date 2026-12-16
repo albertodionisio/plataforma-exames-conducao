@@ -588,3 +588,23 @@ As onze imagens foram abertas individualmente e comparadas com o Quadro IV, sina
 | 69 | D63 — Congestionamento de tráfego | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Perigo — perguntas 70 a 79 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro IV, sinais D64 a D73 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 70 | D64 — Cruzamento com trânsito nos dois sentidos | Imagem e resposta correspondem |
+| 71 | D65 — Restrição de altura | Imagem e resposta correspondem |
+| 72 | D66 — Um veículo de cada vez | Imagem e resposta correspondem |
+| 73 | D67 — Cancela | Imagem e resposta correspondem |
+| 74 | D68 — Passagem de nível | Imagem e resposta correspondem |
+| 75 | D69 — Cancela motorizada à direita | Imagem e resposta correspondem |
+| 76 | D70 — Cancela motorizada à esquerda | Imagem e resposta correspondem |
+| 77 | D71 — Cancela motorizada ao centro | Imagem e resposta correspondem |
+| 78 | D72 — Animais selvagens | Imagem e resposta correspondem |
+| 79 | D73 — Projecção de gravilhas | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
