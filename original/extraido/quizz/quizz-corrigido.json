@@ -6271,12 +6271,12 @@
       "indice_global": 178,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória para veículos de mercadorias",
-        "Via obrigatória para autocarros",
-        "Via obrigatória para mini-autocarros",
-        "Via obrigatória para tractores agrícolas"
+        "Via obrigatória para automóveis pesados",
+        "Via obrigatória para veículos pesados de mercadorias",
+        "Via obrigatória para veículos de dimensões anormais",
+        "Via obrigatória para veículos pesados de passageiros"
       ],
-      "resposta_correcta_texto": "Via obrigatória para veículos de mercadorias",
+      "resposta_correcta_texto": "Via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231667,
@@ -6306,12 +6306,12 @@
       "indice_global": 179,
       "categoria": "obrigacao",
       "alternativas": [
-        "Fim da via obrigatória para veículos de mercadorias",
-        "Fim da via obrigatória para autocarros",
-        "Fim da via obrigatória para mini-autocarros",
-        "Fim da via obrigatória para tractores agrícolas"
+        "Fim da via obrigatória para automóveis pesados",
+        "Fim da via obrigatória para veículos pesados de mercadorias",
+        "Fim da via obrigatória para veículos de dimensões anormais",
+        "Fim da via obrigatória para veículos pesados de passageiros"
       ],
-      "resposta_correcta_texto": "Fim da via obrigatória para veículos de mercadorias",
+      "resposta_correcta_texto": "Fim da via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231668,
