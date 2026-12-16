@@ -509,3 +509,23 @@ As imagens das perguntas 24–34 foram abertas e comparadas com o Quadro IV, sin
 | 34 | D28 — Cruzamento com estrada com prioridade | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Perigo — perguntas 14 a 23 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro IV, sinais D8 a D17 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 14 | D8 — Animais | Imagem e resposta correspondem |
+| 15 | D9 — Início de estrada alcatroada | Imagem e resposta correspondem |
+| 16 | D10 — Fim de estrada alcatroada | Imagem e resposta correspondem |
+| 17 | D11 — Vento lateral | Imagem e resposta correspondem |
+| 18 | D12 — Túnel | Imagem e resposta correspondem |
+| 19 | D13 — Subida de inclinação acentuada | Imagem e resposta correspondem |
+| 20 | D14 — Descida de inclinação acentuada | Imagem e resposta correspondem |
+| 21 | D15 — Ponte estreita | Imagem e resposta correspondem |
+| 22 | D16 — Ponte móvel | Imagem e resposta correspondem |
+| 23 | D17 — Passagem estreita | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
