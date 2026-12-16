@@ -13068,12 +13068,12 @@
       "indice_global": 372,
       "categoria": "indicacao",
       "alternativas": [
-        "Advertência de saída do centro da cidade",
-        "Pré-dvertência de entrada ao centro da cidade",
-        "Direcção de saída do centro da cidade",
-        "Direcção de entrada ao centro da cidade"
+        "Advertência de saída da cidade",
+        "Pré-advertência de entrada na cidade",
+        "Direcção de saída da cidade",
+        "Direcção de entrada na cidade"
       ],
-      "resposta_correcta_texto": "Advertência de saída do centro da cidade",
+      "resposta_correcta_texto": "Advertência de saída da cidade",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231810,
@@ -13803,12 +13803,12 @@
       "indice_global": 393,
       "categoria": "indicacao",
       "alternativas": [
-        "Posto de abastecimento com oficina policial/ Hospital/ parque com reboques de campismo",
-        "Posto de abastecimento com oficina policial/ Hospital/ Mecânico",
-        "Posto de abastecimento/ Posto policial/ Hospital/ parque com reboques de campismo",
-        "Posto de abastecimento/ Posto policial/ Posto de saúde/ parque com reboques de campismo"
+        "Posto de abastecimento com oficina; polícia; hospital; parque para reboques de campismo",
+        "Posto de abastecimento; posto policial; hospital; parque para reboques de campismo",
+        "Posto de abastecimento com oficina; hospital; parque para reboques de campismo",
+        "Posto de abastecimento; oficina; hospital; parque para autocaravanas"
       ],
-      "resposta_correcta_texto": "Posto de abastecimento com oficina policial/ Hospital/ parque com reboques de campismo",
+      "resposta_correcta_texto": "Posto de abastecimento com oficina; polícia; hospital; parque para reboques de campismo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231833,
@@ -14048,12 +14048,12 @@
       "indice_global": 400,
       "categoria": "indicacao",
       "alternativas": [
-        "Policia/ Hospital com emergência médica/ Bombeiros/ celular de emergência/ Telefone fixo de emergência",
-        "Policia/ Posto de saúde/ Bombeiros/ celular de emergência/ Telefone fixo de emergência",
-        "Policia/ Posto de saúde/ Bombeiros/ Telefone de emergência",
-        "Policia/ Hospital com emergência médica/ Bombeiros/ Telefone de emergência"
+        "Polícia; hospital com emergência médica; bombeiros; telefone celular de emergência; telefone fixo de emergência",
+        "Polícia; posto de saúde; bombeiros; telefone celular de emergência; telefone fixo de emergência",
+        "Polícia; hospital com emergência médica; bombeiros; telefone de emergência",
+        "Polícia; hospital; bombeiros; telefone celular de emergência"
       ],
-      "resposta_correcta_texto": "Policia/ Hospital com emergência médica/ Bombeiros/ celular de emergência/ Telefone fixo de emergência",
+      "resposta_correcta_texto": "Polícia; hospital com emergência médica; bombeiros; telefone celular de emergência; telefone fixo de emergência",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231841,
@@ -14153,12 +14153,12 @@
       "indice_global": 403,
       "categoria": "indicacao",
       "alternativas": [
-        "Indicação existência de porto",
-        "Pré-advertência de existência de porto",
-        "Advertência de existência de porto",
-        "Porto"
+        "Indicação da existência de porto",
+        "Pré-sinalização da existência de porto",
+        "Advertência da existência de porto",
+        "Indicação de acesso a porto"
       ],
-      "resposta_correcta_texto": "Indicação existência de porto",
+      "resposta_correcta_texto": "Indicação da existência de porto",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231844,
@@ -14223,12 +14223,12 @@
       "indice_global": 405,
       "categoria": "indicacao",
       "alternativas": [
-        "Distância por percorrer",
+        "Distâncias por percorrer",
         "Indicação de distâncias de acessos",
-        "Distância de acessos a localidade",
-        "Distância de ponto de chegada"
+        "Distância de acesso à localidade",
+        "Distância até ao ponto de chegada"
       ],
-      "resposta_correcta_texto": "Distância por percorrer",
+      "resposta_correcta_texto": "Distâncias por percorrer",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231846,
