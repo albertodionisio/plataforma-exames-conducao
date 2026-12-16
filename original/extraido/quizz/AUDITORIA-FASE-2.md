@@ -793,3 +793,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinai
 | 174 | F20 — Fim da via obrigatória para veículos de mercadorias de peso total não superior a 10 t | Imagem e resposta correspondem |
 
 Na pergunta 165, os distratores foram substituídos por três outras designações oficiais de pistas obrigatórias (velocípedes, velocípedes e peões, e cavaleiros), mantendo a resposta correcta na primeira posição.
+
+
+## Continuação da categoria Obrigação — perguntas 175 a 184 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinais F21 a F30 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 175 | F21 — Via obrigatória para tractores agrícolas | Imagem e resposta correspondem |
+| 176 | F22 — Fim da via obrigatória para tractores agrícolas | Imagem e resposta correspondem |
+| 177 | F23 — Via obrigatória para veículos de mercadorias | Imagem e resposta correspondem |
+| 178 | F24 — Fim da via obrigatória para veículos de mercadorias | Imagem e resposta correspondem |
+| 179 | F25 — Via obrigatória para automóveis pesados | Imagem e resposta correspondem |
+| 180 | F26 — Fim da via obrigatória para automóveis pesados | Imagem e resposta correspondem |
+| 181 | F27 — Via obrigatória para automóveis ligeiros de passageiros | Imagem e resposta correspondem |
+| 182 | F28 — Fim da via obrigatória para automóveis ligeiros de passageiros | Imagem e resposta correspondem |
+| 183 | F29 — Via obrigatória para táxis | Imagem e resposta correspondem |
+| 184 | F30 — Fim da via obrigatória para táxis | Imagem e resposta correspondem |
+
+As perguntas 179 e 180 foram confirmadas pela imagem e pela legenda exacta F25/F26; a resposta «automóveis pesados» foi mantida.
