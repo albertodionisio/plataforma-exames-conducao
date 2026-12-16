@@ -10613,12 +10613,12 @@
       "indice_global": 302,
       "categoria": "informacao",
       "alternativas": [
-        "Faixa reservada para qualquer tipo de autocarro do lado esquerdo",
-        "Área reservada para autocarros e autocarros médios do lado direito",
-        "Área reservada para autocarros médios e autocarros grandes do lado esquerdo",
-        "Faixa reservada para autocarros de ambos lados"
+        "Parque de estacionamento para qualquer tipo de autocarro",
+        "Área reservada para qualquer tipo de autocarro",
+        "Parque de estacionamento para autocarros médios",
+        "Parque de estacionamento para mini-autocarros"
       ],
-      "resposta_correcta_texto": "Faixa reservada para qualquer tipo de autocarro do lado esquerdo",
+      "resposta_correcta_texto": "Parque de estacionamento para qualquer tipo de autocarro",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231742,
@@ -10648,12 +10648,12 @@
       "indice_global": 303,
       "categoria": "informacao",
       "alternativas": [
+        "Faixa reservada para qualquer tipo de autocarro do lado esquerdo",
         "Início de faixa reservada para qualquer tipo de autocarro do lado esquerdo",
-        "Área reservada para qualquer veículo do lado direito",
-        "Parque de estacionamento para autocarros do lado esquerdo",
-        "Faixa reservada para autocarros"
+        "Faixa reservada para qualquer tipo de autocarro do lado direito",
+        "Parque de estacionamento para qualquer tipo de autocarro"
       ],
-      "resposta_correcta_texto": "Início de faixa reservada para qualquer tipo de autocarro do lado esquerdo",
+      "resposta_correcta_texto": "Faixa reservada para qualquer tipo de autocarro do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231743,
@@ -10683,12 +10683,12 @@
       "indice_global": 304,
       "categoria": "informacao",
       "alternativas": [
-        "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
-        "Área reservada para veículos que transportam substâncias perigosas",
-        "Área reservada para veículos de dimensões anormais",
-        "Faixa reservada para veículos pesados"
+        "Início de faixa reservada para qualquer tipo de autocarro do lado esquerdo",
+        "Faixa reservada para qualquer tipo de autocarro do lado esquerdo",
+        "Início de faixa reservada para autocarros médios do lado esquerdo",
+        "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo"
       ],
-      "resposta_correcta_texto": "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
+      "resposta_correcta_texto": "Início de faixa reservada para qualquer tipo de autocarro do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231744,
@@ -10823,12 +10823,12 @@
       "indice_global": 308,
       "categoria": "informacao",
       "alternativas": [
-        "Início de faixa reservada para trens do lado esquerdo",
-        "Área reservada para trens do lado direito",
         "Faixa reservada para trens do lado esquerdo",
-        "zona reservada para trens do lado direito"
+        "Início de faixa reservada para trens do lado esquerdo",
+        "Faixa reservada para trens do lado direito",
+        "Área reservada para trens"
       ],
-      "resposta_correcta_texto": "Início de faixa reservada para trens do lado esquerdo",
+      "resposta_correcta_texto": "Faixa reservada para trens do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231748,
@@ -10858,12 +10858,12 @@
       "indice_global": 309,
       "categoria": "informacao",
       "alternativas": [
-        "Paragem para trens",
-        "Parque de estacionamento para trens",
-        "Numero de trens a circularem",
-        "zona reservada para trens"
+        "Início de faixa reservada para trens do lado esquerdo",
+        "Faixa reservada para trens do lado esquerdo",
+        "Início de faixa reservada para trens do lado direito",
+        "Paragem para trens"
       ],
-      "resposta_correcta_texto": "Paragem para trens",
+      "resposta_correcta_texto": "Início de faixa reservada para trens do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231749,
@@ -10893,12 +10893,12 @@
       "indice_global": 310,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para autocarros e trens",
-        "Parque de estacionamento para autocarros",
-        "Parque de estacionamento para todo tipo de transporte terrestre",
-        "Faixa reservada para autocarros e Requeixo"
+        "Paragem para trens",
+        "Área reservada para trens",
+        "Parque de estacionamento para trens",
+        "Paragem para autocarros"
       ],
-      "resposta_correcta_texto": "Área reservada para autocarros e trens",
+      "resposta_correcta_texto": "Paragem para trens",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231750,
