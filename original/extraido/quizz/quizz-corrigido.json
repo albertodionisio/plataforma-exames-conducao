@@ -2483,8 +2483,8 @@
       "alternativas": [
         "Restrição de altura",
         "Restrição de largura",
-        "Via destinada a veículos de dimensões anormais",
-        "Via destinada a veículos de dimensões iguais a 4,42"
+        "Restrição de comprimento",
+        "Restrição de peso por eixo"
       ],
       "resposta_correcta_texto": "Restrição de altura",
       "resposta_correcta_indice": 0,
@@ -2762,9 +2762,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Projecção de gravilhas",
-        "Ventos laterais",
-        "Visibilidade reduzida",
-        "Inundação"
+        "Queda de pedras à direita",
+        "Queda de pedras à esquerda",
+        "Pavimento escorregadio"
       ],
       "resposta_correcta_texto": "Projecção de gravilhas",
       "resposta_correcta_indice": 0,
@@ -2797,9 +2797,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Veículos de tracção manual",
-        "Veículos de tracção humana",
-        "Veículos de mão",
-        "Carrinha de mão"
+        "Tractor agrícola",
+        "Veículos de tracção animal",
+        "Veículos de obras"
       ],
       "resposta_correcta_texto": "Veículos de tracção manual",
       "resposta_correcta_indice": 0,
