@@ -946,3 +946,23 @@ As dez imagens foram abertas individualmente. As alternativas foram reescritas p
 | 244 | Proibição de voltar à esquerda a veículos de mercadorias com peso superior a 5 t | Resposta corrigida; as opções anteriores descreviam outro sinal |
 
 A pergunta 244 foi corrigida porque a imagem mostra uma proibição de virar à esquerda acompanhada de placa para veículos de mercadorias de 5 t, e não uma proibição de inversão de marcha nocturna. A pergunta 239 foi alinhada com o sinal de «Outros perigos» e o painel «Inundações ocasionais». A nomenclatura oficial completa dos sinais N10–N19 ainda deve ser confirmada na respectiva prancha regulamentar.
+
+
+## Continuação da categoria Combinados — perguntas 245 a 254 — 2026-12-16
+
+As dez imagens foram abertas individualmente. As alternativas foram revistas para integrar o tipo de proibição, o veículo abrangido, os valores e os períodos indicados nos painéis.
+
+| Pergunta | Leitura do conjunto | Resultado |
+|---:|---|---|
+| 245 | Proibição de voltar à direita a veículos com reboque | Opções reformuladas |
+| 246 | Paragem proibida a veículos que transportam substâncias perigosas | Opções reformuladas |
+| 247 | Proibição de exceder 120 km/h durante o dia | Opções reformuladas |
+| 248 | Proibição a veículos de mercadorias com comprimento superior a 15 m nos horários indicados | Opções reformuladas |
+| 249 | Proibição de exceder 60 km/h a motociclos simples | Opções reformuladas |
+| 250 | Proibição de ultrapassar durante 2 km | Opções reformuladas |
+| 251 | Curva acentuada à esquerda a 200 m | Opções reformuladas; nomenclatura a confirmar na prancha oficial |
+| 252 | Visibilidade reduzida ao longo de 5 km | Opções reformuladas |
+| 253 | Lomba; transitar com prudência e respeitar 60 km/h | Resposta complementada com o painel de prudência e velocidade |
+| 254 | Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula | Opções reformuladas |
+
+As quatro alternativas de cada pergunta foram reescritas para evitar formulações vagas e distinguir o sentido, a classe de veículo, o valor e a duração indicados.
