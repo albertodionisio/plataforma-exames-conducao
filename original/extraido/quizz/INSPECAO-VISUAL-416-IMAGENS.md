@@ -135,3 +135,12 @@ Foram corrigidos:
 - Q42–43: corrigida a construção «para à» para «para a», conforme a legenda do sinal.
 
 As restantes respostas e opções foram mantidas. Referências: D25–D44, páginas 23–24 do PDF.
+
+
+## Continuação da categoria «Perigo» — perguntas 51 a 70 — 2026-12-16
+
+As 20 imagens das perguntas 51–70 foram abertas e comparadas com as legendas D45–D64 do Quadro IV. **20/20 imagens correspondem à resposta correcta identificada.** As perguntas 52 e 53, já corrigidas na cópia auditada, foram confirmadas visualmente: curva à direita e curva à esquerda, respectivamente.
+
+Foram melhorados os distratores das perguntas 56 e 65–70, substituindo formulações vagas ou pouco naturais por designações concretas de sinais próximos constantes do mesmo quadro (sentido único, lomba, depressão, tractor agrícola, passagem de nível, túnel, congestionamento e cruzamentos). A nomenclatura «Tractor agrícola» foi alinhada com a legenda do PDF.
+
+As restantes respostas e opções foram mantidas. Referências: D45–D64, páginas 24–25 do PDF.
