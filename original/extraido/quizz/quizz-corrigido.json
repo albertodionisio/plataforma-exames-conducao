@@ -8933,12 +8933,12 @@
       "indice_global": 254,
       "categoria": "combinados",
       "alternativas": [
-        "Sentido obrigatório para veículos de mercadorias com peso superior a 10 t",
-        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t",
-        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t e indicação de báscula",
-        "Via obrigatória para veículos de mercadorias com peso total não superior a 10 t"
+        "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
+        "Sentido obrigatório para veículos de mercadorias com peso superior a...t ",
+        "Sentido obrigatório para veículos de pesados com peso superior a...t ",
+        "Sentido obrigatório para veículos de pesados com peso superior a...t"
       ],
-      "resposta_correcta_texto": "Sentido obrigatório para veículos de mercadorias com peso superior a 10 t",
+      "resposta_correcta_texto": "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231980,
