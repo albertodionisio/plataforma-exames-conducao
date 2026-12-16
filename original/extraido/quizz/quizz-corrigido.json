@@ -7883,12 +7883,12 @@
       "indice_global": 224,
       "categoria": "combinados",
       "alternativas": [
-        "Aumento de filas de trânsito de... para..., obrigação de circular a velocidade mínima de... km/h na 3ª fila e trânsito proibido a automóveis de mercadorias de... t na fila a direita ",
-        "Obrigação de circular a velocidade mínima de... km/h na 3ª fila e trânsito proibido a automóveis de mercadorias de... t na fila a direita ",
-        "Aumento de filas de trânsito de... para..., obrigação de circular a velocidade mínima de... km/h na 1ª fila e trânsito proibido a automóveis de mercadorias de... t na fila a direita ",
-        "Aumento de filas de trânsito de... para..., obrigação de circular a velocidade mínima de... km/h na 3ª fila e trânsito proibido a automóveis de mercadorias de... t na fila a esquerda "
+        "Aumento do número de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de ... km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a ... t na fila da direita.",
+        "Aumento do número de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de ... km/h na primeira fila; trânsito proibido a veículos de mercadorias com peso superior a ... t na fila da direita.",
+        "Aumento do número de filas de trânsito de ... para ...; obrigação de circular à velocidade máxima de ... km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a ... t na fila da direita.",
+        "Aumento do número de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de ... km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a ... t na fila da esquerda."
       ],
-      "resposta_correcta_texto": "Aumento de filas de trânsito de... para..., obrigação de circular a velocidade mínima de... km/h na 3ª fila e trânsito proibido a automóveis de mercadorias de... t na fila a direita ",
+      "resposta_correcta_texto": "Aumento do número de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de ... km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a ... t na fila da direita.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231901,
@@ -8058,12 +8058,12 @@
       "indice_global": 229,
       "categoria": "combinados",
       "alternativas": [
-        "Travessia de peões",
-        "Passagem de peões",
-        "Passagem somente para idosos",
-        "Travessia somente para idosos"
+        "Travessia de peões frequentada por pessoas idosas",
+        "Travessia de peões junto a uma escola",
+        "Travessia de crianças",
+        "Passagem de peões junto a um hospital"
       ],
-      "resposta_correcta_texto": "Travessia de peões",
+      "resposta_correcta_texto": "Travessia de peões frequentada por pessoas idosas",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231986,
@@ -8093,12 +8093,12 @@
       "indice_global": 230,
       "categoria": "combinados",
       "alternativas": [
-        "Vários perigo; buracos na estrada",
-        "Sentido proibido; buracos na estrada",
-        "Estrada interdita; buracos na estrada",
-        "Circulação condicionada; buracos na estrada"
+        "Outros perigos; buracos na estrada",
+        "Outros perigos; obras na estrada",
+        "Outros perigos; pavimento escorregadio",
+        "Outros perigos; queda de pedras"
       ],
-      "resposta_correcta_texto": "Vários perigo; buracos na estrada",
+      "resposta_correcta_texto": "Outros perigos; buracos na estrada",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231987,
