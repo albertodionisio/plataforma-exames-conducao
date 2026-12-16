@@ -1318,8 +1318,8 @@
       "alternativas": [
         "Entroncamento lateral à esquerda",
         "Entroncamento lateral à direita",
-        "Entroncamento oblíquo a esquerda",
-        "Entroncamento oblíquo a direita"
+        "Entroncamento oblíquo à esquerda",
+        "Entroncamento oblíquo à direita"
       ],
       "resposta_correcta_texto": "Entroncamento lateral à esquerda",
       "resposta_correcta_indice": 0,
@@ -1353,8 +1353,8 @@
       "alternativas": [
         "Entroncamento lateral à direita",
         "Entroncamento lateral à esquerda",
-        "Entroncamento oblíquo a esquerda",
-        "Entroncamento oblíquo a direita"
+        "Entroncamento oblíquo à esquerda",
+        "Entroncamento oblíquo à direita"
       ],
       "resposta_correcta_texto": "Entroncamento lateral à direita",
       "resposta_correcta_indice": 0,
