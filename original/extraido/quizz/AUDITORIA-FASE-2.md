@@ -1123,3 +1123,17 @@ A validação automática de `quizz-corrigido.json` confirmou:
 - texto da resposta correcta igual à alternativa indicada pelo índice.
 
 Esta verificação é estrutural. Não substitui a validação semântica individual de todas as 417 respostas.
+
+
+## Continuação da categoria Indicação — conferência das legendas H13, H34, H44, H47 e H49 — 2026-12-16
+
+Foi feita uma nova conferência das legendas do Quadro VIII nas páginas 40–49 do PDF `sinais (5).pdf`, confrontando a nomenclatura das perguntas com as legendas impressas.
+
+Foram ajustadas na cópia auditada:
+- **Q373 / H13:** resposta normalizada para «Advertência de saída da cidade», conforme a legenda do quadro.
+- **Q394 / H34:** resposta reformulada para separar correctamente os serviços representados: posto de abastecimento com oficina, polícia, hospital e parque para reboques de campismo.
+- **Q401 / H44:** corrigida a grafia «Polícia» e normalizada a enumeração dos serviços de emergência.
+- **Q404 / H47:** corrigida a formulação para «Indicação da existência de porto».
+- **Q406 / H49:** corrigida a resposta de singular para plural: «Distâncias por percorrer».
+
+As quatro alternativas foram mantidas distintas e a resposta correcta foi reposicionada no índice correspondente. Estas alterações são editoriais/semânticas com base na legenda do PDF; não constituem certificação legal externa. A revisão individual das imagens associadas a todas as perguntas desta categoria ainda deve ser concluída antes do fecho da Fase 2.
