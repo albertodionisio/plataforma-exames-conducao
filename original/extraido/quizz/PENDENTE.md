@@ -31,3 +31,22 @@ Este ficheiro acompanha apenas o banco do Quiz de Sinais extraído do APK origin
 - Informação Q272–311: revisão registada no relatório; continuar Q312–359.
 - Indicação Q360–417: confrontadas as legendas H1–H60; ajustes em Q373, Q394, Q401, Q404 e Q406 registados. Falta a revisão visual individual completa das imagens da categoria.
 - A Fase 2 permanece EM CURSO; não integrar ainda no app.
+
+
+## Actualização de execução — 2026-12-16
+
+- Q312–359: revisão semântica concluída por correspondência individual dos recursos G40–G87 com o Quadro VII; respostas e distractores revistos e corrigidos.
+- Q413: marcador de distância incompleto corrigido para 150 m a norte.
+- Q417: categoria «indicacao» reposta.
+- Validação estrutural: 417 perguntas; quatro alternativas distintas em cada uma; índice/texto da resposta alinhados; categorias preenchidas. Resultado: 0 erros estruturais.
+- Imagens: 416 ficheiros para 417 perguntas. A única ausência continua a ser Q223/L14.
+- Q223: bloqueada. O APK original está no repositório, mas a transferência binária pelo conector GitHub excedeu o limite de resposta. A imagem do PDF foi usada apenas como referência de legenda, não como substituta do recurso APK.
+
+### Pendências reais para fechar a Fase 2
+1. Extrair drawable/l14 do APK original e integrar o ficheiro original em imagens/l14.jpg, mantendo o hash de origem e actualizando o caminho da Q223.
+2. Rever semanticamente os restantes lotes ainda não fechados, em particular as perguntas 360–417 onde a própria auditoria assinala distractores por validar e as Q367/Q374 que precisam de confirmação final da designação.
+3. Fazer revisão de unicidade e qualidade pedagógica dos distractores em todo o banco fora do lote Q312–359.
+4. Reexecutar a validação automática e a inspecção visual após a recuperação de L14.
+5. Só depois preparar a integração no código da aplicação. Não alterar a interface nesta fase.
+
+Estado: EM CURSO. A validação estrutural passou; a validação integral de conteúdo e imagem ainda não está concluída.
