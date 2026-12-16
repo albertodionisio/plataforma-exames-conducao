@@ -888,3 +888,21 @@ As dez imagens foram abertas individualmente. Os diagramas representam, respecti
 | 219 | Convergência de filas de trânsito | Compatível com o diagrama |
 
 **Limite da fonte:** as pranchas correspondentes a estes sinais L1–L10 não foram localizadas no PDF `sinais (5).pdf` nem na cópia `sinais (6).pdf`. A leitura acima é uma interpretação visual dos pictogramas e não certifica a designação regulamentar exacta. Manter a nomenclatura como provisória até localizar a prancha oficial correspondente.
+
+
+## Continuação da categoria Afectação à via — perguntas 220 a 224 — 2026-12-16
+
+Foram abertas as imagens existentes e consultada a página 16 do PDF `sinais (5).pdf`.
+
+| Pergunta | Interpretação / legenda | Estado |
+|---:|---|---|
+| 220 | Convergência de filas de trânsito a 400 m | Imagem e resposta correspondem |
+| 221 | Aumento de fila de trânsito | Imagem e resposta correspondem |
+| 222 | Obrigação de circular à velocidade mínima indicada na fila à direita | Imagem e resposta correspondem |
+| 223 | Trânsito proibido a veículos de mercadorias na fila à direita | Resposta corrigida para a legenda do sinal combinado; imagem ausente no APK |
+| 224 | Obrigação de circular à velocidade mínima indicada na fila à direita | Imagem e resposta correspondem |
+
+### Recuperação da referência da pergunta 223
+A página 16 do PDF contém um sinal combinado com três filas, proibição de veículos de mercadorias na fila da direita e painel de distância «A 15 km». Esta imagem confirma o significado da pergunta 223 e permitiu corrigir a resposta e as três alternativas distratoras. O ficheiro original extraído do APK continua sem a imagem `l14`; o recorte de referência foi preparado localmente, mas ainda não foi integrado no repositório como imagem definitiva. Não declarar a imagem recuperada no APK até essa integração.
+
+**Estado da categoria Afectação à via:** 14/15 perguntas têm imagem no pacote extraído; a pergunta 223 tem a legenda/resposta corrigida com base no PDF, mas continua sem ficheiro de imagem no repositório. As perguntas L1–L15 carecem ainda de validação da nomenclatura regulamentar exacta, porque as respectivas pranchas não aparecem na cópia do PDF consultada.
