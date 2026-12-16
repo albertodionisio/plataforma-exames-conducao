@@ -813,3 +813,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinai
 | 184 | F30 — Fim da via obrigatória para táxis | Imagem e resposta correspondem |
 
 As perguntas 179 e 180 foram confirmadas pela imagem e pela legenda exacta F25/F26; a resposta «automóveis pesados» foi mantida.
+
+
+## Continuação da categoria Obrigação — perguntas 185 a 194 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinais F31 a F40 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 185 | F31 — Pista obrigatória para veículos de tracção manual | Imagem e resposta correspondem |
+| 186 | F32 — Fim da pista obrigatória para veículos de tracção manual | Imagem e resposta correspondem |
+| 187 | F33 — Via obrigatória para autocarros e autocarros médios | Imagem e resposta correspondem |
+| 188 | F34 — Fim da via obrigatória para autocarros e autocarros médios | Imagem e resposta correspondem |
+| 189 | F35 — Via obrigatória para motociclos simples | Imagem e resposta correspondem |
+| 190 | F36 — Fim da via obrigatória para motociclos simples | Imagem e resposta correspondem |
+| 191 | F37 — Via obrigatória para veículos de dimensões anormais | Imagem e resposta correspondem |
+| 192 | F38 — Fim da via obrigatória para veículos de dimensões anormais | Imagem e resposta correspondem |
+| 193 | F39 — Via obrigatória para autocarros médios | Imagem e resposta correspondem |
+| 194 | F40 — Fim da via obrigatória para autocarros médios | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
