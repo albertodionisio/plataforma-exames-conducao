@@ -361,3 +361,19 @@ Foram melhorados os distratores:
 - Q80: removidos sinónimos de «tracção manual» e usadas categorias distintas de veículos.
 
 As restantes respostas e opções foram mantidas. Referências: D65–D79 e D'1–D'9, páginas 25–26 do PDF.
+
+
+## Início da categoria «Proibição» — perguntas 90 a 109 — 2026-12-16
+
+As 20 imagens das perguntas 90–109 foram abertas e comparadas com as legendas E1–E20 do Quadro V do PDF. **20/20 imagens correspondem à resposta identificada.** Não foi encontrada inversão da chave nesta amostra.
+
+Foram corrigidas/normalizadas:
+- Q96: «automóveis de mercadorias» (plural conforme a legenda E7).
+- Q97–98: nomenclatura normalizada para «Proibição de ultrapassar» / «Fim da proibição de ultrapassar».
+- Q100: uniformizada a expressão «Fim da proibição de ultrapassar a automóveis pesados».
+- Q101–102: preenchido o valor visível no sinal: **80 km/h**.
+- Q104: normalização editorial da designação do fim da proibição para motociclos simples.
+- Q108: preenchido o limite visível no sinal E19: **2 t por eixo**.
+- Q109: preenchido o limite visível no sinal E20: **12 t de peso total**.
+
+As restantes respostas e opções foram mantidas. Referências: E1–E20, páginas 26–28 do PDF de sinais.
