@@ -3366,12 +3366,12 @@
       "indice_global": 95,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a automóveis de mercadoria",
+        "Trânsito proibido a automóveis de mercadorias",
         "Trânsito proibido a automóveis pesados",
-        "Trânsito proibido a automóveis pesados de mercadoria",
-        "Trânsito proibido a veículos de dimensões anormais"
+        "Trânsito proibido a veículos de dimensões anormais",
+        "Trânsito proibido a veículos de distribuição"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a automóveis de mercadoria",
+      "resposta_correcta_texto": "Trânsito proibido a automóveis de mercadorias",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232057,
@@ -3402,9 +3402,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Proibição de ultrapassar",
-        "Fim Proibição de ultrapassar",
+        "Fim da proibição de ultrapassar",
         "Proibição de ultrapassar a automóveis pesados",
-        "Fim da Proibição de ultrapassar a automóveis pesados"
+        "Fim da proibição de ultrapassar a automóveis pesados"
       ],
       "resposta_correcta_texto": "Proibição de ultrapassar",
       "resposta_correcta_indice": 0,
@@ -3436,12 +3436,12 @@
       "indice_global": 97,
       "categoria": "proibicao",
       "alternativas": [
-        "Fim Proibição de ultrapassar",
+        "Fim da proibição de ultrapassar",
         "Proibição de ultrapassar",
         "Proibição de ultrapassar a automóveis pesados",
-        "Fim da Proibição de ultrapassar a automóveis pesados"
+        "Fim da proibição de ultrapassar a automóveis pesados"
       ],
-      "resposta_correcta_texto": "Fim Proibição de ultrapassar",
+      "resposta_correcta_texto": "Fim da proibição de ultrapassar",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231713,
@@ -3506,12 +3506,12 @@
       "indice_global": 99,
       "categoria": "proibicao",
       "alternativas": [
-        "Fim da Proibição de ultrapassar a automóveis pesados",
-        "Proibição de ultrapassar",
-        "Fim Proibição de ultrapassar",
-        "Proibição de ultrapassar a automóveis pesados"
+        "Fim da proibição de ultrapassar a automóveis pesados",
+        "Proibição de ultrapassar a automóveis pesados",
+        "Fim da proibição de ultrapassar",
+        "Proibição de ultrapassar"
       ],
-      "resposta_correcta_texto": "Fim da Proibição de ultrapassar a automóveis pesados",
+      "resposta_correcta_texto": "Fim da proibição de ultrapassar a automóveis pesados",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231710,
@@ -3541,12 +3541,12 @@
       "indice_global": 100,
       "categoria": "proibicao",
       "alternativas": [
-        "Proibição de exceder a velocidade de...km/h",
-        "Fim da Proibição de exceder a velocidade de...km/h",
-        "Proibição de circular abaixo da velocidade de...km/h",
-        "Fim Proibição de circular abaixo da velocidade de...km/h"
+        "Proibição de exceder a velocidade de 80 km/h",
+        "Fim da proibição de exceder a velocidade de 80 km/h",
+        "Obrigação de circular a uma velocidade mínima de 80 km/h",
+        "Proibição de circular a velocidade inferior a 80 km/h"
       ],
-      "resposta_correcta_texto": "Proibição de exceder a velocidade de...km/h",
+      "resposta_correcta_texto": "Proibição de exceder a velocidade de 80 km/h",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232024,
@@ -3576,12 +3576,12 @@
       "indice_global": 101,
       "categoria": "proibicao",
       "alternativas": [
-        "Fim da Proibição de exceder a velocidade de...km/h",
-        "Proibição de exceder a velocidade de...km/h",
-        "Proibição de circular abaixo da velocidade de...km/h",
-        "Fim Proibição de circular abaixo da velocidade de...km/h"
+        "Fim da proibição de exceder a velocidade de 80 km/h",
+        "Proibição de exceder a velocidade de 80 km/h",
+        "Obrigação de circular a uma velocidade mínima de 80 km/h",
+        "Proibição de circular a velocidade inferior a 80 km/h"
       ],
-      "resposta_correcta_texto": "Fim da Proibição de exceder a velocidade de...km/h",
+      "resposta_correcta_texto": "Fim da proibição de exceder a velocidade de 80 km/h",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231708,
@@ -3646,12 +3646,12 @@
       "indice_global": 103,
       "categoria": "proibicao",
       "alternativas": [
-        "Fim da Proibição de ultrapassar para motociclos simples",
+        "Fim da proibição de ultrapassar para motociclos simples",
         "Proibição de ultrapassar para motociclos simples",
-        "Fim da Proibição de ultrapassar para automóveis ligeiros",
-        " Fim da Proibição de ultrapassar para motociclos com carro"
+        "Fim da proibição de ultrapassar a automóveis ligeiros",
+        "Fim da proibição de ultrapassar para motociclos com carro"
       ],
-      "resposta_correcta_texto": "Fim da Proibição de ultrapassar para motociclos simples",
+      "resposta_correcta_texto": "Fim da proibição de ultrapassar para motociclos simples",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231711,
@@ -3786,12 +3786,12 @@
       "indice_global": 107,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a veículos de peso por eixo superior a...t",
-        "Trânsito proibido a veículos de peso total superior a...t",
-        "Trânsito proibido a veículos de peso por tara superior a...t",
-        "Trânsito proibido a veículos de peso bruto superior a...t"
+        "Trânsito proibido a veículos de peso por eixo superior a 2 t",
+        "Trânsito proibido a veículos de peso total superior a 2 t",
+        "Trânsito proibido a veículos de peso por eixo inferior a 2 t",
+        "Trânsito proibido a veículos de peso total superior a 12 t"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de peso por eixo superior a...t",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de peso por eixo superior a 2 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232079,
@@ -3821,12 +3821,12 @@
       "indice_global": 108,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a veículos de peso total superior a...t",
-        "Trânsito proibido a veículos de peso por eixo superior a...t",
-        "Trânsito proibido a veículos de peso por tara superior a...t",
-        "Trânsito proibido a veículos de peso bruto superior a...t"
+        "Trânsito proibido a veículos de peso total superior a 12 t",
+        "Trânsito proibido a veículos de peso por eixo superior a 12 t",
+        "Trânsito proibido a veículos de peso total inferior a 12 t",
+        "Trânsito proibido a veículos de peso total superior a 2 t"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de peso total superior a...t",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de peso total superior a 12 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232080,
