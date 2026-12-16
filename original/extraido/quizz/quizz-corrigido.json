@@ -10929,11 +10929,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para autocarros e trens",
-        [
-          "Parque de estacionamento para autocarros e trens",
-          "Faixa reservada para autocarros e trens do lado esquerdo",
-          "Área reservada para autocarros, trens e mini-autocarros"
-        ]
+        "Parque de estacionamento para autocarros e trens",
+        "Faixa reservada para autocarros e trens do lado esquerdo",
+        "Área reservada para autocarros, trens e mini-autocarros"
       ],
       "resposta_correcta_texto": "Área reservada para autocarros e trens",
       "resposta_correcta_indice": 0,
@@ -10965,15 +10963,13 @@
       "indice_global": 312,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Área reservada para autocarros e trens",
-          "Início de faixa reservada para autocarros e trens do lado esquerdo",
-          "Faixa reservada para autocarros e mini-autocarros do lado direito"
-        ],
+        "Área reservada para autocarros e trens",
+        "Início de faixa reservada para autocarros e trens do lado esquerdo",
+        "Faixa reservada para autocarros e mini-autocarros do lado direito",
         "Faixa reservada para autocarros e trens do lado esquerdo"
       ],
       "resposta_correcta_texto": "Faixa reservada para autocarros e trens do lado esquerdo",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231753,
         "recurso": "drawable/g41",
@@ -11002,15 +10998,13 @@
       "indice_global": 313,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para autocarros e trens",
+        "Início de faixa reservada para autocarros e mini-autocarros do lado esquerdo",
         "Início de faixa reservada para autocarros e trens do lado esquerdo",
-        [
-          "Faixa reservada para autocarros e trens do lado esquerdo",
-          "Área reservada para autocarros e trens",
-          "Início de faixa reservada para autocarros e mini-autocarros do lado esquerdo"
-        ]
+        "Faixa reservada para autocarros e trens do lado esquerdo"
       ],
       "resposta_correcta_texto": "Início de faixa reservada para autocarros e trens do lado esquerdo",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231754,
         "recurso": "drawable/g42",
@@ -11044,15 +11038,13 @@
       "indice_global": 314,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para autocarros e trens",
         "Área reservada para autocarros, trens e mini-autocarros",
-        [
-          "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
-          "Parque de estacionamento para autocarros, trens e mini-autocarros",
-          "Área reservada para autocarros e trens"
-        ]
+        "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
+        "Parque de estacionamento para autocarros, trens e mini-autocarros"
       ],
       "resposta_correcta_texto": "Área reservada para autocarros, trens e mini-autocarros",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231755,
         "recurso": "drawable/g43",
@@ -11082,11 +11074,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
-        [
-          "Área reservada para autocarros, trens e mini-autocarros",
-          "Início de faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
-          "Faixa reservada para autocarros e trens do lado esquerdo"
-        ]
+        "Área reservada para autocarros, trens e mini-autocarros",
+        "Início de faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
+        "Faixa reservada para autocarros e trens do lado esquerdo"
       ],
       "resposta_correcta_texto": "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
       "resposta_correcta_indice": 0,
@@ -11118,15 +11108,13 @@
       "indice_global": 316,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
-          "Área reservada para autocarros, trens e mini-autocarros",
-          "Início de faixa reservada para autocarros e trens do lado esquerdo"
-        ],
+        "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
+        "Área reservada para autocarros, trens e mini-autocarros",
+        "Início de faixa reservada para autocarros e trens do lado esquerdo",
         "Início de faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo"
       ],
       "resposta_correcta_texto": "Início de faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231757,
         "recurso": "drawable/g45",
@@ -11155,15 +11143,13 @@
       "indice_global": 317,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para autocarros do lado direito",
+        "Faixa reservada para autocarros e trens do lado esquerdo",
         "Faixa reservada para autocarros do lado direito",
-        [
-          "Faixa reservada para autocarros e mini-autocarros do lado direito",
-          "Área reservada para autocarros do lado direito",
-          "Faixa reservada para autocarros e trens do lado esquerdo"
-        ]
+        "Faixa reservada para autocarros e mini-autocarros do lado direito"
       ],
       "resposta_correcta_texto": "Faixa reservada para autocarros do lado direito",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231758,
         "recurso": "drawable/g46",
@@ -11192,15 +11178,13 @@
       "indice_global": 318,
       "categoria": "informacao",
       "alternativas": [
+        "Início de faixa reservada para autocarros e mini-autocarros do lado direito",
         "Faixa reservada para autocarros e mini-autocarros do lado direito",
-        [
-          "Faixa reservada para autocarros do lado direito",
-          "Área reservada para autocarros e mini-autocarros",
-          "Início de faixa reservada para autocarros e mini-autocarros do lado direito"
-        ]
+        "Faixa reservada para autocarros do lado direito",
+        "Área reservada para autocarros e mini-autocarros"
       ],
       "resposta_correcta_texto": "Faixa reservada para autocarros e mini-autocarros do lado direito",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231759,
         "recurso": "drawable/g47",
@@ -11230,11 +11214,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Faixa reservada para autocarros e trens",
-        [
-          "Área reservada para autocarros e trens",
-          "Faixa reservada para autocarros, trens e mini-autocarros",
-          "Parque de estacionamento para autocarros e trens"
-        ]
+        "Área reservada para autocarros e trens",
+        "Faixa reservada para autocarros, trens e mini-autocarros",
+        "Parque de estacionamento para autocarros e trens"
       ],
       "resposta_correcta_texto": "Faixa reservada para autocarros e trens",
       "resposta_correcta_indice": 0,
@@ -11266,15 +11248,13 @@
       "indice_global": 320,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Faixa reservada para autocarros e trens do lado esquerdo",
-          "Início de faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
-          "Área reservada para autocarros, trens e mini-autocarros"
-        ],
+        "Faixa reservada para autocarros e trens do lado esquerdo",
+        "Início de faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
+        "Área reservada para autocarros, trens e mini-autocarros",
         "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo"
       ],
       "resposta_correcta_texto": "Faixa reservada para autocarros, trens e mini-autocarros do lado esquerdo",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231761,
         "recurso": "drawable/g49",
@@ -11303,15 +11283,13 @@
       "indice_global": 321,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para veículos de alta tonelagem do lado direito",
+        "Início de faixa reservada para veículos de alta tonelagem do lado direito",
         "Faixa reservada para veículos de alta tonelagem do lado direito",
-        [
-          "Faixa reservada para veículos de alta tonelagem do lado esquerdo",
-          "Área reservada para veículos de alta tonelagem do lado direito",
-          "Início de faixa reservada para veículos de alta tonelagem do lado direito"
-        ]
+        "Faixa reservada para veículos de alta tonelagem do lado esquerdo"
       ],
       "resposta_correcta_texto": "Faixa reservada para veículos de alta tonelagem do lado direito",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231763,
         "recurso": "drawable/g50",
@@ -11340,15 +11318,13 @@
       "indice_global": 322,
       "categoria": "informacao",
       "alternativas": [
+        "Parque de estacionamento para veículos de emergência",
         "Parque de estacionamento para veículos de obras",
-        [
-          "Área reservada para veículos de obras",
-          "Parque de estacionamento para veículos de dimensões anormais",
-          "Parque de estacionamento para veículos de emergência"
-        ]
+        "Área reservada para veículos de obras",
+        "Parque de estacionamento para veículos de dimensões anormais"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos de obras",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231764,
         "recurso": "drawable/g51",
@@ -11378,11 +11354,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para veículos que transportam substâncias perigosas",
-        [
-          "Parque de estacionamento para veículos que transportam substâncias perigosas",
-          "Área reservada para veículos de dimensões anormais",
-          "Área reservada para veículos de alta tonelagem"
-        ]
+        "Parque de estacionamento para veículos que transportam substâncias perigosas",
+        "Área reservada para veículos de dimensões anormais",
+        "Área reservada para veículos de alta tonelagem"
       ],
       "resposta_correcta_texto": "Área reservada para veículos que transportam substâncias perigosas",
       "resposta_correcta_indice": 0,
@@ -11414,15 +11388,13 @@
       "indice_global": 324,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Área reservada para veículos que transportam substâncias perigosas",
-          "Parque de estacionamento para veículos de dimensões anormais",
-          "Parque de estacionamento para veículos de alta tonelagem"
-        ],
+        "Área reservada para veículos que transportam substâncias perigosas",
+        "Parque de estacionamento para veículos de dimensões anormais",
+        "Parque de estacionamento para veículos de alta tonelagem",
         "Parque de estacionamento para veículos que transportam substâncias perigosas"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos que transportam substâncias perigosas",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231766,
         "recurso": "drawable/g53",
@@ -11451,15 +11423,13 @@
       "indice_global": 325,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para veículos que transportam substâncias perigosas",
+        "Área reservada para veículos de alta tonelagem",
         "Área reservada para veículos de dimensões anormais",
-        [
-          "Parque de estacionamento para veículos de dimensões anormais",
-          "Área reservada para veículos que transportam substâncias perigosas",
-          "Área reservada para veículos de alta tonelagem"
-        ]
+        "Parque de estacionamento para veículos de dimensões anormais"
       ],
       "resposta_correcta_texto": "Área reservada para veículos de dimensões anormais",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231767,
         "recurso": "drawable/g54",
@@ -11488,15 +11458,13 @@
       "indice_global": 326,
       "categoria": "informacao",
       "alternativas": [
+        "Parque de estacionamento para veículos de alta tonelagem",
         "Parque de estacionamento para veículos de dimensões anormais",
-        [
-          "Área reservada para veículos de dimensões anormais",
-          "Parque de estacionamento para veículos que transportam substâncias perigosas",
-          "Parque de estacionamento para veículos de alta tonelagem"
-        ]
+        "Área reservada para veículos de dimensões anormais",
+        "Parque de estacionamento para veículos que transportam substâncias perigosas"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos de dimensões anormais",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231768,
         "recurso": "drawable/g55",
@@ -11526,11 +11494,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para riquixós",
-        [
-          "Parque de estacionamento para riquixós",
-          "Área reservada para veículos de tracção manual",
-          "Área reservada para motociclos"
-        ]
+        "Parque de estacionamento para riquixós",
+        "Área reservada para veículos de tracção manual",
+        "Área reservada para motociclos"
       ],
       "resposta_correcta_texto": "Área reservada para riquixós",
       "resposta_correcta_indice": 0,
@@ -11562,15 +11528,13 @@
       "indice_global": 328,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Área reservada para riquixós",
-          "Parque de estacionamento para veículos de tracção manual",
-          "Parque de estacionamento para motociclos"
-        ],
+        "Área reservada para riquixós",
+        "Parque de estacionamento para veículos de tracção manual",
+        "Parque de estacionamento para motociclos",
         "Parque de estacionamento para riquixós"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para riquixós",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231770,
         "recurso": "drawable/g57",
@@ -11599,15 +11563,13 @@
       "indice_global": 329,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para autocarros e mini-autocarros",
+        "Área reservada para autocarros médios",
         "Área reservada para autocarros de excursão",
-        [
-          "Parque de estacionamento para autocarros de excursão",
-          "Área reservada para autocarros e mini-autocarros",
-          "Área reservada para autocarros médios"
-        ]
+        "Parque de estacionamento para autocarros de excursão"
       ],
       "resposta_correcta_texto": "Área reservada para autocarros de excursão",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231771,
         "recurso": "drawable/g58",
@@ -11636,15 +11598,13 @@
       "indice_global": 330,
       "categoria": "informacao",
       "alternativas": [
+        "Parque de estacionamento para autocarros médios",
         "Parque de estacionamento para autocarros de excursão",
-        [
-          "Área reservada para autocarros de excursão",
-          "Parque de estacionamento para autocarros e mini-autocarros",
-          "Parque de estacionamento para autocarros médios"
-        ]
+        "Área reservada para autocarros de excursão",
+        "Parque de estacionamento para autocarros e mini-autocarros"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para autocarros de excursão",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231772,
         "recurso": "drawable/g59",
@@ -11674,11 +11634,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para veículos de alta tonelagem",
-        [
-          "Parque de estacionamento para veículos de alta tonelagem",
-          "Faixa reservada para veículos de alta tonelagem do lado direito",
-          "Área reservada para veículos de dimensões anormais"
-        ]
+        "Parque de estacionamento para veículos de alta tonelagem",
+        "Faixa reservada para veículos de alta tonelagem do lado direito",
+        "Área reservada para veículos de dimensões anormais"
       ],
       "resposta_correcta_texto": "Área reservada para veículos de alta tonelagem",
       "resposta_correcta_indice": 0,
@@ -11710,15 +11668,13 @@
       "indice_global": 332,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Área reservada para veículos de alta tonelagem",
-          "Parque de estacionamento para veículos de dimensões anormais",
-          "Parque de estacionamento para veículos que transportam substâncias perigosas"
-        ],
+        "Área reservada para veículos de alta tonelagem",
+        "Parque de estacionamento para veículos de dimensões anormais",
+        "Parque de estacionamento para veículos que transportam substâncias perigosas",
         "Parque de estacionamento para veículos de alta tonelagem"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos de alta tonelagem",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231775,
         "recurso": "drawable/g61",
@@ -11747,15 +11703,13 @@
       "indice_global": 333,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para veículos da polícia",
+        "Área reservada para veículos do corpo diplomático",
         "Área reservada para veículos de emergência",
-        [
-          "Parque de estacionamento para veículos de emergência",
-          "Área reservada para veículos da polícia",
-          "Área reservada para veículos do corpo diplomático"
-        ]
+        "Parque de estacionamento para veículos de emergência"
       ],
       "resposta_correcta_texto": "Área reservada para veículos de emergência",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231776,
         "recurso": "drawable/g62",
@@ -11784,15 +11738,13 @@
       "indice_global": 334,
       "categoria": "informacao",
       "alternativas": [
+        "Parque de estacionamento para veículos do corpo diplomático",
         "Parque de estacionamento para veículos de emergência",
-        [
-          "Área reservada para veículos de emergência",
-          "Parque de estacionamento para veículos da polícia",
-          "Parque de estacionamento para veículos do corpo diplomático"
-        ]
+        "Área reservada para veículos de emergência",
+        "Parque de estacionamento para veículos da polícia"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos de emergência",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231777,
         "recurso": "drawable/g63",
@@ -11822,11 +11774,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para veículos da polícia",
-        [
-          "Parque de estacionamento para veículos da polícia",
-          "Área reservada para veículos de emergência",
-          "Área reservada para veículos do corpo diplomático"
-        ]
+        "Parque de estacionamento para veículos da polícia",
+        "Área reservada para veículos de emergência",
+        "Área reservada para veículos do corpo diplomático"
       ],
       "resposta_correcta_texto": "Área reservada para veículos da polícia",
       "resposta_correcta_indice": 0,
@@ -11858,15 +11808,13 @@
       "indice_global": 336,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Área reservada para veículos da polícia",
-          "Parque de estacionamento para veículos de emergência",
-          "Parque de estacionamento para veículos do corpo diplomático"
-        ],
+        "Área reservada para veículos da polícia",
+        "Parque de estacionamento para veículos de emergência",
+        "Parque de estacionamento para veículos do corpo diplomático",
         "Parque de estacionamento para veículos da polícia"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos da polícia",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231779,
         "recurso": "drawable/g65",
@@ -11895,15 +11843,13 @@
       "indice_global": 337,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para veículos do corpo diplomático",
+        "Área reservada para veículos da polícia",
         "Área reservada para veículos de deficientes",
-        [
-          "Parque de estacionamento para veículos de deficientes",
-          "Área reservada para veículos do corpo diplomático",
-          "Área reservada para veículos da polícia"
-        ]
+        "Parque de estacionamento para veículos de deficientes"
       ],
       "resposta_correcta_texto": "Área reservada para veículos de deficientes",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231780,
         "recurso": "drawable/g66",
@@ -11932,15 +11878,13 @@
       "indice_global": 338,
       "categoria": "informacao",
       "alternativas": [
+        "Parque de estacionamento para veículos da polícia",
         "Parque de estacionamento para veículos de deficientes",
-        [
-          "Área reservada para veículos de deficientes",
-          "Parque de estacionamento para veículos do corpo diplomático",
-          "Parque de estacionamento para veículos da polícia"
-        ]
+        "Área reservada para veículos de deficientes",
+        "Parque de estacionamento para veículos do corpo diplomático"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos de deficientes",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231781,
         "recurso": "drawable/g67",
@@ -11970,11 +11914,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para veículos do corpo diplomático",
-        [
-          "Parque de estacionamento para veículos do corpo diplomático",
-          "Área reservada para veículos da polícia",
-          "Área reservada para veículos de emergência"
-        ]
+        "Parque de estacionamento para veículos do corpo diplomático",
+        "Área reservada para veículos da polícia",
+        "Área reservada para veículos de emergência"
       ],
       "resposta_correcta_texto": "Área reservada para veículos do corpo diplomático",
       "resposta_correcta_indice": 0,
@@ -12006,15 +11948,13 @@
       "indice_global": 340,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Área reservada para veículos do corpo diplomático",
-          "Parque de estacionamento para veículos da polícia",
-          "Parque de estacionamento para veículos de emergência"
-        ],
+        "Área reservada para veículos do corpo diplomático",
+        "Parque de estacionamento para veículos da polícia",
+        "Parque de estacionamento para veículos de emergência",
         "Parque de estacionamento para veículos do corpo diplomático"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos do corpo diplomático",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231783,
         "recurso": "drawable/g69",
@@ -12043,15 +11983,13 @@
       "indice_global": 341,
       "categoria": "informacao",
       "alternativas": [
+        "Parque de estacionamento para autocarros",
+        "Paragem de autocarros sem restrição de dias",
         "Paragem para autocarros em dias pares",
-        [
-          "Paragem para autocarros médios e mini-autocarros em dias ímpares",
-          "Parque de estacionamento para autocarros",
-          "Paragem de autocarros sem restrição de dias"
-        ]
+        "Paragem para autocarros médios e mini-autocarros em dias ímpares"
       ],
       "resposta_correcta_texto": "Paragem para autocarros em dias pares",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231785,
         "recurso": "drawable/g70",
@@ -12080,15 +12018,13 @@
       "indice_global": 342,
       "categoria": "informacao",
       "alternativas": [
+        "Paragem de autocarros sem restrição de dias",
         "Paragem para autocarros médios e mini-autocarros em dias ímpares",
-        [
-          "Paragem para autocarros em dias pares",
-          "Parque de estacionamento para autocarros médios e mini-autocarros",
-          "Paragem de autocarros sem restrição de dias"
-        ]
+        "Paragem para autocarros em dias pares",
+        "Parque de estacionamento para autocarros médios e mini-autocarros"
       ],
       "resposta_correcta_texto": "Paragem para autocarros médios e mini-autocarros em dias ímpares",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231786,
         "recurso": "drawable/g71",
@@ -12118,11 +12054,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Faixa reservada para veículos autorizados para o transporte de passageiros do lado esquerdo",
-        [
-          "Faixa reservada para veículos autorizados para o transporte de passageiros do lado direito",
-          "Área reservada para veículos autorizados para o transporte de passageiros",
-          "Parque de estacionamento para veículos autorizados para o transporte de passageiros"
-        ]
+        "Faixa reservada para veículos autorizados para o transporte de passageiros do lado direito",
+        "Área reservada para veículos autorizados para o transporte de passageiros",
+        "Parque de estacionamento para veículos autorizados para o transporte de passageiros"
       ],
       "resposta_correcta_texto": "Faixa reservada para veículos autorizados para o transporte de passageiros do lado esquerdo",
       "resposta_correcta_indice": 0,
@@ -12154,15 +12088,13 @@
       "indice_global": 344,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Faixa reservada para veículos autorizados para o transporte de passageiros do lado esquerdo",
-          "Área reservada para veículos autorizados para o transporte de passageiros",
-          "Parque de estacionamento para veículos autorizados para o transporte de passageiros"
-        ],
+        "Faixa reservada para veículos autorizados para o transporte de passageiros do lado esquerdo",
+        "Área reservada para veículos autorizados para o transporte de passageiros",
+        "Parque de estacionamento para veículos autorizados para o transporte de passageiros",
         "Faixa reservada para veículos autorizados para o transporte de passageiros do lado direito"
       ],
       "resposta_correcta_texto": "Faixa reservada para veículos autorizados para o transporte de passageiros do lado direito",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231788,
         "recurso": "drawable/g73",
@@ -12191,15 +12123,13 @@
       "indice_global": 345,
       "categoria": "informacao",
       "alternativas": [
+        "Fim da auto-estrada",
+        "Indicação de aproximação da saída da auto-estrada",
         "Auto-estrada",
-        [
-          "Via rápida",
-          "Fim da auto-estrada",
-          "Indicação de aproximação da saída da auto-estrada"
-        ]
+        "Via rápida"
       ],
       "resposta_correcta_texto": "Auto-estrada",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231789,
         "recurso": "drawable/g74",
@@ -12228,15 +12158,13 @@
       "indice_global": 346,
       "categoria": "informacao",
       "alternativas": [
+        "Indicação de aproximação da saída da auto-estrada",
         "Via rápida",
-        [
-          "Auto-estrada",
-          "Fim da via rápida",
-          "Indicação de aproximação da saída da auto-estrada"
-        ]
+        "Auto-estrada",
+        "Fim da via rápida"
       ],
       "resposta_correcta_texto": "Via rápida",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231790,
         "recurso": "drawable/g75",
@@ -12266,11 +12194,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Pré-sinalização de via sem saída à direita",
-        [
-          "Pré-sinalização de via sem saída à esquerda",
-          "Estrada sem saída",
-          "Fim da via sem saída"
-        ]
+        "Pré-sinalização de via sem saída à esquerda",
+        "Estrada sem saída",
+        "Fim da via sem saída"
       ],
       "resposta_correcta_texto": "Pré-sinalização de via sem saída à direita",
       "resposta_correcta_indice": 0,
@@ -12302,15 +12228,13 @@
       "indice_global": 348,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Pré-sinalização de via sem saída à direita",
-          "Pré-sinalização de via sem saída à esquerda",
-          "Passagem de peões"
-        ],
+        "Pré-sinalização de via sem saída à direita",
+        "Pré-sinalização de via sem saída à esquerda",
+        "Passagem de peões",
         "Estrada sem saída"
       ],
       "resposta_correcta_texto": "Estrada sem saída",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231793,
         "recurso": "drawable/g78",
@@ -12339,15 +12263,13 @@
       "indice_global": 349,
       "categoria": "informacao",
       "alternativas": [
+        "Estrada sem saída",
+        "Passagem de peões",
         "Pré-sinalização de via sem saída à esquerda",
-        [
-          "Pré-sinalização de via sem saída à direita",
-          "Estrada sem saída",
-          "Passagem de peões"
-        ]
+        "Pré-sinalização de via sem saída à direita"
       ],
       "resposta_correcta_texto": "Pré-sinalização de via sem saída à esquerda",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231792,
         "recurso": "drawable/g77",
@@ -12376,15 +12298,13 @@
       "indice_global": 350,
       "categoria": "informacao",
       "alternativas": [
+        "Passagem desnivelada para peões com rampa",
         "Passagem de peões",
-        [
-          "Passagem por qualquer dos lados",
-          "Via de sentido único",
-          "Passagem desnivelada para peões com rampa"
-        ]
+        "Passagem por qualquer dos lados",
+        "Via de sentido único"
       ],
       "resposta_correcta_texto": "Passagem de peões",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231794,
         "recurso": "drawable/g79",
@@ -12414,11 +12334,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Passagem por qualquer dos lados",
-        [
-          "Passagem de peões",
-          "Via de sentido único",
-          "Passagem desnivelada para peões com rampa"
-        ]
+        "Passagem de peões",
+        "Via de sentido único",
+        "Passagem desnivelada para peões com rampa"
       ],
       "resposta_correcta_texto": "Passagem por qualquer dos lados",
       "resposta_correcta_indice": 0,
@@ -12450,15 +12368,13 @@
       "indice_global": 352,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Indicação de aproximação da saída da auto-estrada a 200 m",
-          "Indicação de aproximação da saída da auto-estrada a 100 m",
-          "Indicação de aproximação da entrada da auto-estrada a 300 m"
-        ],
+        "Indicação de aproximação da saída da auto-estrada a 200 m",
+        "Indicação de aproximação da saída da auto-estrada a 100 m",
+        "Indicação de aproximação da entrada da auto-estrada a 300 m",
         "Indicação de aproximação da saída da auto-estrada a 300 m"
       ],
       "resposta_correcta_texto": "Indicação de aproximação da saída da auto-estrada a 300 m",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231797,
         "recurso": "drawable/g81",
@@ -12487,15 +12403,13 @@
       "indice_global": 353,
       "categoria": "informacao",
       "alternativas": [
+        "Indicação de aproximação da saída da auto-estrada a 100 m",
+        "Indicação de aproximação da entrada da auto-estrada a 200 m",
         "Indicação de aproximação da saída da auto-estrada a 200 m",
-        [
-          "Indicação de aproximação da saída da auto-estrada a 300 m",
-          "Indicação de aproximação da saída da auto-estrada a 100 m",
-          "Indicação de aproximação da entrada da auto-estrada a 200 m"
-        ]
+        "Indicação de aproximação da saída da auto-estrada a 300 m"
       ],
       "resposta_correcta_texto": "Indicação de aproximação da saída da auto-estrada a 200 m",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231798,
         "recurso": "drawable/g82",
@@ -12524,15 +12438,13 @@
       "indice_global": 354,
       "categoria": "informacao",
       "alternativas": [
+        "Indicação de aproximação da entrada da auto-estrada a 100 m",
         "Indicação de aproximação da saída da auto-estrada a 100 m",
-        [
-          "Indicação de aproximação da saída da auto-estrada a 200 m",
-          "Indicação de aproximação da saída da auto-estrada a 300 m",
-          "Indicação de aproximação da entrada da auto-estrada a 100 m"
-        ]
+        "Indicação de aproximação da saída da auto-estrada a 200 m",
+        "Indicação de aproximação da saída da auto-estrada a 300 m"
       ],
       "resposta_correcta_texto": "Indicação de aproximação da saída da auto-estrada a 100 m",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231799,
         "recurso": "drawable/g83",
@@ -12562,11 +12474,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Via de sentido único para a direita",
-        [
-          "Via de sentido único para a esquerda",
-          "Via de sentido único",
-          "Via de sentido duplo"
-        ]
+        "Via de sentido único para a esquerda",
+        "Via de sentido único",
+        "Via de sentido duplo"
       ],
       "resposta_correcta_texto": "Via de sentido único para a direita",
       "resposta_correcta_indice": 0,
@@ -12598,15 +12508,13 @@
       "indice_global": 356,
       "categoria": "informacao",
       "alternativas": [
-        [
-          "Via de sentido único para a direita",
-          "Via de sentido único",
-          "Via de sentido duplo"
-        ],
+        "Via de sentido único para a direita",
+        "Via de sentido único",
+        "Via de sentido duplo",
         "Via de sentido único para a esquerda"
       ],
       "resposta_correcta_texto": "Via de sentido único para a esquerda",
-      "resposta_correcta_indice": 1,
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131231801,
         "recurso": "drawable/g85",
@@ -12635,15 +12543,13 @@
       "indice_global": 357,
       "categoria": "informacao",
       "alternativas": [
+        "Via de sentido único para a esquerda",
+        "Via de sentido duplo",
         "Via de sentido único",
-        [
-          "Via de sentido único para a direita",
-          "Via de sentido único para a esquerda",
-          "Via de sentido duplo"
-        ]
+        "Via de sentido único para a direita"
       ],
       "resposta_correcta_texto": "Via de sentido único",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131231802,
         "recurso": "drawable/g86",
@@ -12672,15 +12578,13 @@
       "indice_global": 358,
       "categoria": "informacao",
       "alternativas": [
+        "Fim da estrada com dupla faixa",
         "Fim da auto-estrada",
-        [
-          "Auto-estrada",
-          "Fim da via rápida",
-          "Fim da estrada com dupla faixa"
-        ]
+        "Auto-estrada",
+        "Fim da via rápida"
       ],
       "resposta_correcta_texto": "Fim da auto-estrada",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_indice": 1,
       "imagem": {
         "recurso_id": 2131231803,
         "recurso": "drawable/g87",
