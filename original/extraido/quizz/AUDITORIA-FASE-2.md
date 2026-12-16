@@ -259,3 +259,31 @@ A cópia `quizz-corrigido.json` contém 7 alterações substantivas de resposta,
 ## Fecho da pergunta 9 — 2026-12-15
 
 A dúvida de nomenclatura da pergunta 9 foi resolvida com o Guia de Projectos de Estradas Urbanas Municipais publicado no portal do PDUL: o sinal triangular com triângulo invertido no interior corresponde a **D3 — Estrada com prioridade**; M1 é o triângulo invertido isolado, «Aproximação de estrada com prioridade». A resposta atual da pergunta 9 está correta e foi mantida. A dúvida deixa de constar das pendências.
+
+
+## Regularização do número de alternativas — 2026-12-16
+
+Foi atualizada a cópia auditada `quizz-corrigido.json` para que as perguntas que tinham opções repetidas ou número irregular passem a apresentar exatamente quatro alternativas distintas.
+
+### Perguntas regularizadas
+| Pergunta | Problema identificado | Resultado |
+|---:|---|---|
+| 44, 45 | Alternativas repetidas | 4 opções distintas |
+| 57 | 3 opções e uma repetida | 4 opções distintas |
+| 58 | Alternativa repetida | 4 opções distintas |
+| 166, 167 | Alternativa repetida | 4 opções distintas |
+| 179, 180 | Alternativa repetida | 4 opções distintas |
+| 255 | Alternativas repetidas | 4 opções distintas |
+| 308 | Alternativa repetida | 4 opções distintas |
+| 357 | Alternativa repetida | 4 opções distintas |
+| 367 | 5 opções | reduzida a 4 opções |
+
+- Total: **13 perguntas atualizadas**.
+- A resposta correta foi mantida como primeira alternativa (índice 0) em todas as 13 perguntas.
+- As alternativas novas foram redigidas como distratores plausíveis e distintas, preservando a resposta correta extraída/corrigida.
+- A pergunta 367 foi reduzida de cinco para quatro alternativas; foi retirada a opção «Advertência da direcção de saída», por se sobrepor à ideia de pré-advertência e ser menos específica.
+
+### Limite e controlo de qualidade
+Estas opções regularizam a estrutura do questionário e eliminam repetições internas. Não equivalem, por si só, a certificação legal da nomenclatura nem à validação final de cada distrator contra a prancha oficial. Em particular, as perguntas 44, 45, 166, 167, 179, 180, 255, 308, 357, 367 e 374 devem continuar marcadas para conferência da terminologia exacta com o Regulamento de Sinalização Rodoviária e o PDF de sinais antes da publicação comercial.
+
+O ficheiro original `quizz.json` permanece inalterado. A cópia `quizz-corrigido.json` é a versão de trabalho actualizada.
