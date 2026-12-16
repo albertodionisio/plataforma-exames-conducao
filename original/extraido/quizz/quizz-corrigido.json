@@ -5782,9 +5782,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Pista obrigatória para peões",
-        "Faixa obrigatória para pessoas",
-        "Pista obrigatória para pessoas",
-        "Faixa destinado ao transito de peões"
+        "Pista obrigatória para velocípedes",
+        "Pista obrigatória para velocípedes e peões",
+        "Pista obrigatória para cavaleiros"
       ],
       "resposta_correcta_texto": "Pista obrigatória para peões",
       "resposta_correcta_indice": 0,
