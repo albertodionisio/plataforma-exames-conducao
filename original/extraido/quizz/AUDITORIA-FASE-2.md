@@ -608,3 +608,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro IV, sinai
 | 79 | D73 — Projecção de gravilhas | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Fecho da categoria Perigo — perguntas 80 a 89 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro IV (D74–D79) e o quadro de sinais complementares de perigo (D'1–D'8) do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 80 | D74 — Veículos de tracção manual | Imagem e resposta correspondem |
+| 81 | D75–D77 — Aproximação de passagem de nível | Imagem e resposta correspondem |
+| 82 | D78 — Local de passagem de nível sem guarda | Imagem e resposta correspondem |
+| 83 | D79 — Local de passagem de nível sem guarda com duas ou mais vias | Imagem e resposta correspondem |
+| 84 | D'1 — Baia indicadora de direcção à esquerda | Imagem e resposta correspondem |
+| 85 | D'2 — Baia indicadora de direcção à direita | Imagem e resposta correspondem |
+| 86 | D'3/D'4 — Baia direccional para a direita | Imagem e resposta correspondem após correcção anterior |
+| 87 | D'5/D'6 — Baia direccional para a esquerda | Imagem e resposta correspondem após correcção anterior |
+| 88 | D'7 — Baia direccional para balizamento de ponto de convergência | Imagem e resposta correspondem |
+| 89 | D'8 — Baia direccional para balizamento de ponto de divergência | Imagem e resposta correspondem |
+
+**Resultado da categoria Perigo:** perguntas 7–89, total de 83/83, imagens abertas e cotejadas com as pranchas correspondentes. Não foram encontradas novas divergências de resposta neste lote. A categoria fica concluída nesta revisão visual.
