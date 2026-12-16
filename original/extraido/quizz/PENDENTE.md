@@ -1,0 +1,25 @@
+# PENDENTE — Quiz de Sinais
+
+Este ficheiro acompanha apenas o banco do Quiz de Sinais extraído do APK original. A extração `quizz.json` é imutável; todas as correcções devem ficar em `quizz-corrigido.json`, com evidência registada em `AUDITORIA-FASE-2.md` e `INSPECAO-VISUAL-416-IMAGENS.md`.
+
+## QUIZ-001 — Validação integral das 417 perguntas do Quiz de Sinais
+
+- **Estado:** EM CURSO — ChatGPT — 2026-12-16 — ficheiros: `quizz-corrigido.json`, `AUDITORIA-FASE-2.md`, `INSPECAO-VISUAL-416-IMAGENS.md`, `PROPOSTAS-CORRECAO.json`.
+- **Objectivo:** deixar as 417 perguntas com quatro alternativas distintas, uma única resposta correcta, chave coerente com a imagem e nomenclatura conforme as legendas do PDF de sinais.
+- **Concluído:** extracção estrutural de 417 registos; inspecção visual registada das 416 imagens existentes; categoria Agente regulador (1–6) confrontada; correcções de resposta 52, 53, 86, 87, 200, 202, 203 e 308; normalização textual 314; categoria 417 atribuída; 13 perguntas (44, 45, 57, 58, 166, 167, 179, 180, 255, 308, 357, 367, 374) regularizadas/revistas contra as pranchas do PDF.
+- **Estado estrutural actual:** 417 perguntas; quatro alternativas distintas em cada registo; texto e índice da resposta coerentes; todas as categorias preenchidas; pergunta 223 continua sem imagem.
+- **Por fazer:**
+  1. Recuperar a imagem original da pergunta 223 a partir do APK original, sem usar uma imagem aproximada.
+  2. Continuar a revisão semântica/legal das respostas e dos distratores, por categoria, confrontando cada imagem com a legenda exacta no PDF.
+  3. Rever as alternativas das perguntas já regularizadas para garantir que cada conjunto tem apenas uma resposta defensável e que os distratores não são ambíguos.
+  4. Executar validação automática específica da cópia auditada e registar o resultado.
+  5. Só depois de concluir a validação do banco, preparar a integração no Quiz de Sinais da plataforma; não alterar agora o código da interface nem substituir a extração original.
+- **Bloqueio conhecido:** o APK original está guardado em `original/Codigo_e_Sinais_de_Transito_1_1.apk`, mas o conector de leitura não consegue transferir o binário devido ao limite de tamanho. A pergunta 223 não pode ser preenchida por suposição.
+- **Critério de conclusão:** 417/417 perguntas verificadas; quatro alternativas distintas; uma resposta correcta confirmada por sinal/fonte; imagem recuperada ou caso explicitamente resolvido por evidência da fonte; teste automatizado aprovado; relatórios e histórico actualizados. Qualquer caso sem evidência suficiente permanece explicitamente bloqueado e impede declarar a validação integral concluída.
+
+## Regras de preservação
+
+- Nunca editar `quizz.json` (extração original do APK).
+- Não inventar imagem, legenda, resposta ou alternativa para resolver uma lacuna.
+- Não declarar validação jurídica oficial: o PDF do projecto é referência visual; dúvidas normativas devem ser assinaladas para confirmação profissional/INATRO.
+- Não integrar no app antes de a cópia auditada passar a validação de conteúdo e de estrutura.
