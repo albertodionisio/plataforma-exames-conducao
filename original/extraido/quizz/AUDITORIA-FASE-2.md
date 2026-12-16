@@ -422,3 +422,16 @@ As imagens extraídas foram abertas e comparadas com o Quadro II do PDF `sinais 
 As cinco imagens das perguntas 150–154 foram abertas e comparadas com as legendas E62–E66 do PDF. **5/5 imagens correspondem à resposta identificada.** As respostas foram mantidas.
 
 **Categoria Proibição concluída nesta revisão: 65/65 perguntas (90–154).** A conclusão refere-se ao confronto visual das imagens e às correcções de nomenclatura, valores e distratores registadas nas secções anteriores; não constitui certificação jurídica oficial.
+
+
+## Início da categoria «Obrigação» — perguntas 155 a 174 — 2026-12-16
+
+As 20 imagens das perguntas 155–174 foram abertas e confrontadas com as legendas F1–F20 do Quadro VI do PDF. **20/20 imagens correspondem à resposta identificada.**
+
+Correcções:
+- Q155: valor do sinal F1 preenchido para **50 km/h**.
+- Q156: valor do sinal F2 preenchido para **10 t** e formulação normalizada para «Via obrigatória para veículos de peso total de 10 t».
+- Q164: correcção gramatical para «Sentidos obrigatórios possíveis», conforme F10.
+- Q173–174: valor do sinal F19/F20 preenchido para **10 t**, mantendo «peso total não superior a 10 t» e a respectiva indicação de fim.
+
+As restantes respostas foram mantidas. Referências: F1–F20, páginas 31–33 do PDF de sinais.
