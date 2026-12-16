@@ -6901,12 +6901,12 @@
       "indice_global": 196,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória para animais",
-        "Via obrigatória para gados",
-        "Via obrigatória para veículos de tracção animal",
-        "Existência de animais na via"
+        "Pista obrigatória para animais",
+        "Pista obrigatória para cavalos",
+        "Pista obrigatória para veículos de tracção animal",
+        "Pista obrigatória para velocípedes"
       ],
-      "resposta_correcta_texto": "Via obrigatória para animais",
+      "resposta_correcta_texto": "Pista obrigatória para animais",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231687,
@@ -6936,12 +6936,12 @@
       "indice_global": 197,
       "categoria": "obrigacao",
       "alternativas": [
-        "Fim da via obrigatória para animais",
-        "Fim da via obrigatória para gados",
-        "Fim da via obrigatória para veículos de tracção animal",
-        "Fim da existência de animais na via"
+        "Fim da pista obrigatória para animais",
+        "Fim da pista obrigatória para cavalos",
+        "Fim da pista obrigatória para veículos de tracção animal",
+        "Fim da pista obrigatória para velocípedes"
       ],
-      "resposta_correcta_texto": "Fim da via obrigatória para animais",
+      "resposta_correcta_texto": "Fim da pista obrigatória para animais",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231688,
@@ -7043,12 +7043,12 @@
       "indice_global": 200,
       "categoria": "obrigacao",
       "alternativas": [
+        "Via para portagem",
         "Via obrigatória para táxis",
-        "Via obrigatória para automóveis ligeiros",
-        "Via obrigatória para todo tipo de automóveis",
-        "Via obrigatória para automóveis ligeiros de mercadoria"
+        "Via obrigatória para veículos de tracção animal",
+        "Via obrigatória para autocarros de excursão"
       ],
-      "resposta_correcta_texto": "Via obrigatória para táxis",
+      "resposta_correcta_texto": "Via para portagem",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231691,
@@ -7152,12 +7152,12 @@
       "indice_global": 203,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória para peões e velocípedes",
-        "Via obrigatória para peões e bicicletas",
-        "Via obrigatória para velocípedes e pessoas",
-        "Via obrigatória para bicicletas e pessoas"
+        "Pistas obrigatórias para peões e velocípedes",
+        "Pistas obrigatórias para velocípedes e peões",
+        "Pista obrigatória partilhada para peões e velocípedes",
+        "Pista obrigatória apenas para peões"
       ],
-      "resposta_correcta_texto": "Via obrigatória para peões e velocípedes",
+      "resposta_correcta_texto": "Pistas obrigatórias para peões e velocípedes",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231695,
@@ -7187,12 +7187,12 @@
       "indice_global": 204,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória para velocípedes e peões",
-        "Via obrigatória para peões e velocípedes",
-        "Via obrigatória para peões e bicicletas",
-        "Via obrigatória para bicicletas e pessoas"
+        "Pistas obrigatórias para velocípedes e peões",
+        "Pistas obrigatórias para peões e velocípedes",
+        "Pista obrigatória partilhada para peões e velocípedes",
+        "Pista obrigatória apenas para velocípedes"
       ],
-      "resposta_correcta_texto": "Via obrigatória para velocípedes e peões",
+      "resposta_correcta_texto": "Pistas obrigatórias para velocípedes e peões",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231696,
@@ -7292,12 +7292,12 @@
       "indice_global": 207,
       "categoria": "obrigacao",
       "alternativas": [
-        "Pista obrigatória para Requeixo",
+        "Pista obrigatória para riquixó",
         "Pista obrigatória para veículos de tracção manual",
-        "Pista obrigatória para veículos anormais",
-        "Pista obrigatória para veículos presidenciais"
+        "Pista obrigatória para veículos de tracção animal",
+        "Pista obrigatória para velocípedes"
       ],
-      "resposta_correcta_texto": "Pista obrigatória para Requeixo",
+      "resposta_correcta_texto": "Pista obrigatória para riquixó",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231699,
