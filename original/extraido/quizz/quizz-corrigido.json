@@ -232,9 +232,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Sinalização luminosa",
-        "Semáforo",
-        "Sinalização luminosa de semáforo",
-        "Paragem obrigatória no semáforo"
+        "Paragem obrigatória no cruzamento ou entroncamento",
+        "Estrada com prioridade",
+        "Passagem de peões"
       ],
       "resposta_correcta_texto": "Sinalização luminosa",
       "resposta_correcta_indice": 0,
@@ -653,8 +653,8 @@
       "alternativas": [
         "Subida de inclinação acentuada",
         "Descida de inclinação acentuada",
-        "Subida á direita",
-        "Descida á retaguarda"
+        "Subida de inclinação moderada",
+        "Descida de inclinação moderada"
       ],
       "resposta_correcta_texto": "Subida de inclinação acentuada",
       "resposta_correcta_indice": 0,
@@ -688,8 +688,8 @@
       "alternativas": [
         "Descida de inclinação acentuada",
         "Subida de inclinação acentuada",
-        "Descida á direita",
-        "Subida á retaguarda"
+        "Descida de inclinação moderada",
+        "Subida de inclinação moderada"
       ],
       "resposta_correcta_texto": "Descida de inclinação acentuada",
       "resposta_correcta_indice": 0,
