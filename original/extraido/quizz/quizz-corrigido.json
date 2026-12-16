@@ -9633,12 +9633,12 @@
       "indice_global": 274,
       "categoria": "informacao",
       "alternativas": [
-        "Faixa reservada para autocarros do lado esquerdo ",
+        "Faixa reservada para autocarros do lado esquerdo",
         "Faixa reservada para autocarros do lado direito",
-        "Parque reservado para mini-autocarros do lado esquerdo ",
-        "Parque reservado para autocarros do lado direito "
+        "Parque reservado para mini-autocarros do lado esquerdo",
+        "Parque reservado para autocarros do lado direito"
       ],
-      "resposta_correcta_texto": "Faixa reservada para autocarros do lado esquerdo ",
+      "resposta_correcta_texto": "Faixa reservada para autocarros do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231740,
@@ -9668,12 +9668,12 @@
       "indice_global": 275,
       "categoria": "informacao",
       "alternativas": [
-        "Início faixa reservada para autocarros do lado esquerdo ",
+        "Início faixa reservada para autocarros do lado esquerdo",
         "Fim da faixa reservada para autocarros do lado direito",
-        "Parque reservado para mini-autocarros do lado esquerdo ",
-        "Parque reservado para autocarros do lado direito "
+        "Parque reservado para mini-autocarros do lado esquerdo",
+        "Parque reservado para autocarros do lado direito"
       ],
-      "resposta_correcta_texto": "Início faixa reservada para autocarros do lado esquerdo ",
+      "resposta_correcta_texto": "Início faixa reservada para autocarros do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231751,
@@ -9703,12 +9703,12 @@
       "indice_global": 276,
       "categoria": "informacao",
       "alternativas": [
-        "Pista reservada para velocípedes do lado esquerdo ",
-        "Pista reservada para velocípedes do lado direito ",
-        "Pista reservada para bicicletas do lado direito ",
-        "Pista reservada para bicicletas do lado esquerdo "
+        "Pista reservada para velocípedes do lado esquerdo",
+        "Pista reservada para velocípedes do lado direito",
+        "Pista reservada para bicicletas do lado direito",
+        "Pista reservada para bicicletas do lado esquerdo"
       ],
-      "resposta_correcta_texto": "Pista reservada para velocípedes do lado esquerdo ",
+      "resposta_correcta_texto": "Pista reservada para velocípedes do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231762,
@@ -9740,8 +9740,8 @@
       "alternativas": [
         "Parque de estacionamento para velocípedes",
         "Parque de estacionamento para bicicletas",
-        "Área reservada para velocípedes ",
-        "Área de estacionamento para velocípedes "
+        "Área reservada para velocípedes",
+        "Área de estacionamento para velocípedes"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para velocípedes",
       "resposta_correcta_indice": 0,
@@ -9773,12 +9773,12 @@
       "indice_global": 278,
       "categoria": "informacao",
       "alternativas": [
-        "Parque de estacionamento ",
-        "Área de estacionamento ",
-        "Área de paragem ",
-        "Faixa de estacionamento "
+        "Parque de estacionamento",
+        "Área de estacionamento",
+        "Área de paragem",
+        "Faixa de estacionamento"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento ",
+      "resposta_correcta_texto": "Parque de estacionamento",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231784,
@@ -9808,12 +9808,12 @@
       "indice_global": 279,
       "categoria": "informacao",
       "alternativas": [
-        "Parque de estacionamento limitado ",
+        "Parque de estacionamento limitado",
         "Parque de estacionamento condicionado",
-        "Área de estacionamento limitado ",
-        "Área de estacionamento condicionado "
+        "Área de estacionamento limitado",
+        "Área de estacionamento condicionado"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento limitado ",
+      "resposta_correcta_texto": "Parque de estacionamento limitado",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231795,
@@ -9843,12 +9843,12 @@
       "indice_global": 280,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para motociclos ",
-        "Área reservada para motociclos com carro ",
-        "Área reservada para velocípedes ",
-        "Área reservada para bicicletas motorizadas "
+        "Área reservada para motociclos",
+        "Área reservada para motociclos com carro",
+        "Área reservada para velocípedes",
+        "Área reservada para bicicletas motorizadas"
       ],
-      "resposta_correcta_texto": "Área reservada para motociclos ",
+      "resposta_correcta_texto": "Área reservada para motociclos",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231805,
