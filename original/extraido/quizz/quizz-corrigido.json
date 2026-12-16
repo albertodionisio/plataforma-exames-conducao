@@ -8933,12 +8933,12 @@
       "indice_global": 254,
       "categoria": "combinados",
       "alternativas": [
-        "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
-        "Sentido obrigatório para veículos de mercadorias com peso inferior a...t",
-        "Sentido obrigatório para veículos de passageiros com peso superior a...t",
-        "Sentido obrigatório para veículos de mercadorias com peso igual ou inferior a...t"
+        "Sentido obrigatório em frente para veículos de mercadorias com peso total superior a 10 t.",
+        "Sentido obrigatório em frente para veículos de mercadorias com peso total inferior a 10 t.",
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso total superior a 10 t.",
+        "Sentido obrigatório à direita para veículos de mercadorias com peso total superior a 10 t."
       ],
-      "resposta_correcta_texto": "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
+      "resposta_correcta_texto": "Sentido obrigatório em frente para veículos de mercadorias com peso total superior a 10 t.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231980,
@@ -8968,12 +8968,12 @@
       "indice_global": 255,
       "categoria": "combinados",
       "alternativas": [
-        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a...t",
-        "Sentido obrigatório à direita para veículos de mercadorias com peso superior a...t",
-        "Sentido obrigatório à direita para veículos de pesados com peso superior a...t ",
-        "Sentido obrigatório à esquerda para veículos de pesados com peso superior a...t "
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso total superior a 10 t.",
+        "Sentido obrigatório à direita para veículos de mercadorias com peso total superior a 10 t.",
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso total inferior a 10 t.",
+        "Sentido obrigatório à esquerda para veículos de passageiros com peso total superior a 10 t."
       ],
-      "resposta_correcta_texto": "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a...t",
+      "resposta_correcta_texto": "Sentido obrigatório à esquerda para veículos de mercadorias com peso total superior a 10 t.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231981,
@@ -9003,12 +9003,12 @@
       "indice_global": 256,
       "categoria": "combinados",
       "alternativas": [
-        "Sentido obrigatório para a direita das... às...",
-        "Sentido para a direita das... às...",
-        "Sentido obrigatório das... às...",
-        "Sentido obrigatório para a esquerda das... às..."
+        "Sentido obrigatório para a direita das 06:30 às 09:00 e das 16:00 às 20:00.",
+        "Sentido obrigatório para a esquerda das 06:30 às 09:00 e das 16:00 às 20:00.",
+        "Sentido obrigatório para a direita durante todo o dia.",
+        "Sentido proibido para a direita das 06:30 às 09:00 e das 16:00 às 20:00."
       ],
-      "resposta_correcta_texto": "Sentido obrigatório para a direita das... às...",
+      "resposta_correcta_texto": "Sentido obrigatório para a direita das 06:30 às 09:00 e das 16:00 às 20:00.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231982,
@@ -9038,12 +9038,12 @@
       "indice_global": 257,
       "categoria": "combinados",
       "alternativas": [
-        "Obrigação de circular a velocidade mínima de... Km/h a veículos de mercadoria",
-        "Obrigação de circular a velocidade máxima de... Km/h a veículos de pesados de mercadoria",
-        "Obrigação de circular a velocidade mínima de... Km/h a veículos de pesados",
-        "Obrigação de circular a velocidade mínima de... Km/h"
+        "Obrigação de circular a uma velocidade mínima de 50 km/h para veículos de mercadorias.",
+        "Obrigação de circular a uma velocidade máxima de 50 km/h para veículos de mercadorias.",
+        "Obrigação de circular a uma velocidade mínima de 50 km/h para todos os veículos.",
+        "Obrigação de circular a uma velocidade mínima de 50 km/h para veículos de passageiros."
       ],
-      "resposta_correcta_texto": "Obrigação de circular a velocidade mínima de... Km/h a veículos de mercadoria",
+      "resposta_correcta_texto": "Obrigação de circular a uma velocidade mínima de 50 km/h para veículos de mercadorias.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231983,
