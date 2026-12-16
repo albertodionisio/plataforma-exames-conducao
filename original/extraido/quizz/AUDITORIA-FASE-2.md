@@ -668,3 +668,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais
 | 109 | E20 — Trânsito proibido a veículos de peso total superior a 12 t | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Proibição — perguntas 110 a 119 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais E21 a E30 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 110 | E21 — Trânsito proibido a veículos de comprimento superior a 15 m | Imagem e resposta correspondem |
+| 111 | E22 — Trânsito proibido a veículos de largura superior a 2 m | Imagem e resposta correspondem |
+| 112 | E23 — Trânsito proibido a veículos de altura superior a 4,42 m | Imagem e resposta correspondem |
+| 113 | E24 — Proibição de sinais sonoros | Imagem e resposta correspondem |
+| 114 | E25 — Fim de proibição de sinais sonoros | Imagem e resposta correspondem |
+| 115 | E26 — Proibição de voltar à esquerda | Imagem e resposta correspondem |
+| 116 | E27 — Proibição de voltar à direita | Imagem e resposta correspondem |
+| 117 | E28 — Proibição de inversão do sentido de marcha | Imagem e resposta correspondem |
+| 118 | E29 — Proibição de mudar de direcção para a esquerda | Imagem e resposta correspondem |
+| 119 | E30 — Proibição de mudar de direcção para a direita | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
