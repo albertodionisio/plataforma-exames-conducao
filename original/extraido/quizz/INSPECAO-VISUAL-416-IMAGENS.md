@@ -144,3 +144,15 @@ As 20 imagens das perguntas 51–70 foram abertas e comparadas com as legendas D
 Foram melhorados os distratores das perguntas 56 e 65–70, substituindo formulações vagas ou pouco naturais por designações concretas de sinais próximos constantes do mesmo quadro (sentido único, lomba, depressão, tractor agrícola, passagem de nível, túnel, congestionamento e cruzamentos). A nomenclatura «Tractor agrícola» foi alinhada com a legenda do PDF.
 
 As restantes respostas e opções foram mantidas. Referências: D45–D64, páginas 24–25 do PDF.
+
+
+## Fecho da categoria «Perigo» — perguntas 71 a 89 — 2026-12-16
+
+As 19 imagens das perguntas 71–89 foram abertas individualmente e comparadas com as legendas D65–D79 e A'1–A'9 do PDF. **19/19 imagens correspondem à resposta identificada.** Não foi encontrada inversão da chave nesta amostra.
+
+Foram melhorados os distratores:
+- Q71: opções vagas substituídas por restrições concretas de altura, largura, comprimento e peso por eixo.
+- Q79: distratores substituídos por outros perigos rodoviários específicos (queda de pedras e pavimento escorregadio).
+- Q80: removidos sinónimos de «tracção manual» e usadas categorias distintas de veículos.
+
+As restantes respostas e opções foram mantidas. Referências: D65–D79 e D'1–D'9, páginas 25–26 do PDF.
