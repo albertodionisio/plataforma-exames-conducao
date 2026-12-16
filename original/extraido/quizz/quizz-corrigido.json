@@ -5431,12 +5431,12 @@
       "indice_global": 154,
       "categoria": "obrigacao",
       "alternativas": [
-        "Obrigação de circular a velocidade mínima de...Km/h ",
-        "Obrigação de circular a velocidade máxima de...Km/h ",
-        "Obrigação de circular a velocidade igual a...Km/h ",
-        "Faixa destinada ao trânsito de veículos numa velocidade não superior a 50 Km/h "
+        "Obrigação de circular a velocidade mínima de 50 km/h",
+        "Obrigação de circular a velocidade máxima de 50 km/h",
+        "Proibição de exceder a velocidade de 50 km/h",
+        "Fim da obrigação de circular à velocidade mínima de 50 km/h"
       ],
-      "resposta_correcta_texto": "Obrigação de circular a velocidade mínima de...Km/h ",
+      "resposta_correcta_texto": "Obrigação de circular a velocidade mínima de 50 km/h",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231650,
@@ -5466,12 +5466,12 @@
       "indice_global": 155,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatório para veículos de peso total de...t ",
-        "Via obrigatório para veículos de peso bruto inferior a...t ",
-        "Via obrigatório para veículos de peso por eixo total de...t ",
-        "Via obrigatório para veículos de peso inferior a...t "
+        "Via obrigatória para veículos de peso total de 10 t",
+        "Via obrigatória para veículos de peso total superior a 10 t",
+        "Via obrigatória para veículos de peso por eixo de 10 t",
+        "Via obrigatória para veículos de mercadorias de peso total de 10 t"
       ],
-      "resposta_correcta_texto": "Via obrigatório para veículos de peso total de...t ",
+      "resposta_correcta_texto": "Via obrigatória para veículos de peso total de 10 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231661,
@@ -5746,12 +5746,12 @@
       "indice_global": 163,
       "categoria": "obrigacao",
       "alternativas": [
-        "Sentido obrigatórios possíveis",
-        "Sentidos temporários possíveis",
-        "Obrigatório de seguir a esquerda ou a direita caso queira inverter o sentido de marcha",
-        "Sentido obrigatório para quem deseja virar a esquerda"
+        "Sentidos obrigatórios possíveis",
+        "Sentido obrigatório para a esquerda",
+        "Sentido obrigatório para a direita",
+        "Sentido obrigatório para a frente"
       ],
-      "resposta_correcta_texto": "Sentido obrigatórios possíveis",
+      "resposta_correcta_texto": "Sentidos obrigatórios possíveis",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231651,
@@ -6061,12 +6061,12 @@
       "indice_global": 172,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória para veículos de mercadorias de peso total não superior a...t",
-        "Via obrigatória para veículos de mercadorias de peso total superior a...t",
-        "Via obrigatória para veículos pesados de peso total não superior a...t",
-        "Via obrigatória para veículos pesados de peso total superior a...t"
+        "Via obrigatória para veículos de mercadorias de peso total não superior a 10 t",
+        "Via obrigatória para veículos de mercadorias de peso total superior a 10 t",
+        "Via obrigatória para veículos de mercadorias de peso por eixo não superior a 10 t",
+        "Via obrigatória para veículos de mercadorias de peso total não superior a 12 t"
       ],
-      "resposta_correcta_texto": "Via obrigatória para veículos de mercadorias de peso total não superior a...t",
+      "resposta_correcta_texto": "Via obrigatória para veículos de mercadorias de peso total não superior a 10 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231660,
@@ -6096,12 +6096,12 @@
       "indice_global": 173,
       "categoria": "obrigacao",
       "alternativas": [
-        "Fim da Via obrigatória para veículos de mercadorias de peso total não superior a...t",
-        "Fim da Via obrigatória para veículos de mercadorias de peso total superior a...t",
-        "Fim da Via obrigatória para veículos pesados de peso total não superior a...t",
-        "Fim da Via obrigatória para veículos pesados de peso total superior a...t"
+        "Fim da via obrigatória para veículos de mercadorias de peso total não superior a 10 t",
+        "Fim da via obrigatória para veículos de mercadorias de peso total superior a 10 t",
+        "Fim da via obrigatória para veículos de mercadorias de peso por eixo não superior a 10 t",
+        "Fim da via obrigatória para veículos de mercadorias de peso total não superior a 12 t"
       ],
-      "resposta_correcta_texto": "Fim da Via obrigatória para veículos de mercadorias de peso total não superior a...t",
+      "resposta_correcta_texto": "Fim da via obrigatória para veículos de mercadorias de peso total não superior a 10 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231662,
