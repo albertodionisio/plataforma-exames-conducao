@@ -529,3 +529,20 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro IV, sinai
 | 23 | D17 — Passagem estreita | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Perigo — perguntas 7 a 13 — 2026-12-16
+
+As sete imagens foram abertas individualmente e comparadas com o Quadro IV, sinais D1 a D7 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 7 | D1 — Sinalização luminosa | Imagem e resposta correspondem |
+| 8 | D2 — Paragem obrigatória no cruzamento ou entroncamento | Imagem e resposta correspondem |
+| 9 | D3 — Estrada com prioridade | Imagem e resposta correspondem |
+| 10 | D4 — Passagem de peões | Imagem e resposta correspondem |
+| 11 | D5 — Travessia de peões | Imagem e resposta correspondem |
+| 12 | D6 — Crianças | Imagem e resposta correspondem |
+| 13 | D7 — Ciclistas | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
