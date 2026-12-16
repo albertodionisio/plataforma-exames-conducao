@@ -1076,3 +1076,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VII, sina
 | 301 | G29 — Início de faixa reservada para autocarros e autocarros médios do lado esquerdo | Resposta corrigida: início de faixa |
 
 Foram corrigidas seis respostas que não correspondiam ao pictograma/legenda: 294, 295, 296, 297, 300 e 301. As quatro opções foram reformuladas em cada uma, mantendo a resposta certa na primeira posição.
+
+
+## Continuação da categoria Informação — perguntas 302 a 311 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VII, sinais G30 a G39 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 302 | G30 — Área reservada para qualquer tipo de autocarro | Imagem e resposta correspondem |
+| 303 | G31 — Parque de estacionamento para qualquer tipo de autocarro | Resposta corrigida: o sinal contém «P» |
+| 304 | G32 — Faixa reservada para qualquer tipo de autocarro do lado esquerdo | Resposta corrigida: faixa existente, não início |
+| 305 | G33 — Início de faixa reservada para qualquer tipo de autocarro do lado esquerdo | Resposta corrigida: início da faixa |
+| 306 | G34 — Faixa reservada para veículos de maior tonelagem do lado esquerdo | Imagem e resposta correspondem |
+| 307 | G35 — Início de faixa reservada para veículos de maior tonelagem do lado esquerdo | Imagem e resposta correspondem |
+| 308 | G36 — Área reservada para trens | Imagem e resposta correspondem |
+| 309 | G37 — Faixa reservada para trens do lado esquerdo | Resposta corrigida: faixa existente, não início |
+| 310 | G38 — Início de faixa reservada para trens do lado esquerdo | Resposta corrigida: início da faixa |
+| 311 | G39 — Paragem para trens | Resposta corrigida: a imagem é um sinal de paragem, não área reservada para autocarros e trens |
+
+Foram corrigidas seis respostas (303, 304, 305, 309, 310 e 311), com quatro alternativas distintas e correspondentes aos pictogramas.
