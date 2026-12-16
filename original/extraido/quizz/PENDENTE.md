@@ -39,3 +39,13 @@ Este ficheiro acompanha apenas a auditoria do banco do Quiz de Sinais extraído 
 - Não inventar imagens, legendas, respostas ou alternativas.
 - O PDF do projecto é referência de correspondência visual; não constitui certificação jurídica independente pelo INATRO.
 - Não integrar no app antes da conclusão da auditoria de conteúdo e estrutura.
+
+## Actualização técnica — 16-12-2026 (auditoria binária)
+
+- Foi criada a ferramenta `tools/auditar_quiz_sinais_binarios.py`, que verifica o recurso Android `drawable/l14` no APK original e renderiza as 69 páginas do PDF de sinais para contacto visual e ampliação.
+- Foi criado o workflow `.github/workflows/auditar-quiz-sinais-binarios.yml`, configurado para executar na `main` por execução manual ou por alteração dos próprios ficheiros de auditoria.
+- Estes ficheiros não alteram `quizz.json`, `quizz-corrigido.json`, o APK original nem o PDF original. Os resultados são publicados como artefacto temporário durante 14 dias.
+- **Execução ainda necessária:** abrir GitHub → Actions → “Auditar binários do Quiz de Sinais” → Run workflow → branch `main`. A ligação GitHub disponível nesta sessão permite criar e consultar ficheiros, mas não iniciar directamente uma execução manual; os commits via integração também não iniciaram este workflow.
+- Após a execução, inspeccionar a folha de contacto das 69 páginas e as páginas individuais para localizar L14; confirmar se o recurso `l14` existe no APK e, se existir, recuperar o ficheiro original. Só depois actualizar a associação de Q223 na cópia corrigida.
+- **Estado:** ferramenta e workflow preparados; extracção binária e recuperação de Q223 continuam pendentes.
+
