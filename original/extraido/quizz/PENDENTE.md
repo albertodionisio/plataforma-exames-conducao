@@ -4,13 +4,13 @@ Este ficheiro acompanha apenas o banco do Quiz de Sinais extraído do APK origin
 
 ## QUIZ-001 — Validação integral das 417 perguntas do Quiz de Sinais
 
-- **Estado:** EM CURSO — ChatGPT — 2026-12-16 — ficheiros: `quizz-corrigido.json`, `AUDITORIA-FASE-2.md`, `INSPECAO-VISUAL-416-IMAGENS.md`, `PROPOSTAS-CORRECAO.json`.
+- **Estado:** EM CURSO — ChatGPT — 2026-12-16 — ficheiros: `quizz-corrigido.json`, `AUDITORIA-FASE-2.md`, `INSPECAO-VISUAL-416-IMAGENS.md`, `PROPOSTAS-CORRECAO.json`, `REVISAO-OBRIGACAO-2026-12-16.md`.
 - **Objectivo:** deixar as 417 perguntas com quatro alternativas distintas, uma única resposta correcta, chave coerente com a imagem e nomenclatura conforme as legendas do PDF de sinais.
-- **Concluído:** extracção estrutural de 417 registos; inspecção visual registada das 416 imagens existentes; Agente regulador (1–6) confrontada; Perigo (7–89) revista 83/83; Proibição (90–154) revista 65/65; correcções fundamentadas de respostas 52, 53, 86, 87, 118, 119, 200, 202, 203 e 308; valores dos sinais preenchidos onde visíveis (Q101, 102, 108–112, 121, 126, 138, 255); categoria 417 atribuída; alternativas irregulares/repetidas regularizadas na cópia auditada.
+- **Concluído:** extracção estrutural de 417 registos; inspecção visual registada das 416 imagens existentes; Agente regulador (1–6) confrontada; Perigo (7–89) revista 83/83; Proibição (90–154) revista 65/65; Obrigação (155–209) revista 55/55; correcções fundamentadas de respostas 52, 53, 86, 87, 118, 119, 200, 202, 203 e 308; valores dos sinais preenchidos onde visíveis (Q101, 102, 108–112, 121, 126, 138, 255); categoria 417 atribuída; alternativas irregulares/repetidas regularizadas na cópia auditada.
 - **Estado estrutural actual:** 417 perguntas; quatro alternativas distintas em cada registo; texto e índice da resposta coerentes; todas as categorias preenchidas; pergunta 223 continua sem imagem.
 - **Por fazer:**
   1. Recuperar a imagem original da pergunta 223 a partir do APK original, sem usar uma imagem aproximada.
-  2. Continuar a revisão semântica/legal das respostas e dos distratores, por categoria, confrontando cada imagem com a legenda exacta no PDF. Próxima categoria: Obrigação (Q155–209).
+  2. Continuar a revisão semântica/legal das respostas e dos distratores, por categoria, confrontando cada imagem com a legenda exacta no PDF. Próxima categoria: Afecção à via (Q210–224); Q223 continua sem imagem recuperada.
   3. Rever as alternativas das perguntas já regularizadas para garantir que cada conjunto tem apenas uma resposta defensável e que os distratores não são ambíguos.
   4. Executar validação automática específica da cópia auditada e registar o resultado.
   5. Só depois de concluir a validação do banco, preparar a integração no Quiz de Sinais da plataforma; não alterar agora o código da interface nem substituir a extração original.
