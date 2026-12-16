@@ -966,3 +966,17 @@ As dez imagens foram abertas individualmente. As alternativas foram revistas par
 | 254 | Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula | Opções reformuladas |
 
 As quatro alternativas de cada pergunta foram reescritas para evitar formulações vagas e distinguir o sentido, a classe de veículo, o valor e a duração indicados.
+
+
+## Fecho da categoria Combinados — perguntas 255 a 258 — 2026-12-16
+
+As quatro imagens foram abertas individualmente e os textos foram alinhados com os elementos visíveis nas placas adicionais.
+
+| Pergunta | Leitura do conjunto | Resultado |
+|---:|---|---|
+| 255 | Sentido obrigatório em frente para veículos de mercadorias com peso total superior a 10 t | Resposta e quatro opções reformuladas |
+| 256 | Sentido obrigatório à esquerda para veículos de mercadorias com peso total superior a 10 t | Resposta e quatro opções reformuladas |
+| 257 | Sentido obrigatório para a direita nos horários indicados | Resposta e quatro opções reformuladas |
+| 258 | Velocidade mínima obrigatória de 50 km/h para veículos de mercadorias | Resposta e quatro opções reformuladas |
+
+**Resultado estrutural da categoria Combinados:** perguntas 225–258, 34/34 com quatro opções distintas e resposta correcta presente. A leitura visual dos sinais foi feita; a nomenclatura oficial de todos os sinais combinados N1–N33 continua dependente de uma prancha regulamentar que cubra integralmente estes conjuntos.
