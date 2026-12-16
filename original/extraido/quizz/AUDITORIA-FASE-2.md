@@ -753,3 +753,23 @@ As quinze imagens foram abertas individualmente e comparadas com o Quadro V, sin
 | 154 | E66 — Trânsito proibido a veículos não autorizados | Imagem e resposta correspondem |
 
 **Resultado da categoria Proibição:** perguntas 90–154, total de 65/65, imagens abertas e cotejadas com as pranchas correspondentes. Não foram encontradas novas divergências de resposta nesta categoria. A categoria fica concluída nesta revisão visual.
+
+
+## Início da categoria Obrigação — perguntas 155 a 164 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinais F1 a F10 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 155 | F1 — Obrigação de circular à velocidade mínima de 50 km/h | Imagem e resposta correspondem |
+| 156 | F2 — Via obrigatória para veículos de peso total de 10 t | Imagem e resposta correspondem |
+| 157 | F3 — Obrigação de contornar a placa ou obstáculo à esquerda | Imagem e resposta correspondem |
+| 158 | F4 — Obrigação de contornar a placa ou obstáculo à direita | Imagem e resposta correspondem |
+| 159 | F5 — Sentido obrigatório para a esquerda | Imagem e resposta correspondem |
+| 160 | F6 — Sentido obrigatório para a direita | Imagem e resposta correspondem |
+| 161 | F7 — Sentido obrigatório para a frente | Imagem e resposta correspondem |
+| 162 | F8 — Sentido obrigatório para a esquerda no cruzamento | Imagem e resposta correspondem |
+| 163 | F9 — Sentido obrigatório para a direita no cruzamento | Imagem e resposta correspondem |
+| 164 | F10 — Sentidos obrigatórios possíveis | Imagem e resposta correspondem |
+
+Foram removidos espaços finais nas alternativas e uniformizada a crase em «à direita/à esquerda» nos distratores das perguntas 159, 160, 162 e 163. As respostas correctas permanecem alinhadas com as imagens.
