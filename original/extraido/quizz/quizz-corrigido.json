@@ -6201,12 +6201,12 @@
       "indice_global": 176,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória veículos de mercadorias",
-        "Via obrigatória veículos pesados de mercadorias",
-        "Via obrigatória veículos pesados",
-        "Via obrigatória veículos de dimensões anormais"
+        "Via obrigatória para veículos de mercadorias",
+        "Via obrigatória para automóveis pesados",
+        "Via obrigatória para autocarros",
+        "Via obrigatória para veículos de distribuição"
       ],
-      "resposta_correcta_texto": "Via obrigatória veículos de mercadorias",
+      "resposta_correcta_texto": "Via obrigatória para veículos de mercadorias",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231665,
@@ -6236,12 +6236,12 @@
       "indice_global": 177,
       "categoria": "obrigacao",
       "alternativas": [
-        "Fim da via obrigatória veículos de mercadorias",
-        "Fim da via obrigatória veículos pesados de mercadorias",
-        "Fim da via obrigatória veículos pesados",
-        "Fim da via obrigatória veículos de dimensões anormais"
+        "Fim da via obrigatória para veículos de mercadorias",
+        "Fim da via obrigatória para automóveis pesados",
+        "Fim da via obrigatória para autocarros",
+        "Fim da via obrigatória para veículos de distribuição"
       ],
-      "resposta_correcta_texto": "Fim da via obrigatória veículos de mercadorias",
+      "resposta_correcta_texto": "Fim da via obrigatória para veículos de mercadorias",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231666,
@@ -6342,9 +6342,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para automóveis ligeiros de passageiros",
-        "Via obrigatória para automóveis ligeiros",
-        "Via obrigatória para todo tipo de automóveis",
-        "Via obrigatória para automóveis ligeiros de mercadoria"
+        "Via obrigatória para automóveis pesados",
+        "Via obrigatória para táxis",
+        "Via obrigatória para automóveis de mercadorias"
       ],
       "resposta_correcta_texto": "Via obrigatória para automóveis ligeiros de passageiros",
       "resposta_correcta_indice": 0,
@@ -6377,9 +6377,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para automóveis ligeiros de passageiros",
-        "Fim da via obrigatória para automóveis ligeiros",
-        "Fim da via obrigatória para todo tipo de automóveis",
-        "Fim da via obrigatória para automóveis ligeiros de mercadoria"
+        "Fim da via obrigatória para automóveis pesados",
+        "Fim da via obrigatória para táxis",
+        "Fim da via obrigatória para automóveis de mercadorias"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para automóveis ligeiros de passageiros",
       "resposta_correcta_indice": 0,
@@ -6412,9 +6412,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para táxis",
-        "Via obrigatória para automóveis ligeiros",
-        "Via obrigatória para todo tipo de automóveis",
-        "Via obrigatória para automóveis ligeiros de mercadoria"
+        "Via obrigatória para automóveis ligeiros de passageiros",
+        "Via obrigatória para mini-autocarros",
+        "Via obrigatória para autocarros"
       ],
       "resposta_correcta_texto": "Via obrigatória para táxis",
       "resposta_correcta_indice": 0,
@@ -6447,9 +6447,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para táxis",
-        "Fim da via obrigatória para automóveis ligeiros",
-        "Fim da via obrigatória para todo tipo de automóveis",
-        "Fim da via obrigatória para automóveis ligeiros de mercadoria"
+        "Fim da via obrigatória para automóveis ligeiros de passageiros",
+        "Fim da via obrigatória para mini-autocarros",
+        "Fim da via obrigatória para autocarros"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para táxis",
       "resposta_correcta_indice": 0,
@@ -6483,8 +6483,8 @@
       "alternativas": [
         "Pista obrigatória para veículos de tracção manual",
         "Pista obrigatória para veículos de tracção animal",
-        "Pista obrigatória para veículos de mão",
-        "Pista obrigatória para carrinhas de mão"
+        "Pista obrigatória para peões",
+        "Pista obrigatória para velocípedes"
       ],
       "resposta_correcta_texto": "Pista obrigatória para veículos de tracção manual",
       "resposta_correcta_indice": 0,
@@ -6517,9 +6517,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da pista obrigatória para veículos de tracção manual",
-        "Pista obrigatória para veículos de tracção animal",
-        "Pista obrigatória para veículos de mão",
-        "Pista obrigatória para carrinhas de mão"
+        "Fim da pista obrigatória para veículos de tracção animal",
+        "Fim da pista obrigatória para peões",
+        "Fim da pista obrigatória para velocípedes"
       ],
       "resposta_correcta_texto": "Fim da pista obrigatória para veículos de tracção manual",
       "resposta_correcta_indice": 0,
@@ -6554,7 +6554,7 @@
         "Via obrigatória para autocarros e autocarros médios",
         "Via obrigatória para autocarros",
         "Via obrigatória para autocarros médios",
-        "Via obrigatória para chapas e autocarros"
+        "Via obrigatória para mini-autocarros"
       ],
       "resposta_correcta_texto": "Via obrigatória para autocarros e autocarros médios",
       "resposta_correcta_indice": 0,
@@ -6589,7 +6589,7 @@
         "Fim da via obrigatória para autocarros e autocarros médios",
         "Fim da via obrigatória para autocarros",
         "Fim da via obrigatória para autocarros médios",
-        "Fim da via obrigatória para chapas e autocarros"
+        "Fim da via obrigatória para mini-autocarros"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para autocarros e autocarros médios",
       "resposta_correcta_indice": 0,
@@ -6691,12 +6691,12 @@
       "indice_global": 190,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória veículos de dimensões anormais",
-        "Via obrigatória veículos pesados de mercadorias",
-        "Via obrigatória de acesso a uma avenida",
-        "Avenida obrigatória para circulação"
+        "Via obrigatória para veículos de dimensões anormais",
+        "Via obrigatória para veículos de mercadorias",
+        "Via obrigatória para automóveis pesados",
+        "Via obrigatória para veículos de obras"
       ],
-      "resposta_correcta_texto": "Via obrigatória veículos de dimensões anormais",
+      "resposta_correcta_texto": "Via obrigatória para veículos de dimensões anormais",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231680,
@@ -6726,12 +6726,12 @@
       "indice_global": 191,
       "categoria": "obrigacao",
       "alternativas": [
-        "Fim da via obrigatória veículos de dimensões anormais",
-        "Fim da via obrigatória veículos pesados de mercadorias",
-        "Fim da via obrigatória de acesso a uma avenida",
-        "Fim da avenida obrigatória para circulação"
+        "Fim da via obrigatória para veículos de dimensões anormais",
+        "Fim da via obrigatória para veículos de mercadorias",
+        "Fim da via obrigatória para automóveis pesados",
+        "Fim da via obrigatória para veículos de obras"
       ],
-      "resposta_correcta_texto": "Fim da via obrigatória veículos de dimensões anormais",
+      "resposta_correcta_texto": "Fim da via obrigatória para veículos de dimensões anormais",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231681,
@@ -6762,9 +6762,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para autocarros médios",
-        "Via obrigatória para autocarros e autocarros médios",
-        "Via obrigatória para autocarros mini-autocarros",
-        "Via obrigatória para autocarros"
+        "Via obrigatória para autocarros",
+        "Via obrigatória para mini-autocarros",
+        "Via obrigatória para autocarros e autocarros médios"
       ],
       "resposta_correcta_texto": "Via obrigatória para autocarros médios",
       "resposta_correcta_indice": 0,
@@ -6797,9 +6797,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para autocarros médios",
-        "Fim da via obrigatória para autocarros e autocarros médios",
-        "Fim da via obrigatória para autocarros mini-autocarros",
-        "Fim da via obrigatória para autocarros"
+        "Fim da via obrigatória para autocarros",
+        "Fim da via obrigatória para mini-autocarros",
+        "Fim da via obrigatória para autocarros e autocarros médios"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para autocarros médios",
       "resposta_correcta_indice": 0,
