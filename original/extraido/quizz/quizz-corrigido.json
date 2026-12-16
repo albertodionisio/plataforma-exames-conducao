@@ -3856,12 +3856,12 @@
       "indice_global": 109,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a veículos de comprimento superior a...m",
-        "Trânsito proibido a veículos de largura superior a...m",
-        "Trânsito proibido a veículos de altura superior a...m",
-        "Trânsito proibido a veículos de largura e altura superior a...t"
+        "Trânsito proibido a veículos de comprimento superior a 15 m",
+        "Trânsito proibido a veículos de comprimento superior a 12 m",
+        "Trânsito proibido a veículos de comprimento superior a 18 m",
+        "Trânsito proibido a veículos de comprimento superior a 20 m"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de comprimento superior a...m",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de comprimento superior a 15 m",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232071,
@@ -3891,12 +3891,12 @@
       "indice_global": 110,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a veículos de largura superior a...m",
-        "Trânsito proibido a veículos de comprimento superior a...m",
-        "Trânsito proibido a veículos de altura superior a...m",
-        "Trânsito proibido a veículos de largura e altura superior a...t"
+        "Trânsito proibido a veículos de largura superior a 2 m",
+        "Trânsito proibido a veículos de largura superior a 2,2 m",
+        "Trânsito proibido a veículos de largura superior a 2,5 m",
+        "Trânsito proibido a veículos de largura superior a 3 m"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de largura superior a...m",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de largura superior a 2 m",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232075,
@@ -3926,12 +3926,12 @@
       "indice_global": 111,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a veículos de altura superior a...m",
-        "Trânsito proibido a veículos de comprimento superior a...m",
-        "Trânsito proibido a veículos de largura superior a...m",
-        "Trânsito proibido a veículos de largura e altura superior a...t"
+        "Trânsito proibido a veículos de altura superior a 4,42 m",
+        "Trânsito proibido a veículos de altura superior a 4 m",
+        "Trânsito proibido a veículos de altura superior a 4,20 m",
+        "Trânsito proibido a veículos de altura superior a 4,50 m"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de altura superior a...m",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de altura superior a 4,42 m",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232070,
@@ -4031,12 +4031,12 @@
       "indice_global": 114,
       "categoria": "proibicao",
       "alternativas": [
-        "Proibição de voltar a esquerda",
-        "Proibição de voltar a direita",
+        "Proibição de voltar à esquerda",
+        "Proibição de voltar à direita",
         "Proibição de mudar de direcção para a esquerda",
         "Proibição de mudar de direcção para a direita"
       ],
-      "resposta_correcta_texto": "Proibição de voltar a esquerda",
+      "resposta_correcta_texto": "Proibição de voltar à esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232034,
@@ -4066,12 +4066,12 @@
       "indice_global": 115,
       "categoria": "proibicao",
       "alternativas": [
-        "Proibição de voltar a direita",
-        "Proibição de voltar a esquerda",
-        "Proibição de mudar de direcção para a esquerda",
-        "Proibição de mudar de direcção para a direita"
+        "Proibição de voltar à direita",
+        "Proibição de voltar à esquerda",
+        "Proibição de mudar de direcção para a direita",
+        "Proibição de mudar de direcção para a esquerda"
       ],
-      "resposta_correcta_texto": "Proibição de voltar a direita",
+      "resposta_correcta_texto": "Proibição de voltar à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232033,
@@ -4136,13 +4136,13 @@
       "indice_global": 117,
       "categoria": "proibicao",
       "alternativas": [
-        "Proibição de voltar a esquerda",
-        "Proibição de voltar a direita",
+        "Proibição de voltar à esquerda",
+        "Proibição de voltar à direita",
         "Proibição de mudar de direcção para a esquerda",
         "Proibição de mudar de direcção para a direita"
       ],
-      "resposta_correcta_texto": "Proibição de voltar a esquerda",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_texto": "Proibição de mudar de direcção para a esquerda",
+      "resposta_correcta_indice": 2,
       "imagem": {
         "recurso_id": 2131232027,
         "recurso": "drawable/proibicaodemudardedireccaoparaaesquerda",
@@ -4171,13 +4171,13 @@
       "indice_global": 118,
       "categoria": "proibicao",
       "alternativas": [
-        "Proibição de voltar a direita",
-        "Proibição de voltar a esquerda",
+        "Proibição de voltar à direita",
+        "Proibição de voltar à esquerda",
         "Proibição de mudar de direcção para a esquerda",
         "Proibição de mudar de direcção para a direita"
       ],
-      "resposta_correcta_texto": "Proibição de voltar a direita",
-      "resposta_correcta_indice": 0,
+      "resposta_correcta_texto": "Proibição de mudar de direcção para a direita",
+      "resposta_correcta_indice": 3,
       "imagem": {
         "recurso_id": 2131232026,
         "recurso": "drawable/proibicaodemudardedireccaoparaadireita",
@@ -4241,12 +4241,12 @@
       "indice_global": 120,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a veículos de mercadoria de peso total superior a...t",
-        "Trânsito proibido a veículos de mercadoria de peso total inferior a...t",
-        "Trânsito proibido a veículos pesados de peso total superior a...t",
-        "Trânsito proibido a veículos pesados de peso total inferior a...t"
+        "Trânsito proibido a veículos de mercadorias de peso total superior a 10 t",
+        "Trânsito proibido a veículos de mercadorias de peso total inferior a 10 t",
+        "Trânsito proibido a veículos de mercadorias de peso por eixo superior a 10 t",
+        "Trânsito proibido a veículos pesados de passageiros de peso total superior a 10 t"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de mercadoria de peso total superior a...t",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de mercadorias de peso total superior a 10 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232076,
@@ -4416,12 +4416,12 @@
       "indice_global": 125,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido a veículos de peso por eixo múltiplo superior a...t",
-        "Trânsito proibido a veículos de peso múltiplo superior a...t",
-        "Trânsito proibido a veículos de peso por eixo superior a...t",
-        "Trânsito proibido a veículos de tara superior a...t"
+        "Trânsito proibido a veículos de peso por eixo múltiplo superior a 10 t",
+        "Trânsito proibido a veículos de peso por eixo múltiplo superior a 8 t",
+        "Trânsito proibido a veículos de peso por eixo múltiplo superior a 12 t",
+        "Trânsito proibido a veículos de peso total superior a 10 t"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de peso por eixo múltiplo superior a...t",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de peso por eixo múltiplo superior a 10 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232078,
