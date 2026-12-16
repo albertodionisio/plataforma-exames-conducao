@@ -488,3 +488,24 @@ As nove imagens foram abertas individualmente e comparadas com o Quadro IV (sina
 | 43 | D37 — Entroncamento agudo para a esquerda | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas corretas. Foi uniformizada a acentuação «à direita/à esquerda» nas alternativas das perguntas 38 e 39. As quatro opções de cada pergunta permanecem distintas.
+
+
+## Continuação da categoria Perigo — perguntas 24 a 34 — 2026-12-16
+
+As imagens das perguntas 24–34 foram abertas e comparadas com o Quadro IV, sinais D18 a D28 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 24 | D18 — Passagem estreita à direita | Imagem e resposta correspondem |
+| 25 | D19 — Passagem estreita à esquerda | Imagem e resposta correspondem |
+| 26 | D20 — Lomba ou depressão | Imagem e resposta correspondem |
+| 27 | D21 — Lomba | Imagem e resposta correspondem |
+| 28 | D22 — Pavimento escorregadio | Imagem e resposta correspondem |
+| 29 | D23 — Queda de pedras à direita | Imagem e resposta correspondem |
+| 30 | D24 — Queda de pedras à esquerda | Imagem e resposta correspondem |
+| 31 | D25 — Outros perigos | Imagem e resposta correspondem |
+| 32 | D26 — Cruzamento | Imagem e resposta correspondem |
+| 33 | D27 — Cruzamento com estrada sem prioridade | Imagem e resposta correspondem |
+| 34 | D28 — Cruzamento com estrada com prioridade | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
