@@ -4557,9 +4557,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Trânsito proibido a veículos de construção",
-        "Trânsito proibido a veículos agrícolas",
-        "Trânsito proibido a veículos esportivos",
-        "Trânsito proibido a automóveis ligeiros"
+        "Trânsito proibido a tractores agrícolas",
+        "Trânsito proibido a veículos de mercadorias",
+        "Trânsito proibido a veículos de distribuição"
       ],
       "resposta_correcta_texto": "Trânsito proibido a veículos de construção",
       "resposta_correcta_indice": 0,
@@ -4662,9 +4662,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Posto de controlo",
-        "Posto de controlo a alfândega",
         "Paragem obrigatória na alfândega",
-        "alfândega"
+        "Portagem",
+        "Trânsito proibido"
       ],
       "resposta_correcta_texto": "Posto de controlo",
       "resposta_correcta_indice": 0,
@@ -4697,8 +4697,8 @@
       "categoria": "proibicao",
       "alternativas": [
         "Trânsito proibido a veículos de dimensões anormais",
-        "Trânsito proibido na avenida...",
-        "Avenida condicionada",
+        "Trânsito proibido a veículos de construção",
+        "Trânsito proibido a veículos de mercadorias",
         "Trânsito proibido a veículos não autorizados"
       ],
       "resposta_correcta_texto": "Trânsito proibido a veículos de dimensões anormais",
@@ -4732,9 +4732,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Trânsito proibido a carros de mão",
-        "Trânsito proibido veículos de tracção manual",
-        "Trânsito proibido a veículos de mão",
-        "Trânsito proibido a veículos não automóveis"
+        "Trânsito proibido a veículos de tracção animal",
+        "Trânsito proibido a velocípedes",
+        "Trânsito proibido a peões"
       ],
       "resposta_correcta_texto": "Trânsito proibido a carros de mão",
       "resposta_correcta_indice": 0,
@@ -4767,9 +4767,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Trânsito proibido a peões, animais e veículos não automóveis",
-        "Trânsito proibido a pessoas, animais e motos e veículos de tracção manual",
-        "Trânsito proibido a animais, pessoas, e veículos não automóveis",
-        "Trânsito proibido a peões, animais selvagens e motos e veículos de tracção manual"
+        "Trânsito proibido a peões e velocípedes",
+        "Trânsito proibido a veículos de tracção animal",
+        "Trânsito proibido a veículos de tracção manual"
       ],
       "resposta_correcta_texto": "Trânsito proibido a peões, animais e veículos não automóveis",
       "resposta_correcta_indice": 0,
@@ -4802,9 +4802,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Trânsito proibido a veículos de mercadorias e reboques",
-        "Trânsito proibido a automóveis pesados e reboques",
-        "Trânsito proibido a veículos de mercadorias com reboque",
-        "Trânsito proibido a veículos de mercadorias com bagageira"
+        "Trânsito proibido a veículos com reboque",
+        "Trânsito proibido a veículos de mercadorias",
+        "Trânsito proibido a automóveis pesados"
       ],
       "resposta_correcta_texto": "Trânsito proibido a veículos de mercadorias e reboques",
       "resposta_correcta_indice": 0,
@@ -4836,12 +4836,12 @@
       "indice_global": 137,
       "categoria": "proibicao",
       "alternativas": [
-        "Trânsito proibido ao conjunto de veículos de mercadorias de peso total superior a...t",
-        "Trânsito proibido a veículos de mercadorias de peso total superior a...t",
-        "Trânsito proibido a veículos pesados de mercadorias de peso total superior a...t",
-        "Trânsito proibido ao conjunto de veículos pesados de peso total superior a...t"
+        "Trânsito proibido ao conjunto de veículos de mercadorias de peso total superior a 30 t",
+        "Trânsito proibido ao conjunto de veículos de mercadorias de peso total inferior a 30 t",
+        "Trânsito proibido a veículos de mercadorias de peso por eixo superior a 30 t",
+        "Trânsito proibido ao conjunto de veículos de mercadorias de peso total superior a 20 t"
       ],
-      "resposta_correcta_texto": "Trânsito proibido ao conjunto de veículos de mercadorias de peso total superior a...t",
+      "resposta_correcta_texto": "Trânsito proibido ao conjunto de veículos de mercadorias de peso total superior a 30 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131232063,
