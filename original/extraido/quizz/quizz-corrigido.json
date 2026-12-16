@@ -5501,12 +5501,12 @@
       "indice_global": 156,
       "categoria": "obrigacao",
       "alternativas": [
-        "Obrigação de contornar a placa ou obstáculo à esquerda ",
-        "Obrigação de contornar a placa ou obstáculo à direita ",
-        "Obrigação de seguir em sentido oblíquo à esquerda ",
-        "Obrigação de seguir em sentido oblíquo à direita "
+        "Obrigação de contornar a placa ou obstáculo à esquerda",
+        "Obrigação de contornar a placa ou obstáculo à direita",
+        "Obrigação de seguir em sentido oblíquo à esquerda",
+        "Obrigação de seguir em sentido oblíquo à direita"
       ],
-      "resposta_correcta_texto": "Obrigação de contornar a placa ou obstáculo à esquerda ",
+      "resposta_correcta_texto": "Obrigação de contornar a placa ou obstáculo à esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231672,
@@ -5536,12 +5536,12 @@
       "indice_global": 157,
       "categoria": "obrigacao",
       "alternativas": [
-        "Obrigação de contornar a placa ou obstáculo à direita ",
-        "Obrigação de contornar a placa ou obstáculo à esquerda ",
-        "Obrigação de seguir em sentido oblíquo à esquerda ",
-        "Obrigação de seguir em sentido oblíquo à direita "
+        "Obrigação de contornar a placa ou obstáculo à direita",
+        "Obrigação de contornar a placa ou obstáculo à esquerda",
+        "Obrigação de seguir em sentido oblíquo à esquerda",
+        "Obrigação de seguir em sentido oblíquo à direita"
       ],
-      "resposta_correcta_texto": "Obrigação de contornar a placa ou obstáculo à direita ",
+      "resposta_correcta_texto": "Obrigação de contornar a placa ou obstáculo à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231683,
@@ -5573,8 +5573,8 @@
       "alternativas": [
         "Sentido obrigatório para a esquerda",
         "Sentido obrigatório para a direita",
-        "Sentido obrigatório para quem deseja virar a direita",
-        "Sentido obrigatório para quem deseja virar a esquerda"
+        "Sentido obrigatório para quem deseja virar à direita",
+        "Sentido obrigatório para quem deseja virar à esquerda"
       ],
       "resposta_correcta_texto": "Sentido obrigatório para a esquerda",
       "resposta_correcta_indice": 0,
@@ -5608,8 +5608,8 @@
       "alternativas": [
         "Sentido obrigatório para a direita",
         "Sentido obrigatório para a esquerda",
-        "Sentido obrigatório para quem deseja virar a direita",
-        "Sentido obrigatório para quem deseja virar a esquerda"
+        "Sentido obrigatório para quem deseja virar à direita",
+        "Sentido obrigatório para quem deseja virar à esquerda"
       ],
       "resposta_correcta_texto": "Sentido obrigatório para a direita",
       "resposta_correcta_indice": 0,
@@ -5678,8 +5678,8 @@
       "alternativas": [
         "Sentido obrigatório para a esquerda",
         "Sentido obrigatório para a direita",
-        "Sentido obrigatório para quem deseja virar a direita",
-        "Sentido obrigatório para quem deseja virar a esquerda"
+        "Sentido obrigatório para quem deseja virar à direita",
+        "Sentido obrigatório para quem deseja virar à esquerda"
       ],
       "resposta_correcta_texto": "Sentido obrigatório para a esquerda",
       "resposta_correcta_indice": 0,
@@ -5713,8 +5713,8 @@
       "alternativas": [
         "Sentido obrigatório para a direita",
         "Sentido obrigatório para a esquerda",
-        "Sentido obrigatório para quem deseja virar a direita",
-        "Sentido obrigatório para quem deseja virar a esquerda"
+        "Sentido obrigatório para quem deseja virar à direita",
+        "Sentido obrigatório para quem deseja virar à esquerda"
       ],
       "resposta_correcta_texto": "Sentido obrigatório para a direita",
       "resposta_correcta_indice": 0,
