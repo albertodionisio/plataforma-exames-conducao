@@ -9,6 +9,8 @@ Este ficheiro acompanha apenas a auditoria do banco do Quiz de Sinais extraído 
 - **Concluído nesta execução (16-12-2026):**
   - Revisão semântica das 48 perguntas Q312–359, correspondentes aos sinais G40–G87 do Quadro VII.
   - Reformulação dos distractores de Q312–359, com quatro alternativas distintas e uma resposta alinhada com a legenda.
+  - Revisão complementar dos distractores em Q361, Q385, Q387, Q389, Q395, Q397, Q400, Q410 e Q412.
+  - Confirmação semântica de Q367/H7 e Q374/H14 através das legendas do Quadro VIII.
   - Correcção de Q413 para «Luís Cabral a 150 m a norte».
   - Reposição da categoria «indicacao» na Q417.
   - Validação estrutural de 417 registos: quatro alternativas por pergunta, alternativas distintas, texto/índice da resposta coerentes e categorias preenchidas.
@@ -18,10 +20,9 @@ Este ficheiro acompanha apenas a auditoria do banco do Quiz de Sinais extraído 
 ## Pendências para fechar
 
 1. **Q223/L14 — recuperar a imagem original.** A legenda está confirmada no Quadro XI como «Trânsito proibido a veículos de mercadorias na fila à direita», mas o ficheiro original drawable/l14 não foi extraído. O APK está no repositório, mas o conector GitHub não conseguiu transferir o binário devido ao limite de tamanho. Não usar recorte do PDF como se fosse o recurso original.
-2. **Distractores fora de Q312–359.** Concluir a revisão pedagógica de unicidade e plausibilidade nos restantes lotes, sobretudo Q360–417, e confirmar que os distractores não são parcialmente correctos ou demasiado próximos da resposta certa.
-3. **Q367/Q374 e restantes dúvidas semânticas de Indicação.** A legenda visual foi confrontada, mas as dúvidas assinaladas no relatório devem ser fechadas com formulação exacta.
-4. **Revisão final após recuperação da imagem.** Reexecutar a validação automatizada, confirmar a presença de 417/417 imagens e rever o relatório de auditoria.
-5. **Integração:** só preparar a integração no Quiz de Sinais depois de todos os critérios acima estarem satisfeitos. Não alterar agora o código da interface.
+2. **Distractores fora dos lotes revistos.** Concluir a revisão pedagógica de unicidade e plausibilidade nas restantes perguntas, sobretudo Q360–417, e confirmar que os distractores não são parcialmente correctos ou demasiado próximos da resposta certa.
+3. **Revisão final após recuperação da imagem.** Reexecutar a validação automatizada, confirmar a presença de 417/417 imagens e rever o relatório de auditoria.
+4. **Integração:** só preparar a integração no Quiz de Sinais depois de todos os critérios acima estarem satisfeitos. Não alterar agora o código da interface.
 
 ## Critérios de conclusão
 
