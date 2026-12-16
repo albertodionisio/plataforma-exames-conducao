@@ -773,3 +773,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinai
 | 164 | F10 — Sentidos obrigatórios possíveis | Imagem e resposta correspondem |
 
 Foram removidos espaços finais nas alternativas e uniformizada a crase em «à direita/à esquerda» nos distratores das perguntas 159, 160, 162 e 163. As respostas correctas permanecem alinhadas com as imagens.
+
+
+## Continuação da categoria Obrigação — perguntas 165 a 174 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinais F11 a F20 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 165 | F11 — Pista obrigatória para peões | Imagem e resposta correspondem |
+| 166 | F12 — Pista obrigatória para velocípedes | Imagem e resposta correspondem |
+| 167 | F13 — Pista obrigatória para velocípedes e peões | Imagem e resposta correspondem |
+| 168 | F14 — Via obrigatória para veículos que transportam substâncias perigosas | Imagem e resposta correspondem |
+| 169 | F15 — Pista obrigatória para cavaleiros | Imagem e resposta correspondem |
+| 170 | F16 — Fim da pista obrigatória para cavaleiros | Imagem e resposta correspondem |
+| 171 | F17 — Sentido obrigatório giratório | Imagem e resposta correspondem |
+| 172 | F18 — Pista obrigatória para veículos de tracção animal | Imagem e resposta correspondem |
+| 173 | F19 — Via obrigatória para veículos de mercadorias de peso total não superior a 10 t | Imagem e resposta correspondem |
+| 174 | F20 — Fim da via obrigatória para veículos de mercadorias de peso total não superior a 10 t | Imagem e resposta correspondem |
+
+Na pergunta 165, os distratores foram substituídos por três outras designações oficiais de pistas obrigatórias (velocípedes, velocípedes e peões, e cavaleiros), mantendo a resposta correcta na primeira posição.
