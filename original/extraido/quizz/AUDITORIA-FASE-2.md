@@ -1169,3 +1169,55 @@ Foram inspeccionadas as pranchas do Quadro VIII nas páginas 39–45 do PDF de r
 - **Q414/H57:** indicação de Luís Cabral a norte.
 
 A revisão visual deste lote está registada, mas a validação de cada distrator continua a exigir confirmação de unicidade e adequação pedagógica. A revisão do banco completo ainda não pode ser declarada concluída enquanto persistirem a imagem original em falta da Q223 e os lotes por rever indicados em PENDENTE.
+
+
+## Revisão semântica e pedagógica — Informação Q312–359 — 2026-12-16
+
+As 48 perguntas foram confrontadas individualmente com as legendas G40–G87 do Quadro VII, páginas 35–39 do PDF de referência. A correspondência foi feita pelo recurso de imagem de cada pergunta (g40.jpg a g87.jpg); as perguntas 349 e 350 mantêm a correspondência visual própria dos recursos G78 e G77, respectivamente.
+
+Foram corrigidas as respostas e reformuladas as alternativas para reflectir as legendas do quadro. Entre as correcções relevantes:
+- Q312–321: distinção entre área reservada, faixa reservada e início de faixa para autocarros/trens/mini-autocarros.
+- Q322: faixa reservada para veículos de alta tonelagem do lado direito (G50).
+- Q323: parque de estacionamento para veículos de obras (G51).
+- Q324–325: área/parque para veículos que transportam substâncias perigosas (G52–G53).
+- Q326–327: área/parque para veículos de dimensões anormais (G54–G55).
+- Q328–329: área/parque para riquixós (G56–G57).
+- Q330–331: área/parque para autocarros de excursão (G58–G59).
+- Q332–333: área/parque para veículos de alta tonelagem (G60–G61).
+- Q334–341: áreas/parques para veículos de emergência, polícia, deficientes e corpo diplomático (G62–G69).
+- Q342–343: paragem de autocarros em dias pares e de autocarros médios/mini-autocarros em dias ímpares (G70–G71).
+- Q344–345: faixa reservada a veículos autorizados ao transporte de passageiros, lado esquerdo/direito (G72–G73).
+- Q346–347: auto-estrada e via rápida (G74–G75).
+- Q348–350: pré-sinalização de via sem saída à direita, estrada sem saída e pré-sinalização à esquerda (G76–G78; G77/G78 respeitados pela imagem).
+- Q351–352: passagem de peões e passagem por qualquer dos lados (G79–G80).
+- Q353–355: aproximação da saída da auto-estrada a 300 m, 200 m e 100 m (G81–G83).
+- Q356–359: via de sentido único para a direita, para a esquerda, via de sentido único e fim da auto-estrada (G84–G87).
+
+Os quatro distractores de cada pergunta foram revistos quanto a:
+1. quatro opções distintas;
+2. uma única alternativa correspondente à legenda da imagem;
+3. distractores plausíveis, mas distinguíveis por tipo de sinal, veículo, posição, direcção ou função;
+4. índice da resposta alinhado com o texto correcto.
+
+A revisão usa o PDF de referência do projecto e as imagens existentes no repositório. Não constitui certificação jurídica independente pelo INATRO.
+
+## Rectificação de integridade do banco — 2026-12-16
+
+Na verificação do conteúdo efectivo da main, foram detectadas divergências entre alguns registos anteriores e o JSON publicado. Foram rectificadas:
+- Q413: removido o marcador incompleto «a...m» e registada a indicação «Luís Cabral a 150 m a norte», com as quatro direcções como alternativas.
+- Q417: categoria preenchida como «indicacao», em coerência com o Quadro VIII e com a sequência de sinais H.
+
+A validação automática após estas correcções confirmou:
+- 417 registos;
+- 4 alternativas por pergunta;
+- 4 alternativas distintas em cada pergunta;
+- texto e índice da resposta correcta coerentes;
+- todas as categorias preenchidas;
+- 416 ficheiros de imagem presentes para 417 perguntas;
+- única ausência de imagem: Q223 (l14.jpg).
+
+A validação estrutural passou com uma única excepção de recurso: Q223 não tem caminho de imagem no JSON, porque o ficheiro original não está entre as 416 imagens extraídas. O PDF confirma a legenda L14, mas não substitui o recurso original do APK.
+
+## Estado de recuperação da imagem Q223 — 2026-12-16
+
+Foi confirmada a presença do APK original no repositório e a ausência de l14.jpg na pasta das 416 imagens. A transferência do APK binário pelo conector GitHub disponível foi recusada por exceder o limite de resposta do canal; não foi possível abrir o APK e extrair o recurso original nesta execução. Não foi criado nem integrado um recorte do PDF como substituto. A Q223 permanece bloqueada até ser possível extrair drawable/l14 do APK original.
