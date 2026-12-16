@@ -728,3 +728,28 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais
 | 139 | E50 — Estacionamento proibido | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Fecho da categoria Proibição — perguntas 140 a 154 — 2026-12-16
+
+As quinze imagens foram abertas individualmente e comparadas com o Quadro V, sinais E51 a E66 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 140 | E51 — Paragem e estacionamento proibidos | Imagem e resposta correspondem |
+| 141 | E52 — Paragem proibida | Imagem e resposta correspondem |
+| 142 | E53 — Estacionamento proibido | Imagem e resposta correspondem |
+| 143 | E54 — Estacionamento condicionado | Imagem e resposta correspondem |
+| 144 | E55 — Estacionamento condicionado | Imagem e resposta correspondem |
+| 145 | E56 — Estacionamento limitado | Imagem e resposta correspondem |
+| 146 | E57 — Estacionamento limitado | Imagem e resposta correspondem |
+| 147 | E59 — Fim de paragem e estacionamento proibidos | Imagem e resposta correspondem |
+| 148 | E60 — Trânsito proibido a veículos de distribuição | Imagem e resposta correspondem |
+| 149 | E61 — Trânsito proibido a autocarros de excursão | Imagem e resposta correspondem |
+| 150 | E62 — Trânsito proibido a mini-autocarros | Imagem e resposta correspondem |
+| 151 | E63 — Trânsito proibido a cavalos e cavaleiros | Imagem e resposta correspondem |
+| 152 | E64 — Proibição a vendedores | Imagem e resposta correspondem |
+| 153 | E65 — Proibição de pedir boleia | Imagem e resposta correspondem |
+| 154 | E66 — Trânsito proibido a veículos não autorizados | Imagem e resposta correspondem |
+
+**Resultado da categoria Proibição:** perguntas 90–154, total de 65/65, imagens abertas e cotejadas com as pranchas correspondentes. Não foram encontradas novas divergências de resposta nesta categoria. A categoria fica concluída nesta revisão visual.
