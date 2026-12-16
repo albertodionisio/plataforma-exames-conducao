@@ -1003,3 +1003,16 @@ As imagens foram abertas e comparadas com os Quadros XII e XIII do PDF.
 | 271 | M12 — Sentidos obrigatórios | Imagem e resposta correspondem |
 
 **Resultado da categoria Cedência de passagem:** 13/13 imagens abertas e confrontadas com as legendas dos Quadros XII/XIII. Não foram encontradas divergências de resposta neste lote.
+
+
+## Rectificação da fonte normativa — categoria Afectação à via — 2026-12-16
+
+A leitura inicial foi actualizada após inspeccionar as páginas 51–52 do PDF `sinais (5).pdf`. O Quadro XI contém os sinais L1–L16, pelo que a nomenclatura oficial destes sinais está agora disponível na própria referência fornecida.
+
+Correspondências confirmadas:
+- Perguntas 210–224 correspondem, pela ordem, aos sinais L1–L15.
+- Pergunta 225 corresponde ao sinal L16.
+- Pergunta 223 corresponde ao L14: **Trânsito proibido a veículos de mercadorias na fila à direita**. A resposta foi corrigida e as quatro alternativas foram reformuladas.
+- Pergunta 225/L16 foi reformulada para incluir aumento do número de filas, velocidade mínima obrigatória na terceira fila e proibição a veículos de mercadorias na fila da direita.
+
+**Rectificação importante:** a afirmação anterior de que as pranchas L1–L15 não estavam no PDF deixa de se aplicar. O Quadro XI, página 51, é a referência adequada e confirma a nomenclatura. A única pendência material nesta categoria é que o ficheiro de imagem `imagens/l14.jpg` continua ausente do pacote extraído do APK. A imagem de referência foi localizada no PDF, mas ainda não foi integrada como ficheiro definitivo no repositório.
