@@ -546,3 +546,24 @@ As sete imagens foram abertas individualmente e comparadas com o Quadro IV, sina
 | 13 | D7 — Ciclistas | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Perigo — perguntas 46 a 56 — 2026-12-16
+
+As onze imagens foram abertas individualmente e comparadas com o Quadro IV, sinais D40 a D50 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 46 | D40 — Entroncamento em forma de Y ou bifurcação | Imagem e resposta correspondem |
+| 47 | D41 — Início de via dupla à direita | Imagem e resposta correspondem |
+| 48 | D42 — Início de via dupla à esquerda | Imagem e resposta correspondem |
+| 49 | D43 — Fim de via dupla à direita | Imagem e resposta correspondem |
+| 50 | D44 — Fim de via dupla à esquerda | Imagem e resposta correspondem |
+| 51 | D45 — Intersecção com sentido giratório | Imagem e resposta correspondem |
+| 52 | D46 — Curva à direita | Imagem e resposta correspondem após correcção anterior |
+| 53 | D47 — Curva à esquerda | Imagem e resposta correspondem após correcção anterior |
+| 54 | D48 — Curva acentuada à direita | Imagem e resposta correspondem |
+| 55 | D49 — Curva acentuada à esquerda | Imagem e resposta correspondem |
+| 56 | D50 — Trânsito nos dois sentidos | Imagem e resposta correspondem |
+
+Não foi necessária nova alteração das respostas correctas ou das quatro alternativas deste lote.
