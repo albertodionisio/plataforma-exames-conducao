@@ -628,3 +628,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro IV (D74�
 | 89 | D'8 — Baia direccional para balizamento de ponto de divergência | Imagem e resposta correspondem |
 
 **Resultado da categoria Perigo:** perguntas 7–89, total de 83/83, imagens abertas e cotejadas com as pranchas correspondentes. Não foram encontradas novas divergências de resposta neste lote. A categoria fica concluída nesta revisão visual.
+
+
+## Início da categoria Proibição — perguntas 90 a 99 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais E1 a E10 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 90 | E1 — Trânsito proibido | Imagem e resposta correspondem |
+| 91 | E2 — Sentido proibido | Imagem e resposta correspondem |
+| 92 | E3 — Trânsito proibido a automóveis ligeiros | Imagem e resposta correspondem |
+| 93 | E4 — Trânsito proibido a todos os veículos automóveis | Imagem e resposta correspondem |
+| 94 | E5 — Trânsito proibido a veículos automóveis e motociclos com carro | Imagem e resposta correspondem |
+| 95 | E6 — Trânsito proibido a motociclos simples | Imagem e resposta correspondem |
+| 96 | E7 — Trânsito proibido a automóveis de mercadorias | Imagem e resposta correspondem |
+| 97 | E8 — Proibição de ultrapassar | Imagem e resposta correspondem |
+| 98 | E9 — Fim de proibição de ultrapassar | Imagem e resposta correspondem |
+| 99 | E10 — Proibição de ultrapassar a automóveis pesados | Imagem e resposta correspondem |
+
+Na pergunta 99, foi também corrigida a formulação dos dois distratores relativos ao fim da proibição. Não foi alterada a resposta correcta.
