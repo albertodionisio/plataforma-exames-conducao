@@ -1527,9 +1527,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Entroncamento agudo da direita",
-        "Entroncamento agudo para a direita",
+        "Entroncamento agudo para a esquerda",
         "Entroncamento lateral à direita",
-        "Entroncamento em forma de Y ou bifurcação"
+        "Entroncamentos sucessivos, primeiro à direita"
       ],
       "resposta_correcta_texto": "Entroncamento agudo da direita",
       "resposta_correcta_indice": 0,
@@ -1563,7 +1563,7 @@
       "alternativas": [
         "Entroncamento agudo da esquerda",
         "Entroncamento agudo para a esquerda",
-        "Entroncamento lateral à esquerda",
+        "Entroncamento oblíquo à esquerda",
         "Entroncamento em forma de Y ou bifurcação"
       ],
       "resposta_correcta_texto": "Entroncamento agudo da esquerda",
