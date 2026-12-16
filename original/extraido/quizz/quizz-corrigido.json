@@ -7827,11 +7827,12 @@
       "imagem": {
         "recurso_id": 2131231899,
         "recurso": "drawable/l14",
-        "ficheiro": null
+        "ficheiro": "imagens/l14.jpg",
+        "sha256": "dcd98b5810145b7b30c3fc72ae436210b381882d4613d4ace8d89422cf6c68df",
+        "largura": 117,
+        "altura": 147
       },
-      "avisos": [
-        "imagem_nao_encontrada_no_apk"
-      ],
+      "avisos": [],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
         "classe": "Lcom/app/codigoesinaisdetransito/BaseDadosQuizz;",
