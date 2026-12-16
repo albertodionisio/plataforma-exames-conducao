@@ -1526,12 +1526,12 @@
       "indice_global": 43,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento agudo à direita",
-        "Entroncamento agudo à esquerda",
-        "Entroncamento em T à direita",
-        "Entroncamento em T à esquerda"
+        "Entroncamento agudo da direita",
+        "Entroncamento agudo para a direita",
+        "Entroncamento lateral à direita",
+        "Entroncamento em forma de Y ou bifurcação"
       ],
-      "resposta_correcta_texto": "Entroncamento agudo à direita",
+      "resposta_correcta_texto": "Entroncamento agudo da direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230879,
@@ -1561,12 +1561,12 @@
       "indice_global": 44,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento agudo à esquerda",
-        "Entroncamento agudo à direita",
-        "Entroncamento em T à esquerda",
-        "Entroncamento em T à direita"
+        "Entroncamento agudo da esquerda",
+        "Entroncamento agudo para a esquerda",
+        "Entroncamento lateral à esquerda",
+        "Entroncamento em forma de Y ou bifurcação"
       ],
-      "resposta_correcta_texto": "Entroncamento agudo à esquerda",
+      "resposta_correcta_texto": "Entroncamento agudo da esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230880,
@@ -1993,8 +1993,8 @@
       "alternativas": [
         "Curva fechada à direita",
         "Curva fechada à esquerda",
-        "Inversão de sentido de marcha à direita",
-        "Inversão de sentido de marcha à esquerda"
+        "Curva acentuada à direita",
+        "Curva acentuada à esquerda"
       ],
       "resposta_correcta_texto": "Curva fechada à direita",
       "resposta_correcta_indice": 0,
@@ -2028,8 +2028,8 @@
       "alternativas": [
         "Curva fechada à esquerda",
         "Curva fechada à direita",
-        "Inversão de sentido de marcha à esquerda",
-        "Inversão de sentido de marcha à direita"
+        "Curva acentuada à esquerda",
+        "Curva acentuada à direita"
       ],
       "resposta_correcta_texto": "Curva fechada à esquerda",
       "resposta_correcta_indice": 0,
@@ -5818,8 +5818,8 @@
       "alternativas": [
         "Pista obrigatória para velocípedes",
         "Pista obrigatória para peões",
-        "Pista obrigatória para motociclos",
-        "Pista obrigatória para veículos de tracção animal"
+        "Pista obrigatória para velocípedes e peões",
+        "Via obrigatória para veículos de tracção animal"
       ],
       "resposta_correcta_texto": "Pista obrigatória para velocípedes",
       "resposta_correcta_indice": 0,
@@ -5854,7 +5854,7 @@
         "Pista obrigatória para velocípedes e peões",
         "Pista obrigatória para velocípedes",
         "Pista obrigatória para peões",
-        "Pista obrigatória para velocípedes e motociclos"
+        "Pista obrigatória para motociclos"
       ],
       "resposta_correcta_texto": "Pista obrigatória para velocípedes e peões",
       "resposta_correcta_indice": 0,
@@ -6272,9 +6272,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para automóveis pesados",
-        "Via obrigatória para veículos pesados de mercadorias",
-        "Via obrigatória para veículos de dimensões anormais",
-        "Via obrigatória para veículos pesados de passageiros"
+        "Via obrigatória para veículos de mercadorias",
+        "Via obrigatória para autocarros",
+        "Via obrigatória para táxis"
       ],
       "resposta_correcta_texto": "Via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
@@ -6307,9 +6307,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para automóveis pesados",
-        "Fim da via obrigatória para veículos pesados de mercadorias",
-        "Fim da via obrigatória para veículos de dimensões anormais",
-        "Fim da via obrigatória para veículos pesados de passageiros"
+        "Fim da via obrigatória para veículos de mercadorias",
+        "Fim da via obrigatória para autocarros",
+        "Fim da via obrigatória para táxis"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
@@ -8933,12 +8933,12 @@
       "indice_global": 254,
       "categoria": "combinados",
       "alternativas": [
-        "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
-        "Sentido obrigatório para veículos de mercadorias com peso inferior a...t",
-        "Sentido obrigatório para veículos pesados de passageiros com peso superior a...t",
-        "Sentido obrigatório para veículos de mercadorias com peso superior a...t que transportem matérias perigosas"
+        "Sentido obrigatório para veículos de mercadorias com peso superior a 10 t",
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t",
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t e indicação de báscula",
+        "Via obrigatória para veículos de mercadorias com peso total não superior a 10 t"
       ],
-      "resposta_correcta_texto": "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
+      "resposta_correcta_texto": "Sentido obrigatório para veículos de mercadorias com peso superior a 10 t",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231980,
@@ -10788,12 +10788,12 @@
       "indice_global": 307,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para trens",
         "Faixa reservada para trens do lado esquerdo",
-        "Faixa reservada para trens do lado direito",
-        "Faixa reservada para autocarros do lado esquerdo",
-        "Faixa reservada para autocarros do lado direito"
+        "Início de faixa reservada para trens do lado esquerdo",
+        "Paragem para trens"
       ],
-      "resposta_correcta_texto": "Faixa reservada para trens do lado esquerdo",
+      "resposta_correcta_texto": "Área reservada para trens",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231747,
@@ -12510,8 +12510,8 @@
       "alternativas": [
         "Via de sentido único para a esquerda",
         "Via de sentido único para a direita",
-        "Via de sentido duplo",
-        "Fim da via de sentido único"
+        "Via de sentido único",
+        "Via de sentido duplo"
       ],
       "resposta_correcta_texto": "Via de sentido único para a esquerda",
       "resposta_correcta_indice": 0,
@@ -12859,9 +12859,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Direcção de saída",
-        "Complemento da direcção de saída",
         "Pré-advertência da direcção de saída",
-        "Via de direcção de saída"
+        "Advertência da direcção de saída",
+        "Complemento de direcção de saída"
       ],
       "resposta_correcta_texto": "Direcção de saída",
       "resposta_correcta_indice": 0,
@@ -13103,12 +13103,12 @@
       "indice_global": 373,
       "categoria": "indicacao",
       "alternativas": [
-        "Direcção de saída do centro da cidade",
-        "Direcção de entrada ao centro da cidade",
-        "Pré-advertência de saída do centro da cidade",
-        "Direcção de saída para localidade vizinha"
+        "Direcção de saída do centro da Cidade",
+        "Advertência de saída do centro da Cidade",
+        "Advertência da direcção terminal",
+        "Direcção terminal"
       ],
-      "resposta_correcta_texto": "Direcção de saída do centro da cidade",
+      "resposta_correcta_texto": "Direcção de saída do centro da Cidade",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231811,
