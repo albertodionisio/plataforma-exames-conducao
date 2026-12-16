@@ -833,3 +833,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinai
 | 194 | F40 — Fim da via obrigatória para autocarros médios | Imagem e resposta correspondem |
 
 Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
+
+
+## Continuação da categoria Obrigação — perguntas 195 a 204 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinais F41 a F50 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 195 | F41 — Via obrigatória para autocarros | Imagem e resposta correspondem |
+| 196 | F42 — Fim da via obrigatória para autocarros | Imagem e resposta correspondem |
+| 197 | F43 — Pista obrigatória para animais | Imagem e resposta correspondem |
+| 198 | F44 — Fim da pista obrigatória para animais | Imagem e resposta correspondem |
+| 199 | F45 — Via obrigatória para mini-autocarros | Imagem e resposta correspondem |
+| 200 | F46 — Via obrigatória para táxis | Imagem e resposta correspondem |
+| 201 | F47 — Via para portagem | Imagem e resposta correspondem |
+| 202 | F48 — Via obrigatória para veículos de tracção animal | Imagem e resposta correspondem |
+| 203 | F49 — Via obrigatória para autocarros de excursão | Imagem e resposta correspondem |
+| 204 | F50 — Pistas obrigatórias para peões e velocípedes | Imagem e resposta correspondem |
+
+As perguntas 200, 202 e 203 foram novamente conferidas com as imagens F46, F48 e F49; as respostas actuais correspondem às legendas.
