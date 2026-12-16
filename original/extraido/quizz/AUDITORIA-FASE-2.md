@@ -435,3 +435,37 @@ Correcções:
 - Q173–174: valor do sinal F19/F20 preenchido para **10 t**, mantendo «peso total não superior a 10 t» e a respectiva indicação de fim.
 
 As restantes respostas foram mantidas. Referências: F1–F20, páginas 31–33 do PDF de sinais.
+
+
+## Continuação da revisão por imagem e legenda — 2026-12-16
+
+Foi feito novo cotejo individual das imagens e das legendas no PDF `sinais (5).pdf`, incluindo as perguntas com alternativas duplicadas ou irregulares.
+
+### Correspondências confirmadas no PDF
+| Pergunta | Imagem / legenda de referência | Resultado |
+|---:|---|---|
+| 44 | A36 — Entroncamento agudo da direita | Resposta alinhada à legenda |
+| 45 | A6 — Entroncamento agudo da esquerda | Resposta alinhada à legenda |
+| 57 | D51 — Curva fechada à direita | Resposta mantida; quatro opções distintas |
+| 58 | D52 — Curva fechada à esquerda | Resposta mantida; quatro opções distintas |
+| 166 | F12 — Pista obrigatória para velocípedes | Resposta confirmada |
+| 167 | F13 — Pista obrigatória para velocípedes e peões | Resposta confirmada |
+| 179 | F25 — Via obrigatória para automóveis pesados | Resposta alinhada à legenda |
+| 180 | F26 — Fim da via obrigatória para automóveis pesados | Resposta alinhada à legenda |
+| 308 | G36 — Área reservada para trens | Resposta corrigida para a legenda exacta |
+| 357 | G85 — Via de sentido único para a esquerda | Resposta confirmada |
+| 367 | H7 — Direcção de saída | Resposta confirmada |
+| 374 | H14 — Direcção de saída do centro da Cidade | Resposta confirmada |
+
+### Pergunta 255
+A imagem N30 mostra um sinal combinado com sentido obrigatório em frente e uma placa adicional com veículo de mercadorias e limite de peso. A resposta «Sentido obrigatório para veículos de mercadorias com peso superior a...t» foi mantida; foram criadas três alternativas distintas para eliminar as repetições. A correspondência exacta da legenda N30 deve continuar sujeita a revisão normativa da versão oficial.
+
+### Estado da cópia auditada
+- As 417 perguntas têm agora exactamente quatro alternativas distintas.
+- Em todas as 417 perguntas, o índice da resposta correcta aponta para o texto da resposta correcta.
+- As 13 perguntas regularizadas nesta frente são: 44, 45, 57, 58, 166, 167, 179, 180, 255, 308, 357, 367 e 374.
+- As perguntas 44, 45, 57, 58, 166, 167, 179, 180, 308, 357, 367 e 374 foram cotejadas com a respectiva imagem/legenda no PDF.
+- A pergunta 255 teve a imagem inspeccionada e as opções regularizadas; a nomenclatura da placa adicional permanece pendente de confirmação normativa.
+- A extração original `quizz.json` permanece intacta.
+
+**Limite:** esta revisão resolve a estrutura e confirma este lote de correspondências. Não representa validação semântica/legal das restantes 404 perguntas nem aprovação formal do INATRO.
