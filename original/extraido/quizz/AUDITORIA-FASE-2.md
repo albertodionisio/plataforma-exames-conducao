@@ -906,3 +906,23 @@ Foram abertas as imagens existentes e consultada a página 16 do PDF `sinais (5)
 A página 16 do PDF contém um sinal combinado com três filas, proibição de veículos de mercadorias na fila da direita e painel de distância «A 15 km». Esta imagem confirma o significado da pergunta 223 e permitiu corrigir a resposta e as três alternativas distratoras. O ficheiro original extraído do APK continua sem a imagem `l14`; o recorte de referência foi preparado localmente, mas ainda não foi integrado no repositório como imagem definitiva. Não declarar a imagem recuperada no APK até essa integração.
 
 **Estado da categoria Afectação à via:** 14/15 perguntas têm imagem no pacote extraído; a pergunta 223 tem a legenda/resposta corrigida com base no PDF, mas continua sem ficheiro de imagem no repositório. As perguntas L1–L15 carecem ainda de validação da nomenclatura regulamentar exacta, porque as respectivas pranchas não aparecem na cópia do PDF consultada.
+
+
+## Categoria Combinados — perguntas 225 a 234 — 2026-12-16
+
+As dez imagens foram abertas individualmente. As perguntas 226–234 apresentam sinais principais acompanhados de painéis adicionais; a leitura foi feita considerando todos os elementos do conjunto.
+
+| Pergunta | Resultado da inspeção |
+|---:|---|
+| 225 | Imagem mostra aumento/redistribuição de filas, velocidade mínima obrigatória na terceira fila e proibição a veículos de mercadorias na fila da direita. Resposta e distratores foram reformulados para explicitar estes três elementos. |
+| 226 | Curva à direita com painel de velocidade de 80 km/h; resposta mantida. |
+| 227 | Paragem obrigatória a 60 m; resposta mantida. |
+| 228 | Lomba ou depressão com indicação de 80 km/h; resposta mantida. |
+| 229 | Descida de inclinação acentuada ao longo de 8 km; resposta mantida. |
+| 230 | Travessia de peões com painel «PESSOAS IDOSAS»; resposta corrigida para «Travessia de peões frequentada por pessoas idosas». |
+| 231 | Sinal de outros perigos com painel «BURACOS»; resposta corrigida para «Outros perigos; buracos na estrada». |
+| 232 | Curvas sucessivas, primeira à direita, ao longo de 12 km; resposta mantida provisoriamente. |
+| 233 | Trânsito nos dois sentidos a 200 m; resposta mantida. |
+| 234 | Curvas sucessivas, primeira à esquerda, com indicação de 60 km/h e extensão de 12 km; resposta mantida provisoriamente. |
+
+As perguntas 230 e 231 tinham respostas demasiado genéricas ou mal formuladas e foram corrigidas. A designação regulamentar exacta dos sinais combinados N1–N9 ainda carece de confronto com a prancha normativa correspondente; manter essa parte da categoria em validação.
