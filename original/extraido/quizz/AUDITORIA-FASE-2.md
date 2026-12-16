@@ -1221,3 +1221,12 @@ A validação estrutural passou com uma única excepção de recurso: Q223 não 
 ## Estado de recuperação da imagem Q223 — 2026-12-16
 
 Foi confirmada a presença do APK original no repositório e a ausência de l14.jpg na pasta das 416 imagens. A transferência do APK binário pelo conector GitHub disponível foi recusada por exceder o limite de resposta do canal; não foi possível abrir o APK e extrair o recurso original nesta execução. Não foi criado nem integrado um recorte do PDF como substituto. A Q223 permanece bloqueada até ser possível extrair drawable/l14 do APK original.
+
+
+## Revisão complementar dos distractores — Indicação — 2026-12-16
+
+Na leitura directa do Quadro VIII (páginas 40–45), ficaram confirmadas as legendas:
+- Q367/H7 — «Direcção de saída».
+- Q374/H14 — «Direcção de saída do centro da Cidade».
+
+Assim, estas duas respostas deixam de estar pendentes por dúvida semântica. Foram também melhoradas a formulação e a plausibilidade dos distractores nas Q361, Q385, Q387, Q389, Q395, Q397, Q400, Q410 e Q412, corrigindo expressões artificiais, grafia e alternativas que não eram pedagogicamente claras. A revisão integral dos distractores das restantes perguntas 360–417 continua em curso.
