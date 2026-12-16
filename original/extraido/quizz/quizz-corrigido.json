@@ -12648,12 +12648,12 @@
       "indice_global": 360,
       "categoria": "indicacao",
       "alternativas": [
-        "Pré-aviso gráfico (intersecção de nível) ",
-        "Aviso vectoriano (intersecção de nível) ",
-        "Aviso gráfico (intersecção de nível) ",
-        "Pré-aviso vectoriano (intersecção de nível) "
+        "Pré-aviso gráfico (intersecção de nível)",
+        "Pré-sinalização de itinerário (intersecção de nível)",
+        "Direcção de via de acesso",
+        "Advertência suplementar de direcção"
       ],
-      "resposta_correcta_texto": "Pré-aviso gráfico (intersecção de nível) ",
+      "resposta_correcta_texto": "Pré-aviso gráfico (intersecção de nível)",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231806,
@@ -13488,12 +13488,12 @@
       "indice_global": 384,
       "categoria": "indicacao",
       "alternativas": [
-        "Telefone/ Área de repouso/ Informação turística",
-        "Telefone/ Quiosque/ Informação turística",
-        "Telefone/ Parque/ Informação turística",
-        "Telefone/ Área de laser/ Informação"
+        "Telefone/Área de repouso/Informação turística",
+        "Telefone/Quiosque/Informação turística",
+        "Telefone/Parque/Informação turística",
+        "Telefone/Área de lazer/Informação turística"
       ],
-      "resposta_correcta_texto": "Telefone/ Área de repouso/ Informação turística",
+      "resposta_correcta_texto": "Telefone/Área de repouso/Informação turística",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231823,
@@ -13558,12 +13558,12 @@
       "indice_global": 386,
       "categoria": "indicacao",
       "alternativas": [
-        "Policia/ Posto de abastecimento/ Take-away/ Acomodação e Informação turística",
-        "Policia/ Posto de abastecimento/ Área de laser/ Hotel e Informação turística",
-        "Direcção de saída/ Policia/ Posto de abastecimento/ Take-away/ Acomodação e Informação turística",
-        "Direcção de entrada/ Policia/ Posto de abastecimento/ Take-away/ Acomodação e Informação turística"
+        "Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
+        "Polícia/Posto de abastecimento/Área de lazer/Hotel/Informação turística",
+        "Direcção de saída/Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
+        "Direcção de entrada/Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística"
       ],
-      "resposta_correcta_texto": "Policia/ Posto de abastecimento/ Take-away/ Acomodação e Informação turística",
+      "resposta_correcta_texto": "Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231825,
@@ -13628,12 +13628,12 @@
       "indice_global": 388,
       "categoria": "indicacao",
       "alternativas": [
-        "Parque de campismo/ Sanitários/ Local para fogueira",
-        "Parque de campismo/ Dormitórios/ Local para fogueira",
-        "Acampamento/ Acomodação/ Local de fácil inflamação",
-        "Acampamento/ Sanitários/ Local de fácil inflamação"
+        "Parque de campismo/Sanitários/Local para fogueira",
+        "Parque de campismo/Alojamento/Local para fogueira",
+        "Parque de campismo/Sanitários/Área de piquenique",
+        "Parque de campismo/Dormitórios/Parque de estacionamento"
       ],
-      "resposta_correcta_texto": "Parque de campismo/ Sanitários/ Local para fogueira",
+      "resposta_correcta_texto": "Parque de campismo/Sanitários/Local para fogueira",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231827,
@@ -13841,7 +13841,7 @@
         "Área de repouso com posto de abastecimento",
         "Restaurante com posto de abastecimento",
         "Posto de abastecimento",
-        "Área de laser"
+        "Área de lazer"
       ],
       "resposta_correcta_texto": "Área de repouso com posto de abastecimento",
       "resposta_correcta_indice": 0,
@@ -13909,8 +13909,8 @@
       "categoria": "indicacao",
       "alternativas": [
         "Telefone de emergência",
-        "Posto se saúde",
-        "Telefone",
+        "Posto de saúde",
+        "Telefone público",
         "Telefone privado"
       ],
       "resposta_correcta_texto": "Telefone de emergência",
@@ -14014,7 +14014,7 @@
       "categoria": "indicacao",
       "alternativas": [
         "Artesanato",
-        "Área de laser",
+        "Área de lazer",
         "Pintura",
         "Desenho livre"
       ],
@@ -14366,7 +14366,7 @@
         "Indicação de aproximação de portagem",
         "Pré-advertência de portagem",
         "Portagem",
-        "Via de acesso as portagens"
+        "Via de acesso às portagens"
       ],
       "resposta_correcta_texto": "Indicação de aproximação de portagem",
       "resposta_correcta_indice": 0,
@@ -14435,8 +14435,8 @@
       "alternativas": [
         "Indicação de desvio para veículos pesados de mercadorias",
         "Indicação de desvio para veículos pesados",
-        "Sentido proibido para veiculo pesado de mercadoria",
-        "Sentido proibido para veiculo pesado"
+        "Sentido proibido para veículo pesado de mercadorias",
+        "Sentido proibido para veículo pesado"
       ],
       "resposta_correcta_texto": "Indicação de desvio para veículos pesados de mercadorias",
       "resposta_correcta_indice": 0,
