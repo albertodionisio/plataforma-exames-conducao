@@ -1056,3 +1056,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VII, sina
 | 291 | G19 — Área reservada para veículos de distribuição | Imagem e resposta correspondem |
 
 Foram removidos espaços finais das alternativas das perguntas 282–286. Não foi necessária alteração das respostas correctas.
+
+
+## Continuação da categoria Informação — perguntas 292 a 301 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VII, sinais G20 a G29 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 292 | G20 — Parque de estacionamento para veículos de distribuição | Imagem e resposta correspondem |
+| 293 | G21 — Área reservada para automóveis pesados de mercadorias | Imagem e resposta correspondem |
+| 294 | G22 — Parque de estacionamento para automóveis pesados/de mercadorias | Resposta corrigida: o pictograma contém «P», indicando parque |
+| 295 | G23 — Área reservada para automóveis de mercadorias de peso total superior ao limite indicado | Resposta corrigida: o pictograma contém «R», indicando área reservada |
+| 296 | G24 — Parque de estacionamento para automóveis pesados de mercadorias de peso total superior ao limite indicado | Resposta corrigida: o pictograma contém «P» |
+| 297 | G25 — Área reservada para veículos de obras | Resposta corrigida: a imagem representa veículo de obras, não autocarros |
+| 298 | G26 — Área reservada para autocarros e autocarros médios | Imagem e resposta correspondem |
+| 299 | G27 — Parque de estacionamento para autocarros e autocarros médios | Imagem e resposta correspondem |
+| 300 | G28 — Faixa reservada para autocarros e autocarros médios do lado esquerdo | Resposta corrigida: faixa reservada, não início de faixa |
+| 301 | G29 — Início de faixa reservada para autocarros e autocarros médios do lado esquerdo | Resposta corrigida: início de faixa |
+
+Foram corrigidas seis respostas que não correspondiam ao pictograma/legenda: 294, 295, 296, 297, 300 e 301. As quatro opções foram reformuladas em cada uma, mantendo a resposta certa na primeira posição.
