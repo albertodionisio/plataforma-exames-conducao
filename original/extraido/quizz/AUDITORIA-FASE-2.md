@@ -1036,3 +1036,23 @@ As dez imagens foram abertas individualmente e comparadas com os Quadros VII e X
 | 281 | G9 — Área reservada para motociclos | Imagem e resposta correspondem |
 
 Foram removidos espaços finais das alternativas das perguntas 275–281. Não foi necessária alteração das respostas correctas.
+
+
+## Continuação da categoria Informação — perguntas 282 a 291 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro VII, sinais G10 a G19 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 282 | G10 — Parque de estacionamento para motociclos | Imagem e resposta correspondem |
+| 283 | G11 — Área reservada para automóveis ligeiros | Imagem e resposta correspondem |
+| 284 | G12 — Parque de estacionamento para automóveis ligeiros | Imagem e resposta correspondem |
+| 285 | G13 — Área reservada para táxis | Imagem e resposta correspondem |
+| 286 | G14 — Parque de estacionamento para táxis | Imagem e resposta correspondem |
+| 287 | G15 — Área reservada para mini-autocarros | Imagem e resposta correspondem |
+| 288 | G16 — Parque de estacionamento para mini-autocarros | Imagem e resposta correspondem |
+| 289 | G17 — Área reservada para autocarros médios | Imagem e resposta correspondem |
+| 290 | G18 — Parque de estacionamento para autocarros médios | Imagem e resposta correspondem |
+| 291 | G19 — Área reservada para veículos de distribuição | Imagem e resposta correspondem |
+
+Foram removidos espaços finais das alternativas das perguntas 282–286. Não foi necessária alteração das respostas correctas.
