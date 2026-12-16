@@ -316,3 +316,14 @@ A cópia auditada foi novamente verificada por programa: **417 registos**, e as 
 A fonte original `quizz.json` permanece inalterada. As correções estão apenas em `quizz-corrigido.json`.
 
 **Limite:** esta revisão confirma as perguntas aqui identificadas e as legendas visíveis no PDF; não certifica ainda a totalidade das 417 perguntas. A validação semântica das restantes categorias continua em curso.
+
+
+## Revisão visual da categoria «Perigo» — perguntas 7 a 30 — 2026-12-16
+
+As perguntas 7–30 foram confrontadas individualmente com as imagens extraídas e com as legendas D1–D24 do Quadro IV do PDF. Resultado: **24/24 imagens correspondem à resposta correcta identificada**. Não foi detectada inversão de resposta nesta amostra.
+
+Foram melhorados os distratores das perguntas:
+- **7:** substituídas opções quase sinónimas («Semáforo» / «Sinalização luminosa de semáforo») por significados de sinais distintos do mesmo quadro, para garantir uma única resposta defensável.
+- **19–20:** substituídas opções com erros de formulação («à direita», «à retaguarda») por alternativas simétricas de inclinação moderada/acentuada, mantendo a distinção subida/descida.
+
+As restantes respostas e opções foram mantidas. Referências: D1–D24, páginas 21–24 do PDF de sinais (numeração interna do ficheiro).
