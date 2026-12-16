@@ -648,3 +648,23 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais
 | 99 | E10 — Proibição de ultrapassar a automóveis pesados | Imagem e resposta correspondem |
 
 Na pergunta 99, foi também corrigida a formulação dos dois distratores relativos ao fim da proibição. Não foi alterada a resposta correcta.
+
+
+## Continuação da categoria Proibição — perguntas 100 a 109 — 2026-12-16
+
+As dez imagens foram abertas individualmente e comparadas com o Quadro V, sinais E11 a E20 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 100 | E11 — Fim da proibição de ultrapassar a automóveis pesados | Imagem e resposta correspondem |
+| 101 | E12 — Proibição de exceder a velocidade de 80 km/h | Imagem e resposta correspondem |
+| 102 | E13 — Fim da proibição de exceder a velocidade de 80 km/h | Imagem e resposta correspondem |
+| 103 | E14 — Proibição de ultrapassar para motociclos simples | Imagem e resposta correspondem |
+| 104 | E15 — Fim da proibição de ultrapassar para motociclos simples | Imagem e resposta correspondem |
+| 105 | E16 — Trânsito proibido a velocípedes | Imagem e resposta correspondem |
+| 106 | E17 — Trânsito proibido a peões | Imagem e resposta correspondem |
+| 107 | E18 — Trânsito proibido a velocípedes e peões | Imagem e resposta correspondem |
+| 108 | E19 — Trânsito proibido a veículos de peso por eixo superior a 2 t | Imagem e resposta correspondem |
+| 109 | E20 — Trânsito proibido a veículos de peso total superior a 12 t | Imagem e resposta correspondem |
+
+Não foi necessária alteração das respostas correctas ou das quatro alternativas deste lote.
