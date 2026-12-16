@@ -8934,9 +8934,9 @@
       "categoria": "combinados",
       "alternativas": [
         "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
-        "Sentido obrigatório para veículos de mercadorias com peso superior a...t ",
-        "Sentido obrigatório para veículos de pesados com peso superior a...t ",
-        "Sentido obrigatório para veículos de pesados com peso superior a...t"
+        "Sentido obrigatório para veículos de mercadorias com peso inferior a...t",
+        "Sentido obrigatório para veículos de passageiros com peso superior a...t",
+        "Sentido obrigatório para veículos de mercadorias com peso igual ou inferior a...t"
       ],
       "resposta_correcta_texto": "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
       "resposta_correcta_indice": 0,
