@@ -9,8 +9,8 @@ Este ficheiro acompanha apenas o banco do Quiz de Sinais extraído do APK origin
 - **Concluído:** extracção estrutural de 417 registos; inspecção visual registada das 416 imagens existentes; Agente regulador (1–6) confrontada; Perigo (7–89) revista 83/83; Proibição (90–154) revista 65/65; Obrigação (155–209) revista 55/55; correcções fundamentadas de respostas 52, 53, 86, 87, 118, 119, 200, 202, 203 e 308; valores dos sinais preenchidos onde visíveis (Q101, 102, 108–112, 121, 126, 138, 255); categoria 417 atribuída; alternativas irregulares/repetidas regularizadas na cópia auditada.
 - **Estado estrutural actual:** 417 perguntas; quatro alternativas distintas em cada registo; texto e índice da resposta coerentes; todas as categorias preenchidas; pergunta 223 continua sem imagem.
 - **Por fazer:**
-  1. Recuperar a imagem original da pergunta 223 a partir do APK original, sem usar uma imagem aproximada.
-  2. Continuar a revisão semântica/legal das respostas e dos distratores, por categoria, confrontando cada imagem com a legenda exacta no PDF. Próxima categoria: Afecção à via (Q210–224); Q223 continua sem imagem recuperada.
+  1. Recuperar a imagem original da pergunta 223 a partir do APK original. A prancha do Quadro XI, página 51 do PDF, confirma a referência L14 e o significado, mas o recorte de referência não deve ser confundido com o recurso original extraído do APK.
+  2. Continuar a revisão semântica/legal das respostas e dos distratores, por categoria, confrontando cada imagem com a legenda exacta no PDF. Revisão semântica restante: Informação (Q312–359) e Indicação (Q360–417). A categoria Afectação à via (Q210–224) já foi confrontada com o Quadro XI; Q223/L14 tem legenda confirmada, mas continua sem o ficheiro de imagem original do APK integrado.
   3. Rever as alternativas das perguntas já regularizadas para garantir que cada conjunto tem apenas uma resposta defensável e que os distratores não são ambíguos.
   4. Executar validação automática específica da cópia auditada e registar o resultado.
   5. Só depois de concluir a validação do banco, preparar a integração no Quiz de Sinais da plataforma; não alterar agora o código da interface nem substituir a extração original.
@@ -23,3 +23,11 @@ Este ficheiro acompanha apenas o banco do Quiz de Sinais extraído do APK origin
 - Não inventar imagem, legenda, resposta ou alternativa para resolver uma lacuna.
 - Não declarar validação jurídica oficial: o PDF do projecto é referência visual; dúvidas normativas devem ser assinaladas para confirmação profissional/INATRO.
 - Não integrar no app antes de a cópia auditada passar a validação de conteúdo e de estrutura.
+
+
+### Actualização de progresso — 2026-12-16, continuação
+- Afectação à via Q210–224: nomenclatura confrontada com o Quadro XI; Q223/L14 continua sem o ficheiro original no pacote.
+- Cedência de passagem Q259–271: 13/13 confrontadas com os Quadros XII/XIII.
+- Informação Q272–311: revisão registada no relatório; continuar Q312–359.
+- Indicação Q360–417: confrontadas as legendas H1–H60; ajustes em Q373, Q394, Q401, Q404 e Q406 registados. Falta a revisão visual individual completa das imagens da categoria.
+- A Fase 2 permanece EM CURSO; não integrar ainda no app.
