@@ -176,7 +176,7 @@ A pergunta 223 continua sem imagem e não pôde ser inspecionada visualmente. A 
 
 ## Atualização quantitativa — alternativas duplicadas
 
-A recontagem direta do ficheiro `quizz.json` identificou **11 perguntas** com alternativas repetidas dentro da própria pergunta: 44, 45, 57, 58, 166, 167, 179, 180, 308, 357 e 374. O número anterior de 12 estava incorreto e fica substituído por esta contagem.
+A recontagem direta do ficheiro `quizz.json` identificou **11 perguntas** com alternativas repetidas dentro da própria pergunta: 44, 45, 57, 58, 166, 167, 179, 180, 255, 308, 357 e 374. O número anterior de 12 estava incorreto e fica substituído por esta contagem.
 
 Foram identificados ainda:
 - **54 grupos** de perguntas que partilham o mesmo conjunto de alternativas, independentemente da ordem;
@@ -278,7 +278,7 @@ Foi atualizada a cópia auditada `quizz-corrigido.json` para que as perguntas qu
 | 357 | Alternativa repetida | 4 opções distintas |
 | 367 | 5 opções | reduzida a 4 opções |
 
-- Total: **12 perguntas atualizadas**.
+- Total: **13 perguntas atualizadas**.
 - A resposta correta foi mantida como primeira alternativa (índice 0) em todas as 13 perguntas.
 - As alternativas novas foram redigidas como distratores plausíveis e distintas, preservando a resposta correta extraída/corrigida.
 - A pergunta 367 foi reduzida de cinco para quatro alternativas; foi retirada a opção «Advertência da direcção de saída», por se sobrepor à ideia de pré-advertência e ser menos específica.
@@ -381,7 +381,7 @@ As restantes respostas e opções foram mantidas. Referências: E1–E20, págin
 
 ### Rectificação de controlo — 2026-12-16
 
-A primeira atualização de alternativas incluiu por engano a pergunta 255, que não pertence à lista final de perguntas com alternativas duplicadas. A pergunta 255 foi restaurada integralmente a partir de `quizz.json` na cópia `quizz-corrigido.json`. Assim, o total correto desta regularização é **12 perguntas**: 11 com alternativas repetidas e a pergunta 367 com cinco alternativas. A pergunta 255 não conta como corrigida nesta tarefa. A extração original permanece intacta.
+A pergunta 255 foi inicialmente restaurada, mas uma nova verificação normalizando espaços confirmou que duas das suas alternativas eram duplicadas. A pergunta foi então corrigida com quatro opções distintas, mantendo a resposta correta. Assim, o total correto desta regularização é **13 perguntas**: 12 com alternativas repetidas e a pergunta 367 com cinco alternativas. A extração original permanece intacta.
 
 
 ## Continuação da categoria «Proibição» — perguntas 110 a 129 — 2026-12-16
@@ -410,3 +410,8 @@ Foram melhorados os distratores das Q130 e Q133–137, retirando opções vagas,
 - Q143–146: mantidas as designações «Estacionamento condicionado» e «Estacionamento limitado», conforme as legendas E54–E57 e os painéis visíveis.
 
 As restantes respostas foram mantidas. Referências: E41–E61, páginas 29–30 do PDF.
+
+
+### Verificação da nomenclatura das perguntas 44 e 45 — 2026-12-16
+
+As imagens extraídas foram abertas e comparadas com o Quadro II do PDF `sinais (5).pdf`. A pergunta 44 corresponde ao sinal A36, cuja legenda é «Entroncamento agudo da direita»; a pergunta 45 corresponde ao sinal A6, «Entroncamento agudo da esquerda». As respostas corretas foram alinhadas com estas legendas. As alternativas distratoras foram redigidas com base em outros tipos de entroncamento presentes no mesmo quadro. A conferência da imagem confirma a correspondência dos dois sinais; a validação legal final continua dependente da edição oficial aplicável.
