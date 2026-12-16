@@ -1526,12 +1526,12 @@
       "indice_global": 43,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento agudo da direita",
-        "Entroncamento agudo para à esquerda",
-        "Entroncamento agudo da direita",
-        "Entroncamento agudo da esquerda"
+        "Entroncamento agudo à direita",
+        "Entroncamento agudo à esquerda",
+        "Entroncamento em T à direita",
+        "Entroncamento em T à esquerda"
       ],
-      "resposta_correcta_texto": "Entroncamento agudo da direita",
+      "resposta_correcta_texto": "Entroncamento agudo à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230879,
@@ -1561,12 +1561,12 @@
       "indice_global": 44,
       "categoria": "perigo",
       "alternativas": [
-        "Entroncamento agudo da esquerda",
-        "Entroncamento agudo para à direita",
-        "Entroncamento agudo da direita",
-        "Entroncamento agudo da esquerda"
+        "Entroncamento agudo à esquerda",
+        "Entroncamento agudo à direita",
+        "Entroncamento em T à esquerda",
+        "Entroncamento em T à direita"
       ],
-      "resposta_correcta_texto": "Entroncamento agudo da esquerda",
+      "resposta_correcta_texto": "Entroncamento agudo à esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131230880,
@@ -1992,8 +1992,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Curva fechada à direita",
+        "Curva fechada à esquerda",
         "Inversão de sentido de marcha à direita",
-        "Inversão de sentido de marcha à direita"
+        "Inversão de sentido de marcha à esquerda"
       ],
       "resposta_correcta_texto": "Curva fechada à direita",
       "resposta_correcta_indice": 0,
@@ -2008,9 +2009,7 @@
         "desvio_cinza": 79.9,
         "provavel_em_branco": false
       },
-      "avisos": [
-        "alternativas:3"
-      ],
+      "avisos": [],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
         "classe": "Lcom/app/codigoesinaisdetransito/BaseDadosQuizz;",
@@ -2029,7 +2028,7 @@
       "alternativas": [
         "Curva fechada à esquerda",
         "Curva fechada à direita",
-        "Inversão de sentido de marcha à direita",
+        "Inversão de sentido de marcha à esquerda",
         "Inversão de sentido de marcha à direita"
       ],
       "resposta_correcta_texto": "Curva fechada à esquerda",
@@ -5818,9 +5817,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Pista obrigatória para velocípedes",
-        "Pista obrigatória para bicicletas",
-        "Faixa obrigatória para motociclos",
-        "Pista obrigatória para bicicletas"
+        "Pista obrigatória para peões",
+        "Pista obrigatória para motociclos",
+        "Pista obrigatória para veículos de tracção animal"
       ],
       "resposta_correcta_texto": "Pista obrigatória para velocípedes",
       "resposta_correcta_indice": 0,
@@ -5853,9 +5852,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Pista obrigatória para velocípedes e peões",
-        "Pista obrigatória para bicicletas e pessoas",
-        "Faixa obrigatória para motociclos e peões",
-        "Pista obrigatória para bicicletas e pessoas"
+        "Pista obrigatória para velocípedes",
+        "Pista obrigatória para peões",
+        "Pista obrigatória para velocípedes e motociclos"
       ],
       "resposta_correcta_texto": "Pista obrigatória para velocípedes e peões",
       "resposta_correcta_indice": 0,
@@ -6272,12 +6271,12 @@
       "indice_global": 178,
       "categoria": "obrigacao",
       "alternativas": [
-        "Via obrigatória automóveis pesados",
-        "Via obrigatória veículos pesados de mercadorias",
-        "Via obrigatória automóveis pesados",
-        "Via obrigatória veículos de dimensões anormais"
+        "Via obrigatória para automóveis pesados",
+        "Via obrigatória para veículos pesados de mercadorias",
+        "Via obrigatória para veículos de dimensões anormais",
+        "Via obrigatória para veículos pesados de passageiros"
       ],
-      "resposta_correcta_texto": "Via obrigatória automóveis pesados",
+      "resposta_correcta_texto": "Via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231667,
@@ -6307,12 +6306,12 @@
       "indice_global": 179,
       "categoria": "obrigacao",
       "alternativas": [
-        "Fim da via obrigatória automóveis pesados",
-        "Fim da via obrigatória veículos pesados de mercadorias",
-        "Fim da via obrigatória automóveis pesados",
-        "Fim da via obrigatória veículos de dimensões anormais"
+        "Fim da via obrigatória para automóveis pesados",
+        "Fim da via obrigatória para veículos pesados de mercadorias",
+        "Fim da via obrigatória para veículos de dimensões anormais",
+        "Fim da via obrigatória para veículos pesados de passageiros"
       ],
-      "resposta_correcta_texto": "Fim da via obrigatória automóveis pesados",
+      "resposta_correcta_texto": "Fim da via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231668,
@@ -8935,9 +8934,9 @@
       "categoria": "combinados",
       "alternativas": [
         "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
-        "Sentido obrigatório para veículos de mercadorias com peso superior a...t ",
-        "Sentido obrigatório para veículos de pesados com peso superior a...t ",
-        "Sentido obrigatório para veículos de pesados com peso superior a...t"
+        "Sentido obrigatório para veículos de mercadorias com peso inferior a...t",
+        "Sentido obrigatório para veículos pesados de passageiros com peso superior a...t",
+        "Sentido obrigatório para veículos de mercadorias com peso superior a...t que transportem matérias perigosas"
       ],
       "resposta_correcta_texto": "Sentido obrigatório para veículos de mercadorias com peso superior a...t",
       "resposta_correcta_indice": 0,
@@ -10790,9 +10789,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Faixa reservada para trens do lado esquerdo",
-        "Área reservada para trens do lado direito",
-        "Faixa reservada para trens do lado esquerdo",
-        "zona reservada para trens do lado direito"
+        "Faixa reservada para trens do lado direito",
+        "Faixa reservada para autocarros do lado esquerdo",
+        "Faixa reservada para autocarros do lado direito"
       ],
       "resposta_correcta_texto": "Faixa reservada para trens do lado esquerdo",
       "resposta_correcta_indice": 0,
@@ -12510,9 +12509,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Via de sentido único para a esquerda",
-        "Estrada de sentido único para a direita",
-        "Via de sentido único para a esquerda",
-        "Estrada de sentido único para a esquerda"
+        "Via de sentido único para a direita",
+        "Via de sentido duplo",
+        "Fim da via de sentido único"
       ],
       "resposta_correcta_texto": "Via de sentido único para a esquerda",
       "resposta_correcta_indice": 0,
@@ -12862,7 +12861,6 @@
         "Direcção de saída",
         "Complemento da direcção de saída",
         "Pré-advertência da direcção de saída",
-        "Advertência da direcção de saída",
         "Via de direcção de saída"
       ],
       "resposta_correcta_texto": "Direcção de saída",
@@ -12878,9 +12876,7 @@
         "desvio_cinza": 95.8,
         "provavel_em_branco": false
       },
-      "avisos": [
-        "alternativas:5"
-      ],
+      "avisos": [],
       "origem": {
         "apk": "Codigo_e_Sinais_de_Transito_1_1.apk",
         "classe": "Lcom/app/codigoesinaisdetransito/BaseDadosQuizz;",
@@ -13108,9 +13104,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Direcção de saída do centro da cidade",
-        "Pré-advertência de entrada ao centro da cidade",
-        "Direcção de saída do centro da cidade",
-        "Direcção de entrada ao centro da cidade"
+        "Direcção de entrada ao centro da cidade",
+        "Pré-advertência de saída do centro da cidade",
+        "Direcção de saída para localidade vizinha"
       ],
       "resposta_correcta_texto": "Direcção de saída do centro da cidade",
       "resposta_correcta_indice": 0,
