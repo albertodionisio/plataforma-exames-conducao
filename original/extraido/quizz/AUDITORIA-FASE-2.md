@@ -1154,3 +1154,18 @@ Na conferência visual das pranchas do Quadro VII (páginas 35–39 do PDF de re
 | 353–355 | «Indicação de aproximação da saída da auto-estrada» a 300 m, 200 m e 100 m | Legendas G81–G83. |
 
 As quatro alternativas foram mantidas distintas e os índices das respostas foram recalculados. Este lote não fecha toda a revisão Q312–359: as restantes correspondências e distratores continuam a exigir conferência individual, sobretudo onde a numeração interna dos ficheiros de imagem não coincide de forma inequívoca com a sequência impressa do quadro.
+
+
+## Revisão visual da categoria Indicação — perguntas 360 a 417 — 2026-12-16
+
+Foram inspeccionadas as pranchas do Quadro VIII nas páginas 39–45 do PDF de referência, incluindo os sinais H1–H60 relevantes para este lote. A correspondência visual foi confirmada para os sinais de direcção, informação turística e serviços, bem como para os sinais de orientação rodoviária.
+
+- **Q367/H7:** a resposta «Direcção de saída» corresponde à legenda da prancha; não necessita de alteração.
+- **Q373/H13, Q374/H14:** advertência de saída da cidade e direcção de saída do centro da cidade, respectivamente.
+- **Q394/H34:** serviços indicados no painel: posto de abastecimento com oficina, polícia/hospital e parque para reboques de campismo.
+- **Q401/H44:** serviços de emergência e contactos de emergência correspondem aos pictogramas.
+- **Q404/H47, Q406/H49:** indicação da existência de porto e distâncias por percorrer.
+- **Q413/H56:** corrigida a alternativa que continha o marcador incompleto «a...m»; a placa apresenta Luís Cabral a 150 m, a norte.
+- **Q414/H57:** indicação de Luís Cabral a norte.
+
+A revisão visual deste lote está registada, mas a validação de cada distrator continua a exigir confirmação de unicidade e adequação pedagógica. A revisão do banco completo ainda não pode ser declarada concluída enquanto persistirem a imagem original em falta da Q223 e os lotes por rever indicados em PENDENTE.
