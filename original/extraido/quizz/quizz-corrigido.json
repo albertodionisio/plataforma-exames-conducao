@@ -8583,12 +8583,12 @@
       "indice_global": 244,
       "categoria": "combinados",
       "alternativas": [
-        "Proibição de voltar a direita para veículos com reboque",
-        "Proibição de voltar a esquerda para veículos com reboque",
-        "Fim da proibição de voltar a direita para veículos pesados de mercadoria",
-        "Fim da proibição de voltar a direita para veículos com reboque"
+        "Proibição de voltar à direita a veículos com reboque.",
+        "Proibição de voltar à esquerda a veículos com reboque.",
+        "Proibição de inversão do sentido de marcha a veículos com reboque.",
+        "Fim da proibição de voltar à direita a veículos com reboque."
       ],
-      "resposta_correcta_texto": "Proibição de voltar a direita para veículos com reboque",
+      "resposta_correcta_texto": "Proibição de voltar à direita a veículos com reboque.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231969,
@@ -8618,12 +8618,12 @@
       "indice_global": 245,
       "categoria": "combinados",
       "alternativas": [
-        "Paragem proibida a veículos que transportam substâncias perigosas",
-        "Estacionamento proibido a veículos que transportam substâncias perigosas",
-        "Paragem proibida a veículos de dimensões anormais",
-        "Estacionamento proibido a veículos de dimensões anormais"
+        "Paragem proibida a veículos que transportam substâncias perigosas.",
+        "Estacionamento proibido a veículos que transportam substâncias perigosas.",
+        "Paragem proibida a veículos de dimensões anormais.",
+        "Estacionamento proibido a veículos de mercadorias."
       ],
-      "resposta_correcta_texto": "Paragem proibida a veículos que transportam substâncias perigosas",
+      "resposta_correcta_texto": "Paragem proibida a veículos que transportam substâncias perigosas.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231970,
@@ -8653,12 +8653,12 @@
       "indice_global": 246,
       "categoria": "combinados",
       "alternativas": [
-        "Proibição de exceder a velocidade de... km/h de dia",
-        "Proibição de exceder a velocidade de... km/h de noite",
-        "Proibição de exceder a velocidade de... km/h de a todo momento",
-        "Fim da Proibição de exceder a velocidade de... km/h"
+        "Proibição de exceder 120 km/h durante o dia.",
+        "Proibição de exceder 120 km/h durante a noite.",
+        "Proibição de exceder 120 km/h a qualquer hora.",
+        "Fim da proibição de exceder 120 km/h."
       ],
-      "resposta_correcta_texto": "Proibição de exceder a velocidade de... km/h de dia",
+      "resposta_correcta_texto": "Proibição de exceder 120 km/h durante o dia.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231971,
@@ -8688,12 +8688,12 @@
       "indice_global": 247,
       "categoria": "combinados",
       "alternativas": [
-        "Trânsito proibido a veículos de mercadorias com comprimento superior a... m das... às...",
-        "Trânsito proibido a veículos pesados com comprimento superior a... m das... às...",
-        "Trânsito proibido a veículos de dimensões anormais das... às...",
-        "Trânsito proibido a veículos pesados de mercadoria e  das... às..."
+        "Trânsito proibido a veículos de mercadorias com comprimento superior a 15 m das 06:30 às 09:00 e das 16:00 às 20:00.",
+        "Trânsito proibido a veículos de mercadorias com comprimento inferior a 15 m nos mesmos horários.",
+        "Trânsito proibido a veículos pesados de passageiros com comprimento superior a 15 m nos mesmos horários.",
+        "Trânsito proibido a veículos de mercadorias com comprimento superior a 15 m durante todo o dia."
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de mercadorias com comprimento superior a... m das... às...",
+      "resposta_correcta_texto": "Trânsito proibido a veículos de mercadorias com comprimento superior a 15 m das 06:30 às 09:00 e das 16:00 às 20:00.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231972,
@@ -8723,12 +8723,12 @@
       "indice_global": 248,
       "categoria": "combinados",
       "alternativas": [
-        "Proibição de exceder a velocidade de... a motociclos simples",
-        "Proibição de exceder a velocidade de... a motociclos com carro",
-        "Proibição de exceder a velocidade de... a velocípedes",
-        "Proibição de exceder a velocidade de... a velocípedes e motociclos"
+        "Proibição de exceder 60 km/h a motociclos simples.",
+        "Proibição de exceder 60 km/h a motociclos com carro.",
+        "Proibição de exceder 60 km/h a automóveis ligeiros.",
+        "Proibição de exceder 60 km/h a velocípedes."
       ],
-      "resposta_correcta_texto": "Proibição de exceder a velocidade de... a motociclos simples",
+      "resposta_correcta_texto": "Proibição de exceder 60 km/h a motociclos simples.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231973,
@@ -8758,12 +8758,12 @@
       "indice_global": 249,
       "categoria": "combinados",
       "alternativas": [
-        "Proibição de ultrapassar por... km",
-        "Proibição de ultrapassar",
-        "Proibição de circular pela faixa secundária por... km",
-        "Proibição de ultrapassar pela direita por... km"
+        "Proibição de ultrapassar durante 2 km.",
+        "Proibição de ultrapassar durante 1 km.",
+        "Proibição de ultrapassar durante 5 km.",
+        "Proibição de ultrapassar apenas veículos pesados durante 2 km."
       ],
-      "resposta_correcta_texto": "Proibição de ultrapassar por... km",
+      "resposta_correcta_texto": "Proibição de ultrapassar durante 2 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231974,
@@ -8793,12 +8793,12 @@
       "indice_global": 250,
       "categoria": "combinados",
       "alternativas": [
-        "Curva acentuada à esquerda a... m",
-        "Curva sucessiva primeira à esquerda a... m",
-        "Curva sucessiva primeira à direita a... m",
-        "Curva acentuada à direita a... m"
+        "Curva acentuada à esquerda a 200 m.",
+        "Curva acentuada à direita a 200 m.",
+        "Curvas sucessivas, primeira à esquerda, a 200 m.",
+        "Curva à esquerda e contracurva a 200 m."
       ],
-      "resposta_correcta_texto": "Curva acentuada à esquerda a... m",
+      "resposta_correcta_texto": "Curva acentuada à esquerda a 200 m.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231975,
@@ -8828,12 +8828,12 @@
       "indice_global": 251,
       "categoria": "combinados",
       "alternativas": [
-        "Visibilidade reduzida por... km",
-        "Ventos laterais por... km",
-        "Ventos laterais à esquerda por... km",
-        "Ventos laterais à direita por... km"
+        "Visibilidade reduzida ao longo de 5 km.",
+        "Ventos laterais ao longo de 5 km.",
+        "Visibilidade reduzida ao longo de 1 km.",
+        "Visibilidade reduzida ao longo de 10 km."
       ],
-      "resposta_correcta_texto": "Visibilidade reduzida por... km",
+      "resposta_correcta_texto": "Visibilidade reduzida ao longo de 5 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231976,
@@ -8863,12 +8863,12 @@
       "indice_global": 252,
       "categoria": "combinados",
       "alternativas": [
-        "Lomba; não exceder a velocidade indicada",
-        "Depressão; não exceder a velocidade indicada",
-        "Lomba ou depressão; não exceder a velocidade indicada",
-        "Lomba ou depressão; pode exceder a velocidade indicada"
+        "Lomba; transitar com prudência e respeitar 60 km/h.",
+        "Depressão; transitar com prudência e respeitar 60 km/h.",
+        "Lomba; transitar com prudência e respeitar 80 km/h.",
+        "Lomba ou depressão; pode exceder 60 km/h."
       ],
-      "resposta_correcta_texto": "Lomba; não exceder a velocidade indicada",
+      "resposta_correcta_texto": "Lomba; transitar com prudência e respeitar 60 km/h.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231977,
@@ -8898,12 +8898,12 @@
       "indice_global": 253,
       "categoria": "combinados",
       "alternativas": [
-        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a...t (báscula)",
-        "Sentido obrigatório à direita para veículos de mercadorias com peso superior a...t (báscula) ",
-        "Sentido obrigatório à direita para veículos de pesados com peso superior a...t (báscula) ",
-        "Sentido obrigatório à esquerda para veículos de pesados com peso superior a...t (báscula)"
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
+        "Sentido obrigatório à direita para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso inferior a 10 t, durante 1 km até à báscula.",
+        "Sentido obrigatório à esquerda para veículos de passageiros com peso superior a 10 t, durante 1 km até à báscula."
       ],
-      "resposta_correcta_texto": "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a...t (báscula)",
+      "resposta_correcta_texto": "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231978,
