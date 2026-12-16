@@ -122,3 +122,16 @@ Foram melhorados os distratores das perguntas:
 - **19–20:** substituídas opções com erros de formulação («à direita», «à retaguarda») por alternativas simétricas de inclinação moderada/acentuada, mantendo a distinção subida/descida.
 
 As restantes respostas e opções foram mantidas. Referências: D1–D24, páginas 21–24 do PDF de sinais (numeração interna do ficheiro).
+
+
+## Continuação da categoria «Perigo» — perguntas 31 a 50 — 2026-12-16
+
+As 20 imagens das perguntas 31–50 foram abertas individualmente e confrontadas com as legendas do Quadro IV (sinais D25–D44). **20/20 imagens correspondem à resposta identificada.** Não foi encontrada inversão da chave nesta amostra.
+
+Foram corrigidos:
+- Q31: distratores genéricos («Alerta», «Perigo») substituídos por designações concretas de outros sinais de perigo.
+- Q36–37: normalizada a nomenclatura para «Entroncamento oblíquo à direita/esquerda».
+- Q40–41: corrigida a forma plural «Entroncamentos sucessivos contrários à direita e à esquerda» / «... à esquerda e à direita».
+- Q42–43: corrigida a construção «para à» para «para a», conforme a legenda do sinal.
+
+As restantes respostas e opções foram mantidas. Referências: D25–D44, páginas 23–24 do PDF.
