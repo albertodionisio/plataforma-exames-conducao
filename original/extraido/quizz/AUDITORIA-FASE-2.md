@@ -398,3 +398,15 @@ Correcções fundamentadas:
 - Q126: limite de peso por eixo múltiplo preenchido para **10 t**.
 
 As restantes respostas e opções foram mantidas. Referências: E21–E40, páginas 28–29 do PDF de sinais.
+
+
+## Continuação da categoria «Proibição» — perguntas 130 a 149 — 2026-12-16
+
+As 20 imagens das perguntas 130–149 foram abertas e comparadas com as legendas E41–E61 do PDF. **20/20 imagens correspondem à resposta identificada.**
+
+Foram melhorados os distratores das Q130 e Q133–137, retirando opções vagas, regionalismos inadequados e sinónimos que podiam confundir a resposta. As opções foram substituídas por significados de sinais distintos e próximos da mesma família.
+- Q138: o sinal E49 mostra **30 t** para o peso total do conjunto de veículos de mercadorias; o marcador genérico `...t` foi substituído por 30 t.
+- Q139 e Q142: ambos os sinais têm a legenda «Estacionamento proibido» no PDF; mantêm-se as duas perguntas porque as imagens representam sinais distintos do quadro, sem inventar uma diferença de significado.
+- Q143–146: mantidas as designações «Estacionamento condicionado» e «Estacionamento limitado», conforme as legendas E54–E57 e os painéis visíveis.
+
+As restantes respostas foram mantidas. Referências: E41–E61, páginas 29–30 do PDF.
