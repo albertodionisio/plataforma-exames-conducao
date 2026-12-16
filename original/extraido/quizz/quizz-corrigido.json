@@ -5854,7 +5854,7 @@
         "Pista obrigatória para velocípedes e peões",
         "Pista obrigatória para velocípedes",
         "Pista obrigatória para peões",
-        "Pista obrigatória para motociclos"
+        "Pistas obrigatórias separadas para peões e velocípedes"
       ],
       "resposta_correcta_texto": "Pista obrigatória para velocípedes e peões",
       "resposta_correcta_indice": 0,
@@ -6272,9 +6272,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para automóveis pesados",
-        "Via obrigatória para veículos pesados de mercadorias",
-        "Via obrigatória para veículos de dimensões anormais",
-        "Via obrigatória para veículos pesados de passageiros"
+        "Via obrigatória para veículos de mercadorias",
+        "Via obrigatória para veículos pesados de passageiros",
+        "Via obrigatória para veículos de dimensões anormais"
       ],
       "resposta_correcta_texto": "Via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
@@ -6307,9 +6307,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para automóveis pesados",
-        "Fim da via obrigatória para veículos pesados de mercadorias",
-        "Fim da via obrigatória para veículos de dimensões anormais",
-        "Fim da via obrigatória para veículos pesados de passageiros"
+        "Fim da via obrigatória para veículos de mercadorias",
+        "Fim da via obrigatória para veículos pesados de passageiros",
+        "Fim da via obrigatória para veículos de dimensões anormais"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para automóveis pesados",
       "resposta_correcta_indice": 0,
@@ -10789,9 +10789,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para trens",
-        "Faixa reservada para trens do lado esquerdo",
-        "Início de faixa reservada para trens do lado esquerdo",
-        "Área reservada para autocarros e trens"
+        "Área reservada para autocarros",
+        "Área reservada para autocarros e trens",
+        "Área reservada para veículos de mercadorias"
       ],
       "resposta_correcta_texto": "Área reservada para trens",
       "resposta_correcta_indice": 0,
@@ -12859,9 +12859,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Direcção de saída",
-        "Pré-advertência da direcção de saída",
-        "Advertência da direcção de saída",
-        "Complemento de direcção de saída"
+        "Pré-sinalização de direcção",
+        "Indicação de acesso a uma localidade",
+        "Indicação de distância a percorrer"
       ],
       "resposta_correcta_texto": "Direcção de saída",
       "resposta_correcta_indice": 0,
@@ -13104,9 +13104,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Direcção de saída do centro da Cidade",
-        "Advertência de saída do centro da Cidade",
-        "Advertência da direcção terminal",
-        "Direcção terminal"
+        "Direcção de entrada no centro da Cidade",
+        "Indicação de direcção para uma localidade",
+        "Indicação de desvio temporário"
       ],
       "resposta_correcta_texto": "Direcção de saída do centro da Cidade",
       "resposta_correcta_indice": 0,
