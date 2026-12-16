@@ -1957,9 +1957,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Trânsito nos dois sentidos",
-        "Via com sentido duplo",
-        "Estrada com dupla faixa",
-        "Via rapida com duplo sentido"
+        "Via de sentido único para a direita",
+        "Via de sentido único para a esquerda",
+        "Cruzamento com trânsito nos dois sentidos"
       ],
       "resposta_correcta_texto": "Trânsito nos dois sentidos",
       "resposta_correcta_indice": 0,
@@ -2272,9 +2272,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Depressão",
-        "Ponte móvel",
-        "Via sujeita a inundação",
-        "Lomba de elevação inferior"
+        "Lomba",
+        "Lomba ou depressão",
+        "Ponte móvel"
       ],
       "resposta_correcta_texto": "Depressão",
       "resposta_correcta_indice": 0,
@@ -2307,9 +2307,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Tractor agrícola",
-        "Via destinada à transportes agrícolas",
-        "Via destinada à transportes de dimensões anormais",
-        "Veiculo agrícola"
+        "Veículos de obras",
+        "Veículos de tracção animal",
+        "Animais"
       ],
       "resposta_correcta_texto": "Tractor agrícola",
       "resposta_correcta_indice": 0,
@@ -2342,9 +2342,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Pista de aviação",
-        "Pista de avião",
-        "Aeroporto",
-        "Aproximação de um Aeroporto"
+        "Passagem de nível",
+        "Túnel",
+        "Sinalização luminosa"
       ],
       "resposta_correcta_texto": "Pista de aviação",
       "resposta_correcta_indice": 0,
@@ -2377,9 +2377,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Visibilidade reduzida",
-        "Passadeira",
-        "Via Sem iluminação",
-        "Via Com iluminação aumentada"
+        "Pavimento escorregadio",
+        "Congestionamento de tráfego",
+        "Túnel"
       ],
       "resposta_correcta_texto": "Visibilidade reduzida",
       "resposta_correcta_indice": 0,
@@ -2412,9 +2412,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Congestionamento de tráfego",
-        "Via de sentido único",
-        "Um veículo de cada vez",
-        "tráfego condicionado"
+        "Cruzamento",
+        "Cruzamento com trânsito nos dois sentidos",
+        "Trânsito nos dois sentidos"
       ],
       "resposta_correcta_texto": "Congestionamento de tráfego",
       "resposta_correcta_indice": 0,
@@ -2447,9 +2447,9 @@
       "categoria": "perigo",
       "alternativas": [
         "Cruzamento com trânsito nos dois sentidos",
-        "Cruzamento com trânsito",
-        "Via de faixa dupla",
-        "Via de faixa única com sentido duplo"
+        "Cruzamento",
+        "Cruzamento com estrada sem prioridade",
+        "Cruzamento com estrada com prioridade"
       ],
       "resposta_correcta_texto": "Cruzamento com trânsito nos dois sentidos",
       "resposta_correcta_indice": 0,
