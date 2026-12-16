@@ -11423,12 +11423,12 @@
       "indice_global": 325,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservado para veículos de dimensões anormais",
-        "Área reservada para veículos que transportam sustâncias perigosas",
+        "Área reservada para veículos de dimensões anormais",
+        "Área reservada para veículos que transportam substâncias perigosas",
         "Faixa reservada para veículos de alta tonelagem",
         "Parque de estacionamento para veículos pesados"
       ],
-      "resposta_correcta_texto": "Área reservado para veículos de dimensões anormais",
+      "resposta_correcta_texto": "Área reservada para veículos de dimensões anormais",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231767,
@@ -11493,12 +11493,12 @@
       "indice_global": 327,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para Requeixo",
+        "Área reservada para riquixós",
         "Área reservada para veículos de tracção manual",
-        "Parque de estacionamento para Requeixo",
+        "Parque de estacionamento para riquixós",
         "Parque de estacionamento para veículos de tracção manual"
       ],
-      "resposta_correcta_texto": "Área reservada para Requeixo",
+      "resposta_correcta_texto": "Área reservada para riquixós",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231769,
@@ -11528,12 +11528,12 @@
       "indice_global": 328,
       "categoria": "informacao",
       "alternativas": [
-        "Parque de estacionamento para Requeixo",
-        "Área reservada para Requeixo",
+        "Parque de estacionamento para riquixós",
+        "Área reservada para riquixós",
         "Área reservada para veículos de tracção manual",
         "Parque de estacionamento para veículos de tracção manual"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento para Requeixo",
+      "resposta_correcta_texto": "Parque de estacionamento para riquixós",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231770,
@@ -11633,12 +11633,12 @@
       "indice_global": 331,
       "categoria": "informacao",
       "alternativas": [
-        "Faixa reservada para veículos de alta tonelagem",
-        "Parque reservado para veículos de dimensões anormais",
-        "Área reservada para veículos que transportam sustâncias perigosas",
-        "Área reservada para veículos pesados"
+        "Área reservada para veículos de alta tonelagem",
+        "Parque de estacionamento para veículos de alta tonelagem",
+        "Área reservada para veículos que transportam substâncias perigosas",
+        "Parque de estacionamento para veículos de dimensões anormais"
       ],
-      "resposta_correcta_texto": "Faixa reservada para veículos de alta tonelagem",
+      "resposta_correcta_texto": "Área reservada para veículos de alta tonelagem",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231774,
@@ -12193,12 +12193,12 @@
       "indice_global": 347,
       "categoria": "informacao",
       "alternativas": [
-        "Pré-sinalização de estrada sem saída",
-        "Sinalização de estrada sem saída",
+        "Pré-sinalização de via sem saída à direita",
+        "Pré-sinalização de via sem saída à esquerda",
         "Estrada sem saída",
-        "Estrada interrompida"
+        "Fim de via sem saída"
       ],
-      "resposta_correcta_texto": "Pré-sinalização de estrada sem saída",
+      "resposta_correcta_texto": "Pré-sinalização de via sem saída à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231791,
@@ -12228,12 +12228,12 @@
       "indice_global": 348,
       "categoria": "informacao",
       "alternativas": [
-        "Pré-sinalização de estrada sem saída à esquerda",
-        "Sinalização de estrada sem saída à esquerda",
         "Estrada sem saída",
-        "Estrada interrompida à esquerda"
+        "Pré-sinalização de via sem saída à esquerda",
+        "Pré-sinalização de via sem saída à direita",
+        "Estrada com saída condicionada"
       ],
-      "resposta_correcta_texto": "Pré-sinalização de estrada sem saída à esquerda",
+      "resposta_correcta_texto": "Estrada sem saída",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231793,
@@ -12263,12 +12263,12 @@
       "indice_global": 349,
       "categoria": "informacao",
       "alternativas": [
+        "Pré-sinalização de via sem saída à esquerda",
+        "Pré-sinalização de via sem saída à direita",
         "Estrada sem saída",
-        "Pré-sinalização de estrada sem saída",
-        "Sinalização de estrada sem saída temporariamente",
-        "Estrada interrompida"
+        "Estrada com saída condicionada"
       ],
-      "resposta_correcta_texto": "Estrada sem saída",
+      "resposta_correcta_texto": "Pré-sinalização de via sem saída à esquerda",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231792,
@@ -12368,12 +12368,12 @@
       "indice_global": 352,
       "categoria": "informacao",
       "alternativas": [
-        "Indicação de saída de auto-estrada a 300 m",
-        "Indicação de entrada de auto-estrada a 300 m",
-        "Pré-indicação de saída de auto-estrada a 300 m",
-        "Pré-indicação de entrada de auto-estrada a 300 m"
+        "Indicação de aproximação da saída da auto-estrada a 300 m",
+        "Indicação de aproximação da saída da auto-estrada a 200 m",
+        "Indicação de aproximação da saída da auto-estrada a 100 m",
+        "Indicação de aproximação da entrada da auto-estrada a 300 m"
       ],
-      "resposta_correcta_texto": "Indicação de saída de auto-estrada a 300 m",
+      "resposta_correcta_texto": "Indicação de aproximação da saída da auto-estrada a 300 m",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231797,
@@ -12403,12 +12403,12 @@
       "indice_global": 353,
       "categoria": "informacao",
       "alternativas": [
-        "Indicação de saída de auto-estrada a 200 m",
-        "Indicação de entrada de auto-estrada a 200 m",
-        "Pré-indicação de saída de auto-estrada a 200 m",
-        "Pré-indicação de entrada de auto-estrada a 200 m"
+        "Indicação de aproximação da saída da auto-estrada a 200 m",
+        "Indicação de aproximação da saída da auto-estrada a 300 m",
+        "Indicação de aproximação da saída da auto-estrada a 100 m",
+        "Indicação de aproximação da entrada da auto-estrada a 200 m"
       ],
-      "resposta_correcta_texto": "Indicação de saída de auto-estrada a 200 m",
+      "resposta_correcta_texto": "Indicação de aproximação da saída da auto-estrada a 200 m",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231798,
@@ -12438,12 +12438,12 @@
       "indice_global": 354,
       "categoria": "informacao",
       "alternativas": [
-        "Indicação de saída de auto-estrada a 100 m",
-        "Indicação de entrada de auto-estrada a 100 m",
-        "Pré-indicação de saída de auto-estrada a 100 m",
-        "Pré-indicação de entrada de auto-estrada a 100 m"
+        "Indicação de aproximação da saída da auto-estrada a 100 m",
+        "Indicação de aproximação da saída da auto-estrada a 200 m",
+        "Indicação de aproximação da saída da auto-estrada a 300 m",
+        "Indicação de aproximação da entrada da auto-estrada a 100 m"
       ],
-      "resposta_correcta_texto": "Indicação de saída de auto-estrada a 100 m",
+      "resposta_correcta_texto": "Indicação de aproximação da saída da auto-estrada a 100 m",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231799,
