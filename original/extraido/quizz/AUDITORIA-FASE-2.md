@@ -1096,3 +1096,30 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VII, sina
 | 311 | G39 — Paragem para trens | Resposta corrigida: a imagem é um sinal de paragem, não área reservada para autocarros e trens |
 
 Foram corrigidas seis respostas (303, 304, 305, 309, 310 e 311), com quatro alternativas distintas e correspondentes aos pictogramas.
+
+
+## Continuação da revisão por imagem e legenda — 2026-12-16
+
+Foram abertas individualmente as imagens das perguntas 166, 167, 179, 180, 308, 357, 367 e 374 e comparadas com as pranchas correspondentes do PDF `sinais (5).pdf`.
+
+### Correspondência confirmada com a prancha
+- **166** — imagem de pista obrigatória para velocípedes; legenda F12.
+- **167** — imagem de pista obrigatória para velocípedes e peões; legenda F13.
+- **179** — imagem de via obrigatória para automóveis pesados; legenda F25.
+- **180** — imagem de fim da via obrigatória para automóveis pesados; legenda F26.
+- **308** — imagem de área reservada para trens; legenda G36.
+- **357** — imagem de via de sentido único para a esquerda; legenda G85.
+
+As alternativas destas seis perguntas foram organizadas com quatro opções distintas, mantendo as respostas correctas de acordo com as legendas. As opções distractoras são propostas de avaliação e não devem ser interpretadas como designações oficiais.
+
+### Perguntas 367 e 374
+As imagens foram abertas e as alternativas foram reorganizadas em quatro opções distintas, mantendo as respostas que constavam na cópia auditada. Contudo, a formulação da resposta correcta não foi considerada legalmente certificada apenas com base na imagem: ambas permanecem assinaladas para validação semântica da legenda exacta e do enunciado original.
+
+### Verificação estrutural global após as alterações
+A validação automática de `quizz-corrigido.json` confirmou:
+- 417 perguntas;
+- quatro alternativas em cada pergunta;
+- nenhuma alternativa duplicada dentro da mesma pergunta;
+- texto da resposta correcta igual à alternativa indicada pelo índice.
+
+Esta verificação é estrutural. Não substitui a validação semântica individual de todas as 417 respostas.
