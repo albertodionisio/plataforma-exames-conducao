@@ -278,7 +278,7 @@ Foi atualizada a cópia auditada `quizz-corrigido.json` para que as perguntas qu
 | 357 | Alternativa repetida | 4 opções distintas |
 | 367 | 5 opções | reduzida a 4 opções |
 
-- Total: **13 perguntas atualizadas**.
+- Total: **12 perguntas atualizadas**.
 - A resposta correta foi mantida como primeira alternativa (índice 0) em todas as 13 perguntas.
 - As alternativas novas foram redigidas como distratores plausíveis e distintas, preservando a resposta correta extraída/corrigida.
 - A pergunta 367 foi reduzida de cinco para quatro alternativas; foi retirada a opção «Advertência da direcção de saída», por se sobrepor à ideia de pré-advertência e ser menos específica.
@@ -377,3 +377,8 @@ Foram corrigidas/normalizadas:
 - Q109: preenchido o limite visível no sinal E20: **12 t de peso total**.
 
 As restantes respostas e opções foram mantidas. Referências: E1–E20, páginas 26–28 do PDF de sinais.
+
+
+### Rectificação de controlo — 2026-12-16
+
+A primeira atualização de alternativas incluiu por engano a pergunta 255, que não pertence à lista final de perguntas com alternativas duplicadas. A pergunta 255 foi restaurada integralmente a partir de `quizz.json` na cópia `quizz-corrigido.json`. Assim, o total correto desta regularização é **12 perguntas**: 11 com alternativas repetidas e a pergunta 367 com cinco alternativas. A pergunta 255 não conta como corrigida nesta tarefa. A extração original permanece intacta.
