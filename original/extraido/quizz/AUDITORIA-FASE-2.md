@@ -868,3 +868,23 @@ As cinco imagens foram abertas individualmente e comparadas com o Quadro VI, sin
 | 209 | F55 — Obrigação de acender as luzes | Imagem e resposta correspondem |
 
 **Resultado da categoria Obrigação:** perguntas 155–209, total de 55/55, imagens abertas e cotejadas com as pranchas correspondentes. Não foram encontradas novas divergências de resposta nesta categoria. A categoria fica concluída nesta revisão visual.
+
+
+## Categoria Afectação à via — perguntas 210 a 219 — 2026-12-16
+
+As dez imagens foram abertas individualmente. Os diagramas representam, respectivamente, terminação de fila à esquerda/direita, aumento do número de filas, desvios de filas e convergência de filas.
+
+| Pergunta | Interpretação visual | Estado |
+|---:|---|---|
+| 210 | Fim da fila de trânsito à esquerda | Compatível com o diagrama |
+| 211 | Fim da fila de trânsito à direita | Compatível com o diagrama |
+| 212 | Aumento de filas de trânsito de 1 para 2 | Compatível com o diagrama |
+| 213 | Aumento de filas de trânsito de 2 para 3 | Compatível com o diagrama |
+| 214 | Desvio da fila de trânsito para a esquerda | Compatível com o diagrama |
+| 215 | Desvio e aumento da fila de trânsito para a esquerda | Compatível com o diagrama |
+| 216 | Desvio das filas de trânsito para a esquerda | Compatível com o diagrama |
+| 217 | Desvio das filas de trânsito para a direita | Compatível com o diagrama |
+| 218 | Convergência de filas de trânsito | Compatível com o diagrama |
+| 219 | Convergência de filas de trânsito | Compatível com o diagrama |
+
+**Limite da fonte:** as pranchas correspondentes a estes sinais L1–L10 não foram localizadas no PDF `sinais (5).pdf` nem na cópia `sinais (6).pdf`. A leitura acima é uma interpretação visual dos pictogramas e não certifica a designação regulamentar exacta. Manter a nomenclatura como provisória até localizar a prancha oficial correspondente.
