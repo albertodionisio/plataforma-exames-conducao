@@ -853,3 +853,18 @@ As dez imagens foram abertas individualmente e comparadas com o Quadro VI, sinai
 | 204 | F50 — Pistas obrigatórias para peões e velocípedes | Imagem e resposta correspondem |
 
 As perguntas 200, 202 e 203 foram novamente conferidas com as imagens F46, F48 e F49; as respostas actuais correspondem às legendas.
+
+
+## Fecho da categoria Obrigação — perguntas 205 a 209 — 2026-12-16
+
+As cinco imagens foram abertas individualmente e comparadas com o Quadro VI, sinais F51 a F55 do PDF.
+
+| Pergunta | Referência | Resultado |
+|---:|---|---|
+| 205 | F51 — Pistas obrigatórias para velocípedes e peões | Imagem e resposta correspondem |
+| 206 | F52 — Via obrigatória para veículos de obras | Imagem e resposta correspondem |
+| 207 | F53 — Via obrigatória para autocarros e mini-autocarros | Imagem e resposta correspondem |
+| 208 | F54 — Pista obrigatória para riquixó | Imagem e resposta correspondem |
+| 209 | F55 — Obrigação de acender as luzes | Imagem e resposta correspondem |
+
+**Resultado da categoria Obrigação:** perguntas 155–209, total de 55/55, imagens abertas e cotejadas com as pranchas correspondentes. Não foram encontradas novas divergências de resposta nesta categoria. A categoria fica concluída nesta revisão visual.
