@@ -1,0 +1,41 @@
+name: Auditar binários do Quiz de Sinais
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/auditar_quiz_sinais_binarios.py"
+      - ".github/workflows/auditar-quiz-sinais-binarios.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: auditoria-quiz-sinais-binarios-main
+  cancel-in-progress: false
+
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Obter main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependências
+        run: python -m pip install --disable-pip-version-check androguard Pillow PyMuPDF
+      - name: Extrair recurso L14 e renderizar PDF
+        run: python tools/auditar_quiz_sinais_binarios.py
+      - name: Publicar imagens e relatório para revisão
+        uses: actions/upload-artifact@v4
+        with:
+          name: auditoria-binarios-quiz-sinais-main
+          path: artifacts/quiz-sinais-auditoria/
+          if-no-files-found: error
+          retention-days: 14
