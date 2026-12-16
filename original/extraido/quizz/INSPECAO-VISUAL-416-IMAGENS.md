@@ -77,3 +77,37 @@ A pergunta 417 estava sem categoria na extração original. A imagem `h60` mostr
 ## Fecho da dúvida de nomenclatura — pergunta 9
 
 A pergunta 9 foi confrontada com o Guia de Projectos de Estradas Urbanas Municipais publicado no portal do PDUL. O guia identifica o sinal triangular com o símbolo de cedência no interior como **D3 — Estrada com prioridade**. Distingue-o do sinal M1, que é o triângulo invertido isolado e significa **Aproximação de estrada com prioridade**. A imagem da pergunta 9 corresponde ao D3; a resposta «Estrada com prioridade» mantém-se. A dúvida de nomenclatura fica encerrada, sem alteração do JSON.
+
+
+## Actualização da validação de alternativas e respostas — 2026-12-16
+
+A revisão estrutural posterior regularizou as perguntas 44, 45, 57, 58, 166, 167, 179, 180, 255, 308, 357, 367 e 374 para quatro opções distintas. A comparação directa com as pranchas do PDF permitiu também confirmar ou corrigir a chave:
+
+| Pergunta | Legenda/imagem de referência | Resultado |
+|---:|---|---|
+| 44 | D38 — Entroncamento agudo da direita | Resposta mantida; alternativas reconstruídas |
+| 45 | D39 — Entroncamento agudo da esquerda | Resposta mantida; alternativas reconstruídas |
+| 57 | D51 — Curva fechada à direita | Resposta mantida; quarta opção criada |
+| 58 | D52 — Curva fechada à esquerda | Resposta mantida; alternativas reconstruídas |
+| 166 | F12 — Pista obrigatória para velocípedes | Resposta mantida; alternativas reconstruídas |
+| 167 | F13 — Pista obrigatória para velocípedes e peões | Resposta mantida; alternativas reconstruídas |
+| 179 | F25 — Via obrigatória para automóveis pesados | Resposta mantida; alternativas reconstruídas |
+| 180 | F26 — Fim da via obrigatória para automóveis pesados | Resposta mantida; alternativas reconstruídas |
+| 255 | N30 — Sentido obrigatório para veículos de mercadorias com peso superior a 10 t | Resposta especificada com o valor visível de 10 t |
+| 308 | G36 — Área reservada para trens | **Resposta corrigida**; a anterior indicava uma faixa lateral inexistente na imagem |
+| 357 | G85 — Via de sentido único para a esquerda | Resposta mantida; alternativas reconstruídas |
+| 367 | H7 — Direcção de saída | Resposta mantida; alternativas reconstruídas |
+| 374 | H14 — Direcção de saída do centro da Cidade | Resposta mantida; alternativas reconstruídas |
+
+As legendas correspondentes encontram-se nas pranchas de sinais de perigo, obrigação, indicação, direcção e sinais combinados do PDF de referência. Esta actualização substitui as notas anteriores que diziam que as perguntas 57 e 367 ainda tinham número irregular de alternativas.
+
+### Estado estrutural verificado na cópia auditada
+Na verificação automática posterior à revisão:
+- 417 perguntas presentes;
+- quatro alternativas distintas por pergunta;
+- texto da resposta correcta presente nas alternativas;
+- índice da resposta coerente com o texto;
+- categoria preenchida em todas as perguntas;
+- única anomalia estrutural remanescente: pergunta 223 sem imagem.
+
+A regularização estrutural não equivale à validação semântica/legal das 417 chaves. A revisão sinal-a-sinal das restantes perguntas continua em curso.
