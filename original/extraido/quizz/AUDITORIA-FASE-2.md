@@ -1137,3 +1137,20 @@ Foram ajustadas na cópia auditada:
 - **Q406 / H49:** corrigida a resposta de singular para plural: «Distâncias por percorrer».
 
 As quatro alternativas foram mantidas distintas e a resposta correcta foi reposicionada no índice correspondente. Estas alterações são editoriais/semânticas com base na legenda do PDF; não constituem certificação legal externa. A revisão individual das imagens associadas a todas as perguntas desta categoria ainda deve ser concluída antes do fecho da Fase 2.
+
+
+## Revisão confirmada do lote Informação — perguntas 326, 328–329, 332 e 348–355 — 2026-12-16
+
+Na conferência visual das pranchas do Quadro VII (páginas 35–39 do PDF de referência), foram aplicadas as seguintes correcções na cópia auditada:
+
+| Pergunta | Correcção | Fundamento |
+|---:|---|---|
+| 326 | «Área reservada para veículos de dimensões anormais» | Normalização gramatical da designação do sinal G54. |
+| 328–329 | «riquixós» | Correcção da grafia do veículo representado nos sinais de área reservada/parque. |
+| 332 | «Área reservada para veículos de alta tonelagem» | A legenda G60 identifica área reservada, não faixa reservada. |
+| 348 | Pré-sinalização de via sem saída à direita | Legenda G76. |
+| 349 | Estrada sem saída | A imagem G78 corresponde ao sinal de estrada sem saída, não à pré-sinalização à esquerda. |
+| 350 | Pré-sinalização de via sem saída à esquerda | A imagem G77 corresponde à pré-sinalização de saída à esquerda. |
+| 353–355 | «Indicação de aproximação da saída da auto-estrada» a 300 m, 200 m e 100 m | Legendas G81–G83. |
+
+As quatro alternativas foram mantidas distintas e os índices das respostas foram recalculados. Este lote não fecha toda a revisão Q312–359: as restantes correspondências e distratores continuam a exigir conferência individual, sobretudo onde a numeração interna dos ficheiros de imagem não coincide de forma inequívoca com a sequência impressa do quadro.
