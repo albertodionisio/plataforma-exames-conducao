@@ -287,3 +287,32 @@ Foi atualizada a cópia auditada `quizz-corrigido.json` para que as perguntas qu
 Estas opções regularizam a estrutura do questionário e eliminam repetições internas. Não equivalem, por si só, a certificação legal da nomenclatura nem à validação final de cada distrator contra a prancha oficial. Em particular, as perguntas 44, 45, 166, 167, 179, 180, 255, 308, 357, 367 e 374 devem continuar marcadas para conferência da terminologia exacta com o Regulamento de Sinalização Rodoviária e o PDF de sinais antes da publicação comercial.
 
 O ficheiro original `quizz.json` permanece inalterado. A cópia `quizz-corrigido.json` é a versão de trabalho actualizada.
+
+
+## Conferência das alternativas contra as legendas do PDF — 2026-12-16
+
+Foram abertas as imagens originais das perguntas e comparadas com as pranchas correspondentes de `sinais (5).pdf`. As 13 perguntas regularizadas anteriormente foram revistas novamente e as alternativas foram alinhadas com a nomenclatura visível nas legendas do PDF.
+
+### Correções e confirmações desta revisão
+- 44–45: nomenclatura ajustada para «Entroncamento agudo da direita/esquerda», mantendo a distinção das variantes «para a direita/esquerda» e dos entroncamentos laterais.
+- 57–58: respostas confirmadas como «Curva fechada à direita/esquerda»; distratores ajustados para curvas acentuadas.
+- 166–167: respostas confirmadas como «Pista obrigatória para velocípedes» e «Pista obrigatória para velocípedes e peões».
+- 179–180: respostas confirmadas como «Via obrigatória para automóveis pesados» e «Fim da via obrigatória para automóveis pesados».
+- 255: a imagem N30 mostra sentido obrigatório em frente para veículos de mercadorias com peso superior a **10 t**; o marcador genérico `...t` foi substituído por `10 t`.
+- 308: **resposta corrigida** de «Faixa reservada para trens do lado esquerdo» para «Área reservada para trens», correspondente à legenda G36.
+- 357: resposta confirmada como «Via de sentido único para a esquerda».
+- 367: resposta confirmada como «Direcção de saída».
+- 374: resposta confirmada como «Direcção de saída do centro da Cidade».
+
+### Resultado estrutural após a revisão
+A cópia auditada foi novamente verificada por programa: **417 registos**, e as perguntas com imagem e categoria têm quatro alternativas distintas; a resposta textual coincide com a alternativa indicada pelo índice. A única anomalia estrutural restante é a pergunta **223**, cujo ficheiro de imagem não está presente no conjunto extraído.
+
+### Fontes de conferência visual
+- `sinais (5).pdf`, Quadro VI — sinais de obrigação (página PDF 31/32, conforme paginação do ficheiro).
+- `sinais (5).pdf`, Quadro VII — sinais de indicação (página PDF 32–39).
+- `sinais (5).pdf`, Quadro VIII — sinais simples de indicação (página PDF 40–41).
+- `sinais (5).pdf`, Quadro XIII — sinais combinados (página PDF 48–49).
+
+A fonte original `quizz.json` permanece inalterada. As correções estão apenas em `quizz-corrigido.json`.
+
+**Limite:** esta revisão confirma as perguntas aqui identificadas e as legendas visíveis no PDF; não certifica ainda a totalidade das 417 perguntas. A validação semântica das restantes categorias continua em curso.
