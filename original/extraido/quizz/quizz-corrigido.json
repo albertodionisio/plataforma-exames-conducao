@@ -8233,12 +8233,12 @@
       "indice_global": 234,
       "categoria": "combinados",
       "alternativas": [
-        "Curvas sucessivas, a primeira à direita ao longo da distância indicada; Não exceder a velocidade indicada",
-        "Curvas sucessivas, a primeira à esquerda ao longo da distância indicada; Não exceder a velocidade indicada",
-        "Curvas sucessivas, à esquerda e à direita ao longo da distância indicada; Não exceder a velocidade indicada",
-        "Curvas sucessivas ao longo da distância indicada; Não exceder a velocidade indicada"
+        "Curvas sucessivas, a primeira à direita, ao longo de 800 m; velocidade máxima de 60 km/h.",
+        "Curvas sucessivas, a primeira à esquerda, ao longo de 800 m; velocidade máxima de 60 km/h.",
+        "Curvas sucessivas, a primeira à direita, ao longo de 800 m; velocidade mínima de 60 km/h.",
+        "Curva à direita e contracurva, ao longo de 800 m; velocidade máxima de 60 km/h."
       ],
-      "resposta_correcta_texto": "Curvas sucessivas, a primeira à direita ao longo da distância indicada; Não exceder a velocidade indicada",
+      "resposta_correcta_texto": "Curvas sucessivas, a primeira à direita, ao longo de 800 m; velocidade máxima de 60 km/h.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231958,
@@ -8268,12 +8268,12 @@
       "indice_global": 235,
       "categoria": "combinados",
       "alternativas": [
-        "Obrigação de contornar o obstáculo e início de uma via dupla à esquerda a... m",
-        "Obrigação de contornar o obstáculo e início de uma via à esquerda a... m",
-        "Obrigação de contornar o obstáculo e início de uma via à direita a... m",
-        "Obrigação de contornar o obstáculo e início de uma via dupla à direita a... m"
+        "Obrigação de contornar o obstáculo à esquerda; início de via dupla à esquerda a 200 m.",
+        "Obrigação de contornar o obstáculo à direita; início de via dupla à esquerda a 200 m.",
+        "Obrigação de contornar o obstáculo à esquerda; início de via dupla à direita a 200 m.",
+        "Obrigação de contornar o obstáculo à esquerda; início de via simples à esquerda a 200 m."
       ],
-      "resposta_correcta_texto": "Obrigação de contornar o obstáculo e início de uma via dupla à esquerda a... m",
+      "resposta_correcta_texto": "Obrigação de contornar o obstáculo à esquerda; início de via dupla à esquerda a 200 m.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231959,
@@ -8303,12 +8303,12 @@
       "indice_global": 236,
       "categoria": "combinados",
       "alternativas": [
-        "Trânsito proibido a veículos de altura superior a... m à... km",
-        "Trânsito obrigatório a veículos de altura superior a... m à... km",
-        "Trânsito obrigatório a veículos de altura inferior a... m à... km",
-        "Trânsito proibido a veículos de altura inferior a... m à... km"
+        "Trânsito proibido a veículos com altura superior a 3,90 m durante 1 km.",
+        "Trânsito proibido a veículos com altura inferior a 3,90 m durante 1 km.",
+        "Trânsito proibido a veículos com largura superior a 3,90 m durante 1 km.",
+        "Trânsito proibido a veículos com comprimento superior a 3,90 m durante 1 km."
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de altura superior a... m à... km",
+      "resposta_correcta_texto": "Trânsito proibido a veículos com altura superior a 3,90 m durante 1 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231960,
@@ -8338,12 +8338,12 @@
       "indice_global": 237,
       "categoria": "combinados",
       "alternativas": [
-        "Paragem obrigatória no cruzamento ou entroncamento a veículos de mercadorias com peso superior a... t à ...km",
-        "Paragem obrigatória no cruzamento ou entroncamento a veículos de mercadorias com peso inferior a... t à ...km",
-        "Paragem obrigatória no cruzamento ou entroncamento a veículos de pesados de mercadorias com peso superior a... t",
-        "Paragem obrigatória no cruzamento ou entroncamento a veículos de dimensões anormais à ...km"
+        "Paragem obrigatória no cruzamento ou entroncamento, a 1 km, para veículos de mercadorias com peso total superior a 10 t.",
+        "Paragem obrigatória no cruzamento ou entroncamento, a 1 km, para veículos de mercadorias com peso total inferior a 10 t.",
+        "Paragem obrigatória no cruzamento ou entroncamento, a 1 km, para veículos de mercadorias com peso por eixo superior a 10 t.",
+        "Paragem obrigatória no cruzamento ou entroncamento, a 1 km, para veículos de dimensões anormais."
       ],
-      "resposta_correcta_texto": "Paragem obrigatória no cruzamento ou entroncamento a veículos de mercadorias com peso superior a... t à ...km",
+      "resposta_correcta_texto": "Paragem obrigatória no cruzamento ou entroncamento, a 1 km, para veículos de mercadorias com peso total superior a 10 t.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231961,
@@ -8373,12 +8373,12 @@
       "indice_global": 238,
       "categoria": "combinados",
       "alternativas": [
-        "Depressão; Vários perigos; Inundações ocasionais",
-        "Lomba; Vários perigos; Inundações ocasionais",
-        "Lomba e Depressão; Vários perigos; Inundações ocasionais",
-        "Vários perigos inclusive inundações ocasionais"
+        "Depressão; outros perigos; inundações ocasionais.",
+        "Lomba; outros perigos; inundações ocasionais.",
+        "Depressão; outros perigos; queda de pedras.",
+        "Lomba ou depressão; pavimento escorregadio; inundações ocasionais."
       ],
-      "resposta_correcta_texto": "Depressão; Vários perigos; Inundações ocasionais",
+      "resposta_correcta_texto": "Depressão; outros perigos; inundações ocasionais.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231962,
@@ -8408,12 +8408,12 @@
       "indice_global": 239,
       "categoria": "combinados",
       "alternativas": [
-        "Descida acentuada por...km",
-        "Descida de inclinação acentuada ao longo da distância indicada",
-        "Subida de inclinação acentuada ao longo da distância indicada",
-        "Descida acentuada circular a velocidade indicada"
+        "Descida de inclinação acentuada ao longo de 7 km.",
+        "Subida de inclinação acentuada ao longo de 7 km.",
+        "Descida de inclinação moderada ao longo de 7 km.",
+        "Descida de inclinação acentuada ao longo de 5 km."
       ],
-      "resposta_correcta_texto": "Descida acentuada por...km",
+      "resposta_correcta_texto": "Descida de inclinação acentuada ao longo de 7 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231963,
@@ -8443,12 +8443,12 @@
       "indice_global": 240,
       "categoria": "combinados",
       "alternativas": [
-        "Curva e contracurva; Não exceder a velocidade de... km/h",
-        "Curva sucessiva primeiro à esquerda; Não exceder a velocidade de... km/h",
-        "Curva sucessiva primeiro à direita; Não exceder a velocidade de... km/h",
-        "Curva; Não exceder a velocidade de... km/h"
+        "Curva à direita e contracurva; não exceder 100 km/h.",
+        "Curva à esquerda e contracurva; não exceder 100 km/h.",
+        "Curvas sucessivas, primeira à direita; não exceder 100 km/h.",
+        "Curva à direita; não exceder 100 km/h."
       ],
-      "resposta_correcta_texto": "Curva e contracurva; Não exceder a velocidade de... km/h",
+      "resposta_correcta_texto": "Curva à direita e contracurva; não exceder 100 km/h.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231964,
@@ -8478,12 +8478,12 @@
       "indice_global": 241,
       "categoria": "combinados",
       "alternativas": [
-        "Trânsito proibido a veículos não autorizados das... às...",
-        "Trânsito condicionado das... às...",
-        "Trânsito proibido a veículos não prioritários das... às...",
-        "Trânsito autorizado das... às..."
+        "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
+        "Trânsito proibido a todos os veículos das 06:30 às 09:00 e das 16:00 às 20:00.",
+        "Trânsito condicionado das 06:30 às 09:00 e das 16:00 às 20:00.",
+        "Trânsito autorizado apenas das 06:30 às 09:00 e das 16:00 às 20:00."
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos não autorizados das... às...",
+      "resposta_correcta_texto": "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231965,
@@ -8513,12 +8513,12 @@
       "indice_global": 242,
       "categoria": "combinados",
       "alternativas": [
-        "Proibição de voltar a esquerda para veículos de mercadorias com peso superior à... t",
-        "Proibição de voltar a esquerda para veículos de dimensões anormais",
-        "Proibição de voltar a direita para veículos pesados",
-        "Proibição de voltar a direita para veículos de pesados com peso superior à... t"
+        "Proibição de inversão do sentido de marcha durante a noite.",
+        "Proibição de voltar à direita durante a noite.",
+        "Proibição de voltar à esquerda durante a noite.",
+        "Proibição de inversão do sentido de marcha durante o dia."
       ],
-      "resposta_correcta_texto": "Proibição de voltar a esquerda para veículos de mercadorias com peso superior à... t",
+      "resposta_correcta_texto": "Proibição de inversão do sentido de marcha durante a noite.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231966,
@@ -8548,12 +8548,12 @@
       "indice_global": 243,
       "categoria": "combinados",
       "alternativas": [
-        "Proibição de inversão do sentido de marcha de noite",
-        "Proibição de voltar a direita de noite",
-        "Proibição de voltar a esquerda de noite",
-        "Proibição de inversão do sentido de marcha de dia"
+        "Proibição de voltar à esquerda a veículos de mercadorias com peso superior a 5 t.",
+        "Proibição de voltar à direita a veículos de mercadorias com peso superior a 5 t.",
+        "Proibição de inversão do sentido de marcha a veículos de mercadorias com peso superior a 5 t.",
+        "Proibição de voltar à esquerda a veículos de mercadorias com peso inferior a 5 t."
       ],
-      "resposta_correcta_texto": "Proibição de inversão do sentido de marcha de noite",
+      "resposta_correcta_texto": "Proibição de voltar à esquerda a veículos de mercadorias com peso superior a 5 t.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231967,
