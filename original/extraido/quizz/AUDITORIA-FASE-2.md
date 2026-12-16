@@ -926,3 +926,23 @@ As dez imagens foram abertas individualmente. As perguntas 226–234 apresentam 
 | 234 | Curvas sucessivas, primeira à esquerda, com indicação de 60 km/h e extensão de 12 km; resposta mantida provisoriamente. |
 
 As perguntas 230 e 231 tinham respostas demasiado genéricas ou mal formuladas e foram corrigidas. A designação regulamentar exacta dos sinais combinados N1–N9 ainda carece de confronto com a prancha normativa correspondente; manter essa parte da categoria em validação.
+
+
+## Continuação da categoria Combinados — perguntas 235 a 244 — 2026-12-16
+
+As dez imagens foram abertas individualmente. As alternativas foram reescritas para explicitar os valores, distâncias, horários e restrições visíveis nos painéis adicionais.
+
+| Pergunta | Leitura do conjunto | Alteração |
+|---:|---|---|
+| 235 | Curvas sucessivas, primeira à direita, 800 m; limite de 60 km/h | Quatro opções reescritas com sentido, distância e velocidade |
+| 236 | Contornar obstáculo à esquerda; início de via dupla à esquerda a 200 m | Quatro opções reescritas para distinguir lado e tipo de via |
+| 237 | Proibição a veículos com altura superior a 3,90 m durante 1 km | Resposta e distratores normalizados |
+| 238 | Paragem obrigatória a 1 km para veículos de mercadorias com peso total superior a 10 t | Resposta e distratores normalizados |
+| 239 | Depressão; outros perigos; inundações ocasionais | «Vários perigos» corrigido para «outros perigos» |
+| 240 | Descida de inclinação acentuada ao longo de 7 km | Resposta e distratores normalizados |
+| 241 | Curva à direita e contracurva; não exceder 100 km/h | Resposta e distratores normalizados |
+| 242 | Trânsito proibido a veículos não autorizados nos horários indicados | Horários incorporados na resposta |
+| 243 | Proibição de inversão do sentido de marcha durante a noite | Resposta mantida e opções distinguidas |
+| 244 | Proibição de voltar à esquerda a veículos de mercadorias com peso superior a 5 t | Resposta corrigida; as opções anteriores descreviam outro sinal |
+
+A pergunta 244 foi corrigida porque a imagem mostra uma proibição de virar à esquerda acompanhada de placa para veículos de mercadorias de 5 t, e não uma proibição de inversão de marcha nocturna. A pergunta 239 foi alinhada com o sinal de «Outros perigos» e o painel «Inundações ocasionais». A nomenclatura oficial completa dos sinais N10–N19 ainda deve ser confirmada na respectiva prancha regulamentar.
