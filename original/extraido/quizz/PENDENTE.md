@@ -8,6 +8,7 @@ Este ficheiro acompanha apenas a auditoria do banco do Quiz de Sinais extraído 
 - **Objectivo:** confirmar as 417 perguntas, as quatro alternativas, a unicidade e qualidade pedagógica dos distractores, a correspondência da resposta com a imagem e a nomenclatura das legendas do PDF.
 - **Concluído nesta execução (16-12-2026):**
   - Revisão semântica das 48 perguntas Q312–359, correspondentes aos sinais G40–G87 do Quadro VII.
+  - Reabertura e inspeção visual individual, no repositório actual, dos 48 ficheiros `g40.jpg`–`g87.jpg` associados a Q312–359; não foi observada divergência evidente entre os pictogramas e as respostas marcadas. Esta verificação visual não substitui a conferência legal da legenda oficial.
   - Reformulação dos distractores de Q312–359, com quatro alternativas distintas e uma resposta alinhada com a legenda.
   - Revisão complementar dos distractores em Q361, Q385, Q387, Q389, Q395, Q397, Q400, Q410 e Q412.
   - Confirmação semântica de Q367/H7 e Q374/H14 através das legendas do Quadro VIII.
