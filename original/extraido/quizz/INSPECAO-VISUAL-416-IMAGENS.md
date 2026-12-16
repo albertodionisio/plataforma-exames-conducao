@@ -111,3 +111,14 @@ Na verificação automática posterior à revisão:
 - única anomalia estrutural remanescente: pergunta 223 sem imagem.
 
 A regularização estrutural não equivale à validação semântica/legal das 417 chaves. A revisão sinal-a-sinal das restantes perguntas continua em curso.
+
+
+## Revisão visual da categoria «Perigo» — perguntas 7 a 30 — 2026-12-16
+
+As perguntas 7–30 foram confrontadas individualmente com as imagens extraídas e com as legendas D1–D24 do Quadro IV do PDF. Resultado: **24/24 imagens correspondem à resposta correcta identificada**. Não foi detectada inversão de resposta nesta amostra.
+
+Foram melhorados os distratores das perguntas:
+- **7:** substituídas opções quase sinónimas («Semáforo» / «Sinalização luminosa de semáforo») por significados de sinais distintos do mesmo quadro, para garantir uma única resposta defensável.
+- **19–20:** substituídas opções com erros de formulação («à direita», «à retaguarda») por alternativas simétricas de inclinação moderada/acentuada, mantendo a distinção subida/descida.
+
+As restantes respostas e opções foram mantidas. Referências: D1–D24, páginas 21–24 do PDF de sinais (numeração interna do ficheiro).
