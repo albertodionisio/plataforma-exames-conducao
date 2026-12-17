@@ -30,8 +30,8 @@ Este ficheiro acompanha o trabalho do Quiz de Sinais extraído do APK original `
 ### ETAPA 2 — Integração do Quiz no site
 
 - **Estado: CONCLUÍDA — 17-12-2026.**
-- Integração concluída directamente na plataforma existente; o rótulo inferior «Pendente» abre a rota `#/quiz-sinais`.
-- O item «Pendente» da barra inferior abre o Quiz de Sinais dentro da ESTRADA-JB; não foi criada outra aplicação nem outro APK.
+- Integração concluída directamente na plataforma existente; o rótulo inferior «Quiz de Sinais» abre a rota `#/quiz-sinais`.
+- O item «Quiz de Sinais» da barra inferior abre esta funcionalidade dentro da ESTRADA-JB; não foi criada outra aplicação nem outro APK.
 - A funcionalidade carrega `quizz-corrigido.json` (417 perguntas, 9 categorias) e as imagens originais correspondentes.
 - Implementados: escolha de categoria, temporizador desligado ou 30 segundos por pergunta, início, apresentação do sinal, quatro alternativas, feedback imediato, avanço, contagem de respostas certas/erradas/sem resposta, resultado final, repetição e regresso à plataforma.
 - Interface responsiva para telemóvel e computador, com grelha adaptável e imagens limitadas à área disponível.

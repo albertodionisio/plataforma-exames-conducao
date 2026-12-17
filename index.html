@@ -197,13 +197,13 @@
           document.documentElement.classList.remove("splash-ativo");
           return;
         }
-        // Contar os 3 segundos só depois de a página e os scripts da aplicação terminarem de carregar.
+        // Contar 2,84 segundos só depois de a página e os scripts da aplicação terminarem de carregar.
         // Assim a apresentação não desaparece enquanto o TWA ainda prepara a plataforma.
         window.setTimeout(() => {
           splash.classList.add("a-sair");
           document.documentElement.classList.remove("splash-ativo");
           window.setTimeout(() => splash.remove(), 360);
-        }, 3000);
+        }, 2840);
       };
       if (document.readyState === "complete") iniciarSaida();
       else window.addEventListener("load", iniciarSaida, { once: true });

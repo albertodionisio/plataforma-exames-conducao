@@ -33,7 +33,7 @@ assert.match(index, /href="#\/exames"/, "O troféu deve abrir o catálogo de exa
 assert.match(index, /href="#\/codigo"/, "O livro deve abrir o Código da Estrada.");
 assert.match(index, /href="#\/sinais"/, "O triângulo deve abrir os Sinais de Trânsito.");
 assert.match(index, /href="#\/quiz-sinais"[^>]*aria-label="Quiz de Sinais"/, "A posição Pendente deve abrir o Quiz de Sinais.");
-assert.match(index, /<span>Pendente<\/span>/, "O rótulo aprovado da navegação inferior deve permanecer Pendente.");
+assert.match(index, /<span>Quiz de Sinais<\/span>/, "A barra inferior deve identificar a funcionalidade como Quiz de Sinais.");
 assert.match(app, /h === "\/quiz-sinais"/, "A rota do Quiz de Sinais deve estar integrada na aplicação.");
 assert.match(index, /class="luz-vermelha"/, "O sinal triangular deve conter a luz vermelha.");
 assert.match(index, /class="luz-amarela"/, "O sinal triangular deve conter a luz amarela.");

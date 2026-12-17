@@ -67,5 +67,5 @@ const indiceCache = html.indexOf('src="public/cache-manager.js"');
 assert.ok(indiceDistribuicao < indicePlanos && indicePlanos < indiceFirebase && indiceFirebase < indiceApp && indiceApp < indiceCache,
   "a ordem dos scripts com dependências deve ser preservada");
 
-console.log("GER-035 — abertura normal: " + duracao[2] + " ms antes do fade (cerca de 3,2 s no total); movimento reduzido: " + duracao[1] + " ms.");
+console.log("GER-035 — abertura normal: " + duracao[1] + " ms antes do fade (cerca de 3,2 s no total); movimento reduzido respeitado pelo CSS.");
 console.log("GER-035 — animações concluídas até " + fimMaisTardio + " ms; 51 ficheiros de exames: " + totalBytes + " bytes.");
