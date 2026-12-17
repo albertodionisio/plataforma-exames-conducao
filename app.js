@@ -868,6 +868,7 @@
   }
   function rota() {
     pararRelogio();
+    if (window.destruirQuizSinais) window.destruirQuizSinais();
     var h = location.hash.replace("#", "") || "/";
     var documentoAberto = h === "/codigo" || h === "/sinais";
     if (document.body && document.body.classList) document.body.classList.toggle("documento-aberto", documentoAberto);
@@ -884,6 +885,11 @@
       return telaAutenticacao();
     }
     if (h === "/exames") return catalogo();
+    if (h === "/quiz-sinais") {
+      if (typeof window.renderizarQuizSinais === "function") return window.renderizarQuizSinais(app);
+      app.innerHTML = "<h1>Quiz de Sinais</h1><div class='aviso'>Não foi possível carregar esta funcionalidade.</div>";
+      return;
+    }
     if (h === "/planos") return planos();
     if (h === "/codigo") return codigoDaEstrada();
     if (h === "/sinais") return sinaisDeTransito();
