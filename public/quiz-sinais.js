@@ -37,7 +37,7 @@
 
   function carregarBanco() {
     if (!bancoPromise) {
-      bancoPromise = fetch(BASE + "quizz-corrigido.json", { cache: "no-store" }).then(function (resposta) {
+      bancoPromise = fetch(BASE + "quizz-corrigido.json").then(function (resposta) {
         if (!resposta.ok) throw new Error("Não foi possível carregar o banco do Quiz (" + resposta.status + ").");
         return resposta.json();
       }).then(function (dados) {
