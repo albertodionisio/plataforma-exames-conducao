@@ -5258,8 +5258,8 @@
       "alternativas": [
         "Trânsito proibido a mini-autocarros",
         "Trânsito proibido a autocarros de excursão",
-        "Trânsito proibido a autocarros de distribuição",
-        "Trânsito proibido a autocarros"
+        "Trânsito proibido a cavalos e cavaleiros",
+        "Proibição a vendedores"
       ],
       "resposta_correcta_texto": "Trânsito proibido a mini-autocarros",
       "resposta_correcta_indice": 0,
@@ -5292,9 +5292,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Trânsito proibido a cavalos e cavaleiros",
-        "Trânsito proibido a cavalos",
-        "Trânsito proibido a cavaleiros",
-        "Trânsito proibido a cavaleiros e cavaleiras"
+        "Trânsito proibido a autocarros de excursão",
+        "Trânsito proibido a mini-autocarros",
+        "Proibição a vendedores"
       ],
       "resposta_correcta_texto": "Trânsito proibido a cavalos e cavaleiros",
       "resposta_correcta_indice": 0,
@@ -5327,9 +5327,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Proibição a vendedores",
-        "Proibido estacionar para comprar produtos",
-        "Proibição de piqueniques",
-        "Local não destinado a lazer"
+        "Trânsito proibido a cavalos e cavaleiros",
+        "Proibição de pedir boleia",
+        "Trânsito proibido a veículos não autorizados"
       ],
       "resposta_correcta_texto": "Proibição a vendedores",
       "resposta_correcta_indice": 0,
@@ -5362,9 +5362,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Proibição de pedir boleia",
-        "Proibição de fazer sinais gestuais",
-        "Sinais de condutores Proibidos",
-        "Local não destinado a fazer gestos"
+        "Proibição a vendedores",
+        "Trânsito proibido a cavalos e cavaleiros",
+        "Trânsito proibido a veículos não autorizados"
       ],
       "resposta_correcta_texto": "Proibição de pedir boleia",
       "resposta_correcta_indice": 0,
@@ -5397,9 +5397,9 @@
       "categoria": "proibicao",
       "alternativas": [
         "Trânsito proibido a veículos não autorizados",
-        "Sentido proibido",
-        "Estacionamento condicionado",
-        "Trânsito proibido a veículos que não são do estado"
+        "Trânsito proibido a autocarros de excursão",
+        "Trânsito proibido a cavalos e cavaleiros",
+        "Proibição de pedir boleia"
       ],
       "resposta_correcta_texto": "Trânsito proibido a veículos não autorizados",
       "resposta_correcta_indice": 0,
@@ -14706,6 +14706,106 @@
       ],
       "sha256": "dcd98b5810145b7b30c3fc72ae436210b381882d4613d4ace8d89422cf6c68df",
       "execucao": 49976056553
-    }
+    },
+    "revisoes_semanticas": [
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q150–Q154",
+        "referencia": "PDF original de sinais, pranchas E61–E66, páginas renderizadas 29–30",
+        "resultado": "respostas mantidas; distractores revistos",
+        "decisoes": [
+          {
+            "pergunta": 150,
+            "referencia_pdf": "E62",
+            "resposta_mantida": "Trânsito proibido a mini-autocarros",
+            "alternativas_anteriores": [
+              "Trânsito proibido a mini-autocarros",
+              "Trânsito proibido a autocarros de excursão",
+              "Trânsito proibido a autocarros de distribuição",
+              "Trânsito proibido a autocarros"
+            ],
+            "alternativas_revistas": [
+              "Trânsito proibido a mini-autocarros",
+              "Trânsito proibido a autocarros de excursão",
+              "Trânsito proibido a cavalos e cavaleiros",
+              "Proibição a vendedores"
+            ],
+            "justificacao": "Distratores anteriores eram demasiado amplos, redundantes ou semanticamente fracos; substituídos por designações distintas e documentadas nas pranchas E61–E66 do PDF original."
+          },
+          {
+            "pergunta": 151,
+            "referencia_pdf": "E63",
+            "resposta_mantida": "Trânsito proibido a cavalos e cavaleiros",
+            "alternativas_anteriores": [
+              "Trânsito proibido a cavalos e cavaleiros",
+              "Trânsito proibido a cavalos",
+              "Trânsito proibido a cavaleiros",
+              "Trânsito proibido a cavaleiros e cavaleiras"
+            ],
+            "alternativas_revistas": [
+              "Trânsito proibido a cavalos e cavaleiros",
+              "Trânsito proibido a autocarros de excursão",
+              "Trânsito proibido a mini-autocarros",
+              "Proibição a vendedores"
+            ],
+            "justificacao": "Distratores anteriores eram demasiado amplos, redundantes ou semanticamente fracos; substituídos por designações distintas e documentadas nas pranchas E61–E66 do PDF original."
+          },
+          {
+            "pergunta": 152,
+            "referencia_pdf": "E64",
+            "resposta_mantida": "Proibição a vendedores",
+            "alternativas_anteriores": [
+              "Proibição a vendedores",
+              "Proibido estacionar para comprar produtos",
+              "Proibição de piqueniques",
+              "Local não destinado a lazer"
+            ],
+            "alternativas_revistas": [
+              "Proibição a vendedores",
+              "Trânsito proibido a cavalos e cavaleiros",
+              "Proibição de pedir boleia",
+              "Trânsito proibido a veículos não autorizados"
+            ],
+            "justificacao": "Distratores anteriores eram demasiado amplos, redundantes ou semanticamente fracos; substituídos por designações distintas e documentadas nas pranchas E61–E66 do PDF original."
+          },
+          {
+            "pergunta": 153,
+            "referencia_pdf": "E65",
+            "resposta_mantida": "Proibição de pedir boleia",
+            "alternativas_anteriores": [
+              "Proibição de pedir boleia",
+              "Proibição de fazer sinais gestuais",
+              "Sinais de condutores Proibidos",
+              "Local não destinado a fazer gestos"
+            ],
+            "alternativas_revistas": [
+              "Proibição de pedir boleia",
+              "Proibição a vendedores",
+              "Trânsito proibido a cavalos e cavaleiros",
+              "Trânsito proibido a veículos não autorizados"
+            ],
+            "justificacao": "Distratores anteriores eram demasiado amplos, redundantes ou semanticamente fracos; substituídos por designações distintas e documentadas nas pranchas E61–E66 do PDF original."
+          },
+          {
+            "pergunta": 154,
+            "referencia_pdf": "E66",
+            "resposta_mantida": "Trânsito proibido a veículos não autorizados",
+            "alternativas_anteriores": [
+              "Trânsito proibido a veículos não autorizados",
+              "Sentido proibido",
+              "Estacionamento condicionado",
+              "Trânsito proibido a veículos que não são do estado"
+            ],
+            "alternativas_revistas": [
+              "Trânsito proibido a veículos não autorizados",
+              "Trânsito proibido a autocarros de excursão",
+              "Trânsito proibido a cavalos e cavaleiros",
+              "Proibição de pedir boleia"
+            ],
+            "justificacao": "Distratores anteriores eram demasiado amplos, redundantes ou semanticamente fracos; substituídos por designações distintas e documentadas nas pranchas E61–E66 do PDF original."
+          }
+        ]
+      }
+    ]
   }
 }
