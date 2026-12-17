@@ -291,3 +291,21 @@ A conferência normativa confirma, entre outros, L1–L16; N1–N29; L12 como «
 Foram melhorados os distractores em Q210–Q219 e Q227, e as opções/legendas foram normalizadas nas Q221, Q223, Q225, Q231, Q236, Q240, Q242, Q252 e Q254. As respostas e opções anteriores, decisões e justificações encontram-se registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido. As restantes perguntas do bloco foram confrontadas com as respectivas legendas e os seus distractores foram considerados distintos e defensáveis nesta passagem.
 
 **Resultado:** revisão semântica, visual e de distractores do bloco Q210–Q254 encerrada com base no regulamento publicado. A fonte é a reprodução digital do Boletim da República; a edição oficial é identificada no próprio documento como publicação da Imprensa Nacional de Moçambique.
+
+
+## Revisão semântica e pedagógica — perguntas 256 a 311 — 2026-12-17
+
+As perguntas Q256–Q311 foram confrontadas com as imagens do APK e com as legendas do Decreto n.º 51/2009, publicado no Boletim da República, I Série, n.º 38, de 29-09-2009. Foram consultados o artigo 38/Quadro XIII (N30–N34), os artigos 36–37/Quadro XII (M1–M13) e o Quadro VII do PDF original (G1–G39, páginas 35–36). Fonte da publicação: https://www.lexlink.eu/FileGet.aspx?FileId=2979846
+
+### Correcções aplicadas
+- Q259/N34: corrigida a categoria de `cedencia` para `combinados` e preenchida a distância visível de 400 m.
+- Q263/M4: nomenclatura normalizada para «Prioridade nas passagens estreitas».
+- Q298/G26: corrigida a resposta de «Parque de estacionamento...» para «Área reservada para autocarros e autocarros médios».
+- Q299/G27: corrigida a resposta de «Faixa reservada...» para «Parque de estacionamento para autocarros e autocarros médios».
+- Q306/G34: corrigida para «Faixa reservada para veículos de maior tonelagem do lado esquerdo».
+- Q307/G35: corrigida para «Início de faixa reservada para veículos de maior tonelagem do lado esquerdo».
+- Distractores sinonímicos ou parcialmente abrangentes foram reconstruídos nas Q273, Q274, Q277–286, Q288–290, Q292, Q293 e Q302.
+
+As restantes respostas do bloco foram confrontadas com as legendas e os símbolos correspondentes. **Q264 permanece aberta:** a imagem M5 extraída do APK contém um painel suplementar com peão associado ao triângulo invertido; a legenda M5 do Regulamento é «Estrada com prioridade», mas a composição concreta do painel ainda exige validação da interpretação da combinação antes de fechar a pergunta. Não se alterou a chave da Q264.
+
+As alterações e opções anteriores estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido.
