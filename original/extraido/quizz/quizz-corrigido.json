@@ -13701,7 +13701,7 @@
       "alternativas": [
         "Área de repouso",
         "Parque",
-        "Área de laser",
+        "Área de lazer",
         "Área de piquenique"
       ],
       "resposta_correcta_texto": "Área de repouso",
@@ -13736,7 +13736,7 @@
       "alternativas": [
         "Área de repouso",
         "Parque",
-        "Área de laser",
+        "Área de lazer",
         "Área de piquenique"
       ],
       "resposta_correcta_texto": "Área de repouso",
@@ -13877,7 +13877,7 @@
         "Quiosque/ Parque de autocarros",
         "Parque de piquenique/ Parque de autocarros",
         "Área de piquenique/ Área de autocarros",
-        "Área de laser/ Paragem de autocarros"
+        "Área de lazer/ Paragem de autocarros"
       ],
       "resposta_correcta_texto": "Quiosque/ Parque de autocarros",
       "resposta_correcta_indice": 0,
@@ -16310,6 +16310,95 @@
             "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
           }
         ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q264",
+        "referencia": "APK original drawable/m5 e Decreto n.º 51/2009, artigo 37, Quadro XII (M5)",
+        "resultado": "resposta confirmada; questão encerrada",
+        "decisoes": [
+          {
+            "pergunta": 264,
+            "referencia_pdf": "M5",
+            "resposta_mantida": "Estrada com prioridade",
+            "alternativas_anteriores": [
+              "Estrada com prioridade",
+              "Passagem prioritária para pessoas",
+              "Passagem proibida a peões",
+              "Dar prioridade nas passagens estreitas"
+            ],
+            "alternativas_revistas": [
+              "Estrada com prioridade",
+              "Passagem prioritária para pessoas",
+              "Passagem proibida a peões",
+              "Dar prioridade nas passagens estreitas"
+            ],
+            "justificacao": "A imagem m5.jpg do APK corresponde ao M5 do Quadro XII: triângulo invertido com símbolo de peão. O Decreto n.º 51/2009 define M5 como «Estrada com prioridade» e especifica que confere prioridade aos condutores que circulam na via sinalizada. O pictograma de peão faz parte do desenho regulamentar do M5; não transforma o sinal em M13 (prioridade de passagem para peões). As três alternativas incorrectas correspondem a conceitos diferentes (M13, proibição a peões e M3)."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q360–Q417",
+        "referencia": "PDF original do APK, pranchas G88 e H1–H60, páginas renderizadas 38–45; confronto de legendas com o Decreto n.º 51/2009, artigo 33 e Quadro X (sinais de indicação)",
+        "resultado": "revisão visual, semântica e pedagógica integral encerrada",
+        "decisoes": [
+          {
+            "pergunta": 391,
+            "referencia_pdf": "H31",
+            "resposta_mantida": "Área de repouso",
+            "alternativas_anteriores": [
+              "Área de repouso",
+              "Parque",
+              "Área de laser",
+              "Área de piquenique"
+            ],
+            "alternativas_revistas": [
+              "Área de repouso",
+              "Parque",
+              "Área de lazer",
+              "Área de piquenique"
+            ],
+            "justificacao": "Corrigido erro ortográfico no distractor; as quatro opções representam conceitos distintos."
+          },
+          {
+            "pergunta": 392,
+            "referencia_pdf": "H32",
+            "resposta_mantida": "Área de repouso",
+            "alternativas_anteriores": [
+              "Área de repouso",
+              "Parque",
+              "Área de laser",
+              "Área de piquenique"
+            ],
+            "alternativas_revistas": [
+              "Área de repouso",
+              "Parque",
+              "Área de lazer",
+              "Área de piquenique"
+            ],
+            "justificacao": "Corrigido erro ortográfico no distractor; as quatro opções representam conceitos distintos."
+          },
+          {
+            "pergunta": 396,
+            "referencia_pdf": "H36",
+            "resposta_mantida": "Quiosque/ Parque de autocarros",
+            "alternativas_anteriores": [
+              "Quiosque/ Parque de autocarros",
+              "Parque de piquenique/ Parque de autocarros",
+              "Área de piquenique/ Área de autocarros",
+              "Área de laser/ Paragem de autocarros"
+            ],
+            "alternativas_revistas": [
+              "Quiosque/ Parque de autocarros",
+              "Parque de piquenique/ Parque de autocarros",
+              "Área de piquenique/ Área de autocarros",
+              "Área de lazer/ Paragem de autocarros"
+            ],
+            "justificacao": "Corrigido erro ortográfico «laser» para «lazer»; os distractores mantêm conceitos e combinações diferentes do sinal."
+          }
+        ],
+        "verificacao": "Foram conferidas as 58 perguntas do intervalo, as imagens correspondentes e as quatro alternativas. Repetições de estrutura em sinais de direcção com a mesma legenda oficial foram mantidas quando representam a mesma categoria regulamentar, sem criar diferenças artificiais na designação. As respostas-chave foram mantidas, excepto as correcções de conteúdo anteriormente registadas para Q373 e Q387."
       }
     ]
   }
