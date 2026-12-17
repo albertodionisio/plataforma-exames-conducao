@@ -238,3 +238,12 @@ As perguntas Q150–Q154 foram confrontadas com as pranchas E62–E66 do PDF ori
 Os três distractores de cada pergunta foram reconstruídos com designações de outros sinais distintos da mesma sequência E61–E66. Foram removidas opções demasiado amplas («Trânsito proibido a autocarros»), redundantes («cavaleiros e cavaleiras») ou semanticamente fracas/genéricas. A revisão foi gravada em `quizz-corrigido.json`, no registo `revisao_respostas.revisoes_semanticas`; o ficheiro original `quizz.json` permanece intacto.
 
 **Limite:** esta revisão confirma a correspondência das designações com as legendas do PDF e melhora a distinção dos distractores; não equivale a certificação jurídica externa.
+
+
+## Revisão semântica e pedagógica — perguntas 175 a 199 — 2026-12-17
+
+As 25 perguntas foram confrontadas com as pranchas F21–F45 do Quadro VI do PDF original (páginas renderizadas 32–33). A correspondência sinal–designação foi mantida em todas: tractores agrícolas (F21/F22), veículos de mercadorias (F23/F24), automóveis pesados (F25/F26), automóveis ligeiros de passageiros (F27/F28), táxis (F29/F30), tracção manual (F31/F32), autocarros e autocarros médios (F33/F34), motociclos simples (F35/F36), veículos de dimensões anormais (F37/F38), autocarros médios (F39/F40), autocarros (F41/F42), animais (F43/F44) e mini-autocarros (F45).
+
+Foram corrigidas ambiguidades nos distractores de Q175–178 (a opção «veículos agrícolas» podia incluir tractores), Q187–188 (opções «autocarros» e «autocarros médios» eram subconjuntos da resposta composta), Q193–196 (sobreposição entre autocarros e autocarros médios), Q197–198 (cavalos como subconjunto de animais) e Q199 (distratores alinhados com categorias distintas). As respostas-chave foram mantidas. Todas as alterações e opções anteriores estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido.
+
+**Limite:** revisão fundamentada nas legendas do PDF original; não constitui certificação jurídica externa.
