@@ -1,4 +1,5 @@
 name: Auditar binários do Quiz de Sinais
+# Revisão 2026-12-17: inclui folhas de contacto do banco e texto paginado do PDF.
 
 on:
   push:
