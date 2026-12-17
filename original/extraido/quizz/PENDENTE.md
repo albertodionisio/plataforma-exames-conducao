@@ -22,8 +22,7 @@ A execução do workflow `Auditar binários do Quiz de Sinais` terminou com suce
 
 ### Cobertura semântica documentada
 - Q204–209: seis imagens F50–F55 confrontadas com as legendas do PDF; respostas mantidas e distractores revistos.
-- Q210–217: imagens L1–L8 revistas; distractores reconstruídos. Q221 permanece sob validação da legenda.
-- Q226, Q228, Q229 e Q232–Q234: valores visíveis especificados após inspeção das imagens N correspondentes.
+- Q210–254: bloco revisto e fechado; imagens L1–L16 e N1–N29 confrontadas com o Regulamento de Sinais de Trânsito (Decreto n.º 51/2009, artigos 35 e 38, Quadros XI e XIII). Distractores revistos e valores dos painéis normalizados; decisões registadas.
 - Q150–154: respostas confrontadas com as pranchas E62–E66; distractores revistos.
 - Q175–199: respostas confrontadas com as pranchas F21–F45; distractores ambíguos revistos nas perguntas identificadas no registo.
 O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobertura não deve ser extrapolada para perguntas não mencionadas:
@@ -37,8 +36,8 @@ O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobe
 
 ### Trabalho ainda necessário
 
-1. **Revisão semântica integral:** verificar os intervalos ainda sem revisão individual demonstrada, especialmente Q221, Q236, Q242 e Q252, além da revisão integral de distractores das restantes perguntas Q218–254 (excepto Q223), e Q256–311 e Q360–417 (excepto itens pontuais e Q312–359).
-2. **Distractores:** confirmar plausibilidade, distinção e ausência de respostas parcialmente correctas em todas as perguntas; quatro opções distintas não garantem qualidade pedagógica. Conferir prioritariamente as opções quase equivalentes em Q204–205 e a redacção dos sinais combinados Q225–253.
+1. **Revisão semântica integral:** verificar os intervalos ainda sem revisão individual demonstrada, especialmente Q256–311 (incluindo a conferência normativa específica da Q264) e Q360–417 (excepto itens pontuais e Q312–359).
+2. **Distractores:** confirmar plausibilidade, distinção e ausência de respostas parcialmente correctas em todas as perguntas; quatro opções distintas não garantem qualidade pedagógica. Conferir os distractores dos intervalos que ainda não têm revisão individual documentada.
 3. **Q264 — conferência normativa:** a imagem inclui painel suplementar com peão sob sinal de cedência; confirmar a legenda exacta antes de manter ou corrigir «Estrada com prioridade». Não alterar a resposta sem fonte documental.
 4. **Correspondência legal:** confrontar cada código de sinal e designação com a prancha/legenda exacta do PDF e, quando a legenda não baste, com a edição oficial do Regulamento de Sinalização Rodoviária.
 5. **Revisão das imagens:** confirmar individualmente que o ficheiro associado a cada pergunta representa o sinal descrito. A Q223 está agora recuperada do APK. A página 16 do PDF contém uma composição temporária relacionada, mas não substitui o recurso original L14.
