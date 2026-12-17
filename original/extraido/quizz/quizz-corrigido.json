@@ -6902,8 +6902,8 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Pista obrigatória para animais",
-        "Pista obrigatória para cavalos",
-        "Pista obrigatória para veículos de tracção animal",
+        "Via obrigatória para táxis",
+        "Via obrigatória para autocarros",
         "Pista obrigatória para velocípedes"
       ],
       "resposta_correcta_texto": "Pista obrigatória para animais",
@@ -6937,8 +6937,8 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da pista obrigatória para animais",
-        "Fim da pista obrigatória para cavalos",
-        "Fim da pista obrigatória para veículos de tracção animal",
+        "Fim da via obrigatória para táxis",
+        "Fim da via obrigatória para autocarros",
         "Fim da pista obrigatória para velocípedes"
       ],
       "resposta_correcta_texto": "Fim da pista obrigatória para animais",
@@ -15009,6 +15009,56 @@
               "Via obrigatória para táxis"
             ],
             "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q197",
+        "referencia": "PDF original, sinal F43/F44",
+        "resultado": "resposta mantida; distractor parcialmente abrangente removido",
+        "decisoes": [
+          {
+            "pergunta": 197,
+            "resposta_mantida": "Pista obrigatória para animais",
+            "alternativas_anteriores": [
+              "Pista obrigatória para animais",
+              "Pista obrigatória para cavalos",
+              "Pista obrigatória para veículos de tracção animal",
+              "Pista obrigatória para velocípedes"
+            ],
+            "alternativas_revistas": [
+              "Pista obrigatória para animais",
+              "Via obrigatória para táxis",
+              "Via obrigatória para autocarros",
+              "Pista obrigatória para velocípedes"
+            ],
+            "justificacao": "A opção «cavalos» era um subconjunto possível de «animais», pelo que podia ser interpretada como parcialmente correcta. Substituída por categorias de sinais obrigatórios diferentes."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q198",
+        "referencia": "PDF original, sinal F43/F44",
+        "resultado": "resposta mantida; distractor parcialmente abrangente removido",
+        "decisoes": [
+          {
+            "pergunta": 198,
+            "resposta_mantida": "Fim da pista obrigatória para animais",
+            "alternativas_anteriores": [
+              "Fim da pista obrigatória para animais",
+              "Fim da pista obrigatória para cavalos",
+              "Fim da pista obrigatória para veículos de tracção animal",
+              "Fim da pista obrigatória para velocípedes"
+            ],
+            "alternativas_revistas": [
+              "Fim da pista obrigatória para animais",
+              "Fim da via obrigatória para táxis",
+              "Fim da via obrigatória para autocarros",
+              "Fim da pista obrigatória para velocípedes"
+            ],
+            "justificacao": "A opção «cavalos» era um subconjunto possível de «animais», pelo que podia ser interpretada como parcialmente correcta. Substituída por categorias de sinais obrigatórios diferentes."
           }
         ]
       }
