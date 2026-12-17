@@ -23,6 +23,7 @@ A execução do workflow `Auditar binários do Quiz de Sinais` terminou com suce
 ### Cobertura semântica documentada
 - Q204–209: seis imagens F50–F55 confrontadas com as legendas do PDF; respostas mantidas e distractores revistos.
 - Q210–254: bloco revisto e fechado; imagens L1–L16 e N1–N29 confrontadas com o Regulamento de Sinais de Trânsito (Decreto n.º 51/2009, artigos 35 e 38, Quadros XI e XIII). Distractores revistos e valores dos painéis normalizados; decisões registadas.
+- Q256–311: imagens N31–N34, M1–M13 e G1–G39 confrontadas com o Decreto n.º 51/2009 e com o PDF original. Corrigidas categoria de Q259, legenda de Q263 e respostas trocadas em Q298/Q299 e Q306/Q307; distractores afinados. **Q264 continua pendente** devido ao painel suplementar com peão.
 - Q150–154: respostas confrontadas com as pranchas E62–E66; distractores revistos.
 - Q175–199: respostas confrontadas com as pranchas F21–F45; distractores ambíguos revistos nas perguntas identificadas no registo.
 O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobertura não deve ser extrapolada para perguntas não mencionadas:
@@ -36,7 +37,7 @@ O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobe
 
 ### Trabalho ainda necessário
 
-1. **Revisão semântica integral:** verificar os intervalos ainda sem revisão individual demonstrada, especialmente Q256–311 (incluindo a conferência normativa específica da Q264) e Q360–417 (excepto itens pontuais e Q312–359).
+1. **Revisão semântica integral:** verificar os intervalos ainda sem revisão individual demonstrada, especialmente Q264 (interpretação do painel suplementar com peão) e Q360–417 (excepto itens pontuais e Q312–359).
 2. **Distractores:** confirmar plausibilidade, distinção e ausência de respostas parcialmente correctas em todas as perguntas; quatro opções distintas não garantem qualidade pedagógica. Conferir os distractores dos intervalos que ainda não têm revisão individual documentada.
 3. **Q264 — conferência normativa:** a imagem inclui painel suplementar com peão sob sinal de cedência; confirmar a legenda exacta antes de manter ou corrigir «Estrada com prioridade». Não alterar a resposta sem fonte documental.
 4. **Correspondência legal:** confrontar cada código de sinal e designação com a prancha/legenda exacta do PDF e, quando a legenda não baste, com a edição oficial do Regulamento de Sinalização Rodoviária.
