@@ -36,9 +36,10 @@ Este ficheiro acompanha o trabalho do Quiz de Sinais extraído do APK original `
 - Implementados: escolha de categoria, temporizador desligado ou 30 segundos por pergunta, início, apresentação do sinal, quatro alternativas, feedback imediato, avanço, contagem de respostas certas/erradas/sem resposta, resultado final, repetição e regresso à plataforma.
 - Interface responsiva para telemóvel e computador, com grelha adaptável e imagens limitadas à área disponível.
 - O Service Worker inclui o motor, os estilos e o banco corrigido no shell offline; versão de cache actualizada para `v5-20261217`.
-- Teste dedicado `scripts/testar-quiz-sinais.js`: 417 perguntas, 9 categorias, 417 imagens, quatro alternativas e coerência de resposta/índice — aprovado.
+- Teste dedicado `scripts/testar-quiz-sinais.js`: 417 perguntas, 9 categorias, 417 imagens, quatro alternativas, coerência de resposta/índice e ausência de `no-store` no pedido do banco — aprovado (run [49981299305](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49981299305)).
 - GitHub Actions `Validar Quiz de Sinais` run [49980654169](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49980654169) SUCCESS; `Validar exames` run [49980950588](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49980950588) SUCCESS; `Validar cache ESTRADA` run [49980832701](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49980832701) SUCCESS.
-- Deploy Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`: https://plataforma-exames-conducao-5cwev3nyi-jjb18.vercel.app.
+- Deploy Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`: https://plataforma-exames-conducao-5cwev3nyi-jjb18.vercel.app. O Quiz integrado está nessa versão de produção.
+- A melhoria final para permitir que o pedido do banco use o fallback offline foi gravada na `main` (commit `42a246c`) e validada no run `49981299305`. A tentativa de novo deployment foi recusada pela API Vercel com `402 payment_required` por limite gratuito de 100 deployments/dia (retorno: tentar novamente em 24 h). A versão de produção actual mantém o Quiz online; a melhoria final de fallback offline fica no código da `main` até o próximo deployment permitido.
 
 ## Regras de preservação
 
