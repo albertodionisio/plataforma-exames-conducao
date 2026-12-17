@@ -7919,12 +7919,12 @@
       "indice_global": 225,
       "categoria": "combinados",
       "alternativas": [
-        "Curva à direita; Não exceder a velocidade indicada no sinal",
-        "Curva à esquerda; Não exceder a velocidade de 80km/h",
-        "Curva à direita; pode exceder a velocidade indicada no sinal",
-        "Curva à esquerda; pode exceder a velocidade indicada no sinal"
+        "Curva à direita; não exceder 80 km/h.",
+        "Curva à esquerda; não exceder 80 km/h.",
+        "Curva à direita; não exceder 60 km/h.",
+        "Curvas sucessivas; não exceder 80 km/h."
       ],
-      "resposta_correcta_texto": "Curva à direita; Não exceder a velocidade indicada no sinal",
+      "resposta_correcta_texto": "Curva à direita; não exceder 80 km/h.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231957,
@@ -7989,12 +7989,12 @@
       "indice_global": 227,
       "categoria": "combinados",
       "alternativas": [
-        "Lomba ou depressão; Não exceder a velocidade indicada",
-        "Lomba ou depressão; velocidade indicada",
-        "Depressão; Não exceder a velocidade indicada",
-        "Lomba, Não exceder a velocidade indicada"
+        "Lomba ou depressão; não exceder 80 km/h.",
+        "Lomba ou depressão; não exceder 60 km/h.",
+        "Depressão; não exceder 80 km/h.",
+        "Lomba; não exceder 80 km/h."
       ],
-      "resposta_correcta_texto": "Lomba ou depressão; Não exceder a velocidade indicada",
+      "resposta_correcta_texto": "Lomba ou depressão; não exceder 80 km/h.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231979,
@@ -8024,12 +8024,12 @@
       "indice_global": 228,
       "categoria": "combinados",
       "alternativas": [
-        "Descida de inclinação acentuada ao longo da distância indicada",
-        "Subida de inclinação acentuada ao longo da distância indicada",
-        "Descida de inclinação acentuada circular a velocidade indicada",
-        "Subida de inclinação acentuada circular a velocidade indicada"
+        "Descida de inclinação acentuada ao longo de 8 km.",
+        "Subida de inclinação acentuada ao longo de 8 km.",
+        "Descida de inclinação moderada ao longo de 8 km.",
+        "Descida de inclinação acentuada ao longo de 5 km."
       ],
-      "resposta_correcta_texto": "Descida de inclinação acentuada ao longo da distância indicada",
+      "resposta_correcta_texto": "Descida de inclinação acentuada ao longo de 8 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231985,
@@ -8129,12 +8129,12 @@
       "indice_global": 231,
       "categoria": "combinados",
       "alternativas": [
-        "Curvas sucessivas, a primeira à direita ao longo da distância indicada",
-        "Curvas sucessivas, a primeira à esquerda ao longo da distância indicada",
-        "Curvas sucessivas, à esquerda e à direita ao longo da distância indicada",
-        "Curvas sucessivas ao longo da distância indicada"
+        "Curvas sucessivas, a primeira à direita, ao longo de 12 km.",
+        "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km.",
+        "Curvas sucessivas, a primeira à direita, ao longo de 8 km.",
+        "Curva à direita e contracurva ao longo de 12 km."
       ],
-      "resposta_correcta_texto": "Curvas sucessivas, a primeira à direita ao longo da distância indicada",
+      "resposta_correcta_texto": "Curvas sucessivas, a primeira à direita, ao longo de 12 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231988,
@@ -8164,12 +8164,12 @@
       "indice_global": 232,
       "categoria": "combinados",
       "alternativas": [
-        "Trânsito nos dois sentidos a distância indicada",
-        "Trânsito nos dois sentidos",
-        "Trânsito a distância indicada",
-        "Trânsito proibidos nos dois sentidos a distância indicada"
+        "Trânsito nos dois sentidos a 200 m.",
+        "Trânsito nos dois sentidos a 400 m.",
+        "Trânsito nos dois sentidos sem indicação de distância.",
+        "Trânsito proibido nos dois sentidos a 200 m."
       ],
-      "resposta_correcta_texto": "Trânsito nos dois sentidos a distância indicada",
+      "resposta_correcta_texto": "Trânsito nos dois sentidos a 200 m.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231989,
@@ -8199,12 +8199,12 @@
       "indice_global": 233,
       "categoria": "combinados",
       "alternativas": [
-        "Curvas sucessivas, a primeira à esquerda; Não exceder a velocidade indicada",
-        "Curvas sucessivas, a primeira à direita; Não exceder a velocidade indicada",
-        "Curvas sucessivas, à esquerda e à direita; Não exceder a velocidade indicada",
-        "Curvas sucessivas; Não exceder a velocidade indicada"
+        "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km; velocidade máxima de 60 km/h.",
+        "Curvas sucessivas, a primeira à direita, ao longo de 12 km; velocidade máxima de 60 km/h.",
+        "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km; velocidade mínima de 60 km/h.",
+        "Curvas sucessivas, a primeira à esquerda, ao longo de 8 km; velocidade máxima de 60 km/h."
       ],
-      "resposta_correcta_texto": "Curvas sucessivas, a primeira à esquerda; Não exceder a velocidade indicada",
+      "resposta_correcta_texto": "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km; velocidade máxima de 60 km/h.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231990,
@@ -15327,6 +15327,128 @@
               "Desvio e aumento das filas de trânsito para a esquerda"
             ],
             "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q226, Q228, Q229, Q232–Q234",
+        "referencia": "Imagens N1, N3, N4, N7, N8 e N9 extraídas do APK original",
+        "resultado": "respostas especificadas pelos valores visíveis; distractores reconstruídos",
+        "decisoes": [
+          {
+            "pergunta": 226,
+            "imagem": "drawable/n1",
+            "resposta_anterior": "Curva à direita; Não exceder a velocidade indicada no sinal",
+            "resposta_corrigida": "Curva à direita; não exceder 80 km/h.",
+            "alternativas_anteriores": [
+              "Curva à direita; Não exceder a velocidade indicada no sinal",
+              "Curva à esquerda; Não exceder a velocidade de 80km/h",
+              "Curva à direita; pode exceder a velocidade indicada no sinal",
+              "Curva à esquerda; pode exceder a velocidade indicada no sinal"
+            ],
+            "alternativas_revistas": [
+              "Curva à direita; não exceder 80 km/h.",
+              "Curva à esquerda; não exceder 80 km/h.",
+              "Curva à direita; não exceder 60 km/h.",
+              "Curvas sucessivas; não exceder 80 km/h."
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Foram incorporados os valores e elementos expressamente visíveis no painel suplementar, em vez de manter formulações vagas como «distância/velocidade indicada»."
+          },
+          {
+            "pergunta": 228,
+            "imagem": "drawable/n3",
+            "resposta_anterior": "Lomba ou depressão; Não exceder a velocidade indicada",
+            "resposta_corrigida": "Lomba ou depressão; não exceder 80 km/h.",
+            "alternativas_anteriores": [
+              "Lomba ou depressão; Não exceder a velocidade indicada",
+              "Lomba ou depressão; velocidade indicada",
+              "Depressão; Não exceder a velocidade indicada",
+              "Lomba, Não exceder a velocidade indicada"
+            ],
+            "alternativas_revistas": [
+              "Lomba ou depressão; não exceder 80 km/h.",
+              "Lomba ou depressão; não exceder 60 km/h.",
+              "Depressão; não exceder 80 km/h.",
+              "Lomba; não exceder 80 km/h."
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Foram incorporados os valores e elementos expressamente visíveis no painel suplementar, em vez de manter formulações vagas como «distância/velocidade indicada»."
+          },
+          {
+            "pergunta": 229,
+            "imagem": "drawable/n4",
+            "resposta_anterior": "Descida de inclinação acentuada ao longo da distância indicada",
+            "resposta_corrigida": "Descida de inclinação acentuada ao longo de 8 km.",
+            "alternativas_anteriores": [
+              "Descida de inclinação acentuada ao longo da distância indicada",
+              "Subida de inclinação acentuada ao longo da distância indicada",
+              "Descida de inclinação acentuada circular a velocidade indicada",
+              "Subida de inclinação acentuada circular a velocidade indicada"
+            ],
+            "alternativas_revistas": [
+              "Descida de inclinação acentuada ao longo de 8 km.",
+              "Subida de inclinação acentuada ao longo de 8 km.",
+              "Descida de inclinação moderada ao longo de 8 km.",
+              "Descida de inclinação acentuada ao longo de 5 km."
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Foram incorporados os valores e elementos expressamente visíveis no painel suplementar, em vez de manter formulações vagas como «distância/velocidade indicada»."
+          },
+          {
+            "pergunta": 232,
+            "imagem": "drawable/n7",
+            "resposta_anterior": "Curvas sucessivas, a primeira à direita ao longo da distância indicada",
+            "resposta_corrigida": "Curvas sucessivas, a primeira à direita, ao longo de 12 km.",
+            "alternativas_anteriores": [
+              "Curvas sucessivas, a primeira à direita ao longo da distância indicada",
+              "Curvas sucessivas, a primeira à esquerda ao longo da distância indicada",
+              "Curvas sucessivas, à esquerda e à direita ao longo da distância indicada",
+              "Curvas sucessivas ao longo da distância indicada"
+            ],
+            "alternativas_revistas": [
+              "Curvas sucessivas, a primeira à direita, ao longo de 12 km.",
+              "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km.",
+              "Curvas sucessivas, a primeira à direita, ao longo de 8 km.",
+              "Curva à direita e contracurva ao longo de 12 km."
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Foram incorporados os valores e elementos expressamente visíveis no painel suplementar, em vez de manter formulações vagas como «distância/velocidade indicada»."
+          },
+          {
+            "pergunta": 233,
+            "imagem": "drawable/n8",
+            "resposta_anterior": "Trânsito nos dois sentidos a distância indicada",
+            "resposta_corrigida": "Trânsito nos dois sentidos a 200 m.",
+            "alternativas_anteriores": [
+              "Trânsito nos dois sentidos a distância indicada",
+              "Trânsito nos dois sentidos",
+              "Trânsito a distância indicada",
+              "Trânsito proibidos nos dois sentidos a distância indicada"
+            ],
+            "alternativas_revistas": [
+              "Trânsito nos dois sentidos a 200 m.",
+              "Trânsito nos dois sentidos a 400 m.",
+              "Trânsito nos dois sentidos sem indicação de distância.",
+              "Trânsito proibido nos dois sentidos a 200 m."
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Foram incorporados os valores e elementos expressamente visíveis no painel suplementar, em vez de manter formulações vagas como «distância/velocidade indicada»."
+          },
+          {
+            "pergunta": 234,
+            "imagem": "drawable/n9",
+            "resposta_anterior": "Curvas sucessivas, a primeira à esquerda; Não exceder a velocidade indicada",
+            "resposta_corrigida": "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km; velocidade máxima de 60 km/h.",
+            "alternativas_anteriores": [
+              "Curvas sucessivas, a primeira à esquerda; Não exceder a velocidade indicada",
+              "Curvas sucessivas, a primeira à direita; Não exceder a velocidade indicada",
+              "Curvas sucessivas, à esquerda e à direita; Não exceder a velocidade indicada",
+              "Curvas sucessivas; Não exceder a velocidade indicada"
+            ],
+            "alternativas_revistas": [
+              "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km; velocidade máxima de 60 km/h.",
+              "Curvas sucessivas, a primeira à direita, ao longo de 12 km; velocidade máxima de 60 km/h.",
+              "Curvas sucessivas, a primeira à esquerda, ao longo de 12 km; velocidade mínima de 60 km/h.",
+              "Curvas sucessivas, a primeira à esquerda, ao longo de 8 km; velocidade máxima de 60 km/h."
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Foram incorporados os valores e elementos expressamente visíveis no painel suplementar, em vez de manter formulações vagas como «distância/velocidade indicada»."
           }
         ]
       }
