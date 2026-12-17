@@ -68,17 +68,38 @@ for item in questions:
 with (OUT/"auditoria-estrutural.csv").open("w",encoding="utf-8",newline="") as f:
     w=csv.DictWriter(f,fieldnames=["pergunta","avisos"]);w.writeheader()
     for x in warnings:w.writerow({"pergunta":x["pergunta"],"avisos":"; ".join(x["avisos"])})
-doc=fitz.open(PDF_PATH);pages=OUT/"paginas-pdf";pages.mkdir(exist_ok=True);thumbs=[]
+doc=fitz.open(PDF_PATH);pages=OUT/"paginas-pdf";pages.mkdir(exist_ok=True);thumbs=[];page_text=[]
 for i,page in enumerate(doc):
     pix=page.get_pixmap(matrix=fitz.Matrix(1.5,1.5),alpha=False)
     pageim=Image.frombytes("RGB",[pix.width,pix.height],pix.samples)
     pageim.save(pages/f"pagina-{i+1:02d}.jpg","JPEG",quality=92,optimize=True)
     thumb=pageim.copy();thumb.thumbnail((300,420));canvas=Image.new("RGB",(320,455),"white")
     canvas.paste(thumb,((320-thumb.width)//2,25));ImageDraw.Draw(canvas).text((12,6),f"Página {i+1}",fill="black");thumbs.append(canvas)
+    page_text.append(f"\n===== PÁGINA {i+1} =====\n"+page.get_text("text"))
 cols=4;rows=(len(thumbs)+cols-1)//cols
 sheet=Image.new("RGB",(cols*320,rows*455),(225,225,225))
 for i,t in enumerate(thumbs):sheet.paste(t,((i%cols)*320,(i//cols)*455))
 sheet.save(OUT/"contactos-pdf.jpg","JPEG",quality=91,optimize=True)
+(OUT/"texto-pdf-por-pagina.txt").write_text("\n".join(page_text),encoding="utf-8")
+# Contactos das 417 imagens do banco, numerados e com a resposta-chave para facilitar a conferência.
+qthumbs=[];qout=OUT/"contactos-perguntas";qout.mkdir(exist_ok=True)
+for item in questions:
+    fname=(item.get("imagem") or {}).get("ficheiro","")
+    fpath=IMG_DIR/fname.split("imagens/",1)[-1] if fname else None
+    if not fpath or not fpath.is_file(): continue
+    pic=Image.open(fpath).convert("RGB");pic.thumbnail((110,100))
+    tile=Image.new("RGB",(190,150),"white")
+    tile.paste(pic,((190-pic.width)//2,4))
+    draw=ImageDraw.Draw(tile)
+    draw.text((5,108),f"Q{item['numero']} | {item.get('categoria','')[:14]}",fill="black")
+    answer=str(item.get("resposta_correcta_texto",""))
+    draw.text((5,124),answer[:29],fill="black")
+    qthumbs.append((item["numero"],tile))
+for start in range(0,len(qthumbs),60):
+    batch=qthumbs[start:start+60];cols=6;rows=(len(batch)+cols-1)//cols
+    board=Image.new("RGB",(cols*190,rows*150),(230,230,230))
+    for k,(_,tile) in enumerate(batch):board.paste(tile,((k%cols)*190,(k//cols)*150))
+    board.save(qout/f"perguntas-{batch[0][0]:03d}-{batch[-1][0]:03d}.jpg","JPEG",quality=90,optimize=True)
 # Recorte de referência do sinal temporário correspondente no PDF (mantido como evidência, não substitui a imagem original).
 page=Image.open(pages/"pagina-16.jpg")
 pdf_crop=page.crop((410,465,665,790))
