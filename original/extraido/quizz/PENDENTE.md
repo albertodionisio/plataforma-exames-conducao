@@ -29,7 +29,8 @@ Este ficheiro acompanha o trabalho do Quiz de Sinais extraído do APK original `
 
 ### ETAPA 2 — Integração do Quiz no site
 
-- **Estado: POR INICIAR.**
+- **Estado: EM CURSO — reserva activa na main.**
+- Reserva: integração do Quiz de Sinais na navegação inferior e implementação do fluxo completo, sem criar aplicação/APK separado.
 - Integrar o Quiz de Sinais no item «Pendente» da barra de navegação inferior, dentro da plataforma existente.
 - Garantir que a funcionalidade usa o banco corrigido `quizz-corrigido.json`, sem criar uma aplicação ou APK separado.
 - Implementar a selecção de categoria, temporizador desligado/30 segundos, início, apresentação de imagem e quatro respostas, feedback/pontuação e navegação.
