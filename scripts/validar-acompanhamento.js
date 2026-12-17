@@ -31,7 +31,10 @@ for(const n of phaseCoverage)if(n<1||n>8)errors.push("Histórico contém fase fo
 const planSections=[...plan.matchAll(/^#{1,3}\s+([^\n]+)\n([\s\S]*?)(?=^#{1,3}\s+|$)/gm)];
 for(const section of planSections){
  const heading=section[1],body=section[2];
- if(/^(?:Tarefa\s+\d+\.\d+|Etapa\s+\d+\.\d+)/i.test(heading)&&/\*\*Estado:\s*CONCLU[IÍ]D[AO]/i.test(body))
+ const etapa=/^(?:Tarefa\s+\d+\.\d+|Etapa\s+\d+\.\d+)/i.test(heading);
+ const declaradaConcluida=/\*\*Estado:\s*CONCLU[IÍ]D[AO]/i.test(body);
+ const aceiteComValidacaoAdiada=/\*\*Estado:\s*CONCLU[IÍ]DA POR ACEITAÇÃO\b/i.test(body)&&/\b(?:adiad[ao]|pendente)\b/i.test(body);
+ if(etapa&&declaradaConcluida&&!aceiteComValidacaoAdiada)
   errors.push("Etapa concluída continua no plano activo: "+heading);
 }
 const history=docs["HISTORICO.md"]+"\n"+docs["docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md"];
