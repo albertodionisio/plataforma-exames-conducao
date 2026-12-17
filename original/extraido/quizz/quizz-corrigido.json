@@ -7364,8 +7364,8 @@
       "alternativas": [
         "Fim da fila de trânsito à esquerda",
         "Fim da fila de trânsito à direita",
-        "Inicio de auto-estrada à direita",
-        "Inicio de auto-estrada à esquerda"
+        "Aumento de filas de trânsito de 1 para 2",
+        "Desvio da fila de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Fim da fila de trânsito à esquerda",
       "resposta_correcta_indice": 0,
@@ -7399,8 +7399,8 @@
       "alternativas": [
         "Fim da fila de trânsito à direita",
         "Fim da fila de trânsito à esquerda",
-        "Inicio de auto-estrada à direita",
-        "Inicio de auto-estrada à esquerda"
+        "Aumento de filas de trânsito de 2 para 3",
+        "Desvio e aumento da fila de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Fim da fila de trânsito à direita",
       "resposta_correcta_indice": 0,
@@ -7433,9 +7433,9 @@
       "categoria": "afeccaoavia",
       "alternativas": [
         "Aumento de filas de trânsito de 1 para 2",
-        "Faixa dupla de único sentido",
-        "Divergência de filas de trânsito",
-        "Desvio de trânsito para a esquerda"
+        "Aumento de filas de trânsito de 2 para 3",
+        "Desvio da fila de trânsito para a esquerda",
+        "Desvio e aumento da fila de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Aumento de filas de trânsito de 1 para 2",
       "resposta_correcta_indice": 0,
@@ -7468,9 +7468,9 @@
       "categoria": "afeccaoavia",
       "alternativas": [
         "Aumento de filas de trânsito de 2 para 3",
-        "Faixa dupla de único sentido",
-        "Divergência de filas de trânsito",
-        "Desvio de trânsito para a esquerda"
+        "Aumento de filas de trânsito de 1 para 2",
+        "Desvio e aumento da fila de trânsito para a esquerda",
+        "Desvio das filas de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Aumento de filas de trânsito de 2 para 3",
       "resposta_correcta_indice": 0,
@@ -7504,8 +7504,8 @@
       "alternativas": [
         "Desvio da fila de trânsito para a esquerda",
         "Desvio da fila de trânsito para a direita",
-        "Cruzamento e Desvio da fila de trânsito para a direita",
-        "Cruzamento e Desvio da fila de trânsito para a esquerda"
+        "Desvio e aumento da fila de trânsito para a esquerda",
+        "Desvio das filas de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Desvio da fila de trânsito para a esquerda",
       "resposta_correcta_indice": 0,
@@ -7539,8 +7539,8 @@
       "alternativas": [
         "Desvio e aumento da fila de trânsito para a esquerda",
         "Desvio e aumento da fila de trânsito para a direita",
-        "Cruzamento de faixa dupla com desvio da fila de trânsito para a direita",
-        "Cruzamento de faixa dupla com desvio da fila de trânsito para a esquerda"
+        "Desvio da fila de trânsito para a esquerda",
+        "Desvio das filas de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Desvio e aumento da fila de trânsito para a esquerda",
       "resposta_correcta_indice": 0,
@@ -7574,8 +7574,8 @@
       "alternativas": [
         "Desvio das filas de trânsito para a esquerda",
         "Desvio das filas de trânsito para a direita",
-        "Desvio e aumento das fila de trânsito para a direita",
-        "Desvio e aumento das fila de trânsito para a esquerda"
+        "Desvio e aumento das filas de trânsito para a direita",
+        "Desvio e aumento das filas de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Desvio das filas de trânsito para a esquerda",
       "resposta_correcta_indice": 0,
@@ -7609,8 +7609,8 @@
       "alternativas": [
         "Desvio das filas de trânsito para a direita",
         "Desvio das filas de trânsito para a esquerda",
-        "Desvio e aumento das fila de trânsito para a direita",
-        "Desvio e aumento das fila de trânsito para a esquerda"
+        "Desvio e aumento das filas de trânsito para a direita",
+        "Desvio e aumento das filas de trânsito para a esquerda"
       ],
       "resposta_correcta_texto": "Desvio das filas de trânsito para a direita",
       "resposta_correcta_indice": 0,
@@ -15175,6 +15175,158 @@
               "Pistas obrigatórias para velocípedes e peões"
             ],
             "justificacao": "Imagem confrontada individualmente com a prancha F50–F55 do PDF. Foram removidas formulações equivalentes/subconjuntos ou distractores genéricos; as opções passam a representar sinais distintos e identificáveis. Resposta-chave mantida."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q210–Q217",
+        "referencia": "Imagens L1–L8 extraídas do APK original; comparação visual individual",
+        "resultado": "correspondência visual revista; distractores reconstruídos",
+        "decisoes": [
+          {
+            "pergunta": 210,
+            "referencia_imagem": "drawable/l1",
+            "resposta_mantida": "Fim da fila de trânsito à esquerda",
+            "alternativas_anteriores": [
+              "Fim da fila de trânsito à esquerda",
+              "Fim da fila de trânsito à direita",
+              "Inicio de auto-estrada à direita",
+              "Inicio de auto-estrada à esquerda"
+            ],
+            "alternativas_revistas": [
+              "Fim da fila de trânsito à esquerda",
+              "Fim da fila de trânsito à direita",
+              "Aumento de filas de trânsito de 1 para 2",
+              "Desvio da fila de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          },
+          {
+            "pergunta": 211,
+            "referencia_imagem": "drawable/l2",
+            "resposta_mantida": "Fim da fila de trânsito à direita",
+            "alternativas_anteriores": [
+              "Fim da fila de trânsito à direita",
+              "Fim da fila de trânsito à esquerda",
+              "Inicio de auto-estrada à direita",
+              "Inicio de auto-estrada à esquerda"
+            ],
+            "alternativas_revistas": [
+              "Fim da fila de trânsito à direita",
+              "Fim da fila de trânsito à esquerda",
+              "Aumento de filas de trânsito de 2 para 3",
+              "Desvio e aumento da fila de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          },
+          {
+            "pergunta": 212,
+            "referencia_imagem": "drawable/l3",
+            "resposta_mantida": "Aumento de filas de trânsito de 1 para 2",
+            "alternativas_anteriores": [
+              "Aumento de filas de trânsito de 1 para 2",
+              "Faixa dupla de único sentido",
+              "Divergência de filas de trânsito",
+              "Desvio de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Aumento de filas de trânsito de 1 para 2",
+              "Aumento de filas de trânsito de 2 para 3",
+              "Desvio da fila de trânsito para a esquerda",
+              "Desvio e aumento da fila de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          },
+          {
+            "pergunta": 213,
+            "referencia_imagem": "drawable/l4",
+            "resposta_mantida": "Aumento de filas de trânsito de 2 para 3",
+            "alternativas_anteriores": [
+              "Aumento de filas de trânsito de 2 para 3",
+              "Faixa dupla de único sentido",
+              "Divergência de filas de trânsito",
+              "Desvio de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Aumento de filas de trânsito de 2 para 3",
+              "Aumento de filas de trânsito de 1 para 2",
+              "Desvio e aumento da fila de trânsito para a esquerda",
+              "Desvio das filas de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          },
+          {
+            "pergunta": 214,
+            "referencia_imagem": "drawable/l5",
+            "resposta_mantida": "Desvio da fila de trânsito para a esquerda",
+            "alternativas_anteriores": [
+              "Desvio da fila de trânsito para a esquerda",
+              "Desvio da fila de trânsito para a direita",
+              "Cruzamento e Desvio da fila de trânsito para a direita",
+              "Cruzamento e Desvio da fila de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Desvio da fila de trânsito para a esquerda",
+              "Desvio da fila de trânsito para a direita",
+              "Desvio e aumento da fila de trânsito para a esquerda",
+              "Desvio das filas de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          },
+          {
+            "pergunta": 215,
+            "referencia_imagem": "drawable/l6",
+            "resposta_mantida": "Desvio e aumento da fila de trânsito para a esquerda",
+            "alternativas_anteriores": [
+              "Desvio e aumento da fila de trânsito para a esquerda",
+              "Desvio e aumento da fila de trânsito para a direita",
+              "Cruzamento de faixa dupla com desvio da fila de trânsito para a direita",
+              "Cruzamento de faixa dupla com desvio da fila de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Desvio e aumento da fila de trânsito para a esquerda",
+              "Desvio e aumento da fila de trânsito para a direita",
+              "Desvio da fila de trânsito para a esquerda",
+              "Desvio das filas de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          },
+          {
+            "pergunta": 216,
+            "referencia_imagem": "drawable/l7",
+            "resposta_mantida": "Desvio das filas de trânsito para a esquerda",
+            "alternativas_anteriores": [
+              "Desvio das filas de trânsito para a esquerda",
+              "Desvio das filas de trânsito para a direita",
+              "Desvio e aumento das fila de trânsito para a direita",
+              "Desvio e aumento das fila de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Desvio das filas de trânsito para a esquerda",
+              "Desvio das filas de trânsito para a direita",
+              "Desvio e aumento das filas de trânsito para a direita",
+              "Desvio e aumento das filas de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
+          },
+          {
+            "pergunta": 217,
+            "referencia_imagem": "drawable/l8",
+            "resposta_mantida": "Desvio das filas de trânsito para a direita",
+            "alternativas_anteriores": [
+              "Desvio das filas de trânsito para a direita",
+              "Desvio das filas de trânsito para a esquerda",
+              "Desvio e aumento das fila de trânsito para a direita",
+              "Desvio e aumento das fila de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Desvio das filas de trânsito para a direita",
+              "Desvio das filas de trânsito para a esquerda",
+              "Desvio e aumento das filas de trânsito para a direita",
+              "Desvio e aumento das filas de trânsito para a esquerda"
+            ],
+            "justificacao": "Imagem original do APK revista visualmente. Os distractores genéricos ou pouco próximos foram substituídos por designações distintas dos sinais de afetação da via L1–L8, mantendo a resposta-chave."
           }
         ]
       }
