@@ -9,6 +9,8 @@ const motor = require(path.join(root, "public/quiz-sinais.js"));
 const index = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
 const css = fs.readFileSync(path.join(root, "public/quiz-sinais.css"), "utf8");
+const motorFonte = fs.readFileSync(path.join(root, "public/quiz-sinais.js"), "utf8");
+assert.ok(!motorFonte.includes('cache: "no-store"'), "O pedido do banco deve permitir fallback do Service Worker offline.");
 assert.equal(banco.perguntas.length, 417, "O banco deve conter 417 perguntas.");
 assert.equal(motor.validarBanco(banco), true, "Todas as perguntas devem passar a validação do motor.");
 const grupos = motor.categorias(banco.perguntas);
