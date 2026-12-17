@@ -85,16 +85,15 @@
       }).join("");
       app.innerHTML =
         "<section class='quiz-sinais'>" +
-          "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>ESTRADA-JB · APRENDIZAGEM</p><h1>Quiz de Sinais</h1>" +
-          "<p>Escolhe uma categoria, define o temporizador e identifica o significado de cada sinal.</p></header>" +
+          "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>TREINO DE SINALIZAÇÃO</p><h1>Quiz de Sinais</h1>" +
+          "<p>Escolhe uma categoria e identifica o significado dos sinais. Podes treinar com ou sem limite de tempo.</p></header>" +
           "<div class='quiz-cartao quiz-configuracao'>" +
             "<label for='quiz-categoria'>Categoria</label>" +
             "<select id='quiz-categoria' class='quiz-select'>" + opcoes + "</select>" +
-            "<p class='quiz-ajuda' id='quiz-total-categoria'>" + lista[0].total + " perguntas nesta categoria.</p>" +
-            "<label for='quiz-temporizador'>Temporizador</label>" +
-            "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Desligado</option><option value='30'>30 segundos por pergunta</option></select>" +
-            "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Começar</button>" +
-            "<p class='quiz-nota'>O quiz utiliza as 417 perguntas e imagens da versão corrigida, extraídas do APK original.</p>" +
+            "<p class='quiz-ajuda' id='quiz-total-categoria'>" + lista[0].total + " perguntas disponíveis.</p>" +
+            "<label for='quiz-temporizador'>Tempo por pergunta</label>" +
+            "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Sem limite de tempo</option><option value='30'>30 segundos</option></select>" +
+            "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Iniciar quiz</button>" +
           "</div>" +
           (mensagem ? "<p class='quiz-erro' role='alert'>" + escapar(mensagem) + "</p>" : "") +
         "</section>";
@@ -102,8 +101,7 @@
       if (estado && select && lista.some(function (c) { return c.id === estado.categoria; })) select.value = estado.categoria;
       actualizarTotal(app, lista);
     }).catch(function (erro) {
-      app.innerHTML = "<section class='quiz-sinais'><h1>Quiz de Sinais</h1><div class='quiz-erro' role='alert'>" +
-        escapar(erro.message || "Não foi possível abrir o Quiz.") + "</div><a class='btn sec' href='#/exames'>Voltar à plataforma</a></section>";
+      app.innerHTML = "<section class='quiz-sinais'><h1>Quiz de Sinais</h1><div class='quiz-erro' role='alert'>Não foi possível carregar o Quiz de Sinais. Verifica a ligação e tenta novamente.</div><a class='btn sec' href='#/exames'>Voltar aos exames</a></section>";
     });
   }
 
@@ -112,7 +110,7 @@
     var total = app.querySelector("#quiz-total-categoria");
     if (!select || !total) return;
     var categoria = lista.find(function (c) { return c.id === select.value; });
-    total.textContent = categoria ? categoria.total + (categoria.total === 1 ? " pergunta nesta categoria." : " perguntas nesta categoria.") : "";
+    total.textContent = categoria ? categoria.total + (categoria.total === 1 ? " pergunta disponível." : " perguntas nesta categoria.") : "";
   }
 
   function iniciar(app) {
@@ -157,8 +155,8 @@
     if (estado.resposta !== null) {
       var acertou = estado.resposta === q.resposta_correcta_indice;
       feedback = "<div class='quiz-feedback " + (acertou ? "positivo" : "negativo") + "' role='status'>" +
-        (estado.expirou ? "O tempo terminou. " : (acertou ? "Correcto! " : "Não está correcto. ")) +
-        "Resposta certa: <strong>" + escapar(q.resposta_correcta_texto) + "</strong></div>" +
+        (estado.expirou ? "Tempo esgotado. " : (acertou ? "Muito bem! " : "Não foi desta. ")) +
+        "Resposta correta: <strong>" + escapar(q.resposta_correcta_texto) + "</strong></div>" +
         "<button type='button' class='btn quiz-iniciar' data-quiz-acao='seguinte'>" +
         (estado.indice === estado.perguntas.length - 1 ? "Ver resultado" : "Seguinte") + "</button>";
     }
@@ -166,7 +164,7 @@
       "<section class='quiz-sinais quiz-em-curso'>" +
         "<div class='quiz-progresso'><span>" + escapar(estado.nomeCategoria) + "</span><span>Pergunta " +
           (estado.indice + 1) + " de " + estado.perguntas.length + "</span></div>" +
-        "<div class='quiz-barra-progresso'><span style='width:" + (((estado.indice + 1) / estado.perguntas.length) * 100) + "%'></span></div>" +
+        "<div class='quiz-barra-progresso' role='progressbar' aria-label='Progresso do quiz' aria-valuemin='1' aria-valuemax='" + estado.perguntas.length + "' aria-valuenow='" + (estado.indice + 1) + "'><span style='width:" + (((estado.indice + 1) / estado.perguntas.length) * 100) + "%'></span></div>" +
         (estado.segundos ? "<div class='quiz-contagem' id='quiz-contagem' aria-live='off'>" + estado.restante + " s</div>" : "") +
         "<h1>O sinal abaixo indica:</h1>" +
         "<figure class='quiz-figura'><img src='" + escapar(imagem) + "' alt='Sinal de trânsito da pergunta " +
@@ -227,12 +225,12 @@
     var percentagem = Math.round((estado.certas / total) * 100);
     app.innerHTML =
       "<section class='quiz-sinais quiz-resultado'>" +
-        "<p class='quiz-etiqueta'>RESULTADO DO QUIZ</p><h1>Quiz concluído</h1>" +
+        "<p class='quiz-etiqueta'>RESULTADO</p><h1>Quiz concluído</h1>" +
         "<p class='quiz-resultado-categoria'>" + escapar(estado.nomeCategoria) + "</p>" +
         "<div class='quiz-nota-final'><strong>" + estado.certas + " / " + total + "</strong><span>" + percentagem + "% de respostas certas</span></div>" +
-        "<div class='quiz-estatisticas'><div><strong>" + estado.certas + "</strong><span>Certas</span></div>" +
-        "<div><strong>" + estado.erradas + "</strong><span>Erradas</span></div>" +
-        "<div><strong>" + estado.semResposta + "</strong><span>Sem resposta</span></div></div>" +
+        "<div class='quiz-estatisticas'><div><strong>" + estado.certas + "</strong><span>Respostas certas</span></div>" +
+        "<div><strong>" + estado.erradas + "</strong><span>Respostas erradas</span></div>" +
+        "<div><strong>" + estado.semResposta + "</strong><span>Não respondidas</span></div></div>" +
         "<button type='button' class='btn quiz-iniciar' data-quiz-acao='repetir'>Repetir categoria</button>" +
         "<button type='button' class='btn sec quiz-secundario' data-quiz-acao='categorias'>Escolher outra categoria</button>" +
         "<a class='quiz-voltar' href='#/exames'>Voltar à plataforma</a>" +
