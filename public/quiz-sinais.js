@@ -1,0 +1,287 @@
+(function () {
+  "use strict";
+
+  var BASE = "/original/extraido/quizz/";
+  var bancoPromise = null;
+  var estado = null;
+  var relogio = null;
+  var appLigada = false;
+
+  var NOMES = {
+    "Agente regulador de transito": "Agente regulador de trânsito",
+    "perigo": "Sinais de perigo",
+    "proibicao": "Sinais de proibição",
+    "obrigacao": "Sinais de obrigação",
+    "afeccaoavia": "Afetação à via",
+    "combinados": "Sinais combinados",
+    "cedencia": "Cedência de passagem",
+    "informacao": "Sinais de informação",
+    "indicacao": "Sinais de indicação"
+  };
+
+  function escapar(valor) {
+    return String(valor == null ? "" : valor).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+
+  function baralhar(lista) {
+    var copia = lista.slice();
+    for (var i = copia.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = copia[i]; copia[i] = copia[j]; copia[j] = tmp;
+    }
+    return copia;
+  }
+
+  function carregarBanco() {
+    if (!bancoPromise) {
+      bancoPromise = fetch(BASE + "quizz-corrigido.json", { cache: "no-store" }).then(function (resposta) {
+        if (!resposta.ok) throw new Error("Não foi possível carregar o banco do Quiz (" + resposta.status + ").");
+        return resposta.json();
+      }).then(function (dados) {
+        if (!dados || !Array.isArray(dados.perguntas) || dados.perguntas.length !== 417) {
+          throw new Error("O banco do Quiz não contém as 417 perguntas esperadas.");
+        }
+        var validas = dados.perguntas.filter(function (q) {
+          return Array.isArray(q.alternativas) && q.alternativas.length === 4 &&
+            q.imagem && q.imagem.ficheiro &&
+            q.resposta_correcta_indice >= 0 && q.resposta_correcta_indice < 4 &&
+            q.alternativas[q.resposta_correcta_indice] === q.resposta_correcta_texto;
+        });
+        if (validas.length !== 417) throw new Error("O banco do Quiz contém perguntas incompletas ou inconsistentes.");
+        return validas;
+      }).catch(function (erro) {
+        bancoPromise = null;
+        throw erro;
+      });
+    }
+    return bancoPromise;
+  }
+
+  function pararRelogio() {
+    if (relogio) window.clearInterval(relogio);
+    relogio = null;
+  }
+
+  function categorias(perguntas) {
+    var contagem = {};
+    perguntas.forEach(function (q) { contagem[q.categoria] = (contagem[q.categoria] || 0) + 1; });
+    return Object.keys(contagem).sort(function (a, b) {
+      return (NOMES[a] || a).localeCompare(NOMES[b] || b, "pt");
+    }).map(function (id) {
+      return { id: id, nome: NOMES[id] || id, total: contagem[id] };
+    });
+  }
+
+  function ecrãInicial(app, mensagem) {
+    pararRelogio();
+    carregarBanco().then(function (perguntas) {
+      if (location.hash.replace("#", "") !== "/quiz-sinais") return;
+      var lista = categorias(perguntas);
+      var opcoes = lista.map(function (c) {
+        return "<option value='" + escapar(c.id) + "'>" + escapar(c.nome) + " (" + c.total + ")</option>";
+      }).join("");
+      app.innerHTML =
+        "<section class='quiz-sinais'>" +
+          "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>ESTRADA-JB · APRENDIZAGEM</p><h1>Quiz de Sinais</h1>" +
+          "<p>Escolhe uma categoria, define o temporizador e identifica o significado de cada sinal.</p></header>" +
+          "<div class='quiz-cartao quiz-configuracao'>" +
+            "<label for='quiz-categoria'>Categoria</label>" +
+            "<select id='quiz-categoria' class='quiz-select'>" + opcoes + "</select>" +
+            "<p class='quiz-ajuda' id='quiz-total-categoria'>" + lista[0].total + " perguntas nesta categoria.</p>" +
+            "<label for='quiz-temporizador'>Temporizador</label>" +
+            "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Desligado</option><option value='30'>30 segundos por pergunta</option></select>" +
+            "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Começar</button>" +
+            "<p class='quiz-nota'>O quiz utiliza as 417 perguntas e imagens da versão corrigida, extraídas do APK original.</p>" +
+          "</div>" +
+          (mensagem ? "<p class='quiz-erro' role='alert'>" + escapar(mensagem) + "</p>" : "") +
+        "</section>";
+      var select = app.querySelector("#quiz-categoria");
+      if (estado && select && lista.some(function (c) { return c.id === estado.categoria; })) select.value = estado.categoria;
+      actualizarTotal(app, lista);
+    }).catch(function (erro) {
+      app.innerHTML = "<section class='quiz-sinais'><h1>Quiz de Sinais</h1><div class='quiz-erro' role='alert'>" +
+        escapar(erro.message || "Não foi possível abrir o Quiz.") + "</div><a class='btn sec' href='#/exames'>Voltar à plataforma</a></section>";
+    });
+  }
+
+  function actualizarTotal(app, lista) {
+    var select = app.querySelector("#quiz-categoria");
+    var total = app.querySelector("#quiz-total-categoria");
+    if (!select || !total) return;
+    var categoria = lista.find(function (c) { return c.id === select.value; });
+    total.textContent = categoria ? categoria.total + (categoria.total === 1 ? " pergunta nesta categoria." : " perguntas nesta categoria.") : "";
+  }
+
+  function iniciar(app) {
+    var select = app.querySelector("#quiz-categoria");
+    var temporizador = app.querySelector("#quiz-temporizador");
+    var categoria = select && select.value;
+    var segundos = temporizador ? Number(temporizador.value) : 0;
+    carregarBanco().then(function (perguntas) {
+      var seleccionadas = baralhar(perguntas.filter(function (q) { return q.categoria === categoria; }));
+      if (!seleccionadas.length) throw new Error("Esta categoria não tem perguntas disponíveis.");
+      estado = {
+        categoria: categoria,
+        nomeCategoria: NOMES[categoria] || categoria,
+        perguntas: seleccionadas,
+        indice: 0,
+        certas: 0,
+        erradas: 0,
+        semResposta: 0,
+        segundos: segundos,
+        restante: segundos,
+        resposta: null,
+        terminou: false
+      };
+      mostrarPergunta(app);
+    }).catch(function (erro) { ecrãInicial(app, erro.message); });
+  }
+
+  function mostrarPergunta(app) {
+    pararRelogio();
+    if (!estado || estado.terminou) return;
+    var q = estado.perguntas[estado.indice];
+    var imagem = BASE + q.imagem.ficheiro.split("/").map(encodeURIComponent).join("/");
+    var opcoes = q.alternativas.map(function (opcao, i) {
+      var classe = "quiz-opcao";
+      var disabled = estado.resposta !== null ? " disabled" : "";
+      if (estado.resposta !== null && i === q.resposta_correcta_indice) classe += " quiz-correcta";
+      else if (estado.resposta === i) classe += " quiz-errada";
+      return "<button type='button' class='" + classe + "' data-quiz-acao='responder' data-indice='" + i + "'" + disabled + ">" +
+        "<span class='quiz-letra'>" + String.fromCharCode(65 + i) + "</span><span>" + escapar(opcao) + "</span></button>";
+    }).join("");
+    var feedback = "";
+    if (estado.resposta !== null) {
+      var acertou = estado.resposta === q.resposta_correcta_indice;
+      feedback = "<div class='quiz-feedback " + (acertou ? "positivo" : "negativo") + "' role='status'>" +
+        (estado.expirou ? "O tempo terminou. " : (acertou ? "Correcto! " : "Não está correcto. ")) +
+        "Resposta certa: <strong>" + escapar(q.resposta_correcta_texto) + "</strong></div>" +
+        "<button type='button' class='btn quiz-iniciar' data-quiz-acao='seguinte'>" +
+        (estado.indice === estado.perguntas.length - 1 ? "Ver resultado" : "Seguinte") + "</button>";
+    }
+    app.innerHTML =
+      "<section class='quiz-sinais quiz-em-curso'>" +
+        "<div class='quiz-progresso'><span>" + escapar(estado.nomeCategoria) + "</span><span>Pergunta " +
+          (estado.indice + 1) + " de " + estado.perguntas.length + "</span></div>" +
+        "<div class='quiz-barra-progresso'><span style='width:" + (((estado.indice + 1) / estado.perguntas.length) * 100) + "%'></span></div>" +
+        (estado.segundos ? "<div class='quiz-contagem' id='quiz-contagem' aria-live='off'>" + estado.restante + " s</div>" : "") +
+        "<h1>O sinal abaixo indica:</h1>" +
+        "<figure class='quiz-figura'><img src='" + escapar(imagem) + "' alt='Sinal de trânsito da pergunta " +
+          (q.numero || (estado.indice + 1)) + "' loading='eager' decoding='async'></figure>" +
+        "<div class='quiz-opcoes'>" + opcoes + "</div>" + feedback +
+        "<button type='button' class='quiz-sair' data-quiz-acao='sair'>Sair do quiz</button>" +
+      "</section>";
+    if (estado.segundos && estado.resposta === null) iniciarContagem(app);
+  }
+
+  function iniciarContagem(app) {
+    pararRelogio();
+    estado.restante = estado.segundos;
+    relogio = window.setInterval(function () {
+      if (!estado || estado.resposta !== null) { pararRelogio(); return; }
+      estado.restante -= 1;
+      var el = app.querySelector("#quiz-contagem");
+      if (el) el.textContent = estado.restante + " s";
+      if (estado.restante <= 0) {
+        pararRelogio();
+        estado.semResposta += 1;
+        estado.expirou = true;
+        estado.resposta = -1;
+        mostrarPergunta(app);
+      }
+    }, 1000);
+  }
+
+  function responder(app, indice) {
+    if (!estado || estado.resposta !== null) return;
+    pararRelogio();
+    var q = estado.perguntas[estado.indice];
+    estado.resposta = indice;
+    estado.expirou = false;
+    if (indice === q.resposta_correcta_indice) estado.certas += 1;
+    else estado.erradas += 1;
+    mostrarPergunta(app);
+  }
+
+  function seguinte(app) {
+    if (!estado || estado.resposta === null) return;
+    if (estado.indice >= estado.perguntas.length - 1) {
+      mostrarResultado(app);
+      return;
+    }
+    estado.indice += 1;
+    estado.resposta = null;
+    estado.expirou = false;
+    estado.restante = estado.segundos;
+    mostrarPergunta(app);
+  }
+
+  function mostrarResultado(app) {
+    pararRelogio();
+    if (!estado) return;
+    estado.terminou = true;
+    var total = estado.perguntas.length;
+    var percentagem = Math.round((estado.certas / total) * 100);
+    app.innerHTML =
+      "<section class='quiz-sinais quiz-resultado'>" +
+        "<p class='quiz-etiqueta'>RESULTADO DO QUIZ</p><h1>Quiz concluído</h1>" +
+        "<p class='quiz-resultado-categoria'>" + escapar(estado.nomeCategoria) + "</p>" +
+        "<div class='quiz-nota-final'><strong>" + estado.certas + " / " + total + "</strong><span>" + percentagem + "% de respostas certas</span></div>" +
+        "<div class='quiz-estatisticas'><div><strong>" + estado.certas + "</strong><span>Certas</span></div>" +
+        "<div><strong>" + estado.erradas + "</strong><span>Erradas</span></div>" +
+        "<div><strong>" + estado.semResposta + "</strong><span>Sem resposta</span></div></div>" +
+        "<button type='button' class='btn quiz-iniciar' data-quiz-acao='repetir'>Repetir categoria</button>" +
+        "<button type='button' class='btn sec quiz-secundario' data-quiz-acao='categorias'>Escolher outra categoria</button>" +
+        "<a class='quiz-voltar' href='#/exames'>Voltar à plataforma</a>" +
+      "</section>";
+  }
+
+  function ligarEventos(app) {
+    if (appLigada) return;
+    appLigada = true;
+    app.addEventListener("change", function (event) {
+      if (event.target && event.target.id === "quiz-categoria") {
+        carregarBanco().then(function (perguntas) { actualizarTotal(app, categorias(perguntas)); });
+      }
+    });
+    app.addEventListener("click", function (event) {
+      var alvo = event.target && event.target.closest ? event.target.closest("[data-quiz-acao]") : null;
+      if (!alvo || !app.contains(alvo) || location.hash.replace("#", "") !== "/quiz-sinais") return;
+      var acao = alvo.getAttribute("data-quiz-acao");
+      if (acao === "iniciar") { iniciar(app); return; }
+      if (acao === "responder") { responder(app, Number(alvo.getAttribute("data-indice"))); return; }
+      if (acao === "seguinte") { seguinte(app); return; }
+      if (acao === "sair" || acao === "categorias") { ecrãInicial(app); return; }
+      if (acao === "repetir") {
+        if (!estado) return;
+        var categoria = estado.categoria;
+        var segundos = estado.segundos;
+        carregarBanco().then(function (perguntas) {
+          estado.perguntas = baralhar(perguntas.filter(function (q) { return q.categoria === categoria; }));
+          estado.indice = 0; estado.certas = 0; estado.erradas = 0; estado.semResposta = 0;
+          estado.restante = segundos; estado.resposta = null; estado.expirou = false; estado.terminou = false;
+          mostrarPergunta(app);
+        });
+      }
+    });
+  }
+
+  window.renderizarQuizSinais = function (app) {
+    ligarEventos(app);
+    ecrãInicial(app);
+  };
+  window.destruirQuizSinais = function () { pararRelogio(); };
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = { nomes: NOMES, categorias: categorias, validarBanco: function (dados) {
+      return !!(dados && Array.isArray(dados.perguntas) && dados.perguntas.length === 417 &&
+        dados.perguntas.every(function (q) {
+          return Array.isArray(q.alternativas) && q.alternativas.length === 4 &&
+            q.imagem && q.imagem.ficheiro &&
+            q.resposta_correcta_indice >= 0 && q.resposta_correcta_indice < 4 &&
+            q.alternativas[q.resposta_correcta_indice] === q.resposta_correcta_texto;
+        }));
+    } };
+  }
+})();
