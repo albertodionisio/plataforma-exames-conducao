@@ -247,3 +247,12 @@ As 25 perguntas foram confrontadas com as pranchas F21–F45 do Quadro VI do PDF
 Foram corrigidas ambiguidades nos distractores de Q175–178 (a opção «veículos agrícolas» podia incluir tractores), Q187–188 (opções «autocarros» e «autocarros médios» eram subconjuntos da resposta composta), Q193–196 (sobreposição entre autocarros e autocarros médios), Q197–198 (cavalos como subconjunto de animais) e Q199 (distratores alinhados com categorias distintas). As respostas-chave foram mantidas. Todas as alterações e opções anteriores estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido.
 
 **Limite:** revisão fundamentada nas legendas do PDF original; não constitui certificação jurídica externa.
+
+
+## Revisão semântica e pedagógica — perguntas 204 a 209 — 2026-12-17
+
+As seis imagens foram confrontadas individualmente com as pranchas F50–F55 do Quadro VI, página 34 do PDF original. Correspondência confirmada: Q204/F50 — pistas para peões e velocípedes; Q205/F51 — pistas para velocípedes e peões; Q206/F52 — via obrigatória para veículos de obras; Q207/F53 — via obrigatória para autocarros e mini-autocarros; Q208/F54 — pista obrigatória para riquixó; Q209/F55 — obrigação de acender as luzes.
+
+As respostas-chave foram mantidas. Os distractores foram reconstruídos para eliminar opções equivalentes/redundantes nas Q204–205, a opção não fundamentada «veículos da polícia» na Q206, a sobreposição de categorias de autocarros na Q207 e as formulações parcialmente coincidentes sobre tipos de luzes na Q209. As opções anteriores, novas opções e justificações estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido. O original `quizz.json` não foi alterado.
+
+**Limite:** confirmação visual e pedagógica com base nas legendas do PDF do projecto; não é certificação jurídica externa.
