@@ -7817,12 +7817,12 @@
       "indice_global": 222,
       "categoria": "afeccaoavia",
       "alternativas": [
-        "Trânsito proibido a veículos de mercadorias na fila à direita",
-        "Trânsito proibido a veículos de mercadorias na fila à esquerda",
+        "Trânsito proibido a automóveis de mercadorias na fila à direita",
+        "Trânsito proibido a automóveis de mercadorias na fila à esquerda",
         "Trânsito proibido a veículos pesados de passageiros na fila à direita",
         "Trânsito proibido a veículos de dimensões anormais na fila à direita"
       ],
-      "resposta_correcta_texto": "Trânsito proibido a veículos de mercadorias na fila à direita",
+      "resposta_correcta_texto": "Trânsito proibido a automóveis de mercadorias na fila à direita",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231899,
@@ -7884,12 +7884,12 @@
       "indice_global": 224,
       "categoria": "combinados",
       "alternativas": [
-        "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
-        "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na primeira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
-        "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade máxima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
-        "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da esquerda."
+        "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
+        "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na primeira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
+        "Aumento de filas de trânsito para ...; obrigação de circular a velocidade máxima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
+        "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da esquerda."
       ],
-      "resposta_correcta_texto": "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
+      "resposta_correcta_texto": "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231901,
@@ -8094,12 +8094,12 @@
       "indice_global": 230,
       "categoria": "combinados",
       "alternativas": [
-        "Outros perigos; buracos na estrada",
-        "Outros perigos; obras na estrada",
-        "Outros perigos; pavimento escorregadio",
-        "Outros perigos; queda de pedras"
+        "Perigos vários; buracos na estrada.",
+        "Perigos vários; obras na estrada.",
+        "Perigos vários; pavimento escorregadio.",
+        "Perigos vários; queda de pedras."
       ],
-      "resposta_correcta_texto": "Outros perigos; buracos na estrada",
+      "resposta_correcta_texto": "Perigos vários; buracos na estrada.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231987,
@@ -8409,12 +8409,12 @@
       "indice_global": 239,
       "categoria": "combinados",
       "alternativas": [
-        "Descida de inclinação acentuada ao longo de 7 km.",
-        "Subida de inclinação acentuada ao longo de 7 km.",
+        "Descida de forte inclinação ao longo de 7 km.",
+        "Subida de forte inclinação ao longo de 7 km.",
         "Descida de inclinação moderada ao longo de 7 km.",
-        "Descida de inclinação acentuada ao longo de 5 km."
+        "Descida de forte inclinação ao longo de 5 km."
       ],
-      "resposta_correcta_texto": "Descida de inclinação acentuada ao longo de 7 km.",
+      "resposta_correcta_texto": "Descida de forte inclinação ao longo de 7 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231963,
@@ -8899,12 +8899,12 @@
       "indice_global": 253,
       "categoria": "combinados",
       "alternativas": [
-        "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
-        "Sentido obrigatório à direita para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
-        "Sentido obrigatório à esquerda para veículos de mercadorias com peso inferior a 10 t, durante 1 km até à báscula.",
-        "Sentido obrigatório à esquerda para veículos de passageiros com peso superior a 10 t, durante 1 km até à báscula."
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso indicado de 10 t, para pesagem na báscula a 1 km.",
+        "Sentido obrigatório à direita para veículos de mercadorias com peso indicado de 10 t, para pesagem na báscula a 1 km.",
+        "Sentido obrigatório à esquerda para veículos de mercadorias com peso indicado de 5 t, para pesagem na báscula a 1 km.",
+        "Sentido obrigatório à esquerda para veículos de passageiros com peso indicado de 10 t, para pesagem na báscula a 1 km."
       ],
-      "resposta_correcta_texto": "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
+      "resposta_correcta_texto": "Sentido obrigatório à esquerda para veículos de mercadorias com peso indicado de 10 t, para pesagem na báscula a 1 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231978,
@@ -15533,6 +15533,104 @@
               "Ventos laterais por 5 km."
             ],
             "justificacao": "Confrontada com a legenda do Regulamento de Sinais de Trânsito, Decreto n.º 51/2009, publicado no Boletim da República, e com a imagem original extraída do APK."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q223, Q225, Q231, Q240 e Q254",
+        "referencia": "Boletim da República, Decreto n.º 51/2009, Quadros XI/XIII; imagens originais L14, L16, N6, N15 e N29",
+        "resultado": "nomenclatura e informação dos painéis normalizadas à legenda regulamentar",
+        "decisoes": [
+          {
+            "pergunta": 223,
+            "resposta_anterior": "Trânsito proibido a veículos de mercadorias na fila à direita",
+            "resposta_corrigida": "Trânsito proibido a automóveis de mercadorias na fila à direita",
+            "alternativas_anteriores": [
+              "Trânsito proibido a veículos de mercadorias na fila à direita",
+              "Trânsito proibido a veículos de mercadorias na fila à esquerda",
+              "Trânsito proibido a veículos pesados de passageiros na fila à direita",
+              "Trânsito proibido a veículos de dimensões anormais na fila à direita"
+            ],
+            "alternativas_revistas": [
+              "Trânsito proibido a automóveis de mercadorias na fila à direita",
+              "Trânsito proibido a automóveis de mercadorias na fila à esquerda",
+              "Trânsito proibido a veículos pesados de passageiros na fila à direita",
+              "Trânsito proibido a veículos de dimensões anormais na fila à direita"
+            ],
+            "justificacao": "Normalização para a formulação da legenda oficial do Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), confrontada com o painel/imagem original do APK."
+          },
+          {
+            "pergunta": 225,
+            "resposta_anterior": "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
+            "resposta_corrigida": "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
+            "alternativas_anteriores": [
+              "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
+              "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na primeira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
+              "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade máxima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da direita.",
+              "Aumento de filas de trânsito de ... para ...; obrigação de circular à velocidade mínima de 80 km/h na terceira fila; trânsito proibido a veículos de mercadorias com peso superior a 10 t na fila da esquerda."
+            ],
+            "alternativas_revistas": [
+              "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
+              "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na primeira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
+              "Aumento de filas de trânsito para ...; obrigação de circular a velocidade máxima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da direita.",
+              "Aumento de filas de trânsito para ...; obrigação de circular a velocidade mínima de 80 km/h na terceira fila; trânsito proibido a automóveis de mercadorias de 10 t na fila da esquerda."
+            ],
+            "justificacao": "Normalização para a formulação da legenda oficial do Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), confrontada com o painel/imagem original do APK."
+          },
+          {
+            "pergunta": 231,
+            "resposta_anterior": "Outros perigos; buracos na estrada",
+            "resposta_corrigida": "Perigos vários; buracos na estrada.",
+            "alternativas_anteriores": [
+              "Outros perigos; buracos na estrada",
+              "Outros perigos; obras na estrada",
+              "Outros perigos; pavimento escorregadio",
+              "Outros perigos; queda de pedras"
+            ],
+            "alternativas_revistas": [
+              "Perigos vários; buracos na estrada.",
+              "Perigos vários; obras na estrada.",
+              "Perigos vários; pavimento escorregadio.",
+              "Perigos vários; queda de pedras."
+            ],
+            "justificacao": "Normalização para a formulação da legenda oficial do Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), confrontada com o painel/imagem original do APK."
+          },
+          {
+            "pergunta": 240,
+            "resposta_anterior": "Descida de inclinação acentuada ao longo de 7 km.",
+            "resposta_corrigida": "Descida de forte inclinação ao longo de 7 km.",
+            "alternativas_anteriores": [
+              "Descida de inclinação acentuada ao longo de 7 km.",
+              "Subida de inclinação acentuada ao longo de 7 km.",
+              "Descida de inclinação moderada ao longo de 7 km.",
+              "Descida de inclinação acentuada ao longo de 5 km."
+            ],
+            "alternativas_revistas": [
+              "Descida de forte inclinação ao longo de 7 km.",
+              "Subida de forte inclinação ao longo de 7 km.",
+              "Descida de inclinação moderada ao longo de 7 km.",
+              "Descida de forte inclinação ao longo de 5 km."
+            ],
+            "justificacao": "Normalização para a formulação da legenda oficial do Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), confrontada com o painel/imagem original do APK."
+          },
+          {
+            "pergunta": 254,
+            "resposta_anterior": "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
+            "resposta_corrigida": "Sentido obrigatório à esquerda para veículos de mercadorias com peso indicado de 10 t, para pesagem na báscula a 1 km.",
+            "alternativas_anteriores": [
+              "Sentido obrigatório à esquerda para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
+              "Sentido obrigatório à direita para veículos de mercadorias com peso superior a 10 t, durante 1 km até à báscula.",
+              "Sentido obrigatório à esquerda para veículos de mercadorias com peso inferior a 10 t, durante 1 km até à báscula.",
+              "Sentido obrigatório à esquerda para veículos de passageiros com peso superior a 10 t, durante 1 km até à báscula."
+            ],
+            "alternativas_revistas": [
+              "Sentido obrigatório à esquerda para veículos de mercadorias com peso indicado de 10 t, para pesagem na báscula a 1 km.",
+              "Sentido obrigatório à direita para veículos de mercadorias com peso indicado de 10 t, para pesagem na báscula a 1 km.",
+              "Sentido obrigatório à esquerda para veículos de mercadorias com peso indicado de 5 t, para pesagem na báscula a 1 km.",
+              "Sentido obrigatório à esquerda para veículos de passageiros com peso indicado de 10 t, para pesagem na báscula a 1 km."
+            ],
+            "justificacao": "Normalização para a formulação da legenda oficial do Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), confrontada com o painel/imagem original do APK."
           }
         ]
       }
