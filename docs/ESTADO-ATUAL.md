@@ -310,3 +310,13 @@ O proprietário determinou que as seguintes tarefas passam a ser consideradas v�
 ## Adenda operacional — única acção imediata antes da validação em APK (13/12/2026)
 
 Por decisão do proprietário, a única acção que lhe cabe agora é gerar/compilar o APK instalável (GER-039) e fornecer a impressão digital SHA-256 do certificado de assinatura. As verificações práticas já aceites — GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 — serão feitas pelo proprietário depois da instalação do APK. Os dois testes manuais ePay Sandbox (fluxo completo e retry/idempotência) também ficam para essa fase. Não os tratar como tarefas imediatas anteriores à compilação; não efectuar pagamentos Live nem alterar credenciais/preços. Depois de receber a SHA-256, a equipa prepara/publica `assetlinks.json` e acompanha a validação Android.
+
+
+## Quiz de Sinais — integração concluída (17/12/2026)
+
+- A posição «Pendente» na navegação inferior abre o Quiz de Sinais dentro da aplicação existente.
+- Banco servido: `original/extraido/quizz/quizz-corrigido.json`; 417 perguntas, nove categorias e imagens associadas.
+- Fluxo: categoria, temporizador desligado/30 s por pergunta, pergunta com imagem, quatro alternativas, feedback, avanço, pontuação, resultado, repetição e retorno ao catálogo.
+- Recursos do Quiz e banco incluídos no shell offline do Service Worker (cache `v5-20261217`).
+- Testes dedicados e validação geral/cache aprovados; deployment Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`.
+- Código: `public/quiz-sinais.js`, `public/quiz-sinais.css`; teste: `scripts/testar-quiz-sinais.js`; workflow: `.github/workflows/validar-quiz-sinais.yml`.
