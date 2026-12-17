@@ -256,3 +256,27 @@ As seis imagens foram confrontadas individualmente com as pranchas F50–F55 do 
 As respostas-chave foram mantidas. Os distractores foram reconstruídos para eliminar opções equivalentes/redundantes nas Q204–205, a opção não fundamentada «veículos da polícia» na Q206, a sobreposição de categorias de autocarros na Q207 e as formulações parcialmente coincidentes sobre tipos de luzes na Q209. As opções anteriores, novas opções e justificações estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido. O original `quizz.json` não foi alterado.
 
 **Limite:** confirmação visual e pedagógica com base nas legendas do PDF do projecto; não é certificação jurídica externa.
+
+
+## Revisão visual e semântica parcial — imagens L1–L16 e N1–N29 — 2026-12-17
+
+As imagens originais L1–L16 e N1–N29 foram abertas individualmente a partir de `original/extraido/quizz/imagens/` e confrontadas com as perguntas correspondentes. A revisão não tratou o sinal temporário da página 16 do PDF como substituto das imagens L originais.
+
+### Alterações gravadas
+- Q210–Q217 (L1–L8): distractores reconstruídos com base em outros significados distintos da própria sequência de afetação da via; respostas mantidas.
+- Q226 (N1): especificado o limite visível de 80 km/h.
+- Q228 (N3): especificado o limite visível de 80 km/h.
+- Q229 (N4): especificada a extensão visível de 8 km.
+- Q232 (N7): especificada a extensão visível de 12 km.
+- Q233 (N8): especificada a distância visível de 200 m.
+- Q234 (N9): resposta completada com 12 km e velocidade máxima de 60 km/h.
+
+As opções anteriores, novas opções e justificações constam de `revisao_respostas.revisoes_semanticas` no JSON corrigido.
+
+### Itens que permanecem em validação antes de fechar o bloco
+- **Q221 (L12):** a imagem mostra setas diagonais de encaminhamento; confirmar a designação normativa exacta antes de manter «Aumento de fila de trânsito».
+- **Q236 (N11):** confirmar a leitura conjunta do sinal azul de obrigação e do painel triangular de advertência; a formulação actual «início de via dupla à esquerda» não está suficientemente demonstrada pela imagem isolada.
+- **Q242 (N17):** o sinal principal é de proibição de entrada/trânsito com painel horário; confirmar se a formulação «veículos não autorizados» é correcta ou se a proibição abrange todos os veículos.
+- **Q252 (N27):** confirmar a designação exacta do pictograma triangular com veículo e hachuras; não certificar «visibilidade reduzida» apenas pela interpretação visual.
+
+**Limite:** esta passagem verifica os ficheiros originais e especifica dados legíveis, mas não substitui a correspondência com uma legenda normativa oficial para os quatro itens assinalados.
