@@ -1,0 +1,33 @@
+name: Validar Quiz de Sinais
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public/quiz-sinais.js"
+      - "public/quiz-sinais.css"
+      - "original/extraido/quizz/quizz-corrigido.json"
+      - "original/extraido/quizz/imagens/**"
+      - "index.html"
+      - "app.js"
+      - "scripts/testar-quiz-sinais.js"
+      - ".github/workflows/validar-quiz-sinais.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validar banco, imagens, categorias e integração
+        run: node scripts/testar-quiz-sinais.js
+      - name: Verificar sintaxe JavaScript
+        run: node --check public/quiz-sinais.js && node --check app.js
