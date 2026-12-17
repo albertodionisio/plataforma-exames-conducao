@@ -7643,9 +7643,9 @@
       "categoria": "afeccaoavia",
       "alternativas": [
         "Convergência de filas de trânsito",
-        "Convergência de filas de trânsito ao centro",
-        "Convergência de filas de trânsito para a direita",
-        "Convergência de filas de trânsito para a esquerda"
+        "Aumento de uma fila de trânsito",
+        "Desvio das filas de trânsito para a esquerda",
+        "Fim da fila de trânsito à esquerda"
       ],
       "resposta_correcta_texto": "Convergência de filas de trânsito",
       "resposta_correcta_indice": 0,
@@ -7678,9 +7678,9 @@
       "categoria": "afeccaoavia",
       "alternativas": [
         "Convergência de filas de trânsito",
-        "Convergência de filas de trânsito ao centro",
-        "Convergência de filas de trânsito para a direita",
-        "Convergência de filas de trânsito para a esquerda"
+        "Aumento de filas de trânsito de uma para duas",
+        "Desvio das filas de trânsito para a direita",
+        "Fim da fila de trânsito à direita"
       ],
       "resposta_correcta_texto": "Convergência de filas de trânsito",
       "resposta_correcta_indice": 0,
@@ -7954,12 +7954,12 @@
       "indice_global": 226,
       "categoria": "combinados",
       "alternativas": [
-        "Paragem obrigatória a distância indicada",
-        "Proibido estacionar dentro da distância indicada",
-        "Paragem estacionar dentro da distância indicada",
-        "Paragem proibida dentro da distância indicada"
+        "Paragem obrigatória a 60 m.",
+        "Paragem obrigatória a 100 m.",
+        "Paragem proibida nos 60 m seguintes.",
+        "Estacionamento proibido nos 60 m seguintes."
       ],
-      "resposta_correcta_texto": "Paragem obrigatória a distância indicada",
+      "resposta_correcta_texto": "Paragem obrigatória a 60 m.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231968,
@@ -15631,6 +15631,65 @@
               "Sentido obrigatório à esquerda para veículos de passageiros com peso indicado de 10 t, para pesagem na báscula a 1 km."
             ],
             "justificacao": "Normalização para a formulação da legenda oficial do Regulamento de Sinais de Trânsito (Decreto n.º 51/2009), confrontada com o painel/imagem original do APK."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q218, Q219 e Q227",
+        "referencia": "Decreto n.º 51/2009, Quadro XI (L9/J10/J11) e Quadro XIII (N2)",
+        "resultado": "distractores afinados; respostas mantidas",
+        "decisoes": [
+          {
+            "pergunta": 218,
+            "resposta_mantida": "Convergência de filas de trânsito",
+            "alternativas_anteriores": [
+              "Convergência de filas de trânsito",
+              "Convergência de filas de trânsito ao centro",
+              "Convergência de filas de trânsito para a direita",
+              "Convergência de filas de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Convergência de filas de trânsito",
+              "Aumento de uma fila de trânsito",
+              "Desvio das filas de trânsito para a esquerda",
+              "Fim da fila de trânsito à esquerda"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro XI/Quadro XIII do Regulamento. Distractores substituídos para eliminar sinónimos, formulações mal construídas ou alternativas excessivamente próximas."
+          },
+          {
+            "pergunta": 219,
+            "resposta_mantida": "Convergência de filas de trânsito",
+            "alternativas_anteriores": [
+              "Convergência de filas de trânsito",
+              "Convergência de filas de trânsito ao centro",
+              "Convergência de filas de trânsito para a direita",
+              "Convergência de filas de trânsito para a esquerda"
+            ],
+            "alternativas_revistas": [
+              "Convergência de filas de trânsito",
+              "Aumento de filas de trânsito de uma para duas",
+              "Desvio das filas de trânsito para a direita",
+              "Fim da fila de trânsito à direita"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro XI/Quadro XIII do Regulamento. Distractores substituídos para eliminar sinónimos, formulações mal construídas ou alternativas excessivamente próximas."
+          },
+          {
+            "pergunta": 227,
+            "resposta_mantida": "Paragem obrigatória a 60 m.",
+            "alternativas_anteriores": [
+              "Paragem obrigatória a distância indicada",
+              "Proibido estacionar dentro da distância indicada",
+              "Paragem estacionar dentro da distância indicada",
+              "Paragem proibida dentro da distância indicada"
+            ],
+            "alternativas_revistas": [
+              "Paragem obrigatória a 60 m.",
+              "Paragem obrigatória a 100 m.",
+              "Paragem proibida nos 60 m seguintes.",
+              "Estacionamento proibido nos 60 m seguintes."
+            ],
+            "justificacao": "Imagem confrontada com o Quadro XI/Quadro XIII do Regulamento. Distractores substituídos para eliminar sinónimos, formulações mal construídas ou alternativas excessivamente próximas."
           }
         ]
       }
