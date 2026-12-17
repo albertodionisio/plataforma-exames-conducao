@@ -280,3 +280,14 @@ As opções anteriores, novas opções e justificações constam de `revisao_res
 - **Q252 (N27):** confirmar a designação exacta do pictograma triangular com veículo e hachuras; não certificar «visibilidade reduzida» apenas pela interpretação visual.
 
 **Limite:** esta passagem verifica os ficheiros originais e especifica dados legíveis, mas não substitui a correspondência com uma legenda normativa oficial para os quatro itens assinalados.
+
+
+## Fecho da revisão semântica e pedagógica — perguntas 210 a 254 — 2026-12-17
+
+As 45 perguntas Q210–Q254 foram confrontadas com as imagens originais do APK (L1–L16 e N1–N29) e com o Regulamento de Sinais de Trânsito aprovado pelo Decreto n.º 51/2009, publicado no Boletim da República, I Série, n.º 38, de 29 de Setembro de 2009. Foram consultados o artigo 35 e o Quadro XI para os sinais de afectação de vias, e o artigo 38 e o Quadro XIII para os sinais combinados. Fonte digital da publicação: https://www.lexlink.eu/FileGet.aspx?FileId=2979846
+
+A conferência normativa confirma, entre outros, L1–L16; N1–N29; L12 como «Aumento de uma fila de trânsito»; N11 como obrigação de contornar o obstáculo pelo lado da seta e início de via dupla à esquerda; N17 como trânsito proibido a veículos não autorizados nos horários indicados; N27 como visibilidade reduzida; e N29 como sentido obrigatório para veículos de mercadorias com o peso indicado para pesagem. As perguntas foram normalizadas para reflectir os valores visíveis nos painéis (80 km/h, 8 km, 12 km, 200 m, 60 km/h, 7 km, 10 t, 5 t, 15 m, etc.), sem substituir imagens do APK por imagens aproximadas do PDF.
+
+Foram melhorados os distractores em Q210–Q219 e Q227, e as opções/legendas foram normalizadas nas Q221, Q223, Q225, Q231, Q236, Q240, Q242, Q252 e Q254. As respostas e opções anteriores, decisões e justificações encontram-se registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido. As restantes perguntas do bloco foram confrontadas com as respectivas legendas e os seus distractores foram considerados distintos e defensáveis nesta passagem.
+
+**Resultado:** revisão semântica, visual e de distractores do bloco Q210–Q254 encerrada com base no regulamento publicado. A fonte é a reprodução digital do Boletim da República; a edição oficial é identificada no próprio documento como publicação da Imprensa Nacional de Moçambique.
