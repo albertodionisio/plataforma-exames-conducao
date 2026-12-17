@@ -8,10 +8,14 @@ const root = path.join(__dirname, "..");
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const css = fs.readFileSync(path.join(root, "splash.css"), "utf8");
 
-const duracao = html.match(/const duracao = movimentoReduzido \? (\d+) : (\d+);/);
-assert.ok(duracao, "a duração do splash deve estar declarada de forma verificável");
-assert.equal(Number(duracao[1]), 450, "com movimento reduzido, a abertura deve terminar em 450 ms");
-assert.equal(Number(duracao[2]), 2840, "a abertura normal deve iniciar a saída após 2,84 segundos, totalizando cerca de 3,2 segundos com o fade");
+const duracao = html.match(/window\.setTimeout\(\(\) => \{\s*splash\.classList\.add\("a-sair"\);[\s\S]*?\},\s*(\d+)\);/);
+assert.ok(duracao, "o início da saída do splash deve estar declarado de forma verificável");
+assert.equal(Number(duracao[1]), 2840, "a abertura normal deve iniciar a saída após 2,84 segundos");
+const fade = css.match(/\.splash-abertura\s*\{[^}]*transition:\s*[^;]*?(\d+(?:\.\d+)?)s/s);
+assert.ok(fade, "a duração do fade do splash deve estar declarada no CSS");
+assert.equal(Number(fade[1]), 0.35, "o fade deve durar 350 ms, totalizando cerca de 3,19 segundos");
+assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*?animation-duration:\s*\.01ms/,
+  "o splash deve respeitar movimento reduzido");
 
 const animacoes = [...css.matchAll(/animation:\s*([^;]+);/g)].map(match => match[1]);
 assert.ok(animacoes.length >= 5, "as animações da marca devem continuar presentes");
@@ -67,5 +71,5 @@ const indiceCache = html.indexOf('src="public/cache-manager.js"');
 assert.ok(indiceDistribuicao < indicePlanos && indicePlanos < indiceFirebase && indiceFirebase < indiceApp && indiceApp < indiceCache,
   "a ordem dos scripts com dependências deve ser preservada");
 
-console.log("GER-035 — abertura normal: " + duracao[1] + " ms antes do fade (cerca de 3,2 s no total); movimento reduzido respeitado pelo CSS.");
+console.log("GER-035 — abertura normal: " + duracao[1] + " ms antes do fade (cerca de 3,19 s no total); movimento reduzido respeitado pelo CSS.");
 console.log("GER-035 — animações concluídas até " + fimMaisTardio + " ms; 51 ficheiros de exames: " + totalBytes + " bytes.");
