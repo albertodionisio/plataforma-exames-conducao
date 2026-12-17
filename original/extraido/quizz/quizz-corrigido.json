@@ -9072,14 +9072,14 @@
     {
       "numero": 259,
       "indice_global": 258,
-      "categoria": "cedencia",
+      "categoria": "combinados",
       "alternativas": [
-        "Via com portagem a... m",
-        "Via com cancela a... m",
-        "Via com faixa para transportes públicos a... m",
-        "Via com faixa para  veículos de dimensões anormais a... m"
+        "Via com portagem a 400 m.",
+        "Via com cancela a 400 m.",
+        "Via com faixa para transportes públicos a 400 m.",
+        "Via com faixa para veículos de dimensões anormais a 400 m."
       ],
-      "resposta_correcta_texto": "Via com portagem a... m",
+      "resposta_correcta_texto": "Via com portagem a 400 m.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231984,
@@ -9214,12 +9214,12 @@
       "indice_global": 262,
       "categoria": "cedencia",
       "alternativas": [
-        "Prioridades nas passagens estreitas",
-        "Estrada com duplo sentido, um temporariamente interdito",
-        "Estrada com duplo sentido",
+        "Prioridade nas passagens estreitas",
+        "Dar prioridade nas passagens estreitas",
+        "Sentido obrigatório nas passagens estreitas",
         "Estrada com sentido único"
       ],
-      "resposta_correcta_texto": "Prioridades nas passagens estreitas",
+      "resposta_correcta_texto": "Prioridade nas passagens estreitas",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231923,
@@ -10439,12 +10439,12 @@
       "indice_global": 297,
       "categoria": "informacao",
       "alternativas": [
+        "Área reservada para autocarros e autocarros médios",
         "Parque de estacionamento para autocarros e autocarros médios",
-        "Parque de estacionamento para todos os tipos de autocarros",
-        "Parque de estacionamento para mini-autocarros e autocarros médios",
-        "Parque de estacionamento para mini-autocarros e autocarros"
+        "Área reservada para qualquer tipo de autocarro",
+        "Área reservada para autocarros e mini-autocarros"
       ],
-      "resposta_correcta_texto": "Parque de estacionamento para autocarros e autocarros médios",
+      "resposta_correcta_texto": "Área reservada para autocarros e autocarros médios",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231736,
@@ -10474,12 +10474,12 @@
       "indice_global": 298,
       "categoria": "informacao",
       "alternativas": [
-        "Faixa reservada para autocarros e autocarros médios do lado esquerdo",
-        "Faixa reservada para autocarros e autocarros médios do lado direito",
-        "Área reservada para autocarros e autocarros médios do lado direito",
-        "Parque de estacionamento para autocarros e autocarros médios do lado esquerdo"
+        "Parque de estacionamento para autocarros e autocarros médios",
+        "Área reservada para autocarros e autocarros médios",
+        "Parque de estacionamento para qualquer tipo de autocarro",
+        "Parque de estacionamento para mini-autocarros e autocarros"
       ],
-      "resposta_correcta_texto": "Faixa reservada para autocarros e autocarros médios do lado esquerdo",
+      "resposta_correcta_texto": "Parque de estacionamento para autocarros e autocarros médios",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231737,
@@ -10719,12 +10719,12 @@
       "indice_global": 305,
       "categoria": "informacao",
       "alternativas": [
+        "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
         "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
-        "Início de área reservada para veículos que transportam substâncias perigosas",
-        "Início de área reservada para veículos de dimensões anormais",
-        "Início de faixa reservada para veículos pesados"
+        "Faixa reservada para veículos de mercadorias do lado direito",
+        "Área reservada para veículos de maior tonelagem"
       ],
-      "resposta_correcta_texto": "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
+      "resposta_correcta_texto": "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231745,
@@ -10754,12 +10754,12 @@
       "indice_global": 306,
       "categoria": "informacao",
       "alternativas": [
-        "Área reservada para trens",
-        "Início de faixa reservada para trens",
-        "Faixa reservada para trens",
-        "zona reservada para trens"
+        "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
+        "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
+        "Início de faixa reservada para veículos de mercadorias do lado direito",
+        "Área reservada para veículos de maior tonelagem"
       ],
-      "resposta_correcta_texto": "Área reservada para trens",
+      "resposta_correcta_texto": "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231746,
@@ -15690,6 +15690,158 @@
               "Estacionamento proibido nos 60 m seguintes."
             ],
             "justificacao": "Imagem confrontada com o Quadro XI/Quadro XIII do Regulamento. Distractores substituídos para eliminar sinónimos, formulações mal construídas ou alternativas excessivamente próximas."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q259, Q263, Q298, Q299, Q306 e Q307",
+        "referencia": "Decreto n.º 51/2009, artigo 38/Quadro XIII e artigo 36/Quadro XII; PDF original, páginas 36 e 37",
+        "resultado": "categoria e correspondências imagem–resposta corrigidas",
+        "decisoes": [
+          {
+            "pergunta": 259,
+            "antes": {
+              "category": "cedencia",
+              "answer": "Via com portagem a... m",
+              "options": [
+                "Via com portagem a... m",
+                "Via com cancela a... m",
+                "Via com faixa para transportes públicos a... m",
+                "Via com faixa para  veículos de dimensões anormais a... m"
+              ]
+            },
+            "depois": {
+              "categoria": "combinados",
+              "resposta": "Via com portagem a 400 m.",
+              "alternativas": [
+                "Via com portagem a 400 m.",
+                "Via com cancela a 400 m.",
+                "Via com faixa para transportes públicos a 400 m.",
+                "Via com faixa para veículos de dimensões anormais a 400 m."
+              ]
+            },
+            "justificacao": "Confronto directo com a legenda do Decreto n.º 51/2009 e com a prancha/imagem original correspondente. Corrigida classificação de N34 e quatro associações de imagem–legenda trocadas/incorrectas."
+          },
+          {
+            "pergunta": 263,
+            "antes": {
+              "category": "cedencia",
+              "answer": "Prioridades nas passagens estreitas",
+              "options": [
+                "Prioridades nas passagens estreitas",
+                "Estrada com duplo sentido, um temporariamente interdito",
+                "Estrada com duplo sentido",
+                "Estrada com sentido único"
+              ]
+            },
+            "depois": {
+              "categoria": "cedencia",
+              "resposta": "Prioridade nas passagens estreitas",
+              "alternativas": [
+                "Prioridade nas passagens estreitas",
+                "Dar prioridade nas passagens estreitas",
+                "Sentido obrigatório nas passagens estreitas",
+                "Estrada com sentido único"
+              ]
+            },
+            "justificacao": "Confronto directo com a legenda do Decreto n.º 51/2009 e com a prancha/imagem original correspondente. Corrigida classificação de N34 e quatro associações de imagem–legenda trocadas/incorrectas."
+          },
+          {
+            "pergunta": 298,
+            "antes": {
+              "category": "informacao",
+              "answer": "Parque de estacionamento para autocarros e autocarros médios",
+              "options": [
+                "Parque de estacionamento para autocarros e autocarros médios",
+                "Parque de estacionamento para todos os tipos de autocarros",
+                "Parque de estacionamento para mini-autocarros e autocarros médios",
+                "Parque de estacionamento para mini-autocarros e autocarros"
+              ]
+            },
+            "depois": {
+              "categoria": "informacao",
+              "resposta": "Área reservada para autocarros e autocarros médios",
+              "alternativas": [
+                "Área reservada para autocarros e autocarros médios",
+                "Parque de estacionamento para autocarros e autocarros médios",
+                "Área reservada para qualquer tipo de autocarro",
+                "Área reservada para autocarros e mini-autocarros"
+              ]
+            },
+            "justificacao": "Confronto directo com a legenda do Decreto n.º 51/2009 e com a prancha/imagem original correspondente. Corrigida classificação de N34 e quatro associações de imagem–legenda trocadas/incorrectas."
+          },
+          {
+            "pergunta": 299,
+            "antes": {
+              "category": "informacao",
+              "answer": "Faixa reservada para autocarros e autocarros médios do lado esquerdo",
+              "options": [
+                "Faixa reservada para autocarros e autocarros médios do lado esquerdo",
+                "Faixa reservada para autocarros e autocarros médios do lado direito",
+                "Área reservada para autocarros e autocarros médios do lado direito",
+                "Parque de estacionamento para autocarros e autocarros médios do lado esquerdo"
+              ]
+            },
+            "depois": {
+              "categoria": "informacao",
+              "resposta": "Parque de estacionamento para autocarros e autocarros médios",
+              "alternativas": [
+                "Parque de estacionamento para autocarros e autocarros médios",
+                "Área reservada para autocarros e autocarros médios",
+                "Parque de estacionamento para qualquer tipo de autocarro",
+                "Parque de estacionamento para mini-autocarros e autocarros"
+              ]
+            },
+            "justificacao": "Confronto directo com a legenda do Decreto n.º 51/2009 e com a prancha/imagem original correspondente. Corrigida classificação de N34 e quatro associações de imagem–legenda trocadas/incorrectas."
+          },
+          {
+            "pergunta": 306,
+            "antes": {
+              "category": "informacao",
+              "answer": "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
+              "options": [
+                "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
+                "Início de área reservada para veículos que transportam substâncias perigosas",
+                "Início de área reservada para veículos de dimensões anormais",
+                "Início de faixa reservada para veículos pesados"
+              ]
+            },
+            "depois": {
+              "categoria": "informacao",
+              "resposta": "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
+              "alternativas": [
+                "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
+                "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
+                "Faixa reservada para veículos de mercadorias do lado direito",
+                "Área reservada para veículos de maior tonelagem"
+              ]
+            },
+            "justificacao": "Confronto directo com a legenda do Decreto n.º 51/2009 e com a prancha/imagem original correspondente. Corrigida classificação de N34 e quatro associações de imagem–legenda trocadas/incorrectas."
+          },
+          {
+            "pergunta": 307,
+            "antes": {
+              "category": "informacao",
+              "answer": "Área reservada para trens",
+              "options": [
+                "Área reservada para trens",
+                "Início de faixa reservada para trens",
+                "Faixa reservada para trens",
+                "zona reservada para trens"
+              ]
+            },
+            "depois": {
+              "categoria": "informacao",
+              "resposta": "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
+              "alternativas": [
+                "Início de faixa reservada para veículos de maior tonelagem do lado esquerdo",
+                "Faixa reservada para veículos de maior tonelagem do lado esquerdo",
+                "Início de faixa reservada para veículos de mercadorias do lado direito",
+                "Área reservada para veículos de maior tonelagem"
+              ]
+            },
+            "justificacao": "Confronto directo com a legenda do Decreto n.º 51/2009 e com a prancha/imagem original correspondente. Corrigida classificação de N34 e quatro associações de imagem–legenda trocadas/incorrectas."
           }
         ]
       }
