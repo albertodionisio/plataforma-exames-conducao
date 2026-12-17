@@ -229,3 +229,12 @@ Foi gerado um conjunto de folhas de contacto numeradas para as 417 perguntas, co
 - **Q264:** a imagem mostra um sinal triangular de cedência de passagem acompanhado por painel suplementar com peão; a resposta actual é «Estrada com prioridade». Não alterar sem localizar a legenda exacta no PDF e confirmar o significado do painel. Manter como pendência de validação, não como erro já provado.
 
 As folhas de contacto e as páginas renderizadas do PDF foram publicadas no artefacto `auditoria-binarios-quiz-sinais-main` da execução GitHub Actions de 17-12-2026. A triagem não certifica, por si só, a semântica nem a qualidade pedagógica dos três distractores.
+
+
+## Revisão semântica e pedagógica — perguntas 150 a 154 — 2026-12-17
+
+As perguntas Q150–Q154 foram confrontadas com as pranchas E62–E66 do PDF original (páginas renderizadas 29–30). As respostas-chave foram mantidas: Q150 mini-autocarros (E62); Q151 cavalos e cavaleiros (E63); Q152 vendedores (E64); Q153 pedir boleia (E65); Q154 veículos não autorizados (E66).
+
+Os três distractores de cada pergunta foram reconstruídos com designações de outros sinais distintos da mesma sequência E61–E66. Foram removidas opções demasiado amplas («Trânsito proibido a autocarros»), redundantes («cavaleiros e cavaleiras») ou semanticamente fracas/genéricas. A revisão foi gravada em `quizz-corrigido.json`, no registo `revisao_respostas.revisoes_semanticas`; o ficheiro original `quizz.json` permanece intacto.
+
+**Limite:** esta revisão confirma a correspondência das designações com as legendas do PDF e melhora a distinção dos distractores; não equivale a certificação jurídica externa.
