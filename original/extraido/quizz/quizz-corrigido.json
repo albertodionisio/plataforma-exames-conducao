@@ -6132,9 +6132,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para tractores agrícolas",
-        "Via obrigatória para veículos agrícolas",
+        "Via obrigatória para veículos de mercadorias",
         "Via obrigatória para automóveis pesados",
-        "Via obrigatória para veículos de construção"
+        "Via obrigatória para automóveis ligeiros de passageiros"
       ],
       "resposta_correcta_texto": "Via obrigatória para tractores agrícolas",
       "resposta_correcta_indice": 0,
@@ -6167,9 +6167,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para tractores agrícolas",
-        "Fim da via obrigatória para veículos agrícolas",
+        "Fim da via obrigatória para veículos de mercadorias",
         "Fim da via obrigatória para automóveis pesados",
-        "Fim da via obrigatória para veículos de construção"
+        "Fim da via obrigatória para automóveis ligeiros de passageiros"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para tractores agrícolas",
       "resposta_correcta_indice": 0,
@@ -6202,9 +6202,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para veículos de mercadorias",
+        "Via obrigatória para tractores agrícolas",
         "Via obrigatória para automóveis pesados",
-        "Via obrigatória para autocarros",
-        "Via obrigatória para veículos de distribuição"
+        "Via obrigatória para automóveis ligeiros de passageiros"
       ],
       "resposta_correcta_texto": "Via obrigatória para veículos de mercadorias",
       "resposta_correcta_indice": 0,
@@ -6237,9 +6237,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para veículos de mercadorias",
+        "Fim da via obrigatória para tractores agrícolas",
         "Fim da via obrigatória para automóveis pesados",
-        "Fim da via obrigatória para autocarros",
-        "Fim da via obrigatória para veículos de distribuição"
+        "Fim da via obrigatória para automóveis ligeiros de passageiros"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para veículos de mercadorias",
       "resposta_correcta_indice": 0,
@@ -6552,9 +6552,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para autocarros e autocarros médios",
-        "Via obrigatória para autocarros",
-        "Via obrigatória para autocarros médios",
-        "Via obrigatória para mini-autocarros"
+        "Via obrigatória para tractores agrícolas",
+        "Via obrigatória para táxis",
+        "Pista obrigatória para animais"
       ],
       "resposta_correcta_texto": "Via obrigatória para autocarros e autocarros médios",
       "resposta_correcta_indice": 0,
@@ -6587,9 +6587,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para autocarros e autocarros médios",
-        "Fim da via obrigatória para autocarros",
-        "Fim da via obrigatória para autocarros médios",
-        "Fim da via obrigatória para mini-autocarros"
+        "Fim da via obrigatória para tractores agrícolas",
+        "Fim da via obrigatória para táxis",
+        "Fim da pista obrigatória para animais"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para autocarros e autocarros médios",
       "resposta_correcta_indice": 0,
@@ -6762,9 +6762,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para autocarros médios",
-        "Via obrigatória para autocarros",
-        "Via obrigatória para mini-autocarros",
-        "Via obrigatória para autocarros e autocarros médios"
+        "Via obrigatória para veículos de mercadorias",
+        "Via obrigatória para táxis",
+        "Via obrigatória para mini-autocarros"
       ],
       "resposta_correcta_texto": "Via obrigatória para autocarros médios",
       "resposta_correcta_indice": 0,
@@ -6797,9 +6797,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Fim da via obrigatória para autocarros médios",
-        "Fim da via obrigatória para autocarros",
-        "Fim da via obrigatória para mini-autocarros",
-        "Fim da via obrigatória para autocarros e autocarros médios"
+        "Fim da via obrigatória para veículos de mercadorias",
+        "Fim da via obrigatória para táxis",
+        "Fim da via obrigatória para mini-autocarros"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para autocarros médios",
       "resposta_correcta_indice": 0,
@@ -6833,8 +6833,8 @@
       "alternativas": [
         "Via obrigatória para autocarros",
         "Via obrigatória para autocarros médios",
-        "Via obrigatória para autocarros e autocarros médios",
-        "Via obrigatória para mini-autocarros"
+        "Via obrigatória para mini-autocarros",
+        "Via obrigatória para táxis"
       ],
       "resposta_correcta_texto": "Via obrigatória para autocarros",
       "resposta_correcta_indice": 0,
@@ -6868,8 +6868,8 @@
       "alternativas": [
         "Fim da via obrigatória para autocarros",
         "Fim da via obrigatória para autocarros médios",
-        "Fim da via obrigatória para autocarros e autocarros médios",
-        "Fim da via obrigatória para mini-autocarros"
+        "Fim da via obrigatória para mini-autocarros",
+        "Fim da via obrigatória para táxis"
       ],
       "resposta_correcta_texto": "Fim da via obrigatória para autocarros",
       "resposta_correcta_indice": 0,
@@ -6974,7 +6974,7 @@
         "Via obrigatória para mini-autocarros",
         "Via obrigatória para autocarros",
         "Via obrigatória para autocarros médios",
-        "Via obrigatória para autocarros e autocarros médios"
+        "Via obrigatória para táxis"
       ],
       "resposta_correcta_texto": "Via obrigatória para mini-autocarros",
       "resposta_correcta_indice": 0,
@@ -14803,6 +14803,212 @@
               "Proibição de pedir boleia"
             ],
             "justificacao": "Distratores anteriores eram demasiado amplos, redundantes ou semanticamente fracos; substituídos por designações distintas e documentadas nas pranchas E61–E66 do PDF original."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q175–Q199 (distratores específicos)",
+        "referencia": "PDF original de sinais, pranchas F21–F45, páginas renderizadas 32–33",
+        "resultado": "respostas mantidas; distractores ambíguos revistos nas perguntas indicadas",
+        "decisoes": [
+          {
+            "pergunta": 175,
+            "referencia_pdf": "F21",
+            "resposta_mantida": "Via obrigatória para tractores agrícolas",
+            "alternativas_anteriores": [
+              "Via obrigatória para tractores agrícolas",
+              "Via obrigatória para veículos agrícolas",
+              "Via obrigatória para automóveis pesados",
+              "Via obrigatória para veículos de construção"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para tractores agrícolas",
+              "Via obrigatória para veículos de mercadorias",
+              "Via obrigatória para automóveis pesados",
+              "Via obrigatória para automóveis ligeiros de passageiros"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 176,
+            "referencia_pdf": "F22",
+            "resposta_mantida": "Fim da via obrigatória para tractores agrícolas",
+            "alternativas_anteriores": [
+              "Fim da via obrigatória para tractores agrícolas",
+              "Fim da via obrigatória para veículos agrícolas",
+              "Fim da via obrigatória para automóveis pesados",
+              "Fim da via obrigatória para veículos de construção"
+            ],
+            "alternativas_revistas": [
+              "Fim da via obrigatória para tractores agrícolas",
+              "Fim da via obrigatória para veículos de mercadorias",
+              "Fim da via obrigatória para automóveis pesados",
+              "Fim da via obrigatória para automóveis ligeiros de passageiros"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 177,
+            "referencia_pdf": "F23",
+            "resposta_mantida": "Via obrigatória para veículos de mercadorias",
+            "alternativas_anteriores": [
+              "Via obrigatória para veículos de mercadorias",
+              "Via obrigatória para automóveis pesados",
+              "Via obrigatória para autocarros",
+              "Via obrigatória para veículos de distribuição"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para veículos de mercadorias",
+              "Via obrigatória para tractores agrícolas",
+              "Via obrigatória para automóveis pesados",
+              "Via obrigatória para automóveis ligeiros de passageiros"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 178,
+            "referencia_pdf": "F24",
+            "resposta_mantida": "Fim da via obrigatória para veículos de mercadorias",
+            "alternativas_anteriores": [
+              "Fim da via obrigatória para veículos de mercadorias",
+              "Fim da via obrigatória para automóveis pesados",
+              "Fim da via obrigatória para autocarros",
+              "Fim da via obrigatória para veículos de distribuição"
+            ],
+            "alternativas_revistas": [
+              "Fim da via obrigatória para veículos de mercadorias",
+              "Fim da via obrigatória para tractores agrícolas",
+              "Fim da via obrigatória para automóveis pesados",
+              "Fim da via obrigatória para automóveis ligeiros de passageiros"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 187,
+            "referencia_pdf": "F33",
+            "resposta_mantida": "Via obrigatória para autocarros e autocarros médios",
+            "alternativas_anteriores": [
+              "Via obrigatória para autocarros e autocarros médios",
+              "Via obrigatória para autocarros",
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para mini-autocarros"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para autocarros e autocarros médios",
+              "Via obrigatória para tractores agrícolas",
+              "Via obrigatória para táxis",
+              "Pista obrigatória para animais"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 188,
+            "referencia_pdf": "F34",
+            "resposta_mantida": "Fim da via obrigatória para autocarros e autocarros médios",
+            "alternativas_anteriores": [
+              "Fim da via obrigatória para autocarros e autocarros médios",
+              "Fim da via obrigatória para autocarros",
+              "Fim da via obrigatória para autocarros médios",
+              "Fim da via obrigatória para mini-autocarros"
+            ],
+            "alternativas_revistas": [
+              "Fim da via obrigatória para autocarros e autocarros médios",
+              "Fim da via obrigatória para tractores agrícolas",
+              "Fim da via obrigatória para táxis",
+              "Fim da pista obrigatória para animais"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 193,
+            "referencia_pdf": "F39",
+            "resposta_mantida": "Via obrigatória para autocarros médios",
+            "alternativas_anteriores": [
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para autocarros",
+              "Via obrigatória para mini-autocarros",
+              "Via obrigatória para autocarros e autocarros médios"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para veículos de mercadorias",
+              "Via obrigatória para táxis",
+              "Via obrigatória para mini-autocarros"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 194,
+            "referencia_pdf": "F40",
+            "resposta_mantida": "Fim da via obrigatória para autocarros médios",
+            "alternativas_anteriores": [
+              "Fim da via obrigatória para autocarros médios",
+              "Fim da via obrigatória para autocarros",
+              "Fim da via obrigatória para mini-autocarros",
+              "Fim da via obrigatória para autocarros e autocarros médios"
+            ],
+            "alternativas_revistas": [
+              "Fim da via obrigatória para autocarros médios",
+              "Fim da via obrigatória para veículos de mercadorias",
+              "Fim da via obrigatória para táxis",
+              "Fim da via obrigatória para mini-autocarros"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 195,
+            "referencia_pdf": "F41",
+            "resposta_mantida": "Via obrigatória para autocarros",
+            "alternativas_anteriores": [
+              "Via obrigatória para autocarros",
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para autocarros e autocarros médios",
+              "Via obrigatória para mini-autocarros"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para autocarros",
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para mini-autocarros",
+              "Via obrigatória para táxis"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 196,
+            "referencia_pdf": "F42",
+            "resposta_mantida": "Fim da via obrigatória para autocarros",
+            "alternativas_anteriores": [
+              "Fim da via obrigatória para autocarros",
+              "Fim da via obrigatória para autocarros médios",
+              "Fim da via obrigatória para autocarros e autocarros médios",
+              "Fim da via obrigatória para mini-autocarros"
+            ],
+            "alternativas_revistas": [
+              "Fim da via obrigatória para autocarros",
+              "Fim da via obrigatória para autocarros médios",
+              "Fim da via obrigatória para mini-autocarros",
+              "Fim da via obrigatória para táxis"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
+          },
+          {
+            "pergunta": 199,
+            "referencia_pdf": "F45",
+            "resposta_mantida": "Via obrigatória para mini-autocarros",
+            "alternativas_anteriores": [
+              "Via obrigatória para mini-autocarros",
+              "Via obrigatória para autocarros",
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para autocarros e autocarros médios"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para mini-autocarros",
+              "Via obrigatória para autocarros",
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para táxis"
+            ],
+            "justificacao": "Removidas opções que eram subconjuntos, superconjuntos ou formulações demasiado próximas da resposta (por exemplo, veículos agrícolas versus tractores; autocarros versus autocarros e autocarros médios). Distratores substituídos por designações distintas das pranchas F21–F45."
           }
         ]
       }
