@@ -1,3 +1,10 @@
+## Adenda — navegação do Quiz de Sinais e publicação na aplicação existente (17/12/2026)
+
+- A barra inferior identifica agora a rota `#/quiz-sinais` como «Quiz de Sinais», em vez de «Pendente». A correcção está no `index.html` da `main` e foi publicada em Production no deployment `dpl_5odweYJz53f9s4qWvUh9Jpd2Wepk` (READY, commit `7c279a4a`).
+- O utilizador confirmou que a aplicação já instalada carrega a plataforma actualizada; não é necessário criar uma segunda aplicação para alterações web. Mudanças que dependam de associação TWA/assinatura continuam sujeitas ao GER-039.
+- A duração do splash está alinhada com 2.840 ms antes do fade de 350 ms (aprox. 3,19 s); auditoria estática actualizada para testar o código real.
+- CI no commit `1cd40074`: `Validar catálogo imediato` run 49992321597 SUCCESS e `Validar acompanhamento` run 49992321647 SUCCESS. `Validar integração Firebase` run 49992321539 ainda em execução na última consulta.
+
 ## Adenda — validações técnicas GER-035, GER-023, GER-037 e Etapa 3.3 (12/12/2026)
 
 - **GER-035:** a auditoria estática foi reforçada para confirmar que os 51 ficheiros de exames existem e que cada número de 1 a 51 aparece exactamente uma vez. `Validar catálogo imediato` run [49028072160](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49028072160) SUCCESS. Continua por resolver o carregamento progressivo, que exige alteração coordenada de `app.js`, ficheiro partilhado/reservado; não foram inventadas medições de latência. A validação real do acesso após leitura Firestore e o desempenho em dispositivo ficam para depois da aplicação completa e compilada.

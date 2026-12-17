@@ -1,3 +1,12 @@
+## 2026-12-17 — FE/QUIZ — Identificação do Quiz de Sinais na navegação e validação de abertura — CONCLUÍDA
+
+- A barra inferior da aplicação instalada deixou de apresentar «Pendente» e passou a apresentar «Quiz de Sinais», mantendo o mesmo destino `#/quiz-sinais`, o mesmo ícone e a navegação existente.
+- A alteração foi publicada na mesma aplicação Vercel ligada à `main`; deployment Production READY no commit `7c279a4a676e5fb916541bbf551c5480464e5034`: https://plataforma-exames-conducao-8q221c6q7-jjb18.vercel.app.
+- A duração do splash foi alinhada com a decisão registada: 2.840 ms antes do fade de 350 ms (cerca de 3,19 s no total); o CSS mantém a preferência de movimento reduzido.
+- Corrigidos os testes que ainda exigiam o rótulo antigo e que procuravam uma implementação de temporizador já substituída. A auditoria passou a verificar o comportamento real de HTML/CSS.
+- Validações confirmadas: `Validar Quiz de Sinais` run 49992099550 SUCCESS; `Validar exames` run 49992099583 SUCCESS; `Validar cache ESTRADA` run 49992099625 SUCCESS; `Validar acompanhamento` run 49992321647 SUCCESS; `Validar catálogo imediato` run 49992321597 SUCCESS. A execução Firebase run 49992321539 estava em curso na última consulta.
+- O utilizador confirmou que usa a aplicação já instalada e que as alterações web publicadas são reflectidas nela; não foi criado outro APK nem uma segunda aplicação.
+
 ## 2026-12-09 — GER-036 — Teste real ePay Live e reposição do preço — TESTE REAL CONCLUÍDO; PREÇO NORMAL PUBLICADO, VALIDAÇÃO FINAL PENDENTE
 
 - O proprietário confirmou a compra real de 1 MT via M-Pesa; a ePay registou uma venda de 1,00 MZN com estado Pago e receita líquida de 0,92 MZN (retenção observada de 0,08 MZN, equivalente a 8% nesta transacção).
