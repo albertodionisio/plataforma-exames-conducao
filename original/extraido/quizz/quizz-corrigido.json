@@ -12615,9 +12615,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Passagem desnivelada para peões com rampa",
-        "Passagem desnivelada para peões",
-        "Descida de inclinação acentuada para peões",
-        "Subida de inclinação acentuada para peões"
+        "Passagem de peões",
+        "Passagem por qualquer dos lados",
+        "Pista reservada para velocípedes"
       ],
       "resposta_correcta_texto": "Passagem desnivelada para peões com rampa",
       "resposta_correcta_indice": 0,
@@ -12685,9 +12685,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Direcção de via de acesso",
-        "Pré-sinalização de itinerário",
-        "Via de acesso",
-        "Pré-advertência de via de acesso"
+        "Pré-sinalização de itinerário (intersecção de nível)",
+        "Pré-advertência da direcção de saída",
+        "Direcção de saída"
       ],
       "resposta_correcta_texto": "Direcção de via de acesso",
       "resposta_correcta_indice": 0,
@@ -12896,8 +12896,8 @@
       "alternativas": [
         "Saída com uma faixa de rodagem",
         "Saída com duas faixas de rodagem",
-        "Saída com duas vias",
-        "Saída com uma via"
+        "Direcção de saída",
+        "Indicação de vias de acesso"
       ],
       "resposta_correcta_texto": "Saída com uma faixa de rodagem",
       "resposta_correcta_indice": 0,
@@ -13069,12 +13069,12 @@
       "indice_global": 372,
       "categoria": "indicacao",
       "alternativas": [
-        "Advertência de saída da cidade",
-        "Pré-advertência de entrada na cidade",
-        "Direcção de saída da cidade",
-        "Direcção de entrada na cidade"
+        "Advertência de saída do centro da cidade",
+        "Pré-advertência de entrada no centro da cidade",
+        "Direcção de saída do centro da cidade",
+        "Direcção de entrada no centro da cidade"
       ],
-      "resposta_correcta_texto": "Advertência de saída da cidade",
+      "resposta_correcta_texto": "Advertência de saída do centro da cidade",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231810,
@@ -13559,12 +13559,12 @@
       "indice_global": 386,
       "categoria": "indicacao",
       "alternativas": [
-        "Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
-        "Polícia/Posto de abastecimento/Área de lazer/Hotel/Informação turística",
-        "Direcção de saída/Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
-        "Direcção de entrada/Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística"
+        "Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística",
+        "Polícia/Posto de abastecimento/Área de lazer/Acomodação/Informação turística",
+        "Direcção de saída/Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística",
+        "Direcção de entrada/Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística"
       ],
-      "resposta_correcta_texto": "Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
+      "resposta_correcta_texto": "Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231825,
@@ -13945,9 +13945,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Parque de estacionamento",
-        "Parque",
-        "Ponto de paragem",
-        "Local público"
+        "Área reservada para autocarros",
+        "Parque de estacionamento para táxis",
+        "Parque de estacionamento para motociclos"
       ],
       "resposta_correcta_texto": "Parque de estacionamento",
       "resposta_correcta_indice": 0,
@@ -13980,9 +13980,9 @@
       "categoria": "indicacao",
       "alternativas": [
         "Informação turística",
-        "Informação",
-        "Área de internet",
-        "Internet"
+        "Telefone de emergência",
+        "Artesanato",
+        "Praia"
       ],
       "resposta_correcta_texto": "Informação turística",
       "resposta_correcta_indice": 0,
@@ -16174,6 +16174,140 @@
               "Área reservada para qualquer tipo de autocarro"
             ],
             "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q360, Q362, Q368, Q373, Q387, Q398 e Q399",
+        "referencia": "PDF original, páginas 39–43, sinais G88 e H2/H8/H13/H27/H41/H42",
+        "resultado": "nomenclatura e distractores normalizados",
+        "decisoes": [
+          {
+            "pergunta": 360,
+            "resposta_anterior": "Passagem desnivelada para peões com rampa",
+            "resposta_corrigida": "Passagem desnivelada para peões com rampa",
+            "alternativas_anteriores": [
+              "Passagem desnivelada para peões com rampa",
+              "Passagem desnivelada para peões",
+              "Descida de inclinação acentuada para peões",
+              "Subida de inclinação acentuada para peões"
+            ],
+            "alternativas_revistas": [
+              "Passagem desnivelada para peões com rampa",
+              "Passagem de peões",
+              "Passagem por qualquer dos lados",
+              "Pista reservada para velocípedes"
+            ],
+            "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
+          },
+          {
+            "pergunta": 362,
+            "resposta_anterior": "Direcção de via de acesso",
+            "resposta_corrigida": "Direcção de via de acesso",
+            "alternativas_anteriores": [
+              "Direcção de via de acesso",
+              "Pré-sinalização de itinerário",
+              "Via de acesso",
+              "Pré-advertência de via de acesso"
+            ],
+            "alternativas_revistas": [
+              "Direcção de via de acesso",
+              "Pré-sinalização de itinerário (intersecção de nível)",
+              "Pré-advertência da direcção de saída",
+              "Direcção de saída"
+            ],
+            "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
+          },
+          {
+            "pergunta": 368,
+            "resposta_anterior": "Saída com uma faixa de rodagem",
+            "resposta_corrigida": "Saída com uma faixa de rodagem",
+            "alternativas_anteriores": [
+              "Saída com uma faixa de rodagem",
+              "Saída com duas faixas de rodagem",
+              "Saída com duas vias",
+              "Saída com uma via"
+            ],
+            "alternativas_revistas": [
+              "Saída com uma faixa de rodagem",
+              "Saída com duas faixas de rodagem",
+              "Direcção de saída",
+              "Indicação de vias de acesso"
+            ],
+            "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
+          },
+          {
+            "pergunta": 373,
+            "resposta_anterior": "Advertência de saída da cidade",
+            "resposta_corrigida": "Advertência de saída do centro da cidade",
+            "alternativas_anteriores": [
+              "Advertência de saída da cidade",
+              "Pré-advertência de entrada na cidade",
+              "Direcção de saída da cidade",
+              "Direcção de entrada na cidade"
+            ],
+            "alternativas_revistas": [
+              "Advertência de saída do centro da cidade",
+              "Pré-advertência de entrada no centro da cidade",
+              "Direcção de saída do centro da cidade",
+              "Direcção de entrada no centro da cidade"
+            ],
+            "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
+          },
+          {
+            "pergunta": 387,
+            "resposta_anterior": "Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
+            "resposta_corrigida": "Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística",
+            "alternativas_anteriores": [
+              "Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
+              "Polícia/Posto de abastecimento/Área de lazer/Hotel/Informação turística",
+              "Direcção de saída/Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística",
+              "Direcção de entrada/Polícia/Posto de abastecimento/Take-away/Alojamento/Informação turística"
+            ],
+            "alternativas_revistas": [
+              "Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística",
+              "Polícia/Posto de abastecimento/Área de lazer/Acomodação/Informação turística",
+              "Direcção de saída/Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística",
+              "Direcção de entrada/Polícia/Posto de abastecimento/Take-away/Acomodação/Informação turística"
+            ],
+            "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
+          },
+          {
+            "pergunta": 398,
+            "resposta_anterior": "Parque de estacionamento",
+            "resposta_corrigida": "Parque de estacionamento",
+            "alternativas_anteriores": [
+              "Parque de estacionamento",
+              "Parque",
+              "Ponto de paragem",
+              "Local público"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento",
+              "Área reservada para autocarros",
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para motociclos"
+            ],
+            "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
+          },
+          {
+            "pergunta": 399,
+            "resposta_anterior": "Informação turística",
+            "resposta_corrigida": "Informação turística",
+            "alternativas_anteriores": [
+              "Informação turística",
+              "Informação",
+              "Área de internet",
+              "Internet"
+            ],
+            "alternativas_revistas": [
+              "Informação turística",
+              "Telefone de emergência",
+              "Artesanato",
+              "Praia"
+            ],
+            "justificacao": "Confronto com as legendas H/G do PDF original. Corrigida a designação incompleta e removidos distractores genéricos, sinonímicos ou parcialmente abrangentes."
           }
         ]
       }
