@@ -14694,7 +14694,7 @@
       "referencias_imagem_ausentes": 0,
       "ficheiros_imagem_ausentes": 0,
       "referencias_imagem_duplicadas": 0,
-      "relatorio": "workflow Auditar binários do Quiz de Sinais, execução 49908123979"
+      "relatorio": "workflow Auditar binários do Quiz de Sinais, execução 49976056553"
     },
     "imagem_q223": {
       "estado": "recuperada",
@@ -14704,7 +14704,8 @@
         117,
         147
       ],
-      "sha256": "dcd98b5810145b7b30c3fc72ae436210b381882d4613d4ace8d89422cf6c68df"
+      "sha256": "dcd98b5810145b7b30c3fc72ae436210b381882d4613d4ace8d89422cf6c68df",
+      "execucao": 49976056553
     }
   }
 }
