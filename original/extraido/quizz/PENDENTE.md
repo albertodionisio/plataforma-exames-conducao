@@ -61,5 +61,5 @@ O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobe
 
 - Ferramenta: `tools/auditar_quiz_sinais_binarios.py`.
 - Workflow: `.github/workflows/auditar-quiz-sinais-binarios.yml`.
-- Última execução concluída com sucesso: [GitHub Actions — auditoria binária](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49908123979).
+- Última execução concluída com sucesso: [GitHub Actions — auditoria binária](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49976056553).
 - Artefacto de auditoria: `auditoria-binarios-quiz-sinais-main` (retenção temporária de 14 dias).
