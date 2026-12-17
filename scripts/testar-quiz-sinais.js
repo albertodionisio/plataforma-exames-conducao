@@ -1,0 +1,32 @@
+#!/usr/bin/env node
+"use strict";
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const root = path.join(__dirname, "..");
+const banco = JSON.parse(fs.readFileSync(path.join(root, "original/extraido/quizz/quizz-corrigido.json"), "utf8"));
+const motor = require(path.join(root, "public/quiz-sinais.js"));
+const index = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
+const css = fs.readFileSync(path.join(root, "public/quiz-sinais.css"), "utf8");
+assert.equal(banco.perguntas.length, 417, "O banco deve conter 417 perguntas.");
+assert.equal(motor.validarBanco(banco), true, "Todas as perguntas devem passar a validação do motor.");
+const grupos = motor.categorias(banco.perguntas);
+assert.equal(grupos.length, 9, "O quiz deve apresentar as nove categorias.");
+assert.equal(grupos.reduce((s, c) => s + c.total, 0), 417, "A soma das categorias deve ser 417.");
+for (const q of banco.perguntas) {
+  assert.equal(q.alternativas.length, 4, "Q" + q.numero + " deve ter quatro alternativas.");
+  assert.equal(new Set(q.alternativas.map(x => x.trim().toLocaleLowerCase("pt"))).size, 4, "Q" + q.numero + " tem alternativas repetidas.");
+  assert.equal(q.alternativas[q.resposta_correcta_indice], q.resposta_correcta_texto, "Resposta/índice incoerentes na Q" + q.numero);
+  const imagem = path.join(root, "original/extraido/quizz", q.imagem.ficheiro);
+  assert.ok(fs.existsSync(imagem), "Imagem em falta na Q" + q.numero + ": " + q.imagem.ficheiro);
+}
+assert.match(index, /href="#\/quiz-sinais"/, "A posição Pendente deve abrir o Quiz.");
+assert.match(index, /public\/quiz-sinais\.js/, "O motor deve ser carregado no site.");
+assert.match(index, /public\/quiz-sinais\.css/, "Os estilos do Quiz devem ser carregados no site.");
+assert.match(app, /h === "\/quiz-sinais"/, "A rota do Quiz deve estar registada.");
+assert.match(app, /destruirQuizSinais/, "O temporizador deve ser limpo ao sair da rota.");
+for (const classe of [".quiz-configuracao", ".quiz-opcao", ".quiz-feedback", ".quiz-resultado"]) {
+  assert.ok(css.includes(classe), "Estilos em falta: " + classe);
+}
+console.log("Quiz de Sinais: 417 perguntas, 9 categorias, 417 imagens e fluxo/rota verificados.");
