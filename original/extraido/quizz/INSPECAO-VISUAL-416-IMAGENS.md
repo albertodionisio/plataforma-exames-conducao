@@ -321,3 +321,15 @@ Correcções editoriais/semânticas aplicadas:
 - Q360, Q362, Q368, Q398 e Q399: distractores genéricos, sinonímicos ou parcialmente abrangentes substituídos por designações distintas de sinais de indicação.
 
 As decisões e alternativas anteriores estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido. A revisão integral da qualidade dos distractores de todas as perguntas deste intervalo continua em curso; a confirmação visual não deve ser interpretada como certificação pedagógica completa.
+
+
+## Fecho final da etapa 1 — Q264 e Q360–Q417 — 2026-12-17
+
+A última revisão resolveu os dois pontos que impediam o fecho da auditoria:
+
+- **Q264/M5:** a imagem original `imagens/m5.jpg` foi conferida com o Quadro XII do Decreto n.º 51/2009. O M5 é «Estrada com prioridade»; o símbolo de peão está integrado no desenho do próprio sinal. Não deve ser confundido com o M13 («Prioridade de passagem para peões»). A resposta da Q264 foi confirmada e a decisão registada no JSON corrigido.
+- **Q360–Q417:** as 58 perguntas foram revistas quanto à imagem, resposta e qualidade/distinção dos distractores. Corrigiram-se ainda os erros ortográficos «Área de laser» para «Área de lazer» nas Q391, Q392 e Q396. As opções iguais em sinais diferentes foram mantidas quando correspondem à mesma designação regulamentar, sem criar diferenças artificiais.
+
+A verificação final do JSON confirmou 417 perguntas e zero problemas estruturais: quatro alternativas por pergunta, alternativas distintas, resposta presente nas opções, índice correcto e referência de imagem preenchida. A auditoria automatizada anterior já havia confirmado os ficheiros de imagem e a integridade dos binários. A extracção original, o APK e o PDF foram preservados.
+
+**Resultado: ETAPA 1 CONCLUÍDA.** O trabalho seguinte é a integração da funcionalidade no item «Pendente» da barra inferior do site, conforme a etapa 2 em `PENDENTE.md`.
