@@ -34,11 +34,12 @@ O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobe
 ### Trabalho ainda necessário
 
 1. **Revisão semântica integral:** verificar os intervalos ainda sem revisão individual demonstrada, especialmente Q150–154, Q175–199, Q204–254 (excepto Q200, Q202, Q203 e Q223), Q256–311 e Q360–417 (excepto itens pontuais e Q312–359).
-2. **Distractores:** confirmar plausibilidade, distinção e ausência de respostas parcialmente correctas em todas as perguntas; quatro opções distintas não garantem qualidade pedagógica.
-3. **Correspondência legal:** confrontar cada código de sinal e designação com a prancha/legenda exacta do PDF e, quando a legenda não baste, com a edição oficial do Regulamento de Sinalização Rodoviária.
-4. **Revisão das imagens:** confirmar individualmente que o ficheiro associado a cada pergunta representa o sinal descrito. A Q223 está agora recuperada do APK. A página 16 do PDF contém uma composição temporária relacionada, mas não substitui o recurso original L14.
-5. **Validação final:** repetir auditoria estrutural depois de todas as alterações semânticas e guardar um registo de decisões por pergunta.
-6. **Integração no site:** só depois de a auditoria semântica estar concluída. Implementar o Quiz no item «Pendente» da barra inferior e testar categorias, temporizador desligado/30 s, início, respostas, pontuação, navegação e modo móvel.
+2. **Distractores:** confirmar plausibilidade, distinção e ausência de respostas parcialmente correctas em todas as perguntas; quatro opções distintas não garantem qualidade pedagógica. Conferir prioritariamente as opções quase equivalentes em Q204–205 e a redacção dos sinais combinados Q225–253.
+3. **Q264 — conferência normativa:** a imagem inclui painel suplementar com peão sob sinal de cedência; confirmar a legenda exacta antes de manter ou corrigir «Estrada com prioridade». Não alterar a resposta sem fonte documental.
+4. **Correspondência legal:** confrontar cada código de sinal e designação com a prancha/legenda exacta do PDF e, quando a legenda não baste, com a edição oficial do Regulamento de Sinalização Rodoviária.
+5. **Revisão das imagens:** confirmar individualmente que o ficheiro associado a cada pergunta representa o sinal descrito. A Q223 está agora recuperada do APK. A página 16 do PDF contém uma composição temporária relacionada, mas não substitui o recurso original L14.
+6. **Validação final:** repetir auditoria estrutural depois de todas as alterações semânticas e guardar um registo de decisões por pergunta.
+7. **Integração no site:** só depois de a auditoria semântica estar concluída. Implementar o Quiz no item «Pendente» da barra inferior e testar categorias, temporizador desligado/30 s, início, respostas, pontuação, navegação e modo móvel.
 
 ### Critérios de conclusão
 
