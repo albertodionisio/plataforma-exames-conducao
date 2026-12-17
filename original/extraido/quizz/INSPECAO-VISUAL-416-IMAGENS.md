@@ -309,3 +309,15 @@ As perguntas Q256–Q311 foram confrontadas com as imagens do APK e com as legen
 As restantes respostas do bloco foram confrontadas com as legendas e os símbolos correspondentes. **Q264 permanece aberta:** a imagem M5 extraída do APK contém um painel suplementar com peão associado ao triângulo invertido; a legenda M5 do Regulamento é «Estrada com prioridade», mas a composição concreta do painel ainda exige validação da interpretação da combinação antes de fechar a pergunta. Não se alterou a chave da Q264.
 
 As alterações e opções anteriores estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido.
+
+
+## Revisão visual da categoria «Indicação» — perguntas 360 a 417 — 2026-12-17
+
+As imagens de Q360–Q417 (G88 e H1–H60, incluindo os sinais H41–H60) foram confrontadas com as pranchas correspondentes do PDF original, páginas 38–45. A correspondência visual imagem–tema foi confirmada nesta passagem; não foi detectada troca de imagem como as identificadas anteriormente em Q298/Q299 e Q306/Q307.
+
+Correcções editoriais/semânticas aplicadas:
+- Q373: resposta completada para «Advertência de saída do centro da cidade», conforme H13.
+- Q387: «Alojamento» normalizado para «Acomodação», conforme a legenda H27.
+- Q360, Q362, Q368, Q398 e Q399: distractores genéricos, sinonímicos ou parcialmente abrangentes substituídos por designações distintas de sinais de indicação.
+
+As decisões e alternativas anteriores estão registadas em `revisao_respostas.revisoes_semanticas` no JSON corrigido. A revisão integral da qualidade dos distractores de todas as perguntas deste intervalo continua em curso; a confirmação visual não deve ser interpretada como certificação pedagógica completa.
