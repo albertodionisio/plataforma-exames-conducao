@@ -14652,13 +14652,9 @@
     "normalizacoes_textuais": 1,
     "perguntas_sem_alteracao": 408,
     "pendencias": [
-      "A validação semântica/legal das restantes 409 perguntas sem alteração não está certificada individualmente.",
-      "Pergunta 223 sem imagem extraída.",
-      "Pergunta 57 tem três alternativas e uma repetição; falta confirmar uma quarta alternativa na fonte.",
-      "Perguntas 44 e 45 têm alternativas repetidas.",
-      "Pergunta 58 tem alternativa repetida.",
-      "Perguntas 166, 167, 179, 180, 308, 357 e 374 têm alternativas repetidas.",
-      "Pergunta 367 tem cinco alternativas."
+      "A validação semântica/legal e pedagógica das 417 perguntas ainda não está certificada individualmente.",
+      "É necessário concluir a revisão por pergunta dos intervalos indicados em original/extraido/quizz/PENDENTE.md.",
+      "A qualidade e plausibilidade dos três distractores deve ser confirmada semanticamente; a validação estrutural apenas confirma que são distintos."
     ],
     "correcoes_adicionais": [
       {
@@ -14685,6 +14681,30 @@
         "justificacao": "A imagem h60 é um sinal direcional verde com indicação de várias direcções; classificado na categoria indicacao."
       }
     ],
-    "alteracoes_categoria": 1
+    "alteracoes_categoria": 1,
+    "estado_estrutural": {
+      "data": "2026-12-17",
+      "resultado": "aprovado",
+      "perguntas": 417,
+      "quatro_alternativas": 417,
+      "alternativas_repetidas": 0,
+      "respostas_fora_das_alternativas": 0,
+      "indices_incoerentes": 0,
+      "categorias_vazias": 0,
+      "referencias_imagem_ausentes": 0,
+      "ficheiros_imagem_ausentes": 0,
+      "referencias_imagem_duplicadas": 0,
+      "relatorio": "workflow Auditar binários do Quiz de Sinais, execução 49908123979"
+    },
+    "imagem_q223": {
+      "estado": "recuperada",
+      "recurso_apk": "res/drawable/l14.PNG",
+      "ficheiro": "imagens/l14.jpg",
+      "dimensoes_px": [
+        117,
+        147
+      ],
+      "sha256": "dcd98b5810145b7b30c3fc72ae436210b381882d4613d4ace8d89422cf6c68df"
+    }
   }
 }
