@@ -21,8 +21,8 @@ A execução do workflow `Auditar binários do Quiz de Sinais` terminou com suce
 - Commit que persistiu a recuperação: `39608f0e4fe3bfb203af3b151da8a49f498af776`.
 
 ### Cobertura semântica documentada
-- Q150–154: respostas confrontadas com as pranchas E62–E66 do PDF; distractores revistos e registados em 17-12-2026.
-
+- Q150–154: respostas confrontadas com as pranchas E62–E66; distractores revistos.
+- Q175–199: respostas confrontadas com as pranchas F21–F45; distractores ambíguos revistos nas perguntas identificadas no registo.
 O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobertura não deve ser extrapolada para perguntas não mencionadas:
 - Q1–6: agentes reguladores, comparação documentada com o artigo 9 do Regulamento de Sinalização Rodoviária; fonte secundária, sem certificação oficial.
 - Q7–89: sinais de perigo, comparação visual documentada com as legendas do Quadro IV.
@@ -34,7 +34,7 @@ O registo `INSPECAO-VISUAL-416-IMAGENS.md` descreve revisões anteriores. A cobe
 
 ### Trabalho ainda necessário
 
-1. **Revisão semântica integral:** verificar os intervalos ainda sem revisão individual demonstrada, especialmente Q175–199, Q204–254 (excepto Q200, Q202, Q203 e Q223), Q256–311 e Q360–417 (excepto itens pontuais e Q312–359).
+1. **Revisão semântica integral:** verificar os intervalos ainda sem revisão individual demonstrada, especialmente Q204–254 (excepto Q200, Q202, Q203 e Q223), Q256–311 e Q360–417 (excepto itens pontuais e Q312–359).
 2. **Distractores:** confirmar plausibilidade, distinção e ausência de respostas parcialmente correctas em todas as perguntas; quatro opções distintas não garantem qualidade pedagógica. Conferir prioritariamente as opções quase equivalentes em Q204–205 e a redacção dos sinais combinados Q225–253.
 3. **Q264 — conferência normativa:** a imagem inclui painel suplementar com peão sob sinal de cedência; confirmar a legenda exacta antes de manter ou corrigir «Estrada com prioridade». Não alterar a resposta sem fonte documental.
 4. **Correspondência legal:** confrontar cada código de sinal e designação com a prancha/legenda exacta do PDF e, quando a legenda não baste, com a edição oficial do Regulamento de Sinalização Rodoviária.
