@@ -17,7 +17,10 @@ const SHELL = [
   "/config.js",
   "/manifest.webmanifest",
   "/public/assinaturas/planos.js",
-  "/public/assinaturas/planos.css"
+  "/public/assinaturas/planos.css",
+  "/public/quiz-sinais.js",
+  "/public/quiz-sinais.css",
+  "/original/extraido/quizz/quizz-corrigido.json"
 ];
 const MAX_ENTRIES = 800;
 
@@ -46,7 +49,8 @@ function isCacheableStatic(request, url) {
   if (isPrivateOrDynamic(url)) return false;
   if (request.headers.has("authorization")) return false;
   if (request.cache === "no-store") return false;
-  return ["script", "style", "image", "font"].includes(request.destination) ||
+  return SHELL.includes(url.pathname) ||
+    ["script", "style", "image", "font"].includes(request.destination) ||
     /\.(?:js|css|png|jpe?g|webp|gif|svg|ico|woff2?|ttf|otf)$/i.test(url.pathname);
 }
 
