@@ -36,14 +36,14 @@ Não usar «teste», «prova» ou «simulado» como nome da avaliação da plata
 | Contacto de atendimento | Contactar suporte |
 | Comunicação de falhas | Reportar um problema |
 | Preferências de alertas | Notificações neste dispositivo |
-| Posição inferior ainda sem função | Pendente |
+| Quiz de Sinais (acesso na navegação inferior) | Pendente |
 
 ## Aplicação das regras
 
 - Usar os nomes completos «Código da Estrada» e «Sinais de Trânsito» nos rótulos, títulos e nomes acessíveis, mesmo quando o destino técnico da rota tiver um identificador abreviado.
 - Usar «Conta e segurança» nas definições; não alternar com «Minha conta» para a mesma secção.
 - Usar «Histórico de exames» para o histórico das avaliações e «Histórico de pagamentos» apenas para transacções. Não confundir os dois.
-- Manter «Pendente» apenas como rótulo da posição reservada na navegação inferior enquanto não existir uma função aprovada. Não atribuir destino ou comportamento por iniciativa própria.
+- Manter «Pendente» como rótulo do acesso ao Quiz de Sinais na navegação inferior, conforme decisão do proprietário de 17/12/2026.
 - Os nomes acima identificam conceitos e destinos; não autorizam criar funcionalidades que ainda não estejam implementadas. Quando uma função estiver indisponível, a interface deve informar isso claramente.
 - Preservar rotas, nomes de ficheiros, variáveis, propriedades, identificadores de API e termos técnicos quando a sua alteração puder quebrar compatibilidade. A nomenclatura visível ao utilizador pode ser diferente do identificador interno.
 - Aplicar português claro e consistente, mantendo a variante linguística já adoptada no produto.
