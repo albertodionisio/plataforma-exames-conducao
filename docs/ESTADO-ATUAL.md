@@ -320,3 +320,8 @@ Por decisão do proprietário, a única acção que lhe cabe agora é gerar/comp
 - Recursos do Quiz e banco incluídos no shell offline do Service Worker (cache `v5-20261217`).
 - Testes dedicados e validação geral/cache aprovados; deployment Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`.
 - Código: `public/quiz-sinais.js`, `public/quiz-sinais.css`; teste: `scripts/testar-quiz-sinais.js`; workflow: `.github/workflows/validar-quiz-sinais.yml`.
+
+
+### Nota de publicação — Quiz de Sinais (17/12/2026)
+
+A integração principal do Quiz está publicada em Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`. A correcção adicional para permitir fallback offline do banco foi depois gravada na `main` (commit `42a246c474a740c0c8464915bef7804501888b3f`) e passou o teste dedicado no run `49981299305`. A tentativa de publicar esse último commit foi recusada pela API Vercel com HTTP 402 devido ao limite gratuito de 100 deployments por dia (recomendação do serviço: tentar após 24 horas). A funcionalidade principal do Quiz continua publicada e disponível online; o ajuste de fallback offline está no código validado da `main`, aguardando uma janela de deployment permitida.
