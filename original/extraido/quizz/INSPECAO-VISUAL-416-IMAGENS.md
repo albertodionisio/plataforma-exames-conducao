@@ -333,3 +333,14 @@ A última revisão resolveu os dois pontos que impediam o fecho da auditoria:
 A verificação final do JSON confirmou 417 perguntas e zero problemas estruturais: quatro alternativas por pergunta, alternativas distintas, resposta presente nas opções, índice correcto e referência de imagem preenchida. A auditoria automatizada anterior já havia confirmado os ficheiros de imagem e a integridade dos binários. A extracção original, o APK e o PDF foram preservados.
 
 **Resultado: ETAPA 1 CONCLUÍDA.** O trabalho seguinte é a integração da funcionalidade no item «Pendente» da barra inferior do site, conforme a etapa 2 em `PENDENTE.md`.
+
+
+## Integração da funcionalidade no site — etapa 2 — 2026-12-17
+
+O Quiz de Sinais foi integrado na plataforma ESTRADA-JB existente. O item «Pendente» da navegação inferior passou a abrir `#/quiz-sinais`; não foi criada aplicação, APK ou base de dados paralela. A interface lê `quizz-corrigido.json`, apresenta as nove categorias e utiliza os ficheiros de imagem associados às 417 perguntas.
+
+O fluxo inclui selecção de categoria, temporizador desligado/30 segundos por pergunta, apresentação da imagem, quatro alternativas, feedback da resposta, avanço, contagem de certas/erradas/sem resposta, resultado, repetição e regresso ao catálogo. Os estilos adaptam-se a ecrãs estreitos e largos. O motor, os estilos e o banco foram incluídos no shell do Service Worker; cache actualizada para `v5-20261217`.
+
+Validações: teste dedicado do Quiz SUCCESS (run 49980654169); validação geral de exames SUCCESS (run 49980950588); validação de cache SUCCESS (run 49980832701); build/deployment do GitHub SUCCESS (run 49980949371). Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`.
+
+**Resultado: etapa 2 concluída tecnicamente e publicada na produção.**
