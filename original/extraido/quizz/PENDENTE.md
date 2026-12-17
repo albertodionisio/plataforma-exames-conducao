@@ -29,13 +29,16 @@ Este ficheiro acompanha o trabalho do Quiz de Sinais extraído do APK original `
 
 ### ETAPA 2 — Integração do Quiz no site
 
-- **Estado: EM CURSO — reserva activa na main.**
-- Reserva: integração do Quiz de Sinais na navegação inferior e implementação do fluxo completo, sem criar aplicação/APK separado.
-- Integrar o Quiz de Sinais no item «Pendente» da barra de navegação inferior, dentro da plataforma existente.
-- Garantir que a funcionalidade usa o banco corrigido `quizz-corrigido.json`, sem criar uma aplicação ou APK separado.
-- Implementar a selecção de categoria, temporizador desligado/30 segundos, início, apresentação de imagem e quatro respostas, feedback/pontuação e navegação.
-- Testar o fluxo completo em telemóvel e computador, incluindo orientação vertical e horizontal.
-- Validar que as 9 categorias e as 417 perguntas são carregadas correctamente.
+- **Estado: CONCLUÍDA — 17-12-2026.**
+- Integração concluída directamente na plataforma existente; o rótulo inferior «Pendente» abre a rota `#/quiz-sinais`.
+- O item «Pendente» da barra inferior abre o Quiz de Sinais dentro da ESTRADA-JB; não foi criada outra aplicação nem outro APK.
+- A funcionalidade carrega `quizz-corrigido.json` (417 perguntas, 9 categorias) e as imagens originais correspondentes.
+- Implementados: escolha de categoria, temporizador desligado ou 30 segundos por pergunta, início, apresentação do sinal, quatro alternativas, feedback imediato, avanço, contagem de respostas certas/erradas/sem resposta, resultado final, repetição e regresso à plataforma.
+- Interface responsiva para telemóvel e computador, com grelha adaptável e imagens limitadas à área disponível.
+- O Service Worker inclui o motor, os estilos e o banco corrigido no shell offline; versão de cache actualizada para `v5-20261217`.
+- Teste dedicado `scripts/testar-quiz-sinais.js`: 417 perguntas, 9 categorias, 417 imagens, quatro alternativas e coerência de resposta/índice — aprovado.
+- GitHub Actions `Validar Quiz de Sinais` run [49980654169](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49980654169) SUCCESS; `Validar exames` run [49980950588](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49980950588) SUCCESS; `Validar cache ESTRADA` run [49980832701](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49980832701) SUCCESS.
+- Deploy Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`: https://plataforma-exames-conducao-5cwev3nyi-jjb18.vercel.app.
 
 ## Regras de preservação
 
