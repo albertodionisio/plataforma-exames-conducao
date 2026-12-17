@@ -325,3 +325,11 @@ Por decisão do proprietário, a única acção que lhe cabe agora é gerar/comp
 ### Nota de publicação — Quiz de Sinais (17/12/2026)
 
 A integração principal do Quiz está publicada em Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`. A correcção adicional para permitir fallback offline do banco foi depois gravada na `main` (commit `42a246c474a740c0c8464915bef7804501888b3f`) e passou o teste dedicado no run `49981299305`. A tentativa de publicar esse último commit foi recusada pela API Vercel com HTTP 402 devido ao limite gratuito de 100 deployments por dia (recomendação do serviço: tentar após 24 horas). A funcionalidade principal do Quiz continua publicada e disponível online; o ajuste de fallback offline está no código validado da `main`, aguardando uma janela de deployment permitida.
+
+
+## Adenda — correcção dos validadores CI (17/12/2026)
+
+- **GER-049 concluída:** corrigida a regra de `scripts/validar-acompanhamento.js` para não tratar como erro uma etapa marcada «CONCLUÍDA POR ACEITAÇÃO DO PROPRIETÁRIO» quando a secção explicita que a validação prática está adiada. O teste automatizado cobre agora tanto este caso válido como a rejeição de etapas efectivamente concluídas que permaneçam no plano.
+- `Validar acompanhamento` run [49984895003](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49984895003) SUCCESS.
+- A execução Firebase revelou uma incompatibilidade externa recente: o Firebase CLI Emulator Suite instalado no CI já exige Java 25, mas o workflow ainda configurava Java 21. O workflow foi actualizado para Temurin 25; `Validar integração Firebase` run [49985263383](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49985263383) SUCCESS, incluindo os testes Authentication e Firestore nos emuladores.
+- Commits de implementação: `a6ec0918` (validador), `89f85c1e` (teste), `30f1b3e8` (JDK 25). A documentação de conclusão foi registada em `HISTORICO.md`.
