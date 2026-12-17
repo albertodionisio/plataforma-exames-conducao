@@ -7154,8 +7154,8 @@
       "alternativas": [
         "Pistas obrigatórias para peões e velocípedes",
         "Pistas obrigatórias para velocípedes e peões",
-        "Pista obrigatória partilhada para peões e velocípedes",
-        "Pista obrigatória apenas para peões"
+        "Via obrigatória para veículos de obras",
+        "Pista obrigatória para riquixó"
       ],
       "resposta_correcta_texto": "Pistas obrigatórias para peões e velocípedes",
       "resposta_correcta_indice": 0,
@@ -7189,8 +7189,8 @@
       "alternativas": [
         "Pistas obrigatórias para velocípedes e peões",
         "Pistas obrigatórias para peões e velocípedes",
-        "Pista obrigatória partilhada para peões e velocípedes",
-        "Pista obrigatória apenas para velocípedes"
+        "Via obrigatória para veículos de obras",
+        "Pista obrigatória para riquixó"
       ],
       "resposta_correcta_texto": "Pistas obrigatórias para velocípedes e peões",
       "resposta_correcta_indice": 0,
@@ -7223,9 +7223,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para veículos de obras",
-        "Via obrigatória para veículos da policia",
-        "Via obrigatória para tractores",
-        "Via obrigatória para veículos de dimensões anormais"
+        "Via obrigatória para tractores agrícolas",
+        "Via obrigatória para veículos de dimensões anormais",
+        "Via obrigatória para autocarros de excursão"
       ],
       "resposta_correcta_texto": "Via obrigatória para veículos de obras",
       "resposta_correcta_indice": 0,
@@ -7258,9 +7258,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Via obrigatória para autocarros e mini-autocarros",
-        "Via obrigatória para autocarros",
+        "Via obrigatória para autocarros de excursão",
         "Via obrigatória para autocarros médios",
-        "Via obrigatória para autocarros e autocarros-médios"
+        "Via obrigatória para autocarros"
       ],
       "resposta_correcta_texto": "Via obrigatória para autocarros e mini-autocarros",
       "resposta_correcta_indice": 0,
@@ -7295,7 +7295,7 @@
         "Pista obrigatória para riquixó",
         "Pista obrigatória para veículos de tracção manual",
         "Pista obrigatória para veículos de tracção animal",
-        "Pista obrigatória para velocípedes"
+        "Pistas obrigatórias para peões e velocípedes"
       ],
       "resposta_correcta_texto": "Pista obrigatória para riquixó",
       "resposta_correcta_indice": 0,
@@ -7328,9 +7328,9 @@
       "categoria": "obrigacao",
       "alternativas": [
         "Obrigação de acender as luzes",
-        "Obrigação de ter as luzes em dia",
-        "Obrigação de acender as luzes médias",
-        "Obrigação de acender as luzes de presença"
+        "Via obrigatória para veículos de obras",
+        "Pista obrigatória para riquixó",
+        "Pistas obrigatórias para velocípedes e peões"
       ],
       "resposta_correcta_texto": "Obrigação de acender as luzes",
       "resposta_correcta_indice": 0,
@@ -15059,6 +15059,122 @@
               "Fim da pista obrigatória para velocípedes"
             ],
             "justificacao": "A opção «cavalos» era um subconjunto possível de «animais», pelo que podia ser interpretada como parcialmente correcta. Substituída por categorias de sinais obrigatórios diferentes."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q204–Q209",
+        "referencia": "PDF original, Quadro VI, pranchas F50–F55, página 34",
+        "resultado": "6/6 imagens e respostas confrontadas; distractores revistos",
+        "decisoes": [
+          {
+            "pergunta": 204,
+            "referencia_pdf": "F50",
+            "resposta_mantida": "Pistas obrigatórias para peões e velocípedes",
+            "alternativas_anteriores": [
+              "Pistas obrigatórias para peões e velocípedes",
+              "Pistas obrigatórias para velocípedes e peões",
+              "Pista obrigatória partilhada para peões e velocípedes",
+              "Pista obrigatória apenas para peões"
+            ],
+            "alternativas_revistas": [
+              "Pistas obrigatórias para peões e velocípedes",
+              "Pistas obrigatórias para velocípedes e peões",
+              "Via obrigatória para veículos de obras",
+              "Pista obrigatória para riquixó"
+            ],
+            "justificacao": "Imagem confrontada individualmente com a prancha F50–F55 do PDF. Foram removidas formulações equivalentes/subconjuntos ou distractores genéricos; as opções passam a representar sinais distintos e identificáveis. Resposta-chave mantida."
+          },
+          {
+            "pergunta": 205,
+            "referencia_pdf": "F51",
+            "resposta_mantida": "Pistas obrigatórias para velocípedes e peões",
+            "alternativas_anteriores": [
+              "Pistas obrigatórias para velocípedes e peões",
+              "Pistas obrigatórias para peões e velocípedes",
+              "Pista obrigatória partilhada para peões e velocípedes",
+              "Pista obrigatória apenas para velocípedes"
+            ],
+            "alternativas_revistas": [
+              "Pistas obrigatórias para velocípedes e peões",
+              "Pistas obrigatórias para peões e velocípedes",
+              "Via obrigatória para veículos de obras",
+              "Pista obrigatória para riquixó"
+            ],
+            "justificacao": "Imagem confrontada individualmente com a prancha F50–F55 do PDF. Foram removidas formulações equivalentes/subconjuntos ou distractores genéricos; as opções passam a representar sinais distintos e identificáveis. Resposta-chave mantida."
+          },
+          {
+            "pergunta": 206,
+            "referencia_pdf": "F52",
+            "resposta_mantida": "Via obrigatória para veículos de obras",
+            "alternativas_anteriores": [
+              "Via obrigatória para veículos de obras",
+              "Via obrigatória para veículos da policia",
+              "Via obrigatória para tractores",
+              "Via obrigatória para veículos de dimensões anormais"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para veículos de obras",
+              "Via obrigatória para tractores agrícolas",
+              "Via obrigatória para veículos de dimensões anormais",
+              "Via obrigatória para autocarros de excursão"
+            ],
+            "justificacao": "Imagem confrontada individualmente com a prancha F50–F55 do PDF. Foram removidas formulações equivalentes/subconjuntos ou distractores genéricos; as opções passam a representar sinais distintos e identificáveis. Resposta-chave mantida."
+          },
+          {
+            "pergunta": 207,
+            "referencia_pdf": "F53",
+            "resposta_mantida": "Via obrigatória para autocarros e mini-autocarros",
+            "alternativas_anteriores": [
+              "Via obrigatória para autocarros e mini-autocarros",
+              "Via obrigatória para autocarros",
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para autocarros e autocarros-médios"
+            ],
+            "alternativas_revistas": [
+              "Via obrigatória para autocarros e mini-autocarros",
+              "Via obrigatória para autocarros de excursão",
+              "Via obrigatória para autocarros médios",
+              "Via obrigatória para autocarros"
+            ],
+            "justificacao": "Imagem confrontada individualmente com a prancha F50–F55 do PDF. Foram removidas formulações equivalentes/subconjuntos ou distractores genéricos; as opções passam a representar sinais distintos e identificáveis. Resposta-chave mantida."
+          },
+          {
+            "pergunta": 208,
+            "referencia_pdf": "F54",
+            "resposta_mantida": "Pista obrigatória para riquixó",
+            "alternativas_anteriores": [
+              "Pista obrigatória para riquixó",
+              "Pista obrigatória para veículos de tracção manual",
+              "Pista obrigatória para veículos de tracção animal",
+              "Pista obrigatória para velocípedes"
+            ],
+            "alternativas_revistas": [
+              "Pista obrigatória para riquixó",
+              "Pista obrigatória para veículos de tracção manual",
+              "Pista obrigatória para veículos de tracção animal",
+              "Pistas obrigatórias para peões e velocípedes"
+            ],
+            "justificacao": "Imagem confrontada individualmente com a prancha F50–F55 do PDF. Foram removidas formulações equivalentes/subconjuntos ou distractores genéricos; as opções passam a representar sinais distintos e identificáveis. Resposta-chave mantida."
+          },
+          {
+            "pergunta": 209,
+            "referencia_pdf": "F55",
+            "resposta_mantida": "Obrigação de acender as luzes",
+            "alternativas_anteriores": [
+              "Obrigação de acender as luzes",
+              "Obrigação de ter as luzes em dia",
+              "Obrigação de acender as luzes médias",
+              "Obrigação de acender as luzes de presença"
+            ],
+            "alternativas_revistas": [
+              "Obrigação de acender as luzes",
+              "Via obrigatória para veículos de obras",
+              "Pista obrigatória para riquixó",
+              "Pistas obrigatórias para velocípedes e peões"
+            ],
+            "justificacao": "Imagem confrontada individualmente com a prancha F50–F55 do PDF. Foram removidas formulações equivalentes/subconjuntos ou distractores genéricos; as opções passam a representar sinais distintos e identificáveis. Resposta-chave mantida."
           }
         ]
       }
