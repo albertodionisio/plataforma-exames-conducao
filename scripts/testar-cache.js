@@ -27,10 +27,13 @@ const app = read("app.js");
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v4-20261213"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v5-20261217"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
+assert.ok(shellMatch[1].includes('"/public/quiz-sinais.js"'), "o motor do Quiz deve estar disponível no shell offline");
+assert.ok(shellMatch[1].includes('"/public/quiz-sinais.css"'), "os estilos do Quiz devem estar disponíveis no shell offline");
+assert.ok(shellMatch[1].includes('"/original/extraido/quizz/quizz-corrigido.json"'), "o banco do Quiz deve estar disponível no shell offline");
 assert.match(sw, /request\.method !== "GET"/, "apenas pedidos GET podem ser considerados");
 assert.match(sw, /url\.search/, "URLs com parâmetros não devem entrar na cache");
 assert.match(sw, /MAX_ENTRIES = 800/, "a cache deve ter limite de entradas");
@@ -42,7 +45,8 @@ assert.match(sw, /request\.headers\.has\("authorization"\)/, "pedidos autenticad
 const privadoMatch = sw.match(/function isPrivateOrDynamic\(url\) \{[\s\S]*?\n\}/);
 const cacheavelMatch = sw.match(/function isCacheableStatic\(request, url\) \{[\s\S]*?\n\}/);
 assert.ok(privadoMatch && cacheavelMatch, "as funções reais de política da cache devem existir");
-const politicaCache = vm.runInNewContext(privadoMatch[0] + "\n" + cacheavelMatch[0] +
+const politicaCache = vm.runInNewContext("const SHELL = [" + shellMatch[1] + "];\n" +
+  privadoMatch[0] + "\n" + cacheavelMatch[0] +
   "\n({ isPrivateOrDynamic, isCacheableStatic })", { self: { location: { origin: "https://estrada.test" } } });
 function pedidoTeste(options) {
   const o = options || {};
