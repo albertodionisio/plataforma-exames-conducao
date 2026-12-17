@@ -7747,12 +7747,12 @@
       "indice_global": 220,
       "categoria": "afeccaoavia",
       "alternativas": [
-        "Aumento de fila de trânsito",
-        "Direcção de saída",
-        "Filas de trânsito oblíquas a esquerda",
-        "Filas de trânsito oblíquas a direita"
+        "Aumento de uma fila de trânsito",
+        "Aumento de filas de trânsito de uma para duas",
+        "Desvio de fila de trânsito para a esquerda",
+        "Desvio das filas de trânsito para a direita"
       ],
-      "resposta_correcta_texto": "Aumento de fila de trânsito",
+      "resposta_correcta_texto": "Aumento de uma fila de trânsito",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231897,
@@ -8269,12 +8269,12 @@
       "indice_global": 235,
       "categoria": "combinados",
       "alternativas": [
-        "Obrigação de contornar o obstáculo à esquerda; início de via dupla à esquerda a 200 m.",
-        "Obrigação de contornar o obstáculo à direita; início de via dupla à esquerda a 200 m.",
-        "Obrigação de contornar o obstáculo à esquerda; início de via dupla à direita a 200 m.",
-        "Obrigação de contornar o obstáculo à esquerda; início de via simples à esquerda a 200 m."
+        "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à esquerda a 200 m.",
+        "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à direita a 200 m.",
+        "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à esquerda a 400 m.",
+        "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via simples à esquerda a 200 m."
       ],
-      "resposta_correcta_texto": "Obrigação de contornar o obstáculo à esquerda; início de via dupla à esquerda a 200 m.",
+      "resposta_correcta_texto": "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à esquerda a 200 m.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231959,
@@ -8480,8 +8480,8 @@
       "categoria": "combinados",
       "alternativas": [
         "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
-        "Trânsito proibido a todos os veículos das 06:30 às 09:00 e das 16:00 às 20:00.",
-        "Trânsito condicionado das 06:30 às 09:00 e das 16:00 às 20:00.",
+        "Trânsito proibido a veículos não autorizados das 09:00 às 16:00 e das 20:00 às 06:30.",
+        "Trânsito proibido a veículos não autorizados durante todo o dia.",
         "Trânsito autorizado apenas das 06:30 às 09:00 e das 16:00 às 20:00."
       ],
       "resposta_correcta_texto": "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
@@ -8829,12 +8829,12 @@
       "indice_global": 251,
       "categoria": "combinados",
       "alternativas": [
-        "Visibilidade reduzida ao longo de 5 km.",
-        "Ventos laterais ao longo de 5 km.",
-        "Visibilidade reduzida ao longo de 1 km.",
-        "Visibilidade reduzida ao longo de 10 km."
+        "Visibilidade reduzida por 5 km.",
+        "Visibilidade reduzida por 1 km.",
+        "Visibilidade reduzida por 10 km.",
+        "Ventos laterais por 5 km."
       ],
-      "resposta_correcta_texto": "Visibilidade reduzida ao longo de 5 km.",
+      "resposta_correcta_texto": "Visibilidade reduzida por 5 km.",
       "resposta_correcta_indice": 0,
       "imagem": {
         "recurso_id": 2131231976,
@@ -15449,6 +15449,90 @@
               "Curvas sucessivas, a primeira à esquerda, ao longo de 8 km; velocidade máxima de 60 km/h."
             ],
             "justificacao": "Imagem original do APK revista visualmente. Foram incorporados os valores e elementos expressamente visíveis no painel suplementar, em vez de manter formulações vagas como «distância/velocidade indicada»."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q221, Q236, Q242 e Q252",
+        "referencia": "Regulamento de Sinais de Trânsito, Decreto n.º 51/2009, artigos 35 e 38; Quadro XI e Quadro XIII",
+        "resultado": "legendas confirmadas na publicação oficial; respostas especificadas/normalizadas",
+        "decisoes": [
+          {
+            "pergunta": 221,
+            "referencia": "L12",
+            "resposta_anterior": "Aumento de fila de trânsito",
+            "resposta_corrigida": "Aumento de uma fila de trânsito",
+            "alternativas_anteriores": [
+              "Aumento de fila de trânsito",
+              "Direcção de saída",
+              "Filas de trânsito oblíquas a esquerda",
+              "Filas de trânsito oblíquas a direita"
+            ],
+            "alternativas_revistas": [
+              "Aumento de uma fila de trânsito",
+              "Aumento de filas de trânsito de uma para duas",
+              "Desvio de fila de trânsito para a esquerda",
+              "Desvio das filas de trânsito para a direita"
+            ],
+            "justificacao": "Confrontada com a legenda do Regulamento de Sinais de Trânsito, Decreto n.º 51/2009, publicado no Boletim da República, e com a imagem original extraída do APK."
+          },
+          {
+            "pergunta": 236,
+            "referencia": "N11",
+            "resposta_anterior": "Obrigação de contornar o obstáculo à esquerda; início de via dupla à esquerda a 200 m.",
+            "resposta_corrigida": "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à esquerda a 200 m.",
+            "alternativas_anteriores": [
+              "Obrigação de contornar o obstáculo à esquerda; início de via dupla à esquerda a 200 m.",
+              "Obrigação de contornar o obstáculo à direita; início de via dupla à esquerda a 200 m.",
+              "Obrigação de contornar o obstáculo à esquerda; início de via dupla à direita a 200 m.",
+              "Obrigação de contornar o obstáculo à esquerda; início de via simples à esquerda a 200 m."
+            ],
+            "alternativas_revistas": [
+              "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à esquerda a 200 m.",
+              "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à direita a 200 m.",
+              "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via dupla à esquerda a 400 m.",
+              "Obrigação de contornar o obstáculo pelo lado indicado pela seta; início de uma via simples à esquerda a 200 m."
+            ],
+            "justificacao": "Confrontada com a legenda do Regulamento de Sinais de Trânsito, Decreto n.º 51/2009, publicado no Boletim da República, e com a imagem original extraída do APK."
+          },
+          {
+            "pergunta": 242,
+            "referencia": "N17",
+            "resposta_anterior": "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
+            "resposta_corrigida": "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
+            "alternativas_anteriores": [
+              "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
+              "Trânsito proibido a todos os veículos das 06:30 às 09:00 e das 16:00 às 20:00.",
+              "Trânsito condicionado das 06:30 às 09:00 e das 16:00 às 20:00.",
+              "Trânsito autorizado apenas das 06:30 às 09:00 e das 16:00 às 20:00."
+            ],
+            "alternativas_revistas": [
+              "Trânsito proibido a veículos não autorizados das 06:30 às 09:00 e das 16:00 às 20:00.",
+              "Trânsito proibido a veículos não autorizados das 09:00 às 16:00 e das 20:00 às 06:30.",
+              "Trânsito proibido a veículos não autorizados durante todo o dia.",
+              "Trânsito autorizado apenas das 06:30 às 09:00 e das 16:00 às 20:00."
+            ],
+            "justificacao": "Confrontada com a legenda do Regulamento de Sinais de Trânsito, Decreto n.º 51/2009, publicado no Boletim da República, e com a imagem original extraída do APK."
+          },
+          {
+            "pergunta": 252,
+            "referencia": "N27",
+            "resposta_anterior": "Visibilidade reduzida ao longo de 5 km.",
+            "resposta_corrigida": "Visibilidade reduzida por 5 km.",
+            "alternativas_anteriores": [
+              "Visibilidade reduzida ao longo de 5 km.",
+              "Ventos laterais ao longo de 5 km.",
+              "Visibilidade reduzida ao longo de 1 km.",
+              "Visibilidade reduzida ao longo de 10 km."
+            ],
+            "alternativas_revistas": [
+              "Visibilidade reduzida por 5 km.",
+              "Visibilidade reduzida por 1 km.",
+              "Visibilidade reduzida por 10 km.",
+              "Ventos laterais por 5 km."
+            ],
+            "justificacao": "Confrontada com a legenda do Regulamento de Sinais de Trânsito, Decreto n.º 51/2009, publicado no Boletim da República, e com a imagem original extraída do APK."
           }
         ]
       }
