@@ -1,6 +1,7 @@
 (function () {
   "use strict";
 
+  var ambiente = typeof window !== "undefined" ? window : globalThis;
   var BASE = "/original/extraido/quizz/";
   var bancoPromise = null;
   var estado = null;
@@ -268,11 +269,11 @@
     });
   }
 
-  window.renderizarQuizSinais = function (app) {
+  ambiente.renderizarQuizSinais = function (app) {
     ligarEventos(app);
     ecrãInicial(app);
   };
-  window.destruirQuizSinais = function () { pararRelogio(); };
+  ambiente.destruirQuizSinais = function () { pararRelogio(); };
   if (typeof module !== "undefined" && module.exports) {
     module.exports = { nomes: NOMES, categorias: categorias, validarBanco: function (dados) {
       return !!(dados && Array.isArray(dados.perguntas) && dados.perguntas.length === 417 &&
