@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="splash.css">
   <link rel="stylesheet" href="styles-resultados.css">
+  <link rel="stylesheet" href="public/quiz-sinais.css">
   <link rel="stylesheet" href="public/assinaturas/planos.css">
   <link rel="stylesheet" href="public/install-prompt.css">
 </head>
@@ -97,13 +98,14 @@
       </svg>
       <span>Exames</span>
     </a>
-    <span class="item-barra item-inactivo" aria-label="Função por definir" title="Função por definir" aria-disabled="true">
+    <a class="item-barra" href="#/quiz-sinais" aria-label="Quiz de Sinais" title="Quiz de Sinais">
       <svg class="icone-barra" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <rect x="5" y="4" width="14" height="17" rx="2"/>
-        <path d="M9 4V2h6v2M9 9h6M9 13h6M9 17h3"/>
+        <rect x="5" y="3" width="14" height="18" rx="2"/>
+        <path d="M8 7h8M8 11h3M8 15h8"/>
+        <path d="m14 11 1.5 1.5L18 10"/>
       </svg>
       <span>Pendente</span>
-    </span>
+    </a>
     <a class="item-barra" href="#/codigo" aria-label="Código da Estrada" title="Código da Estrada">
       <svg class="icone-barra" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path d="M12 6.5C9.5 4.5 6.5 4 3 4v15c3.5 0 6.5.5 9 2.5 2.5-2 5.5-2.5 9-2.5V4c-3.5 0-6.5.5-9 2.5Z"/>
@@ -182,6 +184,7 @@
   <script defer src="https://www.gstatic.com/firebasejs/13.3.0/firebase-auth-compat.js"></script>
   <script defer src="https://www.gstatic.com/firebasejs/13.3.0/firebase-firestore-compat.js"></script>
   <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script defer src="public/quiz-sinais.js"></script>
   <script defer src="app.js"></script>
   <script defer src="public/cache-manager.js"></script>
   <script defer src="public/install-prompt.js"></script>
