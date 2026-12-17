@@ -13,6 +13,21 @@ const motorFonte = fs.readFileSync(path.join(root, "public/quiz-sinais.js"), "ut
 assert.ok(!motorFonte.includes('cache: "no-store"'), "O pedido do banco deve permitir fallback do Service Worker offline.");
 assert.equal(banco.perguntas.length, 417, "O banco deve conter 417 perguntas.");
 assert.equal(motor.validarBanco(banco), true, "Todas as perguntas devem passar a validação do motor.");
+
+const exemploAlternativas = {
+  alternativas: ["Resposta A", "Resposta B", "Resposta C", "Resposta D"],
+  resposta_correcta_texto: "Resposta C"
+};
+for (let i = 0; i < 100; i++) {
+  const preparadas = motor.prepararAlternativas(exemploAlternativas);
+  assert.equal(preparadas.alternativas.length, 4, "A ordem baralhada deve manter as quatro alternativas.");
+  assert.equal(new Set(preparadas.alternativas).size, 4, "O baralhamento não pode duplicar alternativas.");
+  assert.equal(preparadas.alternativas[preparadas.indiceCorrecto], exemploAlternativas.resposta_correcta_texto,
+    "O índice da resposta correcta deve acompanhar a alternativa após o baralhamento.");
+  assert.ok(preparadas.indiceCorrecto >= 0 && preparadas.indiceCorrecto < 4,
+    "A resposta correcta deve permanecer numa das quatro posições.");
+}
+
 const grupos = motor.categorias(banco.perguntas);
 assert.equal(grupos.length, 9, "O quiz deve apresentar as nove categorias.");
 assert.equal(grupos.reduce((s, c) => s + c.total, 0), 417, "A soma das categorias deve ser 417.");

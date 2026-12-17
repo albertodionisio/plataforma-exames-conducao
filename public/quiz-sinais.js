@@ -35,6 +35,24 @@
     return copia;
   }
 
+  function prepararAlternativas(pergunta) {
+    var alternativas = baralhar(pergunta.alternativas);
+    return {
+      alternativas: alternativas,
+      indiceCorrecto: alternativas.indexOf(pergunta.resposta_correcta_texto)
+    };
+  }
+
+  function prepararPerguntas(perguntas) {
+    return perguntas.map(function (pergunta) {
+      var preparacao = prepararAlternativas(pergunta);
+      return Object.assign({}, pergunta, {
+        alternativas_apresentadas: preparacao.alternativas,
+        indice_correcto_apresentado: preparacao.indiceCorrecto
+      });
+    });
+  }
+
   function carregarBanco() {
     if (!bancoPromise) {
       bancoPromise = fetch(BASE + "quizz-corrigido.json").then(function (resposta) {
@@ -119,7 +137,7 @@
     var categoria = select && select.value;
     var segundos = temporizador ? Number(temporizador.value) : 0;
     carregarBanco().then(function (perguntas) {
-      var seleccionadas = baralhar(perguntas.filter(function (q) { return q.categoria === categoria; }));
+      var seleccionadas = prepararPerguntas(baralhar(perguntas.filter(function (q) { return q.categoria === categoria; })));
       if (!seleccionadas.length) throw new Error("Esta categoria não tem perguntas disponíveis.");
       estado = {
         categoria: categoria,
@@ -143,10 +161,10 @@
     if (!estado || estado.terminou) return;
     var q = estado.perguntas[estado.indice];
     var imagem = BASE + q.imagem.ficheiro.split("/").map(encodeURIComponent).join("/");
-    var opcoes = q.alternativas.map(function (opcao, i) {
+    var opcoes = q.alternativas_apresentadas.map(function (opcao, i) {
       var classe = "quiz-opcao";
       var disabled = estado.resposta !== null ? " disabled" : "";
-      if (estado.resposta !== null && i === q.resposta_correcta_indice) classe += " quiz-correcta";
+      if (estado.resposta !== null && i === q.indice_correcto_apresentado) classe += " quiz-correcta";
       else if (estado.resposta === i) classe += " quiz-errada";
       return "<button type='button' class='" + classe + "' data-quiz-acao='responder' data-indice='" + i + "'" + disabled + ">" +
         "<span class='quiz-letra'>" + String.fromCharCode(65 + i) + "</span><span>" + escapar(opcao) + "</span></button>";
@@ -199,7 +217,7 @@
     var q = estado.perguntas[estado.indice];
     estado.resposta = indice;
     estado.expirou = false;
-    if (indice === q.resposta_correcta_indice) estado.certas += 1;
+    if (indice === q.indice_correcto_apresentado) estado.certas += 1;
     else estado.erradas += 1;
     mostrarPergunta(app);
   }
@@ -258,7 +276,7 @@
         var categoria = estado.categoria;
         var segundos = estado.segundos;
         carregarBanco().then(function (perguntas) {
-          estado.perguntas = baralhar(perguntas.filter(function (q) { return q.categoria === categoria; }));
+          estado.perguntas = prepararPerguntas(baralhar(perguntas.filter(function (q) { return q.categoria === categoria; })));
           estado.indice = 0; estado.certas = 0; estado.erradas = 0; estado.semResposta = 0;
           estado.restante = segundos; estado.resposta = null; estado.expirou = false; estado.terminou = false;
           mostrarPergunta(app);
@@ -273,7 +291,7 @@
   };
   ambiente.destruirQuizSinais = function () { pararRelogio(); };
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { nomes: NOMES, categorias: categorias, validarBanco: function (dados) {
+    module.exports = { nomes: NOMES, categorias: categorias, prepararAlternativas: prepararAlternativas, validarBanco: function (dados) {
       return !!(dados && Array.isArray(dados.perguntas) && dados.perguntas.length === 417 &&
         dados.perguntas.every(function (q) {
           return Array.isArray(q.alternativas) && q.alternativas.length === 4 &&
