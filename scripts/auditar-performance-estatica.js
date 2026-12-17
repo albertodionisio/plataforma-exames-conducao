@@ -11,7 +11,7 @@ const css = fs.readFileSync(path.join(root, "splash.css"), "utf8");
 const duracao = html.match(/window\.setTimeout\(\(\) => \{\s*splash\.classList\.add\("a-sair"\);[\s\S]*?\},\s*(\d+)\);/);
 assert.ok(duracao, "o início da saída do splash deve estar declarado de forma verificável");
 assert.equal(Number(duracao[1]), 2840, "a abertura normal deve iniciar a saída após 2,84 segundos");
-const fade = css.match(/\.splash-abertura\s*\{[^}]*transition:\s*[^;]*?((?:\d+(?:\.\d+)?|\.\d+))s/s);
+const fade = css.match(/\.splash-abertura\s*\{[^}]*transition:\s*[^;]*?(\.\d+|\d+(?:\.\d+)?)s/s);
 assert.ok(fade, "a duração do fade do splash deve estar declarada no CSS");
 assert.equal(Number(fade[1]), 0.35, "o fade deve durar 350 ms, totalizando cerca de 3,19 segundos");
 assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*?animation-duration:\s*\.01ms/,
