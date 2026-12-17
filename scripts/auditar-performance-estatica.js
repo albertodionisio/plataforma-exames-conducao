@@ -19,6 +19,12 @@ assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*?animation-du
 
 const animacoes = [...css.matchAll(/animation:\s*([^;]+);/g)].map(match => match[1]);
 assert.ok(animacoes.length >= 5, "as animações da marca devem continuar presentes");
+assert.match(css, /background:\s*#000(?:000)?;/i, "a apresentação deve ter fundo preto");
+assert.match(css, /\.splash-marca\s*\{[^}]*width:\s*clamp\(56px,\s*13vw,\s*76px\)/s,
+  "o ícone da apresentação deve ser pequeno e centrado");
+assert.match(css, /\.splash-assinatura\s*\{[^}]*position:\s*static/s,
+  "a assinatura deve ficar junto do ícone, no centro do ecrã");
+
 function tempoMs(token) {
   if (/^(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)ms$/.test(token)) return Number.parseFloat(token);
   if (/^(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)s$/.test(token)) return Number.parseFloat(token) * 1000;

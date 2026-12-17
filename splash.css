@@ -1,4 +1,4 @@
-/* FE-010 — ecrã de abertura From BORJA */
+/* FE-010 — apresentação From BORJA: fundo preto e marca compacta ao centro */
 html.splash-ativo,
 html.splash-ativo body {
   overflow: hidden;
@@ -14,9 +14,11 @@ html.splash-ativo body > :not(#splash-abertura) {
   min-width: 320px;
   min-height: 100svh;
   place-items: center;
-  padding: 28px 20px calc(180px + env(safe-area-inset-bottom));
+  align-content: center;
+  gap: 14px;
+  padding: 24px 20px;
   overflow: hidden;
-  background: #1a1a1a;
+  background: #000;
   color: #c0c0c0;
   color-scheme: dark;
   font-family: "Montserrat", "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -27,22 +29,20 @@ html.splash-ativo body > :not(#splash-abertura) {
 .splash-ativo .splash-abertura { display: grid; }
 .splash-marca {
   display: block;
-  width: clamp(104px, 22vw, 154px);
+  width: clamp(56px, 13vw, 76px);
   height: auto;
   opacity: 0;
-  transform: translateY(22px) scale(.82);
-  filter: blur(8px);
-  animation: splash-revelar-marca .75s cubic-bezier(.2,.75,.25,1) .05s forwards;
+  transform: translateY(12px) scale(.9);
+  filter: blur(5px);
+  animation: splash-revelar-marca .65s cubic-bezier(.2,.75,.25,1) .05s forwards;
 }
 .splash-assinatura {
-  position: fixed;
+  position: static;
   z-index: 2;
-  right: 16px;
-  bottom: calc(27px + env(safe-area-inset-bottom));
-  left: 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
   text-align: center;
   pointer-events: none;
 }
@@ -57,28 +57,28 @@ html.splash-ativo body > :not(#splash-abertura) {
 }
 .splash-from {
   color: #a5a5a5;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 400;
   letter-spacing: .04em;
-  animation: splash-subir-revelar .45s ease-out .25s forwards;
+  animation: splash-subir-revelar .4s ease-out .2s forwards;
 }
 .splash-borja {
-  margin-top: 3px;
+  margin-top: 2px;
   padding-left: .34em;
   color: #c0c0c0;
-  font-size: clamp(25px, 6vw, 31px);
+  font-size: clamp(21px, 5vw, 25px);
   font-weight: 850;
   letter-spacing: .34em;
   line-height: 1.2;
-  animation: splash-revelar-borja .7s cubic-bezier(.16,.8,.2,1) .45s forwards;
+  animation: splash-revelar-borja .6s cubic-bezier(.16,.8,.2,1) .35s forwards;
 }
 .splash-tagline {
-  margin-top: 5px;
+  margin-top: 4px;
   color: #a5a5a5;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: .015em;
-  animation: splash-subir-revelar .45s ease-out .95s forwards;
+  animation: splash-subir-revelar .4s ease-out .7s forwards;
 }
 .splash-legal {
   display: flex;
@@ -86,12 +86,12 @@ html.splash-ativo body > :not(#splash-abertura) {
   justify-content: center;
   align-items: center;
   gap: 7px;
-  margin-top: 10px;
+  margin-top: 8px;
   color: #858585;
-  font-size: 10.5px;
+  font-size: 9px;
   line-height: 1.4;
   letter-spacing: .01em;
-  animation: splash-revelar-linha .5s cubic-bezier(.2,.7,.2,1) 1.25s forwards;
+  animation: splash-revelar-linha .45s cubic-bezier(.2,.7,.2,1) .9s forwards;
 }
 .splash-produto { color: #a0a0a0; font-weight: 650; }
 .splash-separador { color: #777; }
@@ -102,27 +102,27 @@ html.splash-ativo body > :not(#splash-abertura) {
   pointer-events: none;
 }
 @keyframes splash-revelar-marca {
-  0% { opacity: 0; transform: translateY(22px) scale(.82); filter: blur(8px); }
+  0% { opacity: 0; transform: translateY(12px) scale(.9); filter: blur(5px); }
   65% { opacity: 1; filter: blur(0); }
   100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
 }
 @keyframes splash-subir-revelar {
-  from { opacity: 0; transform: translateY(15px); filter: blur(3px); }
+  from { opacity: 0; transform: translateY(10px); filter: blur(3px); }
   to { opacity: 1; transform: translateY(0); filter: blur(0); }
 }
 @keyframes splash-revelar-borja {
-  0% { opacity: 0; transform: translateY(17px) scale(.94); letter-spacing: .58em; filter: blur(5px); }
+  0% { opacity: 0; transform: translateY(12px) scale(.96); letter-spacing: .5em; filter: blur(4px); }
   65% { opacity: 1; filter: blur(0); }
   100% { opacity: 1; transform: translateY(0) scale(1); letter-spacing: .34em; filter: blur(0); }
 }
 @keyframes splash-revelar-linha {
-  from { opacity: 0; clip-path: inset(0 50% 0 50%); transform: translateY(7px); }
+  from { opacity: 0; clip-path: inset(0 50% 0 50%); transform: translateY(5px); }
   to { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
 }
 @media (max-width: 380px) {
-  .splash-assinatura { bottom: calc(22px + env(safe-area-inset-bottom)); }
-  .splash-legal { gap: 5px; font-size: 9.5px; }
-  .splash-borja { font-size: 25px; letter-spacing: .27em; }
+  .splash-abertura { gap: 12px; padding-inline: 16px; }
+  .splash-legal { gap: 5px; font-size: 8.5px; }
+  .splash-borja { font-size: 21px; letter-spacing: .27em; }
 }
 @media (prefers-reduced-motion: reduce) {
   .splash-marca,
