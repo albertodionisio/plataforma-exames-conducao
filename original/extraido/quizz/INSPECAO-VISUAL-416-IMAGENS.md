@@ -213,3 +213,19 @@ Correcções:
 - Q173–174: valor do sinal F19/F20 preenchido para **10 t**, mantendo «peso total não superior a 10 t» e a respectiva indicação de fim.
 
 As restantes respostas foram mantidas. Referências: F1–F20, páginas 31–33 do PDF de sinais.
+
+
+## Segunda passagem de triagem visual com folhas de contacto — 17-12-2026
+
+Foi gerado um conjunto de folhas de contacto numeradas para as 417 perguntas, com miniatura da imagem, número, categoria e resposta-chave. Esta passagem permite localizar discrepâncias evidentes, mas não substitui a abertura em resolução completa nem a conferência da legenda oficial.
+
+- Q150–154: os cinco pictogramas de proibição foram comparados com as respostas; não foi detectada divergência visual evidente nesta triagem.
+- Q175–199: os pictogramas F21–F45 foram comparados com as respostas; não foi detectada divergência visual evidente na sequência de tractores, mercadorias, automóveis, táxis, tracção manual, autocarros, motociclos, veículos de dimensões anormais, animais e mini-autocarros.
+- Q204–254: a sequência F50–F55, L1–L16 e N1–N30 foi examinada nas folhas de contacto. As imagens correspondem, em termos gerais, ao tema das respostas. A revisão semântica fina dos distractores continua necessária, em particular para opções quase equivalentes nos sinais de pistas separadas/partilhadas e para a redacção dos sinais combinados.
+- Q256–311: imagens de cedência de passagem e informação foram triadas visualmente. Não foi declarada validação legal nesta passagem.
+- Q360–417: imagens de indicação foram triadas visualmente. A sequência direccional e de serviços apresenta correspondência geral com os temas das respostas; as designações exactas continuam dependentes da legenda de cada sinal.
+
+### Item que exige conferência normativa antes de fechar
+- **Q264:** a imagem mostra um sinal triangular de cedência de passagem acompanhado por painel suplementar com peão; a resposta actual é «Estrada com prioridade». Não alterar sem localizar a legenda exacta no PDF e confirmar o significado do painel. Manter como pendência de validação, não como erro já provado.
+
+As folhas de contacto e as páginas renderizadas do PDF foram publicadas no artefacto `auditoria-binarios-quiz-sinais-main` da execução GitHub Actions de 17-12-2026. A triagem não certifica, por si só, a semântica nem a qualidade pedagógica dos três distractores.
