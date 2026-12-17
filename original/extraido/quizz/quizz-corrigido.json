@@ -9565,9 +9565,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para autocarros",
-        "Área reservada para mini-autocarros",
-        "Área reservada para autocarros ligeiros",
-        "Área reservada para mini-autocarros e autocarros"
+        "Área reservada para autocarros médios",
+        "Área reservada para táxis",
+        "Área reservada para veículos de distribuição"
       ],
       "resposta_correcta_texto": "Área reservada para autocarros",
       "resposta_correcta_indice": 0,
@@ -9600,9 +9600,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para autocarros",
-        "Parque de estacionamento para mini-autocarros",
-        "Área de estacionamento para autocarros",
-        "Área de estacionamento para mini-autocarros"
+        "Parque de estacionamento para autocarros médios",
+        "Parque de estacionamento para táxis",
+        "Parque de estacionamento para veículos de distribuição"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para autocarros",
       "resposta_correcta_indice": 0,
@@ -9705,9 +9705,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Pista reservada para velocípedes do lado esquerdo",
-        "Pista reservada para velocípedes do lado direito",
-        "Pista reservada para bicicletas do lado direito",
-        "Pista reservada para bicicletas do lado esquerdo"
+        "Faixa reservada para autocarros do lado esquerdo",
+        "Faixa reservada para trens do lado esquerdo",
+        "Faixa reservada para veículos de maior tonelagem do lado esquerdo"
       ],
       "resposta_correcta_texto": "Pista reservada para velocípedes do lado esquerdo",
       "resposta_correcta_indice": 0,
@@ -9740,9 +9740,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para velocípedes",
-        "Parque de estacionamento para bicicletas",
-        "Área reservada para velocípedes",
-        "Área de estacionamento para velocípedes"
+        "Parque de estacionamento para motociclos",
+        "Parque de estacionamento para táxis",
+        "Parque de estacionamento para mini-autocarros"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para velocípedes",
       "resposta_correcta_indice": 0,
@@ -9775,9 +9775,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento",
-        "Área de estacionamento",
-        "Área de paragem",
-        "Faixa de estacionamento"
+        "Parque de estacionamento para autocarros",
+        "Parque de estacionamento para motociclos",
+        "Parque de estacionamento para táxis"
       ],
       "resposta_correcta_texto": "Parque de estacionamento",
       "resposta_correcta_indice": 0,
@@ -9810,9 +9810,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento limitado",
-        "Parque de estacionamento condicionado",
-        "Área de estacionamento limitado",
-        "Área de estacionamento condicionado"
+        "Parque de estacionamento para autocarros",
+        "Parque de estacionamento para motociclos",
+        "Parque de estacionamento para táxis"
       ],
       "resposta_correcta_texto": "Parque de estacionamento limitado",
       "resposta_correcta_indice": 0,
@@ -9845,9 +9845,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para motociclos",
-        "Área reservada para motociclos com carro",
-        "Área reservada para velocípedes",
-        "Área reservada para bicicletas motorizadas"
+        "Área reservada para táxis",
+        "Área reservada para autocarros",
+        "Área reservada para veículos de obras"
       ],
       "resposta_correcta_texto": "Área reservada para motociclos",
       "resposta_correcta_indice": 0,
@@ -9880,9 +9880,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para motociclos",
-        "Parque de estacionamento para motociclos com carro",
-        "Parque de estacionamento para velocípedes",
-        "Parque de estacionamento para bicicletas motorizadas"
+        "Parque de estacionamento para táxis",
+        "Parque de estacionamento para autocarros",
+        "Parque de estacionamento para veículos de obras"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para motociclos",
       "resposta_correcta_indice": 0,
@@ -9915,9 +9915,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para automóveis ligeiros",
-        "Parque de estacionamento para automóveis ligeiros",
-        "Parque de estacionamento para automóveis pesados",
-        "Área reservada para automóveis"
+        "Área reservada para mini-autocarros",
+        "Área reservada para veículos de distribuição",
+        "Área reservada para motociclos"
       ],
       "resposta_correcta_texto": "Área reservada para automóveis ligeiros",
       "resposta_correcta_indice": 0,
@@ -9950,9 +9950,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para automóveis ligeiros",
-        "Parque de estacionamento para automóveis",
-        "Parque de estacionamento para automóveis pesados",
-        "Área reservada para automóveis"
+        "Parque de estacionamento para mini-autocarros",
+        "Parque de estacionamento para veículos de distribuição",
+        "Parque de estacionamento para motociclos"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para automóveis ligeiros",
       "resposta_correcta_indice": 0,
@@ -9985,9 +9985,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para táxis",
-        "Área reservada para automóveis ligeiros",
-        "Parque de estacionamento para automóveis ligeiros",
-        "Área reservada para automóveis"
+        "Área reservada para motociclos",
+        "Área reservada para autocarros",
+        "Área reservada para veículos de obras"
       ],
       "resposta_correcta_texto": "Área reservada para táxis",
       "resposta_correcta_indice": 0,
@@ -10020,9 +10020,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para táxis",
-        "Área reservada para automóveis ligeiros",
-        "Parque de estacionamento para automóveis ligeiros",
-        "Área reservada para automóveis"
+        "Parque de estacionamento para motociclos",
+        "Parque de estacionamento para autocarros",
+        "Parque de estacionamento para veículos de obras"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para táxis",
       "resposta_correcta_indice": 0,
@@ -10090,9 +10090,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para mini-autocarros",
-        "Parque reservado para mini-autocarros",
-        "Área reservada para autocarros",
-        "Parque reservado para autocarros"
+        "Parque de estacionamento para táxis",
+        "Parque de estacionamento para autocarros médios",
+        "Parque de estacionamento para veículos de distribuição"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para mini-autocarros",
       "resposta_correcta_indice": 0,
@@ -10125,9 +10125,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para autocarros médios",
-        "Parque reservado para mini-autocarros",
-        "Área reservada para autocarros",
-        "Parque reservado para autocarros"
+        "Área reservada para mini-autocarros",
+        "Área reservada para táxis",
+        "Área reservada para veículos de distribuição"
       ],
       "resposta_correcta_texto": "Área reservada para autocarros médios",
       "resposta_correcta_indice": 0,
@@ -10160,9 +10160,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para autocarros médios",
-        "Parque reservado para autocarros pesados",
-        "Área reservada para autocarros",
-        "Parque reservado para autocarros"
+        "Parque de estacionamento para mini-autocarros",
+        "Parque de estacionamento para táxis",
+        "Parque de estacionamento para veículos de distribuição"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para autocarros médios",
       "resposta_correcta_indice": 0,
@@ -10230,9 +10230,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para veículos de distribuição",
-        "Parque reservado para veículos de distribuição",
-        "Área reservada para veículos pesados de mercadoria",
-        "Parque de estacionamento para veículos pesados de mercadoria"
+        "Parque de estacionamento para veículos de obras",
+        "Parque de estacionamento para táxis",
+        "Parque de estacionamento para automóveis pesados de mercadorias"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para veículos de distribuição",
       "resposta_correcta_indice": 0,
@@ -10265,9 +10265,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Área reservada para automóveis pesados de mercadorias",
-        "Área reservada para automóveis de mercadorias",
-        "Parque de estacionamento para veículos de mercadorias",
-        "Parque de estacionamento para veículos pesados de mercadorias"
+        "Área reservada para veículos de distribuição",
+        "Área reservada para veículos de obras",
+        "Área reservada para autocarros"
       ],
       "resposta_correcta_texto": "Área reservada para automóveis pesados de mercadorias",
       "resposta_correcta_indice": 0,
@@ -10580,9 +10580,9 @@
       "categoria": "informacao",
       "alternativas": [
         "Parque de estacionamento para qualquer tipo de autocarro",
-        "Parque de estacionamento ara autocarros e autocarros médios",
-        "Parque de estacionamento para autocarros médios e autocarros grandes",
-        "Faixa reservada para autocarros"
+        "Parque de estacionamento para autocarros e autocarros médios",
+        "Parque de estacionamento para mini-autocarros e autocarros",
+        "Área reservada para qualquer tipo de autocarro"
       ],
       "resposta_correcta_texto": "Parque de estacionamento para qualquer tipo de autocarro",
       "resposta_correcta_indice": 0,
@@ -15842,6 +15842,338 @@
               ]
             },
             "justificacao": "Confronto directo com a legenda do Decreto n.º 51/2009 e com a prancha/imagem original correspondente. Corrigida classificação de N34 e quatro associações de imagem–legenda trocadas/incorrectas."
+          }
+        ]
+      },
+      {
+        "data": "2026-12-17",
+        "intervalo": "Q273–Q302 (distractores seleccionados)",
+        "referencia": "PDF original, Quadro VII, sinais G1–G30, páginas 35–36",
+        "resultado": "distractores ambíguos revistos em 19 perguntas; respostas-chave mantidas",
+        "decisoes": [
+          {
+            "pergunta": 273,
+            "referencia_pdf": "G1",
+            "resposta_mantida": "Área reservada para autocarros",
+            "alternativas_anteriores": [
+              "Área reservada para autocarros",
+              "Área reservada para mini-autocarros",
+              "Área reservada para autocarros ligeiros",
+              "Área reservada para mini-autocarros e autocarros"
+            ],
+            "alternativas_revistas": [
+              "Área reservada para autocarros",
+              "Área reservada para autocarros médios",
+              "Área reservada para táxis",
+              "Área reservada para veículos de distribuição"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 274,
+            "referencia_pdf": "G2",
+            "resposta_mantida": "Parque de estacionamento para autocarros",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para autocarros",
+              "Parque de estacionamento para mini-autocarros",
+              "Área de estacionamento para autocarros",
+              "Área de estacionamento para mini-autocarros"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para autocarros",
+              "Parque de estacionamento para autocarros médios",
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para veículos de distribuição"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 277,
+            "referencia_pdf": "G5",
+            "resposta_mantida": "Pista reservada para velocípedes do lado esquerdo",
+            "alternativas_anteriores": [
+              "Pista reservada para velocípedes do lado esquerdo",
+              "Pista reservada para velocípedes do lado direito",
+              "Pista reservada para bicicletas do lado direito",
+              "Pista reservada para bicicletas do lado esquerdo"
+            ],
+            "alternativas_revistas": [
+              "Pista reservada para velocípedes do lado esquerdo",
+              "Faixa reservada para autocarros do lado esquerdo",
+              "Faixa reservada para trens do lado esquerdo",
+              "Faixa reservada para veículos de maior tonelagem do lado esquerdo"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 278,
+            "referencia_pdf": "G6",
+            "resposta_mantida": "Parque de estacionamento para velocípedes",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para velocípedes",
+              "Parque de estacionamento para bicicletas",
+              "Área reservada para velocípedes",
+              "Área de estacionamento para velocípedes"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para velocípedes",
+              "Parque de estacionamento para motociclos",
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para mini-autocarros"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 279,
+            "referencia_pdf": "G7",
+            "resposta_mantida": "Parque de estacionamento",
+            "alternativas_anteriores": [
+              "Parque de estacionamento",
+              "Área de estacionamento",
+              "Área de paragem",
+              "Faixa de estacionamento"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento",
+              "Parque de estacionamento para autocarros",
+              "Parque de estacionamento para motociclos",
+              "Parque de estacionamento para táxis"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 280,
+            "referencia_pdf": "G8",
+            "resposta_mantida": "Parque de estacionamento limitado",
+            "alternativas_anteriores": [
+              "Parque de estacionamento limitado",
+              "Parque de estacionamento condicionado",
+              "Área de estacionamento limitado",
+              "Área de estacionamento condicionado"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento limitado",
+              "Parque de estacionamento para autocarros",
+              "Parque de estacionamento para motociclos",
+              "Parque de estacionamento para táxis"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 281,
+            "referencia_pdf": "G9",
+            "resposta_mantida": "Área reservada para motociclos",
+            "alternativas_anteriores": [
+              "Área reservada para motociclos",
+              "Área reservada para motociclos com carro",
+              "Área reservada para velocípedes",
+              "Área reservada para bicicletas motorizadas"
+            ],
+            "alternativas_revistas": [
+              "Área reservada para motociclos",
+              "Área reservada para táxis",
+              "Área reservada para autocarros",
+              "Área reservada para veículos de obras"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 282,
+            "referencia_pdf": "G10",
+            "resposta_mantida": "Parque de estacionamento para motociclos",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para motociclos",
+              "Parque de estacionamento para motociclos com carro",
+              "Parque de estacionamento para velocípedes",
+              "Parque de estacionamento para bicicletas motorizadas"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para motociclos",
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para autocarros",
+              "Parque de estacionamento para veículos de obras"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 283,
+            "referencia_pdf": "G11",
+            "resposta_mantida": "Área reservada para automóveis ligeiros",
+            "alternativas_anteriores": [
+              "Área reservada para automóveis ligeiros",
+              "Parque de estacionamento para automóveis ligeiros",
+              "Parque de estacionamento para automóveis pesados",
+              "Área reservada para automóveis"
+            ],
+            "alternativas_revistas": [
+              "Área reservada para automóveis ligeiros",
+              "Área reservada para mini-autocarros",
+              "Área reservada para veículos de distribuição",
+              "Área reservada para motociclos"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 284,
+            "referencia_pdf": "G12",
+            "resposta_mantida": "Parque de estacionamento para automóveis ligeiros",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para automóveis ligeiros",
+              "Parque de estacionamento para automóveis",
+              "Parque de estacionamento para automóveis pesados",
+              "Área reservada para automóveis"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para automóveis ligeiros",
+              "Parque de estacionamento para mini-autocarros",
+              "Parque de estacionamento para veículos de distribuição",
+              "Parque de estacionamento para motociclos"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 285,
+            "referencia_pdf": "G13",
+            "resposta_mantida": "Área reservada para táxis",
+            "alternativas_anteriores": [
+              "Área reservada para táxis",
+              "Área reservada para automóveis ligeiros",
+              "Parque de estacionamento para automóveis ligeiros",
+              "Área reservada para automóveis"
+            ],
+            "alternativas_revistas": [
+              "Área reservada para táxis",
+              "Área reservada para motociclos",
+              "Área reservada para autocarros",
+              "Área reservada para veículos de obras"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 286,
+            "referencia_pdf": "G14",
+            "resposta_mantida": "Parque de estacionamento para táxis",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para táxis",
+              "Área reservada para automóveis ligeiros",
+              "Parque de estacionamento para automóveis ligeiros",
+              "Área reservada para automóveis"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para motociclos",
+              "Parque de estacionamento para autocarros",
+              "Parque de estacionamento para veículos de obras"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 288,
+            "referencia_pdf": "G16",
+            "resposta_mantida": "Parque de estacionamento para mini-autocarros",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para mini-autocarros",
+              "Parque reservado para mini-autocarros",
+              "Área reservada para autocarros",
+              "Parque reservado para autocarros"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para mini-autocarros",
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para autocarros médios",
+              "Parque de estacionamento para veículos de distribuição"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 289,
+            "referencia_pdf": "G17",
+            "resposta_mantida": "Área reservada para autocarros médios",
+            "alternativas_anteriores": [
+              "Área reservada para autocarros médios",
+              "Parque reservado para mini-autocarros",
+              "Área reservada para autocarros",
+              "Parque reservado para autocarros"
+            ],
+            "alternativas_revistas": [
+              "Área reservada para autocarros médios",
+              "Área reservada para mini-autocarros",
+              "Área reservada para táxis",
+              "Área reservada para veículos de distribuição"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 290,
+            "referencia_pdf": "G18",
+            "resposta_mantida": "Parque de estacionamento para autocarros médios",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para autocarros médios",
+              "Parque reservado para autocarros pesados",
+              "Área reservada para autocarros",
+              "Parque reservado para autocarros"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para autocarros médios",
+              "Parque de estacionamento para mini-autocarros",
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para veículos de distribuição"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 292,
+            "referencia_pdf": "G20",
+            "resposta_mantida": "Parque de estacionamento para veículos de distribuição",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para veículos de distribuição",
+              "Parque reservado para veículos de distribuição",
+              "Área reservada para veículos pesados de mercadoria",
+              "Parque de estacionamento para veículos pesados de mercadoria"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para veículos de distribuição",
+              "Parque de estacionamento para veículos de obras",
+              "Parque de estacionamento para táxis",
+              "Parque de estacionamento para automóveis pesados de mercadorias"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 293,
+            "referencia_pdf": "G21",
+            "resposta_mantida": "Área reservada para automóveis pesados de mercadorias",
+            "alternativas_anteriores": [
+              "Área reservada para automóveis pesados de mercadorias",
+              "Área reservada para automóveis de mercadorias",
+              "Parque de estacionamento para veículos de mercadorias",
+              "Parque de estacionamento para veículos pesados de mercadorias"
+            ],
+            "alternativas_revistas": [
+              "Área reservada para automóveis pesados de mercadorias",
+              "Área reservada para veículos de distribuição",
+              "Área reservada para veículos de obras",
+              "Área reservada para autocarros"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
+          },
+          {
+            "pergunta": 302,
+            "referencia_pdf": "G30",
+            "resposta_mantida": "Parque de estacionamento para qualquer tipo de autocarro",
+            "alternativas_anteriores": [
+              "Parque de estacionamento para qualquer tipo de autocarro",
+              "Parque de estacionamento ara autocarros e autocarros médios",
+              "Parque de estacionamento para autocarros médios e autocarros grandes",
+              "Faixa reservada para autocarros"
+            ],
+            "alternativas_revistas": [
+              "Parque de estacionamento para qualquer tipo de autocarro",
+              "Parque de estacionamento para autocarros e autocarros médios",
+              "Parque de estacionamento para mini-autocarros e autocarros",
+              "Área reservada para qualquer tipo de autocarro"
+            ],
+            "justificacao": "Imagem confrontada com o Quadro VII do PDF original. Distractores sinonímicos, subconjuntos ou demasiado genéricos substituídos por categorias de estacionamento/afectação de outros utentes, com significado regulamentar distinto."
           }
         ]
       }
