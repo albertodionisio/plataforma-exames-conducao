@@ -18,6 +18,9 @@ put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\n## Tarefa 2.3 — Teste\n**E
 r=run();if(r.status===0||!r.stderr.includes("Etapa concluída continua no plano activo"))throw Error("Não detectou tarefa concluída ainda no plano activo.");
 put("data/exames/PENDENTE.md","# Pendências de dados\n"+dataTask);
 put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\nGER-041\n");
+put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\n## Etapa 3.2 — Sincronização multi-dispositivo\n**Estado: CONCLUÍDA POR ACEITAÇÃO DO PROPRIETÁRIO; confirmação prática adiada para depois do APK.**\n");
+r=run();if(r.status!==0)throw Error("Aceitação com validação prática adiada deve passar:\n"+r.stdout+r.stderr);
+put("docs/ACOMPANHAMENTO/PLANO-MESTRE.md",phases+"\nGER-041\n");
 const gerarIndice=require("./gerar-indice-acompanhamento.js");
 const index=gerarIndice(temp);
 if(!index.includes("| 1 | CONCLUÍDA | Registada no histórico |")||!index.includes("| 7 | CONCLUÍDA | Registada no histórico |"))throw Error("Não reflectiu fases concluídas.");
