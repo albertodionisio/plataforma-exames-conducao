@@ -6,6 +6,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 **Decisão do proprietário (13/12/2026): GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 aceites como válidas/concluídas. A confirmação prática dessas funcionalidades será feita pelo proprietário depois da compilação do APK; não são bloqueios activos nem devem voltar a ser listadas como pendentes.**
 
+## GER-044 — Rodapé e assinatura do splash em baixo (pedido do proprietário, 18/12/2026)
+- Estado: PENDENTE
+- Pedido: o rodapé «ESTRADA-JB · Plataforma de preparação…» deve ficar no fundo do ecrã em todas as páginas (hoje aparece solto a meio na página inicial); a assinatura «from BORJA · Technology & Innovation» do ecrã de abertura deve voltar a ficar em baixo, não colada ao ícone. O ícone não muda.
+- Detalhes e imagem: `docs/anexos/2026-12-18_rodape-e-splash-devem-ficar-em-baixo.md`.
+- Ficheiros prováveis: `index.html`, `styles.css`, `splash.css`; actualizar testes que dependam do layout.
+
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
 - Estado: AGUARDA O PROPRIETÁRIO — única acção actualmente necessária: compilar/gerar o APK no PWABuilder e enviar a impressão digital SHA-256 do certificado de assinatura. Depois disso, a equipa executa o gerador de `assetlinks.json`, publica a associação e prepara a validação final.
 - Guia: `docs/android/GUIA-GERAR-APK.md`. Decisões aprovadas: TWA, APK directo, pacote `mz.estradajb.app` e orientação do ecrã.
