@@ -1,0 +1,10 @@
+# AdSense: pré-visualização das definições dos anúncios do ESTRADA-JB (2026-12-18, 12:53)
+Imagem: `2026-12-18_adsense-previsualizacao-definicoes-anuncios.png` (captura de telemóvel Android com o nome original `Screenshot_2026_1218_125338.png`; o repositório é público). Mostra o identificador público do editor AdSense no endereço do navegador (`pub-4254682255194470`), que também fica visível no ficheiro `ads.txt` de qualquer site com AdSense; não mostra nome de conta, e-mail nem segredos.
+O que se vê, como está no ecrã:
+- Título da página: «Pré-visualização das definições dos anúncios | plataforma-exames-conducao.vercel.app», com os botões «Enviar feedback» e de informação.
+- À esquerda, a pré-visualização do site em formato de telemóvel: cabeçalho azul-marinho «ESTRADA-JB» com botão de menu e botão «Entrar»; título «Exames de condução em Moçambique»; barra de baixo com quatro separadores: Exames, Quiz de Sinais, Código da Estrada e Sinais de Trânsito.
+- Por cima da pré-visualização, a barra do AdSense com a indicação «Auto ads desativados» e um botão vermelho «Obter código».
+- No painel da direita, separador «Definições dos anúncios» (o outro visível é «Otimização automática»): o interruptor «Auto ads» aparece desligado, com o texto «Apresente anúncios automaticamente no seu site em todos os melhores locais» e a ligação «Saiba mais acerca dos Auto ads». Há também um aviso: «A partilha de receita pode ser diferente para alguns formatos.» No fundo, o botão azul «Aplicar ao site».
+- Endereço da página: `adsense.google.com/adsense/u/0/pub-…/myads/sites/preview?url=plataforma…` (cortado no fim).
+Data: a hora vem do nome do ficheiro da captura (2026-12-18, 12:53:38); a imagem não mostra a hora do telemóvel de forma legível.
+Não se sabe a partir da imagem: se o código do AdSense já está colocado no site, se o botão «Aplicar ao site» foi carregado, nem se o site já foi aprovado para mostrar anúncios. O que a captura mostra é só que, nesta pré-visualização, os Auto ads estavam desativados.
