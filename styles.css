@@ -888,9 +888,3 @@ body:has(#app > .estado) main#app{
   }
 }
 
-
-/* PUB-001 — espaços reservados; sem blocos reais permanecem ocultos. */
-.espaco-publicidade{box-sizing:border-box;width:100%;max-width:970px;min-height:0;margin:22px auto;padding:0;overflow:hidden}
-.espaco-publicidade:not([hidden]){min-height:90px}
-.espaco-publicidade ins.adsbygoogle{display:block;min-height:90px;max-width:100%;overflow:hidden}
-@media(max-width:600px){.espaco-publicidade:not([hidden]){min-height:100px;margin:18px auto}.espaco-publicidade ins.adsbygoogle{min-height:100px}}
