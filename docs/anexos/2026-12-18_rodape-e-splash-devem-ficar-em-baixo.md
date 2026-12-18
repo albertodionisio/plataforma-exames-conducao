@@ -12,3 +12,7 @@ A seta verde do proprietário aponta para o texto «ESTRADA-JB · Plataforma de 
 - Não alterar o ícone, as cores nem a duração do splash (2.840 ms + fade de 350 ms, decisão já registada).
 - Verificar em ecrãs pequenos e grandes, com e sem sessão iniciada, e nas páginas de exames, planos, sinais e código da estrada (a regra de `body.documento-aberto .rodape{display:none}` e as regras `#app:has(> .img)` de `styles.css` não podem ser quebradas).
 - Confirmar no endereço real depois de publicado.
+
+## Segunda imagem: ecrã de abertura (14:37)
+Imagem: `2026-12-18_splash-assinatura-deve-ir-para-baixo.png`.
+Mostra o ecrã de abertura com o ícone ao centro e, colada a ele, a assinatura («from / B O R J A / Technology & Innovation / ESTRADA-JB | © Todos Direitos Reservados»). O proprietário rabiscou a **zona inferior do ecrã** a verde: é **aí** que a assinatura deve ficar, como antigamente. O ícone permanece no centro, sem mudar.
