@@ -17,3 +17,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Os testes manuais e a confirmação prática de GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 ficam agrupados para execução pelo proprietário directamente na versão APK instalada.
 - Incluem: alternância de contas/cache, sincronização entre dispositivos, acesso e desempenho, apresentação visual e os dois testes ePay Sandbox (fluxo completo e retry/idempotência).
 - Estas verificações não são tarefas para executar agora nem bloqueiam a compilação. Não efectuar pagamentos Live nem alterar preços/credenciais.
+
+## PUB-001 — espaços publicitários AdSense (web)
+- Estrutura integrada na main: página inicial, catálogo de exames, configuração e resultado do Quiz de Sinais, resultado e revisão dos exames, e cabeçalhos dos leitores do Código da Estrada e Sinais de Trânsito.
+- Os espaços ficam ocultos até serem associados a identificadores reais de blocos AdSense; não apresentam publicidade fictícia nem interrompem perguntas, respostas ou leitura dos documentos.
+- O carregamento do AdSense foi condicionado à versão web em navegador; a aplicação instalada/TWA não carrega o script, ficando reservada à integração própria do AdMob.
+- Pendente: criar blocos de anúncios no AdSense e associar os respectivos data-ad-slot; verificar a aprovação da conta e a exibição real. A revisão do site continua sob decisão do Google.
