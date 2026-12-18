@@ -898,26 +898,6 @@
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
     inicio();
   }
-  // PUB-001: o primeiro bloco AdSense activo é exclusivo do website (index.html).
-  // Os restantes espaços aguardam os respectivos identificadores de bloco.
-  function espacoPublicidade(posicao) {
-    if (posicao === "inicio-inferior") {
-      return "<aside class='espaco-publicidade' data-ad-placement='inicio-inferior' aria-label='Publicidade'>" +
-        "<ins class='adsbygoogle' style='display:block' data-ad-client='ca-pub-4254682255194470' data-ad-slot='3424025947' data-ad-format='auto' data-full-width-responsive='true'></ins>" +
-        "</aside>";
-    }
-    return "<aside class='espaco-publicidade' data-ad-placement='" + posicao + "' aria-label='Publicidade' hidden></aside>";
-  }
-  function activarAnuncioInicio() {
-    var bloco = app.querySelector("[data-ad-placement='inicio-inferior'] ins.adsbygoogle");
-    if (!bloco || bloco.getAttribute("data-adsbygoogle-status")) return;
-    try {
-      (window.adsbygoogle = window.adsbygoogle || []).push({});
-    } catch (erro) {
-      // A indisponibilidade temporária do serviço não deve afectar a plataforma.
-    }
-  }
-
   function inicio() {
     var h = historico(), ult = h.length ?
       "<div class='card'><h2>Último exame</h2><p>Exame " + esc(h[0].n) +
@@ -927,8 +907,8 @@
       "<p>Acede a " + esc(A.totalExames) + " exames, cada um com " +
       esc(A.perguntasPorExame) + " perguntas.</p>" +
       "<p><a class='btn' href='#/exames'>Ver exames</a> " +
-      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + espacoPublicidade('inicio-inferior');
-    activarAnuncioInicio();
+      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult;
+
   }
   function catalogo() {
     var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
@@ -944,7 +924,7 @@
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
     }
-    app.innerHTML = html + "</div>" + espacoPublicidade('catalogo-exames-inferior');
+    app.innerHTML = html + "</div>";
   }
   function planos() {
     app.innerHTML = "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>";
@@ -1020,7 +1000,7 @@
           "</button>" +
         "</header>" +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
-        espacoPublicidade(ficheiro === 'sinais.pdf' ? 'sinais-transito-cabecalho' : 'codigo-estrada-cabecalho') +
+        
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
         "<noscript>É necessário activar JavaScript para visualizar este documento.</noscript>" +
       "</section>";
@@ -1380,7 +1360,7 @@
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    h += espacoPublicidade('resultado-exame') + acoesResultado(r.n, false);
+    h += acoesResultado(r.n, false);
     app.innerHTML = h;
   }
   function acoesResultado(numeroExame, revisao) {
@@ -1417,7 +1397,7 @@
         (acertou ? "<b>Resposta correcta.</b> " : "<b>Resposta incorrecta.</b> ")) +
         esc(q.explicacao) + "</p></article>";
     });
-    h += espacoPublicidade('revisao-exame-inferior') + acoesResultado(estado.n, true);
+    h += acoesResultado(estado.n, true);
     app.innerHTML = h;
   }
   app.addEventListener("submit", terminarAutenticacao);
