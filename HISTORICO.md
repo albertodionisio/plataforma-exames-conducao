@@ -1,3 +1,9 @@
+## 2026-12-18 — GER-044 — Rodapé e assinatura do splash em baixo — CONCLUÍDA
+
+- Pedido do proprietário: o rodapé «ESTRADA-JB · Plataforma de preparação…» deve ficar no fundo do ecrã em todas as páginas, e a assinatura «from BORJA · Technology & Innovation» do ecrã de abertura deve ficar em baixo, não colada ao ícone (o ícone não muda).
+- Implementado na `main` (`styles.css`, `splash.css`); notas e imagens em `docs/anexos/2026-12-18_rodape-e-splash-devem-ficar-em-baixo.md`.
+- **Confirmação visual do proprietário em 18/12/2026**, no dispositivo.
+
 ## 2026-12-17 — FE/QUIZ — Identificação do Quiz de Sinais na navegação e validação de abertura — CONCLUÍDA
 
 - A barra inferior da aplicação instalada deixou de apresentar «Pendente» e passou a apresentar «Quiz de Sinais», mantendo o mesmo destino `#/quiz-sinais`, o mesmo ícone e a navegação existente.
