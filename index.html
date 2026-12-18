@@ -3,8 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4254682255194470"
-     crossorigin="anonymous"></script>
+  <script>
+    // AdSense apenas no website em navegador; a aplicação instalada/TWA
+    // fica reservada à futura integração nativa do AdMob.
+    (function () {
+      var instalado = window.matchMedia && (window.matchMedia("(display-mode: standalone)").matches || window.matchMedia("(display-mode: fullscreen)").matches);
+      if (navigator.standalone === true) instalado = true;
+      if (instalado) return;
+      var ads = document.createElement("script"); ads.async = true;
+      ads.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4254682255194470";
+      ads.crossOrigin = "anonymous"; document.head.appendChild(ads);
+    })();
+  </script>
   <script>
     // FE-010: apresentar a abertura em cada arranque completo da aplicação.
     // Não usar sessionStorage: o Chrome/TWA pode reutilizar a sessão do navegador
