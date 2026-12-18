@@ -7,10 +7,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 **Decisão do proprietário (13/12/2026): GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 aceites como válidas/concluídas. A confirmação prática dessas funcionalidades será feita pelo proprietário depois da compilação do APK; não são bloqueios activos nem devem voltar a ser listadas como pendentes.**
 
 ## GER-044 — Rodapé e assinatura do splash em baixo (pedido do proprietário, 18/12/2026)
-- Estado: PENDENTE
-- Pedido: o rodapé «ESTRADA-JB · Plataforma de preparação…» deve ficar no fundo do ecrã em todas as páginas (hoje aparece solto a meio na página inicial); a assinatura «from BORJA · Technology & Innovation» do ecrã de abertura deve voltar a ficar em baixo, não colada ao ícone. O ícone não muda.
-- Detalhes e imagem: `docs/anexos/2026-12-18_rodape-e-splash-devem-ficar-em-baixo.md`.
-- Ficheiros prováveis: `index.html`, `styles.css`, `splash.css`; actualizar testes que dependam do layout.
+- Estado: IMPLEMENTADO NA MAIN — validação visual final no dispositivo após publicação.
+- Rodapé global: layout flexível de página; o conteúdo ocupa o espaço disponível e o rodapé desce para a zona inferior, mantendo espaço para a barra de navegação fixa e a área segura do dispositivo. Leitores de documentos continuam sem rodapé.
+- Splash: ícone preservado no centro do ecrã, com o mesmo tamanho; assinatura completa posicionada na zona inferior, respeitando a área segura. Animações, cores e duração mantidas.
+- Detalhes e imagens: `docs/anexos/2026-12-18_rodape-e-splash-devem-ficar-em-baixo.md` e `docs/anexos/2026-12-18_splash-assinatura-deve-ir-para-baixo.png`.
+- Ficheiros alterados: `styles.css`, `splash.css`.
 
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
 - Estado: AGUARDA O PROPRIETÁRIO — única acção actualmente necessária: compilar/gerar o APK no PWABuilder e enviar a impressão digital SHA-256 do certificado de assinatura. Depois disso, a equipa executa o gerador de `assetlinks.json`, publica a associação e prepara a validação final.
