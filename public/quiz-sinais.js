@@ -109,6 +109,7 @@
             "<label for='quiz-categoria'>Categoria</label>" +
             "<select id='quiz-categoria' class='quiz-select'>" + opcoes + "</select>" +
             "<p class='quiz-ajuda' id='quiz-total-categoria'>" + lista[0].total + " perguntas disponíveis.</p>" +
+            "<aside class='espaco-publicidade' data-ad-placement='quiz-configuracao-inferior' aria-label='Publicidade' hidden></aside>" +
             "<label for='quiz-temporizador'>Tempo por pergunta</label>" +
             "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Sem limite de tempo</option><option value='30'>30 segundos</option></select>" +
             "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Iniciar quiz</button>" +
@@ -251,6 +252,7 @@
         "<div><strong>" + estado.semResposta + "</strong><span>Não respondidas</span></div></div>" +
         "<button type='button' class='btn quiz-iniciar' data-quiz-acao='repetir'>Repetir categoria</button>" +
         "<button type='button' class='btn sec quiz-secundario' data-quiz-acao='categorias'>Escolher outra categoria</button>" +
+        "<aside class='espaco-publicidade' data-ad-placement='quiz-resultado-inferior' aria-label='Publicidade' hidden></aside>" +
         "<a class='quiz-voltar' href='#/exames'>Voltar à plataforma</a>" +
       "</section>";
   }
