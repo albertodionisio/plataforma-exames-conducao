@@ -21,6 +21,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## PUB-002 — integração publicitária AdCash
 - Estado: AGUARDA CONFIGURAÇÃO DA CONTA E VALIDAÇÃO DAS RESTRIÇÕES DE CONTEÚDO.
 - A integração Google AdSense foi retirada do código. Não carregar scripts, publisher IDs ou blocos AdSense.
-- Próxima etapa: receber os códigos oficiais das zonas AdCash e confirmar com o suporte/configuração da rede a exclusão de campanhas e criativos adultos antes de activar qualquer anúncio.
+- Estrutura dos espaços preparada na `main`, todos ocultos até serem associados aos códigos oficiais das zonas AdCash: início inferior; catálogo superior, entre Exames 27/28 e inferior; planos entre Semanal Completo e Mensal Básico; resultado do exame inferior; revisão superior, antes da Pergunta 1, entre Perguntas 17/18 e inferior; Quiz de Sinais (configuração e resultado); cabeçalho dos leitores Código da Estrada e Sinais de Trânsito.
+- Próxima etapa: receber os códigos oficiais das zonas AdCash e confirmar com o suporte/configuração da rede a exclusão de campanhas e criativos adultos antes de activar qualquer anúncio. Não modificar o conteúdo dos tags Adcash nem tentar filtrar criativos por código, porque isso pode contrariar as regras da rede.
 - A publicidade será carregada pela versão web da plataforma, também apresentada na aplicação instalada/TWA; não é necessária integração AdMob para este modelo web. Confirmar previamente que os formatos e termos AdCash permitem inventário dentro da aplicação.
-- Preferência de implementação: formatos Display/Native não intrusivos; não usar pop-under, redireccionamentos ou formatos que interrompam exames e leitura.
+- Preferência de implementação: formatos Display/Native não intrusivos; não usar pop-under, redireccionamentos, interstitials ou formatos que interrompam exames e leitura.
