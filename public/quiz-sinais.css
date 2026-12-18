@@ -41,3 +41,7 @@
 .quiz-voltar{display:block;margin:18px auto 0;color:var(--azul);font-weight:700;text-decoration:underline}
 @media(min-width:620px){.quiz-opcoes{grid-template-columns:1fr 1fr}.quiz-figura{min-height:220px}.quiz-cartao{padding:26px}}
 @media(max-width:600px){.quiz-sinais{padding-bottom:22px}.quiz-progresso{font-size:.78rem}.quiz-figura{min-height:170px}.quiz-figura img{max-height:230px}.quiz-estatisticas span{font-size:.74rem}}
+
+/* PUB-001 — área publicitária do Quiz sem interromper perguntas. */
+.quiz-sinais .espaco-publicidade{margin:22px auto}
+.quiz-em-curso .espaco-publicidade{margin:16px auto}
