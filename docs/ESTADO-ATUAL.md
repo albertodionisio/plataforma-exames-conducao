@@ -1,3 +1,9 @@
+## Adenda — AdSense, rodapé e splash (18/12/2026)
+
+- **AdSense:** o site `plataforma-exames-conducao.vercel.app` foi validado e a revisão foi solicitada; estado «Em preparação», ainda não aprovado. O `ads.txt` aparecia como «Não encontrado» às 13:32; por criar. Primeiro bloco (`ESTRADA-JB-Web-Inicio`) ligado à posição inferior da página inicial, oculto até haver identificadores reais (PUB-001). A aplicação instalada/TWA não carrega o script. Detalhe e prints: `docs/anexos/2026-12-18_adsense-estado-da-conta.md`.
+- **GER-044 concluída:** o rodapé global desce para o fundo do ecrã em todas as páginas e a assinatura «from BORJA · Technology & Innovation» do ecrã de abertura ficou na zona inferior, com o ícone inalterado. Confirmação visual do proprietário em 18/12/2026. Registo em `HISTORICO.md`.
+- **Imagens dos exames:** as 19 imagens com marca de água no canto (limpeza GER-041) foram preparadas mas **não publicadas**; ficam por decidir/retomar.
+
 ## Adenda — navegação do Quiz de Sinais e publicação na aplicação existente (17/12/2026)
 
 - A barra inferior identifica agora a rota `#/quiz-sinais` como «Quiz de Sinais», em vez de «Pendente». A correcção está no `index.html` da `main` e foi publicada em Production no deployment `dpl_5odweYJz53f9s4qWvUh9Jpd2Wepk` (READY, commit `7c279a4a`).
