@@ -1,6 +1,7 @@
-## Adenda — AdSense, rodapé e splash (18/12/2026)
+## Adenda — mudança de rede publicitária, rodapé e splash (18/12/2026)
 
-- **AdSense:** o site `plataforma-exames-conducao.vercel.app` foi validado e a revisão foi solicitada; estado «Em preparação», ainda não aprovado. O `ads.txt` aparecia como «Não encontrado» às 13:32; por criar. Primeiro bloco (`ESTRADA-JB-Web-Inicio`) ligado à posição inferior da página inicial, oculto até haver identificadores reais (PUB-001). A aplicação instalada/TWA não carrega o script. Detalhe e prints: `docs/anexos/2026-12-18_adsense-estado-da-conta.md`.
+- **Publicidade:** por decisão do proprietário, a integração AdSense foi retirada do código da plataforma. A documentação e capturas históricas da configuração anterior foram preservadas apenas como registo; não significam que o AdSense continue activo. A próxima integração fica pendente dos códigos oficiais AdCash e da confirmação de bloqueio de conteúdos adultos.
+- **Aplicação instalada:** a app apresenta a mesma versão web publicada; alterações ao repositório actualizam o conteúdo web carregado pela TWA. Não é necessária integração AdMob para apresentar publicidade servida pela própria versão web, desde que os termos e formatos da rede o permitam.
 - **GER-044 concluída:** o rodapé global desce para o fundo do ecrã em todas as páginas e a assinatura «from BORJA · Technology & Innovation» do ecrã de abertura ficou na zona inferior, com o ícone inalterado. Confirmação visual do proprietário em 18/12/2026. Registo em `HISTORICO.md`.
 - **Imagens dos exames:** as 19 imagens com marca de água no canto (limpeza GER-041) foram preparadas mas **não publicadas**; ficam por decidir/retomar.
 
