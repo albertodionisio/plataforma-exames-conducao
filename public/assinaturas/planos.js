@@ -379,6 +379,13 @@
       cartao.appendChild(lista);
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
+      if (indice === 2) {
+        var espacoAnuncio = elemento("aside", "adcash-slot");
+        espacoAnuncio.setAttribute("data-adcash-placement", "planos-entre-cartoes");
+        espacoAnuncio.setAttribute("aria-label", "Publicidade");
+        espacoAnuncio.hidden = true;
+        grupo.appendChild(espacoAnuncio);
+      }
     });
 
     raiz._estradaGrupoPlanos = grupo;
