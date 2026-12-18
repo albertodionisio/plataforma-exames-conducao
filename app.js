@@ -898,6 +898,11 @@
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
     inicio();
   }
+  // PUB-001: slots ocultos até receberem identificadores reais de blocos AdSense.
+  function espacoPublicidade(posicao) {
+    return "<aside class='espaco-publicidade' data-ad-placement='" + posicao + "' aria-label='Publicidade' hidden></aside>";
+  }
+
   function inicio() {
     var h = historico(), ult = h.length ?
       "<div class='card'><h2>Último exame</h2><p>Exame " + esc(h[0].n) +
@@ -907,7 +912,7 @@
       "<p>Acede a " + esc(A.totalExames) + " exames, cada um com " +
       esc(A.perguntasPorExame) + " perguntas.</p>" +
       "<p><a class='btn' href='#/exames'>Ver exames</a> " +
-      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult;
+      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + espacoPublicidade('inicio-inferior');
   }
   function catalogo() {
     var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
@@ -923,7 +928,7 @@
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
     }
-    app.innerHTML = html + "</div>";
+    app.innerHTML = html + "</div>" + espacoPublicidade('catalogo-exames-inferior');
   }
   function planos() {
     app.innerHTML = "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>";
@@ -1000,6 +1005,7 @@
         "</header>" +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
+        espacoPublicidade(ficheiro === 'sinais.pdf' ? 'sinais-transito-cabecalho' : 'codigo-estrada-cabecalho') +
         "<noscript>É necessário activar JavaScript para visualizar este documento.</noscript>" +
       "</section>";
     // GER-031: os Sinais são mostrados como imagens leves (69 páginas WebP, carregadas à medida
@@ -1358,7 +1364,7 @@
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    h += acoesResultado(r.n, false);
+    h += espacoPublicidade('resultado-exame') + acoesResultado(r.n, false);
     app.innerHTML = h;
   }
   function acoesResultado(numeroExame, revisao) {
@@ -1395,7 +1401,7 @@
         (acertou ? "<b>Resposta correcta.</b> " : "<b>Resposta incorrecta.</b> ")) +
         esc(q.explicacao) + "</p></article>";
     });
-    h += acoesResultado(estado.n, true);
+    h += espacoPublicidade('revisao-exame-inferior') + acoesResultado(estado.n, true);
     app.innerHTML = h;
   }
   app.addEventListener("submit", terminarAutenticacao);
