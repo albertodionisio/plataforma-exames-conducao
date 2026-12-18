@@ -1078,3 +1078,11 @@
 - Por decisão do proprietário, removidos do `index.html` o carregador Google AdSense, de `app.js` os blocos/rotinas `adsbygoogle` e os respectivos pontos de activação, e de `styles.css` os estilos exclusivos desses blocos.
 - Removido `public/ads.txt`, que continha o identificador do publisher AdSense. As capturas e notas históricas da configuração anterior foram preservadas como arquivo documental, sem integração activa.
 - A próxima etapa publicitária passa a ser PUB-002 — AdCash, pendente dos códigos oficiais das zonas e da confirmação de exclusão de publicidade adulta. A aplicação instalada carrega a versão web; a integração futura deverá respeitar os termos da rede para esse contexto.
+
+
+## 2026-12-18 — PUB-002 — Preparação dos espaços AdCash — ESTRUTURA IMPLEMENTADA
+
+- Criados espaços reservados ocultos, sem carregar anúncios, até serem recebidos e associados os códigos oficiais das zonas AdCash.
+- Locais preparados conforme as marcações vermelhas das capturas: início abaixo do último exame; catálogo acima do título, entre os Exames 27 e 28 e no fim da grelha; planos entre Semanal Completo e Mensal Básico; resultado do exame no fim; revisão antes da Pergunta 1, antes da Pergunta 18 e após a navegação final; Quiz de Sinais na configuração e no resultado; leitores de Código da Estrada e Sinais de Trânsito logo abaixo da barra de título.
+- Os espaços ficam ocultos e não reservam altura enquanto não houver código de zona. A integração dos tags e a activação dos anúncios permanecem pendentes da conta AdCash e da confirmação de exclusão de campanhas/criativos adultos.
+- Não foram adicionados filtros que modifiquem o conteúdo dos tags, nem pop-under, interstitials ou redireccionamentos.
