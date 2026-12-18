@@ -898,9 +898,24 @@
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
     inicio();
   }
-  // PUB-001: slots ocultos até receberem identificadores reais de blocos AdSense.
+  // PUB-001: o primeiro bloco AdSense activo é exclusivo do website (index.html).
+  // Os restantes espaços aguardam os respectivos identificadores de bloco.
   function espacoPublicidade(posicao) {
+    if (posicao === "inicio-inferior") {
+      return "<aside class='espaco-publicidade' data-ad-placement='inicio-inferior' aria-label='Publicidade'>" +
+        "<ins class='adsbygoogle' style='display:block' data-ad-client='ca-pub-4254682255194470' data-ad-slot='3424025947' data-ad-format='auto' data-full-width-responsive='true'></ins>" +
+        "</aside>";
+    }
     return "<aside class='espaco-publicidade' data-ad-placement='" + posicao + "' aria-label='Publicidade' hidden></aside>";
+  }
+  function activarAnuncioInicio() {
+    var bloco = app.querySelector("[data-ad-placement='inicio-inferior'] ins.adsbygoogle");
+    if (!bloco || bloco.getAttribute("data-adsbygoogle-status")) return;
+    try {
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    } catch (erro) {
+      // A indisponibilidade temporária do serviço não deve afectar a plataforma.
+    }
   }
 
   function inicio() {
@@ -913,6 +928,7 @@
       esc(A.perguntasPorExame) + " perguntas.</p>" +
       "<p><a class='btn' href='#/exames'>Ver exames</a> " +
       "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + espacoPublicidade('inicio-inferior');
+    activarAnuncioInicio();
   }
   function catalogo() {
     var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
@@ -1006,7 +1022,6 @@
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
         espacoPublicidade(ficheiro === 'sinais.pdf' ? 'sinais-transito-cabecalho' : 'codigo-estrada-cabecalho') +
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
-        espacoPublicidade(ficheiro === 'sinais.pdf' ? 'sinais-transito-cabecalho' : 'codigo-estrada-cabecalho') +
         "<noscript>É necessário activar JavaScript para visualizar este documento.</noscript>" +
       "</section>";
     // GER-031: os Sinais são mostrados como imagens leves (69 páginas WebP, carregadas à medida
