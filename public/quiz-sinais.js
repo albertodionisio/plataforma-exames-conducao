@@ -109,11 +109,11 @@
             "<label for='quiz-categoria'>Categoria</label>" +
             "<select id='quiz-categoria' class='quiz-select'>" + opcoes + "</select>" +
             "<p class='quiz-ajuda' id='quiz-total-categoria'>" + lista[0].total + " perguntas disponíveis.</p>" +
-            "<aside class='espaco-publicidade' data-ad-placement='quiz-configuracao-inferior' aria-label='Publicidade' hidden></aside>" +
             "<label for='quiz-temporizador'>Tempo por pergunta</label>" +
             "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Sem limite de tempo</option><option value='30'>30 segundos</option></select>" +
             "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Iniciar quiz</button>" +
           "</div>" +
+          "<aside class='espaco-publicidade' data-ad-placement='quiz-configuracao-inferior' aria-label='Publicidade' hidden></aside>" +
           (mensagem ? "<p class='quiz-erro' role='alert'>" + escapar(mensagem) + "</p>" : "") +
         "</section>";
       var select = app.querySelector("#quiz-categoria");
