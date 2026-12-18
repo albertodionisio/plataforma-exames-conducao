@@ -27,7 +27,7 @@ const app = read("app.js");
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v5-20261217"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v6-20261218-ads"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");

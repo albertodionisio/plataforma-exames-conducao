@@ -1,3 +1,10 @@
+## 2026-12-18 — FE — Faixa de instalação da app com a identidade visual da plataforma — CONCLUÍDA
+
+- Pedido do proprietário: a faixa «Prepara-te para o exame… Instalar a app» estava demasiado grande e sem a identidade da plataforma.
+- `public/install-prompt.css`: cartão compacto (ícone 44 px, textos menores, botão de 42 px) com fundo marfim, filete dourado, título azul-marinho, botão azul-marinho e tipo de letra serifado, como o resto da plataforma; fica acima da barra inferior e o fundo escurecido é muito leve. Textos e comportamento (HTML/JS) inalterados.
+- `scripts/testar-cache.js` alinhado com a versão de cache actual (`v6-20261218-ads`), que estava desactualizado.
+- Falta a confirmação visual do proprietário no telemóvel.
+
 ## 2026-12-18 — GER-044 — Rodapé e assinatura do splash em baixo — IMPLEMENTADA; VERIFICAÇÃO VISUAL FINAL PENDENTE
 
 - Pedido do proprietário: o rodapé «ESTRADA-JB · Plataforma de preparação…» deve ficar na zona inferior em todas as páginas, e a assinatura completa «from BORJA · Technology & Innovation · ESTRADA-JB | © Todos Direitos Reservados» do ecrã de abertura deve ficar em baixo, sem alterar o ícone (tamanho e posição).
