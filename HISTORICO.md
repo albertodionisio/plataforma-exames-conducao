@@ -1,8 +1,10 @@
-## 2026-12-18 — GER-044 — Rodapé e assinatura do splash em baixo — CONCLUÍDA
+## 2026-12-18 — GER-044 — Rodapé e assinatura do splash em baixo — IMPLEMENTADA; VERIFICAÇÃO VISUAL FINAL PENDENTE
 
-- Pedido do proprietário: o rodapé «ESTRADA-JB · Plataforma de preparação…» deve ficar no fundo do ecrã em todas as páginas, e a assinatura «from BORJA · Technology & Innovation» do ecrã de abertura deve ficar em baixo, não colada ao ícone (o ícone não muda).
-- Implementado na `main` (`styles.css`, `splash.css`); notas e imagens em `docs/anexos/2026-12-18_rodape-e-splash-devem-ficar-em-baixo.md`.
-- **Confirmação visual do proprietário em 18/12/2026**, no dispositivo.
+- Pedido do proprietário: o rodapé «ESTRADA-JB · Plataforma de preparação…» deve ficar na zona inferior em todas as páginas, e a assinatura completa «from BORJA · Technology & Innovation · ESTRADA-JB | © Todos Direitos Reservados» do ecrã de abertura deve ficar em baixo, sem alterar o ícone (tamanho e posição).
+- Implementação na `main`: `styles.css` usa estrutura flexível de página para empurrar o rodapé para o fundo quando há pouco conteúdo, reserva espaço para a navegação inferior e a área segura do dispositivo; os leitores de documentos mantêm o comportamento próprio, sem rodapé. `splash.css` mantém o ícone centrado e reposiciona a assinatura para a zona inferior, respeitando a área segura.
+- Animação, cores e duração do splash não foram intencionalmente alteradas. A verificação visual em diferentes páginas/ecrãs e a confirmação do proprietário ainda são necessárias; não registar como confirmadas antes desse teste.
+- Alterações registadas nos commits `a88c837` (rodapé), `150f315` (assinatura) e `e6f1000` (documentação da tarefa), na sequência da implementação.
+- Pedido, critérios e imagens: `docs/anexos/2026-12-18_rodape-e-splash-devem-ficar-em-baixo.md` e `docs/anexos/2026-12-18_splash-assinatura-deve-ir-para-baixo.png`.
 
 ## 2026-12-17 — FE/QUIZ — Identificação do Quiz de Sinais na navegação e validação de abertura — CONCLUÍDA
 
