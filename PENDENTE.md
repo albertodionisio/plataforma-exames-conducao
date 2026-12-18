@@ -22,4 +22,5 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Estrutura integrada na main: página inicial, catálogo de exames, configuração e resultado do Quiz de Sinais, resultado e revisão dos exames, e cabeçalhos dos leitores do Código da Estrada e Sinais de Trânsito.
 - Os espaços ficam ocultos até serem associados a identificadores reais de blocos AdSense; não apresentam publicidade fictícia nem interrompem perguntas, respostas ou leitura dos documentos.
 - O carregamento do AdSense foi condicionado à versão web em navegador; a aplicação instalada/TWA não carrega o script, ficando reservada à integração própria do AdMob.
-- Pendente: criar blocos de anúncios no AdSense e associar os respectivos data-ad-slot; verificar a aprovação da conta e a exibição real. A revisão do site continua sob decisão do Google.
+- Primeiro bloco criado no AdSense e associado à posição inferior da página inicial: `ESTRADA-JB-Web-Inicio` (`data-ad-slot=3424025947`). O script global da conta já existe no `head`; não foi duplicado.
+- Restantes posições continuam ocultas até serem criados blocos próprios para elas. A revisão do site e a exibição real continuam dependentes do Google.
