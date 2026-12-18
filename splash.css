@@ -12,11 +12,10 @@ html.splash-ativo body > :not(#splash-abertura) {
   inset: 0;
   display: none;
   min-width: 320px;
-  min-height: 100svh;
-  place-items: center;
-  align-content: center;
-  gap: 14px;
-  padding: 24px 20px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 0 20px;
+  overflow: hidden;
   overflow: hidden;
   background: #000;
   color: #c0c0c0;
@@ -28,21 +27,27 @@ html.splash-ativo body > :not(#splash-abertura) {
 }
 .splash-ativo .splash-abertura { display: grid; }
 .splash-marca {
+  position: absolute;
+  top: 50%;
+  left: 50%;
   display: block;
   width: clamp(56px, 13vw, 76px);
   height: auto;
   opacity: 0;
-  transform: translateY(12px) scale(.9);
+  transform: translate(-50%, calc(-50% + 12px)) scale(.9);
   filter: blur(5px);
   animation: splash-revelar-marca .65s cubic-bezier(.2,.75,.25,1) .05s forwards;
 }
 .splash-assinatura {
-  position: static;
+  position: absolute;
+  right: 16px;
+  bottom: calc(6vh + env(safe-area-inset-bottom));
+  left: 16px;
   z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 100%;
+  width: auto;
   text-align: center;
   pointer-events: none;
 }
@@ -102,9 +107,9 @@ html.splash-ativo body > :not(#splash-abertura) {
   pointer-events: none;
 }
 @keyframes splash-revelar-marca {
-  0% { opacity: 0; transform: translateY(12px) scale(.9); filter: blur(5px); }
+  0% { opacity: 0; transform: translate(-50%, calc(-50% + 12px)) scale(.9); filter: blur(5px); }
   65% { opacity: 1; filter: blur(0); }
-  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+  100% { opacity: 1; transform: translate(-50%, -50%) scale(1); filter: blur(0); }
 }
 @keyframes splash-subir-revelar {
   from { opacity: 0; transform: translateY(10px); filter: blur(3px); }
@@ -120,7 +125,8 @@ html.splash-ativo body > :not(#splash-abertura) {
   to { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
 }
 @media (max-width: 380px) {
-  .splash-abertura { gap: 12px; padding-inline: 16px; }
+  .splash-abertura { padding-inline: 16px; }
+  .splash-assinatura { right: 12px; left: 12px; bottom: calc(5vh + env(safe-area-inset-bottom)); }
   .splash-legal { gap: 5px; font-size: 8.5px; }
   .splash-borja { font-size: 21px; letter-spacing: .27em; }
 }
