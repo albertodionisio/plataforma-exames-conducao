@@ -18,9 +18,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Incluem: alternância de contas/cache, sincronização entre dispositivos, acesso e desempenho, apresentação visual e os dois testes ePay Sandbox (fluxo completo e retry/idempotência).
 - Estas verificações não são tarefas para executar agora nem bloqueiam a compilação. Não efectuar pagamentos Live nem alterar preços/credenciais.
 
-## PUB-001 — espaços publicitários AdSense (web)
-- Estrutura integrada na main: página inicial, catálogo de exames, configuração e resultado do Quiz de Sinais, resultado e revisão dos exames, e cabeçalhos dos leitores do Código da Estrada e Sinais de Trânsito.
-- Os espaços ficam ocultos até serem associados a identificadores reais de blocos AdSense; não apresentam publicidade fictícia nem interrompem perguntas, respostas ou leitura dos documentos.
-- O carregamento do AdSense foi condicionado à versão web em navegador; a aplicação instalada/TWA não carrega o script, ficando reservada à integração própria do AdMob.
-- Primeiro bloco criado no AdSense e associado à posição inferior da página inicial: `ESTRADA-JB-Web-Inicio` (`data-ad-slot=3424025947`). O script global da conta já existe no `head`; não foi duplicado.
-- Restantes posições continuam ocultas até serem criados blocos próprios para elas. A revisão do site e a exibição real continuam dependentes do Google.
+## PUB-002 — integração publicitária AdCash
+- Estado: AGUARDA CONFIGURAÇÃO DA CONTA E VALIDAÇÃO DAS RESTRIÇÕES DE CONTEÚDO.
+- A integração Google AdSense foi retirada do código. Não carregar scripts, publisher IDs ou blocos AdSense.
+- Próxima etapa: receber os códigos oficiais das zonas AdCash e confirmar com o suporte/configuração da rede a exclusão de campanhas e criativos adultos antes de activar qualquer anúncio.
+- A publicidade será carregada pela versão web da plataforma, também apresentada na aplicação instalada/TWA; não é necessária integração AdMob para este modelo web. Confirmar previamente que os formatos e termos AdCash permitem inventário dentro da aplicação.
+- Preferência de implementação: formatos Display/Native não intrusivos; não usar pop-under, redireccionamentos ou formatos que interrompam exames e leitura.
