@@ -1004,6 +1004,7 @@
           "</button>" +
         "</header>" +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
+        espacoPublicidade(ficheiro === 'sinais.pdf' ? 'sinais-transito-cabecalho' : 'codigo-estrada-cabecalho') +
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
         espacoPublicidade(ficheiro === 'sinais.pdf' ? 'sinais-transito-cabecalho' : 'codigo-estrada-cabecalho') +
         "<noscript>É necessário activar JavaScript para visualizar este documento.</noscript>" +
