@@ -113,7 +113,7 @@
             "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Sem limite de tempo</option><option value='30'>30 segundos</option></select>" +
             "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Iniciar quiz</button>" +
           "</div>" +
-          "<aside class='espaco-publicidade' data-ad-placement='quiz-configuracao-inferior' aria-label='Publicidade' hidden></aside>" +
+          "<aside class='adcash-slot' data-adcash-placement='quiz-configuracao-inferior' aria-label='Publicidade' hidden></aside>" +
           (mensagem ? "<p class='quiz-erro' role='alert'>" + escapar(mensagem) + "</p>" : "") +
         "</section>";
       var select = app.querySelector("#quiz-categoria");
@@ -252,7 +252,7 @@
         "<div><strong>" + estado.semResposta + "</strong><span>Não respondidas</span></div></div>" +
         "<button type='button' class='btn quiz-iniciar' data-quiz-acao='repetir'>Repetir categoria</button>" +
         "<button type='button' class='btn sec quiz-secundario' data-quiz-acao='categorias'>Escolher outra categoria</button>" +
-        "<aside class='espaco-publicidade' data-ad-placement='quiz-resultado-inferior' aria-label='Publicidade' hidden></aside>" +
+        "<aside class='adcash-slot' data-adcash-placement='quiz-resultado-inferior' aria-label='Publicidade' hidden></aside>" +
         "<a class='quiz-voltar' href='#/exames'>Voltar à plataforma</a>" +
       "</section>";
   }
