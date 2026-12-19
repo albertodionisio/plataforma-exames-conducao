@@ -181,7 +181,7 @@
     botao.textContent = "A preparar pagamento...";
     var chaveIdempotencia = obterChaveCheckout(codigo);
     utilizador.getIdToken().then(function (token) {
-      return fetch(apiUrl("/api/payments/create", {
+      return fetch(apiUrl("/api/payments/create"), {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -231,7 +231,7 @@
       function consultar() {
         tentativas++;
         utilizador.getIdToken().then(function (token) {
-          return fetch(apiUrl("/api/payments/status?transactionId=" + encodeURIComponent(referencia), {
+          return fetch(apiUrl("/api/payments/status?transactionId=" + encodeURIComponent(referencia)), {
             headers: { "Authorization": "Bearer " + token }, cache: "no-store"
           });
         }).then(function (resposta) {
