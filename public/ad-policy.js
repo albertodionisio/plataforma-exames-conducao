@@ -36,8 +36,7 @@
       "sinais-transito-cabecalho", "quiz-configuracao-inferior"
     ],
     monthly_basic: [
-      "catalogo-superior", "revisao-exame-superior", "quiz-sinais-superior",
-      "quiz-configuracao-inferior"
+      "catalogo-superior", "revisao-exame-superior", "quiz-sinais-superior"
     ],
     monthly_full: []
   };
