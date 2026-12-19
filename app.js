@@ -86,7 +86,7 @@
                 if (!retomou && location.hash === "#/entrar") { location.hash = "#/exames"; if (location.hash === "#/exames") rota(); }
                 else if (!retomou) rota();
               });
-            } else { subscriptionData = null; subscriptionReady = true; if (authFeedback && location.hash === "#/entrar") telaAutenticacao(); }
+            } else { subscriptionData = null; subscriptionReady = true; if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true); if (authFeedback && location.hash === "#/entrar") telaAutenticacao(); }
             if (!initialised) { initialised = true; resolve(); }
           }, function (error) {
             authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível verificar a sessão Firebase.");
@@ -143,8 +143,10 @@
     var pedido = ++subscriptionRequestId;
     subscriptionData = null;
     subscriptionReady = false;
+    if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("", false);
     if (!firestoreDb || !user || !user.uid) {
       subscriptionReady = true;
+      if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true);
       return Promise.resolve(null);
     }
     var uidPedido = user.uid;
@@ -152,11 +154,13 @@
       if (pedido !== subscriptionRequestId || !authUser || authUser.uid !== uidPedido) return subscriptionData;
       subscriptionData = snap.exists ? snap.data() : null;
       subscriptionReady = true;
+      actualizarPoliticaPublicidade();
       return subscriptionData;
     }).catch(function (error) {
       if (pedido !== subscriptionRequestId || !authUser || authUser.uid !== uidPedido) return subscriptionData;
       subscriptionData = null;
       subscriptionReady = true;
+      if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("", false);
       console.warn("Não foi possível carregar a assinatura:", error && error.code);
       return null;
     });
@@ -648,6 +652,11 @@
     var acessoAte = Number.isFinite(carenciaMs) ? Math.max(fimMs, carenciaMs) : fimMs;
     return acessoAte > agora;
   }
+  function actualizarPoliticaPublicidade() {
+    if (!window.ESTRADA_PUBLICIDADE || !subscriptionReady) return;
+    var plano = temAcesso(4) && subscriptionData ? subscriptionData.planCode : "free";
+    window.ESTRADA_PUBLICIDADE.definirPlano(plano, true);
+  }
   function pararRelogio() {
     if (timer !== null) { clearInterval(timer); timer = null; }
   }
@@ -904,9 +913,8 @@
     return "display-300x250";
   }
   function espacoPublicidade(posicao) {
-    var chave = String(posicao || "slot").toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
-    var formato = formatoPublicidade(posicao);
-    return "<aside id='publicidade-" + chave + "' class='ad-slot ad-slot--" + formato + "' data-ad-placement='" + esc(posicao) + "' data-ad-format='" + formato + "' aria-label='Publicidade' hidden></aside>";
+    if (window.ESTRADA_PUBLICIDADE) return window.ESTRADA_PUBLICIDADE.criarSlot(posicao);
+    return "";
   }
   function inicio() {
     var h = historico(), ult = h.length ?
