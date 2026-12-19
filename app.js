@@ -2,7 +2,7 @@
   "use strict";
 
   function apiUrl(path) {
-    var base = String(window.ESTRADA_API_BASE_URL || "").replace(/\\/$/, "");
+    var base = String(window.ESTRADA_API_BASE_URL || "").replace(/\/$/, "");
     return base + path;
   }
   // DEF-002: carregar a preferência de aparência antes de desenhar a aplicação.
