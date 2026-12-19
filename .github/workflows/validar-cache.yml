@@ -9,6 +9,7 @@ on:
       - "scripts/testar-cache.js"
       - "scripts/testar-publicidade.js"
       - "public/ad-policy.js"
+      - "public/adcash.js"
       - "app.js"
       - "public/quiz-sinais.js"
       - "public/quiz-sinais.css"
@@ -25,6 +26,7 @@ on:
       - "scripts/testar-cache.js"
       - "scripts/testar-publicidade.js"
       - "public/ad-policy.js"
+      - "public/adcash.js"
       - "app.js"
       - "public/quiz-sinais.js"
       - "public/quiz-sinais.css"
@@ -51,6 +53,7 @@ jobs:
           node --check service-worker.js
           node --check public/cache-manager.js
           node --check public/ad-policy.js
+          node --check public/adcash.js
           node --check app.js
           node --check public/quiz-sinais.js
           node --check public/assinaturas/planos.js
