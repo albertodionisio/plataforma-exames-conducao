@@ -27,11 +27,13 @@
     contentor.style.width = "100%";
     contentor.style.maxWidth = zona === ZONAS.quadrado ? "250px" : "300px";
     contentor.style.minHeight = zona === ZONAS.quadrado ? "250px" : "250px";
+    slot.appendChild(contentor);
+    // O script tem de ser inserido num elemento já ligado ao documento;
+    // scripts adicionados a contentores desligados podem nunca executar.
     var tag = document.createElement("script");
     tag.type = "text/javascript";
     tag.text = "aclib.runBanner({zoneId: '" + zona + "'});";
     contentor.appendChild(tag);
-    slot.appendChild(contentor);
     slot.dataset.adcashEstado = "activo";
   }
 
