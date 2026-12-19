@@ -2,9 +2,9 @@
   "use strict";
 
   // PUB-002: primeira zona AdCash 300x250. Associada apenas ao espaço
-  // inicio-inferior durante a validação individual do formato.
+  // catalogo-superior, no topo do catálogo de exames.
   var ZONE_ID = "12576058";
-  var POSICAO = "inicio-inferior";
+  var POSICAO = "catalogo-superior";
   var LIMITE_ESPERA_MS = 12000;
   var observer = null;
 
@@ -15,7 +15,7 @@
   function actualizar() {
     var policy = root.ESTRADA_PUBLICIDADE;
     if (!policy || !policy.podeMostrar(POSICAO)) return;
-    var slot = root.document.getElementById("publicidade-inicio-inferior");
+    var slot = root.document.getElementById("publicidade-catalogo-superior");
     if (!slot || slot.getAttribute("data-adcash-started") === "true") return;
     if (!root.aclib || typeof root.aclib.runBanner !== "function") return;
 
