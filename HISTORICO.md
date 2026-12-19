@@ -1,3 +1,12 @@
+## 2026-12-19 — QUIZ — Feedback sonoro e controlo de som — CONCLUÍDA
+
+- No ecrã inicial do Quiz de Sinais, junto ao título, foi adicionado um controlo compacto de altifalante, sem texto obrigatório nem janela de confirmação. O estado ligado/desligado é indicado pelo próprio ícone e por `aria-pressed`.
+- O som fica ligado por defeito; a escolha é guardada localmente e mantém-se durante a sessão e nas sessões seguintes no mesmo dispositivo. Um toque alterna entre som ligado e silenciado.
+- Resposta correcta: dois tons suaves ascendentes. Resposta incorrecta: dois tons suaves descendentes. O esgotamento do temporizador também emite o som de erro. O feedback visual é mantido e o quiz não avança automaticamente.
+- O som é sintetizado com Web Audio, sem ficheiros externos; em dispositivos sem suporte, o quiz continua a funcionar visualmente.
+- Corrigida a comparação da alternativa seleccionada com o índice correcto já baralhado, para que o destaque do feedback corresponda à resposta efectivamente contabilizada.
+- Teste dedicado `scripts/testar-quiz-sinais.js` ampliado para verificar persistência, controlo acessível, distinção dos sons e estilo dos dois estados. A validação CI fica sujeita ao resultado do workflow do commit.
+
 ## 2026-12-18 — FE — Faixa de instalação da app com a identidade visual da plataforma — CONCLUÍDA
 
 - Pedido do proprietário: a faixa «Prepara-te para o exame… Instalar a app» estava demasiado grande e sem a identidade da plataforma.
