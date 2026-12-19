@@ -50,4 +50,15 @@ assert.match(app, /destruirQuizSinais/, "O temporizador deve ser limpo ao sair d
 for (const classe of [".quiz-configuracao", ".quiz-opcao", ".quiz-feedback", ".quiz-resultado"]) {
   assert.ok(css.includes(classe), "Estilos em falta: " + classe);
 }
+
+assert.match(motorFonte, /estrada-jb-quiz-sinais-som/, "A preferência de som deve ser guardada entre sessões.");
+assert.match(motorFonte, /data-quiz-acao='alternar-som'/, "O controlo de som deve estar no ecrã inicial.");
+assert.match(motorFonte, /aria-pressed=/, "O estado do som deve ser acessível.");
+assert.match(motorFonte, /AudioContext \|\| window\.webkitAudioContext/, "O feedback sonoro deve usar Web Audio quando disponível.");
+assert.match(motorFonte, /var notas = acertou \? \[784, 1046\] : \[330, 247\]/, "Acerto e erro devem ter sequências sonoras distintas.");
+assert.match(motorFonte, /tocarSom\(acertou\)/, "A resposta deve produzir o som correspondente.");
+assert.match(motorFonte, /tocarSom\(false\)/, "O tempo esgotado deve produzir o som de erro.");
+assert.match(css, /\.quiz-som\[aria-pressed="true"\]/, "O estado ligado deve ter indicação visual.");
+assert.match(css, /\.quiz-som\[aria-pressed="false"\]/, "O estado desligado deve ter indicação visual.");
+
 console.log("Quiz de Sinais: 417 perguntas, 9 categorias, 417 imagens e fluxo/rota verificados.");
