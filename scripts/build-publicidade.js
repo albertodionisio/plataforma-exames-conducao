@@ -4,7 +4,7 @@ const path = require("node:path");
 
 function lerZona(nome) {
   const valor = String(process.env[nome] || "").trim();
-  return /^\\d+$/.test(valor) ? valor : "";
+  return /^\d+$/.test(valor) ? valor : "";
 }
 
 const enabled = /^(1|true|yes|on)$/i.test(String(process.env.VITE_ADS_ENABLED || "").trim());
@@ -14,7 +14,7 @@ const zones = {
 };
 const config = { enabled: enabled && Object.values(zones).some(Boolean), zones };
 const destino = path.join(__dirname, "..", "public", "adcash-config.js");
-const conteudo = "window.ESTRADA_ADS_CONFIG = Object.freeze(" + JSON.stringify(config, null, 2) + ");\\n";
+const conteudo = "window.ESTRADA_ADS_CONFIG = Object.freeze(" + JSON.stringify(config, null, 2) + ");\n";
 fs.writeFileSync(destino, conteudo, "utf8");
 console.log("Configuração AdCash gerada: " + (config.enabled ? "activada" : "desactivada") +
   "; zonas configuradas: " + Object.values(zones).filter(Boolean).length + ".");
