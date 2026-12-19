@@ -3,7 +3,6 @@
 
   // PUB-002: primeira zona AdCash 300x250. Associada apenas ao espaço
   // catalogo-superior, no topo do catálogo de exames.
-  var ZONE_ID = "12576058";
   var POSICAO = "catalogo-superior";
   var LIMITE_ESPERA_MS = 12000;
   var observer = null;
@@ -14,7 +13,9 @@
 
   function actualizar() {
     var policy = root.ESTRADA_PUBLICIDADE;
-    if (!policy || !policy.podeMostrar(POSICAO)) return;
+    var config = root.ESTRADA_ADS_CONFIG;
+    var zoneId = config && config.enabled === true && config.zones ? String(config.zones[POSICAO] || "") : "";
+    if (!/^\\d+$/.test(zoneId) || !policy || !policy.podeMostrar(POSICAO)) return;
     var slot = root.document.getElementById("publicidade-catalogo-superior");
     if (!slot || slot.getAttribute("data-adcash-started") === "true") return;
     if (!root.aclib || typeof root.aclib.runBanner !== "function") return;
@@ -25,7 +26,7 @@
 
     var tag = root.document.createElement("script");
     tag.type = "text/javascript";
-    tag.text = "window.aclib.runBanner({ zoneId: '" + ZONE_ID + "' });";
+    tag.text = "window.aclib.runBanner({ zoneId: '" + zoneId + "' });";
     slot.appendChild(tag);
 
     root.setTimeout(function () {
@@ -39,7 +40,7 @@
   function observarCriativo() {
     if (observer || !root.MutationObserver || !root.document.body) return;
     observer = new root.MutationObserver(function () {
-      var slot = root.document.getElementById("publicidade-inicio-inferior");
+      var slot = root.document.getElementById("publicidade-catalogo-superior");
       if (slot && temCriativo(slot)) {
         slot.setAttribute("data-ad-filled", "true");
         slot.removeAttribute("data-ad-request-started");
