@@ -41,6 +41,12 @@ Este ficheiro acompanha o trabalho do Quiz de Sinais extraído do APK original `
 - Deploy Vercel Production READY no commit `d35c604d1b36dcc34dbcad87147cbb563b5947a7`: https://plataforma-exames-conducao-5cwev3nyi-jjb18.vercel.app. O Quiz integrado está nessa versão de produção.
 - A melhoria final para permitir que o pedido do banco use o fallback offline foi gravada na `main` (commit `42a246c`) e validada no run `49981299305`. A tentativa de novo deployment foi recusada pela API Vercel com `402 payment_required` por limite gratuito de 100 deployments/dia (retorno: tentar novamente em 24 h). A versão de produção actual mantém o Quiz online; a melhoria final de fallback offline fica no código da `main` até o próximo deployment permitido.
 
+
+### ETAPA 3 — Feedback sonoro e controlo de som
+
+- **Estado: EM CURSO — ChatGPT — 19/12/2026 08:46 (UTC+02) — ficheiros: `public/quiz-sinais.js`, `public/quiz-sinais.css`, `scripts/testar-quiz-sinais.js`, `original/extraido/quizz/PENDENTE.md`, `HISTORICO.md`, `docs/ESTADO-ATUAL.md` — último sinal: 19/12/2026 08:46 (UTC+02).**
+- Implementar sons distintos e discretos para resposta correcta/incorreta e um controlo simbólico de ligar/desligar som no ecrã inicial, junto ao cabeçalho/configuração. A preferência deve manter-se durante a sessão e entre sessões, sem diálogo de confirmação. Não alterar o comportamento pedagógico nem avançar automaticamente antes do feedback.
+
 ## Regras de preservação
 
 - Nunca editar `quizz.json`; é a extracção original.
