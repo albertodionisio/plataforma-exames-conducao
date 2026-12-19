@@ -7,6 +7,13 @@ on:
       - "service-worker.js"
       - "public/cache-manager.js"
       - "scripts/testar-cache.js"
+      - "scripts/testar-publicidade.js"
+      - "public/ad-policy.js"
+      - "app.js"
+      - "public/quiz-sinais.js"
+      - "public/assinaturas/planos.js"
+      - "config.js"
+      - "styles.css"
       - "index.html"
       - "vercel.json"
       - ".github/workflows/validar-cache.yml"
@@ -34,5 +41,12 @@ jobs:
         run: |
           node --check service-worker.js
           node --check public/cache-manager.js
+          node --check public/ad-policy.js
+          node --check app.js
+          node --check public/quiz-sinais.js
+          node --check public/assinaturas/planos.js
+          node --check config.js
       - name: Testar políticas Vercel e isolamento
         run: node scripts/testar-cache.js
+      - name: Testar publicidade progressiva por plano
+        run: node scripts/testar-publicidade.js
