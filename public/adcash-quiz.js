@@ -14,7 +14,7 @@
     var policy = root.ESTRADA_PUBLICIDADE;
     var config = root.ESTRADA_ADS_CONFIG;
     var zoneId = config && config.enabled === true && config.zones ? String(config.zones[POSICAO] || "") : "";
-    if (!/^\\d+$/.test(zoneId) || !policy || !policy.podeMostrar(POSICAO)) return;
+    if (!/^\d+$/.test(zoneId) || !policy || !policy.podeMostrar(POSICAO)) return;
     var slot = root.document.getElementById("publicidade-quiz-sinais-superior");
     if (!slot || slot.getAttribute("data-adcash-started") === "true") return;
     if (!root.aclib || typeof root.aclib.runBanner !== "function") return;
