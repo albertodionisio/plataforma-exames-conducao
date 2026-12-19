@@ -1,3 +1,12 @@
+## 2026-12-19 — PUB-002 — Primeira zona AdCash Display 300×250 — INTEGRAÇÃO TÉCNICA
+
+- Recebido o código oficial da zona AdCash Display 300×250, ID `12576058`, associada ao website ESTRADA-JB.
+- Adicionada uma única vez no `head` a biblioteca oficial `https://acscdn.com/script/aclib.js`.
+- Criado `public/adcash.js` para chamar `aclib.runBanner({ zoneId: '12576058' })` exclusivamente no slot `inicio-inferior`, durante a validação individual da primeira zona.
+- O slot permanece condicionado à política da subscrição; a ausência de criativo faz o contentor voltar a ficar oculto. A zona 728×90 `12576042` não foi integrada.
+- Actualizada a cache estática para `v9-20261219-adcash-300x250` e incluído o adaptador no shell offline. Testes e workflow actualizados.
+- **Validação pendente:** deployment Vercel e confirmação visual de renderização, dimensão e ausência de espaço vazio quando não existir criativo. Não considerar a entrega de anúncios confirmada antes dessa prova.
+
 ## 2026-12-19 — PUB-002 — Arquitectura publicitária progressiva por plano — PARCIAL
 
 - Removida a integração anterior AdCash (biblioteca, carregador, IDs e Pop-Under); nenhum script de fornecedor foi reintegrado.
