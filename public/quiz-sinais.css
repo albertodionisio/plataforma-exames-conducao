@@ -50,6 +50,6 @@
 @media(min-width:620px){.quiz-opcoes{grid-template-columns:1fr 1fr}.quiz-figura{min-height:220px}.quiz-cartao{padding:26px}}
 @media(max-width:600px){.quiz-sinais{padding-bottom:22px}.quiz-progresso{font-size:.78rem}.quiz-figura{min-height:170px}.quiz-figura img{max-height:230px}.quiz-estatisticas span{font-size:.74rem}}
 
-/* PUB-002 — área reservada para AdCash; sem scripts não ocupa espaço. */
-.quiz-sinais .adcash-slot{margin:22px auto}
-.quiz-em-curso .adcash-slot{margin:16px auto}
+/* PUB-002 — espaços de publicidade tipados e proporcionais ao formato escolhido. */
+.quiz-sinais .ad-slot{margin:22px auto}
+.quiz-em-curso .ad-slot{margin:16px auto}
