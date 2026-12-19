@@ -895,3 +895,9 @@ body:has(#app > .estado) main#app{
 .adcash-slot[hidden]{display:none!important}
 .documento-pagina>.adcash-slot{max-width:100%;margin:0 auto 12px}
 .grelha>.adcash-slot{grid-column:1/-1}
+
+/* PUB-002 — banners AdCash oficiais: dimensões compactas e sem overflow horizontal. */
+.adcash-slot:not([hidden]){display:flex;justify-content:center;align-items:center;width:100%;max-width:100%;min-height:250px;margin:20px auto;clear:both;overflow:hidden;text-align:center}
+.adcash-slot[hidden]{display:none!important}
+.adcash-banner{display:block;width:100%;max-width:300px;min-height:250px;margin:0 auto;overflow:hidden}
+.adcash-slot[data-adcash-placement^="quiz-"] .adcash-banner{max-width:250px}
