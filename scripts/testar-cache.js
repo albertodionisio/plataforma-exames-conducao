@@ -26,6 +26,7 @@ assert.ok(scriptSources.indexOf("app.js") < scriptSources.indexOf("public/cache-
 const vercel = JSON.parse(read("vercel.json"));
 const app = read("app.js");
 const estilos = read("styles.css");
+const estilosQuiz = read("public/quiz-sinais.css");
 const quiz = read("public/quiz-sinais.js");
 const planos = read("public/assinaturas/planos.js");
 assert.ok(!index.includes("acscdn.com/script/aclib.js"), "a biblioteca AdCash antiga deve ficar removida até à criação das novas zonas");
@@ -35,6 +36,7 @@ assert.ok(!quiz.includes("adcash-slot") && !planos.includes("adcash-slot"), "Qui
 assert.match(estilos, /\.ad-slot--display-300x250\{[^}]*aspect-ratio:(?:6\/5|300\/250)/, "o rectângulo 300×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-250x250\{[^}]*aspect-ratio:1\/1/, "o quadrado 250×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-300x100\{[^}]*aspect-ratio:3\/1/, "a faixa 300×100 deve reservar a proporção exacta");
+assert.match(estilosQuiz, /\.quiz-sinais \.ad-slot,\.quiz-em-curso \.ad-slot\{margin:12px auto\}/, "os espaços do Quiz não devem acrescentar margens excessivas");
 
 assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o carregador/markup antigo AdCash");
 
