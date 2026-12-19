@@ -1,5 +1,10 @@
 (function () {
   "use strict";
+
+  function apiUrl(path) {
+    var base = String(window.ESTRADA_API_BASE_URL || "").replace(/\\/$/, "");
+    return base + path;
+  }
   // DEF-002: carregar a preferência de aparência antes de desenhar a aplicação.
   try{var temaInicial=localStorage.getItem("estrada.tema")==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",temaInicial);document.documentElement.style.colorScheme=temaInicial;}catch(e){document.documentElement.setAttribute("data-theme","light");}
   window.addEventListener("storage",function(e){if(e.key==="estrada.tema"){var tema=e.newValue==="dark"?"dark":"light";document.documentElement.setAttribute("data-theme",tema);document.documentElement.style.colorScheme=tema;}});
@@ -317,7 +322,7 @@
     return /^\+258(?:84|85|86|87|88)\d{7}$/.test(telefone) ? telefone : "";
   }
   function autenticarComTelefone(telefone, password, confirmar, nomeProprio, apelido) {
-    fetch("/api/auth/phone", {
+    fetch(apiUrl("/api/auth/phone", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       credentials: "same-origin",
@@ -397,7 +402,7 @@
     authFeedback = "A processar...";
     telaAutenticacao();
     if (authMode === "registo") {
-      fetch("/api/auth/email-check", {
+      fetch(apiUrl("/api/auth/email-check", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: email })
       }).then(function (response) {
