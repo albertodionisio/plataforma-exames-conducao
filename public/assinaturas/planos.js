@@ -380,8 +380,9 @@
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
       if (indice === 2) {
-        var espacoAnuncio = elemento("aside", "adcash-slot");
-        espacoAnuncio.setAttribute("data-adcash-placement", "planos-entre-cartoes");
+        var espacoAnuncio = elemento("aside", "ad-slot ad-slot--display-300x250");
+        espacoAnuncio.setAttribute("data-ad-placement", "planos-entre-cartoes");
+        espacoAnuncio.setAttribute("data-ad-format", "display-300x250");
         espacoAnuncio.setAttribute("aria-label", "Publicidade");
         espacoAnuncio.hidden = true;
         grupo.appendChild(espacoAnuncio);
