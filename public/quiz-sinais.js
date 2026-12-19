@@ -7,6 +7,53 @@
   var estado = null;
   var relogio = null;
   var appLigada = false;
+  var CHAVE_SOM = "estrada-jb-quiz-sinais-som";
+  var somActivado = lerPreferenciaSom();
+  var contextoAudio = null;
+
+  function lerPreferenciaSom() {
+    try {
+      var valor = window.localStorage.getItem(CHAVE_SOM);
+      return valor === null ? true : valor === "ligado";
+    } catch (_) { return true; }
+  }
+
+  function guardarPreferenciaSom() {
+    try { window.localStorage.setItem(CHAVE_SOM, somActivado ? "ligado" : "desligado"); } catch (_) {}
+  }
+
+  function tocarSom(acertou) {
+    if (!somActivado) return;
+    try {
+      var Audio = window.AudioContext || window.webkitAudioContext;
+      if (!Audio) return;
+      if (!contextoAudio) contextoAudio = new Audio();
+      if (contextoAudio.state === "suspended") contextoAudio.resume();
+      var agora = contextoAudio.currentTime;
+      var notas = acertou ? [784, 1046] : [330, 247];
+      notas.forEach(function (frequencia, indice) {
+        var inicio = agora + indice * 0.13;
+        var oscilador = contextoAudio.createOscillator();
+        var volume = contextoAudio.createGain();
+        oscilador.type = "sine";
+        oscilador.frequency.setValueAtTime(frequencia, inicio);
+        volume.gain.setValueAtTime(0.0001, inicio);
+        volume.gain.exponentialRampToValueAtTime(0.12, inicio + 0.025);
+        volume.gain.exponentialRampToValueAtTime(0.0001, inicio + 0.12);
+        oscilador.connect(volume);
+        volume.connect(contextoAudio.destination);
+        oscilador.start(inicio);
+        oscilador.stop(inicio + 0.13);
+      });
+    } catch (_) { /* O feedback visual continua disponível se o dispositivo não suportar áudio. */ }
+  }
+
+  function controloSomHTML() {
+    var icone = somActivado
+      ? "<svg viewBox='0 0 24 24' aria-hidden='true'><path d='M11 5 6 9H3v6h3l5 4V5Z'/><path d='M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13'/></svg>"
+      : "<svg viewBox='0 0 24 24' aria-hidden='true'><path d='M11 5 6 9H3v6h3l5 4V5Z'/><path d='m17 9 5 6m0-6-5 6'/></svg>";
+    return "<button type='button' class='quiz-som' data-quiz-acao='alternar-som' aria-label='" + (somActivado ? "Desactivar som" : "Activar som") + "' aria-pressed='" + (somActivado ? "true" : "false") + "' title='" + (somActivado ? "Som ligado" : "Som desligado") + "'>" + icone + "</button>";
+  }
 
   var NOMES = {
     "Agente regulador de transito": "Agente regulador de trânsito",
@@ -103,7 +150,7 @@
       }).join("");
       app.innerHTML =
         "<section class='quiz-sinais'>" +
-          "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>TREINO DE SINALIZAÇÃO</p><h1>Quiz de Sinais</h1>" +
+          "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>TREINO DE SINALIZAÇÃO</p><div class='quiz-cabecalho-topo'><h1>Quiz de Sinais</h1>" + controloSomHTML() + "</div>" +
           "<p>Escolhe uma categoria e identifica o significado dos sinais. Podes treinar com ou sem limite de tempo.</p></header>" +
           "<div class='quiz-cartao quiz-configuracao'>" +
             "<label for='quiz-categoria'>Categoria</label>" +
@@ -172,7 +219,7 @@
     }).join("");
     var feedback = "";
     if (estado.resposta !== null) {
-      var acertou = estado.resposta === q.resposta_correcta_indice;
+      var acertou = estado.resposta === q.indice_correcto_apresentado;
       feedback = "<div class='quiz-feedback " + (acertou ? "positivo" : "negativo") + "' role='status'>" +
         (estado.expirou ? "Tempo esgotado. " : (acertou ? "Muito bem! " : "Não foi desta. ")) +
         "Resposta correta: <strong>" + escapar(q.resposta_correcta_texto) + "</strong></div>" +
@@ -207,6 +254,7 @@
         estado.semResposta += 1;
         estado.expirou = true;
         estado.resposta = -1;
+        tocarSom(false);
         mostrarPergunta(app);
       }
     }, 1000);
@@ -218,8 +266,10 @@
     var q = estado.perguntas[estado.indice];
     estado.resposta = indice;
     estado.expirou = false;
-    if (indice === q.indice_correcto_apresentado) estado.certas += 1;
+    var acertou = indice === q.indice_correcto_apresentado;
+    if (acertou) estado.certas += 1;
     else estado.erradas += 1;
+    tocarSom(acertou);
     mostrarPergunta(app);
   }
 
@@ -269,6 +319,12 @@
       var alvo = event.target && event.target.closest ? event.target.closest("[data-quiz-acao]") : null;
       if (!alvo || !app.contains(alvo) || location.hash.replace("#", "") !== "/quiz-sinais") return;
       var acao = alvo.getAttribute("data-quiz-acao");
+      if (acao === "alternar-som") {
+        somActivado = !somActivado;
+        guardarPreferenciaSom();
+        ecrãInicial(app);
+        return;
+      }
       if (acao === "iniciar") { iniciar(app); return; }
       if (acao === "responder") { responder(app, Number(alvo.getAttribute("data-indice"))); return; }
       if (acao === "seguinte") { seguinte(app); return; }
