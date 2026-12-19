@@ -13,9 +13,6 @@ on:
       - "public/adcash-config.js"
       - "scripts/build-publicidade.js"
       - "package.json"
-      - "public/adcash-config.js"
-      - "scripts/build-publicidade.js"
-      - "package.json"
       - "public/adcash-quiz.js"
       - "app.js"
       - "public/quiz-sinais.js"
@@ -66,6 +63,7 @@ jobs:
           node --check public/ad-policy.js
           node --check public/adcash.js
           node --check public/adcash-quiz.js
+          node --check scripts/build-publicidade.js
           node --check app.js
           node --check public/quiz-sinais.js
           node --check public/assinaturas/planos.js
@@ -74,3 +72,11 @@ jobs:
         run: node scripts/testar-cache.js
       - name: Testar publicidade progressiva por plano
         run: node scripts/testar-publicidade.js
+      - name: Validar build da configuração AdCash
+        env:
+          VITE_ADS_ENABLED: "true"
+          VITE_ADCASH_ZONE_CATALOGO: "12576058"
+          VITE_ADCASH_ZONE_QUIZ_SINAIS: "12576042"
+        run: |
+          npm run build
+          node -e 'const fs=require("node:fs"); const c=fs.readFileSync("public/adcash-config.js","utf8"); for (const v of ["enabled: true","12576058","12576042"]) if (!c.includes(v)) throw new Error("Configuração AdCash incompleta: "+v);'
