@@ -48,7 +48,11 @@ for (const [plano, quantidade] of Object.entries(esperados)) {
 policy.definirPlano("plano-desconhecido", true);
 assert.equal(policy.obterPlano(), "free", "código desconhecido deve aplicar política Free");
 assert.equal(eventos.length, 7, "cada mudança de política deve emitir um evento");
-assert.match(fs.readFileSync("index.html", "utf8"), /public\/ad-policy\.js[\s\S]*public\/quiz-sinais\.js/, "a política deve carregar antes do Quiz");
+assert.match(fs.readFileSync("index.html", "utf8"), /public\/ad-policy\.js[\s\S]*public\/adcash\.js[\s\S]*public\/quiz-sinais\.js/, "a política e o adaptador AdCash devem carregar antes do Quiz");
+const adcash = fs.readFileSync("public/adcash.js", "utf8");
+assert.match(adcash, /var ZONE_ID = "12576058"/, "a primeira zona 300x250 deve usar o ID fornecido pelo proprietário");
+assert.match(adcash, /var POSICAO = "inicio-inferior"/, "a primeira zona deve ficar limitada à posição inicial durante a validação");
+assert.match(adcash, /runBanner/, "a integração deve chamar o método oficial Display");
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
 assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
 assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
