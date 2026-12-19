@@ -17,7 +17,8 @@ for (const [, before, src, after] of scriptTags) {
 }
 const scriptSources = scriptTags.map(match => match[2]);
 assert.match(index, /id="aclib"[^>]*src="https:\/\/acscdn\.com\/script\/aclib\.js"/, "a biblioteca AdCash oficial deve ser carregada uma única vez");
-assert.equal(scriptSources.filter(src => src === "public/adcash.js").length, 1, "o adaptador da zona deve ser carregado uma única vez");
+assert.equal(scriptSources.filter(src => src === "public/adcash.js").length, 1, "o adaptador da primeira zona deve ser carregado uma única vez");
+assert.equal(scriptSources.filter(src => src === "public/adcash-catalogo.js").length, 1, "o adaptador 728x90 deve ser carregado uma única vez");
 assert.ok(scriptSources.indexOf("config.js") < scriptSources.indexOf("data/exames/exame1.js"), "configuração deve executar antes dos exames");
 assert.ok(scriptSources.indexOf("data/exames/distribuicao-global.js") < scriptSources.indexOf("app.js"), "distribuição global deve executar antes da aplicação");
 assert.ok(scriptSources.indexOf("firebase-firestore-compat.js") < scriptSources.indexOf("app.js"), "Firebase deve estar disponível antes da aplicação");
@@ -36,6 +37,7 @@ assert.ok(!quiz.includes("adcash-slot") && !planos.includes("adcash-slot"), "Qui
 assert.match(estilos, /\.ad-slot--display-300x250\{[^}]*aspect-ratio:(?:6\/5|300\/250)/, "o rectângulo 300×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-250x250\{[^}]*aspect-ratio:1\/1/, "o quadrado 250×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-300x100\{[^}]*aspect-ratio:3\/1/, "a faixa 300×100 deve reservar a proporção exacta");
+assert.match(estilos, /\.ad-slot--display-728x90\{[^}]*aspect-ratio:728\/90/, "a faixa 728×90 deve reservar a proporção exacta");
 assert.match(estilosQuiz, /\.quiz-sinais \.ad-slot,\.quiz-em-curso \.ad-slot\{margin:12px auto\}/, "os espaços do Quiz não devem acrescentar margens excessivas");
 
 assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o carregador/markup antigo AdCash");
@@ -43,12 +45,13 @@ assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a apli
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v9-20261219-adcash-300x250"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v10-20261219-adcash-catalogo-728x90"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
 assert.ok(shellMatch[1].includes('"/public/ad-policy.js"'), "a política de publicidade deve estar disponível no shell offline");
-assert.ok(shellMatch[1].includes('"/public/adcash.js"'), "o adaptador AdCash deve estar disponível no shell offline");
+assert.ok(shellMatch[1].includes('"/public/adcash.js"'), "o adaptador AdCash inicial deve estar disponível no shell offline");
+assert.ok(shellMatch[1].includes('"/public/adcash-catalogo.js"'), "o adaptador 728x90 deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/quiz-sinais.js"'), "o motor do Quiz deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/quiz-sinais.css"'), "os estilos do Quiz devem estar disponíveis no shell offline");
 assert.ok(shellMatch[1].includes('"/original/extraido/quizz/quizz-corrigido.json"'), "o banco do Quiz deve estar disponível no shell offline");
