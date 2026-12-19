@@ -5,7 +5,7 @@
  * Never cache API, authentication, payment, Firestore or private responses.
  */
 const CACHE_PREFIX = "estrada-static-";
-const CACHE_VERSION = "v10-20261219-adcash-catalogo-728x90";
+const CACHE_VERSION = "v11-20261219-adcash-catalogo-quiz";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const SHELL = [
   "/",
@@ -19,7 +19,7 @@ const SHELL = [
   "/public/assinaturas/planos.js",
   "/public/ad-policy.js",
   "/public/adcash.js",
-  "/public/adcash-catalogo.js",
+  "/public/adcash-quiz.js",
   "/public/assinaturas/planos.css",
   "/public/quiz-sinais.js",
   "/public/quiz-sinais.css",
