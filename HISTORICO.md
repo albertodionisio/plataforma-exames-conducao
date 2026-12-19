@@ -1101,3 +1101,13 @@
 
 - A pedido do proprietário, removido apenas o filete castanho-dourado de 3 px no topo do cartão «Prepara-te para o exame». Mantidos o fundo marfim, o contorno claro, cantos arredondados, ícone, textos, botão azul-marinho, dimensões e comportamento.
 - Ficheiro: `public/install-prompt.css`. A alteração é aplicada à versão web e à aplicação instalada que acompanha automaticamente a versão web.
+
+
+## 2026-12-19 — PUB-002 — Integração das zonas AdCash — IMPLEMENTADA
+
+- Adicionada a biblioteca oficial `https://acscdn.com/script/aclib.js` uma única vez no `head`.
+- Criado `public/adcash.js`, que activa os espaços AdCash existentes quando a biblioteca está disponível e volta a detectar espaços quando a navegação interna recria o conteúdo.
+- Zona 300x250 `12575474` associada aos espaços gerais; zona 250x250 `12575374` associada aos dois espaços do Quiz de Sinais.
+- Mantidas as 13 posições previamente aprovadas: início inferior; catálogo superior, entre Exames 27/28 e inferior; planos entre cartões; resultado inferior; revisão superior, antes da Pergunta 1, entre Perguntas 17/18 e inferior; Quiz de Sinais na configuração e resultado; cabeçalho dos leitores Código da Estrada e Sinais de Trânsito.
+- O controlo «Allow adult ads» foi submetido desligado no registo do website. A restrição deve ser confirmada no painel AdCash; a plataforma não altera nem filtra criativos da rede.
+- Teste visual de renderização ainda necessário após publicação. A aplicação instalada acompanha a versão web.
