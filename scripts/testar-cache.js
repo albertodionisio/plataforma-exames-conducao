@@ -18,7 +18,7 @@ for (const [, before, src, after] of scriptTags) {
 const scriptSources = scriptTags.map(match => match[2]);
 assert.match(index, /id="aclib"[^>]*src="https:\/\/acscdn\.com\/script\/aclib\.js"/, "a biblioteca AdCash oficial deve ser carregada uma única vez");
 assert.equal(scriptSources.filter(src => src === "public/adcash.js").length, 1, "o adaptador da primeira zona deve ser carregado uma única vez");
-assert.equal(scriptSources.filter(src => src === "public/adcash-catalogo.js").length, 1, "o adaptador 728x90 deve ser carregado uma única vez");
+assert.equal(scriptSources.filter(src => src === "public/adcash-quiz.js").length, 1, "o adaptador 728x90 do Quiz deve ser carregado uma única vez");
 assert.ok(scriptSources.indexOf("config.js") < scriptSources.indexOf("data/exames/exame1.js"), "configuração deve executar antes dos exames");
 assert.ok(scriptSources.indexOf("data/exames/distribuicao-global.js") < scriptSources.indexOf("app.js"), "distribuição global deve executar antes da aplicação");
 assert.ok(scriptSources.indexOf("firebase-firestore-compat.js") < scriptSources.indexOf("app.js"), "Firebase deve estar disponível antes da aplicação");
@@ -51,7 +51,7 @@ assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do 
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
 assert.ok(shellMatch[1].includes('"/public/ad-policy.js"'), "a política de publicidade deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/adcash.js"'), "o adaptador AdCash inicial deve estar disponível no shell offline");
-assert.ok(shellMatch[1].includes('"/public/adcash-catalogo.js"'), "o adaptador 728x90 deve estar disponível no shell offline");
+assert.ok(shellMatch[1].includes('"/public/adcash-quiz.js"'), "o adaptador 728x90 do Quiz deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/quiz-sinais.js"'), "o motor do Quiz deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/quiz-sinais.css"'), "os estilos do Quiz devem estar disponíveis no shell offline");
 assert.ok(shellMatch[1].includes('"/original/extraido/quizz/quizz-corrigido.json"'), "o banco do Quiz deve estar disponível no shell offline");
