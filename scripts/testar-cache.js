@@ -18,7 +18,6 @@ for (const [, before, src, after] of scriptTags) {
 const scriptSources = scriptTags.map(match => match[2]);
 assert.ok(!index.includes("acscdn.com/script/aclib.js"), "a biblioteca AdCash antiga deve ficar removida até à criação das novas zonas");
 assert.ok(!scriptSources.some(src => /adcash/i.test(src)), "nenhum carregador AdCash deve ser carregado enquanto as zonas são recriadas");
-assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o carregador/markup antigo AdCash");
 assert.ok(scriptSources.indexOf("config.js") < scriptSources.indexOf("data/exames/exame1.js"), "configuração deve executar antes dos exames");
 assert.ok(scriptSources.indexOf("data/exames/distribuicao-global.js") < scriptSources.indexOf("app.js"), "distribuição global deve executar antes da aplicação");
 assert.ok(scriptSources.indexOf("firebase-firestore-compat.js") < scriptSources.indexOf("app.js"), "Firebase deve estar disponível antes da aplicação");
@@ -26,6 +25,7 @@ assert.ok(scriptSources.indexOf("app.js") < scriptSources.indexOf("public/cache-
 
 const vercel = JSON.parse(read("vercel.json"));
 const app = read("app.js");
+assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o carregador/markup antigo AdCash");
 
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
