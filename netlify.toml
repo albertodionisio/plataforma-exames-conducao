@@ -1,0 +1,117 @@
+# Netlify configuration for ESTRADA-JB
+# The application is a static site served from the repository root.
+[build]
+  command = "npm run build"
+  publish = "."
+
+# Firebase Auth helper endpoints
+[[redirects]]
+  from = "/__/auth/*"
+  to = "https://plataforma-exames-conducao.firebaseapp.com/__/auth/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/__/firebase/*"
+  to = "https://plataforma-exames-conducao.firebaseapp.com/__/firebase/:splat"
+  status = 200
+  force = true
+
+# Android Digital Asset Links
+[[redirects]]
+  from = "/.well-known/assetlinks.json"
+  to = "/public/well-known/assetlinks.json"
+  status = 200
+
+# Public reference PDFs
+[[redirects]]
+  from = "/downloads/codigo-da-estrada.pdf"
+  to = "/original/referencia/codigodeestrada.pdf"
+  status = 200
+
+[[redirects]]
+  from = "/downloads/sinais-de-transito.pdf"
+  to = "/original/referencia/sinais.pdf"
+  status = 200
+
+# PDF.js CDN proxies
+[[redirects]]
+  from = "/vendor/pdfjs/*"
+  to = "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/vendor/pdfjs-fallback/*"
+  to = "https://unpkg.com/pdfjs-dist@3.11.174/build/:splat"
+  status = 200
+  force = true
+
+# SPA fallback — keep last so existing files and the routes above take priority.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/service-worker.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Service-Worker-Allowed = "/"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/vendor/pdfjs/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/vendor/pdfjs-fallback/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/original/referencia/*"
+  [headers.values]
+    Content-Type = "application/pdf"
+    Content-Disposition = "inline"
+    X-Content-Type-Options = "nosniff"
+    Cache-Control = "public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/public/documentos/*"
+  [headers.values]
+    Content-Type = "application/pdf"
+    Content-Disposition = "inline"
+    X-Content-Type-Options = "nosniff"
+    Cache-Control = "public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    Content-Type = "application/pdf"
+    Content-Disposition = "attachment"
+    X-Content-Type-Options = "nosniff"
+    Cache-Control = "private, no-store"
+
+[[headers]]
+  for = "/.well-known/assetlinks.json"
+  [headers.values]
+    Content-Type = "application/json"
+    Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/public/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/data/exames/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, stale-while-revalidate=86400"
