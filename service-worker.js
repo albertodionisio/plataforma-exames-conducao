@@ -5,7 +5,7 @@
  * Never cache API, authentication, payment, Firestore or private responses.
  */
 const CACHE_PREFIX = "estrada-static-";
-const CACHE_VERSION = "v7-20261219-ad-reset";
+const CACHE_VERSION = "v8-20261219-ad-policy";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const SHELL = [
   "/",
@@ -17,6 +17,7 @@ const SHELL = [
   "/config.js",
   "/manifest.webmanifest",
   "/public/assinaturas/planos.js",
+  "/public/ad-policy.js",
   "/public/assinaturas/planos.css",
   "/public/quiz-sinais.js",
   "/public/quiz-sinais.css",
