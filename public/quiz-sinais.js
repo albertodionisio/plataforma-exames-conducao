@@ -140,6 +140,10 @@
     });
   }
 
+  function espacoPublicidade(posicao) {
+    return window.ESTRADA_PUBLICIDADE ? window.ESTRADA_PUBLICIDADE.criarSlot(posicao) : "";
+  }
+
   function ecrãInicial(app, mensagem) {
     pararRelogio();
     carregarBanco().then(function (perguntas) {
@@ -160,7 +164,7 @@
             "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Sem limite de tempo</option><option value='30'>30 segundos</option></select>" +
             "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Iniciar quiz</button>" +
           "</div>" +
-          "<aside class='ad-slot ad-slot--display-250x250' data-ad-placement='quiz-configuracao-inferior' data-ad-format='display-250x250' aria-label='Publicidade' hidden></aside>" +
+          espacoPublicidade("quiz-configuracao-inferior") +
           (mensagem ? "<p class='quiz-erro' role='alert'>" + escapar(mensagem) + "</p>" : "") +
         "</section>";
       var select = app.querySelector("#quiz-categoria");
@@ -302,7 +306,7 @@
         "<div><strong>" + estado.semResposta + "</strong><span>Não respondidas</span></div></div>" +
         "<button type='button' class='btn quiz-iniciar' data-quiz-acao='repetir'>Repetir categoria</button>" +
         "<button type='button' class='btn sec quiz-secundario' data-quiz-acao='categorias'>Escolher outra categoria</button>" +
-        "<aside class='ad-slot ad-slot--display-250x250' data-ad-placement='quiz-resultado-inferior' data-ad-format='display-250x250' aria-label='Publicidade' hidden></aside>" +
+        espacoPublicidade("quiz-resultado-inferior") +
         "<a class='quiz-voltar' href='#/exames'>Voltar à plataforma</a>" +
       "</section>";
   }
