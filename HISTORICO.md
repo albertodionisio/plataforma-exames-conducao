@@ -1,10 +1,13 @@
-## 2026-12-19 — PUB-002 — Remoção da integração AdCash anterior e preparação de espaços tipados — PARCIAL
+## 2026-12-19 — PUB-002 — Arquitectura publicitária progressiva por plano — PARCIAL
 
-- Por decisão do proprietário, removidos da `index.html` o carregamento da biblioteca `aclib.js` e a referência ao carregador antigo; o ficheiro `public/adcash.js` foi eliminado. Assim, nenhum script AdCash antigo, banner ou Pop-Under continua a ser executado.
-- Mantidos os espaços publicitários da plataforma, mas desacoplados do fornecedor e identificados por formato: Display 300×250 nas posições gerais/planos, Display 250×250 no Quiz de Sinais e Display 300×100 nos cabeçalhos dos leitores. Cada tipo usa a proporção correspondente; espaços vazios ficam ocultos, sem altura residual.
-- A versão da cache estática foi actualizada para `v7-20261219-ad-reset` para que os dispositivos recebam a remoção dos scripts antigos.
-- A integração fica deliberadamente em pausa até o proprietário recriar as zonas no painel AdCash e fornecer os novos códigos oficiais, um por um. Nenhum ID antigo será reutilizado; o Pop-Under não será reactivado nesta fase.
-
+- Removida a integração anterior AdCash (biblioteca, carregador, IDs e Pop-Under); nenhum script de fornecedor foi reintegrado.
+- Criada `public/ad-policy.js`, política central com 13 posições tipadas: nove Display 300×250, dois Display 300×100 e dois Display 250×250. Os contentores são gerados apenas quando a posição é permitida e permanecem ocultos até existir um criativo real.
+- Escala de publicidade: Free 13 posições; Semanal Básico 9; Semanal Completo 6; Mensal Básico 3; Mensal Completo 0. O Mensal Completo não recebe contentores no DOM, e o layout recompõe-se sem espaços vazios.
+- A autorização de posições depende da subscrição Firebase validada. Durante a leitura ou em caso de falha, os contentores ficam ocultos para não expor publicidade a uma conta paga ainda não confirmada.
+- Ajustadas as posições do Quiz e da página de planos; o Mensal Básico passou a indicar publicidade muito reduzida. Mantidos preços, duração, limites de exames, checkout e credenciais.
+- Dimensões: Display 300×250, 300×100 e 250×250 com proporção preservada e largura limitada ao ecrã; espaços sem criativo não reservam altura.
+- Cache estática passou a `v8-20261219-ad-policy`; adicionados testes `scripts/testar-publicidade.js` e execução no workflow de validação de cache.
+- **Ainda não concluído:** não há zonas nem scripts novos AdCash. O proprietário irá criar as zonas individualmente e fornecer cada código oficial; cada integração será validada antes de avançar para a seguinte.
 ## 2026-12-19 — QUIZ — Feedback sonoro e controlo de som — CONCLUÍDA
 
 - No ecrã inicial do Quiz de Sinais, junto ao título, foi adicionado um controlo compacto de altifalante, sem texto obrigatório nem janela de confirmação. O estado ligado/desligado é indicado pelo próprio ícone e por `aria-pressed`.
