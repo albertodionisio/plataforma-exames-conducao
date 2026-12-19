@@ -5,7 +5,8 @@
   // espaços usam o formato responsivo 300x250.
   var ZONAS = {
     principal: "12575474",
-    quadrado: "12575374"
+    quadrado: "12575374",
+    faixa: "12575502"
   };
   var selector = ".adcash-slot[data-adcash-placement]";
   var tentativas = 0;
@@ -13,26 +14,35 @@
 
   function zonaPara(slot) {
     var posicao = slot.getAttribute("data-adcash-placement") || "";
-    return posicao.indexOf("quiz-") === 0 ? ZONAS.quadrado : ZONAS.principal;
+    if (posicao.indexOf("quiz-") === 0) return ZONAS.quadrado;
+    if (posicao.indexOf("cabecalho") !== -1) return ZONAS.faixa;
+    return ZONAS.principal;
   }
 
   function activar(slot) {
     if (!slot || slot.dataset.adcashEstado || !document.documentElement.contains(slot)) return;
     var zona = zonaPara(slot);
+    if (!slot.id) {
+      var chave = (slot.getAttribute("data-adcash-placement") || "slot")
+        .toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+      slot.id = "adcash-" + chave;
+    }
     slot.dataset.adcashEstado = "a-preparar";
     slot.hidden = false;
     slot.classList.add("adcash-slot-activo");
     var contentor = document.createElement("div");
     contentor.className = "adcash-banner";
     contentor.style.width = "100%";
-    contentor.style.maxWidth = zona === ZONAS.quadrado ? "250px" : "300px";
-    contentor.style.minHeight = zona === ZONAS.quadrado ? "250px" : "250px";
+    contentor.id = slot.id + "-render";
+    contentor.style.width = "100%";
+    contentor.style.maxWidth = zona === ZONAS.quadrado ? "250px" : (zona === ZONAS.faixa ? "728px" : "300px");
+    contentor.style.minHeight = zona === ZONAS.faixa ? "100px" : "250px";
     slot.appendChild(contentor);
     // O script tem de ser inserido num elemento já ligado ao documento;
     // scripts adicionados a contentores desligados podem nunca executar.
     var tag = document.createElement("script");
     tag.type = "text/javascript";
-    tag.text = "aclib.runBanner({zoneId: '" + zona + "'});";
+    tag.text = "aclib.runBanner({zoneId: '" + zona + "', renderIn: '#" + contentor.id + "'});";
     contentor.appendChild(tag);
     slot.dataset.adcashEstado = "activo";
   }
