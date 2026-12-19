@@ -1111,3 +1111,11 @@
 - Mantidas as 13 posições previamente aprovadas: início inferior; catálogo superior, entre Exames 27/28 e inferior; planos entre cartões; resultado inferior; revisão superior, antes da Pergunta 1, entre Perguntas 17/18 e inferior; Quiz de Sinais na configuração e resultado; cabeçalho dos leitores Código da Estrada e Sinais de Trânsito.
 - O controlo «Allow adult ads» foi submetido desligado no registo do website. A restrição deve ser confirmada no painel AdCash; a plataforma não altera nem filtra criativos da rede.
 - Teste visual de renderização ainda necessário após publicação. A aplicação instalada acompanha a versão web.
+
+
+## 2026-12-19 — PUB-002 — Integração da zona Pop-Under AdCash — IMPLEMENTADA
+
+- Por autorização expressa do proprietário, integrada a zona Pop-Under `12575366` em `public/adcash.js`, mantendo as três zonas Display existentes.
+- A chamada oficial `aclib.runPop({ zoneId: "12575366" })` é executada uma única vez por carregamento da página, protegida contra chamadas repetidas durante as navegações internas da aplicação. A biblioteca AdCash existente é reutilizada; não foi duplicada.
+- A decisão anterior de não usar Pop-Under fica substituída pela autorização de 19/12/2026. A entrega efectiva de anúncios continua dependente da aprovação do website e da existência de campanhas elegíveis para o tráfego recebido.
+- Referência de integração: documentação oficial AdCash, que indica a chamada `aclib.runPop` com o Zone ID da zona criada.
