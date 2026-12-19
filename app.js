@@ -322,7 +322,7 @@
     return /^\+258(?:84|85|86|87|88)\d{7}$/.test(telefone) ? telefone : "";
   }
   function autenticarComTelefone(telefone, password, confirmar, nomeProprio, apelido) {
-    fetch(apiUrl("/api/auth/phone", {
+    fetch(apiUrl("/api/auth/phone"), {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       credentials: "same-origin",
@@ -402,7 +402,7 @@
     authFeedback = "A processar...";
     telaAutenticacao();
     if (authMode === "registo") {
-      fetch(apiUrl("/api/auth/email-check", {
+      fetch(apiUrl("/api/auth/email-check"), {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: email })
       }).then(function (response) {
