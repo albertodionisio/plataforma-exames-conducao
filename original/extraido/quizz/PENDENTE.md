@@ -44,8 +44,11 @@ Este ficheiro acompanha o trabalho do Quiz de Sinais extraído do APK original `
 
 ### ETAPA 3 — Feedback sonoro e controlo de som
 
-- **Estado: EM CURSO — ChatGPT — 19/12/2026 08:46 (UTC+02) — ficheiros: `public/quiz-sinais.js`, `public/quiz-sinais.css`, `scripts/testar-quiz-sinais.js`, `original/extraido/quizz/PENDENTE.md`, `HISTORICO.md`, `docs/ESTADO-ATUAL.md` — último sinal: 19/12/2026 08:46 (UTC+02).**
-- Implementar sons distintos e discretos para resposta correcta/incorreta e um controlo simbólico de ligar/desligar som no ecrã inicial, junto ao cabeçalho/configuração. A preferência deve manter-se durante a sessão e entre sessões, sem diálogo de confirmação. Não alterar o comportamento pedagógico nem avançar automaticamente antes do feedback.
+- **Estado: CONCLUÍDA — 19-12-2026.**
+- O ecrã inicial apresenta um botão discreto de altifalante no cabeçalho: ligado por defeito, alterna para silenciado com um toque e guarda a preferência no dispositivo (`localStorage`), sem diálogo de confirmação.
+- O Quiz produz dois tons suaves ascendentes para resposta correcta e dois tons descendentes para resposta incorrecta; o tempo esgotado usa o som de erro. O feedback visual permanece e o avanço continua a depender do toque em «Seguinte»/«Ver resultado».
+- A preferência mantém-se ao longo do quiz, ao escolher outra categoria e em sessões posteriores no mesmo navegador/dispositivo. Se o dispositivo não suportar Web Audio, o feedback visual continua funcional.
+- Corrigida também a comparação visual do feedback para usar o índice da alternativa já baralhada, mantendo coerência com a resposta contabilizada.
 
 ## Regras de preservação
 
