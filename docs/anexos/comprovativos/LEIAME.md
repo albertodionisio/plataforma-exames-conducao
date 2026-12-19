@@ -21,3 +21,16 @@ Capturas de ecrã enviadas pelo dono (Borja) como **comprovativo** do estado rea
 - Nas capturas 03 a 06, o **idioma do modelo está em inglês**: os e-mails de verificação, redefinição de senha e alteração de e-mail saem em inglês. O modelo de verificação por SMS também existe na lista, sem estar aberto.
 - O **nome do remetente não está definido** («não fornecido»); o endereço é o `noreply` do domínio `firebaseapp.com`.
 - Estes pontos descrevem só o que as capturas mostram. Não foram confirmados no Firebase por nenhuma sessão.
+
+## Rede de anúncios: website registado (2026-12-19)
+
+Captura enviada pelo dono (Borja) como comprovativo de que o site foi registado numa rede de anúncios para monetização. **A captura não mostra o nome nem o logótipo da rede**; o separador chama-se «Websites».
+
+| Ficheiro | O que mostra |
+|---|---|
+| `2026-12-19_rede-de-anuncios_website-adicionado.png` | Mensagem «Website - 1680376 is saved successfully!». Lista com 1 website: ID **1680376**, nome **ESTRADA-JB**, endereço `https://plataforma-exames-conducao.vercel.app`, categoria **Business & Finance**, criado em **19/12/2026**. Há ícones de editar e apagar, e um botão «Add Website». |
+
+- O ID 1680376 é o identificador do site na rede de anúncios, não é uma palavra-passe nem uma chave. A captura não tem e-mails, chaves nem dados de pagamento.
+- Esta captura só prova o registo do site. **Não prova** que o site foi aprovado nem que há anúncios a correr: a captura não mostra o estado de aprovação.
+- A categoria escolhida («Business & Finance») é a que consta na captura; não há nenhuma indicação de que seja a mais adequada a um site de exames de condução.
+
