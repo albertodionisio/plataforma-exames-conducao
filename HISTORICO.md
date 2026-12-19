@@ -1,9 +1,17 @@
+## 2026-12-19 — PUB-002 — Segunda zona AdCash Display 728×90 no catálogo — INTEGRAÇÃO TÉCNICA
+
+- Integrada a zona `12576042`, formato Display 728×90, exclusivamente na posição `catalogo-superior` da página de catálogo de exames.
+- Criado `public/adcash-catalogo.js`, separado do adaptador da zona 300×250, usando a biblioteca AdCash já carregada e `aclib.runBanner`.
+- A política central passou a tipar `catalogo-superior` como Display 728×90; a proporção 728:90 é preservada e a largura adapta-se ao contentor disponível.
+- Actualizada a cache estática para `v10-20261219-adcash-catalogo-728x90`, com o novo adaptador no shell offline. Testes e workflow actualizados.
+- **Validação pendente:** confirmar deployment Vercel, apresentação real no catálogo, responsividade e ausência de espaço vazio sem criativo.
+
 ## 2026-12-19 — PUB-002 — Primeira zona AdCash Display 300×250 — INTEGRAÇÃO TÉCNICA
 
 - Recebido o código oficial da zona AdCash Display 300×250, ID `12576058`, associada ao website ESTRADA-JB.
 - Adicionada uma única vez no `head` a biblioteca oficial `https://acscdn.com/script/aclib.js`.
 - Criado `public/adcash.js` para chamar `aclib.runBanner({ zoneId: '12576058' })` exclusivamente no slot `inicio-inferior`, durante a validação individual da primeira zona.
-- O slot permanece condicionado à política da subscrição; a ausência de criativo faz o contentor voltar a ficar oculto. A zona 728×90 `12576042` não foi integrada.
+- O slot permanece condicionado à política da subscrição; a ausência de criativo faz o contentor voltar a ficar oculto. A zona 728×90 `12576042` foi integrada posteriormente em `catalogo-superior`; ver a entrada acima.
 - Actualizada a cache estática para `v9-20261219-adcash-300x250` e incluído o adaptador no shell offline. Testes e workflow actualizados.
 - **Validação pendente:** deployment Vercel e confirmação visual de renderização, dimensão e ausência de espaço vazio quando não existir criativo. Não considerar a entrega de anúncios confirmada antes dessa prova.
 
