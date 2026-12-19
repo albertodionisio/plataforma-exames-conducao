@@ -62,11 +62,27 @@
       "' aria-label='Publicidade' hidden></aside>";
   }
 
+  function actualizarSlot(slot) {
+    if (!slot) return;
+    var permitido = podeMostrar(slot.getAttribute("data-ad-placement"));
+    var temCriativo = !!slot.querySelector("iframe, img, object, embed, video, [data-ad-content]");
+    slot.hidden = !(permitido && temCriativo);
+  }
+
+  function observarContentores() {
+    if (!root.document || !root.document.body || !root.MutationObserver) return;
+    var observador = new root.MutationObserver(function () {
+      root.document.querySelectorAll(".ad-slot").forEach(actualizarSlot);
+    });
+    observador.observe(root.document.body, { childList: true, subtree: true });
+  }
+
   function definirPlano(codigo, estadoPronto) {
     planoActual = normalizarPlano(codigo);
     pronto = estadoPronto === true;
     if (root.document) {
       root.document.documentElement.setAttribute("data-estrada-ad-plan", pronto ? planoActual : "a-validar");
+      root.document.querySelectorAll(".ad-slot").forEach(actualizarSlot);
       root.document.dispatchEvent(new CustomEvent("estrada:ad-policy-updated", {
         detail: { planCode: pronto ? planoActual : null }
       }));
@@ -78,7 +94,9 @@
     definirPlano: definirPlano,
     podeMostrar: podeMostrar,
     criarSlot: criarSlot,
+    actualizarSlot: actualizarSlot,
     obterPlano: function () { return pronto ? planoActual : null; }
   };
   definirPlano("", false);
+  observarContentores();
 })(window);
