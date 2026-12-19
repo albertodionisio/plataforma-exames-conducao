@@ -1,6 +1,11 @@
 (function () {
   "use strict";
 
+  function apiUrl(path) {
+    var base = String(window.ESTRADA_API_BASE_URL || "").replace(/\\/$/, "");
+    return base + path;
+  }
+
   function elemento(tag, classe, texto) {
     var node = document.createElement(tag);
     if (classe) node.className = classe;
@@ -176,7 +181,7 @@
     botao.textContent = "A preparar pagamento...";
     var chaveIdempotencia = obterChaveCheckout(codigo);
     utilizador.getIdToken().then(function (token) {
-      return fetch("/api/payments/create", {
+      return fetch(apiUrl("/api/payments/create", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -226,7 +231,7 @@
       function consultar() {
         tentativas++;
         utilizador.getIdToken().then(function (token) {
-          return fetch("/api/payments/status?transactionId=" + encodeURIComponent(referencia), {
+          return fetch(apiUrl("/api/payments/status?transactionId=" + encodeURIComponent(referencia), {
             headers: { "Authorization": "Bearer " + token }, cache: "no-store"
           });
         }).then(function (resposta) {
