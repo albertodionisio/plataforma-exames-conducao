@@ -377,3 +377,11 @@ A integração principal do Quiz está publicada em Vercel Production READY no c
 - `Validar acompanhamento` run [49984895003](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49984895003) SUCCESS.
 - A execução Firebase revelou uma incompatibilidade externa recente: o Firebase CLI Emulator Suite instalado no CI já exige Java 25, mas o workflow ainda configurava Java 21. O workflow foi actualizado para Temurin 25; `Validar integração Firebase` run [49985263383](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49985263383) SUCCESS, incluindo os testes Authentication e Firestore nos emuladores.
 - Commits de implementação: `a6ec0918` (validador), `89f85c1e` (teste), `30f1b3e8` (JDK 25). A documentação de conclusão foi registada em `HISTORICO.md`.
+
+
+## Adenda — segunda zona AdCash no catálogo (19/12/2026)
+
+- A zona AdCash `12576042` (Display 728×90) foi integrada exclusivamente em `catalogo-superior`, no topo do catálogo de exames, através de `public/adcash-catalogo.js`.
+- A posição `catalogo-superior` passou a usar a proporção 728:90; o adaptador é separado da zona 300×250 do início e reutiliza a biblioteca AdCash já carregada.
+- A cache estática foi actualizada para `v10-20261219-adcash-catalogo-728x90`; o novo adaptador foi incluído no shell e nas validações automatizadas.
+- Os dois anúncios continuam condicionados à política por plano. O slot sem criativo é ocultado após o limite de espera; a renderização real e a adaptação visual em dispositivos continuam por confirmar após o deployment.
