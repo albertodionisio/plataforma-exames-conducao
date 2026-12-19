@@ -11,6 +11,7 @@ on:
       - "public/ad-policy.js"
       - "app.js"
       - "public/quiz-sinais.js"
+      - "public/quiz-sinais.css"
       - "public/assinaturas/planos.js"
       - "config.js"
       - "styles.css"
