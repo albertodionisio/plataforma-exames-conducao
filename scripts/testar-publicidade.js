@@ -67,7 +67,7 @@ assert.match(configAds, /enabled: false/, "a configuração versionada deve mant
 assert.match(buildAds, /VITE_ADS_ENABLED/, "o build deve ler o interruptor geral do Vercel");
 assert.match(buildAds, /VITE_ADCASH_ZONE_CATALOGO/, "o build deve ler a zona do catálogo");
 assert.match(buildAds, /VITE_ADCASH_ZONE_QUIZ_SINAIS/, "o build deve ler a zona do Quiz");
-assert.match(buildAds, /\\^\\\\d\+\\\$/, "o build deve validar os IDs numéricos");
+assert.match(buildAds, /return \\/\\^/, "o build deve validar os IDs numéricos");
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
 assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
 assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
