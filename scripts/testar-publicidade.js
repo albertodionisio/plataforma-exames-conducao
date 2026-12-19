@@ -1,0 +1,54 @@
+"use strict";
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+
+const eventos = [];
+const document = {
+  documentElement: { setAttribute: (nome, valor) => { document.adPlan = valor; } },
+  dispatchEvent: evento => eventos.push(evento)
+};
+class CustomEvent {
+  constructor(type, options) { this.type = type; this.detail = options && options.detail; }
+}
+const window = { document };
+vm.runInNewContext(fs.readFileSync("public/ad-policy.js", "utf8"), {
+  window, CustomEvent
+}, { filename: "public/ad-policy.js" });
+
+const policy = window.ESTRADA_PUBLICIDADE;
+assert.ok(policy, "a política global deve ser exposta");
+assert.equal(policy.obterPlano(), null, "não deve mostrar anúncios enquanto a subscrição está por validar");
+assert.equal(policy.criarSlot("inicio-inferior"), "", "não deve criar slots antes da validação");
+
+const esperados = {
+  free: 13,
+  weekly_basic: 9,
+  weekly_full: 6,
+  monthly_basic: 3,
+  monthly_full: 0
+};
+for (const [plano, quantidade] of Object.entries(esperados)) {
+  policy.definirPlano(plano, true);
+  const autorizadas = Object.keys(policy.posicoes).filter(posicao => policy.podeMostrar(posicao));
+  assert.equal(autorizadas.length, quantidade, plano + " deve ter " + quantidade + " posições");
+  assert.equal(policy.obterPlano(), plano);
+  assert.equal(policy.criarSlot("posicao-inexistente"), "");
+  if (plano === "monthly_full") {
+    for (const posicao of Object.keys(policy.posicoes)) {
+      assert.equal(policy.criarSlot(posicao), "", "Mensal Completo não deve inserir " + posicao);
+    }
+  } else {
+    const slot = policy.criarSlot(autorizadas[0]);
+    assert.match(slot, /class='ad-slot ad-slot--/);
+    assert.match(slot, /hidden><\/aside>$/);
+  }
+}
+policy.definirPlano("plano-desconhecido", true);
+assert.equal(policy.obterPlano(), "free", "código desconhecido deve aplicar política Free");
+assert.equal(eventos.length, 7, "cada mudança de política deve emitir um evento");
+assert.match(fs.readFileSync("index.html", "utf8"), /public\/ad-policy\.js[\s\S]*public\/quiz-sinais\.js/, "a política deve carregar antes do Quiz");
+assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
+assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
+assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
+console.log("Publicidade: 13 posições tipadas; 13/9/6/3/0 posições por plano; Mensal Completo sem contentores. OK.");
