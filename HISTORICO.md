@@ -1,3 +1,10 @@
+## 2026-12-19 — PUB-002 — Remoção da integração AdCash anterior e preparação de espaços tipados — PARCIAL
+
+- Por decisão do proprietário, removidos da `index.html` o carregamento da biblioteca `aclib.js` e a referência ao carregador antigo; o ficheiro `public/adcash.js` foi eliminado. Assim, nenhum script AdCash antigo, banner ou Pop-Under continua a ser executado.
+- Mantidos os espaços publicitários da plataforma, mas desacoplados do fornecedor e identificados por formato: Display 300×250 nas posições gerais/planos, Display 250×250 no Quiz de Sinais e Display 300×100 nos cabeçalhos dos leitores. Cada tipo usa a proporção correspondente; espaços vazios ficam ocultos, sem altura residual.
+- A versão da cache estática foi actualizada para `v7-20261219-ad-reset` para que os dispositivos recebam a remoção dos scripts antigos.
+- A integração fica deliberadamente em pausa até o proprietário recriar as zonas no painel AdCash e fornecer os novos códigos oficiais, um por um. Nenhum ID antigo será reutilizado; o Pop-Under não será reactivado nesta fase.
+
 ## 2026-12-19 — QUIZ — Feedback sonoro e controlo de som — CONCLUÍDA
 
 - No ecrã inicial do Quiz de Sinais, junto ao título, foi adicionado um controlo compacto de altifalante, sem texto obrigatório nem janela de confirmação. O estado ligado/desligado é indicado pelo próprio ícone e por `aria-pressed`.
