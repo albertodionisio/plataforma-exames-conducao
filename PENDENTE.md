@@ -19,7 +19,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Estas verificações não são tarefas para executar agora nem bloqueiam a compilação. Não efectuar pagamentos Live nem alterar preços/credenciais.
 
 ## PUB-002 — integração publicitária AdCash
-- Estado: EM CURSO — ChatGPT-1 — 19/12/2026 — último sinal: 19/12/2026. A arquitectura e a política progressiva por plano estão implementadas na `main`; a integração dos scripts AdCash continua deliberadamente por fazer até o proprietário criar e fornecer cada zona.
+- Estado: LIVRE — 19/12/2026. A arquitectura e a política progressiva por plano estão implementadas e publicadas no GitHub; a integração dos scripts AdCash continua deliberadamente por fazer até o proprietário criar e fornecer cada zona.
+- Parcial: implementadas 13 posições tipadas e a escala 13/9/6/3/0; testes dedicados da política e do cache passaram. Falta a confirmação do deployment Vercel e, depois, a integração individual dos códigos novos que o proprietário enviar.
 - Estrutura implementada: 13 posições tipadas — Display 300×250 (nove posições gerais, catálogo, planos, resultado e revisão), Display 300×100 (cabeçalhos dos dois leitores) e Display 250×250 (configuração e resultado do Quiz de Sinais). Cada espaço usa a dimensão exacta do formato, adapta a largura ao ecrã sem deformar a proporção e fica oculto/sem altura enquanto não existir criativo.
 - Política: Free = 13 posições; Semanal Básico = 9; Semanal Completo = 6; Mensal Básico = 3; Mensal Completo = 0. O Mensal Completo não recebe sequer contentores publicitários no DOM, para que o conteúdo ocupe o espaço normalmente. O estado da subscrição é validado antes de autorizar posições; durante a validação ou falha de leitura, os espaços ficam ocultos.
 - Scripts AdCash, biblioteca externa, IDs de zona e Pop-Under continuam ausentes. Não integrar nem reactivar nenhum até receber o código original completo de cada nova zona.
