@@ -4,7 +4,6 @@
   // PUB-002: política central de posições publicitárias. Não carrega scripts de
   // fornecedores nem cria pedidos de anúncios; apenas autoriza os contentores.
   var POSICOES = {
-    "inicio-inferior": "display-300x250",
     "catalogo-superior": "display-300x250",
     "quiz-sinais-superior": "display-728x90",
     "catalogo-entre-exames": "display-300x250",
