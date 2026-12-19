@@ -1,3 +1,10 @@
+## Adenda — reinício controlado da integração AdCash (19/12/2026)
+
+- Por decisão do proprietário, a integração AdCash anterior foi removida da versão web: `index.html` já não carrega `https://acscdn.com/script/aclib.js` nem `public/adcash.js`; o carregador `public/adcash.js` foi eliminado. As zonas e IDs antigos, incluindo o Pop-Under, deixaram de ser chamados.
+- Os espaços reservados permanecem desacoplados da rede e tipados por dimensão: Display 300×250 (posições gerais e planos), Display 250×250 (Quiz de Sinais) e Display 300×100 (cabeçalhos dos leitores). A dimensão é proporcional e específica; o espaço vazio fica oculto e não acrescenta altura desnecessária.
+- Cache estática actualizada para `v7-20261219-ad-reset` para propagar a remoção aos utilizadores web e à aplicação instalada/TWA.
+- Próxima etapa: aguardar a recriação das zonas pelo proprietário e receber os códigos oficiais individualmente. Só depois associar cada tag ao seu contentor correspondente e validar o tamanho real no browser. Nenhuma zona antiga está activa no código.
+
 ## Adenda — integração da quarta zona AdCash (19/12/2026)
 
 - Por autorização expressa do proprietário, a zona Pop-Under `12575366` foi integrada em `public/adcash.js` com `aclib.runPop`, reutilizando a biblioteca AdCash já carregada no `head`. A chamada fica protegida para ocorrer uma única vez por carregamento da página, sem repetição nas navegações internas da aplicação.
