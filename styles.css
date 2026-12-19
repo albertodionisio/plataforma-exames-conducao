@@ -891,10 +891,11 @@ body:has(#app > .estado) main#app{
 
 
 /* PUB-002 — espaços tipados por formato; ficam ocultos até existir uma zona AdCash válida. */
-.ad-slot{box-sizing:border-box;display:flex;justify-content:center;align-items:center;flex:0 0 auto;margin:16px auto;clear:both;overflow:hidden;text-align:center}
-.ad-slot[hidden]{display:none!important}
-.ad-slot--display-300x250{width:min(300px,100%);aspect-ratio:6/5}
-.ad-slot--display-250x250{width:min(250px,100%);aspect-ratio:1/1}
-.ad-slot--display-300x100{width:min(300px,100%);aspect-ratio:3/1}
-.documento-pagina>.ad-slot{margin:0 auto 12px}
+.ad-slot{box-sizing:border-box;display:flex;justify-content:center;align-items:center;flex:0 0 auto;margin:12px auto;clear:both;overflow:hidden;text-align:center;contain:layout paint}
+.ad-slot[hidden],.ad-slot:empty{display:none!important}
+.ad-slot--display-300x250{width:min(300px,100%);height:auto;aspect-ratio:300/250}
+.ad-slot--display-250x250{width:min(250px,100%);height:auto;aspect-ratio:1/1}
+.ad-slot--display-300x100{width:min(300px,100%);height:auto;aspect-ratio:3/1}
+.ad-slot iframe,.ad-slot img{display:block;max-width:100%;max-height:100%;margin:auto}
+.documento-pagina>.ad-slot{margin:0 auto 10px}
 .grelha>.ad-slot{grid-column:1/-1}
