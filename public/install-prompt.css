@@ -1,6 +1,6 @@
 .estrada-install-overlay{position:fixed;inset:0;z-index:5000;display:none;align-items:flex-end;justify-content:center;padding:12px 12px calc(76px + env(safe-area-inset-bottom));background:rgba(20,40,75,.12);font-family:Georgia,"Times New Roman",serif}
 .estrada-install-overlay.is-visible{display:flex}
-.estrada-install-card{position:relative;width:min(100%,420px);padding:14px 16px 10px;background:#faf6ec;color:#1d2433;border:1px solid #e3dccb;border-top:3px solid #b8924a;border-radius:12px;box-shadow:0 8px 24px rgba(20,40,75,.2);animation:estrada-install-rise .24s ease-out}
+.estrada-install-card{position:relative;width:min(100%,420px);padding:14px 16px 10px;background:#faf6ec;color:#1d2433;border:1px solid #e3dccb;border-top:0;border-radius:12px;box-shadow:0 8px 24px rgba(20,40,75,.2);animation:estrada-install-rise .24s ease-out}
 .estrada-install-close{position:absolute;top:6px;right:8px;width:28px;height:28px;border:0;background:transparent;color:#6b7280;font-size:22px;line-height:1;cursor:pointer}
 .estrada-install-heading{display:flex;align-items:center;gap:12px;padding:0 26px 10px 0}
 .estrada-install-icon{width:44px;height:44px;flex:0 0 44px;object-fit:contain;border-radius:11px}
