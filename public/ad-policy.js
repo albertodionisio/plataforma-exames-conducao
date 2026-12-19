@@ -5,7 +5,7 @@
   // fornecedores nem cria pedidos de anúncios; apenas autoriza os contentores.
   var POSICOES = {
     "inicio-inferior": "display-300x250",
-    "catalogo-superior": "display-300x250",
+    "catalogo-superior": "display-728x90",
     "catalogo-entre-exames": "display-300x250",
     "catalogo-inferior": "display-300x250",
     "planos-entre-cartoes": "display-300x250",
