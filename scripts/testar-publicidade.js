@@ -6,7 +6,8 @@ const vm = require("node:vm");
 const eventos = [];
 const document = {
   documentElement: { setAttribute: (nome, valor) => { document.adPlan = valor; } },
-  dispatchEvent: evento => eventos.push(evento)
+  dispatchEvent: evento => eventos.push(evento),
+  querySelectorAll: () => []
 };
 class CustomEvent {
   constructor(type, options) { this.type = type; this.detail = options && options.detail; }
