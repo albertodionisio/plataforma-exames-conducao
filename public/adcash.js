@@ -35,7 +35,7 @@
     contentor.style.width = "100%";
     contentor.id = slot.id + "-render";
     contentor.style.width = "100%";
-    contentor.style.maxWidth = zona === ZONAS.quadrado ? "250px" : (zona === ZONAS.faixa ? "728px" : "300px");
+    contentor.style.maxWidth = "300px";
     contentor.style.minHeight = zona === ZONAS.faixa ? "100px" : "250px";
     slot.appendChild(contentor);
     // O script tem de ser inserido num elemento já ligado ao documento;
