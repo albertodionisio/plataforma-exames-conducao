@@ -1,3 +1,11 @@
+## 2026-12-19 — PUB-002 — Reposicionamento das duas zonas AdCash — IMPLEMENTAÇÃO TÉCNICA
+
+- Por indicação do proprietário, removida a zona 300×250 `12576058` da página inicial e movida para o topo do catálogo de exames, antes do título «Exames».
+- Movida a zona 728×90 `12576042` do catálogo para o ecrã inicial do Quiz de Sinais, depois do cabeçalho e antes da configuração da categoria e do temporizador.
+- Criado `public/adcash-quiz.js` para chamar exclusivamente a zona `12576042` em `quiz-sinais-superior`; `public/adcash.js` chama a zona `12576058` em `catalogo-superior`.
+- Actualizada a política por plano, o Service Worker/cache, os testes e o workflow. Mantida a escala 13/9/6/3/0; Mensal Completo continua sem anúncios e sem espaços reservados.
+- **Validação pendente:** confirmar que ambos os criativos são realmente servidos pela AdCash e verificar tamanho e responsividade no dispositivo.
+
 ## 2026-12-19 — PUB-002 — Segunda zona AdCash Display 728×90 no catálogo — INTEGRAÇÃO TÉCNICA
 
 - Integrada a zona `12576042`, formato Display 728×90, exclusivamente na posição `catalogo-superior` da página de catálogo de exames.
