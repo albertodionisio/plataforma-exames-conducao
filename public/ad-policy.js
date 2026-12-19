@@ -66,7 +66,8 @@
     if (!slot) return;
     var permitido = podeMostrar(slot.getAttribute("data-ad-placement"));
     var temCriativo = !!slot.querySelector("iframe, img, object, embed, video, [data-ad-content]");
-    slot.hidden = !(permitido && temCriativo);
+    var pedidoEmCurso = slot.getAttribute("data-ad-request-started") === "true";
+    slot.hidden = !(permitido && (temCriativo || pedidoEmCurso));
   }
 
   function observarContentores() {
