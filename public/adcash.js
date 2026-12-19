@@ -1,0 +1,66 @@
+(function (root) {
+  "use strict";
+
+  // PUB-002: primeira zona AdCash 300x250. Associada apenas ao espaço
+  // inicio-inferior durante a validação individual do formato.
+  var ZONE_ID = "12576058";
+  var POSICAO = "inicio-inferior";
+  var LIMITE_ESPERA_MS = 12000;
+  var observer = null;
+
+  function temCriativo(slot) {
+    return !!slot.querySelector("iframe, img, object, embed, video, [data-ad-content]");
+  }
+
+  function actualizar() {
+    var policy = root.ESTRADA_PUBLICIDADE;
+    if (!policy || !policy.podeMostrar(POSICAO)) return;
+    var slot = root.document.getElementById("publicidade-inicio-inferior");
+    if (!slot || slot.getAttribute("data-adcash-started") === "true") return;
+    if (!root.aclib || typeof root.aclib.runBanner !== "function") return;
+
+    slot.setAttribute("data-adcash-started", "true");
+    slot.setAttribute("data-ad-request-started", "true");
+    slot.hidden = false;
+
+    var tag = root.document.createElement("script");
+    tag.type = "text/javascript";
+    tag.text = "window.aclib.runBanner({ zoneId: '" + ZONE_ID + "' });";
+    slot.appendChild(tag);
+
+    root.setTimeout(function () {
+      if (!temCriativo(slot)) {
+        slot.removeAttribute("data-ad-request-started");
+        slot.hidden = true;
+      }
+    }, LIMITE_ESPERA_MS);
+  }
+
+  function observarCriativo() {
+    if (observer || !root.MutationObserver || !root.document.body) return;
+    observer = new root.MutationObserver(function () {
+      var slot = root.document.getElementById("publicidade-inicio-inferior");
+      if (slot && temCriativo(slot)) {
+        slot.setAttribute("data-ad-filled", "true");
+        slot.removeAttribute("data-ad-request-started");
+        slot.hidden = false;
+      }
+      actualizar();
+    });
+    observer.observe(root.document.body, { childList: true, subtree: true });
+  }
+
+  function iniciar() {
+    observarCriativo();
+    actualizar();
+    root.document.addEventListener("estrada:ad-policy-updated", actualizar);
+    var biblioteca = root.document.getElementById("aclib");
+    if (biblioteca) biblioteca.addEventListener("load", actualizar);
+  }
+
+  if (root.document.readyState === "loading") {
+    root.document.addEventListener("DOMContentLoaded", iniciar, { once: true });
+  } else {
+    iniciar();
+  }
+})(window);
