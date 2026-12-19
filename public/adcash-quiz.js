@@ -23,10 +23,20 @@
     slot.setAttribute("data-ad-request-started", "true");
     slot.hidden = false;
 
-    var tag = root.document.createElement("script");
-    tag.type = "text/javascript";
-    tag.text = "window.aclib.runBanner({ zoneId: '" + zoneId + "' });";
-    slot.appendChild(tag);
+    try {
+      root.aclib.runBanner({
+        zoneId: zoneId,
+        renderIn: "#publicidade-quiz-sinais-superior"
+      });
+    } catch (error) {
+      slot.removeAttribute("data-adcash-started");
+      slot.removeAttribute("data-ad-request-started");
+      slot.hidden = true;
+      if (root.console && typeof root.console.error === "function") {
+        root.console.error("Falha ao iniciar o anúncio AdCash do Quiz de Sinais:", error);
+      }
+      return;
+    }
 
     root.setTimeout(function () {
       if (!temCriativo(slot)) {
