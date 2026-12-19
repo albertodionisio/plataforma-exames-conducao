@@ -16,8 +16,8 @@ for (const [, before, src, after] of scriptTags) {
   if (!/\basync\b/.test(attrs)) assert.match(attrs, /\bdefer\b/, src + " deve usar defer para não bloquear o parser");
 }
 const scriptSources = scriptTags.map(match => match[2]);
-assert.ok(!index.includes("acscdn.com/script/aclib.js"), "a biblioteca AdCash antiga deve ficar removida até à criação das novas zonas");
-assert.ok(!scriptSources.some(src => /adcash/i.test(src)), "nenhum carregador AdCash deve ser carregado enquanto as zonas são recriadas");
+assert.match(index, /id="aclib"[^>]*src="https:\/\/acscdn\.com\/script\/aclib\.js"/, "a biblioteca AdCash oficial deve ser carregada uma única vez");
+assert.equal(scriptSources.filter(src => src === "public/adcash.js").length, 1, "o adaptador da zona deve ser carregado uma única vez");
 assert.ok(scriptSources.indexOf("config.js") < scriptSources.indexOf("data/exames/exame1.js"), "configuração deve executar antes dos exames");
 assert.ok(scriptSources.indexOf("data/exames/distribuicao-global.js") < scriptSources.indexOf("app.js"), "distribuição global deve executar antes da aplicação");
 assert.ok(scriptSources.indexOf("firebase-firestore-compat.js") < scriptSources.indexOf("app.js"), "Firebase deve estar disponível antes da aplicação");
@@ -29,8 +29,8 @@ const estilos = read("styles.css");
 const estilosQuiz = read("public/quiz-sinais.css");
 const quiz = read("public/quiz-sinais.js");
 const planos = read("public/assinaturas/planos.js");
-assert.ok(!index.includes("acscdn.com/script/aclib.js"), "a biblioteca AdCash antiga deve ficar removida até à criação das novas zonas");
-assert.ok(!scriptSources.some(src => /adcash/i.test(src)), "nenhum carregador AdCash deve ser carregado enquanto as zonas são recriadas");
+assert.match(index, /id="aclib"[^>]*src="https:\/\/acscdn\.com\/script\/aclib\.js"/, "a biblioteca AdCash oficial deve ser carregada uma única vez");
+assert.equal(scriptSources.filter(src => src === "public/adcash.js").length, 1, "o adaptador da zona deve ser carregado uma única vez");
 assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o markup antigo AdCash");
 assert.ok(!quiz.includes("adcash-slot") && !planos.includes("adcash-slot"), "Quiz e planos não devem manter o markup antigo AdCash");
 assert.match(estilos, /\.ad-slot--display-300x250\{[^}]*aspect-ratio:(?:6\/5|300\/250)/, "o rectângulo 300×250 deve reservar a proporção exacta");
