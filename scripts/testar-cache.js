@@ -32,7 +32,7 @@ assert.ok(!index.includes("acscdn.com/script/aclib.js"), "a biblioteca AdCash an
 assert.ok(!scriptSources.some(src => /adcash/i.test(src)), "nenhum carregador AdCash deve ser carregado enquanto as zonas são recriadas");
 assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o markup antigo AdCash");
 assert.ok(!quiz.includes("adcash-slot") && !planos.includes("adcash-slot"), "Quiz e planos não devem manter o markup antigo AdCash");
-assert.match(estilos, /\.ad-slot--display-300x250\{[^}]*aspect-ratio:6\/5/, "o rectângulo 300×250 deve reservar a proporção exacta");
+assert.match(estilos, /\.ad-slot--display-300x250\{[^}]*aspect-ratio:(?:6\/5|300\/250)/, "o rectângulo 300×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-250x250\{[^}]*aspect-ratio:1\/1/, "o quadrado 250×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-300x100\{[^}]*aspect-ratio:3\/1/, "a faixa 300×100 deve reservar a proporção exacta");
 
