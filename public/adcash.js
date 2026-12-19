@@ -47,9 +47,23 @@
     slot.dataset.adcashEstado = "activo";
   }
 
+  function iniciarPopUnder() {
+    if (window.__estradaAdcashPopUnderTentado) return;
+    if (!window.aclib || typeof window.aclib.runPop !== "function") return;
+    // A zona Pop-Under é global: não a voltar a executar em cada navegação SPA
+    // nem em cada mutação do DOM.
+    window.__estradaAdcashPopUnderTentado = true;
+    try {
+      window.aclib.runPop({ zoneId: "12575366" });
+    } catch (erro) {
+      console.warn("[ESTRADA-JB] Não foi possível iniciar a zona AdCash Pop-Under.", erro);
+    }
+  }
+
   function procurar() {
     if (!window.aclib || typeof window.aclib.runBanner !== "function") return false;
     document.querySelectorAll(selector).forEach(activar);
+    iniciarPopUnder();
     return true;
   }
 
