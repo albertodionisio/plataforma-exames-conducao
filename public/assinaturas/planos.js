@@ -14,7 +14,7 @@
       "Acesso aos Exames 1–" + quantidade : "Acesso conforme o plano";
     return [
       { titulo: plano.exames + " exames", detalhe: faixa },
-      { titulo: plano.anuncios === "Sim" ? "Com publicidade" : plano.anuncios === "Reduzida" ? "Publicidade reduzida" : "Sem anúncios", detalhe: "Condição durante a validade" },
+      { titulo: plano.anuncios === "Sim" ? "Publicidade em todas as posições" : plano.anuncios === "Reduzida" ? "Publicidade reduzida" : plano.anuncios === "Muito reduzida" ? "Publicidade muito reduzida" : "Sem anúncios", detalhe: "Condição durante a validade" },
       { titulo: plano.suporte === "Prioritário" ? "Atendimento prioritário" : "Atendimento normal", detalhe: "Apoio ao utilizador" },
       { titulo: plano.validade === "Sem limite" ? "Acesso sem limite de tempo" : "Válido por " + plano.validade, detalhe: "Tentativas ilimitadas nos exames disponíveis" }
     ];
@@ -379,13 +379,13 @@
       cartao.appendChild(lista);
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
-      if (indice === 2) {
-        var espacoAnuncio = elemento("aside", "ad-slot ad-slot--display-300x250");
-        espacoAnuncio.setAttribute("data-ad-placement", "planos-entre-cartoes");
-        espacoAnuncio.setAttribute("data-ad-format", "display-300x250");
-        espacoAnuncio.setAttribute("aria-label", "Publicidade");
-        espacoAnuncio.hidden = true;
-        grupo.appendChild(espacoAnuncio);
+      if (indice === 2 && window.ESTRADA_PUBLICIDADE) {
+        var htmlPublicidade = window.ESTRADA_PUBLICIDADE.criarSlot("planos-entre-cartoes");
+        if (htmlPublicidade) {
+          var contentorPublicidade = document.createElement("div");
+          contentorPublicidade.innerHTML = htmlPublicidade;
+          if (contentorPublicidade.firstElementChild) grupo.appendChild(contentorPublicidade.firstElementChild);
+        }
       }
     });
 
@@ -405,6 +405,9 @@
   }
 
   window.renderizarPlanosEstrada = renderizar;
+  window.addEventListener("estrada:ad-policy-updated", function () {
+    if (document.getElementById("assinaturas-app")) renderizar();
+  });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderizar);
   else renderizar();
 })();
