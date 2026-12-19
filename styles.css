@@ -890,14 +890,11 @@ body:has(#app > .estado) main#app{
 
 
 
-/* PUB-002 — espaços AdCash preparados; permanecem ocultos até receberem os códigos oficiais das zonas. */
-.adcash-slot{width:100%;max-width:100%;min-height:90px;margin:20px auto;clear:both;overflow:hidden;text-align:center}
-.adcash-slot[hidden]{display:none!important}
-.documento-pagina>.adcash-slot{max-width:100%;margin:0 auto 12px}
-.grelha>.adcash-slot{grid-column:1/-1}
-
-/* PUB-002 — banners AdCash oficiais: dimensões compactas e sem overflow horizontal. */
-.adcash-slot:not([hidden]){display:flex;justify-content:center;align-items:center;width:100%;max-width:100%;min-height:250px;margin:20px auto;clear:both;overflow:hidden;text-align:center}
-.adcash-slot[hidden]{display:none!important}
-.adcash-banner{display:block;width:100%;max-width:300px;min-height:250px;margin:0 auto;overflow:hidden}
-.adcash-slot[data-adcash-placement^="quiz-"] .adcash-banner{max-width:250px}
+/* PUB-002 — espaços tipados por formato; ficam ocultos até existir uma zona AdCash válida. */
+.ad-slot{box-sizing:border-box;display:flex;justify-content:center;align-items:center;flex:0 0 auto;margin:16px auto;clear:both;overflow:hidden;text-align:center}
+.ad-slot[hidden]{display:none!important}
+.ad-slot--display-300x250{width:min(300px,100%);aspect-ratio:6/5}
+.ad-slot--display-250x250{width:min(250px,100%);aspect-ratio:1/1}
+.ad-slot--display-300x100{width:min(300px,100%);aspect-ratio:3/1}
+.documento-pagina>.ad-slot{margin:0 auto 12px}
+.grelha>.ad-slot{grid-column:1/-1}
