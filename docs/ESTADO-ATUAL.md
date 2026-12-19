@@ -1,3 +1,9 @@
+## Adenda — integração da quarta zona AdCash (19/12/2026)
+
+- Por autorização expressa do proprietário, a zona Pop-Under `12575366` foi integrada em `public/adcash.js` com `aclib.runPop`, reutilizando a biblioteca AdCash já carregada no `head`. A chamada fica protegida para ocorrer uma única vez por carregamento da página, sem repetição nas navegações internas da aplicação.
+- Mantidos os três formatos Display já integrados: 300x250 (`12575474`), 250x250 (`12575374`) e 300x100 (`12575502`). A aplicação instalada/TWA recebe a alteração através da versão web.
+- A integração técnica foi confirmada no GitHub. A publicação e a entrega real de anúncios dependem do deployment Vercel, da aprovação do website AdCash e da disponibilidade de campanhas elegíveis para o tráfego em Moçambique; estes pontos não são presumidos como concluídos.
+
 ## Adenda — Quiz de Sinais: feedback sonoro e controlo de som (19/12/2026)
 
 - Implementado na `main` um controlo discreto de altifalante no cabeçalho do ecrã inicial do Quiz de Sinais. O som começa ligado; o utilizador pode silenciar/activar com um toque, sem janela de confirmação. A preferência fica guardada localmente entre sessões no mesmo dispositivo.
