@@ -1,3 +1,11 @@
+## 2026-12-19 — PUB-002 — Configuração AdCash por variáveis Vercel — IMPLEMENTAÇÃO TÉCNICA
+
+- Criadas no projecto Vercel as variáveis públicas `VITE_ADS_ENABLED`, `VITE_ADCASH_ZONE_CATALOGO` e `VITE_ADCASH_ZONE_QUIZ_SINAIS`, aplicadas a Production, Preview e Development. Valores correspondem às duas zonas já aprovadas; não foram consultados nem alterados segredos.
+- Como a ESTRADA-JB é servida como frontend estático e não usa Vite no processo de compilação, foi criado `scripts/build-publicidade.js` para ler as variáveis no build e gerar `public/adcash-config.js`. `vercel.json` executa `npm run build`.
+- Os adaptadores deixaram de guardar IDs no código: usam a configuração gerada e respeitam `VITE_ADS_ENABLED`. Corrigida também a observação do contentor de cada anúncio, para cada adapter vigiar o seu próprio slot.
+- A cache foi actualizada para `v12-20261219-adcash-env` e os testes/workflow foram ajustados.
+- **Validação ainda pendente:** resultado dos workflows, deployment Vercel READY e confirmação visual de ambos os criativos no catálogo e no Quiz de Sinais.
+
 ## 2026-12-19 — PUB-002 — Reposicionamento das duas zonas AdCash — IMPLEMENTAÇÃO TÉCNICA
 
 - Por indicação do proprietário, removida a zona 300×250 `12576058` da página inicial e movida para o topo do catálogo de exames, antes do título «Exames».
