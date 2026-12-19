@@ -16,6 +16,9 @@ for (const [, before, src, after] of scriptTags) {
   if (!/\basync\b/.test(attrs)) assert.match(attrs, /\bdefer\b/, src + " deve usar defer para não bloquear o parser");
 }
 const scriptSources = scriptTags.map(match => match[2]);
+assert.ok(!index.includes("acscdn.com/script/aclib.js"), "a biblioteca AdCash antiga deve ficar removida até à criação das novas zonas");
+assert.ok(!scriptSources.some(src => /adcash/i.test(src)), "nenhum carregador AdCash deve ser carregado enquanto as zonas são recriadas");
+assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o carregador/markup antigo AdCash");
 assert.ok(scriptSources.indexOf("config.js") < scriptSources.indexOf("data/exames/exame1.js"), "configuração deve executar antes dos exames");
 assert.ok(scriptSources.indexOf("data/exames/distribuicao-global.js") < scriptSources.indexOf("app.js"), "distribuição global deve executar antes da aplicação");
 assert.ok(scriptSources.indexOf("firebase-firestore-compat.js") < scriptSources.indexOf("app.js"), "Firebase deve estar disponível antes da aplicação");
@@ -27,7 +30,7 @@ const app = read("app.js");
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v6-20261218-ads"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v7-20261219-ad-reset"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
