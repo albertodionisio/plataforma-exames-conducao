@@ -111,6 +111,8 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../public/assinaturas/p
 const planos = window.APP.planos;
 assert.equal(planos.find((plano) => plano.nome === "Semanal Completo").exames, "51", "O Semanal Completo deve anunciar acesso aos 51 exames");
 assert.equal(planos.find((plano) => plano.nome === "Mensal Completo").exames, "51", "O Mensal Completo deve anunciar acesso aos 51 exames");
+assert.equal(planos.find((plano) => plano.nome === "Mensal Básico").anuncios, "Muito reduzida", "O Mensal Básico deve manter publicidade muito reduzida");
+assert.equal(planos.find((plano) => plano.nome === "Mensal Completo").anuncios, "Sem anúncios", "Só o Mensal Completo deve eliminar toda a publicidade");
 const cartoes = raiz.querySelectorAll(".plano-cartao");
 assert.equal(cartoes.length, 5, "devem ser apresentados os cinco planos definidos em config.js");
 assert.equal(typeof window.renderizarPlanosEstrada, "function", "o componente deve expor a função de renderização");
@@ -121,7 +123,7 @@ for (const plano of planos) {
   assert.ok(texto.includes(plano.nome), "falta o plano " + plano.nome);
   assert.ok(texto.includes(plano.preco), "falta o preço de " + plano.nome);
 }
-for (const beneficio of ["Com publicidade", "Publicidade reduzida", "Sem anúncios", "Atendimento prioritário", "Acesso sem limite de tempo", "Válido por 30 dias"]) {
+for (const beneficio of ["Publicidade em todas as posições", "Publicidade reduzida", "Publicidade muito reduzida", "Sem anúncios", "Atendimento prioritário", "Acesso sem limite de tempo", "Válido por 30 dias"]) {
   assert.ok(texto.includes(beneficio), "falta o benefício " + beneficio);
 }
 for (const cartao of cartoes) {
