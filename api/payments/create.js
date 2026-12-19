@@ -70,7 +70,7 @@ module.exports = async function createPayment(req, res) {
         external_reference: externalReference,
         return_url: origin + "/?payment=" + encodeURIComponent(requestId) + "#/planos",
         cancel_url: origin + "/?payment=" + encodeURIComponent(requestId) + "#/planos",
-        callback_url: origin + "/api/payments/callback"
+        callback_url: String(process.env.EPAY_CALLBACK_BASE_URL || "").replace(/\/$/, "") + "/api/payments/callback"
       })
     });
     if (!payment || !payment.id || !payment.payment_url) throw new Error("Resposta incompleta da ePay.");
