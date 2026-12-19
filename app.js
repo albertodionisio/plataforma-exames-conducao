@@ -898,9 +898,15 @@
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
     inicio();
   }
-  function espacoAdCash(posicao) {
+  function formatoPublicidade(posicao) {
+    if (String(posicao || "").indexOf("quiz-") === 0) return "display-250x250";
+    if (String(posicao || "").indexOf("cabecalho") !== -1) return "display-300x100";
+    return "display-300x250";
+  }
+  function espacoPublicidade(posicao) {
     var chave = String(posicao || "slot").toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
-    return "<aside id='adcash-" + chave + "' class='adcash-slot' data-adcash-placement='" + esc(posicao) + "' aria-label='Publicidade' hidden></aside>";
+    var formato = formatoPublicidade(posicao);
+    return "<aside id='publicidade-" + chave + "' class='ad-slot ad-slot--" + formato + "' data-ad-placement='" + esc(posicao) + "' data-ad-format='" + formato + "' aria-label='Publicidade' hidden></aside>";
   }
   function inicio() {
     var h = historico(), ult = h.length ?
@@ -911,11 +917,11 @@
       "<p>Acede a " + esc(A.totalExames) + " exames, cada um com " +
       esc(A.perguntasPorExame) + " perguntas.</p>" +
       "<p><a class='btn' href='#/exames'>Ver exames</a> " +
-      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + espacoAdCash("inicio-inferior");
+      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + espacoPublicidade("inicio-inferior");
 
   }
   function catalogo() {
-    var html = espacoAdCash("catalogo-superior") + "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
+    var html = espacoPublicidade("catalogo-superior") + "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
       " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p><div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
       var pronto = Array.isArray(EX[n]), livre = pronto && temAcesso(n);
@@ -927,9 +933,9 @@
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
-      if (n === 27) html += espacoAdCash("catalogo-entre-exames");
+      if (n === 27) html += espacoPublicidade("catalogo-entre-exames");
     }
-    app.innerHTML = html + "</div>" + espacoAdCash("catalogo-inferior");
+    app.innerHTML = html + "</div>" + espacoPublicidade("catalogo-inferior");
   }
   function planos() {
     app.innerHTML = "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>";
@@ -1004,7 +1010,7 @@
             "<svg viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path d='M12 3v12m-5-5 5 5 5-5M4 19v2h16v-2'/></svg>" +
           "</button>" +
         "</header>" +
-        espacoAdCash(ficheiro === "sinais.pdf" ? "sinais-transito-cabecalho" : "codigo-estrada-cabecalho") +
+        espacoPublicidade(ficheiro === "sinais.pdf" ? "sinais-transito-cabecalho" : "codigo-estrada-cabecalho") +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
         
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
@@ -1366,7 +1372,7 @@
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    h += acoesResultado(r.n, false) + espacoAdCash("resultado-exame-inferior");
+    h += acoesResultado(r.n, false) + espacoPublicidade("resultado-exame-inferior");
     app.innerHTML = h;
   }
   function acoesResultado(numeroExame, revisao) {
@@ -1385,9 +1391,9 @@
     var h = acoesResultado(estado.n, true) +
       "<h1>Revisão do exame " + estado.n + "</h1>" +
       "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>" +
-      espacoAdCash("revisao-exame-superior");
+      espacoPublicidade("revisao-exame-superior");
     estado.Q.forEach(function (q, i) {
-      if (i === 17) h += espacoAdCash("revisao-entre-perguntas");
+      if (i === 17) h += espacoPublicidade("revisao-entre-perguntas");
       var sel = estado.res.respostas[i], acertou = sel === q.correta;
       h += "<article class='card revisao-pergunta'><h2>Pergunta " + (i + 1) + "</h2>" +
         "<p>" + esc(q.enunciado) + "</p>";
@@ -1405,7 +1411,7 @@
         (acertou ? "<b>Resposta correcta.</b> " : "<b>Resposta incorrecta.</b> ")) +
         esc(q.explicacao) + "</p></article>";
     });
-    h += acoesResultado(estado.n, true) + espacoAdCash("revisao-exame-inferior");
+    h += acoesResultado(estado.n, true) + espacoPublicidade("revisao-exame-inferior");
     app.innerHTML = h;
   }
   app.addEventListener("submit", terminarAutenticacao);
