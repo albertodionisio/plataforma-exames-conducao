@@ -1162,3 +1162,11 @@
 - A chamada oficial `aclib.runPop({ zoneId: "12575366" })` é executada uma única vez por carregamento da página, protegida contra chamadas repetidas durante as navegações internas da aplicação. A biblioteca AdCash existente é reutilizada; não foi duplicada.
 - A decisão anterior de não usar Pop-Under fica substituída pela autorização de 19/12/2026. A entrega efectiva de anúncios continua dependente da aprovação do website e da existência de campanhas elegíveis para o tráfego recebido.
 - Referência de integração: documentação oficial AdCash, que indica a chamada `aclib.runPop` com o Zone ID da zona criada.
+
+
+## 2026-12-19 — PUB-002 — Correcção de destino de renderização AdCash
+
+- Corrigidos os dois adaptadores para chamar directamente `aclib.runBanner({ zoneId, renderIn })`, com selector explícito do contentor correspondente (`#publicidade-catalogo-superior` e `#publicidade-quiz-sinais-superior`). A documentação AdCash indica `renderIn` para apresentar Display num elemento específico.
+- Removida a criação/injecção de uma tag `<script>` inline dentro do slot. Adicionada captura de erro para repor o estado do contentor quando a chamada falha.
+- Actualizados os testes estáticos para exigir `renderIn` específico em ambas as zonas e invalidada a cache estática para `v13-20261219-adcash-renderin`.
+- A confirmação de criativos reais depende ainda da publicação da nova versão e do teste no navegador/dispositivo.
