@@ -5,7 +5,8 @@
   // fornecedores nem cria pedidos de anúncios; apenas autoriza os contentores.
   var POSICOES = {
     "inicio-inferior": "display-300x250",
-    "catalogo-superior": "display-728x90",
+    "catalogo-superior": "display-300x250",
+    "quiz-sinais-superior": "display-728x90",
     "catalogo-entre-exames": "display-300x250",
     "catalogo-inferior": "display-300x250",
     "planos-entre-cartoes": "display-300x250",
@@ -24,18 +25,18 @@
   var POR_PLANO = {
     free: Object.keys(POSICOES),
     weekly_basic: [
-      "inicio-inferior", "catalogo-superior", "catalogo-inferior",
+      "catalogo-superior", "catalogo-inferior", "quiz-sinais-superior",
       "resultado-exame-inferior", "revisao-exame-superior",
       "revisao-exame-inferior", "codigo-estrada-cabecalho",
       "sinais-transito-cabecalho", "quiz-configuracao-inferior"
     ],
     weekly_full: [
-      "catalogo-superior", "resultado-exame-inferior",
+      "catalogo-superior", "quiz-sinais-superior",
       "revisao-exame-superior", "codigo-estrada-cabecalho",
       "sinais-transito-cabecalho", "quiz-configuracao-inferior"
     ],
     monthly_basic: [
-      "catalogo-superior", "revisao-exame-superior",
+      "catalogo-superior", "revisao-exame-superior", "quiz-sinais-superior",
       "quiz-configuracao-inferior"
     ],
     monthly_full: []
