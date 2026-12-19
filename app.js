@@ -899,7 +899,8 @@
     inicio();
   }
   function espacoAdCash(posicao) {
-    return "<aside class='adcash-slot' data-adcash-placement='" + esc(posicao) + "' aria-label='Publicidade' hidden></aside>";
+    var chave = String(posicao || "slot").toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+    return "<aside id='adcash-" + chave + "' class='adcash-slot' data-adcash-placement='" + esc(posicao) + "' aria-label='Publicidade' hidden></aside>";
   }
   function inicio() {
     var h = historico(), ult = h.length ?
