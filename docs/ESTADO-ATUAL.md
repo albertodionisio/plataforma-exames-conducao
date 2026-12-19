@@ -1,3 +1,11 @@
+## Adenda — Quiz de Sinais: feedback sonoro e controlo de som (19/12/2026)
+
+- Implementado na `main` um controlo discreto de altifalante no cabeçalho do ecrã inicial do Quiz de Sinais. O som começa ligado; o utilizador pode silenciar/activar com um toque, sem janela de confirmação. A preferência fica guardada localmente entre sessões no mesmo dispositivo.
+- Respostas correctas e incorrectas têm sons próprios, curtos e suaves; o fim do tempo usa o som de erro. O feedback visual continua presente e o quiz só avança quando o utilizador toca em «Seguinte»/«Ver resultado».
+- Sem ficheiros de áudio externos: é usado Web Audio quando disponível. A falta de suporte de áudio não bloqueia o quiz.
+- Corrigido o destaque visual da resposta para comparar com o índice correcto após a baralhação das alternativas.
+- Teste `scripts/testar-quiz-sinais.js` actualizado para cobrir a funcionalidade; aguarda-se confirmação do workflow no commit final.
+
 ## Adenda — mudança de rede publicitária, rodapé e splash (18/12/2026)
 
 - **Publicidade:** por decisão do proprietário, a integração AdSense foi retirada do código da plataforma. A documentação e capturas históricas da configuração anterior foram preservadas apenas como registo; não significam que o AdSense continue activo. A próxima integração fica pendente dos códigos oficiais AdCash e da confirmação de bloqueio de conteúdos adultos.
