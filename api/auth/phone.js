@@ -70,13 +70,13 @@ function ipDoPedido(req) {
 function verificarOrigem(req) {
   const origin = req.headers.origin;
   if (!origin) return true;
+  const allowed = String(process.env.ALLOWED_ORIGINS || "").split(",").map(x => x.trim()).filter(Boolean);
   try {
     const parsed = new URL(origin);
+    if (parsed.protocol !== "https:") return false;
     const host = String(req.headers.host || "").split(":")[0].toLowerCase();
-    return parsed.protocol === "https:" && parsed.host.split(":")[0].toLowerCase() === host;
-  } catch (_) {
-    return false;
-  }
+    return parsed.host.split(":")[0].toLowerCase() === host || allowed.includes(parsed.origin);
+  } catch (_) { return false; }
 }
 
 async function limitar(db, keys) {
