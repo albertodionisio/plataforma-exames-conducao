@@ -1,3 +1,12 @@
+## Adenda — arquitectura publicitária progressiva por plano (19/12/2026)
+
+- A estrutura publicitária foi centralizada em `public/ad-policy.js`, sem carregar biblioteca AdCash nem executar scripts de terceiros. Foram definidas 13 posições com três dimensões fixas: nove Display 300×250, dois Display 300×100 e dois Display 250×250.
+- Política por plano: Free 13 posições; Semanal Básico 9; Semanal Completo 6; Mensal Básico 3; Mensal Completo 0. O Mensal Completo não recebe elementos de publicidade no DOM; as páginas recompõem-se sem caixas, espaços ou rótulos residuais.
+- A política só autoriza posições depois de a subscrição Firebase ser validada. Enquanto está a carregar ou se a leitura falhar, os espaços ficam ocultos. O Mensal Básico passou de “Sem anúncios” para “Publicidade muito reduzida”, mantendo preços e duração.
+- Contentores sem criativo permanecem ocultos e não reservam altura. Quando uma zona for fornecida, o script será associado apenas ao formato e à posição correspondentes; a validação visual real ainda não foi feita.
+- Service Worker actualizado para `v8-20261219-ad-policy`; teste dedicado `scripts/testar-publicidade.js` adicionado ao workflow de validação de cache.
+- **Estado externo pendente:** o proprietário ainda vai criar as novas zonas no painel AdCash e enviar os códigos oficiais, um de cada vez. Nenhuma zona ou script AdCash está activo nesta versão.
+
 ## Adenda — reinício controlado da integração AdCash (19/12/2026)
 
 - Por decisão do proprietário, a integração AdCash anterior foi removida da versão web: `index.html` já não carrega `https://acscdn.com/script/aclib.js` nem `public/adcash.js`; o carregador `public/adcash.js` foi eliminado. As zonas e IDs antigos, incluindo o Pop-Under, deixaram de ser chamados.
