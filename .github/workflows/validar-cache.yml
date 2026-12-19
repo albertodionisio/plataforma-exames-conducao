@@ -79,4 +79,4 @@ jobs:
           VITE_ADCASH_ZONE_QUIZ_SINAIS: "12576042"
         run: |
           npm run build
-          node -e 'const fs=require("node:fs"); const c=fs.readFileSync("public/adcash-config.js","utf8"); for (const v of ["enabled: true","12576058","12576042"]) if (!c.includes(v)) throw new Error("Configuração AdCash incompleta: "+v);'
+          node -e 'const fs=require("node:fs"); const c=fs.readFileSync("public/adcash-config.js","utf8"); for (const v of ["\"enabled\": true","12576058","12576042"]) if (!c.includes(v)) throw new Error("Configuração AdCash incompleta: "+v);'
