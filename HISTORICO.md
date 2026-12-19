@@ -1095,3 +1095,9 @@
 - Locais preparados conforme as marcações vermelhas das capturas: início abaixo do último exame; catálogo acima do título, entre os Exames 27 e 28 e no fim da grelha; planos entre Semanal Completo e Mensal Básico; resultado do exame no fim; revisão antes da Pergunta 1, antes da Pergunta 18 e após a navegação final; Quiz de Sinais na configuração e no resultado; leitores de Código da Estrada e Sinais de Trânsito logo abaixo da barra de título.
 - Os espaços ficam ocultos e não reservam altura enquanto não houver código de zona. A integração dos tags e a activação dos anúncios permanecem pendentes da conta AdCash e da confirmação de exclusão de campanhas/criativos adultos.
 - Não foram adicionados filtros que modifiquem o conteúdo dos tags, nem pop-under, interstitials ou redireccionamentos.
+
+
+## 2026-12-19 — FE — Remover filete castanho-dourado do aviso de instalação — CONCLUÍDA
+
+- A pedido do proprietário, removido apenas o filete castanho-dourado de 3 px no topo do cartão «Prepara-te para o exame». Mantidos o fundo marfim, o contorno claro, cantos arredondados, ícone, textos, botão azul-marinho, dimensões e comportamento.
+- Ficheiro: `public/install-prompt.css`. A alteração é aplicada à versão web e à aplicação instalada que acompanha automaticamente a versão web.
