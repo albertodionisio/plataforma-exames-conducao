@@ -142,6 +142,7 @@ assert.match(codigoPlanos, /weekly_full/);
 assert.match(codigoPlanos, /monthly_basic/);
 assert.match(codigoPlanos, /monthly_full/);
 assert.match(codigoPlanos, /inserirPublicidade\(raiz, "planos-superior"\)/, "o quadro 728×90 deve aparecer acima dos cartões");
+assert.match(codigoPlanos, /indice === 2\) inserirPublicidade\(raiz, "planos-entre-semanal-mensal", grupo\)/, "o quadro 728×90 deve ficar depois dos dois pacotes semanais e antes dos mensais");
 assert.match(codigoPlanos, /inserirPublicidade\(raiz, "planos-inferior"\)/, "o quadro 350×220 deve aparecer no fim da página");
 assert.doesNotMatch(codigoPlanos, /planos-entre-cartoes/, "não deve permanecer o antigo anúncio entre cartões");
 assert.match(codigoPlanos, /fetch\("\/api\/payments\/create"/);
