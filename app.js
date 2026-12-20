@@ -15,6 +15,8 @@
   var authUser = null, authReady = false, authAvailable = false;
   var subscriptionData = null, subscriptionReady = false, subscriptionRequestId = 0;
   var authMode = "login", authFeedback = "", authRedirectDiagnostic = "";
+  var adminMode = false;
+  var adminPeriod = "30d", adminModule = "overview", adminRequest = 0;
 
   // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
   // A classificação não altera enunciados, alternativas, respostas, explicações nem a ordem dos exames.
@@ -265,7 +267,9 @@
       " <button class='link-button' type='button' data-action='auth-mode'>" + (registo ? "Entrar" : "Criar conta") + "</button></p>" +
       (A.googleOAuthEnabled && A.googleWebClientId ? "<div id='google-gsi-botao' class='auth-google-gsi'></div>" : "") +
       (A.googleOAuthEnabled ? "<button class='btn sec auth-google' type='button' data-action='auth-google'><svg class='auth-google-icon' viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path fill='#4285F4' d='M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z'/><path fill='#34A853' d='M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23z'/><path fill='#FBBC05' d='M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.15a11 11 0 0 0 0 9.88l3.69-2.84z'/><path fill='#EA4335' d='M12 4.37c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 1.09 14.97 0 12 0a11 11 0 0 0-9.85 7.06l3.69 2.84C6.71 7.3 9.14 4.37 12 4.37z'/></svg><span>Continuar com Google</span></button>" : "") +
-      "<p><a href='#/exames' data-action='auth-cancel'>Voltar ao catálogo</a></p></section>";
+      "<p><a href='#/exames' data-action='auth-cancel'>Voltar ao catálogo</a></p>" +
+      "<button class='admin-entry' type='button' data-action='admin-entry'>ADM; JJB</button>" +
+      (adminMode ? "<p class='admin-login-note'>Acede com a conta Google autorizada como proprietária.</p><p><a href='#/entrar' data-action='admin-normal'>Voltar ao início de sessão normal</a></p>" : "") + "</section>";
     prepararBotaoGoogleGsi();
   }
   // Botão oficial "Sign in with Google" (Google Identity Services): abre dentro da própria página,
@@ -893,6 +897,8 @@
       app.innerHTML = "<p>A verificar o plano e a recuperar o exame...</p>";
       return;
     }
+    if (h === "/admin-login") { adminMode = true; return telaAutenticacao(); }
+    if (h === "/admin") { return carregarPainelAdmin(); }
     if (h === "/entrar") {
       // Já com sessão iniciada, o ecrã de login não faz sentido (ex.: botão Voltar do telemóvel).
       if (authUser) { location.hash = "#/exames"; return; }
@@ -911,6 +917,55 @@
     if (h === "/rever") return rever();
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
     inicio();
+  }
+  function carregarPainelAdmin() {
+    var pedido = ++adminRequest;
+    if (!authUser) { adminMode = true; location.hash = "#/admin-login"; return telaAutenticacao(); }
+    app.innerHTML = "<section class='admin-shell'><h1>Painel de Administração</h1><p>A validar a autorização da conta proprietária...</p></section>";
+    return authUser.getIdToken(true).then(function(token) {
+      return fetch(apiUrl("/api/admin/overview?period="+encodeURIComponent(adminPeriod)), {
+        method:"GET", headers:{Authorization:"Bearer "+token}, credentials:"same-origin"
+      }).then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});});
+    }).then(function(result) {
+      if (pedido !== adminRequest) return;
+      if (!result.ok) {
+        app.innerHTML = "<section class='admin-shell'><h1>Acesso administrativo</h1><div class='card aviso'>"+esc(result.data.error || "Esta conta não está autorizada como proprietária.")+"</div><p><a class='btn sec' href='#/exames'>Voltar à plataforma</a></p></section>";
+        return;
+      }
+      var d=result.data, r=d.revenue||{}, p=d.payments||{}, u=d.users||{}, e=d.exams||{}, sub=d.subscriptions||{};
+      var html="<section class='admin-shell'><header class='admin-heading'><div><p class='admin-kicker'>ESTRADA-JB · PROPRIETÁRIO</p><h1>Painel de Administração</h1></div><a href='#/exames'>Sair do painel</a></header>";
+      html+="<nav class='admin-tabs'><button data-admin-module='overview'>Visão geral</button><button data-admin-module='users'>Utilizadores</button><button data-admin-module='exams'>Exames</button><button data-admin-module='subscriptions'>Assinaturas</button><button data-admin-module='payments'>Pagamentos</button></nav>";
+      html+="<label class='admin-period-label'>Período <select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option></select></label>";
+      html+="<div class='admin-grid'><article class='admin-metric'><span>Utilizadores registados</span><strong>"+esc(u.totalRegisteredWithTimestamp||0)+"</strong></article>";
+      if (u.newRegistrations) html+="<article class='admin-metric'><span>Novos registos no período</span><strong>"+esc(u.newRegistrations)+"</strong></article>";
+      html+="<article class='admin-metric'><span>Tentativas de exame</span><strong>"+esc(e.attemptsInPeriod||0)+"</strong></article><article class='admin-metric'><span>Utilizadores com tentativas</span><strong>"+esc(u.usersWithExamAttemptsInPeriod||0)+"</strong></article><article class='admin-metric'><span>Assinaturas activas agora</span><strong>"+esc(sub.activeNow||0)+"</strong></article><article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
+      html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Comissão calculada (8%)</span><strong>"+esc(r.calculatedCommission8Percent||"0.00")+" MT</strong></article><article class='admin-metric'><span>Receita líquida calculada (92%)</span><strong>"+esc(r.calculatedNet92Percent||"0.00")+" MT</strong></article></div>";
+      html+="<p class='admin-note'>A receita líquida é um cálculo após 8% de comissão; não representa confirmação de liquidação pela ePay. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
+      if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
+      html+="<div id='admin-module-content'></div></section>";
+      app.innerHTML=html;
+      var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){adminPeriod=this.value;carregarPainelAdmin();});}
+      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");carregarModuloAdmin(token);});});
+      if(adminModule!=="overview") carregarModuloAdmin(token);
+    }).catch(function(error) {
+      if(pedido!==adminRequest)return;
+      app.innerHTML="<section class='admin-shell'><h1>Painel de Administração</h1><div class='card aviso'>Não foi possível validar o acesso. Verifica a ligação e tenta novamente.</div><p><a href='#/exames'>Voltar à plataforma</a></p></section>";
+      console.error("Falha ao carregar painel administrativo:",error);
+    });
+  }
+  function carregarModuloAdmin(token) {
+    var destino=app.querySelector("#admin-module-content"); if(!destino)return;
+    if(adminModule==="overview"){destino.innerHTML="";return;}
+    destino.innerHTML="<p>A carregar registos...</p>";
+    fetch(apiUrl("/api/admin/list?resource="+encodeURIComponent(adminModule)+"&limit=50"),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+      .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+      .then(function(result){
+        if(!result.ok)throw new Error(result.data.error||"Consulta recusada.");
+        var items=result.data.items||[];
+        if(!items.length){destino.innerHTML="<p class='admin-empty'>Ainda não existem registos disponíveis neste módulo.</p>";return;}
+        var keys=Object.keys(items[0]).filter(function(k){return k!=="items"&&k!=="last";});
+        destino.innerHTML="<h2>"+({users:"Utilizadores",exams:"Histórico de exames",subscriptions:"Assinaturas",payments:"Pagamentos"}[adminModule]||"Registos")+"</h2><div class='admin-table-wrap'><table class='admin-table'><thead><tr>"+keys.map(function(k){return "<th>"+esc(k)+"</th>";}).join("")+"</tr></thead><tbody>"+items.map(function(item){return "<tr>"+keys.map(function(k){var v=item[k];return "<td>"+esc(v&&typeof v==="object"?(v.toDate?v.toDate().toISOString():JSON.stringify(v)):v==null?"—":v)+"</td>";}).join("")+"</tr>";}).join("")+"</tbody></table></div>";
+      }).catch(function(error){destino.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
   function formatoPublicidade(posicao) {
     if (String(posicao || "").indexOf("quiz-") === 0) return "display-250x250";
@@ -1446,6 +1501,8 @@
     if (!alvo || !app.contains(alvo)) return;
     var acao = alvo.getAttribute("data-action");
     if (!acao) return;
+    if (acao === "admin-entry") { adminMode = true; authFeedback = ""; location.hash = "#/admin-login"; telaAutenticacao(); return; }
+    if (acao === "admin-normal") { adminMode = false; location.hash = "#/entrar"; telaAutenticacao(); return; }
     if (acao === "auth-mode") {
       authMode = authMode === "login" ? "registo" : "login";
       authFeedback = "";
