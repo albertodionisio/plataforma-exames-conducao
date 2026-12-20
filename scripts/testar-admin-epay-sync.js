@@ -16,9 +16,11 @@ assert.match(sync, /txIdFromReference/, "deve associar pela referência ESTRADA-
 assert.match(sync, /providerFee = fee/, "deve guardar a taxa real");
 assert.match(sync, /providerNetAmount = net/, "deve guardar o líquido real");
 assert.match(sync, /epayRequest\("\/balance"/, "deve consultar o saldo");
-for (const field of ["available", "maturing", "in_transit"]) {
-  assert.ok(sync.includes(field), "deve apresentar o saldo: " + field);
+for (const field of ["available", "available_balance", "maturing", "maturing_balance", "pending", "pending_balance", "in_transit", "in_transit_amount", "in_transit_balance"]) {
+  assert.ok(sync.includes(field), "deve reconhecer o campo de saldo: " + field);
 }
+assert.match(sync, /const decimal = \(value, cents\)/, "deve normalizar campos em centavos quando fornecidos");
+assert.match(sync, /maturing: first\(maturing, maturingBalance, pending, pendingBalance\)/, "deve mapear valores pendentes/maturação para a mesma métrica");
 assert.match(epay, /data\.object === "list"/, "o cliente ePay deve preservar o envelope e o cursor");
 assert.match(epay, /payment\.fee/, "o processamento deve aceitar a taxa devolvida pela ePay");
 assert.match(epay, /payment\.net_amount/, "o processamento deve aceitar o líquido devolvido pela ePay");
