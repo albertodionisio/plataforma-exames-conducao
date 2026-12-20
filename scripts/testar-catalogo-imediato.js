@@ -33,6 +33,7 @@ function renderCatalogo(pronto) {
     EX: { 1:[], 2:[], 3:[], 4:[], 5:[] },
     authUser: { uid: "uid-teste" },
     subscriptionReady: pronto,
+    espacoPublicidade: () => "",
     app: { innerHTML: "" },
     esc: value => String(value),
     temAcesso: n => n <= 3 || (pronto && n === 4)
