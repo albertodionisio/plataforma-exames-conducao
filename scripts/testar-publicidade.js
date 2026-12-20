@@ -78,6 +78,8 @@ assert.match(adcashQuiz, /config\.zones\[POSICAO\]/, "a zona do Quiz deve vir da
 assert.doesNotMatch(adcashQuiz, /12576042/, "o ID da zona do Quiz não deve ficar hardcoded no adaptador");
 assert.match(adcashQuiz, /var POSICAO = "quiz-sinais-superior"/, "a segunda zona deve ficar exclusiva do Quiz de Sinais");
 assert.match(adcashQuiz, /root\.aclib\.runBanner\(/, "a segunda zona deve chamar directamente o método oficial Display");
+assert.match(adcashQuiz, /placeholder\.hidden = false/, "o Quiz deve manter o espaço reservado quando o anúncio falha");
+assert.doesNotMatch(adcashQuiz, /slot\.hidden = true/, "o Quiz não deve esconder o espaço por falta de criativo");
 assert.match(adcashQuiz, /renderIn:\s*"#publicidade-quiz-sinais-superior"/, "o anúncio do Quiz deve ser direccionado para o seu contentor");
 const configAds = fs.readFileSync("public/adcash-config.js", "utf8");
 const buildAds = fs.readFileSync("scripts/build-publicidade.js", "utf8");
