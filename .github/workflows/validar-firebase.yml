@@ -23,6 +23,7 @@ jobs:
           node --check api/admin/overview.js
           node --check api/admin/list.js
           node --check api/admin/analytics.js
+          node --check scripts/testar-admin-list.js
           node --check app.js
           node --check lib/epay.js
           node --check lib/email-validation.js
