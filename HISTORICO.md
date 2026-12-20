@@ -1,3 +1,11 @@
+## 2026-12-20 — PUB-003 — Correcção de dimensões 728×90 — IMPLEMENTAÇÃO NO CÓDIGO
+
+- Actualizado `public/ad-policy.js` para usar Display 728×90 nas posições `catalogo-superior`, `codigo-estrada-cabecalho` e `sinais-transito-cabecalho`.
+- Actualizados os três quadros correspondentes em `public/definicoes/index.html`.
+- Actualizados os testes de publicidade, Definições e versão da cache (`v15-20261220-ad-placeholders-728x90`).
+- Mantidas as restantes posições e a elegibilidade por plano, incluindo zero posições no Mensal Completo.
+- **Pendente:** executar os testes e validar no deployment/dispositivo. A integração AdCash existente do topo do catálogo era 300×250; precisa de uma zona/criativo 728×90 antes de se considerar o anúncio real compatível. Nenhum anúncio foi activado por esta alteração.
+
 ## 2026-12-20 — PUB-003 — Marcadores visuais nos espaços publicitários — IMPLEMENTAÇÃO PARCIAL
 
 - Separada a apresentação dos quadros nas páginas de destino da secção de inventário em Definições.
