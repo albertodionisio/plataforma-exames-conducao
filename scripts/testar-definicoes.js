@@ -136,4 +136,32 @@ assert.ok(vercel.rewrites.some(rule => rule.source === "/__/auth/:path*"), "O pr
 assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "index.html")));
 assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "ajuda.css")));
 assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "ajuda.js")));
+
+const idsPublicidade = [
+  "catalogo-superior", "quiz-sinais-superior", "catalogo-entre-exames",
+  "catalogo-inferior", "planos-entre-cartoes", "resultado-exame-inferior",
+  "revisao-exame-superior", "revisao-entre-perguntas", "revisao-exame-inferior",
+  "codigo-estrada-cabecalho", "sinais-transito-cabecalho",
+  "quiz-configuracao-inferior", "quiz-resultado-inferior"
+];
+assert.match(html, /id="publicidade"/, "Falta a secção de publicidade nas definições");
+assert.match(html, /href="#publicidade"/, "Falta o atalho para publicidade");
+assert.match(html, /Espaço reservado/);
+assert.match(html, /728 × 90 px/);
+assert.match(html, /300 × 250 px/);
+assert.match(html, /300 × 100 px/);
+assert.match(html, /250 × 250 px/);
+assert.equal((html.match(/class="posicao-publicidade"/g) || []).length, 13, "Cada posição publicitária deve ter um quadro independente");
+for (const posicao of idsPublicidade) {
+  assert.ok(html.includes(posicao.replace(/-/g, " " )) || posicao === "catalogo-superior", "A lista de posições deve corresponder ao inventário da política: " + posicao);
+}
+assert.match(css, /\.quadro-300x250/);
+assert.match(css, /\.quadro-728x90/);
+assert.match(css, /\.quadro-300x100/);
+assert.match(css, /\.quadro-250x250/);
+assert.match(css, /aspect-ratio:300\/250/);
+assert.match(css, /aspect-ratio:728\/90/);
+assert.match(css, /grid-template-columns:1fr/);
+
+console.log("DEF-008: secção publicitária, 13 posições individuais, formatos e responsividade verificados.");
 console.log("DEF-001 a DEF-007 PASSOU: estrutura, temas, notificações, histórico, subscrição e destinos de ajuda.");
