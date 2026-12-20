@@ -1221,3 +1221,14 @@
 - A autorização continua a depender de `ADMIN_OWNER_UID` configurada no ambiente de produção; sem ela, o servidor recusa o acesso. Não foi inserido qualquer identificador ou segredo no frontend.
 - Testes estáticos do fluxo administrativo foram acrescentados ao teste de autorização.
 - **Não declarar publicado nem pronto para acesso real:** falta configurar a variável, confirmar CI e deployment e validar no dispositivo e com dados reais.
+
+
+## 2026-12-20 — GER-048 — Auditoria e correcção da origem financeira — IMPLEMENTAÇÃO PARCIAL
+
+- Consultada a documentação oficial ePay: a API disponibiliza `fee` e `net_amount` por pagamento, `GET /v1/payments/{id}`, listagem paginada `GET /v1/payments` e saldo `GET /v1/balance`.
+- Corrigido `lib/admin-metrics.js`: removeu-se o cálculo automático de 8%/92%. As métricas passam a somar apenas taxas e líquidos reais já guardados por transacção e indicam quantos registos têm dados completos.
+- Corrigido `lib/epay.js`: callbacks/consultas ePay guardam `fee` e `net_amount` como `providerFee` e `providerNetAmount`, com origem e data de sincronização.
+- Corrigidos `api/admin/overview.js` e `api/admin/list.js` para apresentar os valores e o estado de reconciliação, sem estimativas.
+- Testes de métricas actualizados para garantir que dados ausentes não geram valores estimados.
+- Commits: `85de8f8`, `9a0cde2`, `331591a`, `73278fc`, `ae7e966`.
+- **Pendente:** executar/confirmar testes CI, implementar consulta de saldo e sincronização paginada dos pagamentos ePay, actualizar interface completa e validar deployment. O deployment do commit `ae7e966` foi observado como QUEUED; não declarar publicado.
