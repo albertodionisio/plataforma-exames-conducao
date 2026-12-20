@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const sync = fs.readFileSync("api/admin/epay-sync.js", "utf8");
 const epay = fs.readFileSync("lib/epay.js", "utf8");
-const analytics = fs.readFileSync("api/admin/analytics.js", "utf8");
+const analytics = fs.readFileSync("lib/admin-analytics.js", "utf8");
 const app = fs.readFileSync("app.js", "utf8");
 
 assert.match(sync, /authenticatedOwner\(req\)/, "a sincronização deve exigir o proprietário");
@@ -25,7 +25,9 @@ assert.match(epay, /data\.object === "list"/, "o cliente ePay deve preservar o e
 assert.match(epay, /payment\.fee/, "o processamento deve aceitar a taxa devolvida pela ePay");
 assert.match(epay, /payment\.net_amount/, "o processamento deve aceitar o líquido devolvido pela ePay");
 assert.match(epay, /payment\.paid_at/, "a reconciliação deve preservar a data real do pagamento");
-assert.match(analytics, /countSeries\(payments,"paidAt"\)/, "a série de assinaturas deve contar pagamentos confirmados");
+assert.match(analytics, /payment\.subscriptionActivated === true/, "a série de assinaturas deve contar pagamentos que activaram uma subscrição");
+assert.match(analytics, /series\(activatedPayments, "paidAt", period\)/, "a série de assinaturas deve contar cada renovação activada");
+assert.match(analytics, /series\(payments, "paidAt", period\)/, "a série de pagamentos deve contar todos os pagamentos confirmados");
 assert.match(app, /admin-epay-sync/, "o painel deve disponibilizar a sincronização financeira");
 assert.match(app, /api\/admin\/epay-sync/, "o botão deve chamar o endpoint administrativo");
 assert.doesNotMatch(sync, /0\.08|8\s*%|0\.92/, "não pode estimar a taxa por percentagem fixa");
