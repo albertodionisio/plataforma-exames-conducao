@@ -922,7 +922,7 @@
     inicio();
   }
   function graficoLinhaAdmin(titulo,dados,comparacao,unidade){
-    if(!Array.isArray(dados)||!dados.length||!dados.some(function(p){return Number(p.value)>0;}))return "";
+    if(!Array.isArray(dados)||!dados.length||(!dados.some(function(p){return Number(p.value)>0;})&&!(comparacao&&Number(comparacao.previous)>0)))return "";
     var vals=dados.map(function(p){return Number(p.value)||0;}),max=Math.max.apply(Math,vals),min=Math.min.apply(Math,vals),range=max-min||Math.max(max,1);
     var pts=vals.map(function(v,i){var x=34+(dados.length===1?0:i*536/(dados.length-1)),y=132-(v-min)/range*120;return x.toFixed(1)+","+y.toFixed(1);}).join(" ");
     var total=vals.reduce(function(a,b){return a+b;},0),pct=comparacao&&comparacao.percentage!==null?comparacao.percentage.toFixed(1)+"%":"sem base anterior";
@@ -940,7 +940,7 @@
       if(d.payments)html+=graficoLinhaAdmin("Pagamentos confirmados",d.payments.series,d.payments.comparison,"pagamentos");
       if(d.revenue)html+=graficoLinhaAdmin("Receita bruta",d.revenue.series,d.revenue.comparison,"MT");
       alvo.innerHTML=html||"<p class='admin-empty'>Ainda não existem dados suficientes para desenhar os gráficos.</p>";
-      if(d.subscriptions)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Novas assinaturas contam pagamentos confirmados; cada renovação paga é incluída como nova venda.</p>");
+      if(d.subscriptions)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Novas assinaturas contam pagamentos confirmados que activaram uma subscrição; cada renovação paga e activada é incluída.</p>");
       if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
     }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
