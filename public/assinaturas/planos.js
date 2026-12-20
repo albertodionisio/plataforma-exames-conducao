@@ -278,13 +278,13 @@
     }
   }
 
-  function inserirPublicidade(raiz, posicao) {
+  function inserirPublicidade(raiz, posicao, destino) {
     if (!window.ESTRADA_PUBLICIDADE) return;
     var html = window.ESTRADA_PUBLICIDADE.criarSlot(posicao);
     if (!html) return;
     var contentor = document.createElement("div");
     contentor.innerHTML = html;
-    if (contentor.firstElementChild) raiz.appendChild(contentor.firstElementChild);
+    if (contentor.firstElementChild) (destino || raiz).appendChild(contentor.firstElementChild);
   }
 
   function renderizar() {
@@ -394,6 +394,8 @@
       cartao.appendChild(lista);
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
+      // O terceiro cartão é Semanal Completo; o anúncio fica antes dos planos mensais.
+      if (indice === 2) inserirPublicidade(raiz, "planos-entre-semanal-mensal", grupo);
     });
 
     raiz._estradaGrupoPlanos = grupo;
