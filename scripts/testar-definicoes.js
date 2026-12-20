@@ -139,7 +139,7 @@ assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "ajuda.js")));
 
 const idsPublicidade = [
   "catalogo-superior", "quiz-sinais-superior", "catalogo-entre-exames",
-  "catalogo-inferior", "planos-superior", "planos-inferior", "resultado-exame-inferior",
+  "catalogo-inferior", "planos-superior", "planos-entre-semanal-mensal", "planos-inferior", "resultado-exame-inferior",
   "revisao-exame-superior", "revisao-entre-perguntas", "revisao-exame-inferior",
   "codigo-estrada-cabecalho", "sinais-transito-cabecalho",
   "quiz-configuracao-inferior", "quiz-resultado-inferior"
@@ -157,7 +157,7 @@ for (const posicao of ["catalogo-superior", "codigo-estrada-cabecalho", "sinais-
   assert.match(bloco, /quadro-728x90/, posicao + " deve mostrar quadro 728×90");
   assert.match(bloco, /728 × 90 px/, posicao + " deve indicar 728 × 90 px");
 }
-assert.equal((html.match(/class="posicao-publicidade"/g) || []).length, 14, "Cada posição publicitária deve ter um quadro independente");
+assert.equal((html.match(/class="posicao-publicidade"/g) || []).length, 15, "Cada posição publicitária deve ter um quadro independente");
 for (const posicao of idsPublicidade) {
   assert.ok(html.includes('data-ad-placement="' + posicao + '"'), "Falta o quadro para a posição: " + posicao);
 }
