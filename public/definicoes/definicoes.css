@@ -207,3 +207,6 @@ html[data-theme="dark"] li{border-color:#35445a}html[data-theme="dark"] .icone{b
 html[data-theme="dark"] .quadro-anuncio{border-color:#718096;background:repeating-linear-gradient(135deg,#26354a 0,#26354a 9px,#1e2b3d 9px,#1e2b3d 18px);color:#e8edf5}
 @media(max-width:760px){.lista-posicoes-publicidade{grid-template-columns:1fr}.categoria-publicidade{grid-column:auto}}
 @media(max-width:430px){.posicao-cabecalho{flex-direction:column;gap:5px}.estado-posicao{align-self:flex-start}}
+
+/* PUB-004 — miniatura da página de Planos no inventário. */
+.quadro-350x220{width:min(100%,350px);aspect-ratio:350/220}
