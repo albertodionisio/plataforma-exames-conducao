@@ -155,3 +155,72 @@ O acesso administrativo deve começar visualmente no ecrã normal de início de 
 - Com sessão e autorização válidas, o painel abre correctamente.
 - A navegação de regresso não termina nem altera indevidamente a sessão normal do aluno.
 - O fluxo é responsivo e testado em telemóvel e computador.
+
+## 11. Lista consolidada de tarefas pendentes para concluir GER-048
+
+Esta lista transforma as etapas anteriores em entregáveis verificáveis. Nenhum item abaixo deve ser considerado concluído apenas por estar documentado.
+
+### A. Fechar a auditoria (Etapa 0)
+- [ ] Inventariar campos reais e formatos de data em users, subscriptions, payment_transactions e exam_attempts.
+- [ ] Confirmar cobertura histórica e timestamps utilizáveis.
+- [ ] Mapear estados/transições de pagamento e assinatura, eventos repetidos, cancelamentos, reembolsos e estornos.
+- [ ] Confirmar dados de liquidação/taxas ePay e separar valor calculado de valor liquidado.
+- [ ] Identificar fonte de actividade real; sem fonte, mostrar registos e tentativas, sem inventar utilizadores activos.
+- [ ] Confirmar fonte de receita publicitária; sem dados, indicar indisponibilidade.
+- [ ] Entregar mapa de colecções, campos, estados, endpoints, lacunas e cálculos.
+
+### B. Configurar e testar autorização do proprietário (Etapa 1)
+- [ ] Confirmar de forma segura a conta Firebase do proprietário; não publicar UID/email/segredos.
+- [ ] Escolher custom claim ou allowlist/configuração protegida no servidor.
+- [ ] Definir procedimento seguro para atribuir/remover privilégio, sem password hardcoded.
+- [ ] Proteger todos os endpoints administrativos no servidor, verificando token e privilégio.
+- [ ] Negar sessão ausente, token inválido, utilizador comum e conta sem privilégio.
+- [ ] Criar testes positivos/negativos, incluindo chamadas directas aos endpoints.
+- [ ] Registar eventos administrativos sem tokens ou dados sensíveis.
+
+### C. Construir backend de leitura e métricas (Etapa 2)
+- [ ] Definir endpoints read-only para resumo, utilizadores, exames, assinaturas, pagamentos, receitas e relatórios.
+- [ ] Implementar paginação, limites e validação dos filtros.
+- [ ] Implementar filtros de 24h, 7, 15, 30 dias e intervalo personalizado, com fuso horário definido.
+- [ ] Implementar comparação com período anterior equivalente e tratamento de períodos sem dados.
+- [ ] Deduplicar por identificador/referência e incluir apenas pagamentos confirmados segundo fonte validada.
+- [ ] Calcular bruto, comissão de 8% e líquido calculado de 92%, com regra de arredondamento em MZN.
+- [ ] Tratar reembolsos/estornos e activação de assinatura se suportados; documentar lacunas.
+- [ ] Testar estados, duplicados, datas-limite, moedas, arredondamento e cálculos.
+
+### D. Implementar entrada e visão geral (Etapa 3)
+- [ ] Integrar «ADM; JJB» discreto, semi-transparente e clicável no início de sessão normal.
+- [ ] Criar ecrã próprio de autenticação administrativa e regresso ao início de sessão normal.
+- [ ] Preservar a sessão normal do aluno; plano pago nunca concede privilégio.
+- [ ] Abrir o painel apenas após autorização confirmada pelo servidor.
+- [ ] Criar visão geral com indicadores reais e estados de carregamento/erro/vazio.
+- [ ] Criar filtros e gráficos separados de utilizadores e receitas.
+- [ ] Garantir responsividade em telemóvel e computador.
+
+### E. Implementar módulos operacionais (Etapa 4)
+- [ ] Consulta paginada/pesquisável de utilizadores, minimizando dados pessoais.
+- [ ] Consulta de tentativas/resultados, distinguindo tentativas de utilizadores únicos.
+- [ ] Consulta de assinaturas com plano, estado e datas, distinguindo pagamento de activação.
+- [ ] Consulta de pagamentos com estado, referência, valor, moeda, datas e identificadores necessários.
+- [ ] Manter tudo read-only; sem apagar contas, editar pagamentos/assinaturas ou reembolsar.
+
+### F. Relatórios, publicidade e reconciliação (Etapa 5)
+- [ ] Criar relatórios por período com indicadores e comparação.
+- [ ] Definir/testar exportação segura, sem dados pessoais desnecessários.
+- [ ] Mostrar receitas publicitárias separadamente apenas se houver fonte real.
+- [ ] Reconciliar amostras e totais com Firestore/ePay e assinalar divergências.
+
+### G. Segurança, testes e publicação (Etapa 6)
+- [ ] Executar testes/workflows e guardar referências dos resultados.
+- [ ] Testar acesso permitido/negado, incluindo chamadas directas aos endpoints.
+- [ ] Rever regras Firestore, segredos, logs, paginação, privacidade e exposição de dados.
+- [ ] Validar «ADM; JJB» e módulos em telemóvel e computador.
+- [ ] Confirmar deployment de produção com conta proprietária e conta normal sem privilégios.
+- [ ] Obter validação final do proprietário sobre indicadores, cálculos, filtros e apresentação.
+- [ ] Só transferir itens para HISTORICO.md após evidência verificável.
+
+### Bloqueios/decisões que dependem do proprietário
+1. Confirmar a conta Firebase proprietária por método seguro; não enviar palavra-passe, token ou chave privada.
+2. Confirmar a taxa operacional fixa de 8% até existir reconciliação ePay por transacção.
+3. Definir «utilizador activo» se não existir fonte de actividade suficiente.
+4. Decidir se exportação CSV entra no primeiro lançamento ou fica para uma fase posterior.
