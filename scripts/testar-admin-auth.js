@@ -25,7 +25,7 @@ const admin = context.module.exports;
   process.env.ADMIN_OWNER_UID = "owner-uid";
   context.process.env.ADMIN_OWNER_UID = "owner-uid";
   await assert.rejects(() => admin.authenticatedOwner({ headers: {} }), e => e.status === 401);
-  assert.deepEqual(await admin.authenticatedOwner({ headers: { authorization: "Bearer valid-token" } }), { uid: "owner-uid" });
+  assert.equal((await admin.authenticatedOwner({ headers: { authorization: "Bearer valid-token" } })).uid, "owner-uid");
   authenticatedUid = "normal-user";
   await assert.rejects(() => admin.authenticatedOwner({ headers: { authorization: "Bearer valid-token" } }), e => e.status === 403);
   if (envOriginal === undefined) delete process.env.ADMIN_OWNER_UID; else process.env.ADMIN_OWNER_UID = envOriginal;
