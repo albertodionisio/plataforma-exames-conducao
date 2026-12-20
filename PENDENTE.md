@@ -64,7 +64,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 
 ### GER-048 — Gráficos de evolução (20/12/2026)
-- Implementados no código os gráficos de linhas da visão geral: novos utilizadores, novas assinaturas/renovações pagas, pagamentos confirmados e receita bruta paga. Cada série usa os registos reais disponíveis no Firestore e agrega por período seleccionado.
+- Implementados no código os gráficos de linhas da visão geral: novos utilizadores, assinaturas efectivamente activadas (incluindo renovações), pagamentos confirmados e receita bruta paga. Assinaturas e pagamentos usam séries distintas (`subscriptionActivated` vs. todos os pagamentos pagos), evitando dois gráficos iguais. Se o período actual tiver zero registos mas o anterior tiver actividade, a linha mantém-se em zero e a comparação mostra a descida; só se omite utilizadores quando ambos os períodos estão vazios.
 - As séries são agregadas por intervalo seleccionado (24h, 7, 15 ou 30 dias) e incluem comparação com o período anterior equivalente. A linha reflecte os registos reais; sem observações positivas, o gráfico não é desenhado.
 - Taxa ePay e valor líquido não são estimados: só aparecem quando todos os pagamentos do período têm os valores reais guardados.
 - Limitações explícitas: a série de assinaturas conta pagamentos confirmados e renovações registadas em `payment_transactions.paidAt`; pagamentos externos sem referência ESTRADA-JB não entram automaticamente. O gráfico financeiro mostra receita bruta.
@@ -105,3 +105,5 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 - **Saldo ePay:** a resposta é agora normalizada para reconhecer os aliases documentados de saldo disponível, valores pendentes/em maturação e valores em trânsito, incluindo variantes expressas em cêntimos. Assim, a interface não depende de um único nome de campo. A confirmação dos montantes reais continua dependente de uma resposta autenticada da conta ePay.
 - **Fallback publicitário:** tanto o catálogo como o Quiz de Sinais mantêm o quadro reservado visível quando o AdCash falha ou não entrega um criativo; não escondem a posição nem mostram um espaço em branco.
+
+- **Testes de gráficos:** criada a biblioteca pura `lib/admin-analytics.js` e o teste `scripts/testar-admin-analytics.js`, integrado no CI. Verifica séries independentes de assinaturas e pagamentos, contagem de renovações activadas, receita bruta, omissão de taxa/líquido parcial e tendência descendente quando o período actual tem zero registos.
