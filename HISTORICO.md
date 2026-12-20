@@ -1202,3 +1202,13 @@
 - Adicionada proporção responsiva 350×220 e versão de cache `v16-20261220-planos-ad-placements`.
 - Mantida a política de elegibilidade existente: posições de Planos herdam a elegibilidade da antiga posição da página (Free); Mensal Completo continua sem anúncios. Sem activação de criativos ou IDs de zona reais.
 - **Pendente:** execução de testes/workflows, conclusão do deployment e confirmação visual no telemóvel/computador.
+
+
+## 2026-12-20 — GER-048 — Etapa 0: Auditoria de dados e arquitectura — CONCLUÍDA
+
+- Documentado o mapa observado das colecções `users`, `subscriptions`, `payment_transactions` e `exam_attempts`, incluindo campos, identificadores e formatos de data.
+- Registados os estados de pagamento e subscrição, validação HMAC, idempotência e fronteiras dos endpoints existentes.
+- Explicitadas as limitações: histórico de exames até 20 itens por utilizador, inexistência de fonte comprovada de utilizadores activos, ausência de fonte confirmada para reembolsos/estornos, liquidação ePay e receitas publicitárias.
+- Referência: `docs/admin/PAINEL-ADMINISTRACAO.md`, secção 12.
+- A conclusão refere-se à auditoria do código e documentação do modelo conhecido; não declara verificada a cobertura dos documentos Firestore reais nem a liquidação financeira.
+
