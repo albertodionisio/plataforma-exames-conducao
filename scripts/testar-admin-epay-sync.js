@@ -2,6 +2,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const sync = fs.readFileSync("api/admin/epay-sync.js", "utf8");
+const overview = fs.readFileSync("api/admin/overview.js", "utf8");
 const epay = fs.readFileSync("lib/epay.js", "utf8");
 const analytics = fs.readFileSync("lib/admin-analytics.js", "utf8");
 const app = fs.readFileSync("app.js", "utf8");
@@ -16,6 +17,11 @@ assert.match(sync, /txIdFromReference/, "deve associar pela referência ESTRADA-
 assert.match(sync, /providerFee = fee/, "deve guardar a taxa real");
 assert.match(sync, /providerNetAmount = net/, "deve guardar o líquido real");
 assert.match(sync, /epayRequest\("\/balance"/, "deve consultar o saldo");
+assert.match(sync, /admin_financial_snapshots/, "deve persistir a última consulta de saldo para o painel");
+assert.match(overview, /epayBalanceSnap/, "o resumo administrativo deve ler o saldo persistido");
+assert.match(overview, /transactionsWithFee === currentRevenue\.transactions/, "não deve apresentar uma soma parcial de taxas como total");
+assert.match(overview, /transactionsWithNet === currentRevenue\.transactions/, "não deve apresentar um líquido parcial como total");
+assert.match(app, /Saldo ePay · última consulta/, "o painel deve apresentar o saldo ePay persistido");
 for (const field of ["available", "available_balance", "maturing", "maturing_balance", "pending", "pending_balance", "in_transit", "in_transit_amount", "in_transit_balance"]) {
   assert.ok(sync.includes(field), "deve reconhecer o campo de saldo: " + field);
 }
