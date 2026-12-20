@@ -3,7 +3,8 @@
 Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão lá.
 
 ## DEF-008 — conclusão e actualização de Definições, Ajuda, Publicidade e Planos
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-20 — âmbito autorizado e etapas registados; implementação por executar.
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-20 — secção de publicidade implementada parcialmente; restante DEF-008 em execução.
+- Parcial: Definições já apresenta 13 quadros independentes, cada um com a sua localização e dimensão em píxeis (300×250, 728×90, 300×100 ou 250×250), responsivos e identificados pela chave da política publicitária. Testes estruturais foram ampliados; falta confirmar CI e validação visual no dispositivo. Ver `docs/definicoes/DEF-008.md`.
 - Detalhe e critérios: `docs/definicoes/PENDENTE.md` e `docs/definicoes/DEF-008.md`.
 - Inclui: revisão de conteúdos e políticas; Termos e Privacidade; botões/atalhos funcionais; formulário de feedback/reporte; secção de Publicidade com quadros vazios individuais (largura × altura em px) para cada posição realmente configurada, substituídos pelo criativo só após integração e renderização confirmadas; documentação dos pacotes no topo de Planos.
 - Executar por etapas e não marcar como activo qualquer anúncio, formulário ou documento sem confirmação funcional/factual. Não inventar preços, posições, benefícios ou afirmações legais.
