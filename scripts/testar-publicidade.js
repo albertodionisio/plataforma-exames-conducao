@@ -89,4 +89,4 @@ assert.match(buildAds, /function lerZona/, "o build deve validar os IDs das zona
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
 assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
 assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
-console.log("Publicidade: 14 posições tipadas; 14/9/6/3/0 posições por plano; Mensal Completo sem contentores. OK.");
+console.log("Publicidade: 15 posições tipadas; 15/9/6/3/0 posições por plano; Mensal Completo sem contentores. OK.");
