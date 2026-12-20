@@ -342,3 +342,11 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - A interface de Utilizadores, Assinaturas e Pagamentos tem filtros, tabela com colunas próprias, detalhes expansíveis e navegação anterior/seguinte.
 - A consulta de detalhes devolve apenas os campos da projecção administrativa, não o documento Firestore completo. O painel permanece read-only.
 - **Validação por fazer:** CI, sintaxe, consultas reais, índices Firestore e experiência móvel. A implementação não significa que a etapa do painel esteja concluída.
+
+
+## 19. Relatórios operacionais — primeira implementação (20/12/2026)
+
+- A navegação inclui «Relatórios», que consulta o endpoint protegido de visão geral e apresenta utilizadores registados, novos registos quando existentes, subscrições activas e estados de pagamentos para o período seleccionado.
+- O relatório não calcula taxa nem líquido ePay; essa etapa continua separada e depende de reconciliação financeira.
+- O relatório usa os períodos já disponíveis no selector geral (24h, 7, 15 e 30 dias). O intervalo personalizado e a exportação ainda não foram implementados.
+- A secção Publicidade permanece adiada para a etapa final, conforme ordem definida pelo proprietário.
