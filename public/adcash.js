@@ -1,7 +1,7 @@
 (function (root) {
   "use strict";
 
-  // PUB-003: primeira zona AdCash 728x90. Associada apenas ao espaço
+  // PUB-003: zona AdCash Display 300x250. Associada apenas ao espaço
   // catalogo-superior, no topo do catálogo de exames.
   var POSICAO = "catalogo-superior";
   var LIMITE_ESPERA_MS = 12000;
@@ -43,7 +43,7 @@
 
     root.setTimeout(function () {
       if (!temCriativo(slot)) {
-        // Sem criativo, o quadro de 728x90 deve permanecer visível.
+        // Sem criativo, o quadro de 300x250 deve permanecer visível.
         // Limpa o estado do pedido para permitir nova tentativa após actualização da política.
         slot.removeAttribute("data-ad-request-started");
         slot.removeAttribute("data-adcash-started");
