@@ -73,6 +73,7 @@ assert.match(depoisLeitura, /Exame 5<\/b><small>Bloqueado — requer plano<\/sma
     subscriptionData: null,
     subscriptionReady: false,
     authUser: contaA,
+    actualizarPoliticaPublicidade() {},
     firestoreDb: {
       collection(nome) {
         assert.equal(nome, "subscriptions");
