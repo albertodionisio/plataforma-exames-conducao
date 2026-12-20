@@ -9,10 +9,32 @@ function amount(value) {
 function pickBalance(data) {
   const source = data && (data.balance || data.data || data);
   if (!source || typeof source !== "object") return null;
-  const keys = ["available", "available_cents", "maturing", "maturing_cents",
-    "in_transit", "in_transit_cents", "currency", "livemode"];
+  const first = (...values) => values.find(value => value !== undefined && value !== null);
+  const decimal = (value, cents) => {
+    const raw = first(value, cents);
+    if (raw === undefined) return undefined;
+    if (value !== undefined && value !== null) return value;
+    const n = Number(cents);
+    return Number.isFinite(n) ? (n / 100).toFixed(2) : undefined;
+  };
   const result = {};
-  for (const key of keys) if (source[key] !== undefined && source[key] !== null) result[key] = source[key];
+  const available = decimal(source.available, source.available_cents);
+  const availableAlias = decimal(source.available_balance, source.available_balance_cents);
+  const maturing = decimal(source.maturing, source.maturing_cents);
+  const pending = decimal(source.pending, source.pending_cents);
+  const inTransit = decimal(source.in_transit, source.in_transit_cents);
+  const inTransitAlias = decimal(source.in_transit_amount, source.in_transit_amount_cents);
+  const inTransitBalance = decimal(source.in_transit_balance, source.in_transit_balance_cents);
+  const pendingBalance = decimal(source.pending_balance, source.pending_balance_cents);
+  const maturingBalance = decimal(source.maturing_balance, source.maturing_balance_cents);
+  const values = {
+    available: first(available, availableAlias),
+    maturing: first(maturing, maturingBalance, pending, pendingBalance),
+    in_transit: first(inTransit, inTransitAlias, inTransitBalance),
+    currency: source.currency,
+    livemode: source.livemode
+  };
+  for (const [key, value] of Object.entries(values)) if (value !== undefined && value !== null) result[key] = value;
   return Object.keys(result).length ? result : null;
 }
 module.exports = async function adminEpaySync(req, res) {
