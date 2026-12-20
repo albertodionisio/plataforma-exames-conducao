@@ -55,3 +55,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - **Regra de novos registos:** se não houver novos registos no período, omitir totalmente esse bloco, sem mostrar zero nem gráfico vazio.
 - **Decisões ainda dependentes do proprietário:** configurar a conta Firebase proprietária de forma segura; confirmar a taxa operacional de 8% até reconciliação por transacção; definir utilizador activo se surgir fonte adequada; decidir se exportação CSV entra no primeiro lançamento.
 - **Detalhe técnico e critérios:** `docs/admin/PAINEL-ADMINISTRACAO.md`.
+
+
+### GER-048 — Separação dos acessos normal e administrativo — IMPLEMENTADA NO CÓDIGO (20/12/2026)
+- O botão «ADM; JJB» abre a rota/página própria `#/admin-login`, com identificador Gmail/email ou número de telefone, palavra-passe e botão «Continuar com Google».
+- O formulário administrativo não apresenta registo de nova conta nem recuperação de palavra-passe; inclui ligação de regresso ao login normal.
+- O login normal continua na rota `#/entrar`. Uma sessão iniciada normalmente continua no fluxo normal; só a entrada pela rota ADM inicia a tentativa de abrir o painel, que permanece protegida por validação server-side de `ADMIN_OWNER_UID`.
+- Removido o módulo «Exames» da navegação e das métricas visíveis do painel. Os módulos apresentados são Visão geral, Utilizadores, Assinaturas e Pagamentos.
+- **Pendente:** validar os dois percursos em dispositivo real: proprietário a entrar pelo login normal (deve ficar como utilizador) e proprietário a entrar pelo ADM; JJB (deve abrir o painel); conta comum pelo ADM (deve receber recusa). Confirmar também login administrativo por email/palavra-passe, telefone/palavra-passe e Google conforme os métodos associados à conta proprietária.
