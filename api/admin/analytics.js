@@ -36,18 +36,18 @@ module.exports = async function adminAnalytics(req, res) {
     const period = metrics.parsePeriod(req.query || {});
     const previous = {start:period.start-period.duration,end:period.start,duration:period.duration,mode:period.mode};
     const db = epay.getDb();
-    const [usersSnap, paymentsSnap, subscriptionsSnap] = await Promise.all([
+    const [usersSnap, paymentsSnap] = await Promise.all([
       db.collection("users").where("createdAt",">=",new Date(previous.start)).where("createdAt","<",new Date(period.end)).get(),
-      db.collection("payment_transactions").where("status","==","paid").where("paidAt",">=",new Date(previous.start)).where("paidAt","<",new Date(period.end)).get(),
-      db.collection("subscriptions").where("startsAt",">=",new Date(previous.start)).where("startsAt","<",new Date(period.end)).get()
+      db.collection("payment_transactions").where("status","==","paid").where("paidAt",">=",new Date(previous.start)).where("paidAt","<",new Date(period.end)).get()
     ]);
     const users = usersSnap.docs.map(d=>d.data()).filter(Boolean);
     const payments = paymentsSnap.docs.map(d=>({id:d.id,...d.data()})).filter(Boolean);
-    const subscriptions = subscriptionsSnap.docs.map(d=>d.data()).filter(Boolean);
     const currentUsers = countIn(users,"createdAt",period.start,period.end);
     const previousUsers = countIn(users,"createdAt",previous.start,previous.end);
-    const currentSubs = countIn(subscriptions,"startsAt",period.start,period.end);
-    const previousSubs = countIn(subscriptions,"startsAt",previous.start,previous.end);
+    // Cada pagamento confirmado representa uma compra ou renovação; o documento
+    // subscriptions guarda apenas o estado actual por UID e não o histórico.
+    const currentSubs = countIn(payments,"paidAt",period.start,period.end);
+    const previousSubs = countIn(payments,"paidAt",previous.start,previous.end);
     const currentPayments = payments.filter(p=>{const at=millis(p.paidAt);return at!==null&&at>=period.start&&at<period.end;});
     const previousPayments = payments.filter(p=>{const at=millis(p.paidAt);return at!==null&&at>=previous.start&&at<previous.end;});
     const currentRevenue = metrics.revenue(currentPayments);
@@ -65,7 +65,7 @@ module.exports = async function adminAnalytics(req, res) {
     const result={
       period:{from:new Date(period.start).toISOString(),to:new Date(period.end).toISOString(),timezone:"UTC"},
       users:{series:countSeries(users,"createdAt"),comparison:compare(currentUsers,previousUsers)},
-      subscriptions:{series:countSeries(subscriptions,"startsAt"),comparison:compare(currentSubs,previousSubs),source:"subscriptions.startsAt; documento actual por utilizador, sem histórico completo de renovações"},
+      subscriptions:{series:countSeries(payments,"paidAt"),comparison:compare(currentSubs,previousSubs),source:"payment_transactions.paidAt; cada pagamento confirmado conta como uma venda/renovação"},
       payments:{series:paymentSeries,comparison:compare(currentPayments.length,previousPayments.length)},
       revenue:{series:revenueSeries,comparison:compare(currentRevenue.grossCents/100,previousRevenue.grossCents/100),epayFee:currentRevenue.transactionsWithFee===currentRevenue.transactions&&currentRevenue.transactions>0?currentRevenue.feeCents/100:null,epayNetAmount:currentRevenue.transactionsWithNet===currentRevenue.transactions&&currentRevenue.transactions>0?currentRevenue.netCents/100:null,financialsReconciled:currentRevenue.financialsReconciled}
     };
