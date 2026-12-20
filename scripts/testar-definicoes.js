@@ -151,6 +151,11 @@ assert.match(html, /728 × 90 px/);
 assert.match(html, /300 × 250 px/);
 assert.match(html, /300 × 100 px/);
 assert.match(html, /250 × 250 px/);
+for (const posicao of ["catalogo-superior", "codigo-estrada-cabecalho", "sinais-transito-cabecalho"]) {
+  const bloco = html.split('data-ad-placement="' + posicao + '"')[1].split("</article>")[0];
+  assert.match(bloco, /quadro-728x90/, posicao + " deve mostrar quadro 728×90");
+  assert.match(bloco, /728 × 90 px/, posicao + " deve indicar 728 × 90 px");
+}
 assert.equal((html.match(/class="posicao-publicidade"/g) || []).length, 13, "Cada posição publicitária deve ter um quadro independente");
 for (const posicao of idsPublicidade) {
   assert.ok(html.includes('data-ad-placement="' + posicao + '"'), "Falta o quadro para a posição: " + posicao);
