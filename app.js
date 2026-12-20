@@ -945,8 +945,10 @@
   function queryPeriodoAdmin(path) {
     var query=path+"?period="+encodeURIComponent(adminPeriod);
     if(adminPeriod==="custom"){
+      var endPeriod=new Date(adminPeriodTo+"T23:59:59.999Z");
+      if(endPeriod.getTime()>Date.now())endPeriod=new Date();
       query+="&from="+encodeURIComponent(adminPeriodFrom+"T00:00:00.000Z");
-      query+="&to="+encodeURIComponent(adminPeriodTo+"T23:59:59.999Z");
+      query+="&to="+encodeURIComponent(endPeriod.toISOString());
     }
     return query;
   }
