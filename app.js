@@ -977,10 +977,30 @@
       html+="<article class='admin-metric'><span>Assinaturas activas agora</span><strong>"+esc(sub.activeNow||0)+"</strong></article><article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
       html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta paga</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Taxa real ePay disponível</span><strong>"+(r.epayFee==null?"Por reconciliar":esc(r.epayFee)+" MT")+"</strong></article><article class='admin-metric'><span>Valor líquido real ePay</span><strong>"+(r.epayNetAmount==null?"Por reconciliar":esc(r.epayNetAmount)+" MT")+"</strong></article></div>";
       html+="<p class='admin-note'>Taxa e valor líquido são apresentados apenas quando recebidos da ePay. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
+      html+="<section class='admin-epay-sync'><div><h2>Sincronização ePay</h2><p class='admin-note'>Consultar os pagamentos registados e actualizar taxas, valores líquidos e estado das subscrições a partir da ePay.</p></div><button class='btn' id='admin-epay-sync' type='button'>Sincronizar agora</button><div id='admin-epay-sync-result' role='status' aria-live='polite'></div></section>";
       html+="<h2>Evolução e crescimento</h2><div id='admin-growth-charts' class='admin-growth-charts'></div>";
       if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
       html+="<div id='admin-module-content'></div></section>";
       app.innerHTML=html;
+      var syncButton=app.querySelector("#admin-epay-sync");
+      if(syncButton)syncButton.addEventListener("click",function(){
+        var output=app.querySelector("#admin-epay-sync-result");
+        syncButton.disabled=true;syncButton.textContent="A sincronizar...";
+        if(output)output.textContent="A consultar os registos e a API ePay...";
+        fetch(apiUrl("/api/admin/epay-sync"),{method:"POST",headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+        .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+        .then(function(result){
+          if(!result.ok)throw new Error(result.data.error||"Falha na sincronização.");
+          var d=result.data,b=d.balance;
+          var message="Verificadas: "+d.checked+" · Sincronizadas: "+d.synced+" · Taxas/líquidos actualizados: "+d.financial+" · Sem correspondência: "+d.unmatched+" · Falhas: "+d.failed;
+          if(d.truncated)message+=" · Limite de 500 registos atingido; repetir para continuar.";
+          if(b)message+=" · Saldo ePay: "+JSON.stringify(b);
+          if(d.balanceError)message+=" · Saldo: "+d.balanceError;
+          if(output)output.textContent=message;
+          carregarPainelAdmin();
+        }).catch(function(error){if(output)output.textContent=error.message;})
+        .finally(function(){syncButton.disabled=false;syncButton.textContent="Sincronizar agora";});
+      });
       var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){
         adminPeriod=this.value;
         if(adminPeriod==="custom"){
