@@ -11,7 +11,9 @@ assert.match(sync, /authenticatedOwner\(req\)/, "a sincronização deve exigir o
 assert.match(sync, /epayRequest\("\/payments" \+ query/, "deve consultar a lista oficial de pagamentos");
 assert.match(sync, /limit=100/, "deve respeitar o limite documentado da ePay");
 assert.match(sync, /starting_after/, "deve paginar por cursor");
-assert.match(sync, /pages < 50/, "deve limitar uma execução");
+assert.match(sync, /requestedCursor/, "deve aceitar o cursor da página seguinte");
+assert.match(sync, /nextCursor/, "deve devolver o cursor para continuar a sincronização em lotes");
+assert.match(sync, /limit=100/, "cada pedido deve processar apenas um lote limitado");
 assert.match(sync, /applyProviderPayment\(db, payment\)/, "deve reconciliar o pagamento com a assinatura");
 assert.match(sync, /txIdFromReference/, "deve associar pela referência ESTRADA-JB");
 assert.match(sync, /providerFee = fee/, "deve guardar a taxa real");
@@ -36,5 +38,7 @@ assert.match(analytics, /series\(activatedPayments, "paidAt", period\)/, "a sér
 assert.match(analytics, /series\(payments, "paidAt", period\)/, "a série de pagamentos deve contar todos os pagamentos confirmados");
 assert.match(app, /admin-epay-sync/, "o painel deve disponibilizar a sincronização financeira");
 assert.match(app, /api\/admin\/epay-sync/, "o botão deve chamar o endpoint administrativo");
+assert.match(app, /function processarLote\(\)/, "o painel deve continuar automaticamente até terminar a paginação");
+assert.match(app, /if\(d\.hasMore\)[\s\S]*return processarLote\(\)/, "o painel deve pedir o lote seguinte enquanto houver mais pagamentos");
 assert.doesNotMatch(sync, /0\.08|8\s*%|0\.92/, "não pode estimar a taxa por percentagem fixa");
 console.log("GER-048 ePay: paginação, reconciliação, taxa/líquido reais, saldo e segurança do proprietário verificados.");
