@@ -23,7 +23,7 @@ assert.equal(policy.obterPlano(), null, "não deve mostrar anúncios enquanto a 
 assert.equal(policy.criarSlot("inicio-inferior"), "", "não deve criar slots antes da validação");
 
 const esperados = {
-  free: 14,
+  free: 15,
   weekly_basic: 9,
   weekly_full: 6,
   monthly_basic: 3,
@@ -66,6 +66,7 @@ assert.equal(policy.posicoes["codigo-estrada-cabecalho"], "display-728x90", "o C
 assert.equal(policy.posicoes["sinais-transito-cabecalho"], "display-728x90", "os Sinais de Trânsito devem reservar o formato 728x90");
 assert.equal(policy.posicoes["quiz-sinais-superior"], "display-728x90", "o Quiz deve reservar o formato 728x90");
 assert.equal(policy.posicoes["planos-superior"], "display-728x90", "a página de planos deve reservar 728x90 no topo");
+assert.equal(policy.posicoes["planos-entre-semanal-mensal"], "display-728x90", "a página de planos deve reservar 728x90 entre os pacotes semanais e mensais");
 assert.equal(policy.posicoes["planos-inferior"], "display-350x220", "a página de planos deve reservar 350x220 na parte inferior");
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 300, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-728x90"])), { largura: 728, altura: 90 });
