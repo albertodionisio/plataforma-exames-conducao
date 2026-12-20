@@ -293,7 +293,7 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - A resposta identifica expressamente que liquidação ePay, reembolsos/estornos e receitas publicitárias não estão disponíveis nas fontes auditadas.
 - O histórico de exames é limitado a 20 itens por utilizador; os números de tentativas são apresentados com essa limitação.
 
-**Estado:** primeira camada de endpoints e cálculos implementada no código; ainda depende da configuração do proprietário, da execução dos testes/CI e de validação com dados reais. Não existe ainda interface visual, entrada «ADM; JJB», nem reconciliação de liquidação ePay. A Etapa 2 não deve ser marcada como integralmente concluída antes da validação dos endpoints e dos dados.
+**Estado:** primeira camada de endpoints e cálculos implementada no código. O workflow «Validar integração Firebase» run 3321 passou no commit `a653baffece26d9b8b366dc76a066d8f2fc9090e`; a activação continua dependente de `ADMIN_OWNER_UID` no ambiente de produção, e a validação contra dados reais/reconciliação ePay permanece pendente. A interface inicial e a entrada «ADM; JJB» estão documentadas na secção 14; gráficos e filtro personalizado na interface ainda não estão concluídos. A Etapa 2 não deve ser marcada como integralmente concluída antes da validação dos endpoints e dos dados.
 
 
 
