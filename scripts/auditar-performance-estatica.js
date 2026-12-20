@@ -22,8 +22,8 @@ assert.ok(animacoes.length >= 5, "as animações da marca devem continuar presen
 assert.match(css, /background:\s*#000(?:000)?;/i, "a apresentação deve ter fundo preto");
 assert.match(css, /\.splash-marca\s*\{[^}]*width:\s*clamp\(56px,\s*13vw,\s*76px\)/s,
   "o ícone da apresentação deve ser pequeno e centrado");
-assert.match(css, /\.splash-assinatura\s*\{[^}]*position:\s*static/s,
-  "a assinatura deve ficar junto do ícone, no centro do ecrã");
+assert.match(css, /\.splash-assinatura\s*\{[^}]*position:\s*absolute[^}]*bottom:\s*calc\(6vh/s,
+  "a assinatura deve ficar centrada horizontalmente na zona inferior do splash, separada do ícone central");
 
 function tempoMs(token) {
   if (/^(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)ms$/.test(token)) return Number.parseFloat(token);
