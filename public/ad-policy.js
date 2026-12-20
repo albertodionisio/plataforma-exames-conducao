@@ -8,7 +8,8 @@
     "quiz-sinais-superior": "display-728x90",
     "catalogo-entre-exames": "display-300x250",
     "catalogo-inferior": "display-300x250",
-    "planos-entre-cartoes": "display-300x250",
+    "planos-superior": "display-728x90",
+    "planos-inferior": "display-350x220",
     "resultado-exame-inferior": "display-300x250",
     "revisao-exame-superior": "display-300x250",
     "revisao-entre-perguntas": "display-300x250",
@@ -22,7 +23,8 @@
     "display-300x250": { largura: 300, altura: 250 },
     "display-728x90": { largura: 728, altura: 90 },
     "display-300x100": { largura: 300, altura: 100 },
-    "display-250x250": { largura: 250, altura: 250 }
+    "display-250x250": { largura: 250, altura: 250 },
+    "display-350x220": { largura: 350, altura: 220 }
   };
   var POR_PLANO = {
     free: Object.keys(POSICOES),
