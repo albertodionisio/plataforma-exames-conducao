@@ -10,6 +10,8 @@ const stylesSource = fs.readFileSync(path.join(__dirname, "..", "styles.css"), "
 assert.match(appSource, /data-action='admin-entry'>ADM; JJB/);
 assert.match(appSource, /Continuar com Google/);
 assert.match(appSource, /authUser\.getIdToken\(true\)/);
+assert.ok(appSource.includes('if (adminMode) { authMode = "login"; registo = false; }'));
+assert.ok(appSource.includes('if (h === "/entrar") {\n      adminMode = false;'));
 assert.match(appSource, /api\/admin\/overview/);
 assert.match(appSource, /api\/admin\/list/);
 assert.doesNotMatch(appSource, /calculatedCommission8Percent|calculatedNet92Percent/);
