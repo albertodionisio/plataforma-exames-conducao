@@ -7,6 +7,7 @@ const CONFIG = Object.freeze({
   subscriptions: { collection: "subscriptions", order: "updatedAt" },
   payments: { collection: "payment_transactions", order: "createdAt" }
 });
+function valueOrNull(value) { return value === undefined || value === null ? null : value; }
 function publicRecord(resource, id, data) {
   if (resource === "users") return { uid: id, email: data.email || null, displayName: data.displayName || null,
     phone: data.phone || null, createdAt: data.createdAt || null, updatedAt: data.updatedAt || null };
@@ -14,9 +15,9 @@ function publicRecord(resource, id, data) {
     exams: data.exams || null, status: data.status || null, startsAt: data.startsAt || null,
     endsAt: data.endsAt || null, graceUntil: data.graceUntil || null, updatedAt: data.updatedAt || null };
   return { transactionId: id, uid: data.uid || null, planCode: data.planCode || null, planName: data.planName || null,
-    amount: data.amount || null, currency: data.currency || null, status: data.status || null,
+    amount: valueOrNull(data.amount), currency: data.currency || null, status: data.status || null,
     provider: data.provider || null, providerEnvironment: data.providerEnvironment || null, paymentType: data.paymentType || null,
-    providerFee: data.providerFee || null, providerNetAmount: data.providerNetAmount || null,
+    providerFee: valueOrNull(data.providerFee), providerNetAmount: valueOrNull(data.providerNetAmount),
     financialDataSource: data.financialDataSource || null, financialSyncedAt: data.financialSyncedAt || null,
     externalReference: data.externalReference || null, providerPaymentId: data.providerPaymentId || null,
     createdAt: data.createdAt || null, paidAt: data.paidAt || null,
