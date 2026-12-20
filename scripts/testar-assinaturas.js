@@ -145,8 +145,8 @@ assert.match(codigoPlanos, /inserirPublicidade\(raiz, "planos-superior"\)/, "o q
 assert.match(codigoPlanos, /indice === 2\) inserirPublicidade\(raiz, "planos-entre-semanal-mensal", grupo\)/, "o quadro 728×90 deve ficar depois dos dois pacotes semanais e antes dos mensais");
 assert.match(codigoPlanos, /inserirPublicidade\(raiz, "planos-inferior"\)/, "o quadro 350×220 deve aparecer no fim da página");
 assert.doesNotMatch(codigoPlanos, /planos-entre-cartoes/, "não deve permanecer o antigo anúncio entre cartões");
-assert.match(codigoPlanos, /fetch\("\/api\/payments\/create"/);
-assert.match(codigoPlanos, /fetch\("\/api\/payments\/status/);
+assert.match(codigoPlanos, /fetch\(apiUrl\("\/api\/payments\/create"/);
+assert.match(codigoPlanos, /fetch\(apiUrl\("\/api\/payments\/status/);
 assert.match(codigoPlanos, /onAuthStateChanged/, "o retorno ePay deve aguardar a restauração da sessão Firebase");
 assert.match(codigoPlanos, /PLANO ACTIVO/, "a assinatura deve ser identificada no cartão do plano correspondente");
 assert.match(codigoPlanos, /O pagamento não será repetido/, "a interface deve desencorajar um segundo pagamento quando a sessão ainda não foi restaurada");
