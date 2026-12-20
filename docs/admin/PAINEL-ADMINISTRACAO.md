@@ -261,7 +261,7 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 ### 12.4 Lacunas confirmadas
 
 1. Não foi feita contagem/inspecção integral dos documentos Firestore em produção; a auditoria do repositório não prova cobertura nem qualidade dos dados reais.
-2. Não foi confirmada a disponibilidade de relatórios de liquidação, taxas por transacção, estornos ou reembolsos na conta ePay. A taxa de 8% continua a ser cálculo operacional, não comprovativo de liquidação.
+2. A documentação oficial ePay confirma os campos `fee` e `net_amount` por pagamento, consulta individual `GET /v1/payments/{id}`, listagem paginada `GET /v1/payments` e saldo `GET /v1/balance`. A integração do painel ainda precisa de sincronizar o histórico e consultar o saldo. Não estimar a taxa.
 3. `exam_attempts` limita o histórico a 20 itens por utilizador; não serve como arquivo completo de tentativas.
 4. Não existe fonte de actividade de navegação/sessão que permita definir utilizadores activos. Registos, tentativas e utilizadores activos devem continuar separados.
 5. Não foi encontrada fonte de receita publicitária confirmada. Não incluir receita de anúncios no total.
@@ -286,8 +286,8 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 ### Etapa 2 — primeira camada read-only implementada
 
 - Criado `api/admin/overview.js`, protegido pela autorização da Etapa 1. Disponibiliza resumo por período: 24h, 7, 15, 30 dias ou intervalo personalizado.
-- Criado `lib/admin-metrics.js` para validar períodos, converter MZN em cêntimos, deduplicar pagamentos e calcular bruto, comissão de 8%, líquido de 92% e comparação com período anterior.
-- O resumo inclui registos de utilizadores (o bloco de novos registos só existe quando há pelo menos um), tentativas disponíveis no histórico, subscrições activas actuais, pagamentos confirmados/pendentes/falhados e receita calculada.
+- Criado `lib/admin-metrics.js` para validar períodos, converter MZN em cêntimos, deduplicar pagamentos e calcular bruto, taxas e líquido apenas a partir de valores reais ePay guardados, com comparação com período anterior.
+- O resumo inclui registos de utilizadores (o bloco de novos registos só existe quando há pelo menos um), tentativas disponíveis no histórico, subscrições activas actuais, pagamentos confirmados/pendentes/falhados e valores financeiros ePay disponíveis.
 - Criado `api/admin/list.js` para consulta paginada read-only dos módulos utilizadores, exames, assinaturas e pagamentos, com limite máximo de 100 por página e projecção de campos reduzida. Criados índices Firestore compostos para consultas de pagamentos por estado/data e histórico de exames por UID.
 - Não são expostos links de checkout, chaves de idempotência, tokens ou respostas completas dos exames nas listagens.
 - A resposta identifica expressamente que liquidação ePay, reembolsos/estornos e receitas publicitárias não estão disponíveis nas fontes auditadas.
@@ -305,3 +305,12 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - A interface inicial apresenta visão geral, indicadores de pagamentos/receita bruta/comissão calculada de 8%/receita líquida calculada de 92%, e módulos de utilizadores, exames, assinaturas e pagamentos em modo de leitura.
 - A sessão normal não é terminada para abrir o painel; existe ligação para regressar à plataforma.
 - **Limitações de publicação:** não foi possível configurar `ADMIN_OWNER_UID` sem o UID confirmado da conta proprietária e sem acesso às variáveis do ambiente de produção. Até essa configuração, o endpoint falha fechado com 503. O código não contém UID, email, password ou token hardcoded. CI, deployment e validação visual real ainda têm de ser confirmados.
+
+
+## 15. Auditoria complementar da API ePay e correcção financeira — 20/12/2026
+
+- A documentação oficial consultada confirma que o objecto pagamento contém `fee` (taxa ePay) e `net_amount` (valor líquido da loja), ambos nulos até ao pagamento. Também confirma `GET /v1/payments/{id}`, `GET /v1/payments` com cursor e filtros, e `GET /v1/balance` com saldo disponível, em maturação e em trânsito.
+- O código anterior calculava taxa fixa de 8% e líquido de 92% em `lib/admin-metrics.js`; esse cálculo foi removido. Agora apenas valores efectivamente recebidos da ePay podem compor os totais de taxa/líquido.
+- `lib/epay.js` guarda os campos reais recebidos nos callbacks/consultas como `providerFee` e `providerNetAmount`, identificando origem e data quando ambos estão presentes. `api/admin/overview.js` e `api/admin/list.js` apresentam os campos e a cobertura da reconciliação.
+- Teste `scripts/testar-admin-metrics.js` actualizado para garantir que transacções sem taxa/líquido não produzem estimativas.
+- **Não concluído:** endpoint administrativo para saldo e sincronização histórica paginada, interface com gráficos/relatórios/filtros completos e validação em produção. O deployment observado para o último commit desta sequência estava QUEUED.
