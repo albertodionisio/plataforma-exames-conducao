@@ -964,3 +964,9 @@ body:has(#app > .estado) main#app{
 .admin-record-detail dt{font-weight:600;color:var(--texto-secundario,#667085);overflow-wrap:anywhere}
 .admin-record-detail dd{margin:0;overflow-wrap:anywhere}
 @media(max-width:600px){.admin-list-tools{grid-template-columns:1fr 1fr}.admin-list-tools label:first-child{grid-column:1/-1}.admin-list-tools button{width:100%}.admin-pagination{align-items:stretch}.admin-pagination button{flex:1}.admin-pagination span{width:100%;text-align:center;order:-1}}
+
+.admin-custom-period{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:10px 0 16px;padding:12px;border:1px solid var(--linha);border-radius:10px}
+.admin-custom-period label{display:flex;flex-direction:column;gap:5px;font-size:.82rem}
+.admin-custom-period input{padding:9px 10px;border:1px solid var(--linha);border-radius:8px;background:var(--fundo-card,#fff);color:inherit;font:inherit}
+.admin-custom-period p{flex-basis:100%;margin:0;color:#b42318;font-size:.82rem}
+@media(max-width:600px){.admin-custom-period{display:grid;grid-template-columns:1fr 1fr}.admin-custom-period button{grid-column:1/-1;width:100%}}
