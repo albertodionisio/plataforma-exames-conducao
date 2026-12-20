@@ -288,7 +288,7 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - Criado `api/admin/overview.js`, protegido pela autorização da Etapa 1. Disponibiliza resumo por período: 24h, 7, 15, 30 dias ou intervalo personalizado.
 - Criado `lib/admin-metrics.js` para validar períodos, converter MZN em cêntimos, deduplicar pagamentos e calcular bruto, comissão de 8%, líquido de 92% e comparação com período anterior.
 - O resumo inclui registos de utilizadores (o bloco de novos registos só existe quando há pelo menos um), tentativas disponíveis no histórico, subscrições activas actuais, pagamentos confirmados/pendentes/falhados e receita calculada.
-- Criado `api/admin/list.js` para consulta paginada read-only dos módulos utilizadores, exames, assinaturas e pagamentos, com limite máximo de 100 por página e projecção de campos reduzida.
+- Criado `api/admin/list.js` para consulta paginada read-only dos módulos utilizadores, exames, assinaturas e pagamentos, com limite máximo de 100 por página e projecção de campos reduzida. Criados índices Firestore compostos para consultas de pagamentos por estado/data e histórico de exames por UID.
 - Não são expostos links de checkout, chaves de idempotência, tokens ou respostas completas dos exames nas listagens.
 - A resposta identifica expressamente que liquidação ePay, reembolsos/estornos e receitas publicitárias não estão disponíveis nas fontes auditadas.
 - O histórico de exames é limitado a 20 itens por utilizador; os números de tentativas são apresentados com essa limitação.
