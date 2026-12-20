@@ -17,6 +17,9 @@ function publicRecord(resource, id, data) {
   if (resource === "payments") return { transactionId: id, uid: data.uid || null, planCode: data.planCode || null,
     amount: data.amount || null, currency: data.currency || null, status: data.status || null,
     provider: data.provider || null, providerEnvironment: data.providerEnvironment || null,
+    paymentType: data.paymentType || null,
+    providerFee: data.providerFee || null, providerNetAmount: data.providerNetAmount || null,
+    financialDataSource: data.financialDataSource || null, financialSyncedAt: data.financialSyncedAt || null,
     externalReference: data.externalReference || null, providerPaymentId: data.providerPaymentId || null,
     createdAt: data.createdAt || null, paidAt: data.paidAt || null,
     subscriptionActivated: data.subscriptionActivated === true };
