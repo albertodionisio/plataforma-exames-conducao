@@ -1,6 +1,7 @@
 "use strict";
 const assert = require("node:assert/strict");
 const analytics = require("../lib/admin-analytics");
+const app = require("node:fs").readFileSync("app.js", "utf8");
 const DAY = 86400000;
 const start = 2000000000000;
 const period = { start, end: start + 7 * DAY, duration: 7 * DAY, mode: "7d" };
@@ -40,6 +41,7 @@ const down = analytics.buildAnalytics(
 );
 assert.equal(sum(down.users.series), 0, "a linha deve permanecer com zero no período sem novos utilizadores");
 assert.equal(down.users.comparison.percentage, -100, "a comparação deve mostrar a descida de 100%");
+assert.match(app, /comparacao\.previous\)>0/, "o gráfico deve continuar visível como linha a zero quando o período anterior tinha actividade");
 const empty = analytics.buildAnalytics([], [], period);
 assert.equal(empty.users, undefined, "não desenhar a série de utilizadores quando os dois períodos não têm registos");
 console.log("testar-admin-analytics: OK — séries independentes, tendências, comparações e receita bruta reconciliada.");
