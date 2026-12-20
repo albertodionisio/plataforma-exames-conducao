@@ -53,7 +53,7 @@ function response() { return { setHeader() {} }; }
   let res = response();
   await handler({ method: "GET", query: { resource: "users", limit: "2" } }, res);
   assert.equal(res.statusCode, 200);
-  assert.deepEqual(res.body.items.map(x => x.uid), ["u3", "u2"]);
+  assert.deepEqual(Array.from(res.body.items, x => x.uid), ["u3", "u2"]);
   assert.equal(res.body.hasMore, true);
   assert.equal(res.body.nextCursor, "u2");
 
@@ -66,7 +66,7 @@ function response() { return { setHeader() {} }; }
   res = response();
   await handler({ method: "GET", query: { resource: "users", search: "ANA" } }, res);
   assert.equal(res.statusCode, 200);
-  assert.deepEqual(res.body.items.map(x => x.email), ["ana@example.com"]);
+  assert.deepEqual(Array.from(res.body.items, x => x.email), ["ana@example.com"]);
 
   res = response();
   await handler({ method: "GET", query: { resource: "users", id: "u2" } }, res);
