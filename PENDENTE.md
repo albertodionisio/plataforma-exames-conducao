@@ -78,3 +78,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - `styles.css`: ferramentas e detalhes adaptáveis a ecrãs móveis.
 - O endpoint limita cada pesquisa a 5.000 documentos examinados por pedido; quando esse limite é atingido, informa o utilizador para refinar os filtros. Não é uma pesquisa indexada de texto integral.
 - **Ainda pendente nesta primeira etapa:** testes automatizados/CI, verificação de índices Firestore, validação com dados reais e interface em telemóvel, revisão da cobertura dos campos e completar secções de relatórios e publicidade. Não considerar o painel completo nem publicado.
+
+
+### GER-048 — Relatórios operacionais — IMPLEMENTAÇÃO INICIAL (20/12/2026)
+- Adicionado o módulo «Relatórios» à navegação. Usa o endpoint protegido de visão geral e apresenta indicadores operacionais por período seleccionado, sem substituir a reconciliação ePay.
+- **Pendente:** intervalo personalizado na interface, relatórios históricos mais completos, exportação e validação em produção. A secção Publicidade fica para a etapa final, conforme decisão do proprietário.
