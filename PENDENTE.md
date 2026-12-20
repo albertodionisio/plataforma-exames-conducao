@@ -34,12 +34,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Correcção de formato concluída em 20/12/2026: catálogo superior alinhado à zona Display 300×250 existente (`VITE_ADCASH_ZONE_CATALOGO`); Quiz de Sinais mantém a zona Display 728×90 (`VITE_ADCASH_ZONE_QUIZ_SINAIS`). A variável antiga `_728X90` não é necessária. Os espaços sem zona compatível continuam como placeholders.
 
 ## PUB-003 — quadros visuais nos locais reservados a anúncios
-- Estado: EM CURSO — 20/12/2026. Tarefa separada de DEF-008 (Definições) e da integração de criativos PUB-002.
+- Estado: IMPLEMENTADO NO CÓDIGO; testes automáticos aprovados; validação visual em produção pendente.
 - Objectivo: mostrar, nas próprias páginas e nos locais de inserção já definidos, um quadro ilustrativo que permita identificar visualmente cada espaço publicitário antes de existir criativo real.
 - Apresentação: etiqueta superior «ADS · PUBLICIDADE»; no centro, a dimensão correspondente, em píxeis (largura × altura); moldura clara discreta, consistente com os quadros identificadores já usados no conteúdo dos exames.
 - Formatos: 300×250, 728×90, 300×100 e 250×250, sempre ligados à posição própria. O marcador desaparece visualmente quando o criativo real ocupa o contentor.
 - Regras: manter posições e locais já definidos; não criar novas zonas AdCash nem mover anúncios; preservar elegibilidade por plano e ausência total de slots no Mensal Completo. A página Definições não substitui estes marcadores nas páginas de destino.
-- Implementação iniciada na `public/ad-policy.js`, `styles.css`, `scripts/testar-publicidade.js`, `scripts/testar-cache.js` e `service-worker.js`; falta executar/confirmar os testes, verificar o deployment e validar visualmente no telemóvel.
+- Implementação concluída em `public/ad-policy.js`, `styles.css`, `scripts/testar-publicidade.js`, `scripts/testar-cache.js` e `service-worker.js`; workflow próprio de publicidade e workflow de cache passaram. Falta validar visualmente os quadros nas páginas no deployment actual.
 
 ## GER-048 — Painel de Administração do proprietário
 
