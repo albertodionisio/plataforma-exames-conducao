@@ -295,3 +295,13 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 
 **Estado:** primeira camada de endpoints e cálculos implementada no código; ainda depende da configuração do proprietário, da execução dos testes/CI e de validação com dados reais. Não existe ainda interface visual, entrada «ADM; JJB», nem reconciliação de liquidação ePay. A Etapa 2 não deve ser marcada como integralmente concluída antes da validação dos endpoints e dos dados.
 
+
+
+## 14. Interface inicial e autenticação Google existente — 20/12/2026
+
+- A entrada discreta «ADM; JJB» aparece no ecrã de início de sessão normal.
+- O clique abre o fluxo administrativo, mas **não cria credenciais próprias**: reutiliza exactamente a autenticação Firebase e o botão Google «Continuar com Google» que já existe no login normal.
+- Depois do login, a aplicação obtém o Firebase ID token da sessão e consulta o endpoint administrativo. A autorização final continua exclusivamente no servidor através de `ADMIN_OWNER_UID`; conta autenticada sem UID autorizado recebe recusa.
+- A interface inicial apresenta visão geral, indicadores de pagamentos/receita bruta/comissão calculada de 8%/receita líquida calculada de 92%, e módulos de utilizadores, exames, assinaturas e pagamentos em modo de leitura.
+- A sessão normal não é terminada para abrir o painel; existe ligação para regressar à plataforma.
+- **Limitações de publicação:** não foi possível configurar `ADMIN_OWNER_UID` sem o UID confirmado da conta proprietária e sem acesso às variáveis do ambiente de produção. Até essa configuração, o endpoint falha fechado com 503. O código não contém UID, email, password ou token hardcoded. CI, deployment e validação visual real ainda têm de ser confirmados.
