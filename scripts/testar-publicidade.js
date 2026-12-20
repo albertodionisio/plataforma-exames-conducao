@@ -55,7 +55,10 @@ assert.match(fs.readFileSync("index.html", "utf8"), /public\/ad-policy\.js[\s\S]
 const adcash = fs.readFileSync("public/adcash.js", "utf8");
 assert.match(adcash, /config\.zones\[POSICAO\]/, "a zona do catálogo deve vir da configuração de ambiente");
 assert.doesNotMatch(adcash, /12576058/, "o ID da zona não deve ficar hardcoded no adaptador");
-assert.match(adcash, /var POSICAO = "catalogo-superior"/, "a zona 300x250 deve ficar no topo do catálogo");
+assert.match(adcash, /var POSICAO = "catalogo-superior"/, "a zona deve ficar no topo do catálogo");
+assert.match(adcash, /Sem criativo, o quadro de 728x90 deve permanecer visível/, "o quadro do catálogo deve permanecer visível quando o anúncio não carrega");
+assert.match(adcash, /placeholder\.hidden = false/, "a ausência de criativo deve restaurar o quadro ilustrativo");
+assert.doesNotMatch(adcash, /slot\.hidden = true/, "o adaptador não deve ocultar o espaço do catálogo por falta de criativo");
 assert.match(adcash, /root\.aclib\.runBanner\(/, "a integração deve chamar directamente o método oficial Display");
 assert.match(adcash, /renderIn:\s*"#publicidade-catalogo-superior"/, "o anúncio do catálogo deve ser direccionado para o seu contentor");
 assert.equal(policy.posicoes["catalogo-superior"], "display-728x90", "o primeiro anúncio do catálogo deve reservar o formato 728x90");
