@@ -103,6 +103,11 @@ for (const id of ["faq","contacto","reportar","sobre","termos","privacidade","fo
   assert.match(ajuda, new RegExp('id="' + id + '"'), "Falta a secção pública " + id);
 }
 assert.match(ajuda, /Atendimento ainda não disponível/);
+assert.match(ajuda, /criar conta ou iniciar sessão/);
+assert.match(ajuda, /checkout ePay/);
+assert.match(ajuda, /sincroniza o progresso\/histórico associado à conta/);
+assert.doesNotMatch(ajuda, /Ainda não existe registo nem início de sessão/);
+assert.doesNotMatch(ajuda, /adesão e os pagamentos ainda não estão activos/);
 assert.match(ajuda, /Documento ainda não publicado/);
 assert.match(ajuda, /Não apresentamos contactos inventados/);
 assert.match(ajudaCss, /@media\(max-width:520px\)/);
