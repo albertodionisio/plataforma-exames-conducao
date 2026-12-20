@@ -83,7 +83,7 @@ const configAds = fs.readFileSync("public/adcash-config.js", "utf8");
 const buildAds = fs.readFileSync("scripts/build-publicidade.js", "utf8");
 assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
 assert.match(buildAds, /VITE_ADS_ENABLED/, "o build deve ler o interruptor geral do Vercel");
-assert.match(buildAds, /VITE_ADCASH_ZONE_CATALOGO/, "o build deve ler a zona do catálogo");
+assert.match(buildAds, /VITE_ADCASH_ZONE_CATALOGO_728X90/, "o build deve ler a zona do catálogo");
 assert.match(buildAds, /VITE_ADCASH_ZONE_QUIZ_SINAIS/, "o build deve ler a zona do Quiz");
 assert.match(buildAds, /function lerZona/, "o build deve validar os IDs das zonas");
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
