@@ -4,7 +4,7 @@ const adminAuth = require("../../lib/admin");
 
 const CONFIG = Object.freeze({
   users: { collection: "users", order: "createdAt" },
-  exams: { collection: "exam_attempts", order: "updatedAt", filter: ["kind", "history"] },
+  exams: { collection: "exam_attempts", order: "uid", filter: ["kind", "history"] },
   subscriptions: { collection: "subscriptions", order: "updatedAt" },
   payments: { collection: "payment_transactions", order: "createdAt" }
 });
