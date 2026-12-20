@@ -60,6 +60,8 @@ Para cada intervalo, apresentar pelo menos:
 
 O painel deve incluir gráficos separados para evolução de utilizadores e receitas, com escala temporal legível. Distinguir novos registos de utilizadores activos; não chamar «activos» aos simples registos. Definir no desenvolvimento a fonte e o significado exacto de actividade.
 
+**Regra de apresentação quando não existem novos registos:** se o intervalo seleccionado não tiver novos registos de utilizadores, não apresentar o indicador/lista/gráfico de novos registos vazio nem um valor artificial «0»; omitir esse bloco de informação. Não ocultar os restantes indicadores do painel que tenham dados. Se não houver dados para um módulo inteiro, manter o estado vazio discreto sem inventar conteúdo.
+
 ## 6. Etapas de execução
 
 ### Etapa 0 — Auditoria de dados e arquitectura
