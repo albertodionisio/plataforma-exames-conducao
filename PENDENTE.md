@@ -43,19 +43,17 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## GER-048 — Painel de Administração do proprietário
 
-- Estado: EM CURSO — GER-048 — 2026-12-20 — implementação técnica inicial presente na `main`; activação em produção ainda bloqueada.
-- **Etapa 0 — CONCLUÍDA:** auditoria documental do modelo de dados, endpoints, estados e limitações em `docs/admin/PAINEL-ADMINISTRACAO.md` §12. A cobertura histórica real do Firestore e a liquidação ePay ainda não foram reconciliadas.
-- **Etapa 1 — PARCIAL / BLOQUEADA PARA ACTIVAÇÃO:** `lib/admin.js` protege os endpoints por comparação server-side com `ADMIN_OWNER_UID`. A autorização falha fechada quando a variável não existe. Falta o proprietário configurar o UID da sua conta Firebase directamente nas variáveis do ambiente de produção; não enviar UID, password ou token no chat.
-- **Etapa 2 — PARCIAL:** endpoints read-only e listagens iniciais existem. Em 20/12/2026 foi corrigida a regra financeira: a taxa e o líquido deixam de ser calculados a 8%/92%; o backend guarda `fee` e `net_amount` reais quando recebidos da ePay e as listagens passam a expô-los. Os registos antigos sem estes campos ficam não reconciliados. Testes foram actualizados, mas ainda não executados/confirmados nesta sessão.
-- **Interface inicial — IMPLEMENTADA NO CÓDIGO:** «ADM; JJB» aparece discretamente no ecrã normal de início de sessão e reutiliza o mesmo botão Google «Continuar com Google» e a mesma sessão Firebase. Não existe segundo botão nem palavra-passe administrativa. Após login, o backend decide se a conta é a proprietária. O painel inicial tem visão geral e módulos read-only, com estilos responsivos.
-- **Limitações da interface:** ainda falta filtro personalizado na interface, validação visual em dispositivos e confirmação de deployment; as listagens actuais são uma primeira versão e a reconciliação financeira não está concluída.
-- **Segurança:** nenhuma credencial ou UID está hardcoded. Conta Google comum, mesmo com plano pago, não recebe acesso administrativo. Todos os endpoints administrativos verificam autorização no servidor.
-- **Pendências:** configurar `ADMIN_OWNER_UID` em produção; confirmar o login Google com a conta proprietária; testar recusas com conta normal; validar endpoints e dados reais; completar gráficos, filtros personalizados, relatórios, reconciliação ePay/publicidade, revisão de privacidade e deployment.
-- **Regra financeira actualizada em 20/12/2026:** ePay é fonte financeira de verdade. Usar `amount`, `fee` e `net_amount` devolvidos pela ePay por transacção. Nunca estimar taxa fixa de 8% nem líquido de 92%. Registos sem fee/net ficam por reconciliar. Próxima etapa: consulta administrativa do saldo `GET /v1/balance`, importação paginada `GET /v1/payments`, sincronização de transacções antigas e apresentação dos totais reais.
-- **Regra de novos registos:** se não houver novos registos no período, omitir totalmente esse bloco, sem mostrar zero nem gráfico vazio.
-- **Decisões ainda dependentes do proprietário:** configurar a conta Firebase proprietária de forma segura; confirmar a taxa operacional de 8% até reconciliação por transacção; definir utilizador activo se surgir fonte adequada; decidir se exportação CSV entra no primeiro lançamento.
-- **Detalhe técnico e critérios:** `docs/admin/PAINEL-ADMINISTRACAO.md`.
-
+- Estado: **EM CURSO — primeira fase em conclusão técnica; validação final pendente**.
+- A autorização server-side está implementada em `lib/admin.js`, comparando o UID autenticado com `ADMIN_OWNER_UID`. O proprietário já configurou a variável no ambiente de produção; não pedir nem expor o valor.
+- O painel tem as secções Visão geral, Utilizadores, Assinaturas, Pagamentos e Relatórios. Não deve existir uma secção «Exames» na navegação.
+- Utilizadores, Assinaturas e Pagamentos são read-only e têm pesquisa, filtros aplicáveis, detalhes por registo e paginação por cursor. A API projecta apenas campos administrativos e limita a pesquisa a 5.000 documentos por pedido.
+- Relatórios apresentam contagens operacionais por período seleccionado. Exportação CSV e intervalo personalizado ainda estão pendentes.
+- A entrada «ADM; JJB» abre o fluxo de autenticação dedicado, reutilizando Firebase e o botão Google normal. Entrar pelo login normal não concede modo administrativo; o servidor valida sempre o UID.
+- A visão geral, os gráficos e os campos financeiros já existem no código, mas não devem ser considerados validados nesta fase. A etapa seguinte será a reconciliação financeira com dados reais da ePay; os gráficos ficam para a terceira etapa definida pelo proprietário.
+- A ePay é a fonte de verdade financeira. Não calcular taxa fixa de 8% nem líquido de 92%; os campos de taxa e líquido só podem reflectir dados reais devolvidos pela ePay.
+- **Validação ainda necessária nesta primeira fase:** CI, chamadas reais aos endpoints, índices Firestore, teste do login do proprietário e recusa de conta comum, revisão de privacidade e teste visual em telemóvel/computador.
+- A publicação de produção está bloqueada por limite de builds da Vercel; não declarar a nova versão publicada até existir deployment READY.
+- Publicidade fica reservada à última etapa. Não alterar nesta fase.
 
 ### GER-048 — Separação dos acessos normal e administrativo — IMPLEMENTADA NO CÓDIGO (20/12/2026)
 - O botão «ADM; JJB» abre a rota/página própria `#/admin-login`, com identificador Gmail/email ou número de telefone, palavra-passe e botão «Continuar com Google».
