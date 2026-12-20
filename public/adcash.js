@@ -32,7 +32,9 @@
     } catch (error) {
       slot.removeAttribute("data-adcash-started");
       slot.removeAttribute("data-ad-request-started");
-      slot.hidden = true;
+      var placeholder = slot.querySelector("[data-ad-placeholder]");
+      if (placeholder) placeholder.hidden = false;
+      slot.hidden = false;
       if (root.console && typeof root.console.error === "function") {
         root.console.error("Falha ao iniciar o anúncio AdCash do catálogo:", error);
       }
