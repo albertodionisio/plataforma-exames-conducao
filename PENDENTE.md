@@ -107,3 +107,5 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - **Fallback publicitário:** tanto o catálogo como o Quiz de Sinais mantêm o quadro reservado visível quando o AdCash falha ou não entrega um criativo; não escondem a posição nem mostram um espaço em branco.
 
 - **Testes de gráficos:** criada a biblioteca pura `lib/admin-analytics.js` e o teste `scripts/testar-admin-analytics.js`, integrado no CI. Verifica séries independentes de assinaturas e pagamentos, contagem de renovações activadas, receita bruta, omissão de taxa/líquido parcial e tendência descendente quando o período actual tem zero registos.
+
+- **Reconciliação de registos históricos:** cada pagamento associado por referência passa a guardar sempre o identificador ePay, ambiente e tipo de pagamento, mesmo quando a assinatura já estava activada; os campos de taxa/líquido e a marca de sincronização financeira só são gravados quando a ePay os devolve.
