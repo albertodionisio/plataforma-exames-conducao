@@ -81,6 +81,7 @@ module.exports = async function adminList(req, res) {
     const filters = { search, status, plan, from, to };
     const items = [];
     let lastScanned = null;
+    let pageCursor = null;
     let exhausted = false;
     let scanned = 0;
     while (items.length <= limit && !exhausted && scanned < 5000) {
@@ -91,7 +92,10 @@ module.exports = async function adminList(req, res) {
         lastScanned = doc;
         scanned += 1;
         const item = publicRecord(resource, doc.id, doc.data());
-        if (matches(resource, item, filters)) items.push(item);
+        if (matches(resource, item, filters)) {
+          items.push(item);
+          if (items.length <= limit) pageCursor = doc.id;
+        }
         if (items.length > limit) break;
       }
       if (items.length > limit) break;
@@ -101,7 +105,7 @@ module.exports = async function adminList(req, res) {
     const hasMore = items.length > limit || !exhausted;
     const pageItems = items.slice(0, limit);
     return epay.json(res, 200, { resource, items: pageItems, hasMore,
-      nextCursor: hasMore && lastScanned ? lastScanned.id : null, limit,
+      nextCursor: hasMore ? (items.length > limit ? pageCursor : (lastScanned && lastScanned.id)) : null, limit,
       scanned, scanLimitReached: scanned >= 5000 && !exhausted });
   } catch (error) {
     console.error("Falha na consulta administrativa:", error && error.message);
