@@ -9,7 +9,7 @@ const appSource = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
 const stylesSource = fs.readFileSync(path.join(__dirname, "..", "styles.css"), "utf8");
 assert.match(appSource, /data-action='admin-entry'>ADM; JJB/);
 assert.match(appSource, /Continuar com Google/);
-assert.match(appSource, /firebaseAuth\.getIdToken\(true\)/);
+assert.match(appSource, /authUser\.getIdToken\(true\)/);
 assert.match(appSource, /api\/admin\/overview/);
 assert.match(appSource, /api\/admin\/list/);
 assert.match(appSource, /calculatedCommission8Percent/);
