@@ -44,7 +44,7 @@ for (const [plano, quantidade] of Object.entries(esperados)) {
     assert.match(slot, /class='ad-slot ad-slot--/);
     assert.match(slot, /class='ad-placeholder'/, "cada posição autorizada deve mostrar um quadro ilustrativo");
     assert.match(slot, /ADS · PUBLICIDADE/, "o quadro deve identificar publicidade");
-    assert.match(slot, /<strong class='ad-placeholder-size'>\\d+ × \\d+ px<\\/strong>/, "o quadro deve indicar largura e altura em píxeis");
+    assert.match(slot, /<strong class='ad-placeholder-size'>\d+ × \d+ px<\/strong>/, "o quadro deve indicar largura e altura em píxeis");
     assert.doesNotMatch(slot, / aria-label='Espaço reservado para publicidade' hidden/, "o marcador não deve nascer oculto");
   }
 }
