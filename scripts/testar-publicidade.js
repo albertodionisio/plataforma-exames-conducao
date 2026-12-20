@@ -58,7 +58,9 @@ assert.doesNotMatch(adcash, /12576058/, "o ID da zona não deve ficar hardcoded 
 assert.match(adcash, /var POSICAO = "catalogo-superior"/, "a zona 300x250 deve ficar no topo do catálogo");
 assert.match(adcash, /root\.aclib\.runBanner\(/, "a integração deve chamar directamente o método oficial Display");
 assert.match(adcash, /renderIn:\s*"#publicidade-catalogo-superior"/, "o anúncio do catálogo deve ser direccionado para o seu contentor");
-assert.equal(policy.posicoes["catalogo-superior"], "display-300x250", "o catálogo deve reservar o formato 300x250");
+assert.equal(policy.posicoes["catalogo-superior"], "display-728x90", "o primeiro anúncio do catálogo deve reservar o formato 728x90");
+assert.equal(policy.posicoes["codigo-estrada-cabecalho"], "display-728x90", "o Código da Estrada deve reservar o formato 728x90");
+assert.equal(policy.posicoes["sinais-transito-cabecalho"], "display-728x90", "os Sinais de Trânsito devem reservar o formato 728x90");
 assert.equal(policy.posicoes["quiz-sinais-superior"], "display-728x90", "o Quiz deve reservar o formato 728x90");
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 300, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-728x90"])), { largura: 728, altura: 90 });
