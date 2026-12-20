@@ -1,8 +1,8 @@
 (function (root) {
   "use strict";
 
-  // PUB-002: política central de posições publicitárias. Não carrega scripts de
-  // fornecedores nem cria pedidos de anúncios; apenas autoriza os contentores.
+  // PUB-003: marcadores visuais nos locais reservados a publicidade.
+  // Os marcadores são substituídos visualmente quando chega um criativo real.
   var POSICOES = {
     "catalogo-superior": "display-300x250",
     "quiz-sinais-superior": "display-728x90",
@@ -18,9 +18,12 @@
     "quiz-configuracao-inferior": "display-250x250",
     "quiz-resultado-inferior": "display-250x250"
   };
-
-  // Cada nível mantém menos posições activas. Mensal Completo não tem
-  // contentores no DOM: a página recompõe-se sem qualquer vestígio de anúncio.
+  var DIMENSOES = {
+    "display-300x250": { largura: 300, altura: 250 },
+    "display-728x90": { largura: 728, altura: 90 },
+    "display-300x100": { largura: 300, altura: 100 },
+    "display-250x250": { largura: 250, altura: 250 }
+  };
   var POR_PLANO = {
     free: Object.keys(POSICOES),
     weekly_basic: [
@@ -55,18 +58,24 @@
   function criarSlot(posicao) {
     if (!podeMostrar(posicao)) return "";
     var formato = POSICOES[posicao];
+    var dimensao = DIMENSOES[formato];
     var chave = posicao.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+    var marcador = "<div class='ad-placeholder' data-ad-placeholder>" +
+      "<span class='ad-placeholder-label'>ADS · PUBLICIDADE</span>" +
+      "<strong class='ad-placeholder-size'>" + dimensao.largura + " × " + dimensao.altura + " px</strong>" +
+      "</div>";
     return "<aside id='publicidade-" + chave + "' class='ad-slot ad-slot--" + formato +
       "' data-ad-placement='" + posicao + "' data-ad-format='" + formato +
-      "' aria-label='Publicidade' hidden></aside>";
+      "' aria-label='Espaço reservado para publicidade'>" + marcador + "</aside>";
   }
 
   function actualizarSlot(slot) {
     if (!slot) return;
     var permitido = podeMostrar(slot.getAttribute("data-ad-placement"));
     var temCriativo = !!slot.querySelector("iframe, img, object, embed, video, [data-ad-content]");
-    var pedidoEmCurso = slot.getAttribute("data-ad-request-started") === "true";
-    slot.hidden = !(permitido && (temCriativo || pedidoEmCurso));
+    var marcador = slot.querySelector("[data-ad-placeholder]");
+    slot.hidden = !permitido;
+    if (marcador) marcador.hidden = temCriativo;
   }
 
   function observarContentores() {
@@ -91,6 +100,7 @@
 
   root.ESTRADA_PUBLICIDADE = {
     posicoes: POSICOES,
+    dimensoes: DIMENSOES,
     definirPlano: definirPlano,
     podeMostrar: podeMostrar,
     criarSlot: criarSlot,
