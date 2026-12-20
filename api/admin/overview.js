@@ -60,15 +60,19 @@ module.exports = async function adminOverview(req, res) {
         pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count },
       revenue: {
         currency: "MZN", gross: cents(currentRevenue.grossCents),
-        calculatedCommission8Percent: cents(currentRevenue.feeCents),
-        calculatedNet92Percent: cents(currentRevenue.netCents),
+        epayFee: currentRevenue.transactionsWithFee > 0 ? cents(currentRevenue.feeCents) : null,
+        epayNetAmount: currentRevenue.transactionsWithNet > 0 ? cents(currentRevenue.netCents) : null,
+        transactionsWithFee: currentRevenue.transactionsWithFee,
+        transactionsWithNetAmount: currentRevenue.transactionsWithNet,
+        financialsReconciled: currentRevenue.financialsReconciled,
         previousPeriodGross: cents(previousRevenue.grossCents),
         grossComparison: metrics.comparison(currentRevenue.grossCents, previousRevenue.grossCents),
-        settlement: "not_available_from_audited_sources"
+        settlement: "available_per_payment_when_returned_by_epay"
       },
       limitations: ["Utilizadores activos não são medidos; o indicador disponível é utilizadores com tentativas no período.",
         "O histórico de exames conserva no máximo 20 resultados por utilizador.",
-        "Reembolsos, estornos, liquidações e receitas publicitárias não têm fonte confirmada nesta auditoria."]
+        "Taxas e valores líquidos só são apresentados quando recebidos e guardados a partir da ePay; transacções antigas sem estes campos ficam por reconciliar.",
+        "O saldo disponível, em maturação e em trânsito ainda precisa de consulta dedicada à API ePay."]
     };
     if (newUsersSnap.size > 0) result.users.newRegistrations = newUsersSnap.size;
     return epay.json(res, 200, result);
