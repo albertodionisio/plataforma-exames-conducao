@@ -950,3 +950,17 @@ body:has(#app > .estado) main#app{
 .admin-chart p{margin:6px 0 10px;color:var(--texto-secundario,#667085);font-size:.86rem}
 .admin-chart svg{display:block;max-width:100%;overflow:visible}
 .admin-growth-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:10px}
+
+/* GER-048 — ferramentas de pesquisa e detalhe dos módulos administrativos. */
+.admin-list-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;align-items:end;margin:14px 0}
+.admin-list-tools label{display:flex;flex-direction:column;gap:5px;font-size:.8rem;color:var(--texto-secundario,#667085)}
+.admin-list-tools input,.admin-list-tools select{box-sizing:border-box;width:100%;min-width:0;padding:9px 10px;border:1px solid var(--linha);border-radius:8px;background:var(--fundo-card,#fff);color:inherit;font:inherit}
+.admin-list-tools button{min-height:38px}
+.admin-pagination{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:14px 0}
+.admin-pagination span{font-size:.82rem;color:var(--texto-secundario,#667085)}
+.admin-record-detail{min-width:105px;white-space:normal}
+.admin-record-detail summary{cursor:pointer;color:var(--azul,#14284b);font-weight:600}
+.admin-record-detail dl{display:grid;grid-template-columns:minmax(100px,.7fr) minmax(140px,1.3fr);gap:5px 10px;min-width:250px;max-width:520px;white-space:normal}
+.admin-record-detail dt{font-weight:600;color:var(--texto-secundario,#667085);overflow-wrap:anywhere}
+.admin-record-detail dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:600px){.admin-list-tools{grid-template-columns:1fr 1fr}.admin-list-tools label:first-child{grid-column:1/-1}.admin-list-tools button{width:100%}.admin-pagination{align-items:stretch}.admin-pagination button{flex:1}.admin-pagination span{width:100%;text-align:center;order:-1}}
