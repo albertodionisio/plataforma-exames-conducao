@@ -1262,3 +1262,10 @@
 - Adicionados estilos responsivos e verificação de sintaxe de `app.js` ao workflow Firebase.
 - A pesquisa percorre até 5.000 documentos por pedido; ao atingir o limite, pede refinamento dos filtros. A consulta é read-only e usa a projecção administrativa, não o documento completo.
 - **Não concluído:** validação CI e em produção, verificação dos índices Firestore, teste real dos filtros/paginação e conclusão das restantes secções do painel.
+
+
+## 2026-12-20 — GER-048 — Relatórios operacionais — IMPLEMENTAÇÃO INICIAL
+
+- Adicionada a opção «Relatórios» ao painel administrativo.
+- A secção apresenta contagens operacionais consultadas no endpoint protegido de visão geral, respeitando o período seleccionado e omitindo novos registos quando não existem.
+- Não apresenta valores financeiros nem estima taxas ePay. Intervalo personalizado, exportação e secção Publicidade continuam pendentes.
