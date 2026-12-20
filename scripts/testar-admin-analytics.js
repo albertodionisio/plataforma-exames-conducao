@@ -17,7 +17,8 @@ const payments = [
   { id: "p2", status: "paid", currency: "MZN", amount: "50.00", paidAt: new Date(start + 2 * DAY), subscriptionActivated: false },
   { id: "p3", status: "paid", currency: "MZN", amount: "80.00", providerFee: "6.00", providerNetAmount: "74.00", paidAt: new Date(start - 6 * DAY), subscriptionActivated: true },
   { id: "p4", status: "paid", currency: "MZN", amount: "50.00", providerFee: "4.00", providerNetAmount: "46.00", paidAt: new Date(start - 5 * DAY), subscriptionActivated: true },
-  { id: "p5", status: "paid", currency: "MZN", amount: "30.00", paidAt: new Date(start - 4 * DAY), subscriptionActivated: false }
+  { id: "p5", status: "paid", currency: "MZN", amount: "30.00", paidAt: new Date(start - 4 * DAY), subscriptionActivated: false },
+  { id: "p6", status: "paid", currency: "USD", amount: "999.00", paidAt: new Date(start + 3 * DAY), subscriptionActivated: false }
 ];
 const result = analytics.buildAnalytics(users, payments, period);
 const sum = series => series.reduce((total, point) => total + point.value, 0);
@@ -27,7 +28,8 @@ assert.equal(result.users.comparison.previous, 3);
 assert.equal(result.users.comparison.percentage, -33.33);
 assert.equal(sum(result.subscriptions.series), 1, "a série de assinaturas só deve contar pagamentos que activaram uma subscrição");
 assert.equal(result.subscriptions.comparison.previous, 2, "as renovações pagas e activadas no período anterior também contam");
-assert.equal(sum(result.payments.series), 2, "a série de pagamentos deve contar todos os pagamentos confirmados");
+assert.equal(sum(result.payments.series), 3, "a série de pagamentos deve contar todos os pagamentos confirmados");
+assert.equal(sum(result.revenue.series), 130, "a série de receita deve excluir pagamentos noutra moeda");
 assert.notEqual(sum(result.subscriptions.series), sum(result.payments.series), "assinaturas e pagamentos não devem ser gráficos duplicados");
 assert.equal(sum(result.revenue.series), 130, "a receita deve somar o valor bruto confirmado");
 assert.equal(result.revenue.comparison.previous, 160);
