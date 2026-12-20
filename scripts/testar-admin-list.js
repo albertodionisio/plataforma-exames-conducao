@@ -6,11 +6,19 @@ const fs = require("node:fs");
 const path = require("node:path");
 const source = fs.readFileSync(path.join(__dirname, "..", "api/admin/list.js"), "utf8");
 
-const records = [
-  { id: "u3", data: { email: "carla@example.com", displayName: "Carla", createdAt: new Date("2026-12-03T00:00:00Z") } },
-  { id: "u2", data: { email: "bruno@example.com", displayName: "Bruno", createdAt: new Date("2026-12-02T00:00:00Z") } },
-  { id: "u1", data: { email: "ana@example.com", displayName: "Ana", createdAt: new Date("2026-12-01T00:00:00Z") } }
-];
+const datasets = {
+  users: [
+    { id: "u3", data: { email: "carla@example.com", displayName: "Carla", createdAt: new Date("2026-12-03T00:00:00Z") } },
+    { id: "u2", data: { email: "bruno@example.com", displayName: "Bruno", createdAt: new Date("2026-12-02T00:00:00Z") } },
+    { id: "u1", data: { email: "ana@example.com", displayName: "Ana", createdAt: new Date("2026-12-01T00:00:00Z") } }
+  ],
+  subscriptions: [
+    { id: "u2", data: { uid: "u2", planCode: "mensal-completo", status: "active", startsAt: new Date("2026-12-02T00:00:00Z"), updatedAt: new Date("2026-12-02T00:00:00Z") } }
+  ],
+  payment_transactions: [
+    { id: "pay-1", data: { uid: "u2", planCode: "mensal-completo", status: "paid", amount: "150.00", currency: "MZN", providerFee: "0.00", providerNetAmount: "150.00", createdAt: new Date("2026-12-02T00:00:00Z") } }
+  ]
+};
 function snapshot(record) { return { id: record.id, exists: !!record, data: () => record.data }; }
 function makeCollection() {
   return {
@@ -34,7 +42,7 @@ function makeCollection() {
   };
 }
 let allow = true;
-const db = { collection(name) { assert.equal(name, "users"); return makeCollection(); } };
+const db = { collection(name) { assert.ok(datasets[name]); return makeCollection(name); } };
 const epay = {
   getDb() { return db; },
   json(res, status, body) { res.statusCode = status; res.body = body; return body; },
@@ -72,6 +80,17 @@ function response() { return { setHeader() {} }; }
   await handler({ method: "GET", query: { resource: "users", id: "u2" } }, res);
   assert.equal(res.statusCode, 200);
   assert.equal(res.body.item.displayName, "Bruno");
+
+  res = response();
+  await handler({ method: "GET", query: { resource: "subscriptions", id: "u2" } }, res);
+  assert.equal(res.statusCode, 200);
+  assert.equal(res.body.item.planCode, "mensal-completo");
+
+  res = response();
+  await handler({ method: "GET", query: { resource: "payments", id: "pay-1" } }, res);
+  assert.equal(res.statusCode, 200);
+  assert.equal(res.body.item.providerFee, "0.00");
+  assert.equal(res.body.item.providerNetAmount, "150.00");
 
   res = response();
   await handler({ method: "GET", query: { resource: "users", limit: "101" } }, res);
