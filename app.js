@@ -977,7 +977,16 @@
       if (u.newRegistrations) html+="<article class='admin-metric'><span>Novos registos no período</span><strong>"+esc(u.newRegistrations)+"</strong></article>";
       html+="<article class='admin-metric'><span>Assinaturas activas agora</span><strong>"+esc(sub.activeNow||0)+"</strong></article><article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
       html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta paga</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Taxa real ePay disponível</span><strong>"+(r.epayFee==null?"Por reconciliar":esc(r.epayFee)+" MT")+"</strong></article><article class='admin-metric'><span>Valor líquido real ePay</span><strong>"+(r.epayNetAmount==null?"Por reconciliar":esc(r.epayNetAmount)+" MT")+"</strong></article></div>";
-      html+="<p class='admin-note'>Taxa e valor líquido são apresentados apenas quando recebidos da ePay. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
+      html+="<p class='admin-note'>Taxa e valor líquido são apresentados apenas quando recebidos da ePay e quando o período está totalmente reconciliado. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
+      var eb=d.epayBalance;
+      html+="<h2>Saldo ePay · última consulta</h2><div class='admin-grid'>";
+      html+="<article class='admin-metric'><span>Saldo disponível</span><strong>"+(eb&&eb.available!=null?esc(eb.available)+" "+esc(eb.currency||"MZN"):"A consultar")+"</strong></article>";
+      html+="<article class='admin-metric'><span>Em maturação</span><strong>"+(eb&&eb.maturing!=null?esc(eb.maturing)+" "+esc(eb.currency||"MZN"):"—")+"</strong></article>";
+      html+="<article class='admin-metric'><span>Em trânsito</span><strong>"+(eb&&eb.inTransit!=null?esc(eb.inTransit)+" "+esc(eb.currency||"MZN"):"—")+"</strong></article></div>";
+      if(eb&&eb.syncedAt){
+        var syncedAt=eb.syncedAt._seconds?new Date(eb.syncedAt._seconds*1000):new Date(eb.syncedAt);
+        if(!Number.isNaN(syncedAt.getTime()))html+="<p class='admin-note'>Actualizado em "+esc(syncedAt.toLocaleString("pt-PT"))+" · Ambiente "+esc(eb.environment||"não identificado")+".</p>";
+      }
       html+="<section class='admin-epay-sync'><div><h2>Sincronização ePay</h2><p class='admin-note'>Consultar os pagamentos registados e actualizar taxas, valores líquidos e estado das subscrições a partir da ePay.</p></div><button class='btn' id='admin-epay-sync' type='button'>Sincronizar agora</button><div id='admin-epay-sync-result' role='status' aria-live='polite'>"+esc(adminEpaySyncNotice)+"</div></section>";
       html+="<h2>Evolução e crescimento</h2><div id='admin-growth-charts' class='admin-growth-charts'></div>";
       if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
@@ -994,9 +1003,9 @@
           if(!result.ok)throw new Error(result.data.error||"Falha na sincronização.");
           var d=result.data,b=d.balance;
           var message="Verificadas: "+d.checked+" · Sincronizadas: "+d.synced+" · Taxas/líquidos actualizados: "+d.financial+" · Sem correspondência: "+d.unmatched+" · Falhas: "+d.failed;
-          if(d.truncated)message+=" · Limite de 500 registos atingido; repetir para continuar.";
+          if(d.hasMore)message+=" · Limite de 5.000 pagamentos atingido; repetir para continuar.";
           if(b){
-            message+=" · Saldo ePay"+(b.livemode===true?" (produção)":b.livemode===false?" (teste)":"")+": disponível "+(b.available||"—")+" MT · em maturação "+(b.maturing||"—")+" MT · em trânsito "+(b.in_transit||"—")+" MT";
+            message+=" · Saldo ePay"+(b.livemode===true?" (produção)":b.livemode===false?" (teste)":"")+": disponível "+(b.available??"—")+" "+(b.currency||"MZN")+" · em maturação "+(b.maturing??"—")+" · em trânsito "+(b.in_transit??"—");
           }
           if(d.balanceError)message+=" · Saldo: "+d.balanceError;
           adminEpaySyncNotice=message;
