@@ -149,7 +149,7 @@ assert.match(html, /href="#publicidade"/, "Falta o atalho para publicidade");
 assert.match(html, /Espaço reservado/);
 assert.match(html, /728 × 90 px/);
 assert.match(html, /300 × 250 px/);
-assert.match(html, /300 × 100 px/);
+// 300×100 permanece definido como formato disponível, mas não está atribuído a nenhuma das posições actuais.
 assert.match(html, /250 × 250 px/);
 assert.match(html, /350 × 220 px/);
 for (const posicao of ["catalogo-superior", "codigo-estrada-cabecalho", "sinais-transito-cabecalho"]) {
