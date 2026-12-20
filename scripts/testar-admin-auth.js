@@ -19,6 +19,9 @@ assert.match(appSource, /data-admin-module='payments'/);
 assert.match(appSource, /data-admin-module='reports'/);
 assert.match(appSource, /admin-list-search/);
 assert.match(appSource, /admin-list-next/);
+assert.match(appSource, /admin-period-apply/);
+assert.match(appSource, /admin-report-csv/);
+assert.match(appSource, /Exportar relatório CSV/);
 assert.doesNotMatch(appSource, /data-admin-module='exams'/);
 assert.match(stylesSource, /\.admin-entry/);
 
