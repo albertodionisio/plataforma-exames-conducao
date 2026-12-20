@@ -997,7 +997,6 @@
           if(b)message+=" · Saldo ePay: "+JSON.stringify(b);
           if(d.balanceError)message+=" · Saldo: "+d.balanceError;
           if(output)output.textContent=message;
-          carregarPainelAdmin();
         }).catch(function(error){if(output)output.textContent=error.message;})
         .finally(function(){syncButton.disabled=false;syncButton.textContent="Sincronizar agora";});
       });
