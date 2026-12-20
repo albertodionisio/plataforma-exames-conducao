@@ -54,3 +54,13 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Dependências do proprietário: confirmar a conta Firebase por método seguro (sem partilhar password/token); confirmar a regra operacional de 8%; decidir se exportação CSV entra no primeiro lançamento. Decisão registada: quando não houver novos registos no período seleccionado, o bloco de novos registos deve ser omitido (não mostrar zero nem conteúdo vazio), mantendo visíveis os outros indicadores que tenham dados.
 - Lista detalhada e critérios: docs/admin/PAINEL-ADMINISTRACAO.md, secção 11.
 - Parcial (20/12): auditoria inicial identificou autenticação Firebase Admin existente, colecções `users`, `subscriptions`, `payment_transactions` e `exam_attempts`, além de endpoints ePay/sincronização; ainda não foi encontrada autorização/endpoints administrativos dedicados. Detalhes e lacunas em `docs/admin/PAINEL-ADMINISTRACAO.md` §9.
+
+
+## GER-048 — Painel de Administração (Etapas 1–2 em execução)
+
+- **Etapa 0 — CONCLUÍDA (auditoria documental do código):** mapa de colecções/campos, estados, endpoints, datas e limitações em `docs/admin/PAINEL-ADMINISTRACAO.md`, secção 12. A cobertura histórica Firestore real e liquidação ePay continuam por confirmar.
+- **Etapa 1 — PARCIAL / BLOQUEADA PARA ACTIVAÇÃO:** criado `lib/admin.js` com autorização server-side fail-closed por `ADMIN_OWNER_UID`; sem variável, ninguém recebe acesso. Testes adicionados ao workflow Firebase. **Pendente obrigatório:** proprietário configurar o UID da conta Firebase no ambiente de produção, sem o enviar no chat nem o colocar no repositório; depois confirmar CI.
+- **Etapa 2 — PARCIAL:** criados `api/admin/overview.js`, `api/admin/list.js`, `lib/admin-metrics.js` e testes de métricas. Resumo temporal, listas paginadas read-only, deduplicação e cálculos 8%/92% implementados. Falta CI verde, validação contra dados reais, verificação de índices/limites e reconciliação ePay; reembolsos/estornos e receitas publicitárias não têm fonte confirmada.
+- **Ainda não implementado:** interface do painel, entrada «ADM; JJB», autenticação visual própria e gráficos (Etapa 3).
+- **Segurança:** todos os endpoints novos chamam a autorização server-side antes de ler Firestore. Não existem credenciais ou UID hardcoded. Não activar acesso até a variável de proprietário estar configurada.
+
