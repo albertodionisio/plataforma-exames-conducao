@@ -1011,7 +1011,15 @@
         var d=result.data,u=d.users||{},p=d.payments||{},sub=d.subscriptions||{};
         var rows=[["Utilizadores registados",u.totalRegisteredWithTimestamp],["Assinaturas activas",sub.activeNow],["Pagamentos confirmados",p.confirmedTransactions],["Pagamentos pendentes",p.pendingCreatedInPeriod],["Pagamentos falhados",p.failedCreatedInPeriod]];
         if(u.newRegistrations)rows.splice(1,0,["Novos registos no período",u.newRegistrations]);
-        destino.innerHTML="<h2>Relatório operacional</h2><p class='admin-note'>Período: "+esc(adminPeriod)+" · Valores extraídos dos registos disponíveis na ESTRADA-JB. Este relatório não substitui a reconciliação financeira com a ePay.</p><div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody>"+rows.map(function(row){return "<tr><td>"+esc(row[0])+"</td><td>"+esc(row[1]==null?"—":row[1])+"</td></tr>";}).join("")+"</tbody></table></div>";
+        destino.innerHTML="<h2>Relatório operacional</h2><p class='admin-note'>Período: "+esc(adminPeriod==="custom"?adminPeriodFrom+" a "+adminPeriodTo:adminPeriod)+" · Valores extraídos dos registos disponíveis na ESTRADA-JB. Este relatório não substitui a reconciliação financeira com a ePay.</p><div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody>"+rows.map(function(row){return "<tr><td>"+esc(row[0])+"</td><td>"+esc(row[1]==null?"—":row[1])+"</td></tr>";}).join("")+"</tbody></table></div><button class='btn' type='button' id='admin-report-csv'>Exportar relatório CSV</button>";
+        destino.querySelector("#admin-report-csv").addEventListener("click",function(){
+          function cell(value){var v=value==null?"":String(value);if(/^[=+@\\-\\t\\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
+          var csv=[["Indicador","Valor"]].concat(rows).map(function(row){return row.map(cell).join(";");}).join("\\r\\n");
+          var blob=new Blob(["\\uFEFF"+csv],{type:"text/csv;charset=utf-8"});
+          var url=URL.createObjectURL(blob),link=document.createElement("a");
+          link.href=url;link.download="estrada-jb-relatorio-"+(adminPeriod==="custom"?adminPeriodFrom+"-"+adminPeriodTo:adminPeriod)+".csv";
+          document.body.appendChild(link);link.click();link.remove();URL.revokeObjectURL(url);
+        });
       }).catch(function(error){destino.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
       return;
     }
