@@ -96,7 +96,20 @@ module.exports = async function adminEpaySync(req, res) {
     let balance = null, balanceError = null;
     try {
       balance = pickBalance(await epay.epayRequest("/balance", { method: "GET" }));
-      if (!balance) balanceError = "A ePay não devolveu os campos de saldo esperados.";
+      if (!balance) {
+        balanceError = "A ePay não devolveu os campos de saldo esperados.";
+      } else {
+        const firestore = require("firebase-admin").firestore;
+        await db.collection("admin_financial_snapshots").doc("epay_balance").set({
+          provider: "epay",
+          environment: epay.epayEnvironment(),
+          available: balance.available ?? null,
+          maturing: balance.maturing ?? null,
+          inTransit: balance.in_transit ?? null,
+          currency: balance.currency || "MZN",
+          syncedAt: firestore.FieldValue.serverTimestamp()
+        }, { merge: true });
+      }
     } catch (error) {
       balanceError = "Não foi possível consultar o saldo ePay nesta tentativa.";
     }
