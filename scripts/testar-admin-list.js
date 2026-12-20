@@ -20,7 +20,8 @@ const datasets = {
   ]
 };
 function snapshot(record) { return { id: record.id, exists: !!record, data: () => record.data }; }
-function makeCollection() {
+function makeCollection(name) {
+  const records = datasets[name] || [];
   return {
     doc(id) {
       const record = records.find(item => item.id === id);
