@@ -269,3 +269,29 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 
 **Resultado:** Etapa 0 concluída no âmbito de auditoria do código e documentação do modelo conhecido, com as lacunas acima explicitadas. A verificação directa de cobertura histórica e liquidação permanece uma dependência de dados de produção, não uma suposição.
 
+
+
+## 13. Execução das Etapas 1 e 2 — primeira entrega técnica (20/12/2026)
+
+### Etapa 1 — mecanismo server-side preparado, activação bloqueada
+
+- Criado `lib/admin.js`: reutiliza a validação do Firebase ID token com revogação e compara o UID autenticado com `ADMIN_OWNER_UID`, variável exclusivamente do ambiente servidor.
+- A autorização falha fechada: se `ADMIN_OWNER_UID` não estiver configurada, responde com erro 503; se a sessão for inválida, a autenticação é recusada; se o UID não corresponder, responde 403.
+- Nenhum UID, email, token ou segredo foi colocado no código.
+- Criados testes de ausência de configuração, sessão inválida, proprietário autorizado e utilizador comum.
+- O CI Firebase foi actualizado para executar estes testes e verificar a sintaxe dos novos módulos/endpoints.
+
+**Estado:** implementação-base e testes escritos; não activar nem declarar Etapa 1 concluída até o proprietário configurar `ADMIN_OWNER_UID` no ambiente de produção e o CI confirmar os testes. O valor deve ser configurado directamente no painel de variáveis do projecto, nunca enviado no chat nem guardado no GitHub.
+
+### Etapa 2 — primeira camada read-only implementada
+
+- Criado `api/admin/overview.js`, protegido pela autorização da Etapa 1. Disponibiliza resumo por período: 24h, 7, 15, 30 dias ou intervalo personalizado.
+- Criado `lib/admin-metrics.js` para validar períodos, converter MZN em cêntimos, deduplicar pagamentos e calcular bruto, comissão de 8%, líquido de 92% e comparação com período anterior.
+- O resumo inclui registos de utilizadores (o bloco de novos registos só existe quando há pelo menos um), tentativas disponíveis no histórico, subscrições activas actuais, pagamentos confirmados/pendentes/falhados e receita calculada.
+- Criado `api/admin/list.js` para consulta paginada read-only dos módulos utilizadores, exames, assinaturas e pagamentos, com limite máximo de 100 por página e projecção de campos reduzida.
+- Não são expostos links de checkout, chaves de idempotência, tokens ou respostas completas dos exames nas listagens.
+- A resposta identifica expressamente que liquidação ePay, reembolsos/estornos e receitas publicitárias não estão disponíveis nas fontes auditadas.
+- O histórico de exames é limitado a 20 itens por utilizador; os números de tentativas são apresentados com essa limitação.
+
+**Estado:** primeira camada de endpoints e cálculos implementada no código; ainda depende da configuração do proprietário, da execução dos testes/CI e de validação com dados reais. Não existe ainda interface visual, entrada «ADM; JJB», nem reconciliação de liquidação ePay. A Etapa 2 não deve ser marcada como integralmente concluída antes da validação dos endpoints e dos dados.
+
