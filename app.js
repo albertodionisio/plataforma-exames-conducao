@@ -16,7 +16,7 @@
   var subscriptionData = null, subscriptionReady = false, subscriptionRequestId = 0;
   var authMode = "login", authFeedback = "", authRedirectDiagnostic = "";
   var adminMode = false;
-  var adminPeriod = "30d", adminModule = "overview", adminRequest = 0;
+  var adminPeriod = "30d", adminPeriodFrom = "", adminPeriodTo = "", adminModule = "overview", adminRequest = 0;
   var adminListCursor = null, adminListCursorStack = [], adminListFilters = { search:"", status:"", plan:"", from:"", to:"" }, adminListToken = null;
 
   // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
@@ -930,7 +930,7 @@
   function carregarGraficosAdmin(token){
     var alvo=app.querySelector("#admin-growth-charts");if(!alvo)return;
     alvo.innerHTML="<p class='admin-note'>A carregar evolução...</p>";
-    fetch(apiUrl("/api/admin/analytics?period="+encodeURIComponent(adminPeriod)),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+    fetch(apiUrl(queryPeriodoAdmin("/api/admin/analytics")),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
     .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
     .then(function(result){if(!result.ok)throw new Error(result.data.error||"Falha ao carregar gráficos.");var d=result.data,html="";
       if(d.users)html+=graficoLinhaAdmin("Crescimento de utilizadores",d.users.series,d.users.comparison,"registos");
@@ -942,12 +942,20 @@
       if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
     }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
+  function queryPeriodoAdmin(path) {
+    var query=path+"?period="+encodeURIComponent(adminPeriod);
+    if(adminPeriod==="custom"){
+      query+="&from="+encodeURIComponent(adminPeriodFrom+"T00:00:00.000Z");
+      query+="&to="+encodeURIComponent(adminPeriodTo+"T23:59:59.999Z");
+    }
+    return query;
+  }
   function carregarPainelAdmin() {
     var pedido = ++adminRequest;
     if (!authUser) { adminMode = true; location.hash = "#/admin-login"; return telaAutenticacao(); }
     app.innerHTML = "<section class='admin-shell'><h1>Painel de Administração</h1><p>A validar a autorização da conta proprietária...</p></section>";
     return authUser.getIdToken(true).then(function(token) {
-      return fetch(apiUrl("/api/admin/overview?period="+encodeURIComponent(adminPeriod)), {
+      return fetch(apiUrl(queryPeriodoAdmin("/api/admin/overview")), {
         method:"GET", headers:{Authorization:"Bearer "+token}, credentials:"same-origin"
       }).then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});});
     }).then(function(result) {
@@ -959,7 +967,8 @@
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, u=d.users||{}, e=d.exams||{}, sub=d.subscriptions||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div><p class='admin-kicker'>ESTRADA-JB · PROPRIETÁRIO</p><h1>Painel de Administração</h1></div><a href='#/exames'>Sair do painel</a></header>";
       html+="<nav class='admin-tabs'><button data-admin-module='overview'>Visão geral</button><button data-admin-module='users'>Utilizadores</button><button data-admin-module='subscriptions'>Assinaturas</button><button data-admin-module='payments'>Pagamentos</button><button data-admin-module='reports'>Relatórios</button></nav>";
-      html+="<label class='admin-period-label'>Período <select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option></select></label>";
+      html+="<label class='admin-period-label'>Período <select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='custom'>Intervalo personalizado</option></select></label>";
+      if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
       html+="<div class='admin-grid'><article class='admin-metric'><span>Utilizadores registados</span><strong>"+esc(u.totalRegisteredWithTimestamp||0)+"</strong></article>";
       if (u.newRegistrations) html+="<article class='admin-metric'><span>Novos registos no período</span><strong>"+esc(u.newRegistrations)+"</strong></article>";
       html+="<article class='admin-metric'><span>Assinaturas activas agora</span><strong>"+esc(sub.activeNow||0)+"</strong></article><article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
@@ -969,7 +978,19 @@
       if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
       html+="<div id='admin-module-content'></div></section>";
       app.innerHTML=html;
-      var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){adminPeriod=this.value;carregarPainelAdmin();});}
+      var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){
+        adminPeriod=this.value;
+        if(adminPeriod==="custom"){
+          var hoje=new Date(), inicio=new Date(hoje.getTime()-29*86400000);
+          adminPeriodFrom=inicio.toISOString().slice(0,10);adminPeriodTo=hoje.toISOString().slice(0,10);
+        }
+        carregarPainelAdmin();
+      });}
+      var applyPeriod=app.querySelector("#admin-period-apply");if(applyPeriod)applyPeriod.addEventListener("click",function(){
+        var from=app.querySelector("#admin-period-from").value,to=app.querySelector("#admin-period-to").value;
+        if(!from||!to||from>to){var notice=app.querySelector("#admin-period-error");if(notice)notice.textContent="Indica um intervalo de datas válido.";return;}
+        adminPeriodFrom=from;adminPeriodTo=to;carregarPainelAdmin();
+      });
       app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");adminListFilters={search:"",status:"",plan:"",from:"",to:""};carregarModuloAdmin(token,true);});});
       if(adminModule==="overview") carregarGraficosAdmin(token);
       if(adminModule!=="overview") carregarModuloAdmin(token);
@@ -983,7 +1004,7 @@
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
     if(adminModule==="reports"){
       destino.innerHTML="<h2>Relatórios operacionais</h2><p class='admin-note'>A preparar o relatório...</p>";
-      fetch(apiUrl("/api/admin/overview?period="+encodeURIComponent(adminPeriod)),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+      fetch(apiUrl(queryPeriodoAdmin("/api/admin/overview")),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
       .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
       .then(function(result){
         if(!result.ok)throw new Error(result.data.error||"Não foi possível gerar o relatório.");
