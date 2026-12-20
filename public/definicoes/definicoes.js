@@ -105,10 +105,10 @@
       estadoSubscricao.appendChild(elemento("p", "", "A configuração abre temporariamente os exames " + intervalo[0] + " a " + intervalo[1] + " para testes. Este acesso não é uma subscrição individual e não tem validade pessoal."));
     } else {
       estadoSubscricao.appendChild(elemento("strong", "", "Acesso normal configurado"));
-      estadoSubscricao.appendChild(elemento("p", "", "A configuração indica " + Number(appConfig.gratuitos || 0) + " exames gratuitos. Não existe, nesta versão, uma conta ou serviço que confirme uma subscrição paga individual."));
+      estadoSubscricao.appendChild(elemento("p", "", "A configuração indica " + Number(appConfig.gratuitos || 0) + " exames gratuitos. Esta indicação é apenas a configuração geral; o plano individual deve ser consultado depois de iniciares sessão."));
     }
     if (planoIndividual) {
-      planoIndividual.textContent = "Sem conta ou autenticação: não é possível identificar um plano pessoal, a data de início ou a data de expiração. Os planos e preços definidos podem ser consultados na página de planos.";
+      planoIndividual.textContent = "O plano individual, o estado da subscrição e as respectivas datas são apresentados na área autenticada da plataforma. Consulta os preços e condições na página de planos.";
     }
   }
 
