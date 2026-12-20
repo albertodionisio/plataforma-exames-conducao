@@ -348,7 +348,7 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 
 - A navegação inclui «Relatórios», que consulta o endpoint protegido de visão geral e apresenta utilizadores registados, novos registos quando existentes, subscrições activas e estados de pagamentos para o período seleccionado.
 - O relatório não calcula taxa nem líquido ePay; essa etapa continua separada e depende de reconciliação financeira.
-- O relatório usa os períodos já disponíveis no selector geral (24h, 7, 15 e 30 dias). O intervalo personalizado e a exportação CSV ainda não foram implementados.
+- O relatório usa os períodos já disponíveis no selector geral (24h, 7, 15 e 30 dias). O intervalo personalizado e a exportação CSV estão implementados na interface; a exportação contém apenas indicadores operacionais e não inclui dados pessoais.
 - A secção Publicidade permanece adiada para a etapa final, conforme ordem definida pelo proprietário.
 
 
@@ -361,3 +361,11 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - Foi actualizado o teste de autorização para reflectir os rótulos financeiros actuais e a ausência do módulo Exames. Foi criado `scripts/testar-admin-list.js` para testar paginação, pesquisa, detalhe, limite e recusa de acesso; o workflow Firebase foi actualizado para executar este teste.
 - **Ainda não validado:** o resultado do CI, consultas em Firestore de produção, login real do proprietário e recusa de uma conta normal. A Vercel está a reportar bloqueio por limite de builds, pelo que a publicação da versão actual não está confirmada.
 - O painel só será considerado concluído após CI verde, verificação de dados reais e validação visual em telemóvel/computador. A fase financeira e a fase de gráficos continuam separadas; publicidade permanece na última etapa.
+
+
+## 21. Intervalo personalizado e exportação de relatórios (20/12/2026)
+
+- O selector geral do painel inclui 24h, 7, 15, 30 dias e intervalo personalizado.
+- O intervalo personalizado envia datas UTC para os endpoints protegidos de resumo e analytics; o fim do período é limitado ao momento actual para não pedir dados futuros.
+- A secção Relatórios exporta CSV com indicadores operacionais. A geração protege contra fórmulas de folhas de cálculo iniciadas por `=`, `+`, `-`, `@`, tabulação ou retorno de carro. O ficheiro não inclui nomes, emails, telefones nem UIDs.
+- A exportação e o filtro foram acrescentados ao teste estático da interface. A validação funcional em browser e o CI continuam necessários.
