@@ -1242,3 +1242,13 @@
 - Removida a opção «Exames» da navegação e as métricas de tentativas do painel. Mantidas Visão geral, Utilizadores, Assinaturas e Pagamentos.
 - Ficheiro: `app.js`. Commit: `b90400f`.
 - Validação de interface e autenticação real ainda pendente; não declarar deployment concluído.
+
+
+## 2026-12-20 — GER-048 — Gráficos de linhas de crescimento — IMPLEMENTADOS NO CÓDIGO
+- Criado `api/admin/analytics.js`, protegido pela autorização administrativa server-side, para agregar séries reais de registos de utilizadores, inícios de subscrição, pagamentos confirmados e receita bruta.
+- `app.js` apresenta gráficos de linhas com tendência e comparação percentual com o período anterior; os pontos são calculados a partir dos registos reais e a secção omite gráficos sem dados.
+- A apresentação financeira deixou de usar os rótulos antigos de comissão calculada a 8% e líquido a 92%; taxa ePay e líquido só são mostrados quando os campos reais estão disponíveis.
+- `styles.css` recebeu estilos responsivos para os gráficos.
+- Limitações: subscrições usam `startsAt` do documento actual e não contam renovações históricas separadamente; taxas/líquidos antigos sem dados ePay permanecem por reconciliar.
+- Commits: `8071b5e` (API), `456b072` (interface), `3cd2668` (estilos).
+- Testes, índices Firestore e deployment ainda não confirmados.
