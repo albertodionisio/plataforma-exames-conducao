@@ -17,6 +17,7 @@
   var authMode = "login", authFeedback = "", authRedirectDiagnostic = "";
   var adminMode = false;
   var adminPeriod = "30d", adminModule = "overview", adminRequest = 0;
+  var adminListCursor = null, adminListCursorStack = [], adminListFilters = { search:"", status:"", plan:"", from:"", to:"" }, adminListToken = null;
 
   // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
   // A classificação não altera enunciados, alternativas, respostas, explicações nem a ordem dos exames.
@@ -969,7 +970,7 @@
       html+="<div id='admin-module-content'></div></section>";
       app.innerHTML=html;
       var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){adminPeriod=this.value;carregarPainelAdmin();});}
-      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");carregarModuloAdmin(token);});});
+      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");carregarModuloAdmin(token,true);});});
       if(adminModule==="overview") carregarGraficosAdmin(token);
       if(adminModule!=="overview") carregarModuloAdmin(token);
     }).catch(function(error) {
@@ -978,18 +979,60 @@
       console.error("Falha ao carregar painel administrativo:",error);
     });
   }
-  function carregarModuloAdmin(token) {
+  function carregarModuloAdmin(token, resetar) {
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
     if(["users","subscriptions","payments"].indexOf(adminModule)===-1){destino.innerHTML="";return;}
-    destino.innerHTML="<p>A carregar registos...</p>";
-    fetch(apiUrl("/api/admin/list?resource="+encodeURIComponent(adminModule)+"&limit=50"),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+    if(resetar){adminListCursor=null;adminListCursorStack=[];}
+    adminListToken=token;
+    var titulos={users:"Utilizadores",subscriptions:"Assinaturas",payments:"Pagamentos"};
+    var query="/api/admin/list?resource="+encodeURIComponent(adminModule)+"&limit=25";
+    if(adminListCursor)query+="&cursor="+encodeURIComponent(adminListCursor);
+    if(adminListFilters.search)query+="&search="+encodeURIComponent(adminListFilters.search);
+    if(adminListFilters.status)query+="&status="+encodeURIComponent(adminListFilters.status);
+    if(adminListFilters.plan)query+="&plan="+encodeURIComponent(adminListFilters.plan);
+    if(adminListFilters.from)query+="&from="+encodeURIComponent(adminListFilters.from+"T00:00:00.000Z");
+    if(adminListFilters.to)query+="&to="+encodeURIComponent(adminListFilters.to+"T23:59:59.999Z");
+    destino.innerHTML="<h2>"+titulos[adminModule]+"</h2><p class='admin-note'>A carregar registos...</p>";
+    fetch(apiUrl(query),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
       .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
       .then(function(result){
         if(!result.ok)throw new Error(result.data.error||"Consulta recusada.");
         var items=result.data.items||[];
-        if(!items.length){destino.innerHTML="<p class='admin-empty'>Ainda não existem registos disponíveis neste módulo.</p>";return;}
-        var keys=Object.keys(items[0]).filter(function(k){return k!=="items"&&k!=="last";});
-        destino.innerHTML="<h2>"+({users:"Utilizadores",subscriptions:"Assinaturas",payments:"Pagamentos"}[adminModule]||"Registos")+"</h2><div class='admin-table-wrap'><table class='admin-table'><thead><tr>"+keys.map(function(k){return "<th>"+esc(k)+"</th>";}).join("")+"</tr></thead><tbody>"+items.map(function(item){return "<tr>"+keys.map(function(k){var v=item[k];return "<td>"+esc(v&&typeof v==="object"?(v.toDate?v.toDate().toISOString():JSON.stringify(v)):v==null?"—":v)+"</td>";}).join("")+"</tr>";}).join("")+"</tbody></table></div>";
+        var controls="<section class='admin-list-tools' aria-label='Pesquisa e filtros'>"+
+          "<label>Pesquisar<input id='admin-list-search' type='search' maxlength='100' placeholder='Nome, email, UID, referência...' value='"+esc(adminListFilters.search)+"'></label>"+
+          "<label>Estado<select id='admin-list-status'><option value=''>Todos os estados</option>"+
+          ["active","paid","pending","creating","failed","cancelled","expired"].map(function(v){return "<option value='"+v+"' "+(adminListFilters.status===v?"selected":"")+">"+v+"</option>";}).join("")+"</select></label>"+
+          "<label>Plano<input id='admin-list-plan' type='search' maxlength='60' placeholder='Código do plano' value='"+esc(adminListFilters.plan)+"'></label>"+
+          "<label>Desde<input id='admin-list-from' type='date' value='"+esc(adminListFilters.from)+"'></label>"+
+          "<label>Até<input id='admin-list-to' type='date' value='"+esc(adminListFilters.to)+"'></label>"+
+          "<button class='btn' type='button' id='admin-list-apply'>Aplicar filtros</button>"+
+          "<button class='btn sec' type='button' id='admin-list-clear'>Limpar</button></section>";
+        var headers=adminModule==="users"?["Utilizador","Email","Telefone","Registado","Detalhes"]:
+          adminModule==="subscriptions"?["Utilizador","Plano","Estado","Início","Fim","Tolerância","Detalhes"]:
+          ["Transacção","Utilizador","Plano","Valor","Moeda","Estado","Referência","Pago em","Detalhes"];
+        var rows=items.map(function(item,index){
+          var cells=adminModule==="users"?[item.displayName||"—",item.email||"—",item.phone||"—",item.createdAt]:
+            adminModule==="subscriptions"?[item.uid,item.planName||item.planCode||"—",item.status,item.startsAt,item.endsAt,item.graceUntil]:
+            [item.transactionId,item.uid,item.planName||item.planCode||"—",item.amount,item.currency,item.status,item.externalReference,item.paidAt];
+          var detail="<details class='admin-record-detail'><summary>Ver detalhes</summary><dl>"+Object.keys(item).map(function(k){
+            var v=item[k]; if(v&&typeof v==="object"&&v.seconds)v=new Date(v.seconds*1000).toLocaleString("pt-PT");
+            else if(v&&typeof v==="object")v=JSON.stringify(v);
+            return "<dt>"+esc(k)+"</dt><dd>"+esc(v==null?"—":v)+"</dd>";
+          }).join("")+"</dl></details>";
+          return "<tr>"+cells.map(function(v){if(v&&typeof v==="object"&&v.seconds)v=new Date(v.seconds*1000).toLocaleString("pt-PT");else if(v&&typeof v==="object")v=JSON.stringify(v);return "<td>"+esc(v==null?"—":v)+"</td>";}).join("")+"<td>"+detail+"</td></tr>";
+        }).join("");
+        var empty=items.length?"":"<p class='admin-empty'>Não foram encontrados registos com estes critérios.</p>";
+        var table=items.length?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr>"+headers.map(function(h){return "<th>"+h+"</th>";}).join("")+"</tr></thead><tbody>"+rows+"</tbody></table></div>":"";
+        var nav="<div class='admin-pagination'><button class='btn sec' type='button' id='admin-list-prev' "+(!adminListCursorStack.length?"disabled":"")+">Página anterior</button><span>25 registos por página</span><button class='btn sec' type='button' id='admin-list-next' "+(!result.data.hasMore?"disabled":"")+">Página seguinte</button></div>";
+        var warning=result.data.scanLimitReached?"<p class='admin-note'>A pesquisa atingiu o limite de segurança de leitura. Refina os filtros para continuar.</p>":"";
+        destino.innerHTML="<h2>"+titulos[adminModule]+"</h2>"+controls+empty+table+nav+warning;
+        destino.querySelector("#admin-list-apply").addEventListener("click",function(){
+          adminListFilters={search:destino.querySelector("#admin-list-search").value.trim(),status:destino.querySelector("#admin-list-status").value,plan:destino.querySelector("#admin-list-plan").value.trim(),from:destino.querySelector("#admin-list-from").value,to:destino.querySelector("#admin-list-to").value};
+          carregarModuloAdmin(token,true);
+        });
+        destino.querySelector("#admin-list-clear").addEventListener("click",function(){adminListFilters={search:"",status:"",plan:"",from:"",to:""};carregarModuloAdmin(token,true);});
+        destino.querySelector("#admin-list-next").addEventListener("click",function(){if(result.data.nextCursor){adminListCursorStack.push(adminListCursor);adminListCursor=result.data.nextCursor;carregarModuloAdmin(token);}});
+        destino.querySelector("#admin-list-prev").addEventListener("click",function(){if(adminListCursorStack.length){adminListCursor=adminListCursorStack.pop()||null;carregarModuloAdmin(token);}});
       }).catch(function(error){destino.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
   function formatoPublicidade(posicao) {
