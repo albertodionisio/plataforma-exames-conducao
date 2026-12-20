@@ -334,3 +334,11 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - Limitação: o documento `subscriptions` é actual por utilizador; `startsAt` não fornece histórico completo de renovações. A série de assinaturas não deve ser interpretada como histórico de todas as adesões/renovações.
 - A linha de receita mostra bruto pago. Taxa ePay e valor líquido continuam dependentes da presença dos valores reais por transacção.
 - **Estado de validação:** ainda é necessário executar CI, confirmar se as consultas requerem índices compostos adicionais e verificar o deployment e a apresentação em produção.
+
+## 18. Módulos operacionais — pesquisa, filtros, detalhe e paginação (20/12/2026)
+
+- `api/admin/list.js` mantém a autorização do proprietário e agora aceita pesquisa textual limitada, filtros por estado, plano e datas, consulta de um registo por ID e paginação com cursor.
+- A pesquisa percorre no máximo 5.000 documentos por pedido para evitar leituras ilimitadas; se atingir o limite, a resposta sinaliza que o utilizador deve refinar os critérios. A pesquisa é uma correspondência textual nos campos projectados, não um motor de pesquisa indexado.
+- A interface de Utilizadores, Assinaturas e Pagamentos tem filtros, tabela com colunas próprias, detalhes expansíveis e navegação anterior/seguinte.
+- A consulta de detalhes devolve apenas os campos da projecção administrativa, não o documento Firestore completo. O painel permanece read-only.
+- **Validação por fazer:** CI, sintaxe, consultas reais, índices Firestore e experiência móvel. A implementação não significa que a etapa do painel esteja concluída.
