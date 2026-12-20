@@ -9,7 +9,7 @@ function lerZona(nome) {
 
 const enabled = /^(1|true|yes|on)$/i.test(String(process.env.VITE_ADS_ENABLED || "").trim());
 const zones = {
-  "catalogo-superior": lerZona("VITE_ADCASH_ZONE_CATALOGO"),
+  "catalogo-superior": lerZona("VITE_ADCASH_ZONE_CATALOGO_728X90"),
   "quiz-sinais-superior": lerZona("VITE_ADCASH_ZONE_QUIZ_SINAIS")
 };
 const config = { enabled: enabled && Object.values(zones).some(Boolean), zones };
