@@ -994,7 +994,9 @@
           var d=result.data,b=d.balance;
           var message="Verificadas: "+d.checked+" · Sincronizadas: "+d.synced+" · Taxas/líquidos actualizados: "+d.financial+" · Sem correspondência: "+d.unmatched+" · Falhas: "+d.failed;
           if(d.truncated)message+=" · Limite de 500 registos atingido; repetir para continuar.";
-          if(b)message+=" · Saldo ePay: "+JSON.stringify(b);
+          if(b){
+            message+=" · Saldo ePay"+(b.livemode===true?" (produção)":b.livemode===false?" (teste)":"")+": disponível "+(b.available||"—")+" MT · em maturação "+(b.maturing||"—")+" MT · em trânsito "+(b.in_transit||"—")+" MT";
+          }
           if(d.balanceError)message+=" · Saldo: "+d.balanceError;
           if(output)output.textContent=message;
         }).catch(function(error){if(output)output.textContent=error.message;})
