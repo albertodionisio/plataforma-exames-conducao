@@ -22,6 +22,7 @@ jobs:
           node --check lib/admin-metrics.js
           node --check api/admin/overview.js
           node --check api/admin/list.js
+          node --check app.js
           node --check lib/epay.js
           node --check lib/email-validation.js
           node --check api/auth/email-check.js
