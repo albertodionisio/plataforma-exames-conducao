@@ -153,7 +153,7 @@ assert.match(html, /300 × 100 px/);
 assert.match(html, /250 × 250 px/);
 assert.equal((html.match(/class="posicao-publicidade"/g) || []).length, 13, "Cada posição publicitária deve ter um quadro independente");
 for (const posicao of idsPublicidade) {
-  assert.ok(html.includes(posicao.replace(/-/g, " " )) || posicao === "catalogo-superior", "A lista de posições deve corresponder ao inventário da política: " + posicao);
+  assert.ok(html.includes('data-ad-placement="' + posicao + '"'), "Falta o quadro para a posição: " + posicao);
 }
 assert.match(css, /\.quadro-300x250/);
 assert.match(css, /\.quadro-728x90/);
