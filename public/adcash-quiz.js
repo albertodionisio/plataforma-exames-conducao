@@ -41,7 +41,10 @@
     root.setTimeout(function () {
       if (!temCriativo(slot)) {
         slot.removeAttribute("data-ad-request-started");
-        slot.hidden = true;
+        slot.removeAttribute("data-adcash-started");
+        var placeholder = slot.querySelector("[data-ad-placeholder]");
+        if (placeholder) placeholder.hidden = false;
+        slot.hidden = false;
       }
     }, LIMITE_ESPERA_MS);
   }
