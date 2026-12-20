@@ -47,7 +47,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - A autorização server-side está implementada em `lib/admin.js`, comparando o UID autenticado com `ADMIN_OWNER_UID`. O proprietário já configurou a variável no ambiente de produção; não pedir nem expor o valor.
 - O painel tem as secções Visão geral, Utilizadores, Assinaturas, Pagamentos e Relatórios. Não deve existir uma secção «Exames» na navegação.
 - Utilizadores, Assinaturas e Pagamentos são read-only e têm pesquisa, filtros aplicáveis, detalhes por registo e paginação por cursor. A API projecta apenas campos administrativos e limita a pesquisa a 5.000 documentos por pedido.
-- Relatórios apresentam contagens operacionais por período seleccionado. Exportação CSV e intervalo personalizado ainda estão pendentes.
+- Relatórios apresentam contagens operacionais por período seleccionado, incluem intervalo personalizado e exportação CSV com protecção contra fórmulas em folhas de cálculo.
 - A entrada «ADM; JJB» abre o fluxo de autenticação dedicado, reutilizando Firebase e o botão Google normal. Entrar pelo login normal não concede modo administrativo; o servidor valida sempre o UID.
 - A visão geral, os gráficos e os campos financeiros já existem no código, mas não devem ser considerados validados nesta fase. A etapa seguinte será a reconciliação financeira com dados reais da ePay; os gráficos ficam para a terceira etapa definida pelo proprietário.
 - A ePay é a fonte de verdade financeira. Não calcular taxa fixa de 8% nem líquido de 92%; os campos de taxa e líquido só podem reflectir dados reais devolvidos pela ePay.
