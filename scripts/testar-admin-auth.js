@@ -5,6 +5,16 @@ const vm = require("node:vm");
 const fs = require("node:fs");
 const path = require("node:path");
 const source = fs.readFileSync(path.join(__dirname, "..", "lib/admin.js"), "utf8");
+const appSource = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
+const stylesSource = fs.readFileSync(path.join(__dirname, "..", "styles.css"), "utf8");
+assert.match(appSource, /data-action='admin-entry'>ADM; JJB/);
+assert.match(appSource, /Continuar com Google/);
+assert.match(appSource, /firebaseAuth\.getIdToken\(true\)/);
+assert.match(appSource, /api\/admin\/overview/);
+assert.match(appSource, /api\/admin\/list/);
+assert.match(appSource, /calculatedCommission8Percent/);
+assert.match(stylesSource, /\.admin-entry/);
+
 const envOriginal = process.env.ADMIN_OWNER_UID;
 let authenticatedUid = "owner-uid";
 const epay = { async authenticatedUser(req) {
