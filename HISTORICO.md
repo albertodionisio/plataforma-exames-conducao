@@ -1212,3 +1212,12 @@
 - Referência: `docs/admin/PAINEL-ADMINISTRACAO.md`, secção 12.
 - A conclusão refere-se à auditoria do código e documentação do modelo conhecido; não declara verificada a cobertura dos documentos Firestore reais nem a liquidação financeira.
 
+
+
+## 2026-12-20 — GER-048 — Entrada ADM; JJB e interface inicial — IMPLEMENTADAS NO CÓDIGO
+
+- A entrada discreta «ADM; JJB» foi ligada ao ecrã normal de login e reutiliza o mesmo botão «Continuar com Google»/Firebase Authentication, sem criar uma palavra-passe administrativa paralela.
+- Após autenticação, o painel pede os dados aos endpoints administrativos protegidos e apresenta métricas financeiras e módulos read-only.
+- A autorização continua a depender de `ADMIN_OWNER_UID` configurada no ambiente de produção; sem ela, o servidor recusa o acesso. Não foi inserido qualquer identificador ou segredo no frontend.
+- Testes estáticos do fluxo administrativo foram acrescentados ao teste de autorização.
+- **Não declarar publicado nem pronto para acesso real:** falta configurar a variável, confirmar CI e deployment e validar no dispositivo e com dados reais.
