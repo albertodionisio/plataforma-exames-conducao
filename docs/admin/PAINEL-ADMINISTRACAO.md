@@ -314,3 +314,13 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - `lib/epay.js` guarda os campos reais recebidos nos callbacks/consultas como `providerFee` e `providerNetAmount`, identificando origem e data quando ambos estão presentes. `api/admin/overview.js` e `api/admin/list.js` apresentam os campos e a cobertura da reconciliação.
 - Teste `scripts/testar-admin-metrics.js` actualizado para garantir que transacções sem taxa/líquido não produzem estimativas.
 - **Não concluído:** endpoint administrativo para saldo e sincronização histórica paginada, interface com gráficos/relatórios/filtros completos e validação em produção. O deployment observado para o último commit desta sequência estava QUEUED.
+
+
+## 16. Separação do acesso normal e administrativo — 20/12/2026
+
+- A entrada «ADM; JJB» abre a rota dedicada `#/admin-login`, distinta de `#/entrar`.
+- A página ADM apresenta campo para email/Gmail ou número de telefone, campo de palavra-passe e o botão Google normal «Continuar com Google». Não permite criar contas a partir do acesso administrativo e permite regressar ao login normal.
+- A autenticação usa os métodos Firebase já existentes. Depois da autenticação, o painel só é servido se o UID validado pelo backend corresponder a `ADMIN_OWNER_UID`. A entrada pela página normal nunca define por si só o modo administrativo; o proprietário que entra normalmente permanece utilizador normal.
+- A navegação do painel foi reduzida a Visão geral, Utilizadores, Assinaturas e Pagamentos. O módulo Exames e as métricas de tentativas foram retirados da interface.
+- A separação da rota não substitui a autorização server-side; o backend continua a ser a fronteira de segurança.
+- Implementação em `app.js`, commit `b90400f`. Faltam testes manuais dos dois percursos, dos métodos de autenticação e da recusa de conta não proprietária.
