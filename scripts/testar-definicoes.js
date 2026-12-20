@@ -176,5 +176,5 @@ assert.match(css, /aspect-ratio:300\/250/);
 assert.match(css, /aspect-ratio:728\/90/);
 assert.match(css, /grid-template-columns:1fr/);
 
-console.log("DEF-008: secção publicitária, 14 posições individuais, formatos e responsividade verificados.");
+console.log("DEF-008: secção publicitária, 15 posições individuais, formatos e responsividade verificados.");
 console.log("DEF-001 a DEF-007 PASSOU: estrutura, temas, notificações, histórico, subscrição e destinos de ajuda.");
