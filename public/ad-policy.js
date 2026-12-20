@@ -9,6 +9,7 @@
     "catalogo-entre-exames": "display-300x250",
     "catalogo-inferior": "display-300x250",
     "planos-superior": "display-728x90",
+    "planos-entre-semanal-mensal": "display-728x90",
     "planos-inferior": "display-350x220",
     "resultado-exame-inferior": "display-300x250",
     "revisao-exame-superior": "display-300x250",
