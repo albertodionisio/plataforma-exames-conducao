@@ -918,6 +918,29 @@
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
     inicio();
   }
+  function graficoLinhaAdmin(titulo,dados,comparacao,unidade){
+    if(!Array.isArray(dados)||!dados.length||!dados.some(function(p){return Number(p.value)>0;}))return "";
+    var vals=dados.map(function(p){return Number(p.value)||0;}),max=Math.max.apply(Math,vals),min=Math.min.apply(Math,vals),range=max-min||Math.max(max,1);
+    var pts=vals.map(function(v,i){var x=34+(dados.length===1?0:i*536/(dados.length-1)),y=132-(v-min)/range*120;return x.toFixed(1)+","+y.toFixed(1);}).join(" ");
+    var total=vals.reduce(function(a,b){return a+b;},0),pct=comparacao&&comparacao.percentage!==null?comparacao.percentage.toFixed(1)+"%":"sem base anterior";
+    var trend=comparacao&&comparacao.difference>0?"aumento":comparacao&&comparacao.difference<0?"redução":"estável";
+    return "<article class='admin-chart'><h3>"+esc(titulo)+"</h3><p>Total: <strong>"+esc(total.toLocaleString("pt-PT",{maximumFractionDigits:2}))+" "+esc(unidade)+"</strong> · "+esc(trend)+" ("+esc(pct)+") face ao período anterior</p><svg viewBox='0 0 600 158' role='img' aria-label='"+esc(titulo)+"' style='width:100%;height:auto'><line x1='34' y1='132' x2='570' y2='132' stroke='currentColor' opacity='.2'/><polyline points='"+pts+"' fill='none' stroke='#2678d4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><text x='34' y='151' font-size='11' fill='currentColor'>"+esc(new Date(dados[0].at).toLocaleDateString("pt-PT"))+"</text><text x='570' y='151' text-anchor='end' font-size='11' fill='currentColor'>"+esc(new Date(dados[dados.length-1].at).toLocaleDateString("pt-PT"))+"</text></svg></article>";
+  }
+  function carregarGraficosAdmin(token){
+    var alvo=app.querySelector("#admin-growth-charts");if(!alvo)return;
+    alvo.innerHTML="<p class='admin-note'>A carregar evolução...</p>";
+    fetch(apiUrl("/api/admin/analytics?period="+encodeURIComponent(adminPeriod)),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+    .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+    .then(function(result){if(!result.ok)throw new Error(result.data.error||"Falha ao carregar gráficos.");var d=result.data,html="";
+      if(d.users)html+=graficoLinhaAdmin("Crescimento de utilizadores",d.users.series,d.users.comparison,"registos");
+      if(d.subscriptions)html+=graficoLinhaAdmin("Novas assinaturas",d.subscriptions.series,d.subscriptions.comparison,"assinaturas");
+      if(d.payments)html+=graficoLinhaAdmin("Pagamentos confirmados",d.payments.series,d.payments.comparison,"pagamentos");
+      if(d.revenue)html+=graficoLinhaAdmin("Receita bruta",d.revenue.series,d.revenue.comparison,"MT");
+      alvo.innerHTML=html||"<p class='admin-empty'>Ainda não existem dados suficientes para desenhar os gráficos.</p>";
+      if(d.subscriptions)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Assinaturas usam startsAt do documento actual; renovações históricas não são contadas separadamente.</p>");
+      if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
+    }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
+  }
   function carregarPainelAdmin() {
     var pedido = ++adminRequest;
     if (!authUser) { adminMode = true; location.hash = "#/admin-login"; return telaAutenticacao(); }
@@ -939,13 +962,15 @@
       html+="<div class='admin-grid'><article class='admin-metric'><span>Utilizadores registados</span><strong>"+esc(u.totalRegisteredWithTimestamp||0)+"</strong></article>";
       if (u.newRegistrations) html+="<article class='admin-metric'><span>Novos registos no período</span><strong>"+esc(u.newRegistrations)+"</strong></article>";
       html+="<article class='admin-metric'><span>Assinaturas activas agora</span><strong>"+esc(sub.activeNow||0)+"</strong></article><article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
-      html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Comissão calculada (8%)</span><strong>"+esc(r.calculatedCommission8Percent||"0.00")+" MT</strong></article><article class='admin-metric'><span>Receita líquida calculada (92%)</span><strong>"+esc(r.calculatedNet92Percent||"0.00")+" MT</strong></article></div>";
-      html+="<p class='admin-note'>A receita líquida é um cálculo após 8% de comissão; não representa confirmação de liquidação pela ePay. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
+      html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta paga</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Taxa real ePay disponível</span><strong>"+(r.epayFee==null?"Por reconciliar":esc(r.epayFee)+" MT")+"</strong></article><article class='admin-metric'><span>Valor líquido real ePay</span><strong>"+(r.epayNetAmount==null?"Por reconciliar":esc(r.epayNetAmount)+" MT")+"</strong></article></div>";
+      html+="<p class='admin-note'>Taxa e valor líquido são apresentados apenas quando recebidos da ePay. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
+      html+="<h2>Evolução e crescimento</h2><div id='admin-growth-charts' class='admin-growth-charts'></div>";
       if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
       html+="<div id='admin-module-content'></div></section>";
       app.innerHTML=html;
       var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){adminPeriod=this.value;carregarPainelAdmin();});}
       app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");carregarModuloAdmin(token);});});
+      if(adminModule==="overview") carregarGraficosAdmin(token);
       if(adminModule!=="overview") carregarModuloAdmin(token);
     }).catch(function(error) {
       if(pedido!==adminRequest)return;
