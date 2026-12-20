@@ -943,3 +943,10 @@ body:has(#app > .estado) main#app{
 .admin-table th,.admin-table td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--linha);white-space:nowrap}
 .admin-table th{background:var(--fundo-secundario,#f5f6f7)}
 @media(max-width:600px){.admin-shell{padding:12px 0 30px}.admin-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.admin-metric{padding:11px}.admin-metric span{font-size:.76rem}.admin-tabs button{flex:1 1 42%}.admin-table{font-size:.75rem}}
+
+/* GER-048 — gráficos de evolução do painel administrativo. */
+.admin-chart{min-width:0;margin:12px 0 18px;padding:14px;border:1px solid var(--linha);border-radius:10px;background:var(--fundo-card,#fff)}
+.admin-chart h3{margin:0 0 8px;font-size:1rem}
+.admin-chart p{margin:6px 0 10px;color:var(--texto-secundario,#667085);font-size:.86rem}
+.admin-chart svg{display:block;max-width:100%;overflow:visible}
+.admin-growth-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:10px}
