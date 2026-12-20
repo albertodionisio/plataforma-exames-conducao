@@ -29,6 +29,7 @@ assert.ok(inicioCatalogo >= 0 && fimCatalogo > inicioCatalogo, "função catalog
 const fonteCatalogo = app.slice(inicioCatalogo, fimCatalogo);
 function renderCatalogo(pronto) {
   const contexto = {
+    window: {},
     A: { gratuitos: 3, totalExames: 5 },
     EX: { 1:[], 2:[], 3:[], 4:[], 5:[] },
     authUser: { uid: "uid-teste" },
