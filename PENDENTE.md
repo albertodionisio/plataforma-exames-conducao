@@ -2,6 +2,12 @@
 
 Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão lá.
 
+## DEF-008 — conclusão e actualização de Definições, Ajuda, Publicidade e Planos
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-20 — âmbito autorizado e etapas registados; implementação por executar.
+- Detalhe e critérios: `docs/definicoes/PENDENTE.md` e `docs/definicoes/DEF-008.md`.
+- Inclui: revisão de conteúdos e políticas; Termos e Privacidade; botões/atalhos funcionais; formulário de feedback/reporte; secção de Publicidade com quadros vazios individuais (largura × altura em px) para cada posição realmente configurada, substituídos pelo criativo só após integração e renderização confirmadas; documentação dos pacotes no topo de Planos.
+- Executar por etapas e não marcar como activo qualquer anúncio, formulário ou documento sem confirmação funcional/factual. Não inventar preços, posições, benefícios ou afirmações legais.
+
 ## Geral (GER-)
 
 **Decisão do proprietário (13/12/2026): GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 aceites como válidas/concluídas. A confirmação prática dessas funcionalidades será feita pelo proprietário depois da compilação do APK; não são bloqueios activos nem devem voltar a ser listadas como pendentes.**
