@@ -64,3 +64,6 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - **Ainda não implementado:** interface do painel, entrada «ADM; JJB», autenticação visual própria e gráficos (Etapa 3).
 - **Segurança:** todos os endpoints novos chamam a autorização server-side antes de ler Firestore. Não existem credenciais ou UID hardcoded. Não activar acesso até a variável de proprietário estar configurada.
 
+
+
+- **GER-048 — interface inicial implementada no código (20/12):** a entrada «ADM; JJB» foi ligada ao ecrã de autenticação existente; o utilizador usa o mesmo botão Google «Continuar com Google» e a mesma sessão Firebase. Depois do login, a rota administrativa consulta o endpoint protegido; o backend continua a exigir `ADMIN_OWNER_UID`. O painel inicial mostra métricas e módulos read-only, com estilos responsivos. **Não está pronto para uso real até configurar a variável no ambiente de produção, concluir CI e validar deployment e dados.**
