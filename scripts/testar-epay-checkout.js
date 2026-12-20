@@ -68,7 +68,8 @@ const context = {
     if (name === "../../lib/epay") return lib;
     throw new Error("Dependência inesperada: " + name);
   },
-  console: { error() {} }
+  console: { error() {} },
+  process: { env: {} }
 };
 vm.runInNewContext(source, context);
 const handler = context.module.exports;
