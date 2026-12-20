@@ -1,0 +1,80 @@
+"use strict";
+const epay = require("../../lib/epay");
+const adminAuth = require("../../lib/admin");
+const metrics = require("../../lib/admin-metrics");
+
+function millis(value) {
+  if (!value) return null;
+  if (typeof value.toMillis === "function") return value.toMillis();
+  if (value instanceof Date) return value.getTime();
+  return Number.isFinite(value) ? value : null;
+}
+function cents(value) { return (value / 100).toFixed(2); }
+module.exports = async function adminOverview(req, res) {
+  if (req.method !== "GET") { res.setHeader("Allow", "GET"); return epay.json(res, 405, { error: "Método não permitido." }); }
+  try {
+    await adminAuth.authenticatedOwner(req);
+    const period = metrics.parsePeriod(req.query || {});
+    const previous = { start: period.start - period.duration, end: period.start };
+    const db = epay.getDb();
+    const usersRef = db.collection("users");
+    const paymentsRef = db.collection("payment_transactions");
+    const historyRef = db.collection("exam_attempts").where("kind", "==", "history");
+
+    const [newUsersSnap, totalUsersSnap, currentPaymentsSnap, previousPaymentsSnap,
+      pendingSnap, failedSnap, historySnap, activeSubscriptionsSnap] = await Promise.all([
+      usersRef.where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
+      usersRef.where("createdAt", "<", new Date(period.end)).count().get(),
+      paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(period.start)).where("paidAt", "<", new Date(period.end)).get(),
+      paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(previous.end)).get(),
+      paymentsRef.where("status", "==", "pending").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
+      paymentsRef.where("status", "==", "failed").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
+      historyRef.get(),
+      db.collection("subscriptions").where("status", "==", "active").count().get()
+    ]);
+
+    const currentPayments = currentPaymentsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+    const previousPayments = previousPaymentsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+    const currentRevenue = metrics.revenue(currentPayments);
+    const previousRevenue = metrics.revenue(previousPayments);
+    const examAttempts = [];
+    const examUsers = new Set();
+    for (const doc of historySnap.docs) {
+      const data = doc.data();
+      if (!data || !Array.isArray(data.items)) continue;
+      for (const item of data.items) {
+        const at = millis(item && item.at);
+        if (at !== null && at >= period.start && at < period.end) {
+          examAttempts.push(item);
+          if (data.uid) examUsers.add(data.uid);
+        }
+      }
+    }
+    const result = {
+      period: { type: period.mode, from: new Date(period.start).toISOString(), to: new Date(period.end).toISOString(), timezone: "UTC" },
+      users: { totalRegisteredWithTimestamp: totalUsersSnap.data().count,
+        usersWithExamAttemptsInPeriod: examUsers.size },
+      exams: { attemptsInPeriod: examAttempts.length, source: "exam_attempts.items", historyRetention: "máximo 20 resultados por utilizador" },
+      subscriptions: { activeNow: activeSubscriptionsSnap.data().count },
+      payments: { confirmedTransactions: currentRevenue.transactions,
+        pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count },
+      revenue: {
+        currency: "MZN", gross: cents(currentRevenue.grossCents),
+        calculatedCommission8Percent: cents(currentRevenue.feeCents),
+        calculatedNet92Percent: cents(currentRevenue.netCents),
+        previousPeriodGross: cents(previousRevenue.grossCents),
+        grossComparison: metrics.comparison(currentRevenue.grossCents, previousRevenue.grossCents),
+        settlement: "not_available_from_audited_sources"
+      },
+      limitations: ["Utilizadores activos não são medidos; o indicador disponível é utilizadores com tentativas no período.",
+        "O histórico de exames conserva no máximo 20 resultados por utilizador.",
+        "Reembolsos, estornos, liquidações e receitas publicitárias não têm fonte confirmada nesta auditoria."]
+    };
+    if (newUsersSnap.size > 0) result.users.newRegistrations = newUsersSnap.size;
+    return epay.json(res, 200, result);
+  } catch (error) {
+    console.error("Falha no resumo administrativo:", error && error.message);
+    return epay.json(res, epay.safeError(error), { error: error && [400,401,403,503].includes(error.status)
+      ? error.message : "Não foi possível consultar o painel administrativo." });
+  }
+};
