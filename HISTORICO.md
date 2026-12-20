@@ -1186,3 +1186,11 @@
 - Removida a criação/injecção de uma tag `<script>` inline dentro do slot. Adicionada captura de erro para repor o estado do contentor quando a chamada falha.
 - Actualizados os testes estáticos para exigir `renderIn` específico em ambas as zonas e invalidada a cache estática para `v13-20261219-adcash-renderin`.
 - A confirmação de criativos reais depende ainda da publicação da nova versão e do teste no navegador/dispositivo.
+
+## 2026-12-20 — PUB-004 — Posições publicitárias da página de Planos — IMPLEMENTAÇÃO NO CÓDIGO
+
+- Com base nas duas capturas do proprietário (commit `a11692b`), implementadas duas posições na página Planos: 728×90 px antes do primeiro cartão e 350×220 px depois da nota dos preços, antes do rodapé.
+- Removido o antigo slot entre cartões; inventário Definições e testes estruturais actualizados para 14 posições.
+- Adicionada proporção responsiva 350×220 e versão de cache `v16-20261220-planos-ad-placements`.
+- Mantida a política de elegibilidade existente: posições de Planos herdam a elegibilidade da antiga posição da página (Free); Mensal Completo continua sem anúncios. Sem activação de criativos ou IDs de zona reais.
+- **Pendente:** execução de testes/workflows, conclusão do deployment e confirmação visual no telemóvel/computador.
