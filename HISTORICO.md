@@ -6,6 +6,14 @@
 - Mantidas as restantes posições e a elegibilidade por plano, incluindo zero posições no Mensal Completo.
 - **Pendente:** executar os testes e validar no deployment/dispositivo. A integração AdCash existente do topo do catálogo era 300×250; precisa de uma zona/criativo 728×90 antes de se considerar o anúncio real compatível. Nenhum anúncio foi activado por esta alteração.
 
+## 2026-12-20 — PUB-003 — Novo quadro 728×90 entre pacotes semanais e mensais — IMPLEMENTAÇÃO NO CÓDIGO
+
+- Acrescentada a posição `planos-entre-semanal-mensal` em `public/ad-policy.js`, formato Display 728×90.
+- Na página Planos, o quadro surge imediatamente depois do cartão Semanal Completo e antes do Mensal Básico.
+- Actualizado o inventário de Definições para 15 posições; ajustados os testes e a cache para `v17-20261220-planos-weekly-ad`.
+- Mantida a elegibilidade existente: Free; Mensal Completo continua sem anúncios. O quadro é apenas um marcador visual; não cria nem activa um criativo AdCash.
+- **Validação pendente:** executar os testes, confirmar CI/deployment e verificar a posição no dispositivo.
+
 ## 2026-12-20 — PUB-003 — Marcadores visuais nos espaços publicitários — IMPLEMENTAÇÃO PARCIAL
 
 - Separada a apresentação dos quadros nas páginas de destino da secção de inventário em Definições.
