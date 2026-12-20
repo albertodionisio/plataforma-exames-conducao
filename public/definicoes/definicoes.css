@@ -185,3 +185,25 @@ html[data-theme="dark"] li{border-color:#35445a}html[data-theme="dark"] .icone{b
 .estado-subscricao p,.detalhes-subscricao p{margin:5px 0 0;color:var(--cinza);font-size:.88rem;line-height:1.5}
 .detalhes-subscricao{display:grid;gap:8px;margin-top:10px}
 .link-planos{margin-top:14px;font-weight:700}
+
+
+/* DEF-008 — inventário visual das posições publicitárias reservadas */
+.categoria-publicidade{grid-column:1/-1}
+.nota-publicidade{margin:12px 0 16px;padding:12px 14px;border:1px solid var(--linha);border-left:4px solid var(--ouro);border-radius:8px;background:var(--marfim);color:var(--texto);font-size:.9rem;line-height:1.5}
+.lista-posicoes-publicidade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.posicao-publicidade{min-width:0;padding:12px;border:1px solid var(--linha);border-radius:10px;background:var(--branco)}
+.posicao-cabecalho{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:10px}
+.posicao-cabecalho h3{margin:0;color:var(--azul);font-size:.96rem;line-height:1.35}
+.estado-posicao{flex:0 0 auto;padding:3px 7px;border:1px solid var(--linha);border-radius:20px;color:var(--cinza);font:600 .68rem/1.3 Arial,sans-serif;white-space:nowrap}
+.quadro-anuncio{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:min(100%,300px);margin:0 auto 9px;border:1px dashed #9b927f;border-radius:6px;background:repeating-linear-gradient(135deg,#f7f3e9 0,#f7f3e9 9px,#eee8da 9px,#eee8da 18px);color:#4b5360;text-align:center;font-family:Arial,sans-serif}
+.quadro-anuncio span{font-size:.82rem;letter-spacing:.04em}
+.quadro-anuncio strong{font-size:.92rem;letter-spacing:.03em}
+.quadro-300x250{aspect-ratio:300/250}
+.quadro-728x90{width:min(100%,728px);aspect-ratio:728/90}
+.quadro-300x100{aspect-ratio:3/1}
+.quadro-250x250{width:min(100%,250px);aspect-ratio:1/1}
+.posicao-publicidade>p{margin:0;color:var(--cinza);font-size:.82rem;line-height:1.45}
+.legenda-publicidade{margin:14px 0 0!important;color:var(--cinza);font-size:.82rem!important;line-height:1.5}
+html[data-theme="dark"] .quadro-anuncio{border-color:#718096;background:repeating-linear-gradient(135deg,#26354a 0,#26354a 9px,#1e2b3d 9px,#1e2b3d 18px);color:#e8edf5}
+@media(max-width:760px){.lista-posicoes-publicidade{grid-template-columns:1fr}.categoria-publicidade{grid-column:auto}}
+@media(max-width:430px){.posicao-cabecalho{flex-direction:column;gap:5px}.estado-posicao{align-self:flex-start}}
