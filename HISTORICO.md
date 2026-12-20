@@ -1232,3 +1232,13 @@
 - Testes de métricas actualizados para garantir que dados ausentes não geram valores estimados.
 - Commits: `85de8f8`, `9a0cde2`, `331591a`, `73278fc`, `ae7e966`.
 - **Pendente:** executar/confirmar testes CI, implementar consulta de saldo e sincronização paginada dos pagamentos ePay, actualizar interface completa e validar deployment. O deployment do commit `ae7e966` foi observado como QUEUED; não declarar publicado.
+
+
+## 2026-12-20 — GER-048 — Separação do login administrativo e remoção do módulo Exames — IMPLEMENTADA NO CÓDIGO
+
+- O botão «ADM; JJB» abre uma página própria de autenticação administrativa, com campo Gmail/email ou número de telefone, palavra-passe e botão «Continuar com Google».
+- A página administrativa não oferece criação de conta e mantém ligação para voltar ao login normal.
+- A rota normal `#/entrar` não activa o modo administrativo. O painel só é solicitado a partir da rota ADM; JJB e continua protegido pelo servidor com `ADMIN_OWNER_UID`.
+- Removida a opção «Exames» da navegação e as métricas de tentativas do painel. Mantidas Visão geral, Utilizadores, Assinaturas e Pagamentos.
+- Ficheiro: `app.js`. Commit: `b90400f`.
+- Validação de interface e autenticação real ainda pendente; não declarar deployment concluído.
