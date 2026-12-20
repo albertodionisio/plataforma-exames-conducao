@@ -40,6 +40,8 @@ assert.match(estilos, /\.ad-slot--display-300x250\{[^}]*aspect-ratio:(?:6\/5|300
 assert.match(estilos, /\.ad-slot--display-250x250\{[^}]*aspect-ratio:1\/1/, "o quadrado 250×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-300x100\{[^}]*aspect-ratio:3\/1/, "a faixa 300×100 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-728x90\{[^}]*aspect-ratio:728\/90/, "a faixa 728×90 deve reservar a proporção exacta");
+assert.match(estilos, /\.ad-placeholder-label/, "os espaços devem identificar ADS/Publicidade");
+assert.match(estilos, /\.ad-placeholder-size/, "as dimensões devem ficar visíveis no centro do quadro");
 assert.match(estilosQuiz, /\.quiz-sinais \.ad-slot,\.quiz-em-curso \.ad-slot\{margin:12px auto\}/, "os espaços do Quiz não devem acrescentar margens excessivas");
 
 assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o carregador/markup antigo AdCash");
@@ -47,7 +49,7 @@ assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a apli
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v13-20261219-adcash-renderin"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v14-20261220-ad-placeholders"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
