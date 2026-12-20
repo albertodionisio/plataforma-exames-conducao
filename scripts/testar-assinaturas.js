@@ -141,6 +141,9 @@ assert.doesNotMatch(codigoPlanos, /criarRequestId|requestId:/, "a referência do
 assert.match(codigoPlanos, /weekly_full/);
 assert.match(codigoPlanos, /monthly_basic/);
 assert.match(codigoPlanos, /monthly_full/);
+assert.match(codigoPlanos, /inserirPublicidade\(raiz, "planos-superior"\)/, "o quadro 728×90 deve aparecer acima dos cartões");
+assert.match(codigoPlanos, /inserirPublicidade\(raiz, "planos-inferior"\)/, "o quadro 350×220 deve aparecer no fim da página");
+assert.doesNotMatch(codigoPlanos, /planos-entre-cartoes/, "não deve permanecer o antigo anúncio entre cartões");
 assert.match(codigoPlanos, /fetch\("\/api\/payments\/create"/);
 assert.match(codigoPlanos, /fetch\("\/api\/payments\/status/);
 assert.match(codigoPlanos, /onAuthStateChanged/, "o retorno ePay deve aguardar a restauração da sessão Firebase");
