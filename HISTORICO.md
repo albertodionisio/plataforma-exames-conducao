@@ -1,3 +1,11 @@
+## 2026-12-20 — PUB-003 — Marcadores visuais nos espaços publicitários — IMPLEMENTAÇÃO PARCIAL
+
+- Separada a apresentação dos quadros nas páginas de destino da secção de inventário em Definições.
+- `public/ad-policy.js` passa a gerar um marcador com «ADS · PUBLICIDADE» e a dimensão real do formato (largura × altura), para as 13 posições tipadas e respeitando a política por plano.
+- `styles.css` apresenta os marcadores com moldura clara, etiqueta superior e dimensão ao centro; os contentores continuam a reservar a proporção de cada formato e o marcador é ocultado quando existe criativo real.
+- Testes de publicidade/cache actualizados e versão de cache alterada para `v14-20261220-ad-placeholders`.
+- **Validação pendente:** executar os testes/workflows, confirmar publicação e verificar no dispositivo a posição, legibilidade e dimensões dos quadros. Esta implementação não activa nem cria novas zonas publicitárias.
+
 ## 2026-12-19 — PUB-002 — Configuração AdCash por variáveis Vercel — IMPLEMENTAÇÃO TÉCNICA
 
 - Criadas no projecto Vercel as variáveis públicas `VITE_ADS_ENABLED`, `VITE_ADCASH_ZONE_CATALOGO` e `VITE_ADCASH_ZONE_QUIZ_SINAIS`, aplicadas a Production, Preview e Development. Valores correspondem às duas zonas já aprovadas; não foram consultados nem alterados segredos.
