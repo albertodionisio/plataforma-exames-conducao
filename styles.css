@@ -919,3 +919,27 @@ body:has(#app > .estado) main#app{
 
 /* PUB-004 — formato thumbnail da página de planos. */
 .ad-slot--display-350x220{width:min(350px,100%);height:auto;aspect-ratio:350/220}
+
+
+/* GER-048 — entrada ADM; JJB e painel de leitura do proprietário. */
+.admin-entry{display:block;margin:18px auto 0;padding:3px 8px;border:0;background:transparent;color:var(--texto-secundario,#7b8490);font-size:11px;letter-spacing:.16em;opacity:.62;cursor:pointer}
+.admin-entry:hover,.admin-entry:focus-visible{opacity:1;text-decoration:underline}
+.admin-login-note{font-size:.88rem;color:var(--texto-secundario,#667085);text-align:center}
+.admin-shell{width:min(1180px,100%);margin:0 auto;padding:18px 0 42px}
+.admin-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.admin-heading h1{margin:2px 0 16px}
+.admin-kicker{font-size:.72rem;letter-spacing:.16em;color:var(--texto-secundario,#667085);margin:0}
+.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;padding-bottom:12px;border-bottom:1px solid var(--linha)}
+.admin-tabs button{border:1px solid var(--linha);border-radius:8px;background:var(--fundo-card,#fff);padding:9px 13px;color:inherit;cursor:pointer}
+.admin-period-label{display:flex;align-items:center;gap:10px;margin:12px 0}
+.admin-period-label select{padding:9px;border:1px solid var(--linha);border-radius:8px;background:var(--fundo-card,#fff);color:inherit}
+.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 22px}
+.admin-metric{display:flex;flex-direction:column;gap:8px;padding:16px;border:1px solid var(--linha);border-radius:10px;background:var(--fundo-card,#fff);min-width:0}
+.admin-metric span{font-size:.85rem;color:var(--texto-secundario,#667085)}
+.admin-metric strong{font-size:clamp(1.25rem,3vw,1.8rem);overflow-wrap:anywhere}
+.admin-note,.admin-empty{font-size:.88rem;color:var(--texto-secundario,#667085);padding:12px 0}
+.admin-table-wrap{max-width:100%;overflow:auto;border:1px solid var(--linha);border-radius:8px}
+.admin-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.admin-table th,.admin-table td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--linha);white-space:nowrap}
+.admin-table th{background:var(--fundo-secundario,#f5f6f7)}
+@media(max-width:600px){.admin-shell{padding:12px 0 30px}.admin-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.admin-metric{padding:11px}.admin-metric span{font-size:.76rem}.admin-tabs button{flex:1 1 42%}.admin-table{font-size:.75rem}}
