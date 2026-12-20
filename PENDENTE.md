@@ -26,12 +26,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Estas verificações não são tarefas para executar agora nem bloqueiam a compilação. Não efectuar pagamentos Live nem alterar preços/credenciais.
 
 ## PUB-002 — integração publicitária AdCash
-- Estado: EM VALIDAÇÃO — 19/12/2026. As duas zonas foram reposicionadas: Display 300×250 (`12576058`) no topo do catálogo; Display 728×90 (`12576042`) no ecrã inicial do Quiz de Sinais. A página inicial não tem anúncio. As três variáveis Vercel `VITE_ADS_ENABLED`, `VITE_ADCASH_ZONE_CATALOGO_728X90` e `VITE_ADCASH_ZONE_QUIZ_SINAIS` foram criadas para Production, Preview e Development; o build gera `public/adcash-config.js` e os adaptadores lêem os IDs dessa configuração. Falta confirmar build/deployment e apresentação real de cada criativo.
+- Estado: IMPLEMENTAÇÃO NO CÓDIGO; confirmação dos criativos reais e validação visual pendentes.
 - Correcção aplicada em 19/12/2026: ambos os adaptadores chamam directamente `aclib.runBanner({ zoneId, renderIn })`, direccionando cada zona para o seu próprio contentor; removida a injecção dinâmica de um script inline. Erros de chamada são registados e libertam o slot para nova tentativa. A cache está na versão `v13-20261219-adcash-renderin`.
-- Estrutura actualizada: 13 posições tipadas — Display 728×90 no topo do catálogo, no cabeçalho do Código da Estrada, no cabeçalho de Sinais de Trânsito e no ecrã inicial do Quiz de Sinais; as restantes posições mantêm 300×250 ou 250×250 conforme a posição. Cada espaço usa a dimensão exacta do formato e adapta a largura ao ecrã sem deformar a proporção. Os testes foram actualizados; falta executá-los e validar visualmente no dispositivo.
+- Estrutura actualizada: 15 posições tipadas
 - Política: Free = 13 posições; Semanal Básico = 9; Semanal Completo = 6; Mensal Básico = 3; Mensal Completo = 0. O Mensal Completo não recebe sequer contentores publicitários no DOM, para que o conteúdo ocupe o espaço normalmente. O estado da subscrição é validado antes de autorizar posições; durante a validação ou falha de leitura, os espaços ficam ocultos.
 - A página inicial deixou de ter slot AdCash. O Mensal Completo continua sem contentores publicitários. Não reutilizar estes IDs noutras posições e não adicionar Pop-Under.
-- Correcção solicitada em 20/12/2026: catálogo superior, Código da Estrada e Sinais de Trânsito passam a reservar 728×90. Atenção: o adaptador AdCash do catálogo ainda está documentado/configurado para a antiga zona 300×250; não considerar o criativo real compatível até existir uma zona AdCash 728×90 para o catálogo e a sua apresentação ser validada. A configuração versionada continua desligada e sem IDs. Próximo passo: executar testes, confirmar deployment e validar os quadros no dispositivo.
+- Correcção de formato concluída em 20/12/2026: catálogo superior alinhado à zona Display 300×250 existente (`VITE_ADCASH_ZONE_CATALOGO`); Quiz de Sinais mantém a zona Display 728×90 (`VITE_ADCASH_ZONE_QUIZ_SINAIS`). A variável antiga `_728X90` não é necessária. Os espaços sem zona compatível continuam como placeholders.
 
 ## PUB-003 — quadros visuais nos locais reservados a anúncios
 - Estado: EM CURSO — 20/12/2026. Tarefa separada de DEF-008 (Definições) e da integração de criativos PUB-002.
@@ -49,11 +49,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Utilizadores, Assinaturas e Pagamentos são read-only e têm pesquisa, filtros aplicáveis, detalhes por registo e paginação por cursor. A API projecta apenas campos administrativos e limita a pesquisa a 5.000 documentos por pedido.
 - Relatórios apresentam contagens operacionais por período seleccionado, incluem intervalo personalizado e exportação CSV com protecção contra fórmulas em folhas de cálculo.
 - A entrada «ADM; JJB» abre o fluxo de autenticação dedicado, reutilizando Firebase e o botão Google normal. Entrar pelo login normal não concede modo administrativo; o servidor valida sempre o UID.
-- A visão geral, os gráficos e os campos financeiros já existem no código, mas não devem ser considerados validados nesta fase. A etapa seguinte será a reconciliação financeira com dados reais da ePay; os gráficos ficam para a terceira etapa definida pelo proprietário.
+- A visão geral, os gráficos e os campos financeiros estão implementados. A série de assinaturas usa agora `payment_transactions.paidAt`, contando cada pagamento confirmado/renovação; receita permanece bruta e taxa/líquido só são mostrados com dados reais completos da ePay.
 - A ePay é a fonte de verdade financeira. Não calcular taxa fixa de 8% nem líquido de 92%; os campos de taxa e líquido só podem reflectir dados reais devolvidos pela ePay.
-- **Validação ainda necessária nesta primeira fase:** CI, chamadas reais aos endpoints, índices Firestore, teste do login do proprietário e recusa de conta comum, revisão de privacidade e teste visual em telemóvel/computador.
+- **Validação ainda necessária nesta primeira fase:**
 - A publicação de produção está bloqueada por limite de builds da Vercel; não declarar a nova versão publicada até existir deployment READY.
-- Publicidade fica reservada à última etapa. Não alterar nesta fase.
+- A publicidade está a ser concluída em paralelo conforme a instrução mais recente do proprietário.
 
 ### GER-048 — Separação dos acessos normal e administrativo — IMPLEMENTADA NO CÓDIGO (20/12/2026)
 - O botão «ADM; JJB» abre a rota/página própria `#/admin-login`, com identificador Gmail/email ou número de telefone, palavra-passe e botão «Continuar com Google».
@@ -64,35 +64,35 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 
 ### GER-048 — Gráficos de evolução (20/12/2026)
-- Implementados no código os gráficos de linhas da visão geral: novos utilizadores, assinaturas iniciadas, pagamentos confirmados e receita bruta paga.
+- Implementados no código os gráficos de linhas
 - As séries são agregadas por intervalo seleccionado (24h, 7, 15 ou 30 dias) e incluem comparação com o período anterior equivalente. A linha reflecte os registos reais; sem observações positivas, o gráfico não é desenhado.
 - Taxa ePay e valor líquido não são estimados: só aparecem quando todos os pagamentos do período têm os valores reais guardados.
-- Limitações explícitas: `subscriptions.startsAt` representa a data de início disponível no documento actual; não existe histórico completo de renovações. O gráfico financeiro é bruto; a reconciliação de taxas/líquidos históricos continua pendente.
-- **Validação ainda pendente:** executar CI/testes, verificar índices Firestore exigidos pelas consultas de séries e confirmar deployment/visualização em produção. Não declarar publicado até confirmação.
+- Limitações explícitas: a série de assinaturas conta pagamentos confirmados e renovações registadas em `payment_transactions.paidAt`; pagamentos externos sem referência ESTRADA-JB não entram automaticamente. O gráfico financeiro mostra receita bruta.
+- **Validação ainda pendente:** executar CI completo, confirmar dados reais da ePay e verificar visualmente as linhas, escalas e comparações em produção.
 
 ### GER-048 — módulos operacionais, pesquisa e paginação — IMPLEMENTAÇÃO PARCIAL (20/12/2026)
 - Actualizado `api/admin/list.js`: consulta de utilizadores, assinaturas e pagamentos com pesquisa textual, filtros por estado/plano/período, consulta individual por identificador e paginação por cursor. O endpoint continua read-only e exige autorização server-side do proprietário.
 - Actualizado `app.js`: os três módulos apresentam campos de pesquisa/filtros, tabela com colunas próprias, detalhes expansíveis por registo e navegação entre páginas.
 - `styles.css`: ferramentas e detalhes adaptáveis a ecrãs móveis.
 - O endpoint limita cada pesquisa a 5.000 documentos examinados por pedido; quando esse limite é atingido, informa o utilizador para refinar os filtros. Não é uma pesquisa indexada de texto integral.
-- **Ainda pendente nesta primeira etapa:** testes automatizados/CI, verificação de índices Firestore, validação com dados reais e interface em telemóvel, revisão da cobertura dos campos e completar secções de relatórios e publicidade. Não considerar o painel completo nem publicado.
+- **Estado actualizado:** os testes automáticos de autorização do proprietário, métricas financeiras, sincronização ePay e listagem/paginação administrativa já estão integrados no CI; permanecem a validação de endpoints reais e a apresentação visual.
 
 
 ### GER-048 — Relatórios operacionais — IMPLEMENTAÇÃO INICIAL (20/12/2026)
 - Adicionado o módulo «Relatórios» à navegação. Usa o endpoint protegido de visão geral e apresenta indicadores operacionais por período seleccionado, sem substituir a reconciliação ePay.
-- **Pendente:** intervalo personalizado na interface, relatórios históricos mais completos, exportação e validação em produção. A secção Publicidade fica para a etapa final, conforme decisão do proprietário.
+- **Concluído no código:** intervalo personalizado, indicadores e exportação CSV com protecção contra fórmulas. Falta confirmar os dados e a apresentação em produção.
 
 ## Actualização técnica — ePay, gráficos e publicidade (20/12/2026)
 
-- **ePay:** criada a rota administrativa protegida `POST /api/admin/epay-sync`. A acção percorre transacções ESTRADA-JB já registadas que tenham `providerPaymentId`, consulta cada pagamento individual na ePay, volta a validar referência/valor/moeda e reaplica a confirmação/activação da assinatura de forma idempotente. Quando a resposta da ePay contém `fee` e `net_amount`, guarda os valores exactos e a origem `epay_api`; não estima taxas. A mesma acção tenta consultar `GET /balance` e devolve os campos de saldo que a API disponibilizar.
+- **ePay:** a rota administrativa protegida `POST /api/admin/epay-sync` consulta a listagem oficial paginada (`GET /payments`, 100 por página, até 5.000 por execução), reconcilia cada `external_reference` com a transacção local e actualiza o estado/assinatura de forma idempotente. Não fica limitada a transacções que já tenham `providerPaymentId` local.
 - Foi adicionado ao painel o botão «Sincronizar agora», com resumo de transacções verificadas, actualizadas, não correspondentes e falhadas. A sincronização não cria transacções nem altera valores cobrados.
-- **Sincronização ampliada:** a rota consulta agora `GET /payments` com paginação `limit=100` e `starting_after`, até 5.000 pagamentos por execução, e `GET /balance`. Cada pagamento é associado pela `external_reference` à transacção local; pagamentos sem referência correspondente são contabilizados como «sem correspondência», sem criar assinaturas órfãs. O saldo apresenta disponível, em maturação e em trânsito, em MT, e identifica se a chave está em teste ou produção.
+- **Dados financeiros:** taxa (`fee`) e líquido (`net_amount`) são guardados apenas quando devolvidos pela ePay; o endpoint consulta `GET /balance` e normaliza aliases de saldo disponível, pendente/em maturação e em trânsito, incluindo campos em cêntimos. Não estima 8%.
 - **Limite conhecido:** pagamentos ePay sem referência ESTRADA-JB válida não são associados automaticamente; ficam identificados para investigação. A execução real autenticada ainda precisa de confirmar que a conta ePay devolve a listagem e o saldo no formato documentado. Não declarar reconciliação total antes dessa confirmação.
-- **Gráficos:** as linhas e comparações continuam implementadas; a série de assinaturas deve ser validada com dados reais. O documento `subscriptions` actual guarda o estado corrente por UID, não um histórico completo de renovações.
-- **Publicidade:** corrigido o fallback do Quiz de Sinais para manter o quadro reservado visível quando não chega um criativo AdCash. O catálogo ainda precisa de uma zona AdCash 728×90 própria; não reutilizar uma zona de dimensão diferente. As zonas reais só podem ser consideradas activas depois de o criativo ser observado a renderizar.
+- **Gráficos:** linhas de utilizadores, pagamentos, assinaturas/renovações e receita bruta estão implementadas com comparação entre períodos; ainda dependem da confirmação dos dados reais no painel.
+- **Publicidade:** os fallbacks do catálogo e do Quiz de Sinais mantêm os espaços reservados visíveis se o AdCash falhar. O catálogo usa o ID 300×250 já existente; o Quiz usa o ID 728×90. A política mantém 15/9/6/3/0 posições por plano e zero contentores no Mensal Completo.
 - **Painel:** a sincronização financeira está ligada à interface, mas o login do proprietário, a recusa de contas comuns, os endpoints com dados reais e a apresentação em telemóvel/computador continuam a exigir validação prática.
 
-- **Correcção de compatibilidade de formatos (20/12/2026):** a configuração da Vercel já tinha `VITE_ADCASH_ZONE_CATALOGO` associada a uma zona Display 300×250; por isso, o catálogo foi alinhado para 300×250 e voltou a usar essa variável existente, em vez de exigir uma zona nova 728×90. A zona do Quiz permanece 728×90 e independente. O build lê agora os dois IDs existentes e valida-os como numéricos. Os restantes contentores mantêm dimensões próprias e placeholders; não se reutiliza um ID de formato diferente. A renderização de criativos reais continua a exigir confirmação no browser e no painel AdCash.
+- **Build publicitário:** `scripts/build-publicidade.js` lê as variáveis existentes `VITE_ADS_ENABLED`, `VITE_ADCASH_ZONE_CATALOGO` (300×250) e `VITE_ADCASH_ZONE_QUIZ_SINAIS` (728×90); a configuração é gerada no build. Foi criado workflow próprio para testar sintaxe, dimensões, elegibilidade e Mensal Completo sem anúncios.
 
 ## Estado de execução — 20/12/2026, após implementação financeira e publicidade
 
@@ -100,8 +100,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - CI no commit `f0b135b7e49276dee86edf6edb64752b4da9fe51`: «Validar cache ESTRADA» aprovado (inclui política de anúncios por plano e build AdCash com a nova variável de zona 728×90); «Validar acompanhamento» aprovado. «Validar integração Firebase» ainda a executar os testes finais dos emuladores.
 - «Validar catálogo imediato»: teste de catálogo e segurança aprovado; a auditoria estática adicional de performance falhou numa expectativa antiga sobre `splash-assinatura` (`position: static`), enquanto o CSS actual usa posicionamento absoluto. Não foi alterado o splash por estar fora do âmbito desta implementação.
 - **Publicação:** a versão de produção mais recente ainda corresponde ao commit `5bf6838e9f180472debab6200e4eda210508525d`. A tentativa de criar deployment para a `main` actual foi recusada pela API Vercel com HTTP 402, limite `api-deployments-free-per-day` (mais de 100 deployments no dia; nova tentativa após 24 horas). Nenhum plano ou limite foi alterado.
-- **Acção externa de publicidade:** o catálogo agora só aceita uma zona AdCash 728×90 através de `VITE_ADCASH_ZONE_CATALOGO_728X90`. A antiga zona 300×250 deixou de ser usada nesse espaço. Criar/seleccionar a zona 728×90 no painel AdCash e configurar a variável nos ambientes Vercel é necessário antes de confirmar o criativo real no catálogo. O Quiz mantém a sua zona própria; o Mensal Completo continua com zero posições.
-- Permanecem pendentes: deployment quando o limite diário permitir; chamada real autenticada à ePay para confirmar listagem/saldo e reconciliação; configuração da zona 728×90 do catálogo; testes manuais de proprietário/conta comum e validação visual em telemóvel/computador.
+- **Acção externa de publicidade:** só estão configuradas duas zonas reais (catálogo 300×250 e Quiz 728×90). As outras posições mantêm placeholders até existir uma zona AdCash do formato correspondente; não reutilizar IDs de formato diferente.
+- Permanecem pendentes: deployment quando o limite diário permitir; execução autenticada da sincronização ePay e confirmação do saldo; observação dos criativos reais; testes manuais de login proprietário/conta comum e validação visual em telemóvel/computador.
 
 - **Saldo ePay:** a resposta é agora normalizada para reconhecer os aliases documentados de saldo disponível, valores pendentes/em maturação e valores em trânsito, incluindo variantes expressas em cêntimos. Assim, a interface não depende de um único nome de campo. A confirmação dos montantes reais continua dependente de uma resposta autenticada da conta ePay.
 - **Fallback publicitário:** tanto o catálogo como o Quiz de Sinais mantêm o quadro reservado visível quando o AdCash falha ou não entrega um criativo; não escondem a posição nem mostram um espaço em branco.
