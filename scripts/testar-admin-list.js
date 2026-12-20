@@ -60,7 +60,7 @@ function response() { return { setHeader() {} }; }
   res = response();
   await handler({ method: "GET", query: { resource: "users", limit: "2", cursor: "u2" } }, res);
   assert.equal(res.statusCode, 200);
-  assert.deepEqual(res.body.items.map(x => x.uid), ["u1"]);
+  assert.deepEqual(Array.from(res.body.items, x => x.uid), ["u1"]);
   assert.equal(res.body.hasMore, false);
 
   res = response();
