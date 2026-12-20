@@ -252,7 +252,7 @@
     var campoIdentificador =
       "<label for='auth-identifier'>Email ou número de telefone</label>" +
       "<input id='auth-identifier' name='identifier' type='text' autocomplete='username' placeholder='Email ou número de telefone' required maxlength='254' autocapitalize='none' spellcheck='false'>";
-    if (adminMode) registo = false;
+    if (adminMode) { authMode = "login"; registo = false; }
     app.innerHTML = "<section class='auth-card card " + (adminMode ? "admin-auth-card" : "") + "' aria-labelledby='auth-titulo'>" +
       "<h1 id='auth-titulo'>" + (adminMode ? "Acesso administrativo" : (registo ? "Criar conta" : "Entrar na tua conta")) + "</h1>" +
       "<p>" + (adminMode ? "Introduz o Gmail ou número de telefone e a palavra-passe da conta autorizada. Também podes continuar com Google." : (registo ? "Regista-te para começares a realizar exames. Podes usar o teu email ou número de telefone." :
@@ -901,6 +901,7 @@
     if (h === "/admin-login") { adminMode = true; if (authUser) { location.hash = "#/admin"; return; } return telaAutenticacao(); }
     if (h === "/admin") { return carregarPainelAdmin(); }
     if (h === "/entrar") {
+      adminMode = false;
       // Já com sessão iniciada, o ecrã de login não faz sentido (ex.: botão Voltar do telemóvel).
       if (authUser) { location.hash = "#/exames"; return; }
       return telaAutenticacao();
