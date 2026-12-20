@@ -43,7 +43,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## GER-048 — Painel de Administração do proprietário
 
-- **Estado:** em execução; implementação técnica inicial já presente na `main`, mas ainda não activada em produção.
+- Estado: EM CURSO — GER-048 — 2026-12-20 — implementação técnica inicial presente na `main`; activação em produção ainda bloqueada.
 - **Etapa 0 — CONCLUÍDA:** auditoria documental do modelo de dados, endpoints, estados e limitações em `docs/admin/PAINEL-ADMINISTRACAO.md` §12. A cobertura histórica real do Firestore e a liquidação ePay ainda não foram reconciliadas.
 - **Etapa 1 — PARCIAL / BLOQUEADA PARA ACTIVAÇÃO:** `lib/admin.js` protege os endpoints por comparação server-side com `ADMIN_OWNER_UID`. A autorização falha fechada quando a variável não existe. Falta o proprietário configurar o UID da sua conta Firebase directamente nas variáveis do ambiente de produção; não enviar UID, password ou token no chat.
 - **Etapa 2 — IMPLEMENTADA NO CÓDIGO, A VALIDAR:** `api/admin/overview.js`, `api/admin/list.js`, `lib/admin-metrics.js` e testes read-only incluem períodos, paginação, deduplicação e cálculos 8%/92%. O workflow «Validar integração Firebase» run 3321 passou para o commit `a653baffece26d9b8b366dc76a066d8f2fc9090e`; ainda falta validação contra dados reais e reconciliação ePay.
