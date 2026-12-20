@@ -71,3 +71,10 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Taxa ePay e valor líquido não são estimados: só aparecem quando todos os pagamentos do período têm os valores reais guardados.
 - Limitações explícitas: `subscriptions.startsAt` representa a data de início disponível no documento actual; não existe histórico completo de renovações. O gráfico financeiro é bruto; a reconciliação de taxas/líquidos históricos continua pendente.
 - **Validação ainda pendente:** executar CI/testes, verificar índices Firestore exigidos pelas consultas de séries e confirmar deployment/visualização em produção. Não declarar publicado até confirmação.
+
+### GER-048 — módulos operacionais, pesquisa e paginação — IMPLEMENTAÇÃO PARCIAL (20/12/2026)
+- Actualizado `api/admin/list.js`: consulta de utilizadores, assinaturas e pagamentos com pesquisa textual, filtros por estado/plano/período, consulta individual por identificador e paginação por cursor. O endpoint continua read-only e exige autorização server-side do proprietário.
+- Actualizado `app.js`: os três módulos apresentam campos de pesquisa/filtros, tabela com colunas próprias, detalhes expansíveis por registo e navegação entre páginas.
+- `styles.css`: ferramentas e detalhes adaptáveis a ecrãs móveis.
+- O endpoint limita cada pesquisa a 5.000 documentos examinados por pedido; quando esse limite é atingido, informa o utilizador para refinar os filtros. Não é uma pesquisa indexada de texto integral.
+- **Ainda pendente nesta primeira etapa:** testes automatizados/CI, verificação de índices Firestore, validação com dados reais e interface em telemóvel, revisão da cobertura dos campos e completar secções de relatórios e publicidade. Não considerar o painel completo nem publicado.
