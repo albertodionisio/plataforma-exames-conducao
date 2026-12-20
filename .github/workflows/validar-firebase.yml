@@ -23,6 +23,8 @@ jobs:
           node --check api/admin/overview.js
           node --check api/admin/list.js
           node --check api/admin/analytics.js
+          node --check lib/admin-analytics.js
+          node --check scripts/testar-admin-analytics.js
           node --check api/admin/epay-sync.js
           node --check scripts/testar-admin-epay-sync.js
           node --check scripts/testar-admin-list.js
@@ -40,6 +42,8 @@ jobs:
         run: node scripts/testar-admin-auth.js
       - name: Testar filtros e cálculos financeiros administrativos
         run: node scripts/testar-admin-metrics.js
+      - name: Testar séries, tendências e comparação dos gráficos administrativos
+        run: node scripts/testar-admin-analytics.js
       - name: Testar sincronização financeira ePay e consulta de saldo
         run: node scripts/testar-admin-epay-sync.js
       - name: Testar pesquisa, detalhes e paginação do painel administrativo
