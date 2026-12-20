@@ -1269,3 +1269,14 @@
 - Adicionada a opção «Relatórios» ao painel administrativo.
 - A secção apresenta contagens operacionais consultadas no endpoint protegido de visão geral, respeitando o período seleccionado e omitindo novos registos quando não existem.
 - Não apresenta valores financeiros nem estima taxas ePay. Intervalo personalizado, exportação e secção Publicidade continuam pendentes.
+
+
+## 2026-12-20 — GER-048 — Consolidação da primeira fase (implementação e testes parciais)
+
+- Reforçado o isolamento do login: o acesso ADM força o modo login (não registo) e o regresso a `#/entrar` desactiva o modo administrativo.
+- Acrescentado período personalizado (24h, 7, 15, 30 dias ou datas escolhidas) e exportação CSV dos indicadores operacionais, sem dados pessoais e com protecção contra fórmulas.
+- A API de listagem preserva valores financeiros iguais a zero e mantém a projecção reduzida/read-only.
+- Actualizados os testes de autorização/interface e criado `scripts/testar-admin-list.js` para paginação, pesquisa, detalhe, limites e recusa de acesso.
+- No workflow Firebase run 3376, os passos de sintaxe e os testes de autorização administrativa, métricas e listagem terminaram com sucesso. A instalação dos emuladores e os testes de integração Firebase ainda estavam em curso na última consulta; não marcar o workflow completo como aprovado.
+- A validação «Consistência do plano e das tarefas» run 1170 terminou com sucesso.
+- A Vercel não criou deployment para o commit verificado; o status de commit continua a indicar limite de builds. A publicação e validação visual em produção permanecem pendentes.
