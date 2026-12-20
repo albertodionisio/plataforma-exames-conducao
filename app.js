@@ -995,24 +995,43 @@
       var syncButton=app.querySelector("#admin-epay-sync");
       if(syncButton)syncButton.addEventListener("click",function(){
         var output=app.querySelector("#admin-epay-sync-result");
+        var cursor="", totals={checked:0,synced:0,financial:0,unmatched:0,failed:0};
         syncButton.disabled=true;syncButton.textContent="A sincronizar...";
-        if(output)output.textContent="A consultar os registos e a API ePay...";
-        fetch(apiUrl("/api/admin/epay-sync"),{method:"POST",headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
-        .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
-        .then(function(result){
-          if(!result.ok)throw new Error(result.data.error||"Falha na sincronização.");
-          var d=result.data,b=d.balance;
-          var message="Verificadas: "+d.checked+" · Sincronizadas: "+d.synced+" · Taxas/líquidos actualizados: "+d.financial+" · Sem correspondência: "+d.unmatched+" · Falhas: "+d.failed;
-          if(d.hasMore)message+=" · Limite de 5.000 pagamentos atingido; repetir para continuar.";
-          if(b){
-            message+=" · Saldo ePay"+(b.livemode===true?" (produção)":b.livemode===false?" (teste)":"")+": disponível "+(b.available??"—")+" "+(b.currency||"MZN")+" · em maturação "+(b.maturing??"—")+" · em trânsito "+(b.in_transit??"—");
-          }
-          if(d.balanceError)message+=" · Saldo: "+d.balanceError;
+        if(output)output.textContent="A consultar os pagamentos da ePay...";
+        function processarLote(){
+          return fetch(apiUrl("/api/admin/epay-sync"),{
+            method:"POST",
+            headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"},
+            credentials:"same-origin",
+            body:JSON.stringify(cursor?{starting_after:cursor}:{})
+          }).then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+          .then(function(result){
+            if(!result.ok)throw new Error(result.data.error||"Falha na sincronização.");
+            var d=result.data;
+            ["checked","synced","financial","unmatched","failed"].forEach(function(key){totals[key]+=Number(d[key]||0);});
+            if(d.hasMore){
+              if(!d.nextCursor||d.nextCursor===cursor)throw new Error("A ePay não devolveu um cursor válido para continuar.");
+              cursor=d.nextCursor;
+              if(output)output.textContent="A sincronizar: "+totals.checked+" pagamentos verificados; a continuar automaticamente...";
+              syncButton.textContent="A sincronizar ("+totals.checked+")...";
+              return processarLote();
+            }
+            var b=d.balance;
+            var message="Concluído · Verificadas: "+totals.checked+" · Sincronizadas: "+totals.synced+" · Taxas/líquidos actualizados: "+totals.financial+" · Sem correspondência: "+totals.unmatched+" · Falhas: "+totals.failed;
+            if(b){
+              message+=" · Saldo ePay"+(b.livemode===true?" (produção)":b.livemode===false?" (teste)":"")+": disponível "+(b.available??"—")+" "+(b.currency||"MZN")+" · em maturação "+(b.maturing??"—")+" · em trânsito "+(b.in_transit??"—");
+            }
+            if(d.balanceError)message+=" · Saldo: "+d.balanceError;
+            adminEpaySyncNotice=message;
+            if(output)output.textContent=message;
+            carregarPainelAdmin();
+          });
+        }
+        processarLote().catch(function(error){
+          var message="Sincronização interrompida após "+totals.checked+" pagamentos verificados: "+error.message;
           adminEpaySyncNotice=message;
           if(output)output.textContent=message;
-          carregarPainelAdmin();
-        }).catch(function(error){if(output)output.textContent=error.message;})
-        .finally(function(){syncButton.disabled=false;syncButton.textContent="Sincronizar agora";});
+        }).finally(function(){syncButton.disabled=false;syncButton.textContent="Sincronizar agora";});
       });
       var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){
         adminPeriod=this.value;
