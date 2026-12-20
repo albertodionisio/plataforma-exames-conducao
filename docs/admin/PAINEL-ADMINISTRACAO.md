@@ -324,3 +324,13 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - A navegação do painel foi reduzida a Visão geral, Utilizadores, Assinaturas e Pagamentos. O módulo Exames e as métricas de tentativas foram retirados da interface.
 - A separação da rota não substitui a autorização server-side; o backend continua a ser a fronteira de segurança.
 - Implementação em `app.js`, commit `b90400f`. Faltam testes manuais dos dois percursos, dos métodos de autenticação e da recusa de conta não proprietária.
+
+
+## 17. Gráficos de crescimento e evolução — implementação no código (20/12/2026)
+- A visão geral passa a solicitar `/api/admin/analytics`, endpoint read-only protegido por `authenticatedOwner`.
+- Os gráficos de linhas mostram crescimento de utilizadores, assinaturas iniciadas, pagamentos confirmados e receita bruta paga, com comparação percentual face ao período anterior equivalente. Períodos suportados pela interface: 24h, 7, 15 e 30 dias.
+- Os pontos usam timestamps e valores dos documentos reais. Gráficos sem actividade positiva não são apresentados; não são gerados dados artificiais.
+- A interface financeira foi corrigida para não chamar taxa ePay de comissão da plataforma nem calcular 8%/92%; apresenta taxa e líquido reais quando disponíveis e «Por reconciliar» quando ausentes.
+- Limitação: o documento `subscriptions` é actual por utilizador; `startsAt` não fornece histórico completo de renovações. A série de assinaturas não deve ser interpretada como histórico de todas as adesões/renovações.
+- A linha de receita mostra bruto pago. Taxa ePay e valor líquido continuam dependentes da presença dos valores reais por transacção.
+- **Estado de validação:** ainda é necessário executar CI, confirmar se as consultas requerem índices compostos adicionais e verificar o deployment e a apresentação em produção.
