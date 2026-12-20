@@ -44,7 +44,7 @@ assert.match(appJs, /signInWithEmailAndPassword/);
 assert.match(appJs, /signInWithPopup/);
 assert.match(appJs, /autenticarComTelefone/);
 assert.match(html, /últimas 20 tentativas/);
-assert.match(html, /não está associado a uma conta nem é sincronizado/);
+assert.match(html, /sincroniza o progresso e o histórico da conta/);
 assert.match(css, /\.estado-conta/);
 assert.match(css, /\.informacao-dados/);
 assert.match(html, /id="desactivar-notificacoes"/);
