@@ -23,7 +23,7 @@ assert.equal(policy.obterPlano(), null, "não deve mostrar anúncios enquanto a 
 assert.equal(policy.criarSlot("inicio-inferior"), "", "não deve criar slots antes da validação");
 
 const esperados = {
-  free: 13,
+  free: 14,
   weekly_basic: 9,
   weekly_full: 6,
   monthly_basic: 3,
@@ -65,10 +65,13 @@ assert.equal(policy.posicoes["catalogo-superior"], "display-728x90", "o primeiro
 assert.equal(policy.posicoes["codigo-estrada-cabecalho"], "display-728x90", "o Código da Estrada deve reservar o formato 728x90");
 assert.equal(policy.posicoes["sinais-transito-cabecalho"], "display-728x90", "os Sinais de Trânsito devem reservar o formato 728x90");
 assert.equal(policy.posicoes["quiz-sinais-superior"], "display-728x90", "o Quiz deve reservar o formato 728x90");
+assert.equal(policy.posicoes["planos-superior"], "display-728x90", "a página de planos deve reservar 728x90 no topo");
+assert.equal(policy.posicoes["planos-inferior"], "display-350x220", "a página de planos deve reservar 350x220 na parte inferior");
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 300, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-728x90"])), { largura: 728, altura: 90 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x100"])), { largura: 300, altura: 100 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-250x250"])), { largura: 250, altura: 250 });
+assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-350x220"])), { largura: 350, altura: 220 });
 const adcashQuiz = fs.readFileSync("public/adcash-quiz.js", "utf8");
 assert.match(adcashQuiz, /config\.zones\[POSICAO\]/, "a zona do Quiz deve vir da configuração de ambiente");
 assert.doesNotMatch(adcashQuiz, /12576042/, "o ID da zona do Quiz não deve ficar hardcoded no adaptador");
@@ -85,4 +88,4 @@ assert.match(buildAds, /function lerZona/, "o build deve validar os IDs das zona
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
 assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
 assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
-console.log("Publicidade: 13 posições tipadas; 13/9/6/3/0 posições por plano; Mensal Completo sem contentores. OK.");
+console.log("Publicidade: 14 posições tipadas; 14/9/6/3/0 posições por plano; Mensal Completo sem contentores. OK.");
