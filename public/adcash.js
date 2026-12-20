@@ -1,7 +1,7 @@
 (function (root) {
   "use strict";
 
-  // PUB-002: primeira zona AdCash 300x250. Associada apenas ao espaço
+  // PUB-003: primeira zona AdCash 728x90. Associada apenas ao espaço
   // catalogo-superior, no topo do catálogo de exames.
   var POSICAO = "catalogo-superior";
   var LIMITE_ESPERA_MS = 12000;
@@ -41,8 +41,13 @@
 
     root.setTimeout(function () {
       if (!temCriativo(slot)) {
+        // Sem criativo, o quadro de 728x90 deve permanecer visível.
+        // Limpa o estado do pedido para permitir nova tentativa após actualização da política.
         slot.removeAttribute("data-ad-request-started");
-        slot.hidden = true;
+        slot.removeAttribute("data-adcash-started");
+        var placeholder = slot.querySelector("[data-ad-placeholder]");
+        if (placeholder) placeholder.hidden = false;
+        slot.hidden = false;
       }
     }, LIMITE_ESPERA_MS);
   }
