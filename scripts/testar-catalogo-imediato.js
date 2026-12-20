@@ -68,6 +68,7 @@ assert.match(depoisLeitura, /Exame 5<\/b><small>Bloqueado — requer plano<\/sma
   const leituras = { "uid-a": adiada(), "uid-b": adiada() };
   const contaA = { uid: "uid-a" }, contaB = { uid: "uid-b" };
   const contexto = {
+    window: {},
     subscriptionRequestId: 0,
     subscriptionData: null,
     subscriptionReady: false,
