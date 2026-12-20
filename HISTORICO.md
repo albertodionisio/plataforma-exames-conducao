@@ -1252,3 +1252,13 @@
 - Limitações: subscrições usam `startsAt` do documento actual e não contam renovações históricas separadamente; taxas/líquidos antigos sem dados ePay permanecem por reconciliar.
 - Commits: `8071b5e` (API), `456b072` (interface), `3cd2668` (estilos).
 - Testes, índices Firestore e deployment ainda não confirmados.
+
+
+
+## 2026-12-20 — GER-048 — Pesquisa, filtros e detalhe nos módulos — IMPLEMENTADOS NO CÓDIGO
+
+- A API administrativa de listagem recebeu pesquisa textual limitada, filtros por estado/plano/datas, consulta individual por ID e paginação por cursor.
+- A interface dos módulos Utilizadores, Assinaturas e Pagamentos recebeu filtros, colunas específicas, detalhes expansíveis e navegação de páginas.
+- Adicionados estilos responsivos e verificação de sintaxe de `app.js` ao workflow Firebase.
+- A pesquisa percorre até 5.000 documentos por pedido; ao atingir o limite, pede refinamento dos filtros. A consulta é read-only e usa a projecção administrativa, não o documento completo.
+- **Não concluído:** validação CI e em produção, verificação dos índices Firestore, teste real dos filtros/paginação e conclusão das restantes secções do painel.
