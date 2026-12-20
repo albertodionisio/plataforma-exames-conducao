@@ -1280,3 +1280,11 @@
 - No workflow Firebase run 3376, os passos de sintaxe e os testes de autorização administrativa, métricas e listagem terminaram com sucesso. A instalação dos emuladores e os testes de integração Firebase ainda estavam em curso na última consulta; não marcar o workflow completo como aprovado.
 - A validação «Consistência do plano e das tarefas» run 1170 terminou com sucesso.
 - A Vercel não criou deployment para o commit verificado; o status de commit continua a indicar limite de builds. A publicação e validação visual em produção permanecem pendentes.
+
+
+## 2026-12-20 — GER-048 — Ampliação dos testes por módulo e validação CI parcial
+
+- O teste `scripts/testar-admin-list.js` cobre agora também detalhe de assinatura e pagamento, incluindo taxa ePay igual a zero e valor líquido, além de pesquisa, paginação, limite e recusa de acesso.
+- No workflow Firebase run 3379, a sintaxe e os testes de autorização, métricas e listagem terminaram com sucesso. A instalação do Emulator Suite ainda estava em curso na última consulta; os testes de autenticação por telefone e emuladores ainda não tinham começado.
+- A validação de acompanhamento run 1173 foi iniciada para o commit de teste; resultado final ainda não confirmado.
+- A Vercel continua sem deployment associado ao commit verificado, com status de build rate limit. Não foi feita validação visual da nova versão em produção.
