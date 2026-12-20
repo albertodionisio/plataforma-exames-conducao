@@ -302,7 +302,7 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - A entrada discreta «ADM; JJB» aparece no ecrã de início de sessão normal.
 - O clique abre o fluxo administrativo, mas **não cria credenciais próprias**: reutiliza exactamente a autenticação Firebase e o botão Google «Continuar com Google» que já existe no login normal.
 - Depois do login, a aplicação obtém o Firebase ID token da sessão e consulta o endpoint administrativo. A autorização final continua exclusivamente no servidor através de `ADMIN_OWNER_UID`; conta autenticada sem UID autorizado recebe recusa.
-- A interface inicial apresenta visão geral, indicadores de pagamentos/receita bruta/comissão calculada de 8%/receita líquida calculada de 92%, e módulos de utilizadores, exames, assinaturas e pagamentos em modo de leitura.
+- A interface inicial apresenta visão geral, indicadores operacionais e valores financeiros ePay reais quando disponíveis; sem estimativa de taxa fixa ou líquido, e módulos de utilizadores, exames, assinaturas e pagamentos em modo de leitura.
 - A sessão normal não é terminada para abrir o painel; existe ligação para regressar à plataforma.
 - **Limitações de publicação:** não foi possível configurar `ADMIN_OWNER_UID` sem o UID confirmado da conta proprietária e sem acesso às variáveis do ambiente de produção. Até essa configuração, o endpoint falha fechado com 503. O código não contém UID, email, password ou token hardcoded. CI, deployment e validação visual real ainda têm de ser confirmados.
 
@@ -321,7 +321,7 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - A entrada «ADM; JJB» abre a rota dedicada `#/admin-login`, distinta de `#/entrar`.
 - A página ADM apresenta campo para email/Gmail ou número de telefone, campo de palavra-passe e o botão Google normal «Continuar com Google». Não permite criar contas a partir do acesso administrativo e permite regressar ao login normal.
 - A autenticação usa os métodos Firebase já existentes. Depois da autenticação, o painel só é servido se o UID validado pelo backend corresponder a `ADMIN_OWNER_UID`. A entrada pela página normal nunca define por si só o modo administrativo; o proprietário que entra normalmente permanece utilizador normal.
-- A navegação do painel foi reduzida a Visão geral, Utilizadores, Assinaturas e Pagamentos. O módulo Exames e as métricas de tentativas foram retirados da interface.
+- A navegação do painel inclui Visão geral, Utilizadores, Assinaturas, Pagamentos e Relatórios. Não existe uma secção «Exames». O módulo Exames e as métricas de tentativas foram retirados da interface.
 - A separação da rota não substitui a autorização server-side; o backend continua a ser a fronteira de segurança.
 - Implementação em `app.js`, commit `b90400f`. Faltam testes manuais dos dois percursos, dos métodos de autenticação e da recusa de conta não proprietária.
 
@@ -348,5 +348,16 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 
 - A navegação inclui «Relatórios», que consulta o endpoint protegido de visão geral e apresenta utilizadores registados, novos registos quando existentes, subscrições activas e estados de pagamentos para o período seleccionado.
 - O relatório não calcula taxa nem líquido ePay; essa etapa continua separada e depende de reconciliação financeira.
-- O relatório usa os períodos já disponíveis no selector geral (24h, 7, 15 e 30 dias). O intervalo personalizado e a exportação ainda não foram implementados.
+- O relatório usa os períodos já disponíveis no selector geral (24h, 7, 15 e 30 dias). O intervalo personalizado e a exportação CSV ainda não foram implementados.
 - A secção Publicidade permanece adiada para a etapa final, conforme ordem definida pelo proprietário.
+
+
+## 20. Revisão da primeira fase — estado consolidado (20/12/2026)
+
+- A variável `ADMIN_OWNER_UID` foi configurada pelo proprietário no ambiente de produção. O valor permanece apenas no gestor de variáveis e não deve ser copiado para código, documentação ou chat.
+- O endpoint `api/admin/list.js` oferece pesquisa textual limitada, filtros por estado/plano/datas, detalhe por ID e paginação por cursor nos módulos Utilizadores, Assinaturas e Pagamentos.
+- A interface limpa os filtros ao mudar de módulo, para impedir que filtros de pagamentos contaminem a consulta de utilizadores.
+- A projecção de pagamentos preserva valores zero válidos, incluindo fee ou net iguais a zero.
+- Foi actualizado o teste de autorização para reflectir os rótulos financeiros actuais e a ausência do módulo Exames. Foi criado `scripts/testar-admin-list.js` para testar paginação, pesquisa, detalhe, limite e recusa de acesso; o workflow Firebase foi actualizado para executar este teste.
+- **Ainda não validado:** o resultado do CI, consultas em Firestore de produção, login real do proprietário e recusa de uma conta normal. A Vercel está a reportar bloqueio por limite de builds, pelo que a publicação da versão actual não está confirmada.
+- O painel só será considerado concluído após CI verde, verificação de dados reais e validação visual em telemóvel/computador. A fase financeira e a fase de gráficos continuam separadas; publicidade permanece na última etapa.
