@@ -1000,9 +1000,9 @@
         var items=result.data.items||[];
         var controls="<section class='admin-list-tools' aria-label='Pesquisa e filtros'>"+
           "<label>Pesquisar<input id='admin-list-search' type='search' maxlength='100' placeholder='Nome, email, UID, referência...' value='"+esc(adminListFilters.search)+"'></label>"+
-          "<label>Estado<select id='admin-list-status'><option value=''>Todos os estados</option>"+
-          ["active","paid","pending","creating","failed","cancelled","expired"].map(function(v){return "<option value='"+v+"' "+(adminListFilters.status===v?"selected":"")+">"+v+"</option>";}).join("")+"</select></label>"+
-          "<label>Plano<input id='admin-list-plan' type='search' maxlength='60' placeholder='Código do plano' value='"+esc(adminListFilters.plan)+"'></label>"+
+          (adminModule!=="users"?"<label>Estado<select id='admin-list-status'><option value=''>Todos os estados</option>"+
+          ["active","paid","pending","creating","failed","cancelled","expired"].map(function(v){return "<option value='"+v+"' "+(adminListFilters.status===v?"selected":"")+">"+v+"</option>";}).join("")+"</select></label>":"")+
+          (adminModule!=="users"?"<label>Plano<input id='admin-list-plan' type='search' maxlength='60' placeholder='Código do plano' value='"+esc(adminListFilters.plan)+"'></label>":"")+
           "<label>Desde<input id='admin-list-from' type='date' value='"+esc(adminListFilters.from)+"'></label>"+
           "<label>Até<input id='admin-list-to' type='date' value='"+esc(adminListFilters.to)+"'></label>"+
           "<button class='btn' type='button' id='admin-list-apply'>Aplicar filtros</button>"+
@@ -1027,7 +1027,7 @@
         var warning=result.data.scanLimitReached?"<p class='admin-note'>A pesquisa atingiu o limite de segurança de leitura. Refina os filtros para continuar.</p>":"";
         destino.innerHTML="<h2>"+titulos[adminModule]+"</h2>"+controls+empty+table+nav+warning;
         destino.querySelector("#admin-list-apply").addEventListener("click",function(){
-          adminListFilters={search:destino.querySelector("#admin-list-search").value.trim(),status:destino.querySelector("#admin-list-status").value,plan:destino.querySelector("#admin-list-plan").value.trim(),from:destino.querySelector("#admin-list-from").value,to:destino.querySelector("#admin-list-to").value};
+          adminListFilters={search:destino.querySelector("#admin-list-search").value.trim(),status:adminModule==="users"?"":destino.querySelector("#admin-list-status").value,plan:adminModule==="users"?"":destino.querySelector("#admin-list-plan").value.trim(),from:destino.querySelector("#admin-list-from").value,to:destino.querySelector("#admin-list-to").value};
           carregarModuloAdmin(token,true);
         });
         destino.querySelector("#admin-list-clear").addEventListener("click",function(){adminListFilters={search:"",status:"",plan:"",from:"",to:""};carregarModuloAdmin(token,true);});
