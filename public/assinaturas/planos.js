@@ -278,6 +278,15 @@
     }
   }
 
+  function inserirPublicidade(raiz, posicao) {
+    if (!window.ESTRADA_PUBLICIDADE) return;
+    var html = window.ESTRADA_PUBLICIDADE.criarSlot(posicao);
+    if (!html) return;
+    var contentor = document.createElement("div");
+    contentor.innerHTML = html;
+    if (contentor.firstElementChild) raiz.appendChild(contentor.firstElementChild);
+  }
+
   function renderizar() {
     var raiz = document.getElementById("assinaturas-app");
     if (!raiz) return;
@@ -294,6 +303,7 @@
     cabecalho.appendChild(elemento("h1", "", "Escolhe o plano certo para ti"));
     cabecalho.appendChild(elemento("p", "assinaturas-intro", "Compara os períodos de acesso e os benefícios de cada opção."));
     raiz.appendChild(cabecalho);
+    inserirPublicidade(raiz, "planos-superior");
 
     var formulario = elemento("form", "assinaturas-formulario");
     formulario.addEventListener("submit", function (evento) { evento.preventDefault(); });
@@ -384,14 +394,6 @@
       cartao.appendChild(lista);
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
-      if (indice === 2 && window.ESTRADA_PUBLICIDADE) {
-        var htmlPublicidade = window.ESTRADA_PUBLICIDADE.criarSlot("planos-entre-cartoes");
-        if (htmlPublicidade) {
-          var contentorPublicidade = document.createElement("div");
-          contentorPublicidade.innerHTML = htmlPublicidade;
-          if (contentorPublicidade.firstElementChild) grupo.appendChild(contentorPublicidade.firstElementChild);
-        }
-      }
     });
 
     raiz._estradaGrupoPlanos = grupo;
@@ -406,6 +408,7 @@
     formulario.appendChild(aviso);
     raiz.appendChild(formulario);
     raiz.appendChild(elemento("p", "assinaturas-nota", "Os preços e as condições apresentados correspondem aos planos actualmente definidos na ESTRADA-JB."));
+    inserirPublicidade(raiz, "planos-inferior");
     verificarRetornoPagamento(aviso);
   }
 
