@@ -897,7 +897,7 @@
       app.innerHTML = "<p>A verificar o plano e a recuperar o exame...</p>";
       return;
     }
-    if (h === "/admin-login") { adminMode = true; return telaAutenticacao(); }
+    if (h === "/admin-login") { adminMode = true; if (authUser) { location.hash = "#/admin"; return; } return telaAutenticacao(); }
     if (h === "/admin") { return carregarPainelAdmin(); }
     if (h === "/entrar") {
       // Já com sessão iniciada, o ecrã de login não faz sentido (ex.: botão Voltar do telemóvel).
