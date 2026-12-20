@@ -22,6 +22,7 @@ jobs:
           node --check lib/admin-metrics.js
           node --check api/admin/overview.js
           node --check api/admin/list.js
+          node --check api/admin/analytics.js
           node --check app.js
           node --check lib/epay.js
           node --check lib/email-validation.js
@@ -36,6 +37,8 @@ jobs:
         run: node scripts/testar-admin-auth.js
       - name: Testar filtros e cálculos financeiros administrativos
         run: node scripts/testar-admin-metrics.js
+      - name: Testar pesquisa, detalhes e paginação do painel administrativo
+        run: node scripts/testar-admin-list.js
       - name: Testar integração ePay (sem chamadas externas)
         run: node scripts/testar-epay.js
       - name: Testar retries idempotentes do checkout (sem chamadas externas)
