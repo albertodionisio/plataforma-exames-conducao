@@ -42,7 +42,10 @@ for (const [plano, quantidade] of Object.entries(esperados)) {
   } else {
     const slot = policy.criarSlot(autorizadas[0]);
     assert.match(slot, /class='ad-slot ad-slot--/);
-    assert.match(slot, /hidden><\/aside>$/);
+    assert.match(slot, /class='ad-placeholder'/, "cada posição autorizada deve mostrar um quadro ilustrativo");
+    assert.match(slot, /ADS · PUBLICIDADE/, "o quadro deve identificar publicidade");
+    assert.match(slot, /<strong class='ad-placeholder-size'>\\d+ × \\d+ px<\\/strong>/, "o quadro deve indicar largura e altura em píxeis");
+    assert.doesNotMatch(slot, / aria-label='Espaço reservado para publicidade' hidden/, "o marcador não deve nascer oculto");
   }
 }
 policy.definirPlano("plano-desconhecido", true);
@@ -57,6 +60,10 @@ assert.match(adcash, /root\.aclib\.runBanner\(/, "a integração deve chamar dir
 assert.match(adcash, /renderIn:\s*"#publicidade-catalogo-superior"/, "o anúncio do catálogo deve ser direccionado para o seu contentor");
 assert.equal(policy.posicoes["catalogo-superior"], "display-300x250", "o catálogo deve reservar o formato 300x250");
 assert.equal(policy.posicoes["quiz-sinais-superior"], "display-728x90", "o Quiz deve reservar o formato 728x90");
+assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 300, altura: 250 });
+assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-728x90"])), { largura: 728, altura: 90 });
+assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x100"])), { largura: 300, altura: 100 });
+assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-250x250"])), { largura: 250, altura: 250 });
 const adcashQuiz = fs.readFileSync("public/adcash-quiz.js", "utf8");
 assert.match(adcashQuiz, /config\.zones\[POSICAO\]/, "a zona do Quiz deve vir da configuração de ambiente");
 assert.doesNotMatch(adcashQuiz, /12576042/, "o ID da zona do Quiz não deve ficar hardcoded no adaptador");
