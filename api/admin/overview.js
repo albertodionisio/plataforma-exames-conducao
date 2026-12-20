@@ -22,7 +22,7 @@ module.exports = async function adminOverview(req, res) {
     const historyRef = db.collection("exam_attempts").where("kind", "==", "history");
 
     const [newUsersSnap, totalUsersSnap, currentPaymentsSnap, previousPaymentsSnap,
-      pendingSnap, failedSnap, historySnap, activeSubscriptionsSnap] = await Promise.all([
+      pendingSnap, failedSnap, historySnap, activeSubscriptionsSnap, epayBalanceSnap] = await Promise.all([
       usersRef.where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
       usersRef.where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(period.start)).where("paidAt", "<", new Date(period.end)).get(),
@@ -30,7 +30,8 @@ module.exports = async function adminOverview(req, res) {
       paymentsRef.where("status", "==", "pending").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "failed").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
       historyRef.get(),
-      db.collection("subscriptions").where("status", "==", "active").count().get()
+      db.collection("subscriptions").where("status", "==", "active").count().get(),
+      db.collection("admin_financial_snapshots").doc("epay_balance").get()
     ]);
 
     const currentPayments = currentPaymentsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
@@ -58,10 +59,18 @@ module.exports = async function adminOverview(req, res) {
       subscriptions: { activeNow: activeSubscriptionsSnap.data().count },
       payments: { confirmedTransactions: currentRevenue.transactions,
         pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count },
+      epayBalance: epayBalanceSnap.exists ? {
+        available: epayBalanceSnap.data().available ?? null,
+        maturing: epayBalanceSnap.data().maturing ?? null,
+        inTransit: epayBalanceSnap.data().inTransit ?? null,
+        currency: epayBalanceSnap.data().currency || "MZN",
+        environment: epayBalanceSnap.data().environment || null,
+        syncedAt: epayBalanceSnap.data().syncedAt || null
+      } : null,
       revenue: {
         currency: "MZN", gross: cents(currentRevenue.grossCents),
-        epayFee: currentRevenue.transactionsWithFee > 0 ? cents(currentRevenue.feeCents) : null,
-        epayNetAmount: currentRevenue.transactionsWithNet > 0 ? cents(currentRevenue.netCents) : null,
+        epayFee: currentRevenue.transactions > 0 && currentRevenue.transactionsWithFee === currentRevenue.transactions ? cents(currentRevenue.feeCents) : null,
+        epayNetAmount: currentRevenue.transactions > 0 && currentRevenue.transactionsWithNet === currentRevenue.transactions ? cents(currentRevenue.netCents) : null,
         transactionsWithFee: currentRevenue.transactionsWithFee,
         transactionsWithNetAmount: currentRevenue.transactionsWithNet,
         financialsReconciled: currentRevenue.financialsReconciled,
@@ -72,7 +81,7 @@ module.exports = async function adminOverview(req, res) {
       limitations: ["Utilizadores activos não são medidos; o indicador disponível é utilizadores com tentativas no período.",
         "O histórico de exames conserva no máximo 20 resultados por utilizador.",
         "Taxas e valores líquidos só são apresentados quando recebidos e guardados a partir da ePay; transacções antigas sem estes campos ficam por reconciliar.",
-        "O saldo disponível, em maturação e em trânsito ainda precisa de consulta dedicada à API ePay."]
+        "O saldo ePay apresentado corresponde à última consulta autenticada e não é um saldo bancário independente."]
     };
     if (newUsersSnap.size > 0) result.users.newRegistrations = newUsersSnap.size;
     return epay.json(res, 200, result);
