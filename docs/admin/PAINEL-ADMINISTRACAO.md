@@ -226,3 +226,46 @@ Esta lista transforma as etapas anteriores em entregáveis verificáveis. Nenhum
 2. Confirmar a taxa operacional fixa de 8% até existir reconciliação ePay por transacção.
 3. Definir «utilizador activo» se não existir fonte de actividade suficiente.
 4. Decidir se exportação CSV entra no primeiro lançamento ou fica para uma fase posterior.
+
+
+## 12. Fecho da auditoria — Etapa 0 (20/12/2026)
+
+A auditoria do código da `main` identificou o seguinte contrato de dados. Os campos abaixo são os observados no código de criação/actualização e nos testes; não significam que todos os documentos históricos tenham todos os campos.
+
+### 12.1 Colecções e campos observados
+
+| Colecção | Chave/documento | Campos observados | Datas e limitações |
+|---|---|---|---|
+| `users` | UID Firebase | `uid`, `email`, `displayName`, `phone`, `photoURL`, `createdAt`, `updatedAt` | Perfil criado/actualizado no frontend; campos variam por método de autenticação. Timestamps Firestore esperados pelas regras, mas cobertura histórica ainda não foi medida. |
+| `subscriptions` | UID Firebase | `uid`, `planCode`, `planName`, `exams`, `status`, `provider`, `providerEnvironment`, `lastPaymentTransactionId`, `startsAt`, `endsAt`, `graceUntil`, `updatedAt` | Datas Firestore Timestamp; documento substituído/renovado pelo fluxo de pagamento. Não há histórico completo de cada versão da subscrição nesta colecção. |
+| `payment_transactions` | ID determinístico por UID + chave de idempotência | `uid`, `accountUid`, `planCode`, `planName`, `exams`, `amount`, `currency`, `durationDays`, `graceDays`, `status`, `provider`, `providerEnvironment`, `externalReference`, `idempotencyKey`, `createdAt`, `updatedAt`, `providerPaymentId`, `paymentUrl`, `paymentType`, `paidAt`, `subscriptionActivated` | Datas de servidor Firestore; `paidAt` é escrito quando o evento pago é aplicado. Valores guardados como texto decimal, moeda MZN. |
+| `exam_attempts` | `{uid}__hist` e `{uid}__p{n}` | Histórico: `uid`, `kind`, `items`, `last`, `finished`; progresso: `uid`, `kind`, `n`, `state`, `updatedAt`. Itens incluem `id`, `n`, `certas`, `total`, `nota`, `at`, `hash`. | `at`/marcadores do histórico são milissegundos numéricos; progresso usa `updatedAt` numérico limitado pelo servidor. Histórico guarda no máximo 20 resultados por UID; não representa necessariamente todo o histórico de vida. |
+
+### 12.2 Estados e transições observados
+
+- Pagamento: `creating`, `pending`, `paid`, `failed`, `cancelled`. A repetição idempotente pode voltar a tentar um registo `failed` ou um `creating` expirado.
+- `paid` e `subscriptionActivated` são dimensões distintas: pode existir pagamento confirmado cuja activação da subscrição ainda precise de ser concluída.
+- Eventos ePay são autenticados por HMAC/assinatura temporal; referência externa, ID, valor e moeda são comparados com a transacção guardada. Eventos repetidos são tratados de forma idempotente.
+- Subscrição: o código escreve `active` quando aplica um pagamento confirmado. A validade é calculada com `startsAt`, `endsAt` e `graceUntil`; não foi encontrado um histórico autónomo de estados anteriores.
+- Não foram encontrados campos nem fluxo implementado de reembolso/estorno no contrato inspeccionado. Não deduzir reembolsos a partir de estados que não existem.
+
+### 12.3 Endpoints e fronteiras de confiança
+
+- `api/payments/create.js`: cria transacção e fixa o UID autenticado; o UID recebido no corpo não determina o beneficiário.
+- `api/payments/callback.js` e `api/payments/webhook.js`: validam assinaturas e aplicam eventos do fornecedor.
+- `api/payments/status.js`: permite ao titular consultar apenas a sua transacção.
+- `api/sync/state.js`: autentica Firebase e passa exclusivamente `user.uid` à camada de sincronização.
+- `lib/epay.js`: contém validação Firebase ID token, validação ePay, aplicação idempotente de pagamentos e acesso Admin SDK.
+- `firestore.rules`: leitura de perfil, subscrição, tentativas e pagamentos limitada ao próprio UID; escrita de subscrições, tentativas e pagamentos negada ao cliente.
+
+### 12.4 Lacunas confirmadas
+
+1. Não foi feita contagem/inspecção integral dos documentos Firestore em produção; a auditoria do repositório não prova cobertura nem qualidade dos dados reais.
+2. Não foi confirmada a disponibilidade de relatórios de liquidação, taxas por transacção, estornos ou reembolsos na conta ePay. A taxa de 8% continua a ser cálculo operacional, não comprovativo de liquidação.
+3. `exam_attempts` limita o histórico a 20 itens por utilizador; não serve como arquivo completo de tentativas.
+4. Não existe fonte de actividade de navegação/sessão que permita definir utilizadores activos. Registos, tentativas e utilizadores activos devem continuar separados.
+5. Não foi encontrada fonte de receita publicitária confirmada. Não incluir receita de anúncios no total.
+6. Datas de perfil e pagamentos têm campos próprios; a consistência e cobertura dos documentos antigos requerem verificação no Firestore real antes de qualquer reconciliação definitiva.
+
+**Resultado:** Etapa 0 concluída no âmbito de auditoria do código e documentação do modelo conhecido, com as lacunas acima explicitadas. A verificação directa de cobertura histórica e liquidação permanece uma dependência de dados de produção, não uma suposição.
+
