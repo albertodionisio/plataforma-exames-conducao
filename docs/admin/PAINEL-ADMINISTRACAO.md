@@ -132,3 +132,26 @@ Consulta efectuada directamente aos ficheiros da `main`:
 ### Conclusão da auditoria parcial
 
 A plataforma já possui fontes de dados e autenticação backend que podem sustentar parte do painel, mas os endpoints existentes são orientados ao próprio utilizador e não fornecem acesso administrativo global. A próxima sub-etapa é terminar o inventário de campos/estados e desenhar o contrato read-only dos endpoints administrativos, incluindo a autorização exclusiva do proprietário. Não foi criado endpoint administrativo nem alterado código funcional nesta etapa.
+
+
+## 10. Entrada no painel a partir do início de sessão normal
+
+O acesso administrativo deve começar visualmente no ecrã normal de início de sessão da ESTRADA-JB, sem misturar o painel com as opções dos alunos:
+
+1. No ecrã normal de início de sessão, apresentar a indicação exacta **«ADM; JJB»**, pequena e semi-transparente, num local discreto mas legível.
+2. A indicação funciona como ponto de entrada clicável. Não deve abrir directamente o painel nem revelar dados administrativos.
+3. Ao clicar, abrir um ecrã/área própria de autenticação administrativa, visualmente distinta da autenticação normal dos alunos e identificada como acesso do administrador.
+4. O proprietário introduz as credenciais e inicia sessão. A aplicação valida a identidade autenticada e, obrigatoriamente, a autorização administrativa no backend.
+5. Só depois de o servidor confirmar que a conta corresponde à identidade do proprietário autorizada é que a aplicação abre o painel. Credenciais incorrectas ou conta autenticada sem privilégio administrativo não podem obter dados nem endpoints do painel.
+6. Disponibilizar mensagens de erro seguras, sem revelar se um email/UID específico tem privilégios, e permitir regressar ao início de sessão normal.
+7. A indicação «ADM; JJB» é apenas um atalho visual; não é segredo nem mecanismo de segurança. A protecção efectiva continua a ser a autorização server-side descrita na secção 2.
+
+**Autenticação:** reutilizar o mecanismo seguro de autenticação já existente (Firebase Authentication) sempre que adequado, seguido de verificação administrativa server-side (por exemplo, custom claim ou allowlist protegida no servidor). Não guardar credenciais administrativas em JavaScript, HTML, Firestore legível pelo cliente ou no repositório. Não criar uma palavra-passe paralela hardcoded. A forma exacta de configuração da conta proprietária será definida na Etapa 1.
+
+**Critérios de aceitação da interface de entrada:**
+- «ADM; JJB» aparece discretamente no ecrã de início de sessão normal e é clicável.
+- O clique abre o formulário/fluxo de autenticação administrativa, não o painel.
+- Sem sessão válida, com credenciais inválidas ou sem autorização de proprietário, não é possível consultar qualquer dado administrativo.
+- Com sessão e autorização válidas, o painel abre correctamente.
+- A navegação de regresso não termina nem altera indevidamente a sessão normal do aluno.
+- O fluxo é responsivo e testado em telemóvel e computador.
