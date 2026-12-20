@@ -115,3 +115,20 @@ O painel deve incluir gráficos separados para evolução de utilizadores e rece
 ## 8. Estado inicial
 
 A abertura desta especificação não significa que o painel esteja implementado. A primeira actividade é a auditoria do modelo actual e dos endpoints existentes. Cada etapa será registada no `PENDENTE.md`; só etapas concluídas e verificadas passam para `HISTORICO.md`.
+
+## 9. Auditoria inicial da `main` — 20/12/2026 (Etapa 0, parcial)
+
+Consulta efectuada directamente aos ficheiros da `main`:
+
+- **Autenticação backend:** `lib/epay.js` implementa `authenticatedUser(req)`, que valida Firebase ID token com `verifyIdToken(token, true)`. Isto autentica uma conta, mas não define por si só quem é administrador; não foi encontrada nesta auditoria uma autorização administrativa dedicada.
+- **Pagamentos:** `api/payments/create.js` cria documentos em `payment_transactions/{transactionId}`, fixa `uid` e `accountUid`, guarda valor, moeda MZN, plano, estado, fornecedor e ambiente. A referência é determinística por UID + chave de idempotência.
+- **Confirmação:** `api/payments/callback.js` valida HMAC e delega em `applyProviderPayment`; `api/payments/webhook.js` valida assinatura temporal/HMAC; `api/payments/status.js` permite ao titular consultar a própria transacção. `lib/epay.js` verifica referência, valor, moeda e ID do pagamento e usa transacção Firestore para actualizar pagamento/assinatura, com tratamento de eventos repetidos.
+- **Estados de pagamento observados no código:** `creating`, `pending`, `paid`, `failed`, `cancelled`; o estado `paid` não deve ser confundido com a confirmação de que a assinatura foi gravada, pois existe o campo `subscriptionActivated`.
+- **Assinaturas:** documentos em `subscriptions/{uid}`; a activação é ligada ao UID fixado no checkout.
+- **Utilizadores:** a colecção `users/{uid}` é criada/actualizada no frontend. A auditoria encontrou no código e nos testes os campos mínimos `uid`, `email`, `displayName`, `createdAt` e `updatedAt` (o conjunto exacto pode variar por método de autenticação). As regras actuais restringem a leitura ao próprio UID; o painel terá de usar backend privilegiado com autorização administrativa própria.
+- **Exames:** ao contrário de uma nota antiga em `docs/ESTADO-ATUAL.md`, existe actualmente `api/sync/state.js` com `lib/sync.js`, que guarda progresso e histórico em `exam_attempts` por UID. O histórico mantém até 20 itens, e o resultado validado contém nota, certas, erradas, em branco, aprovado/reprovado, exame e respostas. A sincronização não é um registo de actividade de navegação; métricas de utilizadores activos exigirão uma definição/fonte separada.
+- **Dados ainda por confirmar:** esquema completo e cobertura histórica de `users`, `subscriptions`, `payment_transactions` e `exam_attempts`; timestamps fiáveis e consistentes para agregações; tratamento de reembolsos/estornos e valores efectivamente liquidados pela ePay; origem e estado de receitas publicitárias. Não assumir que os dados necessários já estão completos.
+
+### Conclusão da auditoria parcial
+
+A plataforma já possui fontes de dados e autenticação backend que podem sustentar parte do painel, mas os endpoints existentes são orientados ao próprio utilizador e não fornecem acesso administrativo global. A próxima sub-etapa é terminar o inventário de campos/estados e desenhar o contrato read-only dos endpoints administrativos, incluindo a autorização exclusiva do proprietário. Não foi criado endpoint administrativo nem alterado código funcional nesta etapa.
