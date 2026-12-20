@@ -939,7 +939,7 @@
       if(d.payments)html+=graficoLinhaAdmin("Pagamentos confirmados",d.payments.series,d.payments.comparison,"pagamentos");
       if(d.revenue)html+=graficoLinhaAdmin("Receita bruta",d.revenue.series,d.revenue.comparison,"MT");
       alvo.innerHTML=html||"<p class='admin-empty'>Ainda não existem dados suficientes para desenhar os gráficos.</p>";
-      if(d.subscriptions)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Assinaturas usam startsAt do documento actual; renovações históricas não são contadas separadamente.</p>");
+      if(d.subscriptions)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Novas assinaturas contam pagamentos confirmados; cada renovação paga é incluída como nova venda.</p>");
       if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
     }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
