@@ -12,7 +12,14 @@ assert.match(appSource, /Continuar com Google/);
 assert.match(appSource, /authUser\.getIdToken\(true\)/);
 assert.match(appSource, /api\/admin\/overview/);
 assert.match(appSource, /api\/admin\/list/);
-assert.match(appSource, /calculatedCommission8Percent/);
+assert.doesNotMatch(appSource, /calculatedCommission8Percent|calculatedNet92Percent/);
+assert.match(appSource, /data-admin-module='users'/);
+assert.match(appSource, /data-admin-module='subscriptions'/);
+assert.match(appSource, /data-admin-module='payments'/);
+assert.match(appSource, /data-admin-module='reports'/);
+assert.match(appSource, /admin-list-search/);
+assert.match(appSource, /admin-list-next/);
+assert.doesNotMatch(appSource, /data-admin-module='exams'/);
 assert.match(stylesSource, /\.admin-entry/);
 
 const envOriginal = process.env.ADMIN_OWNER_UID;
