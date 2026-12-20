@@ -958,7 +958,7 @@
       }
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, u=d.users||{}, e=d.exams||{}, sub=d.subscriptions||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div><p class='admin-kicker'>ESTRADA-JB · PROPRIETÁRIO</p><h1>Painel de Administração</h1></div><a href='#/exames'>Sair do painel</a></header>";
-      html+="<nav class='admin-tabs'><button data-admin-module='overview'>Visão geral</button><button data-admin-module='users'>Utilizadores</button><button data-admin-module='subscriptions'>Assinaturas</button><button data-admin-module='payments'>Pagamentos</button></nav>";
+      html+="<nav class='admin-tabs'><button data-admin-module='overview'>Visão geral</button><button data-admin-module='users'>Utilizadores</button><button data-admin-module='subscriptions'>Assinaturas</button><button data-admin-module='payments'>Pagamentos</button><button data-admin-module='reports'>Relatórios</button></nav>";
       html+="<label class='admin-period-label'>Período <select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option></select></label>";
       html+="<div class='admin-grid'><article class='admin-metric'><span>Utilizadores registados</span><strong>"+esc(u.totalRegisteredWithTimestamp||0)+"</strong></article>";
       if (u.newRegistrations) html+="<article class='admin-metric'><span>Novos registos no período</span><strong>"+esc(u.newRegistrations)+"</strong></article>";
@@ -981,6 +981,19 @@
   }
   function carregarModuloAdmin(token, resetar) {
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
+    if(adminModule==="reports"){
+      destino.innerHTML="<h2>Relatórios operacionais</h2><p class='admin-note'>A preparar o relatório...</p>";
+      fetch(apiUrl("/api/admin/overview?period="+encodeURIComponent(adminPeriod)),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+      .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+      .then(function(result){
+        if(!result.ok)throw new Error(result.data.error||"Não foi possível gerar o relatório.");
+        var d=result.data,u=d.users||{},p=d.payments||{},sub=d.subscriptions||{};
+        var rows=[["Utilizadores registados",u.totalRegisteredWithTimestamp],["Assinaturas activas",sub.activeNow],["Pagamentos confirmados",p.confirmedTransactions],["Pagamentos pendentes",p.pendingCreatedInPeriod],["Pagamentos falhados",p.failedCreatedInPeriod]];
+        if(u.newRegistrations)rows.splice(1,0,["Novos registos no período",u.newRegistrations]);
+        destino.innerHTML="<h2>Relatório operacional</h2><p class='admin-note'>Período: "+esc(adminPeriod)+" · Valores extraídos dos registos disponíveis na ESTRADA-JB. Este relatório não substitui a reconciliação financeira com a ePay.</p><div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody>"+rows.map(function(row){return "<tr><td>"+esc(row[0])+"</td><td>"+esc(row[1]==null?"—":row[1])+"</td></tr>";}).join("")+"</tbody></table></div>";
+      }).catch(function(error){destino.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
+      return;
+    }
     if(["users","subscriptions","payments"].indexOf(adminModule)===-1){destino.innerHTML="";return;}
     if(resetar){adminListCursor=null;adminListCursorStack=[];}
     adminListToken=token;
