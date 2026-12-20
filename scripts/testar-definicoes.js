@@ -157,7 +157,10 @@ assert.match(html, /300 × 250 px/);
 // 300×100 permanece definido como formato disponível, mas não está atribuído a nenhuma das posições actuais.
 assert.match(html, /250 × 250 px/);
 assert.match(html, /350 × 220 px/);
-for (const posicao of ["catalogo-superior", "codigo-estrada-cabecalho", "sinais-transito-cabecalho"]) {
+const quadroCatalogo = html.split('data-ad-placement="catalogo-superior"')[1].split("</article>")[0];
+assert.match(quadroCatalogo, /quadro-300x250/, "catalogo-superior deve corresponder à zona AdCash 300×250");
+assert.match(quadroCatalogo, /300 × 250 px/, "catalogo-superior deve indicar 300 × 250 px");
+for (const posicao of ["codigo-estrada-cabecalho", "sinais-transito-cabecalho"]) {
   const bloco = html.split('data-ad-placement="' + posicao + '"')[1].split("</article>")[0];
   assert.match(bloco, /quadro-728x90/, posicao + " deve mostrar quadro 728×90");
   assert.match(bloco, /728 × 90 px/, posicao + " deve indicar 728 × 90 px");
