@@ -81,3 +81,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ### GER-048 — Relatórios operacionais — IMPLEMENTAÇÃO INICIAL (20/12/2026)
 - Adicionado o módulo «Relatórios» à navegação. Usa o endpoint protegido de visão geral e apresenta indicadores operacionais por período seleccionado, sem substituir a reconciliação ePay.
 - **Pendente:** intervalo personalizado na interface, relatórios históricos mais completos, exportação e validação em produção. A secção Publicidade fica para a etapa final, conforme decisão do proprietário.
+
+## Actualização técnica — ePay, gráficos e publicidade (20/12/2026)
+
+- **ePay:** criada a rota administrativa protegida `POST /api/admin/epay-sync`. A acção percorre transacções ESTRADA-JB já registadas que tenham `providerPaymentId`, consulta cada pagamento individual na ePay, volta a validar referência/valor/moeda e reaplica a confirmação/activação da assinatura de forma idempotente. Quando a resposta da ePay contém `fee` e `net_amount`, guarda os valores exactos e a origem `epay_api`; não estima taxas. A mesma acção tenta consultar `GET /balance` e devolve os campos de saldo que a API disponibilizar.
+- Foi adicionado ao painel o botão «Sincronizar agora», com resumo de transacções verificadas, actualizadas, não correspondentes e falhadas. A sincronização não cria transacções nem altera valores cobrados.
+- **Limite conhecido:** esta primeira sincronização consulta pagamentos já conhecidos pela ESTRADA-JB (com identificador ePay); ainda não importa automaticamente transacções externas/históricas que não tenham registo local. A disponibilidade e o formato da resposta de saldo precisam de ser confirmados com uma chamada real autenticada. Não declarar reconciliação total antes dessa confirmação.
+- **Gráficos:** as linhas e comparações continuam implementadas; a série de assinaturas deve ser validada com dados reais. O documento `subscriptions` actual guarda o estado corrente por UID, não um histórico completo de renovações.
+- **Publicidade:** corrigido o fallback do Quiz de Sinais para manter o quadro reservado visível quando não chega um criativo AdCash. O catálogo ainda precisa de uma zona AdCash 728×90 própria; não reutilizar uma zona de dimensão diferente. As zonas reais só podem ser consideradas activas depois de o criativo ser observado a renderizar.
+- **Painel:** a sincronização financeira está ligada à interface, mas o login do proprietário, a recusa de contas comuns, os endpoints com dados reais e a apresentação em telemóvel/computador continuam a exigir validação prática.
