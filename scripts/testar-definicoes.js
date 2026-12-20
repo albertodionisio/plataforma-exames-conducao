@@ -166,7 +166,7 @@ assert.match(css, /\.quadro-728x90/);
 assert.match(css, /\.quadro-300x100/);
 assert.match(css, /\.quadro-250x250/);
 assert.match(css, /\.quadro-350x220/);
-assert.match(css, /aspect-ratio:350\\/220/);
+assert.match(css, /aspect-ratio:350\/220/);
 assert.match(css, /aspect-ratio:300\/250/);
 assert.match(css, /aspect-ratio:728\/90/);
 assert.match(css, /grid-template-columns:1fr/);
