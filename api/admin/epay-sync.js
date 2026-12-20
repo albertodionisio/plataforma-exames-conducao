@@ -9,8 +9,8 @@ function amount(value) {
 function pickBalance(data) {
   const source = data && (data.balance || data.data || data);
   if (!source || typeof source !== "object") return null;
-  const keys = ["available", "available_balance", "pending", "in_transit", "in_transit_amount",
-    "maturing", "currency", "updated_at"];
+  const keys = ["available", "available_balance", "pending", "pending_balance", "in_transit",
+    "in_transit_amount", "in_transit_balance", "maturing", "maturing_balance", "currency", "updated_at"];
   const result = {};
   for (const key of keys) if (source[key] !== undefined && source[key] !== null) result[key] = source[key];
   return Object.keys(result).length ? result : null;
@@ -20,7 +20,7 @@ module.exports = async function adminEpaySync(req, res) {
   try {
     await adminAuth.authenticatedOwner(req);
     const db = epay.getDb();
-    const snapshot = await db.collection("payment_transactions").where("provider", "==", "epay").limit(500).get();
+    const snapshot = await db.collection("payment_transactions").where("provider", "==", "epay").limit(5000).get();
     const docs = snapshot.docs.filter(doc => doc.data().providerPaymentId);
     let synced = 0, unmatched = 0, failed = 0, financial = 0;
     for (let i = 0; i < docs.length; i += 4) {
@@ -55,7 +55,7 @@ module.exports = async function adminEpaySync(req, res) {
       balanceError = "A consulta do saldo ePay não está disponível nesta resposta da API.";
     }
     return epay.json(res, 200, { ok: true, checked: docs.length, synced, financial, unmatched, failed,
-      balance, balanceError, truncated: snapshot.size === 500,
+      balance, balanceError, truncated: snapshot.size === 5000,
       note: "A sincronização consulta apenas transacções já registadas localmente com identificador ePay. Não cria pagamentos nem altera valores de checkout." });
   } catch (error) {
     console.error("Falha na sincronização ePay administrativa:", error && error.message);
