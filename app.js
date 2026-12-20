@@ -17,6 +17,7 @@
   var authMode = "login", authFeedback = "", authRedirectDiagnostic = "";
   var adminMode = false;
   var adminPeriod = "30d", adminPeriodFrom = "", adminPeriodTo = "", adminModule = "overview", adminRequest = 0;
+  var adminEpaySyncNotice = "";
   var adminListCursor = null, adminListCursorStack = [], adminListFilters = { search:"", status:"", plan:"", from:"", to:"" }, adminListToken = null;
 
   // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
@@ -977,7 +978,7 @@
       html+="<article class='admin-metric'><span>Assinaturas activas agora</span><strong>"+esc(sub.activeNow||0)+"</strong></article><article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
       html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta paga</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Taxa real ePay disponível</span><strong>"+(r.epayFee==null?"Por reconciliar":esc(r.epayFee)+" MT")+"</strong></article><article class='admin-metric'><span>Valor líquido real ePay</span><strong>"+(r.epayNetAmount==null?"Por reconciliar":esc(r.epayNetAmount)+" MT")+"</strong></article></div>";
       html+="<p class='admin-note'>Taxa e valor líquido são apresentados apenas quando recebidos da ePay. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
-      html+="<section class='admin-epay-sync'><div><h2>Sincronização ePay</h2><p class='admin-note'>Consultar os pagamentos registados e actualizar taxas, valores líquidos e estado das subscrições a partir da ePay.</p></div><button class='btn' id='admin-epay-sync' type='button'>Sincronizar agora</button><div id='admin-epay-sync-result' role='status' aria-live='polite'></div></section>";
+      html+="<section class='admin-epay-sync'><div><h2>Sincronização ePay</h2><p class='admin-note'>Consultar os pagamentos registados e actualizar taxas, valores líquidos e estado das subscrições a partir da ePay.</p></div><button class='btn' id='admin-epay-sync' type='button'>Sincronizar agora</button><div id='admin-epay-sync-result' role='status' aria-live='polite'>"+esc(adminEpaySyncNotice)+"</div></section>";
       html+="<h2>Evolução e crescimento</h2><div id='admin-growth-charts' class='admin-growth-charts'></div>";
       if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
       html+="<div id='admin-module-content'></div></section>";
@@ -998,7 +999,9 @@
             message+=" · Saldo ePay"+(b.livemode===true?" (produção)":b.livemode===false?" (teste)":"")+": disponível "+(b.available||"—")+" MT · em maturação "+(b.maturing||"—")+" MT · em trânsito "+(b.in_transit||"—")+" MT";
           }
           if(d.balanceError)message+=" · Saldo: "+d.balanceError;
+          adminEpaySyncNotice=message;
           if(output)output.textContent=message;
+          carregarPainelAdmin();
         }).catch(function(error){if(output)output.textContent=error.message;})
         .finally(function(){syncButton.disabled=false;syncButton.textContent="Sincronizar agora";});
       });
