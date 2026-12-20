@@ -3,7 +3,7 @@
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
 **Gerado em:** 2026-12-20
-**Tarefas registadas nas pendências:** 31
+**Tarefas registadas nas pendências:** 32
 
 ## Estado das oito fases
 
@@ -53,6 +53,7 @@
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | — |
+| GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário: utilizadores, actividade e receitas | EM CURSO | PENDENTE.md | 2026-12-20. |
 
 ## Próxima acção indicada no plano
 
