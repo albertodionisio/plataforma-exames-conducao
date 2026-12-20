@@ -970,7 +970,7 @@
       html+="<div id='admin-module-content'></div></section>";
       app.innerHTML=html;
       var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){adminPeriod=this.value;carregarPainelAdmin();});}
-      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");carregarModuloAdmin(token,true);});});
+      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");adminListFilters={search:"",status:"",plan:"",from:"",to:""};carregarModuloAdmin(token,true);});});
       if(adminModule==="overview") carregarGraficosAdmin(token);
       if(adminModule!=="overview") carregarModuloAdmin(token);
     }).catch(function(error) {
