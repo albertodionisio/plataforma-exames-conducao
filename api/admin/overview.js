@@ -10,6 +10,11 @@ function millis(value) {
   return Number.isFinite(value) ? value : null;
 }
 function cents(value) { return (value / 100).toFixed(2); }
+function isoTimestamp(value) {
+  if (value && typeof value.toDate === "function") return value.toDate().toISOString();
+  if (value instanceof Date) return value.toISOString();
+  return typeof value === "string" ? value : null;
+}
 module.exports = async function adminOverview(req, res) {
   if (req.method !== "GET") { res.setHeader("Allow", "GET"); return epay.json(res, 405, { error: "Método não permitido." }); }
   try {
@@ -65,7 +70,7 @@ module.exports = async function adminOverview(req, res) {
         inTransit: epayBalanceSnap.data().inTransit ?? null,
         currency: epayBalanceSnap.data().currency || "MZN",
         environment: epayBalanceSnap.data().environment || null,
-        syncedAt: epayBalanceSnap.data().syncedAt || null
+        syncedAt: isoTimestamp(epayBalanceSnap.data().syncedAt)
       } : null,
       revenue: {
         currency: "MZN", gross: cents(currentRevenue.grossCents),
