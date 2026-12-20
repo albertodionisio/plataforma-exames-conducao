@@ -61,25 +61,25 @@ module.exports = async function adminEpaySync(req, res) {
           const result = await epay.applyProviderPayment(db, payment);
           if (!result.matched) { unmatched += 1; return; }
           const fee = amount(payment.fee), net = amount(payment.net_amount);
+          const firestore = require("firebase-admin").firestore;
+          const update = {
+            provider: "epay",
+            providerPaymentId: String(payment.id),
+            providerEnvironment: epay.epayEnvironment(),
+            paymentType: payment.payment_type || null
+          };
+          if (payment.status === "paid" && payment.paid_at) {
+            const paidAt = Date.parse(payment.paid_at);
+            if (Number.isFinite(paidAt)) update.paidAt = firestore.Timestamp.fromMillis(paidAt);
+          }
+          if (fee !== null) update.providerFee = fee;
+          if (net !== null) update.providerNetAmount = net;
           if (fee !== null || net !== null) {
-            const firestore = require("firebase-admin").firestore;
-            const update = {
-              provider: "epay",
-              providerPaymentId: String(payment.id),
-              providerEnvironment: epay.epayEnvironment(),
-              paymentType: payment.payment_type || null,
-              financialDataSource: "epay_api",
-              financialSyncedAt: firestore.FieldValue.serverTimestamp()
-            };
-            if (payment.status === "paid" && payment.paid_at) {
-              const paidAt = Date.parse(payment.paid_at);
-              if (Number.isFinite(paidAt)) update.paidAt = firestore.Timestamp.fromMillis(paidAt);
-            }
-            if (fee !== null) update.providerFee = fee;
-            if (net !== null) update.providerNetAmount = net;
-            await db.collection("payment_transactions").doc(txId).set(update, { merge: true });
+            update.financialDataSource = "epay_api";
+            update.financialSyncedAt = firestore.FieldValue.serverTimestamp();
             financial += 1;
           }
+          await db.collection("payment_transactions").doc(txId).set(update, { merge: true });
           synced += 1;
         } catch (error) {
           failed += 1;
