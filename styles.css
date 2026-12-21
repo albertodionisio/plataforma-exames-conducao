@@ -1112,7 +1112,7 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
 @media(max-width:700px){.admin-owner-card-chip{width:94px;height:68px}}
 
 
-/* Ajuste final: cartão ligeiramente mais curto e chip um pouco menor */
-.admin-owner-card{width:min(100%,820px)}
-.admin-owner-card-chip{width:112px;height:96px;object-fit:contain;margin-top:3px;margin-bottom:0}
-@media(max-width:700px){.admin-owner-card{width:100%}.admin-owner-card-chip{width:108px;height:92px;margin-top:2px}}
+/* Ajuste fino: cartão e chip ligeiramente mais compactos */
+.admin-owner-card{width:min(100%,800px)}
+.admin-owner-card-chip{width:106px;height:91px;object-fit:contain;margin-top:3px;margin-bottom:0}
+@media(max-width:700px){.admin-owner-card{width:100%}.admin-owner-card-chip{width:102px;height:87px;margin-top:2px}}
