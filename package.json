@@ -9,7 +9,8 @@
     "firebase-admin": "^13.0.0"
   },
   "scripts": {
-    "build": "node scripts/build-publicidade.js && node scripts/build-api-config.js",
-    "start": "node server.js"
+    "build": "node scripts/testar-publicidade.js && node scripts/build-publicidade.js && node scripts/build-api-config.js",
+    "start": "node server.js",
+    "test:publicidade": "node scripts/testar-publicidade.js"
   }
 }
