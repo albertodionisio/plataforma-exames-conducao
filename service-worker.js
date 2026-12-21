@@ -5,7 +5,7 @@
  * Never cache API, authentication, payment, Firestore or private responses.
  */
 const CACHE_PREFIX = "estrada-static-";
-const CACHE_VERSION = "v17-20261220-planos-weekly-ad";
+const CACHE_VERSION = "v18-20261221-firebase-sdk-proxy";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const SHELL = [
   "/",
@@ -15,6 +15,9 @@ const SHELL = [
   "/splash.css",
   "/app.js",
   "/config.js",
+  "/vendor/firebase/firebase-app-compat.js",
+  "/vendor/firebase/firebase-auth-compat.js",
+  "/vendor/firebase/firebase-firestore-compat.js",
   "/manifest.webmanifest",
   "/public/assinaturas/planos.js",
   "/public/adcash-config.js",
@@ -30,6 +33,9 @@ const MAX_ENTRIES = 800;
 
 function isPrivateOrDynamic(url) {
   const path = url.pathname.toLowerCase();
+  // Os três bundles públicos do SDK são servidos por proxy same-origin e podem ser cacheados.
+  // Não confundir o nome dos ficheiros (auth/firestore) com endpoints privados.
+  if (/^\/vendor\/firebase\/firebase-(?:app|auth|firestore)-compat\.js$/.test(path)) return false;
   return path.startsWith("/api") ||
     path.startsWith("/__/") ||
     path.startsWith("/.well-known/") ||
