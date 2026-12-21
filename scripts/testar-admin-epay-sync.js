@@ -24,7 +24,9 @@ assert.match(sync, /admin_financial_snapshots/, "deve persistir a última consul
 assert.match(overview, /epayBalanceSnap/, "o resumo administrativo deve ler o saldo persistido");
 assert.match(overview, /transactionsWithFee === currentRevenue\.transactions/, "não deve apresentar uma soma parcial de taxas como total");
 assert.match(overview, /transactionsWithNet === currentRevenue\.transactions/, "não deve apresentar um líquido parcial como total");
-assert.match(app, /Saldo ePay · última consulta/, "o painel deve apresentar o saldo ePay persistido");
+assert.match(app, /admin-owner-card-balance/, "o painel deve apresentar o cartão financeiro do proprietário");
+assert.match(app, /adminBalanceVisible&&eb&&eb\.available!=null/, "o saldo deve vir do snapshot ePay persistido, sem estimativa");
+assert.match(app, /ePay · FINANCEIRO/, "o cartão deve identificar a origem ePay");
 for (const field of ["available", "available_balance", "maturing", "maturing_balance", "pending", "pending_balance", "in_transit", "in_transit_amount", "in_transit_balance"]) {
   assert.ok(sync.includes(field), "deve reconhecer o campo de saldo: " + field);
 }
