@@ -14,3 +14,7 @@ O que não se sabe:
 - De que página, aplicação ou serviço vem (não se vê endereço nem título).
 - Para que serve no projeto: se é uma referência visual, um cartão de pagamento ou outra coisa. O dono não o disse.
 - O que está nas letras cortadas, em baixo à esquerda.
+
+## Actualização (2026-12-21, 07:29)
+
+O dono enviou a seguir uma captura maior do mesmo desenho: é o cartão da página **«ePay · Financeiro»** do próprio ESTRADA-JB. Ver `2026-12-21_financeiro-epay-cartao-da-plataforma.md`. Fica assim identificada a origem desta imagem. Falta ainda saber para que o dono a quer usar.
