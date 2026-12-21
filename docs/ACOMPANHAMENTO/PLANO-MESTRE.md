@@ -1,3 +1,12 @@
+> **ADENDA DE EXECUÇÃO — 21/12/2026 (testes e publicação)**
+>
+> - «Validar exames» run `50755265291` SUCCESS: o novo resumo dos cinco pacotes e o fluxo de exames passaram, incluindo a auditoria dos 51 exames.
+> - Firebase run `50755503323`: os testes administrativos, financeiros, ePay, checkout, sincronização multi-dispositivo, API e configuração Firebase passaram. Instalação do Emulator Suite ainda em curso; Auth por telefone e testes Auth/Firestore ainda pendentes.
+> - Os testes de interface administrativa foram corrigidos para os atributos reais do HTML dinâmico; o teste ePay foi alinhado com o cartão financeiro actual. Ambos passaram no run Firebase em curso.
+> - A produção permanece no deployment READY `dpl_5pL7goEzSQQxwJiWYaCK1CC2NiUD`, commit `a8c2548`. A main posterior está bloqueada por `build-rate-limit`; não contornar nem alterar limites.
+>
+---
+
 > **ADENDA DE CONTINUIDADE — 21/12/2026**
 >
 > - Production READY no deployment `dpl_5pL7goEzSQQxwJiWYaCK1CC2NiUD`, commit `a8c254851e87c2afdc6e28487ffcbcfea7f909fe`, com proxy Firebase same-origin e cache `v18-20261221-firebase-sdk-proxy`.
