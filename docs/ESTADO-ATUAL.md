@@ -2,10 +2,10 @@
 
 - «Validar exames» run [50755265291](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/50755265291) SUCCESS no commit `aba3541f45cb71e4d6d5d22dcc3fe7165a88c23a`. Inclui `scripts/testar-assinaturas.js`, fluxo completo dos exames, validador oficial, auditoria pedagógica dos 51 exames, duplicações e verificação de imagens/sinais.
 - O resumo dos cinco pacotes foi acrescentado ao topo da página Planos, gerado de `config.js`, com preços, validade, intervalo de exames e política publicitária; sem duplicar preços/regras em constantes. CSS responsivo e teste estrutural incluídos.
-- O workflow Firebase run [50755503323](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/50755503323), no commit `9510fd5a5a35e8d1fff2b541f48b3a31dbe4c051`, já aprovou sintaxe, autorização do proprietário, métricas financeiras, gráficos, sincronização ePay, listagem/paginação, integração ePay, checkout/retry, estado do pagamento, sincronização multi-dispositivo, API de sincronização, validação de email e configuração Firebase. A instalação do Emulator Suite ainda está em curso; Auth por telefone e Authentication/Firestore nos emuladores ainda não foram executados.
+- O workflow Firebase run [50755503323](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/50755503323), no commit `9510fd5a5a35e8d1fff2b541f48b3a31dbe4c051`, terminou SUCCESS. Passaram sintaxe, autorização do proprietário, métricas financeiras, gráficos, sincronização ePay, listagem/paginação, integração ePay, checkout/retry, estado do pagamento, sincronização multi-dispositivo, API, validação de email, configuração Firebase, autenticação por telefone e Authentication/Firestore nos emuladores isolados.
 - O teste administrativo foi corrigido para corresponder ao HTML dinâmico real do painel; o teste de sincronização ePay foi alinhado com o cartão financeiro actual, que mostra o saldo persistido sem estimativas. Ambos passaram no workflow Firebase em curso.
 - Production permanece no deployment READY `dpl_5pL7goEzSQQxwJiWYaCK1CC2NiUD`, commit `a8c254851e87c2afdc6e28487ffcbcfea7f909fe`. Os commits mais recentes ainda não têm deployment devido ao check Vercel `build-rate-limit`; não tentar contornar o limite nem alterar o plano.
-- GER-048/049 e DEF-008 continuam em curso até a CI terminar e as validações visuais/práticas do proprietário serem feitas.
+- GER-048/049 e DEF-008 continuam em curso até as validações visuais/práticas do proprietário serem feitas.
 
 ---
 
