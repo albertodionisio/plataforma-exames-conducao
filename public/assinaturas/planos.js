@@ -303,6 +303,33 @@
     cabecalho.appendChild(elemento("h1", "", "Escolhe o plano certo para ti"));
     cabecalho.appendChild(elemento("p", "assinaturas-intro", "Compara os períodos de acesso e os benefícios de cada opção."));
     raiz.appendChild(cabecalho);
+
+    // Resumo factual dos cinco pacotes, gerado da configuração central sem duplicar regras comerciais.
+    var resumo = elemento("section", "assinaturas-resumo");
+    resumo.setAttribute("aria-labelledby", "assinaturas-resumo-titulo");
+    var tituloResumo = elemento("h2", "", "Resumo dos pacotes");
+    tituloResumo.id = "assinaturas-resumo-titulo";
+    resumo.appendChild(tituloResumo);
+    resumo.appendChild(elemento("p", "assinaturas-resumo-intro",
+      "Os três primeiros exames são gratuitos. Os planos Básicos dão acesso aos Exames 1–25; os Completos aos Exames 1–51."));
+    var listaResumo = elemento("ul", "assinaturas-resumo-lista");
+    planos.forEach(function (plano) {
+      var quantidade = Number.parseInt(String(plano.exames || ""), 10);
+      var acesso = Number.isInteger(quantidade) && quantidade > 0 ?
+        "Exames 1–" + quantidade : "Acesso conforme o plano";
+      var validade = plano.validade === "Sem limite" ? "Sem expiração" : plano.validade;
+      var publicidade = plano.anuncios === "Sim" ? "Com publicidade" :
+        plano.anuncios === "Reduzida" ? "Publicidade reduzida" :
+        plano.anuncios === "Muito reduzida" ? "Publicidade muito reduzida" : "Sem anúncios";
+      var item = elemento("li", "assinaturas-resumo-item");
+      item.appendChild(elemento("strong", "assinaturas-resumo-nome", plano.nome));
+      item.appendChild(elemento("span", "assinaturas-resumo-preco", plano.preco));
+      item.appendChild(elemento("span", "assinaturas-resumo-detalhe",
+        acesso + " · " + validade + " · " + publicidade));
+      listaResumo.appendChild(item);
+    });
+    resumo.appendChild(listaResumo);
+    raiz.appendChild(resumo);
     inserirPublicidade(raiz, "planos-superior");
 
     var formulario = elemento("form", "assinaturas-formulario");
