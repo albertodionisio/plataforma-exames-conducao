@@ -304,13 +304,21 @@
     cabecalho.appendChild(elemento("p", "assinaturas-intro", "Compara os períodos de acesso e os benefícios de cada opção."));
     raiz.appendChild(cabecalho);
 
-    // Resumo factual dos cinco pacotes, gerado da configuração central sem duplicar regras comerciais.
+    // Documentação dos pacotes recolhida: começa fechada e só abre por escolha do utilizador.
     var resumo = elemento("section", "assinaturas-resumo");
-    resumo.setAttribute("aria-labelledby", "assinaturas-resumo-titulo");
-    var tituloResumo = elemento("h2", "", "Resumo dos pacotes");
-    tituloResumo.id = "assinaturas-resumo-titulo";
-    resumo.appendChild(tituloResumo);
-    resumo.appendChild(elemento("p", "assinaturas-resumo-intro",
+    var abrirResumo = elemento("button", "assinaturas-resumo-toggle");
+    abrirResumo.type = "button";
+    abrirResumo.setAttribute("aria-expanded", "false");
+    abrirResumo.setAttribute("aria-controls", "assinaturas-resumo-conteudo");
+    abrirResumo.appendChild(elemento("span", "assinaturas-resumo-toggle-texto", "Resumo dos pacotes"));
+    abrirResumo.appendChild(elemento("span", "assinaturas-resumo-toggle-ajuda", "Consultar documentação completa dos planos"));
+    abrirResumo.appendChild(elemento("span", "assinaturas-resumo-seta", "⌄"));
+    resumo.appendChild(abrirResumo);
+
+    var conteudoResumo = elemento("div", "assinaturas-resumo-conteudo");
+    conteudoResumo.id = "assinaturas-resumo-conteudo";
+    conteudoResumo.hidden = true;
+    conteudoResumo.appendChild(elemento("p", "assinaturas-resumo-intro",
       "Os três primeiros exames são gratuitos. Os planos Básicos dão acesso aos Exames 1–25; os Completos aos Exames 1–51."));
     var listaResumo = elemento("ul", "assinaturas-resumo-lista");
     planos.forEach(function (plano) {
@@ -328,7 +336,14 @@
         acesso + " · " + validade + " · " + publicidade));
       listaResumo.appendChild(item);
     });
-    resumo.appendChild(listaResumo);
+    conteudoResumo.appendChild(listaResumo);
+    resumo.appendChild(conteudoResumo);
+    abrirResumo.addEventListener("click", function () {
+      var aberto = abrirResumo.getAttribute("aria-expanded") === "true";
+      abrirResumo.setAttribute("aria-expanded", aberto ? "false" : "true");
+      conteudoResumo.hidden = aberto;
+      resumo.classList.toggle("assinaturas-resumo-aberto", !aberto);
+    });
     raiz.appendChild(resumo);
     inserirPublicidade(raiz, "planos-superior");
 
