@@ -10,7 +10,11 @@ const routes = {
   "POST /api/payments/callback": "./api/payments/callback",
   "POST /api/payments/webhook": "./api/payments/webhook",
   "GET /api/sync/state": "./api/sync/state",
-  "POST /api/sync/state": "./api/sync/state"
+  "POST /api/sync/state": "./api/sync/state",
+  "GET /api/admin/overview": "./api/admin/overview",
+  "GET /api/admin/analytics": "./api/admin/analytics",
+  "GET /api/admin/list": "./api/admin/list",
+  "POST /api/admin/epay-sync": "./api/admin/epay-sync"
 };
 const allowed = String(process.env.ALLOWED_ORIGINS || "").split(",").map(x => x.trim()).filter(Boolean);
 function send(res, status, body) {
