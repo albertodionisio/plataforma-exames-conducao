@@ -13,6 +13,14 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 **Decisão do proprietário (13/12/2026): GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043 aceites como válidas/concluídas. A confirmação prática dessas funcionalidades será feita pelo proprietário depois da compilação do APK; não são bloqueios activos nem devem voltar a ser listadas como pendentes.**
 
+
+## GER-049 — Resiliência do SDK Firebase no Android instalado
+- Estado: IMPLEMENTAÇÃO NA MAIN — validação CI e produção pendentes.
+- Evidência: as capturas de 20/12/2026 mostram a aplicação instalada num Android com sinal 3G, sem biblioteca Firebase disponível para a aplicação; o Exame 1 e a página Entrar falharam antes de apresentar o formulário de autenticação.
+- Auditoria do código: os três SDKs compatíveis eram carregados directamente de `www.gstatic.com`, fora da cache same-origin do Service Worker. Se o CDN externo falhasse ou demorasse no dispositivo, `window.firebase` ficava indisponível e o início do exame era bloqueado.
+- Correcção: servir os mesmos bundles oficiais Firebase 13.3.0 por proxy same-origin Vercel/ jsDelivr, incluir os três ficheiros no shell da cache e permitir a sua cache sem abrir a cache a endpoints privados de autenticação/Firestore.
+- Critério de saída: workflows Firebase/cache/exames SUCCESS; deployment Production READY; confirmar no Android instalado que o SDK carrega, a sessão Firebase é reconhecida e o Exame 1 inicia. As fotografias identificam o sintoma, não provam por si só a causa de rede.
+
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
 - Estado: AGUARDA O PROPRIETÁRIO — única acção actualmente necessária: compilar/gerar o APK no PWABuilder e enviar a impressão digital SHA-256 do certificado de assinatura. Depois disso, a equipa executa o gerador de `assetlinks.json`, publica a associação e prepara a validação final.
 - Guia: `docs/android/GUIA-GERAR-APK.md`. Decisões aprovadas: TWA, APK directo, pacote `mz.estradajb.app` e orientação do ecrã.
@@ -50,8 +58,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Relatórios apresentam contagens operacionais por período seleccionado, incluem intervalo personalizado e exportação CSV com protecção contra fórmulas em folhas de cálculo.
 - A entrada «ADM; JJB» abre o fluxo de autenticação dedicado, reutilizando Firebase e o botão Google normal. Entrar pelo login normal não concede modo administrativo; o servidor valida sempre o UID.
 - A visão geral, os gráficos e os campos financeiros estão implementados. A série de assinaturas usa agora `payment_transactions.paidAt`, contando cada pagamento confirmado/renovação; receita permanece bruta e taxa/líquido só são mostrados com dados reais completos da ePay.
-- A ePay é a fonte de verdade financeira. Não calcular taxa fixa de 8% nem líquido de 92%; os campos de taxa e líquido só podem reflectir dados reais devolvidos pela ePay.
-- **Validação ainda necessária nesta primeira fase:** deployment READY da versão actual; executar a sincronização com sessão real do proprietário; confirmar a resposta dos endpoints ePay e o saldo; testar a recusa de conta comum; validar o painel em telemóvel e computador.
+- A ePay é a fonte de verdade financeira e a sua confirmação foi dada pelo proprietário em 21/12/2026. Não solicitar nova confirmação sem surgir uma divergência concreta. Não calcular taxa fixa de 8% nem líquido de 92%; os campos de taxa e líquido só podem reflectir dados reais devolvidos pela ePay.
+- **Validação ainda necessária nesta primeira fase:** deployment READY da versão actual; executar a sincronização com sessão real do proprietário; testar a recusa de conta comum; validar o painel em telemóvel e computador. A confirmação da ePay foi dada pelo proprietário em 21/12/2026 e não deve voltar a ser apresentada como pendência.
 - **Publicação:** a `main` mais recente ainda não está em produção. O último deployment Production READY observado é o commit intermédio `cb5a10be8914c76845205e398421057e45913495`; a `main` actual já avançou além dele. A tentativa manual anterior foi recusada pelo limite diário de deployments (HTTP 402); não repetir nem alterar plano/limites sem autorização.
 - A publicidade está a ser concluída em paralelo conforme a instrução mais recente do proprietário.
 
