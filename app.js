@@ -18,6 +18,7 @@
   var adminMode = false;
   var adminPeriod = "30d", adminPeriodFrom = "", adminPeriodTo = "", adminModule = "overview", adminRequest = 0;
   var adminEpaySyncNotice = "";
+  var adminBalanceVisible = false;
   var adminListCursor = null, adminListCursorStack = [], adminListFilters = { search:"", status:"", plan:"", from:"", to:"" }, adminListToken = null;
 
   // DADOS-086: classificar perguntas sem imagem em quadro identificador ou imagem a produzir.
@@ -993,8 +994,13 @@
       html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta paga</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Taxa real ePay disponível</span><strong>"+(r.epayFee==null?"Por reconciliar":esc(r.epayFee)+" MT")+"</strong></article><article class='admin-metric'><span>Valor líquido real ePay</span><strong>"+(r.epayNetAmount==null?"Por reconciliar":esc(r.epayNetAmount)+" MT")+"</strong></article></div>";
       html+="<p class='admin-note'>Taxa e valor líquido são apresentados apenas quando recebidos da ePay e quando o período está totalmente reconciliado. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
       var eb=d.epayBalance;
-      html+="<h2>Saldo ePay · última consulta</h2><div class='admin-grid'>";
-      html+="<article class='admin-metric'><span>Saldo disponível</span><strong>"+(eb&&eb.available!=null?esc(eb.available)+" "+esc(eb.currency||"MZN"):"A consultar")+"</strong></article>";
+      html+="<section class='admin-owner-card' aria-label='Cartão financeiro do proprietário'>";
+      html+="<div class='admin-owner-card-top'><span class='admin-owner-brand'>ESTRADA<span>·</span>JB</span><span class='admin-owner-card-mark'>ePay · FINANCEIRO</span></div>";
+      html+="<div class='admin-owner-card-chip' aria-hidden='true'><i></i><i></i><i></i><i></i><i></i><i></i></div>";
+      html+="<div class='admin-owner-card-balance'><span>SALDO DISPONÍVEL</span><strong id='admin-balance-value'>"+(adminBalanceVisible&&eb&&eb.available!=null?esc(eb.available)+" "+esc(eb.currency||"MZN"):"•••••• MZN")+"</strong><button type='button' id='admin-balance-toggle' aria-label='"+(adminBalanceVisible?"Ocultar saldo":"Mostrar saldo")+"' title='"+(adminBalanceVisible?"Ocultar saldo":"Mostrar saldo")+"'>"+(adminBalanceVisible?"◉":"◎")+"</button></div>";
+      html+="<div class='admin-owner-card-footer'><div><span>PROPRIETÁRIO</span><strong>JOÃO JOSÉ BORJA</strong></div><div><span>PLATAFORMA</span><strong>ESTRADA-JB</strong></div></div>";
+      html+="<p class='admin-owner-card-note'>DADOS FINANCEIROS SINCRONIZADOS COM A EPAY</p></section>";
+      html+="<h2>Movimentos ePay</h2><div class='admin-grid'>";
       html+="<article class='admin-metric'><span>Em maturação</span><strong>"+(eb&&eb.maturing!=null?esc(eb.maturing)+" "+esc(eb.currency||"MZN"):"—")+"</strong></article>";
       html+="<article class='admin-metric'><span>Em trânsito</span><strong>"+(eb&&eb.inTransit!=null?esc(eb.inTransit)+" "+esc(eb.currency||"MZN"):"—")+"</strong></article></div>";
       if(eb&&eb.syncedAt){
@@ -1006,6 +1012,15 @@
       if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
       html+="</div><div id='admin-module-content' class='admin-module-view'></div></section>";
       app.innerHTML=html;
+      var balanceToggle=app.querySelector("#admin-balance-toggle");
+      if(balanceToggle)balanceToggle.addEventListener("click",function(){
+        adminBalanceVisible=!adminBalanceVisible;
+        var balanceValue=app.querySelector("#admin-balance-value");
+        if(balanceValue)balanceValue.textContent=adminBalanceVisible&&eb&&eb.available!=null?String(eb.available)+" "+String(eb.currency||"MZN"):"•••••• MZN";
+        balanceToggle.textContent=adminBalanceVisible?"◉":"◎";
+        balanceToggle.setAttribute("aria-label",adminBalanceVisible?"Ocultar saldo":"Mostrar saldo");
+        balanceToggle.title=adminBalanceVisible?"Ocultar saldo":"Mostrar saldo";
+      });
       var syncButton=app.querySelector("#admin-epay-sync");
       if(syncButton)syncButton.addEventListener("click",function(){
         var output=app.querySelector("#admin-epay-sync-result");
