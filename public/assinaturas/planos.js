@@ -342,7 +342,8 @@
       var aberto = abrirResumo.getAttribute("aria-expanded") === "true";
       abrirResumo.setAttribute("aria-expanded", aberto ? "false" : "true");
       conteudoResumo.hidden = aberto;
-      resumo.classList.toggle("assinaturas-resumo-aberto", !aberto);
+      if (aberto) resumo.classList.remove("assinaturas-resumo-aberto");
+      else resumo.classList.add("assinaturas-resumo-aberto");
     });
     raiz.appendChild(resumo);
     inserirPublicidade(raiz, "planos-superior");
