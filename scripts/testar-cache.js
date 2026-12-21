@@ -50,9 +50,12 @@ assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a apli
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v17-20261220-planos-weekly-ad"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v18-20261221-firebase-sdk-proxy"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
+assert.ok(shellMatch[1].includes('"/vendor/firebase/firebase-app-compat.js"'), "Firebase App deve estar disponível no shell offline");
+assert.ok(shellMatch[1].includes('"/vendor/firebase/firebase-auth-compat.js"'), "Firebase Auth deve estar disponível no shell offline");
+assert.ok(shellMatch[1].includes('"/vendor/firebase/firebase-firestore-compat.js"'), "Firestore deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
 assert.ok(shellMatch[1].includes('"/public/adcash-config.js"'), "a configuração AdCash deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/ad-policy.js"'), "a política de publicidade deve estar disponível no shell offline");
@@ -85,6 +88,11 @@ function pedidoTeste(options) {
 let pedido = pedidoTeste();
 assert.equal(politicaCache.isCacheableStatic(pedido.request, pedido.url), true,
   "um script GET da mesma origem pode entrar na cache");
+for (const nome of ["firebase-app-compat.js","firebase-auth-compat.js","firebase-firestore-compat.js"]) {
+  const sdk = pedidoTeste({url:"https://estrada.test/vendor/firebase/"+nome});
+  assert.equal(politicaCache.isPrivateOrDynamic(sdk.url), false, "SDK Firebase público não deve ser confundido com endpoint privado: "+nome);
+  assert.equal(politicaCache.isCacheableStatic(sdk.request,sdk.url), true, "SDK Firebase same-origin deve entrar na cache: "+nome);
+}
 for (const options of [
   { method: "POST" },
   { url: "https://externo.example/app.js" },
@@ -122,6 +130,8 @@ assert.match(sw, /if \(respostaPodeSerGuardada\(response\)\) \{[\s\S]*?await cac
   "scripts e estilos devem usar a mesma validação de cabeçalhos da cache");
 assert.match(sw, /startsWith\(CACHE_PREFIX\).*name !== CACHE_NAME/s, "versões antigas devem ser removidas");
 assert.ok(vercel.rewrites.some(rule => rule.source === "/__/auth/:path*"), "proxy Firebase Auth deve permanecer no Vercel");
+assert.ok(vercel.rewrites.some(rule => rule.source === "/vendor/firebase/:path*" && rule.destination === "https://cdn.jsdelivr.net/npm/firebase@13.3.0/:path*"), "proxy same-origin dos SDKs Firebase deve permanecer no Vercel");
+assert.ok(vercel.headers.some(rule => rule.source === "/vendor/firebase/(.*)" && rule.headers.some(h => h.value.includes("immutable"))), "SDK Firebase versionado deve ter cache CDN de longa duração");
 assert.ok(vercel.headers.some(rule => rule.source === "/service-worker.js"), "Vercel deve definir cabeçalhos para o Service Worker");
 assert.ok(vercel.headers.some(rule => rule.source === "/index.html"), "HTML deve exigir revalidação no Vercel");
 assert.ok(vercel.headers.some(rule => rule.source === "/public/(.*)"), "recursos públicos devem ter política de cache");
