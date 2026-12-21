@@ -15,7 +15,8 @@ assert.ok(appSource.includes('if (h === "/entrar") {\n      adminMode = false;')
 assert.match(appSource, /api\/admin\/overview/);
 assert.match(appSource, /api\/admin\/list/);
 assert.doesNotMatch(appSource, /calculatedCommission8Percent|calculatedNet92Percent/);
-assert.match(appSource, /data-action='admin-module'/);\nassert.match(appSource, /\\?\"users\\?\",\"Utilizadores\"/);
+assert.match(appSource, /data-action='admin-module'/);
+assert.match(appSource, /\\?\"users\\?\",\"Utilizadores\"/);
 assert.match(appSource, /\\?\"subscriptions\\?\",\"Assinaturas\"/);
 assert.match(appSource, /\\?\"payments\\?\",\"Pagamentos\"/);
 assert.match(appSource, /\\?\"reports\\?\",\"Relatórios\"/);
