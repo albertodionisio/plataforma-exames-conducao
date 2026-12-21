@@ -4,7 +4,7 @@
   // PUB-003: marcadores visuais nos locais reservados a publicidade.
   // Os marcadores são substituídos visualmente quando chega um criativo real.
   var POSICOES = {
-    "catalogo-superior": "display-300x250",
+    "catalogo-superior": "display-728x90",
     "quiz-sinais-superior": "display-728x90",
     "catalogo-entre-exames": "display-300x250",
     "catalogo-inferior": "display-300x250",
