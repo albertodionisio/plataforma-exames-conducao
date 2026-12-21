@@ -958,10 +958,21 @@
     var pedido = ++adminRequest;
     if (!authUser) { adminMode = true; location.hash = "#/admin-login"; return telaAutenticacao(); }
     app.innerHTML = "<section class='admin-shell'><h1>Painel de Administração</h1><p>A validar a autorização da conta proprietária...</p></section>";
-    return authUser.getIdToken(true).then(function(token) {
+    return authUser.getIdToken(true).catch(function(error) {
+      error._adminStage = "firebase-token";
+      throw error;
+    }).then(function(token) {
       return fetch(apiUrl(queryPeriodoAdmin("/api/admin/overview")), {
         method:"GET", headers:{Authorization:"Bearer "+token}, credentials:"same-origin"
-      }).then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});});
+      }).catch(function(error) {
+        error._adminStage = "api-network";
+        throw error;
+      }).then(function(response) {
+        return response.json().catch(function(error) {
+          error._adminStage = "api-response";
+          throw error;
+        }).then(function(data){return {ok:response.ok,data:data};});
+      });
     }).then(function(result) {
       if (pedido !== adminRequest) return;
       if (!result.ok) {
@@ -1052,13 +1063,14 @@
     }).catch(function(error) {
       if(pedido!==adminRequest)return;
       var code=error&&typeof error.code==="string"?error.code:"";
-      var message="Ocorreu uma falha inesperada ao validar o acesso administrativo.";
-      if(code.indexOf("auth/")===0){
-        message="A sessão Firebase não pôde ser renovada ("+code+"). Sai da conta, inicia sessão novamente e volta a abrir o painel.";
-      } else if(error&&error.name==="TypeError"){
-        message="Não foi possível comunicar com o serviço do painel. Verifica a ligação à internet e tenta novamente.";
-      } else if(error&&error.name==="SyntaxError"){
-        message="O serviço do painel devolveu uma resposta inválida. A equipa técnica precisa de verificar a API.";
+      var stage=error&&error._adminStage?error._adminStage:"unknown";
+      var message="Falha técnica na validação administrativa (etapa: "+stage+"; tipo: "+String(error&&error.name||"desconhecido")+(code?"; código: "+code:"; sem código Firebase") + ").";
+      if(stage==="firebase-token" && code.indexOf("auth/")===0){
+        message="A sessão Firebase falhou ao obter/renovar o token ("+code+"). Sai da conta, inicia sessão novamente e volta a abrir o painel.";
+      } else if(stage==="api-network" || (stage==="unknown" && error&&error.name==="TypeError")){
+        message="Não foi possível comunicar com a API do painel. Verifica a ligação à internet e tenta novamente.";
+      } else if(stage==="api-response" || (stage==="unknown" && error&&error.name==="SyntaxError")){
+        message="A API do painel devolveu uma resposta inválida. A equipa técnica precisa de verificar a função.";
       }
       app.innerHTML="<section class='admin-shell'><h1>Painel de Administração</h1><div class='card aviso'>"+esc(message)+"</div><p><a href='#/exames'>Voltar à plataforma</a></p></section>";
       console.error("Falha ao carregar painel administrativo:",{name:error&&error.name,code:code,message:error&&error.message});
