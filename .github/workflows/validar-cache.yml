@@ -75,7 +75,7 @@ jobs:
       - name: Validar build da configuração AdCash
         env:
           VITE_ADS_ENABLED: "true"
-          VITE_ADCASH_ZONE_CATALOGO: "30025001"
+          VITE_ADCASH_ZONE_CATALOGO_728X90: "72890001"
           VITE_ADCASH_ZONE_QUIZ_SINAIS: "12576042"
         run: |
           npm run build
