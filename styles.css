@@ -970,3 +970,83 @@ body:has(#app > .estado) main#app{
 .admin-custom-period input{padding:9px 10px;border:1px solid var(--linha);border-radius:8px;background:var(--fundo-card,#fff);color:inherit;font:inherit}
 .admin-custom-period p{flex-basis:100%;margin:0;color:#b42318;font-size:.82rem}
 @media(max-width:600px){.admin-custom-period{display:grid;grid-template-columns:1fr 1fr}.admin-custom-period button{grid-column:1/-1;width:100%}}
+
+
+/* ESTRADA-JB · painel administrativo — sistema visual profissional */
+body:has(.admin-shell){background:#f4f2eb;color:#172b4d}
+body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:0 clamp(16px,3vw,42px) 100px}
+.admin-shell{width:100%;max-width:1360px;margin:0 auto;padding:clamp(22px,3vw,42px) 0 64px;color:#172b4d}
+.admin-heading{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:22px;flex-wrap:wrap;margin:0 0 26px;padding:clamp(22px,3vw,34px);border:1px solid rgba(255,255,255,.1);border-radius:20px;background:linear-gradient(120deg,#14284b 0%,#1b355e 68%,#25466e 100%);color:#fff;box-shadow:0 16px 38px rgba(20,40,75,.16);overflow:hidden}
+.admin-heading:after{content:"";position:absolute;width:280px;height:280px;right:5%;top:-180px;border:1px solid rgba(220,190,126,.22);border-radius:50%;box-shadow:0 0 0 28px rgba(220,190,126,.035),0 0 0 58px rgba(220,190,126,.025);pointer-events:none}
+.admin-title-group,.admin-exit{position:relative;z-index:1}
+.admin-kicker{display:flex;align-items:center;gap:9px;margin:0 0 10px;color:#d9c79e;font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.admin-status-dot{width:8px;height:8px;border-radius:50%;background:#76c6a2;box-shadow:0 0 0 4px rgba(118,198,162,.15)}
+.admin-kicker-divider{color:rgba(255,255,255,.36)}
+.admin-heading h1{margin:0;color:#fff;font-size:clamp(1.7rem,3vw,2.45rem);line-height:1.12;letter-spacing:-.035em}
+.admin-subtitle{margin:9px 0 0;color:rgba(255,255,255,.7);font-size:.92rem}
+.admin-exit{display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:0 15px;border:1px solid rgba(255,255,255,.28);border-radius:10px;color:#fff;text-decoration:none;font-size:.86rem;font-weight:700;background:rgba(255,255,255,.07);transition:background .18s,border-color .18s}
+.admin-exit:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.5)}
+.admin-tabs{display:flex;gap:7px;flex-wrap:nowrap;overflow-x:auto;margin:0 0 20px;padding:7px;border:1px solid #e4e0d5;border-radius:14px;background:#fff;box-shadow:0 5px 18px rgba(26,39,62,.045);scrollbar-width:thin}
+.admin-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:9px;flex:1 0 auto;min-height:46px;padding:0 17px;border:1px solid transparent;border-radius:10px;background:transparent;color:#5d6879;font:inherit;font-size:.88rem;font-weight:700;white-space:nowrap;cursor:pointer;transition:all .18s}
+.admin-tabs button:hover{background:#f5f3ed;color:#172b4d}
+.admin-tabs button.is-active{background:#172f55;color:#fff;box-shadow:0 4px 12px rgba(23,47,85,.18)}
+.admin-tab-icon{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;font-size:1.15rem;line-height:1}
+.admin-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 20px;padding:15px 18px;border:1px solid #e4e0d5;border-radius:14px;background:#fff}
+.admin-toolbar-copy{display:flex;flex-direction:column;gap:4px}
+.admin-toolbar-label{font-size:.7rem;font-weight:800;letter-spacing:.12em;color:#9a8050}
+.admin-toolbar-hint{font-size:.82rem;color:#748094}
+.admin-period-label{display:flex;align-items:center;gap:10px;margin:0;color:#4f5c70;font-size:.84rem;font-weight:700}
+.admin-period-label select{min-width:190px;padding:10px 34px 10px 12px;border:1px solid #d9dce2;border-radius:9px;background:#fbfcfe;color:#172b4d;font:inherit;font-size:.85rem}
+.admin-custom-period{margin:-7px 0 20px;background:#fff;border-color:#e4e0d5}
+.admin-shell h2{display:flex;align-items:center;gap:10px;margin:28px 0 13px;color:#172b4d;font-size:1.12rem;font-weight:800;letter-spacing:-.015em}
+.admin-shell h2:before{content:"";width:4px;height:19px;border-radius:4px;background:#b89a62}
+.admin-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:0 0 20px}
+.admin-metric{position:relative;min-height:116px;gap:13px;padding:19px 20px;border:1px solid #e5e1d7;border-radius:15px;background:#fff;box-shadow:0 5px 18px rgba(26,39,62,.045);transition:transform .18s,box-shadow .18s,border-color .18s}
+.admin-metric:hover{transform:translateY(-2px);border-color:#d4c6a9;box-shadow:0 12px 24px rgba(26,39,62,.08)}
+.admin-metric span{font-size:.78rem;font-weight:700;letter-spacing:.015em;color:#778296}
+.admin-metric strong{color:#172b4d;font-size:clamp(1.35rem,2.5vw,1.9rem);font-weight:800;letter-spacing:-.035em;line-height:1.1}
+.admin-note,.admin-empty{color:#748094;font-size:.84rem;line-height:1.6}
+.admin-epay-sync{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:18px 0 22px;padding:20px;border:1px solid #e3dece;border-radius:15px;background:linear-gradient(110deg,#fff 0%,#f8f5ec 100%)}
+.admin-epay-sync>div:first-child{flex:1 1 300px}
+.admin-epay-sync h2{margin:0 0 6px}
+.admin-epay-sync .admin-note{margin:0}
+.admin-epay-sync .btn,.admin-list-tools button,.admin-pagination .btn,#admin-report-csv{min-height:42px;border-radius:9px;font-weight:700}
+.admin-table-wrap{border:1px solid #e3e1da;border-radius:13px;background:#fff;box-shadow:0 5px 18px rgba(26,39,62,.035)}
+.admin-table{font-size:.82rem}
+.admin-table th,.admin-table td{padding:13px 14px;border-bottom:1px solid #efede7}
+.admin-table th{background:#f6f5f0;color:#58657a;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.admin-table tbody tr:hover{background:#fbfaf6}
+.admin-list-tools{padding:17px;border:1px solid #e5e1d7;border-radius:14px;background:#fff}
+.admin-list-tools label{color:#667287;font-weight:700}
+.admin-list-tools input,.admin-list-tools select{min-height:42px;border-color:#dfe2e7;border-radius:9px;background:#fbfcfe}
+.admin-pagination{padding:12px 0}
+.admin-pagination button:disabled{opacity:.42;cursor:not-allowed}
+.admin-record-detail summary{color:#24466f}
+.admin-record-detail dl{padding:12px;border:1px solid #e8e5dc;border-radius:9px;background:#faf9f5}
+.admin-chart{border-color:#e5e1d7;border-radius:14px;background:#fff;box-shadow:0 5px 18px rgba(26,39,62,.04)}
+.admin-growth-charts{gap:14px}
+@media(max-width:700px){
+ body:has(.admin-shell) main#app{padding-right:13px;padding-left:13px}
+ .admin-shell{padding-top:14px}
+ .admin-heading{align-items:flex-start;padding:21px 18px;border-radius:15px}
+ .admin-heading h1{font-size:1.7rem}
+ .admin-subtitle{max-width:28ch;font-size:.82rem}
+ .admin-exit{min-height:38px;padding:0 12px}
+ .admin-tabs{gap:5px;margin-bottom:14px;padding:5px;border-radius:12px}
+ .admin-tabs button{min-height:43px;padding:0 12px;font-size:.8rem}
+ .admin-tab-icon{display:none}
+ .admin-toolbar{align-items:stretch;flex-direction:column;padding:14px}
+ .admin-period-label{align-items:stretch;flex-direction:column;gap:6px}
+ .admin-period-label select{width:100%;min-width:0}
+ .admin-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .admin-metric{min-height:100px;padding:13px 12px;border-radius:12px}
+ .admin-metric span{font-size:.72rem;line-height:1.35}
+ .admin-metric strong{font-size:1.35rem}
+ .admin-shell h2{margin-top:23px;font-size:1rem}
+ .admin-epay-sync{align-items:stretch;padding:15px}
+ .admin-epay-sync .btn{width:100%}
+ .admin-list-tools{grid-template-columns:1fr 1fr;padding:12px}
+ .admin-table{font-size:.74rem}
+ .admin-table th,.admin-table td{padding:10px}
+}
+@media(max-width:380px){.admin-grid{grid-template-columns:1fr}.admin-tabs button{padding:0 10px}}
