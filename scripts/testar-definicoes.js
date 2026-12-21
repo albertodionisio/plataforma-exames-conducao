@@ -165,6 +165,7 @@ assert.match(html, /350 × 220 px/);
 const quadroCatalogo = html.split('data-ad-placement="catalogo-superior"')[1].split("</article>")[0];
 assert.match(quadroCatalogo, /quadro-728x90/, "catalogo-superior deve corresponder ao formato 728×90");
 assert.match(quadroCatalogo, /728 × 90 px/, "catalogo-superior deve indicar 728 × 90 px");
+assert.match(quadroCatalogo, /Local: antes do título\/lista do catálogo/, "o primeiro anúncio deve manter a posição superior do catálogo");
 for (const posicao of ["codigo-estrada-cabecalho", "sinais-transito-cabecalho"]) {
   const bloco = html.split('data-ad-placement="' + posicao + '"')[1].split("</article>")[0];
   assert.match(bloco, /quadro-728x90/, posicao + " deve mostrar quadro 728×90");
