@@ -956,12 +956,14 @@
   }
   function carregarPainelAdmin() {
     var pedido = ++adminRequest;
+    var tokenAdmin = "";
     if (!authUser) { adminMode = true; location.hash = "#/admin-login"; return telaAutenticacao(); }
     app.innerHTML = "<section class='admin-shell'><h1>Painel de Administração</h1><p>A validar a autorização da conta proprietária...</p></section>";
     return authUser.getIdToken(true).catch(function(error) {
       error._adminStage = "firebase-token";
       throw error;
     }).then(function(token) {
+      tokenAdmin = token;
       return fetch(apiUrl(queryPeriodoAdmin("/api/admin/overview")), {
         method:"GET", headers:{Authorization:"Bearer "+token}, credentials:"same-origin"
       }).catch(function(error) {
@@ -1012,7 +1014,7 @@
         function processarLote(){
           return fetch(apiUrl("/api/admin/epay-sync"),{
             method:"POST",
-            headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"},
+            headers:{Authorization:"Bearer "+tokenAdmin,"Content-Type":"application/json"},
             credentials:"same-origin",
             body:JSON.stringify(cursor?{starting_after:cursor}:{})
           }).then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
@@ -1057,17 +1059,17 @@
         if(!from||!to||from>to){var notice=app.querySelector("#admin-period-error");if(notice)notice.textContent="Indica um intervalo de datas válido.";return;}
         adminPeriodFrom=from;adminPeriodTo=to;carregarPainelAdmin();
       });
-      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");adminListFilters={search:"",status:"",plan:"",from:"",to:""};carregarModuloAdmin(token,true);});});
-      if(adminModule==="overview") carregarGraficosAdmin(token);
-      if(adminModule!=="overview") carregarModuloAdmin(token);
+      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");adminListFilters={search:"",status:"",plan:"",from:"",to:""};carregarModuloAdmin(tokenAdmin,true);});});
+      if(adminModule==="overview") carregarGraficosAdmin(tokenAdmin);
+      if(adminModule!=="overview") carregarModuloAdmin(tokenAdmin);
     }).catch(function(error) {
       if(pedido!==adminRequest)return;
       var code=error&&typeof error.code==="string"?error.code:"";
       var stage=error&&error._adminStage?error._adminStage:"unknown";
       var detail=error&&typeof error.message==="string"?error.message:"sem detalhe";
       var message="Falha técnica na validação administrativa (etapa: "+stage+"; tipo: "+String(error&&error.name||"desconhecido")+(code?"; código: "+code:"; sem código Firebase")+"; detalhe: "+detail+").";
-      if(stage==="firebase-token" && code.indexOf("auth/")===0){
-        message="A sessão Firebase falhou ao obter/renovar o token ("+code+"). Sai da conta, inicia sessão novamente e volta a abrir o painel.";
+      if(stage==="firebase-tokenAdmin" && code.indexOf("auth/")===0){
+        message="A sessão Firebase falhou ao obter/renovar o tokenAdmin ("+code+"). Sai da conta, inicia sessão novamente e volta a abrir o painel.";
       } else if(stage==="api-network" || (stage==="unknown" && error&&error.name==="TypeError")){
         message="Não foi possível comunicar com a API do painel. Verifica a ligação à internet e tenta novamente.";
       } else if(stage==="api-response" || (stage==="unknown" && error&&error.name==="SyntaxError")){
