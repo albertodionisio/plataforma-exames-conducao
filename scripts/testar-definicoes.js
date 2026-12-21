@@ -163,8 +163,8 @@ assert.match(html, /300 × 250 px/);
 assert.match(html, /250 × 250 px/);
 assert.match(html, /350 × 220 px/);
 const quadroCatalogo = html.split('data-ad-placement="catalogo-superior"')[1].split("</article>")[0];
-assert.match(quadroCatalogo, /quadro-300x250/, "catalogo-superior deve corresponder à zona AdCash 300×250");
-assert.match(quadroCatalogo, /300 × 250 px/, "catalogo-superior deve indicar 300 × 250 px");
+assert.match(quadroCatalogo, /quadro-728x90/, "catalogo-superior deve corresponder ao formato 728×90");
+assert.match(quadroCatalogo, /728 × 90 px/, "catalogo-superior deve indicar 728 × 90 px");
 for (const posicao of ["codigo-estrada-cabecalho", "sinais-transito-cabecalho"]) {
   const bloco = html.split('data-ad-placement="' + posicao + '"')[1].split("</article>")[0];
   assert.match(bloco, /quadro-728x90/, posicao + " deve mostrar quadro 728×90");
