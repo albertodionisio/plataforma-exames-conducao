@@ -34,3 +34,14 @@ Captura enviada pelo dono (Borja) como comprovativo de que o site foi registado 
 - Esta captura só prova o registo do site. **Não prova** que o site foi aprovado nem que há anúncios a correr: a captura não mostra o estado de aprovação.
 - A categoria escolhida («Business & Finance») é a que consta na captura; não há nenhuma indicação de que seja a mais adequada a um site de exames de condução.
 
+## Google Cloud: cliente OAuth da aplicação web (2026-12-21)
+
+Captura enviada pelo dono (Borja) como comprovativo da configuração do início de sessão com Google.
+
+| Ficheiro | O que mostra |
+|---|---|
+| `2026-12-21_google-cloud_cliente-oauth-web-autorizacoes.png` | Consola do Google Cloud, página «ID do cliente para Aplicativo da Web», projecto `plataforma-exames-conducao`. Cliente chamado «Web client (auto created by Google Service)». **Origens JavaScript autorizadas:** `http://localhost`, `http://localhost:5000`, `https://plataforma-exames-conducao.firebaseapp.com` e `https://plataforma-exames-conducao.vercel.app`. **URIs de redirecionamento autorizados:** `https://plataforma-exames-conducao.firebaseapp.com/__/auth/handler` e `https://plataforma-exames-conducao.vercel.app/__/auth/handler`. A opção «Usar este cliente para um agente com tecnologia de IA» está desmarcada. |
+
+- O repositório é público. Na parte visível da captura **não aparece o segredo do cliente** (client secret). O ID do cliente aparece no cabeçalho; é um identificador público das aplicações web e não é um segredo.
+- A captura mostra a configuração, não prova que o início de sessão com Google funcione nesses domínios. O próprio ecrã avisa que as alterações podem levar de cinco minutos a algumas horas a entrar em vigor.
+
