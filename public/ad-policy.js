@@ -7,7 +7,7 @@
     "catalogo-superior": "display-728x90",
     "quiz-sinais-superior": "display-728x90",
     "catalogo-entre-exames": "display-300x250",
-    "catalogo-inferior": "display-300x250",
+    "catalogo-inferior": "display-250x250",
     "planos-superior": "display-728x90",
     "planos-entre-semanal-mensal": "display-728x90",
     "planos-inferior": "display-350x220",
