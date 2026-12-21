@@ -983,7 +983,7 @@
       }
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, u=d.users||{}, e=d.exams||{}, sub=d.subscriptions||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div><p class='admin-kicker'>ESTRADA-JB · PROPRIETÁRIO</p><h1>Painel de Administração</h1></div><a href='#/exames'>Sair do painel</a></header>";
-      html+="<nav class='admin-tabs'><button data-admin-module='overview'>Visão geral</button><button data-admin-module='users'>Utilizadores</button><button data-admin-module='subscriptions'>Assinaturas</button><button data-admin-module='payments'>Pagamentos</button><button data-admin-module='reports'>Relatórios</button></nav>";
+      html+="<nav class='admin-tabs' aria-label='Secções do painel'><button type='button' data-action='admin-module' data-module='overview'>Visão geral</button><button type='button' data-action='admin-module' data-module='users'>Utilizadores</button><button type='button' data-action='admin-module' data-module='subscriptions'>Assinaturas</button><button type='button' data-action='admin-module' data-module='payments'>Pagamentos</button><button type='button' data-action='admin-module' data-module='reports'>Relatórios</button></nav>";
       html+="<label class='admin-period-label'>Período <select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='custom'>Intervalo personalizado</option></select></label>";
       if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
       html+="<div class='admin-grid'><article class='admin-metric'><span>Utilizadores registados</span><strong>"+esc(u.totalRegisteredWithTimestamp||0)+"</strong></article>";
@@ -1059,7 +1059,6 @@
         if(!from||!to||from>to){var notice=app.querySelector("#admin-period-error");if(notice)notice.textContent="Indica um intervalo de datas válido.";return;}
         adminPeriodFrom=from;adminPeriodTo=to;carregarPainelAdmin();
       });
-      app.querySelectorAll("[data-admin-module]").forEach(function(btn){btn.addEventListener("click",function(){adminModule=btn.getAttribute("data-admin-module");adminListFilters={search:"",status:"",plan:"",from:"",to:""};carregarModuloAdmin(tokenAdmin,true);});});
       if(adminModule==="overview") carregarGraficosAdmin(tokenAdmin);
       if(adminModule!=="overview") carregarModuloAdmin(tokenAdmin);
     }).catch(function(error) {
@@ -1702,6 +1701,15 @@
     if (acao === "auth-reset") { recuperarPalavraPasse(); return; }
     if (acao === "auth-cancel") { try { localStorage.removeItem("estrada.exame.pendente"); } catch (e) {} return; }
     if (acao === "auth-google") { entrarComGoogle(); return; }
+    if (acao === "admin-module") {
+      var modulo = alvo.getAttribute("data-module");
+      if (["overview","users","subscriptions","payments","reports"].indexOf(modulo) !== -1) {
+        adminModule = modulo;
+        adminListFilters = {search:"",status:"",plan:"",from:"",to:""};
+        carregarPainelAdmin();
+      }
+      return;
+    }
     if (acao === "documento-download") { descarregarDocumento(alvo.getAttribute("data-ficheiro"), alvo); return; }
     if (!estado || estado.res) return;
     if (acao === "responder") {
