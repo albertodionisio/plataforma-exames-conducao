@@ -51,6 +51,9 @@
   })();
 
   function iniciarAuth() {
+    // Mostrar sempre a entrada, mesmo enquanto o Firebase inicia ou se a ligação falhar.
+    // O botão não deve depender do sucesso de setPersistence/onAuthStateChanged.
+    renderConta();
     var diagnosticoPendente = lerDiagnosticoRedirect();
     if (diagnosticoPendente && diagnosticoPendente.etapa === "redirect_iniciado") {
       guardarDiagnosticoRedirect("aplicacao_reaberta_sem_confirmacao_do_retorno");
@@ -106,11 +109,11 @@
         }); });
       }).catch(function (error) {
         authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
-        authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha ao preparar Firebase Authentication:", error); return Promise.resolve();
+        authRedirectDiagnostic = detalheTecnicoAuth(error); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao preparar Firebase Authentication:", error); return Promise.resolve();
       });
     } catch (error) {
       authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
-      authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha ao inicializar Firebase Authentication:", error); return Promise.resolve();
+      authRedirectDiagnostic = detalheTecnicoAuth(error); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao inicializar Firebase Authentication:", error); return Promise.resolve();
     }
   }
   function sincronizarPerfil(user, telefone) {
