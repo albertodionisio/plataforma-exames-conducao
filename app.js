@@ -996,7 +996,7 @@
       var eb=d.epayBalance;
       html+="<section class='admin-owner-card' aria-label='Cartão financeiro do proprietário'>";
       html+="<div class='admin-owner-card-top'><span class='admin-owner-brand'>ESTRADA<span>·</span>JB</span><span class='admin-owner-card-mark'>ePay · FINANCEIRO</span></div>";
-      html+="<img class='admin-owner-card-chip' src='/docs/anexos/2026-12-21_chip-cartao-contactless-azul-dourado.png' alt='' aria-hidden='true'>";
+      html+="<img class='admin-owner-card-chip' src='/docs/anexos/estrada-jb-chip-recorte-original.svg' alt='' aria-hidden='true'>";
       html+="<div class='admin-owner-card-balance'><span>SALDO DISPONÍVEL</span><strong id='admin-balance-value'>"+(adminBalanceVisible&&eb&&eb.available!=null?esc(eb.available)+" "+esc(eb.currency||"MZN"):"•••••• MZN")+"</strong><button type='button' id='admin-balance-toggle' aria-label='"+(adminBalanceVisible?"Ocultar saldo":"Mostrar saldo")+"' title='"+(adminBalanceVisible?"Ocultar saldo":"Mostrar saldo")+"'>"+(adminBalanceVisible?"◉":"◎")+"</button></div>";
       html+="<div class='admin-owner-card-footer'><div><span>PROPRIETÁRIO</span><strong>JOÃO JOSÉ BORJA</strong></div><div><span>PLATAFORMA</span><strong>ESTRADA-JB</strong></div></div>";
       html+="<p class='admin-owner-card-note'>DADOS FINANCEIROS SINCRONIZADOS COM A EPAY</p></section>";
