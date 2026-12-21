@@ -118,6 +118,12 @@ assert.equal(cartoes.length, 5, "devem ser apresentados os cinco planos definido
 assert.equal(typeof window.renderizarPlanosEstrada, "function", "o componente deve expor a função de renderização");
 assert.equal(cartoes[0].classList.contains("plano-escolhido"), true, "o plano Free deve iniciar seleccionado");
 
+const resumoPacotes = raiz.querySelector(".assinaturas-resumo");
+assert.ok(resumoPacotes, "o resumo dos pacotes deve aparecer antes dos cartões");
+assert.equal(resumoPacotes.querySelectorAll(".assinaturas-resumo-item").length, 5, "o resumo deve incluir os cinco pacotes");
+assert.ok(resumoPacotes.textContent.includes("Exames 1–25"), "o resumo deve explicar o acesso dos planos Básicos");
+assert.ok(resumoPacotes.textContent.includes("Exames 1–51"), "o resumo deve explicar o acesso dos planos Completos");
+assert.ok(resumoPacotes.textContent.includes("150 MT"), "o resumo deve apresentar os preços a partir da configuração central");
 const texto = raiz.textContent;
 for (const plano of planos) {
   assert.ok(texto.includes(plano.nome), "falta o plano " + plano.nome);
