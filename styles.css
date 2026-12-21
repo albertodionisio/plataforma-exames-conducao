@@ -1050,3 +1050,6 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
  .admin-table th,.admin-table td{padding:10px}
 }
 @media(max-width:380px){.admin-grid{grid-template-columns:1fr}.admin-tabs button{padding:0 10px}}
+
+/* Separação clara entre visão geral e módulos administrativos */
+.admin-shell [hidden]{display:none!important}.admin-module-view{display:block;min-height:180px;padding:4px 0 24px}.admin-module-view>h2:first-child{margin-top:8px}.admin-tabs button:focus-visible{outline:3px solid #c6a66c;outline-offset:2px}
