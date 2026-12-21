@@ -25,9 +25,12 @@ vm.runInNewContext(configSource, localContext);
 assert.strictEqual(localContext.window.APP.firebase.authDomain, "plataforma-exames-conducao.firebaseapp.com", "Ambiente local deve usar o domínio Firebase padrão.");
 assert.strictEqual(app.googleOAuthEnabled, true);
 const html = fs.readFileSync("index.html", "utf8");
-assert(html.includes("firebase-app-compat.js"), "SDK Firebase App não carregado.");
-assert(html.includes("firebase-auth-compat.js"), "SDK Firebase Auth não carregado.");
-assert(html.includes("firebase-firestore-compat.js"), "SDK Firestore não carregado.");
+assert(html.includes('src="/vendor/firebase/firebase-app-compat.js"'), "SDK Firebase App deve ser servido pelo proxy same-origin.");
+assert(html.includes('src="/vendor/firebase/firebase-auth-compat.js"'), "SDK Firebase Auth deve ser servido pelo proxy same-origin.");
+assert(html.includes('src="/vendor/firebase/firebase-firestore-compat.js"'), "SDK Firestore deve ser servido pelo proxy same-origin.");
+assert(!/src="https:\/\/www\.gstatic\.com\/firebasejs\//.test(html), "O carregamento crítico do Firebase não deve depender directamente do CDN externo.");
+const vercelConfig = JSON.parse(fs.readFileSync("vercel.json", "utf8"));
+assert(vercelConfig.rewrites.some(rule => rule.source === "/vendor/firebase/:path*" && rule.destination === "https://cdn.jsdelivr.net/npm/firebase@13.3.0/:path*"), "Proxy same-origin do SDK Firebase em falta.");
 assert(!/supabase/i.test(html), "SDK Supabase ainda referenciado no HTML.");
 const appJs = fs.readFileSync("app.js", "utf8");
 assert(appJs.includes("redireccionarPreviewGoogleParaAliasEstavel"),
