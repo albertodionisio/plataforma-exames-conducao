@@ -119,8 +119,18 @@ assert.equal(typeof window.renderizarPlanosEstrada, "function", "o componente de
 assert.equal(cartoes[0].classList.contains("plano-escolhido"), true, "o plano Free deve iniciar seleccionado");
 
 const resumoPacotes = raiz.querySelector(".assinaturas-resumo");
-assert.ok(resumoPacotes, "o resumo dos pacotes deve aparecer antes dos cartões");
-assert.equal(resumoPacotes.querySelectorAll(".assinaturas-resumo-item").length, 5, "o resumo deve incluir os cinco pacotes");
+assert.ok(resumoPacotes, "o controlo do resumo dos pacotes deve aparecer antes dos cartões");
+assert.equal(resumoPacotes.querySelectorAll(".assinaturas-resumo-item").length, 5, "o resumo deve conter os cinco pacotes");
+const controloResumo = resumoPacotes.querySelector("button");
+const conteudoResumo = resumoPacotes.querySelector(".assinaturas-resumo-conteudo");
+assert.ok(controloResumo, "deve existir um controlo para abrir a documentação dos planos");
+assert.equal(conteudoResumo.hidden, true, "a documentação completa deve começar recolhida");
+assert.equal(controloResumo.getAttribute("aria-expanded"), "false", "o controlo deve anunciar o estado recolhido");
+controloResumo.click();
+assert.equal(conteudoResumo.hidden, false, "clicar deve abrir a documentação completa");
+assert.equal(controloResumo.getAttribute("aria-expanded"), "true", "o controlo deve anunciar o estado aberto");
+controloResumo.click();
+assert.equal(conteudoResumo.hidden, true, "um segundo clique deve recolher a documentação");
 assert.ok(resumoPacotes.textContent.includes("Exames 1–25"), "o resumo deve explicar o acesso dos planos Básicos");
 assert.ok(resumoPacotes.textContent.includes("Exames 1–51"), "o resumo deve explicar o acesso dos planos Completos");
 assert.ok(resumoPacotes.textContent.includes("150 MT"), "o resumo deve apresentar os preços a partir da configuração central");
@@ -178,6 +188,8 @@ assert.ok(css.includes(":focus-visible"), "os controlos devem ter foco visível 
 assert.ok(css.includes("prefers-reduced-motion"), "deve respeitar a preferência por movimento reduzido");
 assert.ok(css.includes(".plano-selo-activo"), "o selo do plano activo deve ter estilo próprio");
 
+assert.ok(css.includes(".assinaturas-resumo-toggle"), "o resumo deve ter um controlo visual próprio");
+assert.ok(css.includes(".assinaturas-resumo-conteudo[hidden]{display:none}"), "o conteúdo do resumo deve ficar oculto até ser aberto");
 assert.ok(css.includes(".plano-preco{display:block"), "o preço deve ocupar a sua própria linha");
 assert.ok(css.includes(".plano-periodicidade{display:block"), "a periodicidade deve ocupar a sua própria linha");
 
