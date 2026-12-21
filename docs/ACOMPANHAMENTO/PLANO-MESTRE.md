@@ -1,3 +1,12 @@
+> **ADENDA DE CONTINUIDADE — 21/12/2026**
+>
+> - Production READY no deployment `dpl_5pL7goEzSQQxwJiWYaCK1CC2NiUD`, commit `a8c254851e87c2afdc6e28487ffcbcfea7f909fe`, com proxy Firebase same-origin e cache `v18-20261221-firebase-sdk-proxy`.
+> - Correcção do teste de selecção dos módulos administrativos publicada na `main` (commit `43d8d097730a4c122537d32f9bc3bd13626e0695`); o acompanhamento documental foi actualizado no commit `60ed38755fe067b85e9ba338e691973250ce7d26`.
+> - A compilação Vercel dos commits posteriores está bloqueada por `build-rate-limit`; não alterar plano/limites nem repetir tentativas sem autorização. A CI Firebase falhou antes dos testes de integração por causa do selector antigo; a nova execução ainda não está confirmada.
+> - Manter GER-049 e GER-048 abertos até CI e testes reais definidos em `PENDENTE.md`. A confirmação ePay já foi dada pelo proprietário; não a pedir novamente.
+>
+---
+
 > **ADENDA DE RAPIDEZ — 12/12/2026**
 >
 > - GER-035: as optimizações de isolamento das leituras de subscrição, `defer`, catálogo imediato e splash de cerca de 3,2 segundos estão na `main`. A auditoria estática confirma que cada um dos 51 ficheiros de exames existe e aparece uma única vez; o total é 1.069.142 bytes. `Validar catálogo imediato` run 49028072160 SUCCESS. Este total é o tamanho dos ficheiros no repositório, não uma medição de transferência ou latência.
