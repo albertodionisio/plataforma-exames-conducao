@@ -25,10 +25,13 @@
     slot.hidden = false;
 
     try {
-      root.aclib.runBanner({
-        zoneId: zoneId,
-        renderIn: "#publicidade-catalogo-superior"
-      });
+      // O AdCash procura o contentor pelo elemento pai do script que chama
+      // runBanner(). Executar a etiqueta dentro do próprio slot segue o
+      // código oficial e evita depender de uma opção renderIn não documentada.
+      var etiqueta = root.document.createElement("script");
+      etiqueta.type = "text/javascript";
+      etiqueta.text = "window.aclib.runBanner({ zoneId: " + JSON.stringify(zoneId) + " });";
+      slot.appendChild(etiqueta);
     } catch (error) {
       slot.removeAttribute("data-adcash-started");
       slot.removeAttribute("data-ad-request-started");
