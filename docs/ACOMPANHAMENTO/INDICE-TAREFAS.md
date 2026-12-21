@@ -3,7 +3,7 @@
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
 **Gerado em:** 2026-12-21
-**Tarefas registadas nas pendências:** 32
+**Tarefas registadas nas pendências:** 33
 
 ## Estado das oito fases
 
@@ -54,6 +54,7 @@
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | — |
 | GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário | **EM CURSO | PENDENTE.md | — |
+| GER-049 | Transversal / fase por mapear | Resiliência do SDK Firebase no Android instalado | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
 
 ## Próxima acção indicada no plano
 
