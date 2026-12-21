@@ -15,16 +15,16 @@ assert.ok(appSource.includes('if (h === "/entrar") {\n      adminMode = false;')
 assert.match(appSource, /api\/admin\/overview/);
 assert.match(appSource, /api\/admin\/list/);
 assert.doesNotMatch(appSource, /calculatedCommission8Percent|calculatedNet92Percent/);
-assert.match(appSource, /data-action='admin-module' data-module='users'/);
-assert.match(appSource, /data-action='admin-module' data-module='subscriptions'/);
-assert.match(appSource, /data-action='admin-module' data-module='payments'/);
-assert.match(appSource, /data-action='admin-module' data-module='reports'/);
+assert.match(appSource, /data-action='admin-module'/);\nassert.match(appSource, /\\?\"users\\?\",\"Utilizadores\"/);
+assert.match(appSource, /\\?\"subscriptions\\?\",\"Assinaturas\"/);
+assert.match(appSource, /\\?\"payments\\?\",\"Pagamentos\"/);
+assert.match(appSource, /\\?\"reports\\?\",\"Relatórios\"/);
 assert.match(appSource, /admin-list-search/);
 assert.match(appSource, /admin-list-next/);
 assert.match(appSource, /admin-period-apply/);
 assert.match(appSource, /admin-report-csv/);
 assert.match(appSource, /Exportar relatório CSV/);
-assert.doesNotMatch(appSource, /data-action='admin-module' data-module='exams'/);
+assert.doesNotMatch(appSource, /\\?\"exams\\?\",\"Exames\"/);
 assert.match(stylesSource, /\.admin-entry/);
 
 const envOriginal = process.env.ADMIN_OWNER_UID;
