@@ -1,0 +1,80 @@
+services:
+  - type: web
+    runtime: static
+    name: estrada-jb
+    repo: https://github.com/albertodionisio/plataforma-exames-conducao
+    branch: main
+    buildCommand: npm run build
+    staticPublishPath: .
+    autoDeployTrigger: commit
+    routes:
+      - type: rewrite
+        source: /__/auth/*
+        destination: https://plataforma-exames-conducao.firebaseapp.com/__/auth/*
+      - type: rewrite
+        source: /__/firebase/*
+        destination: https://plataforma-exames-conducao.firebaseapp.com/__/firebase/*
+      - type: rewrite
+        source: /vendor/firebase/*
+        destination: https://cdn.jsdelivr.net/npm/firebase@13.3.0/*
+      - type: rewrite
+        source: /vendor/pdfjs/*
+        destination: https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/*
+      - type: rewrite
+        source: /vendor/pdfjs-fallback/*
+        destination: https://unpkg.com/pdfjs-dist@3.11.174/build/*
+      - type: rewrite
+        source: /.well-known/assetlinks.json
+        destination: /public/well-known/assetlinks.json
+      - type: rewrite
+        source: /downloads/codigo-da-estrada.pdf
+        destination: /original/referencia/codigodeestrada.pdf
+      - type: rewrite
+        source: /downloads/sinais-de-transito.pdf
+        destination: /original/referencia/sinais.pdf
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /vendor/firebase/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /vendor/firebase/*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /vendor/pdfjs/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /vendor/pdfjs-fallback/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /original/referencia/*
+        name: Content-Type
+        value: application/pdf
+      - path: /original/referencia/*
+        name: Content-Disposition
+        value: inline
+      - path: /public/documentos/*
+        name: Content-Type
+        value: application/pdf
+      - path: /public/documentos/*
+        name: Content-Disposition
+        value: inline
+      - path: /downloads/*
+        name: Content-Disposition
+        value: attachment
+      - path: /service-worker.js
+        name: Cache-Control
+        value: no-cache, no-store, must-revalidate
+      - path: /service-worker.js
+        name: Service-Worker-Allowed
+        value: /
+      - path: /index.html
+        name: Cache-Control
+        value: no-cache, no-store, must-revalidate
+      - path: /public/*
+        name: Cache-Control
+        value: public, max-age=86400, stale-while-revalidate=86400
+      - path: /data/exames/*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
