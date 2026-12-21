@@ -15,3 +15,7 @@ O que o ecrã mostra e o que não se sabe:
 - O próprio texto da aplicação aponta para a configuração e os domínios autorizados do Firebase. A causa não está confirmada pelas fotografias.
 - Não se vê o endereço de onde a aplicação foi aberta, nem se é o pacote da Play Store, uma PWA instalada ou outro modo.
 - Não se sabe se o problema vem da rede (sinal 3G) ou da configuração. As fotografias não mostram se a mesma conta funciona noutro dispositivo ou no navegador.
+
+
+## Auditoria técnica do código (21/12/2026)
+A versão examinada carregava os três SDKs compatíveis do Firebase directamente de `www.gstatic.com`. Esses scripts externos não faziam parte da cache same-origin do Service Worker, embora `app.js` bloqueasse o início de qualquer exame quando `window.firebase` não estivesse disponível. Isto é uma causa técnica plausível para o sintoma, sobretudo com ligação móvel fraca, mas as fotografias não permitem provar que o pedido ao CDN falhou. Foi criada a correcção GER-049 para servir os bundles oficiais Firebase 13.3.0 por proxy same-origin e incluí-los no shell da cache; a confirmação final depende dos testes CI, deployment e repetição no Android.
