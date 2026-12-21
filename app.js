@@ -1051,8 +1051,17 @@
       if(adminModule!=="overview") carregarModuloAdmin(token);
     }).catch(function(error) {
       if(pedido!==adminRequest)return;
-      app.innerHTML="<section class='admin-shell'><h1>Painel de Administração</h1><div class='card aviso'>Não foi possível validar o acesso. Verifica a ligação e tenta novamente.</div><p><a href='#/exames'>Voltar à plataforma</a></p></section>";
-      console.error("Falha ao carregar painel administrativo:",error);
+      var code=error&&typeof error.code==="string"?error.code:"";
+      var message="Ocorreu uma falha inesperada ao validar o acesso administrativo.";
+      if(code.indexOf("auth/")===0){
+        message="A sessão Firebase não pôde ser renovada ("+code+"). Sai da conta, inicia sessão novamente e volta a abrir o painel.";
+      } else if(error&&error.name==="TypeError"){
+        message="Não foi possível comunicar com o serviço do painel. Verifica a ligação à internet e tenta novamente.";
+      } else if(error&&error.name==="SyntaxError"){
+        message="O serviço do painel devolveu uma resposta inválida. A equipa técnica precisa de verificar a API.";
+      }
+      app.innerHTML="<section class='admin-shell'><h1>Painel de Administração</h1><div class='card aviso'>"+esc(message)+"</div><p><a href='#/exames'>Voltar à plataforma</a></p></section>";
+      console.error("Falha ao carregar painel administrativo:",{name:error&&error.name,code:code,message:error&&error.message});
     });
   }
   function carregarModuloAdmin(token, resetar) {
