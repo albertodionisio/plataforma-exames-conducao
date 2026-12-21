@@ -1064,7 +1064,8 @@
       if(pedido!==adminRequest)return;
       var code=error&&typeof error.code==="string"?error.code:"";
       var stage=error&&error._adminStage?error._adminStage:"unknown";
-      var message="Falha técnica na validação administrativa (etapa: "+stage+"; tipo: "+String(error&&error.name||"desconhecido")+(code?"; código: "+code:"; sem código Firebase") + ").";
+      var detail=error&&typeof error.message==="string"?error.message:"sem detalhe";
+      var message="Falha técnica na validação administrativa (etapa: "+stage+"; tipo: "+String(error&&error.name||"desconhecido")+(code?"; código: "+code:"; sem código Firebase")+"; detalhe: "+detail+").";
       if(stage==="firebase-token" && code.indexOf("auth/")===0){
         message="A sessão Firebase falhou ao obter/renovar o token ("+code+"). Sai da conta, inicia sessão novamente e volta a abrir o painel.";
       } else if(stage==="api-network" || (stage==="unknown" && error&&error.name==="TypeError")){
