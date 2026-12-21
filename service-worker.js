@@ -5,7 +5,7 @@
  * Never cache API, authentication, payment, Firestore or private responses.
  */
 const CACHE_PREFIX = "estrada-static-";
-const CACHE_VERSION = "v18-20261221-firebase-sdk-proxy";
+const CACHE_VERSION = "v19-20261221-catalogo-ad-728x90";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const SHELL = [
   "/",
