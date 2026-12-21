@@ -1110,3 +1110,8 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
 /* Aumento discreto do chip original, mantendo a proporção da imagem */
 .admin-owner-card-chip{width:92px;height:69px}
 @media(max-width:700px){.admin-owner-card-chip{width:94px;height:68px}}
+
+
+/* Escala visual do chip recortado: proporção ajustada ao cartão */
+.admin-owner-card-chip{width:126px;height:108px;object-fit:contain;margin-top:3px;margin-bottom:0}
+@media(max-width:700px){.admin-owner-card-chip{width:120px;height:103px;margin-top:2px}}
