@@ -1101,6 +1101,6 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
 
 
 /* Chip recortado da referência original enviada para o cartão ESTRADA-JB */
-.admin-owner-card-chip{display:block;position:relative;width:112px;height:150px;object-fit:contain;object-position:center center;margin:10px 0 0 0;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.18))
+.admin-owner-card-chip{display:block;position:relative;width:78px;height:58px;object-fit:contain;object-position:center center;margin:10px 0 0 0;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.18))
 .admin-owner-card-chip:before,.admin-owner-card-chip:after{content:none!important}
-@media(max-width:700px){.admin-owner-card-chip{width:100px;height:134px;margin-top:8px}}
+@media(max-width:700px){.admin-owner-card-chip{width:68px;height:51px;margin-top:8px}}
