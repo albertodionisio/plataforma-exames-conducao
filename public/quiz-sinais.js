@@ -156,7 +156,6 @@
         "<section class='quiz-sinais'>" +
           "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>TREINO DE SINALIZAÇÃO</p><div class='quiz-cabecalho-topo'><h1>Quiz de Sinais</h1>" + controloSomHTML() + "</div>" +
           "<p>Escolhe uma categoria e identifica o significado dos sinais. Podes treinar com ou sem limite de tempo.</p></header>" +
-          espacoPublicidade("quiz-sinais-superior") +
           "<div class='quiz-cartao quiz-configuracao'>" +
             "<label for='quiz-categoria'>Categoria</label>" +
             "<select id='quiz-categoria' class='quiz-select'>" + opcoes + "</select>" +
