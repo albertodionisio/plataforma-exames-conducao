@@ -1,3 +1,14 @@
+## Estado verificado — 21/12/2026 (publicação Firebase e correcção CI)
+
+- Production READY: deployment `dpl_5pL7goEzSQQxwJiWYaCK1CC2NiUD`, commit `a8c254851e87c2afdc6e28487ffcbcfea7f909fe`; aliases oficiais atribuídos e `aliasError: null`. A versão publicada já contém o proxy same-origin para os três bundles compatíveis Firebase e a versão de Service Worker `v18-20261221-firebase-sdk-proxy`.
+- O commit seguinte `43d8d097730a4c122537d32f9bc3bd13626e0695` corrigiu o teste administrativo `scripts/testar-admin-auth.js`: o teste procurava atributos `data-admin-module` que não existem; o painel usa `data-action='admin-module' data-module='...'`. A alteração foi confirmada na `main`.
+- O commit `60ed38755fe067b85e9ba338e691973250ce7d26` actualizou `PENDENTE.md` com o estado verificado. Os commits `43d8d09` e `60ed387` ainda não estão em Production; o check Vercel do commit mais recente indica `build-rate-limit`. Não repetir tentativas nem alterar plano/limites sem autorização.
+- O workflow Firebase run `50751740382` falhou no teste antigo de seletores administrativos e, por isso, os testes posteriores (incluindo os específicos Firebase) foram ignorados. A correcção está na `main`, mas não há ainda uma nova execução observada; não declarar CI completo aprovado.
+- GER-049 continua pendente de validação: CI Firebase/cache/exames no código corrigido e teste prático no Android instalado (SDK carregado, sessão reconhecida, Exame 1 iniciado). O sintoma anterior não prova por si só a causa de rede.
+- GER-048 continua pendente de validação real: sessão do proprietário, recusa de conta comum, sincronização financeira autenticada e apresentação em telemóvel/computador. A confirmação ePay do proprietário em 21/12/2026 está concluída e não deve ser solicitada novamente.
+
+---
+
 ## Adenda — arquitectura publicitária progressiva por plano (19/12/2026)
 
 - A estrutura publicitária foi centralizada em `public/ad-policy.js`, sem carregar biblioteca AdCash nem executar scripts de terceiros. Foram definidas 13 posições com três dimensões fixas: nove Display 300×250, dois Display 300×100 e dois Display 250×250.
