@@ -15,7 +15,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 
 ## GER-049 — Resiliência do SDK Firebase no Android instalado
-- Estado: IMPLEMENTAÇÃO NA MAIN — validação CI e produção pendentes.
+- Estado: IMPLEMENTAÇÃO NA MAIN — deployment Production READY no commit `a8c254851e87c2afdc6e28487ffcbcfea7f909fe`; validação CI Firebase e teste no Android instalado pendentes.
 - Evidência: as capturas de 20/12/2026 mostram a aplicação instalada num Android com sinal 3G, sem biblioteca Firebase disponível para a aplicação; o Exame 1 e a página Entrar falharam antes de apresentar o formulário de autenticação.
 - Auditoria do código: os três SDKs compatíveis eram carregados directamente de `www.gstatic.com`, fora da cache same-origin do Service Worker. Se o CDN externo falhasse ou demorasse no dispositivo, `window.firebase` ficava indisponível e o início do exame era bloqueado.
 - Correcção: servir os mesmos bundles oficiais Firebase 13.3.0 por proxy same-origin Vercel/ jsDelivr, incluir os três ficheiros no shell da cache e permitir a sua cache sem abrir a cache a endpoints privados de autenticação/Firestore.
@@ -59,8 +59,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - A entrada «ADM; JJB» abre o fluxo de autenticação dedicado, reutilizando Firebase e o botão Google normal. Entrar pelo login normal não concede modo administrativo; o servidor valida sempre o UID.
 - A visão geral, os gráficos e os campos financeiros estão implementados. A série de assinaturas usa agora `payment_transactions.paidAt`, contando cada pagamento confirmado/renovação; receita permanece bruta e taxa/líquido só são mostrados com dados reais completos da ePay.
 - A ePay é a fonte de verdade financeira e a sua confirmação foi dada pelo proprietário em 21/12/2026. Não solicitar nova confirmação sem surgir uma divergência concreta. Não calcular taxa fixa de 8% nem líquido de 92%; os campos de taxa e líquido só podem reflectir dados reais devolvidos pela ePay.
-- **Validação ainda necessária nesta primeira fase:** deployment READY da versão actual; executar a sincronização com sessão real do proprietário; testar a recusa de conta comum; validar o painel em telemóvel e computador. A confirmação da ePay foi dada pelo proprietário em 21/12/2026 e não deve voltar a ser apresentada como pendência.
-- **Publicação:** a `main` mais recente ainda não está em produção. O último deployment Production READY observado é o commit intermédio `cb5a10be8914c76845205e398421057e45913495`; a `main` actual já avançou além dele. A tentativa manual anterior foi recusada pelo limite diário de deployments (HTTP 402); não repetir nem alterar plano/limites sem autorização.
+- **Validação ainda necessária nesta primeira fase:** executar a sincronização com sessão real do proprietário; testar a recusa de conta comum; validar o painel em telemóvel e computador. A confirmação da ePay foi dada pelo proprietário em 21/12/2026 e não deve voltar a ser apresentada como pendência.
+- O workflow Firebase run `50751740382` falhou no teste `scripts/testar-admin-auth.js`, antes de executar os restantes testes. A causa foi uma expectativa antiga (`data-admin-module`) incompatível com o HTML actual (`data-action='admin-module' data-module=...`); o teste foi alinhado no commit `43d8d097730a4c122537d32f9bc3bd13626e0695`. A nova execução ainda não foi observada.
+- **Publicação actualizada (21/12/2026):** Production READY no commit `a8c254851e87c2afdc6e28487ffcbcfea7f909fe`, deployment `dpl_5pL7goEzSQQxwJiWYaCK1CC2NiUD`, alias oficial atribuído e `aliasError: null`. O commit posterior `43d8d097730a4c122537d32f9bc3bd13626e0695` corrige uma expectativa obsoleta no teste de interface administrativa; aguarda CI e novo deployment automático.
 - A publicidade está a ser concluída em paralelo conforme a instrução mais recente do proprietário.
 
 ### GER-048 — Separação dos acessos normal e administrativo — IMPLEMENTADA NO CÓDIGO (20/12/2026)
