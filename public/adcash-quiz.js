@@ -1,84 +1,32 @@
 (function (root) {
   "use strict";
-
-  // PUB-002: zona AdCash Display 728x90, exclusiva do Quiz de Sinais.
   var POSICAO = "quiz-sinais-superior";
-  var LIMITE_ESPERA_MS = 12000;
-  var observer = null;
-
-  function temCriativo(slot) {
-    return !!slot.querySelector("iframe, img, object, embed, video, [data-ad-content]");
+  var ZONA = "quiz-sinais-in-page-push";
+  var iniciado = false;
+  function noQuiz() {
+    return String(root.location.hash || "").replace(/^#/, "").split("?")[0] === "/quiz-sinais";
   }
-
   function actualizar() {
     var policy = root.ESTRADA_PUBLICIDADE;
     var config = root.ESTRADA_ADS_CONFIG;
-    var zoneId = config && config.enabled === true && config.zones ? String(config.zones[POSICAO] || "") : "";
-    if (!/^\d+$/.test(zoneId) || !policy || !policy.podeMostrar(POSICAO)) return;
-    var slot = root.document.getElementById("publicidade-quiz-sinais-superior");
-    if (!slot || slot.getAttribute("data-adcash-started") === "true") return;
-    if (!root.aclib || typeof root.aclib.runBanner !== "function") return;
-
-    slot.setAttribute("data-adcash-started", "true");
-    slot.setAttribute("data-ad-request-started", "true");
-    slot.hidden = false;
-
+    var zoneId = config && config.enabled === true && config.zones ? String(config.zones[ZONA] || "") : "";
+    if (iniciado || !noQuiz() || !/^\d+$/.test(zoneId) || !policy ||
+        !policy.podeMostrar(POSICAO) || !root.aclib || typeof root.aclib.runInPagePush !== "function") return;
     try {
-      // O AdCash procura o contentor pelo elemento pai do script que chama
-      // runBanner(). Executar a etiqueta dentro do próprio slot segue o
-      // código oficial e evita depender de uma opção renderIn não documentada.
-      var etiqueta = root.document.createElement("script");
-      etiqueta.type = "text/javascript";
-      etiqueta.text = "window.aclib.runBanner({ zoneId: " + JSON.stringify(zoneId) + " });";
-      slot.appendChild(etiqueta);
+      iniciado = true;
+      root.aclib.runInPagePush({ zoneId: zoneId, maxAds: 2 });
     } catch (error) {
-      slot.removeAttribute("data-adcash-started");
-      slot.removeAttribute("data-ad-request-started");
-      var placeholder = slot.querySelector("[data-ad-placeholder]");
-      if (placeholder) placeholder.hidden = false;
-      slot.hidden = false;
-      if (root.console && typeof root.console.error === "function") {
-        root.console.error("Falha ao iniciar o anúncio AdCash do Quiz de Sinais:", error);
-      }
-      return;
+      iniciado = false;
+      if (root.console && typeof root.console.error === "function") root.console.error("Falha ao iniciar o In-Page Push AdCash do Quiz de Sinais:", error);
     }
-
-    root.setTimeout(function () {
-      if (!temCriativo(slot)) {
-        slot.removeAttribute("data-ad-request-started");
-        slot.removeAttribute("data-adcash-started");
-        var placeholder = slot.querySelector("[data-ad-placeholder]");
-        if (placeholder) placeholder.hidden = false;
-        slot.hidden = false;
-      }
-    }, LIMITE_ESPERA_MS);
   }
-
-  function observarCriativo() {
-    if (observer || !root.MutationObserver || !root.document.body) return;
-    observer = new root.MutationObserver(function () {
-      var slot = root.document.getElementById("publicidade-quiz-sinais-superior");
-      if (slot && temCriativo(slot)) {
-        slot.setAttribute("data-ad-filled", "true");
-        slot.removeAttribute("data-ad-request-started");
-        slot.hidden = false;
-      }
-      actualizar();
-    });
-    observer.observe(root.document.body, { childList: true, subtree: true });
-  }
-
   function iniciar() {
-    observarCriativo();
     actualizar();
     root.document.addEventListener("estrada:ad-policy-updated", actualizar);
+    root.addEventListener("hashchange", actualizar);
     var biblioteca = root.document.getElementById("aclib");
     if (biblioteca) biblioteca.addEventListener("load", actualizar);
   }
-
-  if (root.document.readyState === "loading") {
-    root.document.addEventListener("DOMContentLoaded", iniciar, { once: true });
-  } else {
-    iniciar();
-  }
+  if (root.document.readyState === "loading") root.document.addEventListener("DOMContentLoaded", iniciar, { once: true });
+  else iniciar();
 })(window);
