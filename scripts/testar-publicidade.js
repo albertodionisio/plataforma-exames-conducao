@@ -59,7 +59,7 @@ assert.match(adcash, /var POSICAO = "catalogo-inferior"/, "a zona deve ficar no 
 assert.match(adcash, /catalogo-inferior-250x250/, "o catálogo deve usar a zona Display 250x250 inferior");
 assert.match(adcash, /placeholder\.hidden = false/, "a ausência de criativo deve restaurar o quadro ilustrativo");
 assert.doesNotMatch(adcash, /slot\.hidden = true/, "o adaptador não deve ocultar o espaço do catálogo por falta de criativo");
-assert.match(adcash, /root\.aclib\.runBanner\(/, "a integração deve chamar directamente o método oficial Display");
+assert.match(adcash, /window\.aclib\.runBanner/, "a integração deve chamar directamente o método oficial Display");
 assert.match(adcash, /etiqueta\.text\s*=.*aclib\.runBanner/, "a etiqueta oficial deve ser executada dentro do contentor do catálogo");
 assert.match(adcash, /slot\.appendChild\(etiqueta\)/, "o script da etiqueta deve ter o slot como elemento pai");
 assert.doesNotMatch(adcash, /renderIn:/, "não deve depender de uma opção renderIn não documentada");
