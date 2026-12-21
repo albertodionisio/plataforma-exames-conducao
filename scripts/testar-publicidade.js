@@ -60,7 +60,9 @@ assert.match(adcash, /Sem criativo, o quadro de 728x90 deve permanecer visível/
 assert.match(adcash, /placeholder\.hidden = false/, "a ausência de criativo deve restaurar o quadro ilustrativo");
 assert.doesNotMatch(adcash, /slot\.hidden = true/, "o adaptador não deve ocultar o espaço do catálogo por falta de criativo");
 assert.match(adcash, /root\.aclib\.runBanner\(/, "a integração deve chamar directamente o método oficial Display");
-assert.match(adcash, /renderIn:\s*"#publicidade-catalogo-superior"/, "o anúncio do catálogo deve ser direccionado para o seu contentor");
+assert.match(adcash, /etiqueta\.text\s*=.*aclib\.runBanner/, "a etiqueta oficial deve ser executada dentro do contentor do catálogo");
+assert.match(adcash, /slot\.appendChild\(etiqueta\)/, "o script da etiqueta deve ter o slot como elemento pai");
+assert.doesNotMatch(adcash, /renderIn:/, "não deve depender de uma opção renderIn não documentada");
 assert.equal(policy.posicoes["catalogo-superior"], "display-728x90", "o primeiro anúncio do catálogo deve reservar o formato 728x90");
 assert.equal(policy.posicoes["codigo-estrada-cabecalho"], "display-728x90", "o Código da Estrada deve reservar o formato 728x90");
 assert.equal(policy.posicoes["sinais-transito-cabecalho"], "display-728x90", "os Sinais de Trânsito devem reservar o formato 728x90");
@@ -80,7 +82,9 @@ assert.match(adcashQuiz, /var POSICAO = "quiz-sinais-superior"/, "a segunda zona
 assert.match(adcashQuiz, /root\.aclib\.runBanner\(/, "a segunda zona deve chamar directamente o método oficial Display");
 assert.match(adcashQuiz, /placeholder\.hidden = false/, "o Quiz deve manter o espaço reservado quando o anúncio falha");
 assert.doesNotMatch(adcashQuiz, /slot\.hidden = true/, "o Quiz não deve esconder o espaço por falta de criativo");
-assert.match(adcashQuiz, /renderIn:\s*"#publicidade-quiz-sinais-superior"/, "o anúncio do Quiz deve ser direccionado para o seu contentor");
+assert.match(adcashQuiz, /etiqueta\.text\s*=.*aclib\.runBanner/, "a etiqueta oficial do Quiz deve ser executada dentro do seu contentor");
+assert.match(adcashQuiz, /slot\.appendChild\(etiqueta\)/, "o script da etiqueta do Quiz deve ter o slot como elemento pai");
+assert.doesNotMatch(adcashQuiz, /renderIn:/, "o Quiz não deve depender de uma opção renderIn não documentada");
 const configAds = fs.readFileSync("public/adcash-config.js", "utf8");
 const buildAds = fs.readFileSync("scripts/build-publicidade.js", "utf8");
 assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
