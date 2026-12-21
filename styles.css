@@ -1093,3 +1093,8 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
 .admin-owner-card-chip i:nth-child(6){right:0;bottom:0;width:33%;height:50%;border-radius:0 0 8px 0}
 .admin-owner-card-mark{color:rgba(255,255,255,.72)}
 .admin-owner-card-note{border-top-color:rgba(224,195,123,.2)}
+
+/* Proporção do chip físico no cartão de referência */
+.admin-owner-card-chip{width:60px;height:48px;margin-top:10px;margin-bottom:7px;border-radius:11px}
+.admin-owner-card-chip:before{top:-27px;width:25px;height:15px}
+.admin-owner-card-chip:after{left:calc(100% + 15px);top:9px;font-size:26px;letter-spacing:-8px}
