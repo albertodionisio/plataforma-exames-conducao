@@ -10,6 +10,10 @@
       "destination": "https://plataforma-exames-conducao.firebaseapp.com/__/firebase/:path*"
     },
     {
+      "source": "/vendor/firebase/:path*",
+      "destination": "https://cdn.jsdelivr.net/npm/firebase@13.3.0/:path*"
+    },
+    {
       "source": "/.well-known/assetlinks.json",
       "destination": "/public/well-known/assetlinks.json"
     },
@@ -35,6 +39,19 @@
     }
   ],
   "headers": [
+    {
+      "source": "/vendor/firebase/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, s-maxage=31536000, immutable"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
     {
       "source": "/vendor/pdfjs-fallback/(.*)",
       "headers": [
