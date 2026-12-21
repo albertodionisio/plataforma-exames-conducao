@@ -1076,3 +1076,20 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
 .admin-owner-card-footer strong{font-size:.69rem;font-weight:700;letter-spacing:.075em;color:#fff}
 .admin-owner-card-note{margin:0;padding-top:10px;border-top:1px solid rgba(255,255,255,.15);font-size:.53rem;font-weight:650;letter-spacing:.12em;color:rgba(255,255,255,.58)}
 @media(max-width:700px){.admin-owner-card{min-height:205px;gap:15px;margin:14px 0 18px;padding:19px 18px;border-radius:16px}.admin-owner-card-balance strong{font-size:1.15rem}.admin-owner-card-footer strong{font-size:.62rem}.admin-owner-card-mark{font-size:.52rem}}
+
+/* Referência do chip físico: cartão azul-marinho, chip dourado e contactless */
+.admin-owner-card{background:radial-gradient(ellipse at 82% 10%,rgba(75,105,174,.22),transparent 36%),linear-gradient(128deg,#1b2e68 0%,#142657 58%,#0d1b43 100%);box-shadow:0 14px 32px rgba(13,27,67,.24)}
+.admin-owner-card:before,.admin-owner-card:after{border-color:rgba(207,183,117,.13)}
+.admin-owner-card-brand{color:#fff}
+.admin-owner-card-chip{position:relative;display:block;width:50px;height:40px;margin-top:8px;margin-bottom:5px;overflow:visible;border:1px solid #b98c36;border-radius:10px;background:linear-gradient(135deg,#fff0b0 0%,#d7ad4c 23%,#f8df8a 48%,#b98325 76%,#f5d77e 100%);box-shadow:inset 0 0 0 1px rgba(255,247,205,.7),inset 0 -3px 6px rgba(105,70,15,.24),0 3px 8px rgba(0,0,0,.2)}
+.admin-owner-card-chip:before{content:"";position:absolute;left:50%;top:-23px;width:22px;height:13px;transform:translateX(-50%);background:linear-gradient(145deg,#fff0a7,#c99a3c 60%,#f8df8b);clip-path:polygon(0 75%,50% 0,100% 75%,91% 100%,50% 34%,9% 100%)}
+.admin-owner-card-chip:after{content:"))))";position:absolute;left:calc(100% + 13px);top:7px;color:#e8c66d;font-family:Arial,sans-serif;font-size:23px;font-weight:700;letter-spacing:-7px;line-height:1;transform:scaleX(.82)}
+.admin-owner-card-chip i{position:absolute;display:block;border:1px solid rgba(126,88,24,.75);background:linear-gradient(135deg,rgba(255,240,174,.18),rgba(174,123,33,.08));box-shadow:inset 0 0 0 1px rgba(255,244,193,.2)}
+.admin-owner-card-chip i:nth-child(1){left:0;top:0;width:33%;height:50%;border-radius:8px 0 0 0}
+.admin-owner-card-chip i:nth-child(2){left:33%;top:0;width:34%;height:50%;border-radius:0}
+.admin-owner-card-chip i:nth-child(3){right:0;top:0;width:33%;height:50%;border-radius:0 8px 0 0}
+.admin-owner-card-chip i:nth-child(4){left:0;bottom:0;width:33%;height:50%;border-radius:0 0 0 8px}
+.admin-owner-card-chip i:nth-child(5){left:33%;bottom:0;width:34%;height:50%}
+.admin-owner-card-chip i:nth-child(6){right:0;bottom:0;width:33%;height:50%;border-radius:0 0 8px 0}
+.admin-owner-card-mark{color:rgba(255,255,255,.72)}
+.admin-owner-card-note{border-top-color:rgba(224,195,123,.2)}
