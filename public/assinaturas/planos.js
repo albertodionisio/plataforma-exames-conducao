@@ -427,7 +427,6 @@
       cartao.appendChild(lista);
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
-      // O terceiro cartão é Semanal Completo; o anúncio fica antes dos planos mensais.
 
     });
 
@@ -448,9 +447,6 @@
   }
 
   window.renderizarPlanosEstrada = renderizar;
-  window.addEventListener("estrada:ad-policy-updated", function () {
-    if (document.getElementById("assinaturas-app")) renderizar();
-  });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderizar);
   else renderizar();
 })();
