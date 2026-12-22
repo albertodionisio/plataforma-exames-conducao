@@ -50,5 +50,3 @@
 @media(min-width:620px){.quiz-opcoes{grid-template-columns:1fr 1fr}.quiz-figura{min-height:220px}.quiz-cartao{padding:26px}}
 @media(max-width:600px){.quiz-sinais{padding-bottom:22px}.quiz-progresso{font-size:.78rem}.quiz-figura{min-height:170px}.quiz-figura img{max-height:230px}.quiz-estatisticas span{font-size:.74rem}}
 
-/* PUB-002 — o espaço acompanha o formato sem margens extra desnecessárias. */
-.quiz-sinais .ad-slot,.quiz-em-curso .ad-slot{margin:12px auto}
