@@ -45,14 +45,11 @@ Captura enviada pelo dono (Borja) como comprovativo da configuração do início
 - O repositório é público. Na parte visível da captura **não aparece o segredo do cliente** (client secret). O ID do cliente aparece no cabeçalho; é um identificador público das aplicações web e não é um segredo.
 - A captura mostra a configuração, não prova que o início de sessão com Google funcione nesses domínios. O próprio ecrã avisa que as alterações podem levar de cinco minutos a algumas horas a entrar em vigor.
 
-## Adcash: zona de anúncio 728x90 criada (2026-12-21)
 
-Duas capturas enviadas pelo dono (Borja) como comprovativo de que foi criada uma zona de anúncios na **Adcash** (o rodapé do painel diz «© Adcash 2026»). Hora do painel: cerca das 11:52 (CET).
+
 
 | Ficheiro | O que mostra |
 |---|---|
-| `2026-12-21_adcash_zona-728x90-lista-de-zonas.png` | Lista de zonas. Website com o ID **1680922** e o endereço `https://estrada-jb.onrender.com`. Uma zona, ID **12583186**, tipo «Standard script», formato **Display 728x90**, criada em 2026-12-21 às 11:42:03. |
-| `2026-12-21_adcash_zona-728x90-codigo-da-etiqueta.png` | Instruções da zona 12583186. **Passo 1:** colocar a biblioteca `aclib.js` (servida por `acscdn.com`) no `<head>`, o mais acima possível. **Passo 2:** colocar `aclib.runBanner({ zoneId: '12583186' })` dentro de um `<div>`, no sítio onde o anúncio deve aparecer. Os anúncios de display aparecem dentro do elemento pai do script que chama `runBanner`. |
 
 - O ID da zona e o código da etiqueta são públicos por natureza: ficam no HTML de qualquer site que mostre o anúncio. Não são chaves nem palavras-passe. As capturas não mostram e-mails nem dados de pagamento.
 - O endereço registado aqui é `estrada-jb.onrender.com` (ID 1680922). A captura de 19/12 acima mostra outro registo, para `plataforma-exames-conducao.vercel.app` (ID 1680376). São **dois websites diferentes** na rede de anúncios. A captura de 19/12 não mostra o nome da rede; o painel parece o mesmo, mas isso é uma dedução.
