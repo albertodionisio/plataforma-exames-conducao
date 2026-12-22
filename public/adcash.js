@@ -21,7 +21,7 @@
     var policy = root.ESTRADA_PUBLICIDADE;
     var config = root.ESTRADA_ADS_CONFIG;
     var zoneId = config && config.enabled === true && config.zones
-      ? String(config.zones["catalogo-inferior-250x250"] || "")
+      ? String(config.zones["catalogo-inferior-300x250"] || "")
       : "";
     if (!/^\d+$/.test(zoneId) || !policy || !policy.podeMostrar(POSICAO)) return;
 
@@ -34,10 +34,7 @@
     slot.hidden = false;
 
     try {
-      root.aclib.runBanner({
-        zoneId: zoneId,
-        renderIn: SELETOR
-      });
+      root.aclib.runBanner({ zoneId: zoneId, renderIn: SELETOR });
     } catch (error) {
       restaurarMarcador(slot);
       if (root.console && root.console.error) {
