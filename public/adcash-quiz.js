@@ -1,7 +1,7 @@
 (function (root) {
   "use strict";
   var POSICOES = ["quiz-configuracao-inferior", "quiz-resultado-inferior"];
-  var ZONA = "quiz-inferior-250x250";
+  var ZONA = "quiz-inferior-300x250";
   var LIMITE_ESPERA_MS = 12000;
   var iniciados = Object.create(null);
 
@@ -50,11 +50,7 @@
         slot.setAttribute("data-adcash-started", "true");
         slot.setAttribute("data-ad-request-started", "true");
         slot.hidden = false;
-
-        root.aclib.runBanner({
-          zoneId: zoneId,
-          renderIn: seletor
-        });
+        root.aclib.runBanner({ zoneId: zoneId, renderIn: seletor });
 
         root.setTimeout(function () {
           if (!temCriativo(slot)) restaurarMarcador(slot, posicion);
