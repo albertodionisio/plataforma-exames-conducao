@@ -63,8 +63,6 @@ for (const attrs of fontesScript) {
   if (src[1] === "https://accounts.google.com/gsi/client") {
     assert.ok(attrs.includes("async"), "Google Identity Services deve continuar assíncrono");
     assert.ok(attrs.includes("defer"), "Google Identity Services deve manter defer");
-  } else if (src[1] === "https://acscdn.com/script/aclib.js") {
-    assert.ok(attrs.includes("async"), "a biblioteca publicitária AdCash deve continuar assíncrona para não bloquear a abertura");
   } else {
     assert.ok(attrs.includes("defer"), "script externo deve usar defer: " + src[1]);
     assert.ok(!attrs.includes("async"), "não usar async em scripts cuja ordem de dependência deve ser preservada: " + src[1]);
