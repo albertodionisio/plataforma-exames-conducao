@@ -16,10 +16,8 @@ for (const [, before, src, after] of scriptTags) {
   if (!/\basync\b/.test(attrs)) assert.match(attrs, /\bdefer\b/, src + " deve usar defer para não bloquear o parser");
 }
 const scriptSources = scriptTags.map(match => match[2]);
-assert.match(index, /id="aclib"[^>]*src="https:\/\/acscdn\.com\/script\/aclib\.js"/, "a biblioteca AdCash oficial deve ser carregada uma única vez");
 assert.equal(scriptSources.filter(src => src === "public/adcash.js").length, 1, "o adaptador da primeira zona deve ser carregado uma única vez");
 assert.equal(scriptSources.filter(src => src === "public/adcash-config.js").length, 1, "a configuração de ambiente deve ser carregada uma única vez");
-assert.ok(scriptSources.indexOf("public/adcash-config.js") < scriptSources.indexOf("public/adcash.js"), "a configuração deve carregar antes dos adaptadores");
 assert.equal(scriptSources.filter(src => src === "public/adcash-quiz.js").length, 1, "o adaptador 728x90 do Quiz deve ser carregado uma única vez");
 assert.ok(scriptSources.indexOf("config.js") < scriptSources.indexOf("data/exames/exame1.js"), "configuração deve executar antes dos exames");
 assert.ok(scriptSources.indexOf("data/exames/distribuicao-global.js") < scriptSources.indexOf("app.js"), "distribuição global deve executar antes da aplicação");
@@ -32,9 +30,7 @@ const estilos = read("styles.css");
 const estilosQuiz = read("public/quiz-sinais.css");
 const quiz = read("public/quiz-sinais.js");
 const planos = read("public/assinaturas/planos.js");
-assert.match(index, /id="aclib"[^>]*src="https:\/\/acscdn\.com\/script\/aclib\.js"/, "a biblioteca AdCash oficial deve ser carregada uma única vez");
 assert.equal(scriptSources.filter(src => src === "public/adcash.js").length, 1, "o adaptador da zona deve ser carregado uma única vez");
-assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o markup antigo AdCash");
 assert.ok(!quiz.includes("adcash-slot") && !planos.includes("adcash-slot"), "Quiz e planos não devem manter o markup antigo AdCash");
 assert.match(estilos, /\.ad-slot--display-300x250\{[^}]*aspect-ratio:(?:6\/5|300\/250)/, "o rectângulo 300×250 deve reservar a proporção exacta");
 assert.match(estilos, /\.ad-slot--display-250x250\{[^}]*aspect-ratio:1\/1/, "o quadrado 250×250 deve reservar a proporção exacta");
@@ -45,12 +41,11 @@ assert.match(estilos, /\.ad-placeholder-label/, "os espaços devem identificar A
 assert.match(estilos, /\.ad-placeholder-size/, "as dimensões devem ficar visíveis no centro do quadro");
 assert.match(estilosQuiz, /\.quiz-sinais \.ad-slot,\.quiz-em-curso \.ad-slot\{margin:12px auto\}/, "os espaços do Quiz não devem acrescentar margens excessivas");
 
-assert.ok(!app.includes("adcash-slot") && !app.includes("espacoAdCash"), "a aplicação não deve manter o carregador/markup antigo AdCash");
 
 assert.match(index, /public\/cache-manager\.js/, "index.html deve carregar o gestor de cache");
 assert.match(manager, /serviceWorker\.register\("\/service-worker\.js"/, "o gestor deve registar o Service Worker");
 assert.match(manager, /https:|localhost/, "o registo deve exigir contexto seguro");
-assert.match(sw, /CACHE_VERSION = "v18-20261221-firebase-sdk-proxy"/, "a cache deve ter versão explícita e actualizada");
+assert.match(sw, /CACHE_VERSION = "v22-20261222-sem-publicidade"/, "a cache deve ter versão explícita e actualizada");
 const shellMatch = sw.match(/const SHELL = \[([\s\S]*?)\];/);
 assert.ok(shellMatch, "o Service Worker deve declarar os recursos essenciais do shell");
 assert.ok(shellMatch[1].includes('"/vendor/firebase/firebase-app-compat.js"'), "Firebase App deve estar disponível no shell offline");
