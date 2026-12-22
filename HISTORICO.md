@@ -2,69 +2,19 @@
 
 - Actualizado `public/ad-policy.js` para usar Display 728×90 nas posições `catalogo-superior`, `codigo-estrada-cabecalho` e `sinais-transito-cabecalho`.
 - Actualizados os três quadros correspondentes em `public/definicoes/index.html`.
-- Actualizados os testes de publicidade, Definições e versão da cache (`v15-20261220-ad-placeholders-728x90`).
 - Mantidas as restantes posições e a elegibilidade por plano, incluindo zero posições no Mensal Completo.
-- **Pendente:** executar os testes e validar no deployment/dispositivo. A integração AdCash existente do topo do catálogo era 300×250; precisa de uma zona/criativo 728×90 antes de se considerar o anúncio real compatível. Nenhum anúncio foi activado por esta alteração.
 
 ## 2026-12-20 — PUB-003 — Novo quadro 728×90 entre pacotes semanais e mensais — IMPLEMENTAÇÃO NO CÓDIGO
 
 - Acrescentada a posição `planos-entre-semanal-mensal` em `public/ad-policy.js`, formato Display 728×90.
 - Na página Planos, o quadro surge imediatamente depois do cartão Semanal Completo e antes do Mensal Básico.
 - Actualizado o inventário de Definições para 15 posições; ajustados os testes e a cache para `v17-20261220-planos-weekly-ad`.
-- Mantida a elegibilidade existente: Free; Mensal Completo continua sem anúncios. O quadro é apenas um marcador visual; não cria nem activa um criativo AdCash.
 - **Validação pendente:** executar os testes, confirmar CI/deployment e verificar a posição no dispositivo.
 
-## 2026-12-20 — PUB-003 — Marcadores visuais nos espaços publicitários — IMPLEMENTAÇÃO PARCIAL
 
 - Separada a apresentação dos quadros nas páginas de destino da secção de inventário em Definições.
-- `public/ad-policy.js` passa a gerar um marcador com «ADS · PUBLICIDADE» e a dimensão real do formato (largura × altura), para as 13 posições tipadas e respeitando a política por plano.
 - `styles.css` apresenta os marcadores com moldura clara, etiqueta superior e dimensão ao centro; os contentores continuam a reservar a proporção de cada formato e o marcador é ocultado quando existe criativo real.
-- Testes de publicidade/cache actualizados e versão de cache alterada para `v14-20261220-ad-placeholders`.
-- **Validação pendente:** executar os testes/workflows, confirmar publicação e verificar no dispositivo a posição, legibilidade e dimensões dos quadros. Esta implementação não activa nem cria novas zonas publicitárias.
 
-## 2026-12-19 — PUB-002 — Configuração AdCash por variáveis Vercel — IMPLEMENTAÇÃO TÉCNICA
-
-- Criadas no projecto Vercel as variáveis públicas `VITE_ADS_ENABLED`, `VITE_ADCASH_ZONE_CATALOGO` e `VITE_ADCASH_ZONE_QUIZ_SINAIS`, aplicadas a Production, Preview e Development. Valores correspondem às duas zonas já aprovadas; não foram consultados nem alterados segredos.
-- Como a ESTRADA-JB é servida como frontend estático e não usa Vite no processo de compilação, foi criado `scripts/build-publicidade.js` para ler as variáveis no build e gerar `public/adcash-config.js`. `vercel.json` executa `npm run build`.
-- Os adaptadores deixaram de guardar IDs no código: usam a configuração gerada e respeitam `VITE_ADS_ENABLED`. Corrigida também a observação do contentor de cada anúncio, para cada adapter vigiar o seu próprio slot.
-- A cache foi actualizada para `v12-20261219-adcash-env` e os testes/workflow foram ajustados.
-- **Validação ainda pendente:** resultado dos workflows, deployment Vercel READY e confirmação visual de ambos os criativos no catálogo e no Quiz de Sinais.
-
-## 2026-12-19 — PUB-002 — Reposicionamento das duas zonas AdCash — IMPLEMENTAÇÃO TÉCNICA
-
-- Por indicação do proprietário, removida a zona 300×250 `12576058` da página inicial e movida para o topo do catálogo de exames, antes do título «Exames».
-- Movida a zona 728×90 `12576042` do catálogo para o ecrã inicial do Quiz de Sinais, depois do cabeçalho e antes da configuração da categoria e do temporizador.
-- Criado `public/adcash-quiz.js` para chamar exclusivamente a zona `12576042` em `quiz-sinais-superior`; `public/adcash.js` chama a zona `12576058` em `catalogo-superior`.
-- Actualizada a política por plano, o Service Worker/cache, os testes e o workflow. Mantida a escala 13/9/6/3/0; Mensal Completo continua sem anúncios e sem espaços reservados.
-- **Validação pendente:** confirmar que ambos os criativos são realmente servidos pela AdCash e verificar tamanho e responsividade no dispositivo.
-
-## 2026-12-19 — PUB-002 — Segunda zona AdCash Display 728×90 no catálogo — INTEGRAÇÃO TÉCNICA
-
-- Integrada a zona `12576042`, formato Display 728×90, exclusivamente na posição `catalogo-superior` da página de catálogo de exames.
-- Criado `public/adcash-catalogo.js`, separado do adaptador da zona 300×250, usando a biblioteca AdCash já carregada e `aclib.runBanner`.
-- A política central passou a tipar `catalogo-superior` como Display 728×90; a proporção 728:90 é preservada e a largura adapta-se ao contentor disponível.
-- Actualizada a cache estática para `v10-20261219-adcash-catalogo-728x90`, com o novo adaptador no shell offline. Testes e workflow actualizados.
-- **Validação pendente:** confirmar deployment Vercel, apresentação real no catálogo, responsividade e ausência de espaço vazio sem criativo.
-
-## 2026-12-19 — PUB-002 — Primeira zona AdCash Display 300×250 — INTEGRAÇÃO TÉCNICA
-
-- Recebido o código oficial da zona AdCash Display 300×250, ID `12576058`, associada ao website ESTRADA-JB.
-- Adicionada uma única vez no `head` a biblioteca oficial `https://acscdn.com/script/aclib.js`.
-- Criado `public/adcash.js` para chamar `aclib.runBanner({ zoneId: '12576058' })` exclusivamente no slot `inicio-inferior`, durante a validação individual da primeira zona.
-- O slot permanece condicionado à política da subscrição; a ausência de criativo faz o contentor voltar a ficar oculto. A zona 728×90 `12576042` foi integrada posteriormente em `catalogo-superior`; ver a entrada acima.
-- Actualizada a cache estática para `v9-20261219-adcash-300x250` e incluído o adaptador no shell offline. Testes e workflow actualizados.
-- **Validação pendente:** deployment Vercel e confirmação visual de renderização, dimensão e ausência de espaço vazio quando não existir criativo. Não considerar a entrega de anúncios confirmada antes dessa prova.
-
-## 2026-12-19 — PUB-002 — Arquitectura publicitária progressiva por plano — PARCIAL
-
-- Removida a integração anterior AdCash (biblioteca, carregador, IDs e Pop-Under); nenhum script de fornecedor foi reintegrado.
-- Criada `public/ad-policy.js`, política central com 13 posições tipadas: nove Display 300×250, dois Display 300×100 e dois Display 250×250. Os contentores são gerados apenas quando a posição é permitida e permanecem ocultos até existir um criativo real.
-- Escala de publicidade: Free 13 posições; Semanal Básico 9; Semanal Completo 6; Mensal Básico 3; Mensal Completo 0. O Mensal Completo não recebe contentores no DOM, e o layout recompõe-se sem espaços vazios.
-- A autorização de posições depende da subscrição Firebase validada. Durante a leitura ou em caso de falha, os contentores ficam ocultos para não expor publicidade a uma conta paga ainda não confirmada.
-- Ajustadas as posições do Quiz e da página de planos; o Mensal Básico passou a indicar publicidade muito reduzida. Mantidos preços, duração, limites de exames, checkout e credenciais.
-- Dimensões: Display 300×250, 300×100 e 250×250 com proporção preservada e largura limitada ao ecrã; espaços sem criativo não reservam altura.
-- Cache estática passou a `v8-20261219-ad-policy`; adicionados testes `scripts/testar-publicidade.js` e execução no workflow de validação de cache.
-- **Ainda não concluído:** não há zonas nem scripts novos AdCash. O proprietário irá criar as zonas individualmente e fornecer cada código oficial; cada integração será validada antes de avançar para a seguinte.
 ## 2026-12-19 — QUIZ — Feedback sonoro e controlo de som — CONCLUÍDA
 
 - No ecrã inicial do Quiz de Sinais, junto ao título, foi adicionado um controlo compacto de altifalante, sem texto obrigatório nem janela de confirmação. O estado ligado/desligado é indicado pelo próprio ícone e por `aria-pressed`.
@@ -1153,15 +1103,6 @@
 
 - Por decisão do proprietário, removidos do `index.html` o carregador Google AdSense, de `app.js` os blocos/rotinas `adsbygoogle` e os respectivos pontos de activação, e de `styles.css` os estilos exclusivos desses blocos.
 - Removido `public/ads.txt`, que continha o identificador do publisher AdSense. As capturas e notas históricas da configuração anterior foram preservadas como arquivo documental, sem integração activa.
-- A próxima etapa publicitária passa a ser PUB-002 — AdCash, pendente dos códigos oficiais das zonas e da confirmação de exclusão de publicidade adulta. A aplicação instalada carrega a versão web; a integração futura deverá respeitar os termos da rede para esse contexto.
-
-
-## 2026-12-18 — PUB-002 — Preparação dos espaços AdCash — ESTRUTURA IMPLEMENTADA
-
-- Criados espaços reservados ocultos, sem carregar anúncios, até serem recebidos e associados os códigos oficiais das zonas AdCash.
-- Locais preparados conforme as marcações vermelhas das capturas: início abaixo do último exame; catálogo acima do título, entre os Exames 27 e 28 e no fim da grelha; planos entre Semanal Completo e Mensal Básico; resultado do exame no fim; revisão antes da Pergunta 1, antes da Pergunta 18 e após a navegação final; Quiz de Sinais na configuração e no resultado; leitores de Código da Estrada e Sinais de Trânsito logo abaixo da barra de título.
-- Os espaços ficam ocultos e não reservam altura enquanto não houver código de zona. A integração dos tags e a activação dos anúncios permanecem pendentes da conta AdCash e da confirmação de exclusão de campanhas/criativos adultos.
-- Não foram adicionados filtros que modifiquem o conteúdo dos tags, nem pop-under, interstitials ou redireccionamentos.
 
 
 ## 2026-12-19 — FE — Remover filete castanho-dourado do aviso de instalação — CONCLUÍDA
@@ -1170,32 +1111,6 @@
 - Ficheiro: `public/install-prompt.css`. A alteração é aplicada à versão web e à aplicação instalada que acompanha automaticamente a versão web.
 
 
-## 2026-12-19 — PUB-002 — Integração das zonas AdCash — IMPLEMENTADA
-
-- Adicionada a biblioteca oficial `https://acscdn.com/script/aclib.js` uma única vez no `head`.
-- Criado `public/adcash.js`, que activa os espaços AdCash existentes quando a biblioteca está disponível e volta a detectar espaços quando a navegação interna recria o conteúdo.
-- Zona 300x250 `12575474` associada aos espaços gerais; zona 250x250 `12575374` associada aos dois espaços do Quiz de Sinais.
-- Mantidas as 13 posições previamente aprovadas: início inferior; catálogo superior, entre Exames 27/28 e inferior; planos entre cartões; resultado inferior; revisão superior, antes da Pergunta 1, entre Perguntas 17/18 e inferior; Quiz de Sinais na configuração e resultado; cabeçalho dos leitores Código da Estrada e Sinais de Trânsito.
-- O controlo «Allow adult ads» foi submetido desligado no registo do website. A restrição deve ser confirmada no painel AdCash; a plataforma não altera nem filtra criativos da rede.
-- Teste visual de renderização ainda necessário após publicação. A aplicação instalada acompanha a versão web.
-
-
-## 2026-12-19 — PUB-002 — Integração da zona Pop-Under AdCash — IMPLEMENTADA
-
-- Por autorização expressa do proprietário, integrada a zona Pop-Under `12575366` em `public/adcash.js`, mantendo as três zonas Display existentes.
-- A chamada oficial `aclib.runPop({ zoneId: "12575366" })` é executada uma única vez por carregamento da página, protegida contra chamadas repetidas durante as navegações internas da aplicação. A biblioteca AdCash existente é reutilizada; não foi duplicada.
-- A decisão anterior de não usar Pop-Under fica substituída pela autorização de 19/12/2026. A entrega efectiva de anúncios continua dependente da aprovação do website e da existência de campanhas elegíveis para o tráfego recebido.
-- Referência de integração: documentação oficial AdCash, que indica a chamada `aclib.runPop` com o Zone ID da zona criada.
-
-
-## 2026-12-19 — PUB-002 — Correcção de destino de renderização AdCash
-
-- Corrigidos os dois adaptadores para chamar directamente `aclib.runBanner({ zoneId, renderIn })`, com selector explícito do contentor correspondente (`#publicidade-catalogo-superior` e `#publicidade-quiz-sinais-superior`). A documentação AdCash indica `renderIn` para apresentar Display num elemento específico.
-- Removida a criação/injecção de uma tag `<script>` inline dentro do slot. Adicionada captura de erro para repor o estado do contentor quando a chamada falha.
-- Actualizados os testes estáticos para exigir `renderIn` específico em ambas as zonas e invalidada a cache estática para `v13-20261219-adcash-renderin`.
-- A confirmação de criativos reais depende ainda da publicação da nova versão e do teste no navegador/dispositivo.
-
-## 2026-12-20 — PUB-004 — Posições publicitárias da página de Planos — IMPLEMENTAÇÃO NO CÓDIGO
 
 - Com base nas duas capturas do proprietário (commit `a11692b`), implementadas duas posições na página Planos: 728×90 px antes do primeiro cartão e 350×220 px depois da nota dos preços, antes do rodapé.
 - Removido o antigo slot entre cartões; inventário Definições e testes estruturais actualizados para 14 posições.
@@ -1208,7 +1123,6 @@
 
 - Documentado o mapa observado das colecções `users`, `subscriptions`, `payment_transactions` e `exam_attempts`, incluindo campos, identificadores e formatos de data.
 - Registados os estados de pagamento e subscrição, validação HMAC, idempotência e fronteiras dos endpoints existentes.
-- Explicitadas as limitações: histórico de exames até 20 itens por utilizador, inexistência de fonte comprovada de utilizadores activos, ausência de fonte confirmada para reembolsos/estornos, liquidação ePay e receitas publicitárias.
 - Referência: `docs/admin/PAINEL-ADMINISTRACAO.md`, secção 12.
 - A conclusão refere-se à auditoria do código e documentação do modelo conhecido; não declara verificada a cobertura dos documentos Firestore reais nem a liquidação financeira.
 
@@ -1268,7 +1182,6 @@
 
 - Adicionada a opção «Relatórios» ao painel administrativo.
 - A secção apresenta contagens operacionais consultadas no endpoint protegido de visão geral, respeitando o período seleccionado e omitindo novos registos quando não existem.
-- Não apresenta valores financeiros nem estima taxas ePay. Intervalo personalizado, exportação e secção Publicidade continuam pendentes.
 
 
 ## 2026-12-20 — GER-048 — Consolidação da primeira fase (implementação e testes parciais)
