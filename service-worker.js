@@ -5,7 +5,7 @@
  * Never cache API, authentication, payment, Firestore or private responses.
  */
 const CACHE_PREFIX = "estrada-static-";
-const CACHE_VERSION = "v22-20261222-sem-publicidade";
+const CACHE_VERSION = "v23-20261222-limpo";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const SHELL = [
   "/",
