@@ -278,15 +278,6 @@
     }
   }
 
-  function inserirPublicidade(raiz, posicao, destino) {
-    if (!window.ESTRADA_PUBLICIDADE) return;
-    var html = window.ESTRADA_PUBLICIDADE.criarSlot(posicao);
-    if (!html) return;
-    var contentor = document.createElement("div");
-    contentor.innerHTML = html;
-    if (contentor.firstElementChild) (destino || raiz).appendChild(contentor.firstElementChild);
-  }
-
   function renderizar() {
     var raiz = document.getElementById("assinaturas-app");
     if (!raiz) return;
@@ -346,7 +337,6 @@
       else resumo.classList.add("assinaturas-resumo-aberto");
     });
     raiz.appendChild(resumo);
-    inserirPublicidade(raiz, "planos-superior");
 
     var formulario = elemento("form", "assinaturas-formulario");
     formulario.addEventListener("submit", function (evento) { evento.preventDefault(); });
@@ -438,7 +428,7 @@
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
       // O terceiro cartão é Semanal Completo; o anúncio fica antes dos planos mensais.
-      if (indice === 2) inserirPublicidade(raiz, "planos-entre-semanal-mensal", grupo);
+
     });
 
     raiz._estradaGrupoPlanos = grupo;
@@ -453,7 +443,7 @@
     formulario.appendChild(aviso);
     raiz.appendChild(formulario);
     raiz.appendChild(elemento("p", "assinaturas-nota", "Os preços e as condições apresentados correspondem aos planos actualmente definidos na ESTRADA-JB."));
-    inserirPublicidade(raiz, "planos-inferior");
+
     verificarRetornoPagamento(aviso);
   }
 
