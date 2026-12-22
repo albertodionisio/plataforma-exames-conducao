@@ -4,7 +4,6 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## DEF-008 — conclusão e actualização de Definições, Ajuda, Publicidade e Planos
 - Estado: EM CURSO — ChatGPT-1 — 2026-12-21 — correcções técnicas de conta, histórico e dimensões publicitárias integradas; resumo factual dos cinco pacotes acrescentado ao topo da página Planos; restantes etapas de DEF-008 em execução.
-- Parcial: Definições apresenta 15 quadros independentes, cada um com a sua localização e dimensão em píxeis (300×250, 728×90, 350×220, 300×100 ou 250×250), responsivos e identificados pela chave da política publicitária. Corrigida a informação desactualizada de autenticação e sincronização na secção Conta e segurança; corrigido o quadro do catálogo para Display 728×90; a zona AdCash compatível ainda precisa de configuração. «Validar definições» run 50645236856 e «Validar acompanhamento» run 50645236841 passaram no commit 35d97fd5. Falta concluir as restantes etapas e a validação visual no dispositivo. Em 20/12, a página Planos passou a ter três posições visuais: superior 728×90 antes do cartão Free; novo quadro 728×90 depois dos dois pacotes semanais e antes do Mensal Básico; e inferior 350×220 depois da nota dos preços, antes do rodapé. A elegibilidade mantém-se sujeita à política por plano e o Mensal Completo continua sem anúncios. Em 21/12, foi acrescentado no topo de Planos um resumo gerado directamente de `config.js`, com os cinco pacotes, preços, validade, intervalo de exames e política publicitária; CSS responsivo e teste estrutural actualizados nos commits `8db3bd0`, `dfe0ce5` e `aba3541`. «Validar exames» run `50755265291` terminou SUCCESS no commit `aba3541`, incluindo o teste do componente de assinaturas; permanece pendente apenas a validação visual no dispositivo. Ver `docs/definicoes/DEF-008.md`.
 - Detalhe e critérios: `docs/definicoes/PENDENTE.md` e `docs/definicoes/DEF-008.md`.
 - Inclui: revisão de conteúdos e políticas; Termos e Privacidade; botões/atalhos funcionais; formulário de feedback/reporte; secção de Publicidade com quadros vazios individuais (largura × altura em px) para cada posição realmente configurada, substituídos pelo criativo só após integração e renderização confirmadas; documentação dos pacotes no topo de Planos.
 - Executar por etapas e não marcar como activo qualquer anúncio, formulário ou documento sem confirmação funcional/factual. Não inventar preços, posições, benefícios ou afirmações legais.
@@ -33,21 +32,15 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Incluem: alternância de contas/cache, sincronização entre dispositivos, acesso e desempenho, apresentação visual e os dois testes ePay Sandbox (fluxo completo e retry/idempotência).
 - Estas verificações não são tarefas para executar agora nem bloqueiam a compilação. Não efectuar pagamentos Live nem alterar preços/credenciais.
 
-## PUB-002 — integração publicitária AdCash
-- Estado: IMPLEMENTAÇÃO NO CÓDIGO; confirmação dos criativos reais e validação visual pendentes.
-- Correcção aplicada em 19/12/2026: ambos os adaptadores chamam directamente `aclib.runBanner({ zoneId, renderIn })`, direccionando cada zona para o seu próprio contentor; removida a injecção dinâmica de um script inline. Erros de chamada são registados e libertam o slot para nova tentativa. A cache está na versão `v13-20261219-adcash-renderin`.
+
 - Estrutura actualizada: 15 posições tipadas — Display 728×90 no topo do catálogo e no Quiz, e 728×90 em cabeçalhos compatíveis; outras posições reservam 300×250, 250×250 ou 350×220 conforme o inventário. A dimensão é indicada no marcador e a proporção não é deformada.
 - Política: Free = 15 posições; Semanal Básico = 9; Semanal Completo = 6; Mensal Básico = 3; Mensal Completo = 0. O Mensal Completo não recebe sequer contentores publicitários no DOM, para que o conteúdo ocupe o espaço normalmente. O estado da subscrição é validado antes de autorizar posições; durante a validação ou falha de leitura, os espaços ficam ocultos.
-- A página inicial deixou de ter slot AdCash. O Mensal Completo continua sem contentores publicitários. Não reutilizar estes IDs noutras posições e não adicionar Pop-Under.
-- Correcção de formato concluída em 20/12/2026: catálogo superior alterado para Display 728×90; requer uma zona AdCash 728×90 própria em `VITE_ADCASH_ZONE_CATALOGO_728X90`. Não reutilizar o ID antigo 300×250. Quiz de Sinais mantém a zona Display 728×90 (`VITE_ADCASH_ZONE_QUIZ_SINAIS`). Os espaços sem zona compatível continuam como placeholders.
 
 ## PUB-003 — quadros visuais nos locais reservados a anúncios
 - Estado: IMPLEMENTADO NO CÓDIGO; testes automáticos aprovados; validação visual em produção pendente.
 - Objectivo: mostrar, nas próprias páginas e nos locais de inserção já definidos, um quadro ilustrativo que permita identificar visualmente cada espaço publicitário antes de existir criativo real.
 - Apresentação: etiqueta superior «ADS · PUBLICIDADE»; no centro, a dimensão correspondente, em píxeis (largura × altura); moldura clara discreta, consistente com os quadros identificadores já usados no conteúdo dos exames.
 - Formatos: 300×250, 728×90, 300×100 e 250×250, sempre ligados à posição própria. O marcador desaparece visualmente quando o criativo real ocupa o contentor.
-- Regras: manter posições e locais já definidos; não criar novas zonas AdCash nem mover anúncios; preservar elegibilidade por plano e ausência total de slots no Mensal Completo. A página Definições não substitui estes marcadores nas páginas de destino.
-- Implementação concluída em `public/ad-policy.js`, `styles.css`, `scripts/testar-publicidade.js`, `scripts/testar-cache.js` e `service-worker.js`; workflow próprio de publicidade e workflow de cache passaram. Falta validar visualmente os quadros nas páginas no deployment actual.
 
 ## GER-048 — Painel de Administração do proprietário
 
@@ -98,10 +91,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - **Dados financeiros:** taxa (`fee`) e líquido (`net_amount`) são guardados apenas quando devolvidos pela ePay; só são apresentados como totais do período quando todas as transacções pagas desse período têm o campo correspondente. O endpoint consulta `GET /balance`, normaliza aliases de saldo disponível, pendente/em maturação e em trânsito (incluindo campos em cêntimos) e guarda o último snapshot em `admin_financial_snapshots/epay_balance`, que o painel lê mesmo após recarregar. Não estima 8%.
 - **Limite conhecido:** pagamentos ePay sem referência ESTRADA-JB válida não são associados automaticamente; ficam identificados para investigação. A execução real autenticada ainda precisa de confirmar que a conta ePay devolve a listagem e o saldo no formato documentado. Não declarar reconciliação total antes dessa confirmação.
 - **Gráficos:** linhas de utilizadores, pagamentos, assinaturas/renovações e receita bruta estão implementadas com comparação entre períodos; ainda dependem da confirmação dos dados reais no painel.
-- **Publicidade:** os fallbacks do catálogo e do Quiz de Sinais mantêm os espaços reservados visíveis se o AdCash falhar. O catálogo passou a exigir um ID AdCash 728×90 próprio; o ID antigo 300×250 não é reutilizado. O Quiz mantém o ID 728×90. A política mantém 15/9/6/3/0 posições por plano e zero contentores no Mensal Completo.
 - **Painel:** a sincronização financeira está ligada à interface, mas o login do proprietário, a recusa de contas comuns, os endpoints com dados reais e a apresentação em telemóvel/computador continuam a exigir validação prática.
 
-- **Build publicitário:** `scripts/build-publicidade.js` lê as variáveis existentes `VITE_ADS_ENABLED`, `VITE_ADCASH_ZONE_CATALOGO_728X90` (728×90) e `VITE_ADCASH_ZONE_QUIZ_SINAIS` (728×90); a configuração é gerada no build. Foi criado workflow próprio para testar sintaxe, dimensões, elegibilidade e Mensal Completo sem anúncios.
 
 ## Estado de execução — 20/12/2026, após implementação financeira e publicidade
 
@@ -109,11 +100,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - CI mais recente observado: o workflow «Validar publicidade e planos» passou (sintaxe, dimensões, elegibilidade por plano e Mensal Completo sem anúncios). O workflow Firebase mais recente passou pelos testes de autorização administrativa, métricas financeiras, sincronização ePay, listagem/paginação, integração ePay e restantes testes sem chamadas externas; os emuladores ainda estavam a concluir na última consulta.
 - «Validar catálogo imediato»: uma execução anterior falhou apenas na auditoria estática do splash, por expectativa desactualizada (`position: static`); a expectativa foi corrigida para o layout actual (assinatura centrada na zona inferior). A nova execução ainda aguarda resultado.
 - **Publicação:** o último deployment Production READY observado é `cb5a10be8914c76845205e398421057e45913495` (URL de deployment `plataforma-exames-conducao-60dltldkd-jjb18.vercel.app`). A `main` actual contém alterações posteriores e ainda não tem deployment correspondente. A tentativa manual anterior foi recusada com HTTP 402 pelo limite diário de deployments; não alterar plano ou limites.
-- **Acção externa de publicidade:** só estão configuradas duas zonas reais (catálogo 728×90 e Quiz 728×90). As outras posições mantêm placeholders até existir uma zona AdCash do formato correspondente; não reutilizar IDs de formato diferente.
 - Permanecem pendentes: publicar a `main` actual quando a plataforma permitir; executar a sincronização autenticada da ePay e confirmar o saldo real; observar os criativos reais; testes manuais de login proprietário/conta comum e validação visual em telemóvel/computador.
 
 - **Saldo ePay:** a resposta é agora normalizada para reconhecer os aliases documentados de saldo disponível, valores pendentes/em maturação e valores em trânsito, incluindo variantes expressas em cêntimos. Assim, a interface não depende de um único nome de campo. A confirmação dos montantes reais continua dependente de uma resposta autenticada da conta ePay.
-- **Fallback publicitário:** tanto o catálogo como o Quiz de Sinais mantêm o quadro reservado visível quando o AdCash falha ou não entrega um criativo; não escondem a posição nem mostram um espaço em branco.
 
 - **Testes de gráficos:** criada a biblioteca pura `lib/admin-analytics.js` e o teste `scripts/testar-admin-analytics.js`, integrado no CI. Verifica séries independentes de assinaturas e pagamentos, contagem de renovações activadas, receita bruta, omissão de taxa/líquido parcial e tendência descendente quando o período actual tem zero registos.
 
@@ -122,5 +111,4 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## PUB-002 — alteração do primeiro espaço do catálogo (21/12/2026)
 - O espaço superior do catálogo de exames passa a Display 728×90 px, mantendo a mesma posição e as regras de elegibilidade por plano.
-- A configuração AdCash do catálogo passa a ler `VITE_ADCASH_ZONE_CATALOGO_728X90`. O ID antigo 300×250 não deve ser reutilizado; é necessária uma zona AdCash 728×90 própria.
 - Até a nova zona ser configurada no ambiente de build, o quadro 728×90 permanece visível como reserva; não declarar criativo real activo.
