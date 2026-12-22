@@ -173,8 +173,10 @@
       if (pedido !== subscriptionRequestId || !authUser || authUser.uid !== uidPedido) return subscriptionData;
       subscriptionData = null;
       subscriptionReady = true;
-      if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("", false);
-      console.warn("Não foi possível carregar a assinatura:", error && error.code);
+      // Fallback: uma falha na leitura da assinatura não deve esconder todos os espaços publicitários.
+      // O acesso aos exames continua protegido pela validação própria da subscrição.
+      if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true);
+      console.warn("Não foi possível carregar a assinatura; publicidade em modo Free:", error && error.code);
       return null;
     });
   }
