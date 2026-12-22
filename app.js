@@ -1655,7 +1655,6 @@ function pararRelogio() {
       "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>" +
       ;
     estado.Q.forEach(function (q, i) {
-      if (i === 17) h += ;
       var sel = estado.res.respostas[i], acertou = sel === q.correta;
       h += "<article class='card revisao-pergunta'><h2>Pergunta " + (i + 1) + "</h2>" +
         "<p>" + esc(q.enunciado) + "</p>";
