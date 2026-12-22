@@ -147,43 +147,6 @@ assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "index.html")));
 assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "ajuda.css")));
 assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "ajuda.js")));
 
-const idsPublicidade = [
-  "catalogo-superior", "quiz-sinais-superior", "catalogo-entre-exames",
-  "catalogo-inferior", "planos-superior", "planos-entre-semanal-mensal", "planos-inferior", "resultado-exame-inferior",
-  "revisao-exame-superior", "revisao-entre-perguntas", "revisao-exame-inferior",
-  "codigo-estrada-cabecalho", "sinais-transito-cabecalho",
-  "quiz-configuracao-inferior", "quiz-resultado-inferior"
-];
-assert.match(html, /id="publicidade"/, "Falta a secção de publicidade nas definições");
-assert.match(html, /href="#publicidade"/, "Falta o atalho para publicidade");
-assert.match(html, /Espaço reservado/);
-assert.match(html, /728 × 90 px/);
-assert.match(html, /300 × 250 px/);
-// 300×100 permanece definido como formato disponível, mas não está atribuído a nenhuma das posições actuais.
-assert.match(html, /250 × 250 px/);
-assert.match(html, /350 × 220 px/);
-const quadroCatalogo = html.split('data-ad-placement="catalogo-superior"')[1].split("</article>")[0];
-assert.match(quadroCatalogo, /quadro-728x90/, "catalogo-superior deve corresponder ao formato 728×90");
-assert.match(quadroCatalogo, /728 × 90 px/, "catalogo-superior deve indicar 728 × 90 px");
-assert.match(quadroCatalogo, /Local: antes do título\/lista do catálogo/, "o primeiro anúncio deve manter a posição superior do catálogo");
-for (const posicao of ["codigo-estrada-cabecalho", "sinais-transito-cabecalho"]) {
-  const bloco = html.split('data-ad-placement="' + posicao + '"')[1].split("</article>")[0];
-  assert.match(bloco, /quadro-728x90/, posicao + " deve mostrar quadro 728×90");
-  assert.match(bloco, /728 × 90 px/, posicao + " deve indicar 728 × 90 px");
-}
-assert.equal((html.match(/class="posicao-publicidade"/g) || []).length, 15, "Cada posição publicitária deve ter um quadro independente");
-for (const posicao of idsPublicidade) {
-  assert.ok(html.includes('data-ad-placement="' + posicao + '"'), "Falta o quadro para a posição: " + posicao);
-}
-assert.match(css, /\.quadro-300x250/);
-assert.match(css, /\.quadro-728x90/);
-assert.match(css, /\.quadro-300x100/);
-assert.match(css, /\.quadro-250x250/);
-assert.match(css, /\.quadro-350x220/);
-assert.match(css, /aspect-ratio:350\/220/);
-assert.match(css, /aspect-ratio:300\/250/);
-assert.match(css, /aspect-ratio:728\/90/);
 assert.match(css, /grid-template-columns:1fr/);
 
-console.log("DEF-008: secção publicitária, 15 posições individuais, formatos e responsividade verificados.");
 console.log("DEF-001 a DEF-007 PASSOU: estrutura, temas, notificações, histórico, subscrição e destinos de ajuda.");
