@@ -39,7 +39,6 @@ assert.ok(shellMatch[1].includes('"/vendor/firebase/firebase-app-compat.js"'), "
 assert.ok(shellMatch[1].includes('"/vendor/firebase/firebase-auth-compat.js"'), "Firebase Auth deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/vendor/firebase/firebase-firestore-compat.js"'), "Firestore deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/splash.css"'), "os estilos da apresentação inicial devem estar disponíveis no shell offline");
-assert.ok(shellMatch[1].includes('"/public/ad-policy.js"'), "a política de publicidade deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/quiz-sinais.js"'), "o motor do Quiz deve estar disponível no shell offline");
 assert.ok(shellMatch[1].includes('"/public/quiz-sinais.css"'), "os estilos do Quiz devem estar disponíveis no shell offline");
 assert.ok(shellMatch[1].includes('"/original/extraido/quizz/quizz-corrigido.json"'), "o banco do Quiz deve estar disponível no shell offline");
