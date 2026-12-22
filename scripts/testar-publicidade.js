@@ -54,15 +54,15 @@ assert.equal(eventos.length, 7, "cada mudança de política deve emitir um event
 assert.match(fs.readFileSync("index.html", "utf8"), /public\/ad-policy\.js[\s\S]*public\/adcash\.js[\s\S]*public\/quiz-sinais\.js/, "a política e o adaptador AdCash devem carregar antes do Quiz");
 
 const adcash = fs.readFileSync("public/adcash.js", "utf8");
-assert.match(adcash, /config\.zones\["catalogo-inferior-250x250"\]/, "a zona do catálogo deve vir da configuração de ambiente");
+assert.match(adcash, /config\.zones\["catalogo-inferior-300x250"\]/, "a zona do catálogo deve vir da configuração de ambiente");
 assert.doesNotMatch(adcash, /12576058/, "o ID da zona não deve ficar hardcoded no adaptador");
 assert.match(adcash, /var POSICAO = "catalogo-inferior"/, "a zona deve ficar no fundo do catálogo");
-assert.match(adcash, /catalogo-inferior-250x250/, "o catálogo deve usar a zona Display 250x250 inferior");
+assert.match(adcash, /catalogo-inferior-300x250/, "o catálogo deve usar a zona Display 300x250 inferior");
 assert.match(adcash, /placeholder\.hidden = false/, "a ausência de criativo deve restaurar o quadro ilustrativo");
 assert.doesNotMatch(adcash, /slot\.hidden = true/, "o adaptador não deve ocultar o espaço do catálogo por falta de criativo");
 assert.match(adcash, /root\.aclib\.runBanner\(/, "a integração deve chamar directamente o método oficial Display");
 assert.match(adcash, /renderIn:\s*SELETOR/, "o criativo deve ser renderizado no contentor inferior do catálogo");
-assert.equal(policy.posicoes["catalogo-inferior"], "display-250x250", "o anúncio inferior do catálogo deve reservar 250x250");
+assert.equal(policy.posicoes["catalogo-inferior"], "display-300x250", "o anúncio inferior do catálogo deve reservar 300x250");
 assert.equal(policy.posicoes["codigo-estrada-cabecalho"], "display-728x90", "o Código da Estrada deve reservar o formato 728x90");
 assert.equal(policy.posicoes["sinais-transito-cabecalho"], "display-728x90", "os Sinais de Trânsito devem reservar o formato 728x90");
 assert.equal(policy.posicoes["quiz-sinais-superior"], "display-728x90", "a política deve manter a autorização publicitária do Quiz");
@@ -73,12 +73,12 @@ assert.equal(policy.posicoes["planos-inferior"], "display-350x220", "a página d
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 300, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-728x90"])), { largura: 728, altura: 90 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x100"])), { largura: 300, altura: 100 });
-assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-250x250"])), { largura: 250, altura: 250 });
+assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 250, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-350x220"])), { largura: 350, altura: 220 });
 
 const adcashQuiz = fs.readFileSync("public/adcash-quiz.js", "utf8");
 assert.match(adcashQuiz, /config\.zones\[ZONA\]/, "a zona Display do Quiz deve vir da configuração de ambiente");
-assert.match(adcashQuiz, /var ZONA = "quiz-inferior-250x250"/, "a zona Display 250x250 deve ser exclusiva do Quiz");
+assert.match(adcashQuiz, /var ZONA = "quiz-inferior-300x250"/, "a zona Display 300x250 deve ser exclusiva do Quiz");
 assert.match(adcashQuiz, /root\.aclib\.runBanner\(/, "o Quiz deve chamar o método oficial Display");
 assert.match(adcashQuiz, /renderIn:\s*seletor/, "o criativo do Quiz deve ser renderizado dentro do contentor inferior activo");
 assert.match(adcashQuiz, /quiz-configuracao-inferior[\s\S]*quiz-resultado-inferior/, "a zona inferior deve servir os espaços do ecrã inicial e do resultado do Quiz");
@@ -89,10 +89,10 @@ const configAds = fs.readFileSync("public/adcash-config.js", "utf8");
 const buildAds = fs.readFileSync("scripts/build-publicidade.js", "utf8");
 assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
 assert.match(buildAds, /VITE_ADS_ENABLED/, "o build deve ler o interruptor geral do Vercel");
-assert.match(buildAds, /VITE_ADCASH_ZONE_CATALOGO_INFERIOR_250X250/, "o build deve ler a zona inferior 250x250 do catálogo");
-assert.match(buildAds, /VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250/, "o build deve ler a zona inferior 250x250 do Quiz");
+assert.match(buildAds, /VITE_ADCASH_ZONE_CATALOGO_INFERIOR_250X250/, "o build deve ler a zona inferior 300x250 do catálogo");
+assert.match(buildAds, /VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250/, "o build deve ler a zona inferior 300x250 do Quiz");
 assert.match(buildAds, /function lerZona/, "o build deve validar os IDs das zonas");
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
 assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
 assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
-console.log("Publicidade: política por plano e duas zonas Display 250x250 com renderIn explícito. OK.");
+console.log("Publicidade: política por plano e duas zonas Display 300x250 com renderIn explícito. OK.");
