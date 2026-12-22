@@ -7,7 +7,7 @@
     "catalogo-superior": "display-728x90",
     "quiz-sinais-superior": "display-728x90",
     "catalogo-entre-exames": "display-300x250",
-    "catalogo-inferior": "display-250x250",
+    "catalogo-inferior": "display-300x250",
     "planos-superior": "display-728x90",
     "planos-entre-semanal-mensal": "display-728x90",
     "planos-inferior": "display-350x220",
@@ -17,8 +17,8 @@
     "revisao-exame-inferior": "display-300x250",
     "codigo-estrada-cabecalho": "display-728x90",
     "sinais-transito-cabecalho": "display-728x90",
-    "quiz-configuracao-inferior": "display-250x250",
-    "quiz-resultado-inferior": "display-250x250"
+    "quiz-configuracao-inferior": "display-300x250",
+    "quiz-resultado-inferior": "display-300x250"
   };
   var DIMENSOES = {
     "display-300x250": { largura: 300, altura: 250 },
