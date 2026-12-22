@@ -22,25 +22,10 @@
 
 ## Adenda — arquitectura publicitária progressiva por plano (19/12/2026)
 
-- A estrutura publicitária foi centralizada em `public/ad-policy.js`, sem carregar biblioteca AdCash nem executar scripts de terceiros. Foram definidas 13 posições com três dimensões fixas: nove Display 300×250, dois Display 300×100 e dois Display 250×250.
 - Política por plano: Free 13 posições; Semanal Básico 9; Semanal Completo 6; Mensal Básico 3; Mensal Completo 0. O Mensal Completo não recebe elementos de publicidade no DOM; as páginas recompõem-se sem caixas, espaços ou rótulos residuais.
 - A política só autoriza posições depois de a subscrição Firebase ser validada. Enquanto está a carregar ou se a leitura falhar, os espaços ficam ocultos. O Mensal Básico passou de “Sem anúncios” para “Publicidade muito reduzida”, mantendo preços e duração.
 - Contentores sem criativo permanecem ocultos e não reservam altura. Quando uma zona for fornecida, o script será associado apenas ao formato e à posição correspondentes; a validação visual real ainda não foi feita.
 - Service Worker actualizado para `v8-20261219-ad-policy`; teste dedicado `scripts/testar-publicidade.js` adicionado ao workflow de validação de cache.
-- **Estado externo pendente:** o proprietário ainda vai criar as novas zonas no painel AdCash e enviar os códigos oficiais, um de cada vez. Nenhuma zona ou script AdCash está activo nesta versão.
-
-## Adenda — reinício controlado da integração AdCash (19/12/2026)
-
-- Por decisão do proprietário, a integração AdCash anterior foi removida da versão web: `index.html` já não carrega `https://acscdn.com/script/aclib.js` nem `public/adcash.js`; o carregador `public/adcash.js` foi eliminado. As zonas e IDs antigos, incluindo o Pop-Under, deixaram de ser chamados.
-- Os espaços reservados permanecem desacoplados da rede e tipados por dimensão: Display 300×250 (posições gerais e planos), Display 250×250 (Quiz de Sinais) e Display 300×100 (cabeçalhos dos leitores). A dimensão é proporcional e específica; o espaço vazio fica oculto e não acrescenta altura desnecessária.
-- Cache estática actualizada para `v7-20261219-ad-reset` para propagar a remoção aos utilizadores web e à aplicação instalada/TWA.
-- Próxima etapa: aguardar a recriação das zonas pelo proprietário e receber os códigos oficiais individualmente. Só depois associar cada tag ao seu contentor correspondente e validar o tamanho real no browser. Nenhuma zona antiga está activa no código.
-
-## Adenda — integração da quarta zona AdCash (19/12/2026)
-
-- Por autorização expressa do proprietário, a zona Pop-Under `12575366` foi integrada em `public/adcash.js` com `aclib.runPop`, reutilizando a biblioteca AdCash já carregada no `head`. A chamada fica protegida para ocorrer uma única vez por carregamento da página, sem repetição nas navegações internas da aplicação.
-- Mantidos os três formatos Display já integrados: 300x250 (`12575474`), 250x250 (`12575374`) e 300x100 (`12575502`). A aplicação instalada/TWA recebe a alteração através da versão web.
-- A integração técnica foi confirmada no GitHub. A publicação e a entrega real de anúncios dependem do deployment Vercel, da aprovação do website AdCash e da disponibilidade de campanhas elegíveis para o tráfego em Moçambique; estes pontos não são presumidos como concluídos.
 
 ## Adenda — Quiz de Sinais: feedback sonoro e controlo de som (19/12/2026)
 
@@ -52,7 +37,6 @@
 
 ## Adenda — mudança de rede publicitária, rodapé e splash (18/12/2026)
 
-- **Publicidade:** por decisão do proprietário, a integração AdSense foi retirada do código da plataforma. A documentação e capturas históricas da configuração anterior foram preservadas apenas como registo; não significam que o AdSense continue activo. A próxima integração fica pendente dos códigos oficiais AdCash e da confirmação de bloqueio de conteúdos adultos.
 - **Aplicação instalada:** a app apresenta a mesma versão web publicada; alterações ao repositório actualizam o conteúdo web carregado pela TWA. Não é necessária integração AdMob para apresentar publicidade servida pela própria versão web, desde que os termos e formatos da rede o permitam.
 - **GER-044 concluída:** o rodapé global desce para o fundo do ecrã em todas as páginas e a assinatura «from BORJA · Technology & Innovation» do ecrã de abertura ficou na zona inferior, com o ícone inalterado. Confirmação visual do proprietário em 18/12/2026. Registo em `HISTORICO.md`.
 - **Imagens dos exames:** as 19 imagens com marca de água no canto (limpeza GER-041) foram preparadas mas **não publicadas**; ficam por decidir/retomar.
@@ -401,9 +385,3 @@ A integração principal do Quiz está publicada em Vercel Production READY no c
 - Commits de implementação: `a6ec0918` (validador), `89f85c1e` (teste), `30f1b3e8` (JDK 25). A documentação de conclusão foi registada em `HISTORICO.md`.
 
 
-## Adenda — segunda zona AdCash no catálogo (19/12/2026)
-
-- A zona AdCash `12576042` (Display 728×90) foi integrada exclusivamente em `catalogo-superior`, no topo do catálogo de exames, através de `public/adcash-catalogo.js`.
-- A posição `catalogo-superior` passou a usar a proporção 728:90; o adaptador é separado da zona 300×250 do início e reutiliza a biblioteca AdCash já carregada.
-- A cache estática foi actualizada para `v10-20261219-adcash-catalogo-728x90`; o novo adaptador foi incluído no shell e nas validações automatizadas.
-- Os dois anúncios continuam condicionados à política por plano. O slot sem criativo é ocultado após o limite de espera; a renderização real e a adaptação visual em dispositivos continuam por confirmar após o deployment.
