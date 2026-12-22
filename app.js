@@ -669,12 +669,7 @@
     var acessoAte = Number.isFinite(carenciaMs) ? Math.max(fimMs, carenciaMs) : fimMs;
     return acessoAte > agora;
   }
-  function  {
-    if (!window.ESTRADA_PUBLICIDADE || !subscriptionReady) return;
-    var plano = temAcesso(4) && subscriptionData ? subscriptionData.planCode : "free";
-    window.ESTRADA_PUBLICIDADE.definirPlano(plano, true);
-  }
-  function pararRelogio() {
+function pararRelogio() {
     if (timer !== null) { clearInterval(timer); timer = null; }
   }
   // Guarda apenas o estado necessário para retomar a tentativa no mesmo navegador.
