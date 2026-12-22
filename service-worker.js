@@ -5,7 +5,7 @@
  * Never cache API, authentication, payment, Firestore or private responses.
  */
 const CACHE_PREFIX = "estrada-static-";
-const CACHE_VERSION = "v21-20261221-quiz-inpage-push";
+const CACHE_VERSION = "v22-20261222-sem-publicidade";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const SHELL = [
   "/",
@@ -20,10 +20,6 @@ const SHELL = [
   "/vendor/firebase/firebase-firestore-compat.js",
   "/manifest.webmanifest",
   "/public/assinaturas/planos.js",
-  "/public/adcash-config.js",
-  "/public/ad-policy.js",
-  "/public/adcash.js",
-  "/public/adcash-quiz.js",
   "/public/assinaturas/planos.css",
   "/public/quiz-sinais.js",
   "/public/quiz-sinais.css",
