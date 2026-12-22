@@ -71,7 +71,7 @@ for (const attrs of fontesScript) {
 assert.ok(fontesScript.length > 55, "a auditoria deve abranger scripts da aplicação, Firebase, cache e exames");
 const indiceDistribuicao = html.indexOf('src="data/exames/distribuicao-global.js"');
 const indicePlanos = html.indexOf('src="public/assinaturas/planos.js"');
-const indiceFirebase = html.indexOf('src="https://www.gstatic.com/firebasejs/13.3.0/firebase-app-compat.js"');
+const indiceFirebase = html.indexOf('src="/vendor/firebase/firebase-app-compat.js"');
 const indiceApp = html.indexOf('src="app.js"');
 const indiceCache = html.indexOf('src="public/cache-manager.js"');
 assert.ok(indiceDistribuicao < indicePlanos && indicePlanos < indiceFirebase && indiceFirebase < indiceApp && indiceApp < indiceCache,
