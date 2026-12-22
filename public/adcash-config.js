@@ -1,7 +1,7 @@
 window.ESTRADA_ADS_CONFIG = Object.freeze({
-  enabled: false,
+  enabled: true,
   zones: {
-    "catalogo-inferior-300x250": "",
-    "quiz-inferior-300x250": ""
+    "catalogo-inferior-300x250": "12586502",
+    "quiz-inferior-300x250": "12586494"
   }
 });
