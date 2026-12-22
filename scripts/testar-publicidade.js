@@ -87,10 +87,10 @@ assert.doesNotMatch(adcashQuiz, /runInPagePush/, "o Quiz não deve usar In-Page 
 const configAds = fs.readFileSync("public/adcash-config.js", "utf8");
 const buildAds = fs.readFileSync("scripts/build-publicidade.js", "utf8");
 assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
-assert.match(buildAds, /VITE_ADS_ENABLED/, "o build deve ler o interruptor geral do Vercel");
-assert.match(buildAds, /VITE_ADCASH_ZONE_CATALOGO_INFERIOR_250X250/, "o build deve ler a zona inferior 300x250 do catálogo");
-assert.match(buildAds, /VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250/, "o build deve ler a zona inferior 300x250 do Quiz");
-assert.match(buildAds, /function lerZona/, "o build deve validar os IDs das zonas");
+assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
+assert.match(buildAds, /"catalogo-inferior-300x250": "12586502"/, "o ID AdCash do catálogo deve estar directamente no código");
+assert.match(buildAds, /"quiz-inferior-300x250": "12586494"/, "o ID AdCash do Quiz deve estar directamente no código");
+assert.doesNotMatch(buildAds, /process\.env|VITE_ADCASH|VITE_ADS_ENABLED/, "a publicidade não deve depender de variáveis de ambiente");
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
 assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
 assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
