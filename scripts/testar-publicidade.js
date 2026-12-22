@@ -73,7 +73,6 @@ assert.equal(policy.posicoes["planos-inferior"], "display-350x220", "a página d
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 300, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-728x90"])), { largura: 728, altura: 90 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x100"])), { largura: 300, altura: 100 });
-assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x250"])), { largura: 250, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-350x220"])), { largura: 350, altura: 220 });
 
 const adcashQuiz = fs.readFileSync("public/adcash-quiz.js", "utf8");
