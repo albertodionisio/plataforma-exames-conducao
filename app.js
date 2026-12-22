@@ -1184,7 +1184,7 @@ function pararRelogio() {
 
   }
   function catalogo() {
-    var html =  + "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
+    var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
       " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p><div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
       var pronto = Array.isArray(EX[n]), livre = pronto && temAcesso(n);
@@ -1652,8 +1652,7 @@ function pararRelogio() {
     if (!estado || !estado.res) return resultado();
     var h = acoesResultado(estado.n, true) +
       "<h1>Revisão do exame " + estado.n + "</h1>" +
-      "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>" +
-      ;
+      "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>";
     estado.Q.forEach(function (q, i) {
       var sel = estado.res.respostas[i], acertou = sel === q.correta;
       h += "<article class='card revisao-pergunta'><h2>Pergunta " + (i + 1) + "</h2>" +
