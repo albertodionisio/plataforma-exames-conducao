@@ -79,7 +79,7 @@ assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-350x220"]))
 const adcashQuiz = fs.readFileSync("public/adcash-quiz.js", "utf8");
 assert.match(adcashQuiz, /config\.zones\[ZONA\]/, "a zona Display do Quiz deve vir da configuração de ambiente");
 assert.match(adcashQuiz, /var ZONA = "quiz-inferior-250x250"/, "a zona Display 250x250 deve ser exclusiva do Quiz");
-assert.match(adcashQuiz, /root\.aclib\.runBanner\(/, "o Quiz deve chamar o método oficial Display");
+assert.match(adcashQuiz, /window\.aclib\.runBanner\(/, "o Quiz deve chamar o método oficial Display");
 assert.match(adcashQuiz, /quiz-configuracao-inferior[\s\S]*quiz-resultado-inferior/, "a zona inferior deve servir os espaços do ecrã inicial e do resultado do Quiz");
 assert.match(adcashQuiz, /noQuiz\(\)/, "o In-Page Push só pode iniciar na rota do Quiz");
 assert.doesNotMatch(adcashQuiz, /runInPagePush|renderIn:/, "o Quiz não deve usar In-Page Push nem renderIn");
