@@ -1180,7 +1180,7 @@ function pararRelogio() {
       "<p>Acede a " + esc(A.totalExames) + " exames, cada um com " +
       esc(A.perguntasPorExame) + " perguntas.</p>" +
       "<p><a class='btn' href='/?ir=exames#/exames'>Ver exames</a> " +
-      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + ;
+      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult;
 
   }
   function catalogo() {
@@ -1196,9 +1196,8 @@ function pararRelogio() {
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
-      if (n === 27) html += ;
     }
-    app.innerHTML = html + "</div>" + ;
+    app.innerHTML = html + "</div>";
   }
   function planos() {
     app.innerHTML = "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>";
@@ -1635,7 +1634,7 @@ function pararRelogio() {
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    h += acoesResultado(r.n, false) + ;
+    h += acoesResultado(r.n, false);
     app.innerHTML = h;
   }
   function acoesResultado(numeroExame, revisao) {
@@ -1674,7 +1673,7 @@ function pararRelogio() {
         (acertou ? "<b>Resposta correcta.</b> " : "<b>Resposta incorrecta.</b> ")) +
         esc(q.explicacao) + "</p></article>";
     });
-    h += acoesResultado(estado.n, true) + ;
+    h += acoesResultado(estado.n, true);
     app.innerHTML = h;
   }
   app.addEventListener("submit", terminarAutenticacao);
