@@ -890,36 +890,6 @@ body:has(#app > .estado) main#app{
 
 
 
-/* PUB-002 — espaços tipados por formato; ficam ocultos até existir uma zona AdCash válida. */
-.ad-slot{box-sizing:border-box;display:flex;justify-content:center;align-items:center;flex:0 0 auto;margin:12px auto;clear:both;overflow:hidden;text-align:center;contain:layout paint}
-.ad-slot[hidden],.ad-slot:empty{display:none!important}
-.ad-slot--display-300x250{width:min(300px,100%);height:auto;aspect-ratio:300/250}
-.ad-slot--display-250x250{width:min(250px,100%);height:auto;aspect-ratio:1/1}
-.ad-slot--display-300x100{width:min(300px,100%);height:auto;aspect-ratio:3/1}
-.ad-slot--display-728x90{width:min(728px,100%);height:auto;aspect-ratio:728/90}
-.ad-slot iframe,.ad-slot img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;margin:auto;object-fit:contain}
-.documento-pagina>.ad-slot{margin:0 auto 10px}
-.grelha>.ad-slot{grid-column:1/-1}
-
-
-/* PUB-003 — quadro ilustrativo de publicidade, visível até chegar o criativo real. */
-.ad-slot{box-sizing:border-box;display:flex;justify-content:center;align-items:stretch;flex:0 0 auto;width:min(100%,728px);margin:14px auto;clear:both;overflow:hidden;text-align:center;contain:layout paint}
-.ad-slot[hidden]{display:none!important}
-.ad-slot--display-300x250{width:min(300px,100%);height:auto;aspect-ratio:300/250}
-.ad-slot--display-250x250{width:min(250px,100%);height:auto;aspect-ratio:1/1}
-.ad-slot--display-300x100{width:min(300px,100%);height:auto;aspect-ratio:3/1}
-.ad-slot--display-728x90{width:min(728px,100%);height:auto;aspect-ratio:728/90}
-.ad-placeholder{position:relative;display:flex;flex:1;min-width:0;min-height:0;flex-direction:column;align-items:center;justify-content:center;gap:8px;overflow:hidden;background:#fff;border:1px solid var(--linha);border-radius:8px;color:#344054;font-family:Arial,Helvetica,sans-serif}
-.ad-placeholder[hidden]{display:none!important}
-.ad-placeholder-label{position:absolute;top:5px;left:8px;color:#7b8490;font-size:10px;font-weight:700;letter-spacing:.14em;line-height:1.2}
-.ad-placeholder-size{display:block;color:#344054;font-size:clamp(13px,3.8vw,19px);font-weight:700;letter-spacing:.02em;line-height:1.2}
-.ad-slot iframe,.ad-slot img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;margin:auto;object-fit:contain}
-.documento-pagina>.ad-slot{margin:0 auto 10px}
-.grelha>.ad-slot{grid-column:1/-1}
-
-/* PUB-004 — formato thumbnail da página de planos. */
-.ad-slot--display-350x220{width:min(350px,100%);height:auto;aspect-ratio:350/220}
-
 
 /* GER-048 — entrada ADM; JJB e painel de leitura do proprietário. */
 .admin-entry{display:block;margin:18px auto 0;padding:3px 8px;border:0;background:transparent;color:var(--texto-secundario,#7b8490);font-size:11px;letter-spacing:.16em;opacity:.62;cursor:pointer}
