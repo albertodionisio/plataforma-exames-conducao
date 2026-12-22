@@ -54,7 +54,7 @@ assert.equal(eventos.length, 7, "cada mudança de política deve emitir um event
 assert.match(fs.readFileSync("index.html", "utf8"), /public\/ad-policy\.js[\s\S]*public\/adcash\.js[\s\S]*public\/quiz-sinais\.js/, "a política e o adaptador AdCash devem carregar antes do Quiz");
 
 const adcash = fs.readFileSync("public/adcash.js", "utf8");
-assert.match(adcash, /config\.zones\["catalogo-inferior-300x250"\]/, "a zona do catálogo deve vir da configuração de ambiente");
+assert.match(adcash, /config\.zones\["catalogo-inferior-300x250"\]/, "a zona do catálogo deve vir da configuração directa");
 assert.doesNotMatch(adcash, /12576058/, "o ID da zona não deve ficar hardcoded no adaptador");
 assert.match(adcash, /var POSICAO = "catalogo-inferior"/, "a zona deve ficar no fundo do catálogo");
 assert.match(adcash, /catalogo-inferior-300x250/, "o catálogo deve usar a zona Display 300x250 inferior");
@@ -76,7 +76,7 @@ assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x100"]))
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-350x220"])), { largura: 350, altura: 220 });
 
 const adcashQuiz = fs.readFileSync("public/adcash-quiz.js", "utf8");
-assert.match(adcashQuiz, /config\.zones\[ZONA\]/, "a zona Display do Quiz deve vir da configuração de ambiente");
+assert.match(adcashQuiz, /config\.zones\[ZONA\]/, "a zona Display do Quiz deve vir da configuração directa");
 assert.match(adcashQuiz, /var ZONA = "quiz-inferior-300x250"/, "a zona Display 300x250 deve ser exclusiva do Quiz");
 assert.match(adcashQuiz, /root\.aclib\.runBanner\(/, "o Quiz deve chamar o método oficial Display");
 assert.match(adcashQuiz, /renderIn:\s*seletor/, "o criativo do Quiz deve ser renderizado dentro do contentor inferior activo");
@@ -86,8 +86,9 @@ assert.doesNotMatch(adcashQuiz, /runInPagePush/, "o Quiz não deve usar In-Page 
 
 const configAds = fs.readFileSync("public/adcash-config.js", "utf8");
 const buildAds = fs.readFileSync("scripts/build-publicidade.js", "utf8");
-assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
-assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
+assert.match(configAds, /enabled: true/, "a configuração AdCash deve estar activada directamente no código");
+assert.match(configAds, /"catalogo-inferior-300x250": "12586502"/, "a configuração publicada deve conter o ID do catálogo");
+assert.match(configAds, /"quiz-inferior-300x250": "12586494"/, "a configuração publicada deve conter o ID do Quiz");
 assert.match(buildAds, /"catalogo-inferior-300x250": "12586502"/, "o ID AdCash do catálogo deve estar directamente no código");
 assert.match(buildAds, /"quiz-inferior-300x250": "12586494"/, "o ID AdCash do Quiz deve estar directamente no código");
 assert.doesNotMatch(buildAds, /process\.env|VITE_ADCASH|VITE_ADS_ENABLED/, "a publicidade não deve depender de variáveis de ambiente");
