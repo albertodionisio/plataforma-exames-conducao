@@ -115,11 +115,11 @@
         }); });
       }).catch(function (error) {
         authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
-        authRedirectDiagnostic = detalheTecnicoAuth(error); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao preparar Firebase Authentication:", error); return Promise.resolve();
+        authRedirectDiagnostic = detalheTecnicoAuth(error); activarPublicidadeFallback(); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao preparar Firebase Authentication:", error); return Promise.resolve();
       });
     } catch (error) {
       authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
-      authRedirectDiagnostic = detalheTecnicoAuth(error); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao inicializar Firebase Authentication:", error); return Promise.resolve();
+      authRedirectDiagnostic = detalheTecnicoAuth(error); activarPublicidadeFallback(); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao inicializar Firebase Authentication:", error); return Promise.resolve();
     }
   }
   function sincronizarPerfil(user, telefone) {
