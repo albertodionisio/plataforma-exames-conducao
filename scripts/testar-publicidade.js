@@ -52,6 +52,7 @@ policy.definirPlano("plano-desconhecido", true);
 assert.equal(policy.obterPlano(), "free", "código desconhecido deve aplicar política Free");
 assert.equal(eventos.length, 7, "cada mudança de política deve emitir um evento");
 assert.match(fs.readFileSync("index.html", "utf8"), /public\/ad-policy\.js[\s\S]*public\/adcash\.js[\s\S]*public\/quiz-sinais\.js/, "a política e o adaptador AdCash devem carregar antes do Quiz");
+
 const adcash = fs.readFileSync("public/adcash.js", "utf8");
 assert.match(adcash, /config\.zones\["catalogo-inferior-250x250"\]/, "a zona do catálogo deve vir da configuração de ambiente");
 assert.doesNotMatch(adcash, /12576058/, "o ID da zona não deve ficar hardcoded no adaptador");
@@ -59,15 +60,13 @@ assert.match(adcash, /var POSICAO = "catalogo-inferior"/, "a zona deve ficar no 
 assert.match(adcash, /catalogo-inferior-250x250/, "o catálogo deve usar a zona Display 250x250 inferior");
 assert.match(adcash, /placeholder\.hidden = false/, "a ausência de criativo deve restaurar o quadro ilustrativo");
 assert.doesNotMatch(adcash, /slot\.hidden = true/, "o adaptador não deve ocultar o espaço do catálogo por falta de criativo");
-assert.match(adcash, /window\.aclib\.runBanner/, "a integração deve chamar directamente o método oficial Display");
-assert.match(adcash, /etiqueta\.text\s*=.*aclib\.runBanner/, "a etiqueta oficial deve ser executada dentro do contentor do catálogo");
-assert.match(adcash, /slot\.appendChild\(etiqueta\)/, "o script da etiqueta deve ter o slot como elemento pai");
-assert.doesNotMatch(adcash, /renderIn:/, "não deve depender de uma opção renderIn não documentada");
+assert.match(adcash, /root\.aclib\.runBanner\(/, "a integração deve chamar directamente o método oficial Display");
+assert.match(adcash, /renderIn:\s*SELETOR/, "o criativo deve ser renderizado no contentor inferior do catálogo");
 assert.equal(policy.posicoes["catalogo-inferior"], "display-250x250", "o anúncio inferior do catálogo deve reservar 250x250");
 assert.equal(policy.posicoes["codigo-estrada-cabecalho"], "display-728x90", "o Código da Estrada deve reservar o formato 728x90");
 assert.equal(policy.posicoes["sinais-transito-cabecalho"], "display-728x90", "os Sinais de Trânsito devem reservar o formato 728x90");
 assert.equal(policy.posicoes["quiz-sinais-superior"], "display-728x90", "a política deve manter a autorização publicitária do Quiz");
-assert.doesNotMatch(fs.readFileSync("public/quiz-sinais.js", "utf8"), /espacoPublicidade\("quiz-sinais-superior"\)/, "o Quiz não deve mostrar um espaço Display para a zona In-Page Push");
+assert.doesNotMatch(fs.readFileSync("public/quiz-sinais.js", "utf8"), /espacoPublicidade\("quiz-sinais-superior"\)/, "o Quiz não deve mostrar um espaço Display para a zona antiga In-Page Push");
 assert.equal(policy.posicoes["planos-superior"], "display-728x90", "a página de planos deve reservar 728x90 no topo");
 assert.equal(policy.posicoes["planos-entre-semanal-mensal"], "display-728x90", "a página de planos deve reservar 728x90 entre os pacotes semanais e mensais");
 assert.equal(policy.posicoes["planos-inferior"], "display-350x220", "a página de planos deve reservar 350x220 na parte inferior");
@@ -76,13 +75,16 @@ assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-728x90"])),
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-300x100"])), { largura: 300, altura: 100 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-250x250"])), { largura: 250, altura: 250 });
 assert.deepEqual(JSON.parse(JSON.stringify(policy.dimensoes["display-350x220"])), { largura: 350, altura: 220 });
+
 const adcashQuiz = fs.readFileSync("public/adcash-quiz.js", "utf8");
 assert.match(adcashQuiz, /config\.zones\[ZONA\]/, "a zona Display do Quiz deve vir da configuração de ambiente");
 assert.match(adcashQuiz, /var ZONA = "quiz-inferior-250x250"/, "a zona Display 250x250 deve ser exclusiva do Quiz");
-assert.match(adcashQuiz, /window\.aclib\.runBanner\(/, "o Quiz deve chamar o método oficial Display");
+assert.match(adcashQuiz, /root\.aclib\.runBanner\(/, "o Quiz deve chamar o método oficial Display");
+assert.match(adcashQuiz, /renderIn:\s*seletor/, "o criativo do Quiz deve ser renderizado dentro do contentor inferior activo");
 assert.match(adcashQuiz, /quiz-configuracao-inferior[\s\S]*quiz-resultado-inferior/, "a zona inferior deve servir os espaços do ecrã inicial e do resultado do Quiz");
-assert.match(adcashQuiz, /noQuiz\(\)/, "o In-Page Push só pode iniciar na rota do Quiz");
-assert.doesNotMatch(adcashQuiz, /runInPagePush|renderIn:/, "o Quiz não deve usar In-Page Push nem renderIn");
+assert.match(adcashQuiz, /noQuiz\(\)/, "os anúncios do Quiz só podem iniciar na rota do Quiz");
+assert.doesNotMatch(adcashQuiz, /runInPagePush/, "o Quiz não deve usar In-Page Push");
+
 const configAds = fs.readFileSync("public/adcash-config.js", "utf8");
 const buildAds = fs.readFileSync("scripts/build-publicidade.js", "utf8");
 assert.match(configAds, /enabled: false/, "a configuração versionada deve manter anúncios desligados fora do build");
@@ -93,4 +95,4 @@ assert.match(buildAds, /function lerZona/, "o build deve validar os IDs das zona
 assert.match(fs.readFileSync("app.js", "utf8"), /actualizarPoliticaPublicidade/, "a assinatura deve actualizar a política");
 assert.match(fs.readFileSync("public/quiz-sinais.js", "utf8"), /criarSlot\(posicao\)/, "o Quiz deve usar os slots autorizados");
 assert.match(fs.readFileSync("config.js", "utf8"), /Mensal Básico[^\n]*Muito reduzida/, "Mensal Básico deve manter publicidade reduzida");
-console.log("Publicidade: 15 posições tipadas; 15/9/6/3/0 posições por plano; Mensal Completo sem contentores. OK.");
+console.log("Publicidade: política por plano e duas zonas Display 250x250 com renderIn explícito. OK.");
