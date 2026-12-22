@@ -50,12 +50,6 @@
     });
   })();
 
-  function activarPublicidadeFallback() {
-    // Sem autenticação/assinatura verificável, manter os espaços publicitários visíveis.
-    // O acesso aos exames continua protegido pelas verificações próprias.
-    if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true);
-  }
-
   function iniciarAuth() {
     // Mostrar sempre a entrada, mesmo enquanto o Firebase inicia ou se a ligação falhar.
     // O botão não deve depender do sucesso de setPersistence/onAuthStateChanged.
@@ -66,7 +60,7 @@
     }
     var config = A.firebase;
     if (!window.firebase || !config || !config.apiKey || !config.authDomain || !config.projectId || !config.appId) {
-      authReady = true; authAvailable = false; authFeedback = "A configuração do Firebase está incompleta."; activarPublicidadeFallback(); return Promise.resolve();
+      authReady = true; authAvailable = false; authFeedback = "A configuração do Firebase está incompleta.";  return Promise.resolve();
     }
     try {
       firebaseApp = window.firebase.apps.length ? window.firebase.app() : window.firebase.initializeApp(config);
@@ -105,21 +99,21 @@
                 if (!retomou && location.hash === "#/entrar") { location.hash = "#/exames"; if (location.hash === "#/exames") rota(); }
                 else if (!retomou) rota();
               });
-            } else { subscriptionData = null; subscriptionReady = true; if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true); if (authFeedback && location.hash === "#/entrar") telaAutenticacao(); }
+            } else { subscriptionData = null; subscriptionReady = true;  if (authFeedback && location.hash === "#/entrar") telaAutenticacao(); }
             if (!initialised) { initialised = true; resolve(); }
           }, function (error) {
             authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível verificar a sessão Firebase.");
-            authRedirectDiagnostic = detalheTecnicoAuth(error); activarPublicidadeFallback(); console.error("Falha no observador de autenticação Firebase:", error);
+            authRedirectDiagnostic = detalheTecnicoAuth(error);  console.error("Falha no observador de autenticação Firebase:", error);
             if (location.hash === "#/entrar") telaAutenticacao(); if (!initialised) { initialised = true; resolve(); }
           });
         }); });
       }).catch(function (error) {
         authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
-        authRedirectDiagnostic = detalheTecnicoAuth(error); activarPublicidadeFallback(); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao preparar Firebase Authentication:", error); return Promise.resolve();
+        authRedirectDiagnostic = detalheTecnicoAuth(error);  renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao preparar Firebase Authentication:", error); return Promise.resolve();
       });
     } catch (error) {
       authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível iniciar o Firebase Authentication.");
-      authRedirectDiagnostic = detalheTecnicoAuth(error); activarPublicidadeFallback(); renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao inicializar Firebase Authentication:", error); return Promise.resolve();
+      authRedirectDiagnostic = detalheTecnicoAuth(error);  renderConta(); if (location.hash === "#/entrar") telaAutenticacao(); console.error("Falha ao inicializar Firebase Authentication:", error); return Promise.resolve();
     }
   }
   function sincronizarPerfil(user, telefone) {
@@ -162,10 +156,10 @@
     var pedido = ++subscriptionRequestId;
     subscriptionData = null;
     subscriptionReady = false;
-    if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("", false);
+    
     if (!firestoreDb || !user || !user.uid) {
       subscriptionReady = true;
-      if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true);
+      
       return Promise.resolve(null);
     }
     var uidPedido = user.uid;
@@ -173,7 +167,7 @@
       if (pedido !== subscriptionRequestId || !authUser || authUser.uid !== uidPedido) return subscriptionData;
       subscriptionData = snap.exists ? snap.data() : null;
       subscriptionReady = true;
-      actualizarPoliticaPublicidade();
+      
       return subscriptionData;
     }).catch(function (error) {
       if (pedido !== subscriptionRequestId || !authUser || authUser.uid !== uidPedido) return subscriptionData;
@@ -181,8 +175,8 @@
       subscriptionReady = true;
       // Fallback: uma falha na leitura da assinatura não deve esconder todos os espaços publicitários.
       // O acesso aos exames continua protegido pela validação própria da subscrição.
-      if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true);
-      console.warn("Não foi possível carregar a assinatura; publicidade em modo Free:", error && error.code);
+      
+      console.warn("Não foi possível carregar a assinatura; assinatura:", error && error.code);
       return null;
     });
   }
@@ -675,7 +669,7 @@
     var acessoAte = Number.isFinite(carenciaMs) ? Math.max(fimMs, carenciaMs) : fimMs;
     return acessoAte > agora;
   }
-  function actualizarPoliticaPublicidade() {
+  function  {
     if (!window.ESTRADA_PUBLICIDADE || !subscriptionReady) return;
     var plano = temAcesso(4) && subscriptionData ? subscriptionData.planCode : "free";
     window.ESTRADA_PUBLICIDADE.definirPlano(plano, true);
@@ -1182,15 +1176,6 @@
         destino.querySelector("#admin-list-prev").addEventListener("click",function(){if(adminListCursorStack.length){adminListCursor=adminListCursorStack.pop()||null;carregarModuloAdmin(token);}});
       }).catch(function(error){destino.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
-  function formatoPublicidade(posicao) {
-    if (String(posicao || "").indexOf("quiz-") === 0) return "display-250x250";
-    if (String(posicao || "").indexOf("cabecalho") !== -1) return "display-300x100";
-    return "display-300x250";
-  }
-  function espacoPublicidade(posicao) {
-    if (window.ESTRADA_PUBLICIDADE) return window.ESTRADA_PUBLICIDADE.criarSlot(posicao);
-    return "";
-  }
   function inicio() {
     var h = historico(), ult = h.length ?
       "<div class='card'><h2>Último exame</h2><p>Exame " + esc(h[0].n) +
@@ -1200,11 +1185,11 @@
       "<p>Acede a " + esc(A.totalExames) + " exames, cada um com " +
       esc(A.perguntasPorExame) + " perguntas.</p>" +
       "<p><a class='btn' href='/?ir=exames#/exames'>Ver exames</a> " +
-      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + espacoPublicidade("inicio-inferior");
+      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult + ;
 
   }
   function catalogo() {
-    var html = espacoPublicidade("catalogo-superior") + "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
+    var html =  + "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
       " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p><div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
       var pronto = Array.isArray(EX[n]), livre = pronto && temAcesso(n);
@@ -1216,9 +1201,9 @@
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
-      if (n === 27) html += espacoPublicidade("catalogo-entre-exames");
+      if (n === 27) html += ;
     }
-    app.innerHTML = html + "</div>" + espacoPublicidade("catalogo-inferior");
+    app.innerHTML = html + "</div>" + ;
   }
   function planos() {
     app.innerHTML = "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>";
@@ -1293,7 +1278,7 @@
             "<svg viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path d='M12 3v12m-5-5 5 5 5-5M4 19v2h16v-2'/></svg>" +
           "</button>" +
         "</header>" +
-        espacoPublicidade(ficheiro === "sinais.pdf" ? "sinais-transito-cabecalho" : "codigo-estrada-cabecalho") +
+         +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
         
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
@@ -1655,7 +1640,7 @@
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    h += acoesResultado(r.n, false) + espacoPublicidade("resultado-exame-inferior");
+    h += acoesResultado(r.n, false) + ;
     app.innerHTML = h;
   }
   function acoesResultado(numeroExame, revisao) {
@@ -1674,9 +1659,9 @@
     var h = acoesResultado(estado.n, true) +
       "<h1>Revisão do exame " + estado.n + "</h1>" +
       "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>" +
-      espacoPublicidade("revisao-exame-superior");
+      ;
     estado.Q.forEach(function (q, i) {
-      if (i === 17) h += espacoPublicidade("revisao-entre-perguntas");
+      if (i === 17) h += ;
       var sel = estado.res.respostas[i], acertou = sel === q.correta;
       h += "<article class='card revisao-pergunta'><h2>Pergunta " + (i + 1) + "</h2>" +
         "<p>" + esc(q.enunciado) + "</p>";
@@ -1694,7 +1679,7 @@
         (acertou ? "<b>Resposta correcta.</b> " : "<b>Resposta incorrecta.</b> ")) +
         esc(q.explicacao) + "</p></article>";
     });
-    h += acoesResultado(estado.n, true) + espacoPublicidade("revisao-exame-inferior");
+    h += acoesResultado(estado.n, true) + ;
     app.innerHTML = h;
   }
   app.addEventListener("submit", terminarAutenticacao);
