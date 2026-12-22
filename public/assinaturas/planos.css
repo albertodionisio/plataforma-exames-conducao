@@ -35,10 +35,8 @@
 @media(prefers-reduced-motion:reduce){.plano-cartao{transition:none}}
 
 /* PUB-002 — o espaço publicitário mantém o formato próprio dentro da grelha. */
-.assinaturas-lista>.ad-slot{grid-column:1/-1}
 
 /* PUB-004 — posições superior e inferior da página de planos. */
-.assinaturas-pagina>.ad-slot{margin:14px auto 22px}
 
 /* DEF-008 — resumo factual dos pacotes antes dos cartões de adesão. */
 .assinaturas-resumo{margin:0 auto 22px;padding:18px;border:1px solid #e3dccb;border-radius:15px;background:#f8f9fb}
