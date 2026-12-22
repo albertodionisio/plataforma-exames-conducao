@@ -1118,16 +1118,17 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
 @media(max-width:700px){.admin-owner-card{width:100%}.admin-owner-card-chip{width:94px;height:81px;margin-top:2px}}
 
 
-/* Nova identidade visual do cartão financeiro: verde-petróleo, grafite e ouro.
-   Mantém integralmente textos, chip, dimensões e posições existentes. */
+/* Cartão financeiro azul-marinho, a combinar com os cantos azuis do chip.
+   O verde-petróleo permanece reservado ao painel de administração.
+   Mantém textos, chip, dimensões, posições e decoração existentes. */
 .admin-owner-card{
   background:
-    radial-gradient(ellipse at 88% 12%,rgba(81,211,174,.18),transparent 31%),
+    radial-gradient(ellipse at 88% 12%,rgba(75,105,174,.24),transparent 31%),
     radial-gradient(ellipse at 8% 92%,rgba(202,164,91,.13),transparent 34%),
     repeating-linear-gradient(132deg,transparent 0,transparent 42px,rgba(255,255,255,.018) 43px,rgba(255,255,255,.018) 44px),
-    linear-gradient(128deg,#102f35 0%,#123f43 48%,#071f29 100%);
+    linear-gradient(128deg,#1b2e68 0%,#142657 48%,#0d1b43 100%);
   border-color:rgba(222,190,119,.36);
-  box-shadow:0 16px 36px rgba(5,31,37,.28),inset 0 1px 0 rgba(255,255,255,.08);
+  box-shadow:0 16px 36px rgba(13,27,67,.30),inset 0 1px 0 rgba(255,255,255,.08);
 }
 .admin-owner-card:before{
   width:360px;height:360px;right:-142px;top:-230px;
@@ -1136,18 +1137,18 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
 }
 .admin-owner-card:after{
   width:270px;height:270px;left:-142px;bottom:-210px;
-  border:1px solid rgba(89,207,177,.19);
-  box-shadow:0 0 0 16px rgba(89,207,177,.025),0 0 0 34px rgba(89,207,177,.018);
+  border:1px solid rgba(89,143,207,.19);
+  box-shadow:0 0 0 16px rgba(89,143,207,.025),0 0 0 34px rgba(89,143,207,.018);
 }
 .admin-owner-brand span{color:#e7c77e}
 .admin-owner-card-mark{color:rgba(231,215,177,.82)}
-.admin-owner-card-balance>span,.admin-owner-card-footer span{color:rgba(218,232,224,.72)}
-.admin-owner-card-note{border-top-color:rgba(224,193,126,.25);color:rgba(222,231,220,.65)}
-.admin-owner-card-balance button{border-color:rgba(231,199,126,.32);background:rgba(7,25,30,.28)}
+.admin-owner-card-balance>span,.admin-owner-card-footer span{color:rgba(218,225,242,.76)}
+.admin-owner-card-note{border-top-color:rgba(224,193,126,.25);color:rgba(222,225,238,.68)}
+.admin-owner-card-balance button{border-color:rgba(231,199,126,.32);background:rgba(7,18,48,.30)}
 .admin-owner-card-balance button:hover{background:rgba(231,199,126,.16)}
 @media(max-width:700px){
   .admin-owner-card{background:
-    radial-gradient(ellipse at 88% 12%,rgba(81,211,174,.16),transparent 31%),
+    radial-gradient(ellipse at 88% 12%,rgba(75,105,174,.22),transparent 31%),
     radial-gradient(ellipse at 8% 92%,rgba(202,164,91,.11),transparent 34%),
-    linear-gradient(128deg,#102f35 0%,#123f43 48%,#071f29 100%)}
+    linear-gradient(128deg,#1b2e68 0%,#142657 48%,#0d1b43 100%)}
 }
