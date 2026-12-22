@@ -50,6 +50,12 @@
     });
   })();
 
+  function activarPublicidadeFallback() {
+    // Sem autenticação/assinatura verificável, manter os espaços publicitários visíveis.
+    // O acesso aos exames continua protegido pelas verificações próprias.
+    if (window.ESTRADA_PUBLICIDADE) window.ESTRADA_PUBLICIDADE.definirPlano("free", true);
+  }
+
   function iniciarAuth() {
     // Mostrar sempre a entrada, mesmo enquanto o Firebase inicia ou se a ligação falhar.
     // O botão não deve depender do sucesso de setPersistence/onAuthStateChanged.
@@ -60,7 +66,7 @@
     }
     var config = A.firebase;
     if (!window.firebase || !config || !config.apiKey || !config.authDomain || !config.projectId || !config.appId) {
-      authReady = true; authAvailable = false; authFeedback = "A configuração do Firebase está incompleta."; return Promise.resolve();
+      authReady = true; authAvailable = false; authFeedback = "A configuração do Firebase está incompleta."; activarPublicidadeFallback(); return Promise.resolve();
     }
     try {
       firebaseApp = window.firebase.apps.length ? window.firebase.app() : window.firebase.initializeApp(config);
@@ -103,7 +109,7 @@
             if (!initialised) { initialised = true; resolve(); }
           }, function (error) {
             authReady = true; authAvailable = false; authFeedback = mensagemAuth(error, "Não foi possível verificar a sessão Firebase.");
-            authRedirectDiagnostic = detalheTecnicoAuth(error); console.error("Falha no observador de autenticação Firebase:", error);
+            authRedirectDiagnostic = detalheTecnicoAuth(error); activarPublicidadeFallback(); console.error("Falha no observador de autenticação Firebase:", error);
             if (location.hash === "#/entrar") telaAutenticacao(); if (!initialised) { initialised = true; resolve(); }
           });
         }); });
