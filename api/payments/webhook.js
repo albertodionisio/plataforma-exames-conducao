@@ -7,10 +7,13 @@ module.exports = async function storeWebhook(req, res) {
     if (!lib.verifyStoreWebhook(raw, req.headers["x-epay-signature"], process.env.EPAY_WEBHOOK_SECRET))
       return lib.json(res, 401, { error: "Assinatura do webhook inválida." });
     const event = String(req.headers["x-epay-event"] || "");
-    if (!["payment.paid", "payment.failed"].includes(event))
+    if (!["payment.paid", "payment.failed", "payment.cancelled", "payment.refunded"].includes(event))
       return lib.json(res, 200, { received: true, ignored: true });
     const payload = lib.parseJson(raw), payment = payload.payment || payload.data || payload;
-    if (!payment.status) payment.status = event === "payment.paid" ? "paid" : "failed";
+    if (!payment.status) {
+      payment.status = event === "payment.paid" ? "paid" :
+        event === "payment.refunded" ? "refunded" : event === "payment.cancelled" ? "cancelled" : "failed";
+    }
     const result = await lib.applyProviderPayment(lib.getAdmin().firestore(), payment);
     if (!result.matched && result.reason !== "external_reference inválida" && result.reason !== "transacção não encontrada")
       return lib.json(res, 400, { error: "Dados do pagamento não correspondem à transacção." });
