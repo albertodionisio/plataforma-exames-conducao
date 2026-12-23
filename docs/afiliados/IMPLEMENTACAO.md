@@ -7,6 +7,7 @@ Implementação progressiva em curso. Esta documentação descreve o código int
 - Comissão sobre o preço total da primeira compra paga de cada utilizador atribuído.
 - Nível 1: 15%; após 7 primeiros pagamentos válidos, Nível 2: 20%; após mais 10 primeiros pagamentos, Nível 3: 25%.
 - A percentagem aplicada à compra é a do nível anterior à contagem dessa compra. Assim, o 7.º indicado recebe a taxa do Nível 1; a partir do 8.º, aplica-se o Nível 2. O 17.º indicado recebe a taxa do Nível 2; a partir do 18.º, aplica-se o Nível 3.
+- O histórico de níveis guarda a data e o número acumulado de primeiras assinaturas pagas em cada promoção.
 - Cada UID indicado só conta uma vez. Renovações não geram comissão nem contam para progressão.
 - Os níveis alcançados são permanentes. Uma reversão de comissão não apaga a progressão histórica.
 - Reembolso/cancelamento da primeira compra cria um movimento negativo idempotente no ledger.
@@ -23,7 +24,8 @@ Implementação progressiva em curso. Esta documentação descreve o código int
 - Código inválido não impede a criação da conta; a interface informa que a conta ficou sem afiliado.
 
 ## Dados Firestore
-- `affiliates/{uid}`: código, nível, número de indicados pagos, saldo em cêntimos e total histórico.
+
+- `affiliates/{uid}`: código, nível, número de indicados pagos, saldo em cêntimos, total histórico e percurso de níveis.
 - `affiliate_codes/{code}`: UID proprietário do código.
 - `affiliate_attributions/{referredUid}`: atribuição fixa, primeira compra paga e estado da reversão.
 - `affiliate_ledger/{entryId}`: movimentos positivos/negativos append-only (comissão, reversão, pedido e libertação de levantamento).
