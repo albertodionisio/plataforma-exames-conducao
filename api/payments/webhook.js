@@ -10,10 +10,9 @@ module.exports = async function storeWebhook(req, res) {
     if (!["payment.paid", "payment.failed", "payment.cancelled", "payment.refunded"].includes(event))
       return lib.json(res, 200, { received: true, ignored: true });
     const payload = lib.parseJson(raw), payment = payload.payment || payload.data || payload;
-    if (!payment.status) {
-      payment.status = event === "payment.paid" ? "paid" :
-        event === "payment.refunded" ? "refunded" : event === "payment.cancelled" ? "cancelled" : "failed";
-    }
+    if (event === "payment.refunded") payment.status = "refunded";
+    else if (event === "payment.cancelled") payment.status = "cancelled";
+    else if (!payment.status) payment.status = event === "payment.paid" ? "paid" : "failed";
     const result = await lib.applyProviderPayment(lib.getAdmin().firestore(), payment);
     if (!result.matched && result.reason !== "external_reference inválida" && result.reason !== "transacção não encontrada")
       return lib.json(res, 400, { error: "Dados do pagamento não correspondem à transacção." });
