@@ -36,6 +36,10 @@ const db = {
         const value = documents.get(ref.collection + "/" + ref.id);
         return { exists: value !== undefined, data: () => value && { ...value } };
       },
+      create(ref, value) {
+        writes.push({ type: "create", ref });
+        documents.set(ref.collection + "/" + ref.id, { ...value });
+      },
       update(ref, patch) {
         writes.push({ type: "update", ref });
         documents.set(ref.collection + "/" + ref.id, { ...documents.get(ref.collection + "/" + ref.id), ...patch });
@@ -59,7 +63,7 @@ const db = {
     providerEnvironment: "sandbox"
   };
   documents.set(key, { ...base, status: "paid", subscriptionActivated: true });
-  for (const status of ["pending", "failed", "cancelled"]) {
+  for (const status of ["pending", "failed"]) {
     writes.length = 0;
     const result = await lib.applyProviderPayment(db, {
       id: "provider-1", external_reference: "estrada_" + id,
@@ -72,6 +76,37 @@ const db = {
     assert.equal(documents.get(key).status, "paid");
     assert.equal(writes.length, 0, "evento tardio não deve escrever nem alterar a subscrição");
   }
+
+  // Um cancelamento/reembolso assinado depois do pagamento reverte a
+  // comissão da primeira compra, sem permitir que um aviso paid atrasado
+  // reactive a mesma transacção.
+  documents.set("affiliate_attributions/uid-account", {
+    referredUid: "uid-account", affiliateUid: "affiliate-owner",
+    firstPaidTransactionId: id, commissionLedgerId: "commission_" + id,
+    commissionReversed: false
+  });
+  documents.set("affiliates/affiliate-owner", { uid: "affiliate-owner", balanceCents: 2250 });
+  documents.set("affiliate_ledger/commission_" + id, { amountCents: 2250, affiliateUid: "affiliate-owner" });
+  writes.length = 0;
+  const cancelled = await lib.applyProviderPayment(db, {
+    id: "provider-1", external_reference: "estrada_" + id,
+    amount: "150.00", currency: "MZN", status: "refunded"
+  });
+  assert.equal(cancelled.status, "cancelled");
+  assert.equal(cancelled.commissionReversed, true);
+  assert.equal(documents.get(key).status, "cancelled");
+  assert.equal(documents.get("affiliates/affiliate-owner").balanceCents, 0);
+  assert.equal(documents.get("affiliate_attributions/uid-account").commissionReversed, true);
+  assert.ok(documents.has("affiliate_ledger/reversal_" + id));
+
+  writes.length = 0;
+  const latePaid = await lib.applyProviderPayment(db, {
+    id: "provider-1", external_reference: "estrada_" + id,
+    amount: "150.00", currency: "MZN", status: "paid"
+  });
+  assert.equal(latePaid.status, "cancelled");
+  assert.equal(latePaid.duplicate, true);
+  assert.equal(writes.length, 0);
 
   // Se o pagamento foi marcado como pago mas a activação falhou, eventos
   // antigos não podem rebaixar o estado; um novo evento paid poderá retentar.
