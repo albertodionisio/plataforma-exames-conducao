@@ -61,6 +61,7 @@ O endereço verdadeiro é o único que existe: cada alteração aprovada muda es
 | Interface (index.html, styles.css, app.js) | `PENDENTE.md` (secção Interface) | FE- |
 | Dados dos exames (`data/exames/`) | `data/exames/PENDENTE.md` | DADOS- |
 | Quiz de Sinais extraído do APK (`original/extraido/quizz/`) | `original/extraido/quizz/PENDENTE.md` | QUIZ- |
+| Backend e integrações de servidor (`api/`, `lib/`, regras e índices Firebase) | `PENDENTE.md` | BE- |
 
 Se surgir uma área nova (por exemplo, servidor), crie um `PENDENTE.md` na pasta certa, escolha um prefixo novo (BE-, etc.) e acrescente-o a esta tabela.
 
