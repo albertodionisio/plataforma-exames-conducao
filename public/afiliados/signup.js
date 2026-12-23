@@ -2,9 +2,13 @@
   "use strict";
   var KEY = "estrada.affiliate.referral";
   var MAX_AGE = 30 * 24 * 60 * 60 * 1000;
-  function saveCode(code) {
+  function saveCode(code, replace) {
     code = String(code || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 16);
     if (!code) return "";
+    if (!replace) {
+      var firstTouch = savedCode();
+      if (firstTouch) return firstTouch;
+    }
     try { localStorage.setItem(KEY, JSON.stringify({ code: code, expiresAt: Date.now() + MAX_AGE })); } catch (_) {}
     return code;
   }
@@ -87,7 +91,7 @@
     if (!event.target || event.target.id !== "auth-form") return;
     var input = event.target.querySelector("#affiliate-referral-code");
     if (input) {
-      if (input.value.trim()) saveCode(input.value);
+      if (input.value.trim()) saveCode(input.value, true);
       else clearCode();
     }
   }, true);
