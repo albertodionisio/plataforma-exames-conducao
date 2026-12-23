@@ -1,0 +1,53 @@
+# Sistema de afiliados — implementação técnica
+
+## Estado
+Implementação progressiva em curso. Esta documentação descreve o código integrado na `main`; não significa que os fluxos tenham sido validados visualmente em produção ou que as transferências estejam activas.
+
+## Regras de negócio
+- Comissão sobre o preço total da primeira compra paga de cada utilizador atribuído.
+- Nível 1: 15%; após 7 primeiros pagamentos válidos, Nível 2: 20%; após mais 10 primeiros pagamentos, Nível 3: 25%.
+- A percentagem aplicada à compra é a do nível anterior à contagem dessa compra. Assim, o 7.º indicado recebe a taxa do Nível 1; a partir do 8.º, aplica-se o Nível 2. O 17.º indicado recebe a taxa do Nível 2; a partir do 18.º, aplica-se o Nível 3.
+- Cada UID indicado só conta uma vez. Renovações não geram comissão nem contam para progressão.
+- Os níveis alcançados são permanentes. Uma reversão de comissão não apaga a progressão histórica.
+- Reembolso/cancelamento da primeira compra cria um movimento negativo idempotente no ledger.
+- Levantamento mínimo: 21 MT. Taxa: 21% sobre o valor pedido. O líquido é calculado antes da confirmação.
+- Carteiras aceites: M-Pesa e e-Mola.
+- Levantamentos são pedidos, revistos e transferidos manualmente pelo proprietário. O sistema não envia dinheiro automaticamente.
+
+## Atribuição
+- Cada afiliado activa o perfil e recebe um código único.
+- O link usa `/?ref=CODIGO#/entrar`.
+- O código é guardado no browser até 30 dias e é apresentado no formulário de criação de conta.
+- A API só aceita a atribuição na sessão de criação da conta: compara `auth_time` do token com a data de criação devolvida pelo Firebase Admin (tolerância de 10 minutos).
+- Atribuição é imutável, uma por UID, não permite auto-indicação e é recusada se já existir subscrição.
+- Código inválido não impede a criação da conta; a interface informa que a conta ficou sem afiliado.
+
+## Dados Firestore
+- `affiliates/{uid}`: código, nível, número de indicados pagos, saldo em cêntimos e total histórico.
+- `affiliate_codes/{code}`: UID proprietário do código.
+- `affiliate_attributions/{referredUid}`: atribuição fixa, primeira compra paga e estado da reversão.
+- `affiliate_ledger/{entryId}`: movimentos positivos/negativos append-only (comissão, reversão, pedido e libertação de levantamento).
+- `affiliate_withdrawals/{requestId}`: pedido, carteira, número, valor bruto, taxa, líquido e estado.
+- Todas estas colecções são inacessíveis directamente pelo browser nas regras Firestore; o acesso passa por APIs autenticadas.
+
+## APIs
+- `POST /api/affiliates/profile`: activar perfil e criar código/link.
+- `GET /api/affiliates/profile`: consultar o próprio perfil.
+- `POST /api/affiliates/attribute`: atribuir código à conta recém-criada.
+- `GET /api/affiliates/dashboard`: painel e histórico do próprio UID.
+- `GET|POST /api/affiliates/withdrawal`: consultar ou pedir levantamento.
+- `GET|POST /api/admin/affiliates/withdrawal`: listar pedidos (proprietário) e aprovar/rejeitar/marcar como pago após transferência manual.
+- `POST /api/admin/affiliates/reverse`: reversão administrativa idempotente de uma primeira compra reembolsada/cancelada.
+
+## Integração ePay
+A confirmação de primeira compra é executada dentro da mesma transacção Firestore que confirma o pagamento e activa a subscrição. A chave do ledger é derivada do ID da transacção, impedindo crédito duplicado em callbacks/retries concorrentes. Os eventos assinados `payment.cancelled` e `payment.refunded` revertem a comissão da primeira compra; a sincronização ePay também reconhece estados `cancelled` e `refunded`. Uma transacção cancelada não pode ser reactivada por um aviso `paid` atrasado.
+
+## Levantamentos
+O pedido reserva o valor bruto no saldo do afiliado e cria o movimento de ledger na mesma transacção. O ecrã apresenta taxa e líquido antes de enviar. O proprietário aprova, executa a transferência fora do sistema e só depois marca o pedido como pago. Se uma reversão tornar o saldo negativo enquanto o pedido ainda está pendente, a aprovação é bloqueada; o pedido pode ser rejeitado/libertado ou aguardar saldo recuperado.
+
+## Limitações e validações pendentes
+- Não foi implementado período de maturação de 7–14 dias, porque o PDF apresenta-o como recomendação ainda por confirmar. As comissões ficam disponíveis após o pagamento confirmado e podem ser revertidas por movimento compensatório.
+- A interface de afiliados e o campo de registo estão integrados em ficheiros próprios, sem tocar em `app.js`/`styles.css` reservados por GER-048. Falta a validação de interface em telemóvel/computador.
+- A revisão de levantamentos é manual; não há integração de pagamento em massa nem transferência automática.
+- Não foi executado pagamento real, reembolso real, saque real, nem alteradas credenciais ou ambiente ePay Live.
+- A produção Vercel deve ser verificada separadamente; um commit na `main` não prova que o deployment correspondente esteja READY.
