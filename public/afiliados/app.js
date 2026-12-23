@@ -50,6 +50,7 @@
       "<div class='af-header'><div><h1>O meu painel de afiliado</h1><p class='af-muted'>Acompanha os teus convites e comissões.</p></div><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div>" +
       "<section class='card'><div class='af-grid'>" +
       "<div class='af-metric'><small>Nível actual</small><strong>Nível " + tier + " · " + esc(p.commissionPercent) + "%</strong></div>" +
+      "<div class='af-metric'><small>Pessoas convidadas</small><strong>" + esc(referrals.length) + "</strong></div>" +
       "<div class='af-metric'><small>Assinantes pagos indicados</small><strong>" + esc(p.paidReferrals) + "</strong></div>" +
       "<div class='af-metric'><small>Saldo disponível</small><strong>" + esc(money(p.balance)) + "</strong></div>" +
       "<div class='af-metric'><small>Total de comissões geradas</small><strong>" + esc(money(p.totalEarned)) + "</strong></div>" +
