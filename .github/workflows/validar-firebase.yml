@@ -60,9 +60,9 @@ jobs:
         run: node scripts/testar-admin-epay-sync.js
       - name: Testar pesquisa, detalhes e paginação do painel administrativo
         run: node scripts/testar-admin-list.js
-      - name: Testar regras do sistema de afiliados (sem chamadas externas)
+      - name: Testar ledger, progressão, reversões e levantamentos de afiliados
         run: node scripts/testar-afiliados.js
-      - name: Testar integração visual e código de convite
+      - name: Testar painel, histórico de níveis e código de convite
         run: node scripts/testar-afiliados-ui.js
       - name: Testar integração ePay (sem chamadas externas)
         run: node scripts/testar-epay.js
