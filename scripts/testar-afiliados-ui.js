@@ -19,6 +19,7 @@ assert.match(panel, /\/api\/affiliates\/dashboard/);
 assert.match(panel, /\/api\/affiliates\/withdrawal/);
 assert.match(panel, /mínimo: 21 MT/i);
 assert.match(panel, /Taxa: 21%/);
+assert.match(panel, /Percurso dos níveis/);
 assert.doesNotMatch(panel, /collection\(["']affiliate_/);
 assert.match(adminPage, /src="admin\.js"/);
 assert.match(admin, /\/api\/admin\/affiliates\/withdrawal/);
