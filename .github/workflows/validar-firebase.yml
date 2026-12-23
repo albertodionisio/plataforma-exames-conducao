@@ -62,7 +62,7 @@ jobs:
         run: node scripts/testar-admin-list.js
       - name: Testar ledger, progressão, reversões e levantamentos de afiliados
         run: node scripts/testar-afiliados.js
-      - name: Testar painel, histórico de níveis e código de convite
+      - name: Testar painel, métricas, histórico de níveis e código de convite
         run: node scripts/testar-afiliados-ui.js
       - name: Testar integração ePay (sem chamadas externas)
         run: node scripts/testar-epay.js
