@@ -30,6 +30,14 @@ jobs:
           node --check scripts/testar-admin-list.js
           node --check app.js
           node --check lib/epay.js
+          node --check lib/affiliates.js
+          node --check api/affiliates/profile.js
+          node --check api/affiliates/attribute.js
+          node --check api/affiliates/dashboard.js
+          node --check api/affiliates/withdrawal.js
+          node --check api/admin/affiliates/withdrawal.js
+          node --check api/admin/affiliates/reverse.js
+          node --check scripts/testar-afiliados.js
           node --check lib/email-validation.js
           node --check api/auth/email-check.js
           node --check api/payments/create.js
@@ -48,6 +56,8 @@ jobs:
         run: node scripts/testar-admin-epay-sync.js
       - name: Testar pesquisa, detalhes e paginação do painel administrativo
         run: node scripts/testar-admin-list.js
+      - name: Testar regras do sistema de afiliados (sem chamadas externas)
+        run: node scripts/testar-afiliados.js
       - name: Testar integração ePay (sem chamadas externas)
         run: node scripts/testar-epay.js
       - name: Testar retries idempotentes do checkout (sem chamadas externas)
