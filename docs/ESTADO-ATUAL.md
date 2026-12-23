@@ -1,3 +1,17 @@
+## Adenda — sistema de afiliados BE-003 / FE-016 (24/12/2026)
+
+- Reservadas na `main` as tarefas BE-003 (backend/ledger/ePay) e FE-016 (registo, painel e gestão de levantamentos). A implementação está em curso; não marcar concluída antes da validação integral.
+- Motor em `lib/affiliates.js`: comissões 15% / 20% / 25%; progressão após 7 + 10 primeiras compras pagas; comissão calculada sobre o preço total da primeira compra; renovações excluídas; nível permanente; histórico de promoções; reversão idempotente em reembolso/cancelamento.
+- Integração ePay em `lib/epay.js` e `api/payments/webhook.js`: crédito da comissão na mesma transacção Firestore da activação da subscrição; eventos assinados de cancelamento/reembolso revertem o ledger. Uma transacção cancelada não é reactivada por um aviso `paid` atrasado.
+- Levantamentos: mínimo 21 MT; taxa de 21% sobre o pedido; líquido calculado antes de confirmar; M-Pesa/e-Mola; revisão e transferência manuais. Aprovação bloqueada quando o saldo fica negativo após reversão. Não existe pagamento automático.
+- APIs e colecções afiliadas são server-side; regras Firestore negam leitura/escrita directa. Interface em `public/afiliados/`, com campo de convite na criação de conta e páginas de afiliado/proprietário; `app.js` e `styles.css` não foram alterados, respeitando a reserva GER-048.
+- CI Firebase run [51449747817](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/51449747817) SUCCESS no commit `4c5b4fd`: testes do motor, regras Firestore, interface e código de convite passaram.
+- Nova CI Firebase run [51450453069](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/51450453069) — testes de sintaxe, comissões/ledger, níveis, reversões ePay, levantamentos, painel e código de convite passaram; instalação do Emulator Suite ainda estava em curso na última consulta.
+- O PDF recomenda um prazo de maturação de 7–14 dias, mas identifica-o como recomendação por confirmar; não foi activado. As comissões ficam disponíveis após confirmação ePay e podem ser revertidas por movimento compensatório.
+- Não foram executados pagamentos, reembolsos ou levantamentos reais; não foram alterados segredos, preços, planos ou ePay Live. A publicação Production e a validação visual em dispositivos continuam por confirmar.
+
+---
+
 ## Estado de execução — 21/12/2026 (CI de Planos, Administração e Firebase)
 
 - «Validar exames» run [50755265291](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/50755265291) SUCCESS no commit `aba3541f45cb71e4d6d5d22dcc3fe7165a88c23a`. Inclui `scripts/testar-assinaturas.js`, fluxo completo dos exames, validador oficial, auditoria pedagógica dos 51 exames, duplicações e verificação de imagens/sinais.
