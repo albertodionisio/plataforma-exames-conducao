@@ -3,13 +3,24 @@ const epay = require("../../../lib/epay");
 const adminAuth = require("../../../lib/admin");
 const affiliates = require("../../../lib/affiliates");
 module.exports = async function reviewAffiliateWithdrawal(req, res) {
-  if (req.method !== "POST") { res.setHeader("Allow", "POST"); return epay.json(res, 405, { error: "Método não permitido." }); }
+  if (req.method !== "POST" && req.method !== "GET") { res.setHeader("Allow", "GET, POST"); return epay.json(res, 405, { error: "Método não permitido." }); }
   try {
     await adminAuth.authenticatedOwner(req);
+    const db = epay.getDb();
+    if (req.method === "GET") {
+      const snap = await db.collection("affiliate_withdrawals").orderBy("createdAt", "desc").limit(100).get();
+      const items = snap.docs.map(doc => {
+        const d = doc.data();
+        return { id: doc.id, affiliateUid: d.affiliateUid, amount: affiliates.money(Number(d.amountCents) || 0),
+          fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
+          method: d.method, phone: d.phone, status: d.status, createdAt: d.createdAt || null };
+      });
+      return epay.json(res, 200, { items });
+    }
     const body = req.body || {};
     const id = String(body.withdrawalId || "").trim();
     if (!id || id.length > 180) return epay.json(res, 400, { error: "Pedido de levantamento inválido." });
-    const result = await affiliates.reviewWithdrawal(epay.getDb(), id, String(body.action || ""), require("firebase-admin"));
+    const result = await affiliates.reviewWithdrawal(db, id, String(body.action || ""), require("firebase-admin"));
     return epay.json(res, 200, result);
   } catch (error) {
     console.error("Falha na revisão de levantamento afiliado:", error && error.message);
