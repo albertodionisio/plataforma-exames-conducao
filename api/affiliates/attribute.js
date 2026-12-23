@@ -9,8 +9,11 @@ module.exports = async function affiliateAttribute(req, res) {
     const admin = require("firebase-admin");
     const account = await admin.auth(epay.getAdmin()).getUser(user.uid);
     const createdAt = Date.parse(account.metadata && account.metadata.creationTime || "");
-    if (!Number.isFinite(createdAt) || Date.now() - createdAt > 30 * 86400000)
-      return epay.json(res, 200, { attributed: false, reason: "attribution_window_expired" });
+    const authAt = Number(user.auth_time) * 1000;
+    // Atribuição só na sessão de criação da conta; o código guardado pelo
+    // link pode aguardar até 30 dias, mas não pode ser aplicado a contas antigas.
+    if (!Number.isFinite(createdAt) || !Number.isFinite(authAt) || Math.abs(authAt - createdAt) > 10 * 60 * 1000)
+      return epay.json(res, 200, { attributed: false, reason: "not_signup_session" });
     const result = await affiliates.attributeUser(epay.getDb(), user.uid, code, admin);
     return epay.json(res, 200, result);
   } catch (error) {
