@@ -11,6 +11,7 @@ assert.match(index, /href="\/public\/afiliados\/">[\s\S]*?<span>Afiliados<\/span
 assert.ok(index.indexOf('src="app.js"') < index.indexOf('src="public/afiliados/signup.js"'));
 assert.match(signup, /auth-confirm-password/);
 assert.match(signup, /localStorage/);
+assert.match(signup, /firstTouch/);
 assert.match(signup, /30 \* 24 \* 60 \* 60 \* 1000/);
 assert.match(signup, /\/api\/affiliates\/attribute/);
 assert.match(page, /firebase-auth-compat\.js/);
