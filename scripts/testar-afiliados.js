@@ -123,6 +123,20 @@ async function main() {
     amount: "20.99", method: "emola", phone: "861234567"
   }, admin).then(() => false, () => true);
   assert.equal(belowMinimum, true);
+  const approved = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
+    amount: "21", method: "emola", phone: "+258861234567"
+  }, admin);
+  assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "approve", admin)).status, "approved");
+  assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin)).status, "paid");
+
+  const blockedDb = new FakeDb();
+  blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: 5000, totalEarnedCents: 5000 });
+  const blockedRequest = await affiliates.requestWithdrawal(blockedDb, "blockedOwner", {
+    amount: "21", method: "mpesa", phone: "841234567"
+  }, admin);
+  blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: -750, totalEarnedCents: 5000 });
+  const blockedApproval = await affiliates.reviewWithdrawal(blockedDb, blockedRequest.id, "approve", admin).then(() => false, error => error.status === 409);
+  assert.equal(blockedApproval, true, "um saldo negativo após reversão não pode ser aprovado para transferência");
   console.log("testar-afiliados: OK");
 }
 main().catch(error => { console.error(error); process.exit(1); });
