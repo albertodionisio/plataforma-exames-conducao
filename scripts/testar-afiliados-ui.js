@@ -20,6 +20,7 @@ assert.match(panel, /\/api\/affiliates\/withdrawal/);
 assert.match(panel, /mínimo: 21 MT/i);
 assert.match(panel, /Taxa: 21%/);
 assert.match(panel, /Percurso dos níveis/);
+assert.match(panel, /Pessoas convidadas/);
 assert.match(panel, /Total recebido em levantamentos/);
 assert.match(panel, /Falta para o mínimo de 21 MT/);
 assert.doesNotMatch(panel, /collection\(["']affiliate_/);
