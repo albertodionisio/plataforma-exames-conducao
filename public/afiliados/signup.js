@@ -86,7 +86,10 @@
   document.addEventListener("submit", function (event) {
     if (!event.target || event.target.id !== "auth-form") return;
     var input = event.target.querySelector("#affiliate-referral-code");
-    if (input && input.value.trim()) saveCode(input.value);
+    if (input) {
+      if (input.value.trim()) saveCode(input.value);
+      else clearCode();
+    }
   }, true);
   try {
     if (window.firebase && window.firebase.auth) window.firebase.auth().onAuthStateChanged(attributeCurrentUser);
