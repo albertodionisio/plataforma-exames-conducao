@@ -1,6 +1,11 @@
 "use strict";
 const epay = require("../../lib/epay");
 const affiliates = require("../../lib/affiliates");
+function iso(value) {
+  if (value && typeof value.toDate === "function") return value.toDate().toISOString();
+  if (value instanceof Date) return value.toISOString();
+  return null;
+}
 module.exports = async function affiliateWithdrawal(req, res) {
   try {
     const user = await epay.authenticatedUser(req);
@@ -15,7 +20,7 @@ module.exports = async function affiliateWithdrawal(req, res) {
         const d = doc.data();
         return { id: doc.id, amount: affiliates.money(Number(d.amountCents) || 0),
           fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
-          method: d.method, status: d.status, createdAt: d.createdAt || null };
+          method: d.method, status: d.status, createdAt: iso(d.createdAt) };
       });
       return epay.json(res, 200, { items });
     }
