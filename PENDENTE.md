@@ -9,7 +9,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Executar por etapas e não marcar como activo qualquer anúncio, formulário ou documento sem confirmação funcional/factual. Não inventar preços, posições, benefícios ou afirmações legais.
 
 ## BE-003 — fundação segura do sistema de afiliados
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros: `lib/epay.js`, `lib/affiliates.js`, `api/affiliates/`, `firestore.rules`, `firestore.indexes.json`, `scripts/testar-afiliados.js`, workflow Firebase e documentação técnica — último sinal: 2026-12-24.
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros: `lib/epay.js`, `lib/affiliates.js`, `api/affiliates/`, `api/admin/affiliates/`, `firestore.rules`, `scripts/testar-afiliados.js`, workflow Firebase e documentação técnica — último sinal: 2026-12-24.
+- Parcial: motor de comissão e ledger; atribuição única; níveis permanentes; reversão idempotente; cálculo do levantamento mínimo de 21 MT com taxa de 21%; APIs de perfil, atribuição, painel, levantamento e revisão manual; regras Firestore server-only; teste automatizado e CI adicionados. Falta executar CI, corrigir eventuais falhas, ligar a atribuição ao registo e completar a interface em FE-016.
 - Pedido: implementar a lógica server-side do programa de afiliados ESTRADA-JB, conforme `Sistema_de_Afiliados_Plataforma_Exames.pdf` e decisões posteriores do proprietário.
 - Regras confirmadas: comissão de 15% / 20% / 25%; 7 primeiros indicados com primeira compra paga para Nível 2 e mais 10 primeiras compras pagas desde o Nível 2 para Nível 3; comissão sobre o preço total do primeiro plano pago; cada UID indicado conta uma única vez; renovações não geram comissão nem contam para nível; comissão revertida em reembolso/cancelamento da primeira compra; níveis permanentes após alcançados; mínimo de levantamento 21 MT; taxa de levantamento 21% sobre o montante pedido, calculada e mostrada antes da confirmação; meios M-Pesa e e-Mola.
 - Âmbito desta etapa: atribuição fixa de afiliado no registo, código/link único, prevenção de auto-indicação e atribuições duplicadas, ledger imutável/idempotente, processamento apenas após confirmação ePay validada, reversões idempotentes, saldo e progresso por UID, pedidos de levantamento protegidos e revisão administrativa/manual. Não executar transferências nem automatizar pagamentos.
@@ -121,3 +122,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 ## PUB-002 — alteração do primeiro espaço do catálogo (21/12/2026)
 - O espaço superior do catálogo de exames passa a Display 728×90 px, mantendo a mesma posição e as regras de elegibilidade por plano.
 - Até a nova zona ser configurada no ambiente de build, o quadro 728×90 permanece visível como reserva; não declarar criativo real activo.
+
+
+## FE-016 — registo com código de convite e painel do afiliado
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros: `index.html`, `public/afiliados/`, testes de interface e documentação — último sinal: 2026-12-24.
+- Pedido: integrar o programa de afiliados na experiência da plataforma, sem alterar `app.js` ou `styles.css` enquanto GER-048 mantiver esses ficheiros reservados.
+- Inclui: guardar código do link por até 30 dias; campo opcional no formulário de criação de conta; atribuição apenas na sessão de criação e uma única vez; painel do afiliado com nível, progresso, saldo, link/código copiáveis, indicados, comissões, histórico e pedido de levantamento; pré-visualização clara do valor, taxa de 21% e líquido; histórico de saques; ligação de navegação e layout coerente com a identidade ESTRADA-JB.
+- Segurança: todos os dados financeiros vêm das APIs autenticadas; não ler colecções privadas directamente no browser; não expor dados pessoais dos indicados; não automatizar pagamentos.
+- Pronto quando: testes estáticos e funcionais da interface passam; utilizador comum não acede a dados de terceiros; formulário de registo preserva o código sem bloquear registos inválidos; painel funciona em telemóvel e computador.
+- Dependência: a autorização de registo e APIs é BE-003; não tocar em ficheiros reservados por GER-048.
