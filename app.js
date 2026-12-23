@@ -887,10 +887,112 @@ function pararRelogio() {
       return true;
     } catch (e) { return false; }
   }
+  // Banner contextual de adesão: recomenda o próximo plano sem alterar preços,
+  // regras de acesso ou activação de subscrições.
+  function planoVigenteParaBanner() {
+    if (!authUser || !subscriptionReady || !subscriptionData ||
+        subscriptionData.uid !== authUser.uid || subscriptionData.status !== "active") return "free";
+    var codigo = String(subscriptionData.planCode || "");
+    var limite = limiteDoPlano(subscriptionData);
+    var inicio = dataAssinaturaMs(subscriptionData.startsAt);
+    var fim = dataAssinaturaMs(subscriptionData.endsAt);
+    var carencia = dataAssinaturaMs(subscriptionData.graceUntil);
+    var agora = Date.now();
+    var acessoAte = Number.isFinite(carencia) ? Math.max(fim, carencia) : fim;
+    if (!limite || !Number.isFinite(inicio) || !Number.isFinite(fim) ||
+        inicio > agora || acessoAte <= agora) return "free";
+    return codigo;
+  }
+
+  function renderizarBannerUpgradeEstrada(hashRota) {
+    var rotasPermitidas = ["/", "/exames", "/quiz-sinais", "/resultado", "/rever"];
+    var container = document.getElementById("estrada-banner-upgrade");
+    if (!container) {
+      container = document.createElement("section");
+      container.id = "estrada-banner-upgrade";
+      container.className = "estrada-upgrade-banner";
+      container.hidden = true;
+      container.setAttribute("aria-label", "Sugestão de plano ESTRADA-JB");
+      app.parentNode.insertBefore(container, app);
+    }
+
+    if (!authReady || !subscriptionReady || rotasPermitidas.indexOf(hashRota) === -1) {
+      container.hidden = true;
+      container.innerHTML = "";
+      return;
+    }
+
+    if (!document.getElementById("estrada-upgrade-banner-styles")) {
+      var estilos = document.createElement("style");
+      estilos.id = "estrada-upgrade-banner-styles";
+      estilos.textContent = [
+        ".estrada-upgrade-banner{box-sizing:border-box;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:center;width:calc(100% - 28px);max-width:900px;margin:14px auto 0;padding:15px 48px 15px 17px;border:1px solid #d9c58e;border-radius:15px;background:linear-gradient(115deg,#fffaf0 0%,#f3f6fb 100%);box-shadow:0 5px 18px rgba(20,40,75,.08);color:#192b49;font-family:Arial,sans-serif}",
+        ".estrada-upgrade-banner[hidden]{display:none!important}",
+        ".estrada-upgrade-copy{min-width:0}",
+        ".estrada-upgrade-kicker{margin:0 0 4px;color:#8a6b2e;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}",
+        ".estrada-upgrade-title{margin:0 0 4px;color:#14284b;font-size:1rem;font-weight:800;line-height:1.3}",
+        ".estrada-upgrade-description{margin:0;color:#5d6879;font-size:.84rem;line-height:1.45}",
+        ".estrada-upgrade-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 13px;border:0;border-radius:9px;background:#14284b;color:#fff;text-decoration:none;text-align:center;font-size:.82rem;font-weight:800;line-height:1.25}",
+        ".estrada-upgrade-action:hover{background:#24436f}",
+        ".estrada-upgrade-diamond{display:inline-block;color:#f4d477;font-size:1.2rem;line-height:1;text-shadow:0 0 5px rgba(255,214,111,.9),0 0 12px rgba(255,190,64,.75);animation:estrada-diamante-brilho 1.8s ease-in-out infinite}",
+        ".estrada-upgrade-close{position:absolute;top:7px;right:8px;display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#657084;font-size:1.35rem;cursor:pointer}",
+        ".estrada-upgrade-close:hover{background:rgba(20,40,75,.08);color:#14284b}",
+        ".estrada-upgrade-action:focus-visible,.estrada-upgrade-close:focus-visible{outline:3px solid #b8924a;outline-offset:3px}",
+        "@keyframes estrada-diamante-brilho{0%,100%{transform:scale(.94);filter:brightness(.95)}50%{transform:scale(1.16);filter:brightness(1.35)}}",
+        "@media(max-width:560px){.estrada-upgrade-banner{grid-template-columns:minmax(0,1fr);gap:10px;width:calc(100% - 22px);margin-top:10px;padding:13px 42px 14px 14px}.estrada-upgrade-action{justify-self:start;min-height:40px}}",
+        "@media(prefers-reduced-motion:reduce){.estrada-upgrade-diamond{animation:none}}"
+      ].join("");
+      document.head.appendChild(estilos);
+    }
+
+    var planoActual = planoVigenteParaBanner();
+    var recomendacoes = {
+      free: { codigo:"weekly_basic", titulo:"Desbloqueia mais exames com o Semanal Básico", descricao:"Acede aos exames 1–25 durante 7 dias e continua a tua preparação." },
+      weekly_basic: { codigo:"weekly_full", titulo:"Queres preparar-te com todos os exames?", descricao:"Passa para o Semanal Completo e desbloqueia os 51 exames durante 7 dias." },
+      weekly_full: { codigo:"monthly_full", titulo:"Mantém o acesso durante mais tempo", descricao:"Com o Mensal Completo, tens os 51 exames disponíveis durante 30 dias." },
+      monthly_basic: { codigo:"monthly_full", titulo:"Desbloqueia também os exames restantes", descricao:"Com o Mensal Completo, acedes aos exames 1–51 durante 30 dias." },
+      monthly_full: { codigo:"", titulo:"Tens o plano mais completo activo", descricao:"O teu Mensal Completo dá-te acesso aos 51 exames durante 30 dias." }
+    };
+    var recomendacao = recomendacoes[planoActual] || recomendacoes.free;
+    var planos = window.APP && Array.isArray(window.APP.planos) ? window.APP.planos : [];
+    var codigos = ["free", "weekly_basic", "weekly_full", "monthly_basic", "monthly_full"];
+    var indice = codigos.indexOf(recomendacao.codigo);
+    var planoDestino = indice >= 0 ? planos[indice] : null;
+    var nomeDestino = planoDestino && planoDestino.nome ? planoDestino.nome : "";
+    var chaveDispensa = "estrada.upgrade-banner.dismissed." +
+      (authUser && authUser.uid ? authUser.uid : "visitante") + "." + planoActual;
+    try {
+      if (window.localStorage && localStorage.getItem(chaveDispensa) === "1") {
+        container.hidden = true;
+        container.innerHTML = "";
+        return;
+      }
+    } catch (_) {}
+
+    var chamada = planoActual === "monthly_full" ?
+      '<span class="estrada-upgrade-action" aria-label="Plano completo activo"><span class="estrada-upgrade-diamond" aria-hidden="true">◆</span> Plano completo</span>' :
+      '<a class="estrada-upgrade-action" href="#/planos"><span class="estrada-upgrade-diamond" aria-hidden="true">◆</span> Conhecer ' + esc(nomeDestino) + '</a>';
+    container.innerHTML =
+      '<div class="estrada-upgrade-copy">' +
+        '<p class="estrada-upgrade-kicker">ESTRADA-JB · ' + (planoActual === "free" ? "Mais possibilidades de preparação" : "Uma opção para evoluir") + '</p>' +
+        '<p class="estrada-upgrade-title">' + esc(recomendacao.titulo) + '</p>' +
+        '<p class="estrada-upgrade-description">' + esc(recomendacao.descricao) +
+        (planoDestino && planoDestino.preco ? ' · ' + esc(planoDestino.preco) : '') + '</p>' +
+      '</div>' + chamada +
+      '<button class="estrada-upgrade-close" type="button" aria-label="Fechar sugestão">×</button>';
+    container.hidden = false;
+    container.querySelector(".estrada-upgrade-close").addEventListener("click", function () {
+      try { if (window.localStorage) localStorage.setItem(chaveDispensa, "1"); } catch (_) {}
+      container.hidden = true;
+      container.innerHTML = "";
+    });
+  }
+
   function rota() {
     pararRelogio();
     if (window.destruirQuizSinais) window.destruirQuizSinais();
     var h = location.hash.replace("#", "") || "/";
+    renderizarBannerUpgradeEstrada(h);
     var documentoAberto = h === "/codigo" || h === "/sinais";
     if (document.body && document.body.classList) document.body.classList.toggle("documento-aberto", documentoAberto);
     if (!authReady) { app.innerHTML = "<p>A carregar...</p>"; return; }
