@@ -38,6 +38,9 @@ jobs:
           node --check api/admin/affiliates/withdrawal.js
           node --check api/admin/affiliates/reverse.js
           node --check scripts/testar-afiliados.js
+          node --check public/afiliados/signup.js
+          node --check public/afiliados/app.js
+          node --check public/afiliados/admin.js
           node --check lib/email-validation.js
           node --check api/auth/email-check.js
           node --check api/payments/create.js
