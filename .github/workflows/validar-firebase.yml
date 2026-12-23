@@ -70,7 +70,7 @@ jobs:
         run: node scripts/testar-epay-checkout.js
       - name: Testar consulta e recuperação do estado do pagamento (sem chamadas externas)
         run: node scripts/testar-epay-status.js
-      - name: Impedir regressão de pagamentos confirmados por notificações atrasadas
+      - name: Testar estados terminais e reversão de comissão após reembolso ePay
         run: node scripts/testar-epay-estado-terminal.js
       - name: Testar sincronização multi-dispositivo (sem chamadas externas)
         run: node scripts/testar-sync.js
