@@ -107,6 +107,7 @@ async function main() {
   const tierProfile = tierDb.read("affiliates", "tierOwner");
   assert.equal(tierProfile.tier, 3);
   assert.equal(tierProfile.paidReferrals, 18);
+  assert.deepEqual(tierProfile.tierHistory.map(item => item.tier), [1, 2, 3]);
 
   const payoutDb = new FakeDb();
   payoutDb.seed("affiliates", "payoutOwner", { uid: "payoutOwner", tier: 1, paidReferrals: 0, balanceCents: 5000, totalEarnedCents: 5000 });
