@@ -60,7 +60,7 @@
       });
       var data = await response.json();
       if (!response.ok) throw new Error(data.error || "Não foi possível guardar o convite.");
-      if (data.attributed || ["already_attributed", "not_signup_session", "already_subscribed", "self_referral", "invalid_code", "inactive_code"].includes(data.reason)) {
+      if (data.attributed || ["already_attributed", "already_subscribed", "self_referral", "invalid_code", "inactive_code"].includes(data.reason)) {
         clearCode();
         if (!data.attributed && data.reason === "invalid_code") {
           var card = document.querySelector(".auth-card");
