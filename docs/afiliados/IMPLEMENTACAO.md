@@ -18,7 +18,7 @@ Implementação progressiva em curso. Esta documentação descreve o código int
 ## Atribuição
 - Cada afiliado activa o perfil e recebe um código único.
 - O link usa `/?ref=CODIGO#/entrar`.
-- O código é guardado no browser até 30 dias e é apresentado no formulário de criação de conta.
+- O primeiro código de link visitado é guardado no browser até 30 dias (first-touch); um código introduzido manualmente no formulário de criação de conta pode substituí-lo.
 - A API só aceita a atribuição na sessão de criação da conta: compara `auth_time` do token com a data de criação devolvida pelo Firebase Admin (tolerância de 10 minutos).
 - Atribuição é imutável, uma por UID, não permite auto-indicação e é recusada se já existir subscrição.
 - Código inválido não impede a criação da conta; a interface informa que a conta ficou sem afiliado.
