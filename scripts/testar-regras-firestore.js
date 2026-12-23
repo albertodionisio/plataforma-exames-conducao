@@ -42,6 +42,11 @@ async function main() {
       await setDoc(doc(admin, "subscriptions/bob"), { uid: "bob", plan: "weekly", active: true });
       await setDoc(doc(admin, "payment_transactions/alice-payment"), { uid: "alice", status: "confirmed", amount: 150 });
       await setDoc(doc(admin, "payment_transactions/bob-payment"), { uid: "bob", status: "confirmed", amount: 80 });
+      await setDoc(doc(admin, "affiliates/alice"), { uid: "alice", code: "ALICE123", balanceCents: 5000 });
+      await setDoc(doc(admin, "affiliate_codes/ALICE123"), { affiliateUid: "alice" });
+      await setDoc(doc(admin, "affiliate_attributions/bob"), { affiliateUid: "alice", referredUid: "bob" });
+      await setDoc(doc(admin, "affiliate_ledger/commission_test"), { affiliateUid: "alice", amountCents: 750 });
+      await setDoc(doc(admin, "affiliate_withdrawals/payout_test"), { affiliateUid: "alice", amountCents: 2100, phone: "841234567" });
     });
 
     await assertFails(getDoc(doc(anonymous, "users/alice")));
@@ -98,8 +103,16 @@ async function main() {
     await assertFails(updateDoc(doc(alice, "payment_transactions/alice-payment"), { amount: 1 }));
     await assertFails(deleteDoc(doc(alice, "payment_transactions/alice-payment")));
     await assertFails(getDoc(doc(alice, "admin/secrets")));
+    for (const path of [
+      "affiliates/alice", "affiliate_codes/ALICE123", "affiliate_attributions/bob",
+      "affiliate_ledger/commission_test", "affiliate_withdrawals/payout_test"
+    ]) {
+      await assertFails(getDoc(doc(alice, path)));
+      await assertFails(setDoc(doc(alice, path), { forged: true }));
+    }
+    await assertFails(getDocs(collection(alice, "affiliate_ledger")));
 
-    console.log("APROVADO: regras Firestore — perfis email/telefone, claims, credenciais privadas, tentativas, assinaturas, pagamentos e default-deny.");
+    console.log("APROVADO: regras Firestore — perfis email/telefone, claims, credenciais privadas, tentativas, assinaturas, pagamentos e afiliados server-only e default-deny.");
   } finally {
     await testEnv.cleanup();
   }
