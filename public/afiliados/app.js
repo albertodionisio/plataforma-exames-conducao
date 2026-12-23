@@ -41,6 +41,7 @@
     var referrals = dashboard.referrals || [], ledger = dashboard.ledger || [], withdrawals = dashboard.withdrawals || [];
     var refRows = referrals.map(r => "<tr><td>" + esc(r.id.slice(-7)) + "</td><td>" + esc(formatDate(r.registeredAt)) + "</td><td>" + esc(formatDate(r.firstPaidAt)) + "</td><td><span class='af-status'>" + esc(r.status) + "</span></td></tr>");
     var ledgerRows = ledger.map(x => "<tr><td>" + esc(formatDate(x.createdAt)) + "</td><td>" + esc(x.type === "commission" ? "Comissão" : x.type === "commission_reversal" ? "Reversão" : x.type === "withdrawal_request" ? "Levantamento pedido" : "Ajuste") + "</td><td>" + esc(x.ratePercent ? x.ratePercent + "%" : "—") + "</td><td>" + esc(money(x.amount)) + "</td></tr>");
+    var tierRows = (p.tierHistory || []).map(x => "<tr><td>Nível " + esc(x.tier) + "</td><td>" + esc([15,20,25][Number(x.tier)-1] || "—") + "%</td><td>" + esc(formatDate(x.at)) + "</td><td>" + esc(x.paidReferrals || 0) + "</td></tr>");
     var payoutRows = withdrawals.map(x => "<tr><td>" + esc(formatDate(x.createdAt)) + "</td><td>" + esc(x.method === "mpesa" ? "M-Pesa" : "e-Mola") + "</td><td>" + esc(money(x.amount)) + "</td><td>" + esc(money(x.fee)) + "</td><td>" + esc(money(x.net)) + "</td><td><span class='af-status'>" + esc(x.status) + "</span></td></tr>");
     root.innerHTML =
       "<div class='af-header'><div><h1>O meu painel de afiliado</h1><p class='af-muted'>Acompanha os teus convites e comissões.</p></div><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div>" +
@@ -59,6 +60,7 @@
       "<label>Número da carteira<input name='phone' type='tel' placeholder='84 123 4567' required></label>" +
       "<div><small class='af-muted'>Taxa: <strong id='af-fee'>0,00 MT</strong><br>Recebes: <strong id='af-net'>0,00 MT</strong></small></div>" +
       "<button class='btn' type='submit' id='af-withdraw-submit'>Pedir levantamento</button></form></section>" +
+      "<section class='card'><h2>Percurso dos níveis</h2>" + table(["Nível alcançado","Comissão","Data","Assinantes pagos acumulados"],tierRows,"O teu percurso começa no Nível 1.") + "</section>" +
       "<section class='card'><h2>Pessoas que convidaste</h2>" + table(["Código de conta","Registo","Primeira assinatura","Estado"],refRows,"Ainda não tens pessoas indicadas.") + "</section>" +
       "<section class='card'><h2>Histórico de comissões</h2>" + table(["Data","Movimento","Taxa","Valor"],ledgerRows,"Ainda não existem movimentos.") + "</section>" +
       "<section class='card'><h2>Histórico de levantamentos</h2>" + table(["Data","Método","Pedido","Taxa","Recebes","Estado"],payoutRows,"Ainda não pediste levantamentos.") + "</section>" +
