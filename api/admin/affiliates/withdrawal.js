@@ -2,6 +2,11 @@
 const epay = require("../../../lib/epay");
 const adminAuth = require("../../../lib/admin");
 const affiliates = require("../../../lib/affiliates");
+function iso(value) {
+  if (value && typeof value.toDate === "function") return value.toDate().toISOString();
+  if (value instanceof Date) return value.toISOString();
+  return null;
+}
 module.exports = async function reviewAffiliateWithdrawal(req, res) {
   if (req.method !== "POST" && req.method !== "GET") { res.setHeader("Allow", "GET, POST"); return epay.json(res, 405, { error: "Método não permitido." }); }
   try {
@@ -13,7 +18,7 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
         const d = doc.data();
         return { id: doc.id, affiliateUid: d.affiliateUid, amount: affiliates.money(Number(d.amountCents) || 0),
           fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
-          method: d.method, phone: d.phone, status: d.status, createdAt: d.createdAt || null };
+          method: d.method, phone: d.phone, status: d.status, createdAt: iso(d.createdAt) };
       });
       return epay.json(res, 200, { items });
     }
