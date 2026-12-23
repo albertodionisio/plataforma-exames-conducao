@@ -78,6 +78,25 @@ service cloud.firestore {
       allow create, update, delete: if false;
     }
 
+    // Dados de afiliados e movimentos financeiros são exclusivamente server-side.
+    // O acesso do afiliado passa por endpoints autenticados que projectam apenas
+    // os campos necessários; nunca permitir leitura/escrita directa pelo browser.
+    match /affiliates/{uid} {
+      allow read, write: if false;
+    }
+    match /affiliate_codes/{code} {
+      allow read, write: if false;
+    }
+    match /affiliate_attributions/{uid} {
+      allow read, write: if false;
+    }
+    match /affiliate_ledger/{entryId} {
+      allow read, write: if false;
+    }
+    match /affiliate_withdrawals/{withdrawalId} {
+      allow read, write: if false;
+    }
+
     // Negar tudo o que não esteja explicitamente autorizado acima.
     match /{document=**} {
       allow read, write: if false;
