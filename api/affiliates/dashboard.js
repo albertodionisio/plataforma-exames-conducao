@@ -35,7 +35,11 @@ module.exports = async function affiliateDashboard(req, res) {
         fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
         method: d.method, status: d.status, createdAt: iso(d.createdAt), updatedAt: iso(d.updatedAt) };
     }).sort((a,b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
-    return epay.json(res, 200, { active: true, profile: affiliates.publicProfile(user.uid, profileSnap.data()), referrals, ledger, withdrawals });
+    const profile = affiliates.publicProfile(user.uid, profileSnap.data());
+    profile.tierHistory = (profile.tierHistory || []).map(item => ({
+      tier: item.tier, paidReferrals: item.paidReferrals, at: iso(item.at)
+    }));
+    return epay.json(res, 200, { active: true, profile, referrals, ledger, withdrawals });
   } catch (error) {
     console.error("Falha no painel de afiliado:", error && error.message);
     return epay.json(res, epay.safeError(error), { error: error && [400,401,403,503].includes(error.status) ? error.message : "Não foi possível carregar o painel de afiliado." });
