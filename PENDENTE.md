@@ -78,19 +78,16 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Apresentação: etiqueta superior «ADS · PUBLICIDADE»; no centro, a dimensão correspondente, em píxeis (largura × altura); moldura clara discreta, consistente com os quadros identificadores já usados no conteúdo dos exames.
 - Formatos: 300×250, 728×90, 300×100 e 250×250, sempre ligados à posição própria. O marcador desaparece visualmente quando o criativo real ocupa o contentor.
 
-## FIN-002 — Dashboard ePay · Recebimentos
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros reservados: `app.js`, `styles.css`, `api/admin/epay-sync.js`, `api/admin/overview.js`, `api/admin/list.js`, `scripts/testar-admin-epay-dashboard.js`, `.github/workflows/validar-firebase.yml` e `docs/admin/PAINEL-ADMINISTRACAO.md` — último sinal: 2026-12-24.
-- Parcial implementado: separador «ePay · Recebimentos» com saldo disponível/em maturação/em trânsito, bruto/taxa/líquido reais quando completos, estados pendentes/falhados, tabela de transacções com referência e ID ePay, método, pesquisa, filtros temporais/estado, paginação, exportação CSV e botão que reutiliza `/api/admin/epay-sync`. Sem nova função Serverless. Teste estático dedicado adicionado ao workflow. Commit da interface: `937b3a6`; teste: `7cda489`; workflow: `4c32a8f`; documentação: `c204650`.
-- Dependência concluída: FIN-005 (Assinaturas) foi implementada e os testes automatizados passaram; a classificação histórica sem fonte continua explicitamente «sem classificação».
-- Objectivo: painel próprio dos recebimentos ePay, reutilizando a integração e sincronização administrativa existente, sem duplicar chamadas nem criar nova função Serverless.
-- Exibir pagamentos locais por estado e referência, montante, moeda, método, taxa e valor líquido apenas quando efectivamente devolvidos pela ePay; distinguir valores desconhecidos e pagamentos não reconciliados.
-- Exibir saldo disponível, em maturação e em trânsito com moeda, ambiente e hora da última sincronização; a API oficial de saldo é apenas de leitura.
-- Exibir resumo da última sincronização: verificados, associados, sem correspondência, falhas e campos financeiros actualizados; não contar pagamentos de teste como receita real.
-- Filtros: 24h, 7, 15 e 30 dias e intervalo personalizado; pesquisa/paginação; exportação CSV segura.
-- Segurança: proprietário validado no servidor; segredo ePay nunca no browser; sincronização idempotente; nenhuma operação de levantamento/settle ou alteração de pagamentos.
-- Critérios de conclusão: testes de agregação, estados, deduplicação, reconciliação, dados financeiros incompletos, permissões e integração visual aprovados. Publicação fica condicionada à resolução do limite Vercel de 12 funções.
-- Não iniciar FIN-003 (AdCash) antes de concluir e testar FIN-002.
-- Nota de publicação global: o deployment Production do commit `129f5d53b5bb874c7e05237d1746c7837870260a` falhou com o limite de 12 Serverless Functions no plano Hobby; consolidar a arquitectura sem remover rotas antes de voltar a publicar.
+## FIN-003 — Dashboard AdCash · Publicidade
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros reservados: `app.js`, `styles.css`, `api/admin/overview.js`, `lib/adcash-reporting.js`, `scripts/testar-adcash-reporting.js`, `scripts/testar-adcash-dashboard-ui.js`, `.github/workflows/validar-firebase.yml` e `docs/admin/PAINEL-ADMINISTRACAO.md` — último sinal: 2026-12-24.
+- Dependências concluídas: FIN-005 (Assinaturas) e FIN-002 (ePay) implementadas e com CI SUCCESS; a publicação de ambas continua bloqueada pela contagem de funções Serverless no Vercel Hobby.
+- Objectivo: dashboard de receitas publicitárias e métricas reais usando a Publisher Reporting API v2 oficial da AdCash. Reutilizar `/api/admin/overview?source=adcash` como rota existente; não criar uma nova função Serverless.
+- Documentação oficial pesquisada e registada em `docs/admin/PAINEL-ADMINISTRACAO.md`: token Reporting API trocado em `POST /auth/token`, access token Bearer de 15 minutos, limite 60 pedidos/minuto; `GET /publishers/reports` com datas, dimensões e filtros; `GET /publishers/balance`.
+- Relatórios: earnings, cliques, impressões e visitantes únicos apenas quando devolvidos; agrupamento por data e zona; respeitar o máximo de duas dimensões, o limite temporal de 120 dias, paginação e moeda devolvida pela API (não assumir MZN nem converter sem fonte FX).
+- Segurança: token de Reporting API apenas em variável privada `ADCASH_REPORTING_API_TOKEN`; nunca no browser/repositório/logs. Se não estiver configurado, apresentar estado explícito sem inventar dados. Cache de access token e tratamento de HTTP 429.
+- Critérios de conclusão: testes de autenticação/token, normalização de relatórios, moeda, métricas ausentes, intervalo de datas, paginação, autorização do proprietário e integração visual aprovados. Sem dados reais até o proprietário configurar o token no ambiente Vercel.
+- Não declarar receitas confirmadas quando a API só fornece earnings/reporting; distinguir receita reportada e saldo de conta.
+- Nota de publicação global: deployment Production do commit `1295f5d53b5bb874c7e05237d1746c7837870260a` rejeitado pelo limite de 12 Serverless Functions do plano Hobby; a consolidação da arquitectura continua necessária para publicação.
 
 ## GER-048 — Painel de Administração do proprietário
 
