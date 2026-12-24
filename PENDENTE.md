@@ -88,7 +88,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Segurança: token de Reporting API apenas em variável privada `ADCASH_REPORTING_API_TOKEN`; nunca no browser/repositório/logs. Se não estiver configurado, apresentar estado explícito sem inventar dados. Cache de access token e tratamento de HTTP 429.
 - Critérios de conclusão: testes de autenticação/token, normalização de relatórios, moeda, métricas ausentes, intervalo de datas, paginação, autorização do proprietário e integração visual aprovados. Sem dados reais até o proprietário configurar o token no ambiente Vercel.
 - Não declarar receitas confirmadas quando a API só fornece earnings/reporting; distinguir receita reportada e saldo de conta.
-- Nota de publicação global: deployment Production do commit `1295f5d53b5bb874c7e05237d1746c7837870260a` rejeitado pelo limite de 12 Serverless Functions do plano Hobby; a consolidação da arquitectura continua necessária para publicação.
+- Nota de publicação global: o deployment Production `dpl_FCG6eAAMefFPYChxTmsE1nYwPvZ3`, commit `4f25528a7317f92b88eb3e22869a507a85c50526`, terminou `ERROR` com `exceeded_serverless_functions_per_deployment`: «No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan». O build compilou, mas a publicação foi rejeitada no patchBuild. Não foi adicionado endpoint Serverless pelos dashboards; a consolidação da arquitectura continua necessária. A variável `ADCASH_REPORTING_API_TOKEN` também não está configurada no projecto Vercel.
 
 ## GER-048 — Painel de Administração do proprietário
 
