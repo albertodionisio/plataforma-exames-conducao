@@ -1243,11 +1243,11 @@ function pararRelogio() {
         });
         var csv=destino.querySelector("#admin-subscription-csv");
         if(csv)csv.addEventListener("click",function(){
-          function cell(value){var v=value==null?"":String(value);if(/^[=+\\-@\\t\\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
+          function cell(value){var v=value==null?"":String(value);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
           var rows=[["Indicador","Valor"],["Receita bruta",finance.gross],["Taxas ePay",finance.fee],["Líquido",finance.net],["Transacções",finance.transactions]];
           (finance.byPlan||[]).forEach(function(row){rows.push(["Plano "+row.planName+" · bruto",row.gross]);});
-          var content=rows.map(function(row){return row.map(cell).join(";");}).join("\\r\\n");
-          var blob=new Blob(["\\uFEFF"+content],{type:"text/csv;charset=utf-8"});
+          var content=rows.map(function(row){return row.map(cell).join(";");}).join("\r\n");
+          var blob=new Blob(["\uFEFF"+content],{type:"text/csv;charset=utf-8"});
           var url=URL.createObjectURL(blob),link=document.createElement("a");
           link.href=url;link.download="estrada-jb-receitas-assinaturas.csv";
           document.body.appendChild(link);link.click();link.remove();setTimeout(function(){URL.revokeObjectURL(url);},1000);
