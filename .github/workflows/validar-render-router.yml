@@ -1,0 +1,28 @@
+name: Validar router Render
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "server.js"
+      - "api/affiliates/**"
+      - "api/admin/affiliates/**"
+      - "scripts/testar-render-router.js"
+      - ".github/workflows/validar-render-router.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  router:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter código da main
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validar rotas do servidor Render
+        run: node scripts/testar-render-router.js
