@@ -52,6 +52,17 @@ function response(status,payload){return {ok:status>=200&&status<300,status,json
   const noToken=api.createClient({apiToken:"",now:()=>now,fetchImpl:async()=>response(500,{})});
   await assert.rejects(noToken.getBalance(),error=>error.status===503&&/ADCASH_REPORTING_API_TOKEN/.test(error.message));
 
+  let reportAttempts=0;
+  const retryClient=api.createClient({apiToken:"retry-token",now:()=>now,fetchImpl:async(url)=>{
+    if(url.endsWith("/auth/token"))return response(200,{data:{access_token:"retry-access",expires_in:900}});
+    reportAttempts+=1;
+    if(reportAttempts===1)return response(429,{});
+    return response(200,{data:{rows:[{earnings:"1.00"}]},meta:{currency:"EUR",pagination:{limit:100,offset:0,total:1}}});
+  }});
+  const retried=await retryClient.getReport({startDate:"2026-12-18",endDate:"2026-12-24"});
+  assert.equal(reportAttempts,2,"HTTP 429 repete uma vez com backoff");
+  assert.equal(retried.totals.earnings,"1.00");
+
   const limited=api.createClient({apiToken:"token",now:()=>now,fetchImpl:async(url)=>{
     if(url.endsWith("/auth/token"))return response(200,{data:{access_token:"access",expires_in:900}});
     return response(429,{});
