@@ -78,6 +78,14 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Apresentação: etiqueta superior «ADS · PUBLICIDADE»; no centro, a dimensão correspondente, em píxeis (largura × altura); moldura clara discreta, consistente com os quadros identificadores já usados no conteúdo dos exames.
 - Formatos: 300×250, 728×90, 300×100 e 250×250, sempre ligados à posição própria. O marcador desaparece visualmente quando o criativo real ocupa o contentor.
 
+## FIN-005 — Dashboard de receitas de assinaturas ESTRADA-JB
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros reservados: `app.js`, `styles.css`, `api/admin/overview.js`, `lib/admin-metrics.js`, novo módulo financeiro interno de assinaturas, testes administrativos e documentação GER-048 — último sinal: 2026-12-24.
+- Âmbito desta fase: concluir primeiro o dashboard de receitas de assinaturas, com vendas pagas, renovações quando identificáveis, receita bruta por plano/período, taxas ePay e líquido apenas quando os campos reais estiverem completos, reembolsos/cancelamentos e indicação explícita dos dados não classificáveis.
+- Ordem aprovada pelo proprietário para esta sequência: (1) Assinaturas ESTRADA-JB; (2) ePay · Recebimentos; (3) AdCash · Publicidade. Não iniciar o dashboard seguinte antes de concluir e testar o actual.
+- Reutilizar endpoints administrativos existentes; não criar uma nova função Serverless por dashboard. Manter a autorização de proprietário e os filtros temporais existentes.
+- A integração BE-003 continua a reservar `lib/epay.js`; não alterar esse ficheiro enquanto BE-003 estiver em curso. Se a classificação histórica de compra inicial/renovação não estiver disponível nos registos, mostrar essa limitação e não inferir.
+- Depois de concluir e testar esta primeira página, retirar FIN-005 de EM CURSO e avançar para FIN-002 (ePay); FIN-003 (AdCash) só começa depois da conclusão de FIN-002. Nenhum dashboard é declarado publicado sem CI e Vercel Production READY.
+
 ## GER-048 — Painel de Administração do proprietário
 
 - Estado: **EM CURSO — primeira fase em conclusão técnica; validação final pendente**.
