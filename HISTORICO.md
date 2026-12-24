@@ -1,3 +1,13 @@
+## 2026-12-24 — FIN-005 — Dashboard de receitas de assinaturas ESTRADA-JB — CONCLUÍDA NO CÓDIGO E TESTES
+
+- Adicionado o separador «Receitas» ao GER-048, com receita bruta confirmada/activada, taxa ePay e líquido apenas quando todos os valores reais estão disponíveis, comparação com o período anterior, filtros, detalhe por plano e classificação de compra, e exportação CSV.
+- Criado `lib/admin-subscription-finance.js` com deduplicação por referência/ID e exclusão de pagamentos não pagos, moeda diferente ou sem activação da assinatura.
+- Os registos antigos sem classificação fiável de compra inicial/renovação permanecem «sem classificação»; não se inferiu o tipo. A classificação transaccional fica dependente da tarefa BE-003, que mantém `lib/epay.js` reservado.
+- Testes de agregação/deduplicação e integração visual adicionados ao workflow Firebase. O workflow Firebase e o workflow de acompanhamento no commit mais recente `1295f5d53b5bb874c7e05237d1746c7837870260a` terminaram SUCCESS; execução de validação da agregação no commit `2be023d1e1ec991df1c7dee4f4d6ec82c1cc22e` terminou SUCCESS.
+- O dashboard está concluído no código e validado automaticamente; **não está publicado**. O deployment Production `dpl_Dh9UEp3kfV9dkeRPr2R7ZLJ7yETo` falhou porque o plano Vercel Hobby rejeitou mais de 12 Serverless Functions. A consolidação do backend é uma dependência global para publicar.
+- Commits de implementação: `a47e5ea`, `dd52219`, `a872336`, `d1bdd33`, `f78c6be`, `65b4d46`, `cd5de89`, `1af3ca9`, `2be023d`, `c03bb53`, `1295f5d`.
+- CI: https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/51567880937
+
 ## 2026-12-20 — PUB-003 — Correcção de dimensões 728×90 — IMPLEMENTAÇÃO NO CÓDIGO
 
 - Actualizado `public/ad-policy.js` para usar Display 728×90 nas posições `catalogo-superior`, `codigo-estrada-cabecalho` e `sinais-transito-cabecalho`.
