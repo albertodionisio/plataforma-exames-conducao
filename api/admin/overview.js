@@ -2,6 +2,7 @@
 const epay = require("../../lib/epay");
 const adminAuth = require("../../lib/admin");
 const metrics = require("../../lib/admin-metrics");
+const subscriptionFinance = require("../../lib/admin-subscription-finance");
 
 function millis(value) {
   if (!value) return null;
@@ -43,6 +44,8 @@ module.exports = async function adminOverview(req, res) {
     const previousPayments = previousPaymentsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
     const currentRevenue = metrics.revenue(currentPayments);
     const previousRevenue = metrics.revenue(previousPayments);
+    const currentSubscriptionRevenue = subscriptionFinance.aggregate(currentPayments);
+    const previousSubscriptionRevenue = subscriptionFinance.aggregate(previousPayments);
     const examAttempts = [];
     const examUsers = new Set();
     for (const doc of historySnap.docs) {
@@ -72,6 +75,11 @@ module.exports = async function adminOverview(req, res) {
         environment: epayBalanceSnap.data().environment || null,
         syncedAt: isoTimestamp(epayBalanceSnap.data().syncedAt)
       } : null,
+      subscriptionRevenue: {
+        ...currentSubscriptionRevenue,
+        previousPeriodGross: previousSubscriptionRevenue.gross,
+        grossComparison: metrics.comparison(currentSubscriptionRevenue.grossCents, previousSubscriptionRevenue.grossCents)
+      },
       revenue: {
         currency: "MZN", gross: cents(currentRevenue.grossCents),
         epayFee: currentRevenue.transactions > 0 && currentRevenue.transactionsWithFee === currentRevenue.transactions ? cents(currentRevenue.feeCents) : null,
