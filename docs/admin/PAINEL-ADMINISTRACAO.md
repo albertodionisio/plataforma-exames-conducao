@@ -42,6 +42,16 @@ Para pagamentos de assinaturas efectivamente confirmados, activados e deduplicad
 
 A receita comercial de assinaturas e o registo do recebimento ePay são duas perspectivas da mesma operação. Nunca somar o valor do dashboard de assinaturas ao valor correspondente no dashboard ePay como se fossem receitas distintas.
 
+## 4.1 Os três dashboards de receitas — execução sequencial
+
+A fase actual contempla exactamente três dashboards, a concluir e validar um de cada vez, nesta ordem:
+
+1. **Assinaturas ESTRADA-JB:** vendas pagas e activadas, renovações, receita bruta por plano/período, taxas ePay e líquido real quando completo. A distinção entre compra inicial e renovação só pode ser apresentada quando existir classificação fiável no registo; transacções históricas sem esse campo ficam como «sem classificação».
+2. **ePay · Recebimentos:** pagamentos e estados do fornecedor, saldo/snapshots, taxas, líquido, referências e reconciliação entre registos locais e externos. Reutilizar a integração administrativa existente.
+3. **AdCash · Publicidade:** receitas e métricas disponibilizadas pela Publisher Reporting API, por período e zona, com impressões/cliques e outras dimensões apenas quando a API as fornecer.
+
+O dashboard de assinaturas é a primeira entrega. Só depois dos seus testes se inicia o dashboard ePay; o AdCash só começa depois de concluído e testado o ePay. A navegação pode ligar os três, mas cada fonte mantém os seus próprios dados e significado contabilístico. PawaPay, comissões de afiliados e outras áreas financeiras não fazem parte destes três dashboards desta fase e não devem atrasar nem ser confundidas com as receitas.
+
 ## 4.2 Contrato oficial ePay utilizado pelo dashboard
 
 Documentação oficial: [Documentação da API ePay](https://painel.epay.co.mz/docs/api) e [Programadores ePay](https://epay.co.mz/programadores).
@@ -69,16 +79,6 @@ Documentação oficial: [AdCash Publisher Reporting API v2](https://support.adca
 - O relatório deve preservar os campos e a moeda da API, identificar período/dimensões, mostrar a última sincronização e não apresentar como zero uma métrica ausente. Receitas reportadas e saldo disponível são conceitos diferentes.
 - O segredo deve ficar numa variável privada Vercel (planeada: `ADCASH_REPORTING_API_TOKEN`), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
 - A implementação AdCash continua a aguardar a conclusão e testes do dashboard ePay, conforme a sequência aprovada.
-
-## 4.1 Os três dashboards de receitas — execução sequencial
-
-A fase actual contempla exactamente três dashboards, a concluir e validar um de cada vez, nesta ordem:
-
-1. **Assinaturas ESTRADA-JB:** vendas pagas e activadas, renovações, receita bruta por plano/período, taxas ePay e líquido real quando completo. A distinção entre compra inicial e renovação só pode ser apresentada quando existir classificação fiável no registo; transacções históricas sem esse campo ficam como «sem classificação».
-2. **ePay · Recebimentos:** pagamentos e estados do fornecedor, saldo/snapshots, taxas, líquido, referências e reconciliação entre registos locais e externos. Reutilizar a integração administrativa existente.
-3. **AdCash · Publicidade:** receitas e métricas disponibilizadas pela Publisher Reporting API, por período e zona, com impressões/cliques e outras dimensões apenas quando a API as fornecer.
-
-O dashboard de assinaturas é a primeira entrega. Só depois dos seus testes se inicia o dashboard ePay; o AdCash só começa depois de concluído e testado o ePay. A navegação pode ligar os três, mas cada fonte mantém os seus próprios dados e significado contabilístico. PawaPay, comissões de afiliados e outras áreas financeiras não fazem parte destes três dashboards desta fase e não devem atrasar nem ser confundidas com as receitas.
 
 ## 5. Filtros e indicadores temporais
 
