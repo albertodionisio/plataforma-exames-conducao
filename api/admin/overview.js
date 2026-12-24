@@ -33,7 +33,7 @@ module.exports = async function adminOverview(req, res) {
         site: req.query && req.query["filters[site]"],
         device_type: req.query && req.query["filters[device_type]"]
       };
-      const client = adcash.createClient({ apiToken: process.env.ADCASH_REPORTING_API_TOKEN });
+      const client = adcash.getSharedClient(process.env.ADCASH_REPORTING_API_TOKEN);
       const report = await client.getReport({
         startDate: String(req.query.start_date || fallbackStart),
         endDate: String(req.query.end_date || today),
