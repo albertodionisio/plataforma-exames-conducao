@@ -173,8 +173,9 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 
 ## INF-001 — integração do router e publicação integral no Render
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 22:05 — ficheiros: `server.js`, `scripts/testar-render-router.js`, `PENDENTE.md`, `INSTRUCOES.md` — último sinal: 2026-12-24 22:05.
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 22:05 — ficheiros: `server.js`, `scripts/testar-render-router.js`, `.github/workflows/validar-render-router.yml`, `PENDENTE.md`, `INSTRUCOES.md` — último sinal: 2026-12-24 22:10.
 - Pedido do proprietário: adaptar a execução da aplicação ao Render e fazer com que os serviços Render publiquem as funcionalidades da `main`, reduzindo a dependência operacional do Vercel.
 - Âmbito deste bloco: encaminhar no servidor Node Render as rotas de API já implementadas e não reservadas; preservar métodos, autenticação, CORS, parsing JSON e corpo bruto de callbacks/webhooks; acrescentar testes locais do mapa de rotas; confirmar que o auto-deploy Render acompanha a `main`.
+- Parcial: `server.js` recebeu o encaminhamento de nove combinações método/rota para os seis módulos de afiliados já existentes. Criado `scripts/testar-render-router.js` e workflow isolado `.github/workflows/validar-render-router.yml`. Commits: `c703070`, `c498317`, `e5624a3`. Ainda falta resultado do workflow, deployment backend Render e health check.
 - Não alterar neste bloco ficheiros reservados por BE-003, FE-016, FIN-003 ou GER-048; não alterar segredos, ePay Live, domínios externos, nem criar um segundo serviço Render.
 - Pronto quando: rotas existentes mapeadas sem 404; testes do router aprovados; CI relevante aprovado; deployment backend Render LIVE no commit final e health check confirmado. Rotas ainda não implementadas ficam explicitamente pendentes, sem criar respostas falsas.
