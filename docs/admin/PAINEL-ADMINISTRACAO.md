@@ -78,7 +78,7 @@ Documentação oficial: [AdCash Publisher Reporting API v2](https://support.adca
 - `GET /publishers/balance` devolve saldo e moeda da conta. A resposta de exemplo da documentação usa EUR; a interface deve respeitar a moeda efectivamente devolvida, sem converter para MZN por estimativa.
 - O relatório deve preservar os campos e a moeda da API, identificar período/dimensões, mostrar a última sincronização e não apresentar como zero uma métrica ausente. Receitas reportadas e saldo disponível são conceitos diferentes.
 - O segredo deve ficar numa variável privada Vercel (planeada: `ADCASH_REPORTING_API_TOKEN`), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
-- A implementação AdCash continua a aguardar a conclusão e testes do dashboard ePay, conforme a sequência aprovada.
+- A implementação AdCash iniciou-se depois da conclusão e dos testes automatizados do dashboard ePay, conforme a sequência aprovada. A leitura real de dados continua dependente da configuração privada do Reporting API token pelo proprietário.
 
 ## 5. Filtros e indicadores temporais
 
