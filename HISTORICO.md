@@ -1,3 +1,13 @@
+## 2026-12-24 — FIN-002 — Dashboard ePay · Recebimentos — CONCLUÍDA NO CÓDIGO E TESTES
+
+- Acrescentado o separador «ePay · Recebimentos» ao GER-048, com saldo disponível/em maturação/em trânsito, bruto/taxa/líquido reais quando completos, estados, referências, ID ePay, método, pesquisa, filtros por período/estado, paginação, exportação CSV e sincronização.
+- Reutilizadas as APIs existentes `/api/admin/overview`, `/api/admin/list` e `/api/admin/epay-sync`; não foi criada função Serverless adicional.
+- A documentação oficial ePay foi consultada e registada: `GET /payments` paginado; `fee`/`net_amount` reais após pagamento; `GET /balance` apenas de leitura, com saldo disponível/em maturação/em trânsito. A listagem API cobre pagamentos criados por API, não necessariamente vendas por links/montra/balcão.
+- Teste estático dedicado do dashboard ePay passou; sincronização ePay, consulta de saldo, listagem/paginação, agregação de assinaturas, autorização administrativa, integração ePay sem chamadas externas e testes Firebase/Firestore nos emuladores passaram.
+- Workflow Firebase run `51569380197` terminou SUCCESS no commit `2be7227628f3427d933fa4900150732e4e94c927`: https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/51569380197
+- **Não publicado:** o deployment Production continua sujeito ao limite Vercel Hobby de 12 Serverless Functions. A sincronização real da conta ePay não foi executada nesta validação automatizada; não foram efectuadas operações financeiras.
+- Commits: `937b3a6` (dashboard), `7cda489` (teste), `4c32a8f` (workflow), `c204650` e `8fd23e2` (documentação), `2be7227` (estado).
+
 ## 2026-12-24 — FIN-005 — Dashboard de receitas de assinaturas ESTRADA-JB — CONCLUÍDA NO CÓDIGO E TESTES
 
 - Adicionado o separador «Receitas» ao GER-048, com receita bruta confirmada/activada, taxa ePay e líquido apenas quando todos os valores reais estão disponíveis, comparação com o período anterior, filtros, detalhe por plano e classificação de compra, e exportação CSV.
