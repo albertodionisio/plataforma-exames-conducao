@@ -1,0 +1,22 @@
+#!/usr/bin/env node
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const app=fs.readFileSync(path.join(__dirname,"..","app.js"),"utf8");
+const list=fs.readFileSync(path.join(__dirname,"..","api/admin/list.js"),"utf8");
+const sync=fs.readFileSync(path.join(__dirname,"..","api/admin/epay-sync.js"),"utf8");
+const overview=fs.readFileSync(path.join(__dirname,"..","api/admin/overview.js"),"utf8");
+assert.ok(app.includes('["epay-receipts","ePay · Recebimentos","€"]'),"separador ePay");
+assert.ok(app.includes('if(adminModule==="epay-receipts")'),"vista ePay");
+assert.ok(app.includes('queryPeriodoAdmin("/api/admin/overview")'),"indicadores por período");
+assert.ok(app.includes('"/api/admin/list?resource=payments&limit=25'),"lista local de recebimentos");
+assert.ok(app.includes('"/api/admin/epay-sync"'),"reutiliza sincronização ePay existente");
+assert.ok(app.includes("admin-epay-dashboard-sync"),"acção de sincronização");
+assert.ok(app.includes("admin-epay-csv"),"exportação CSV");
+assert.ok(app.includes("providerFee")&&app.includes("providerNetAmount"),"taxa e líquido por transacção");
+assert.ok(list.includes("providerPaymentId")&&list.includes("externalReference"),"API projecta referência e ID ePay");
+assert.ok(sync.includes('epay.epayRequest("/balance"'),"consulta saldo oficial");
+assert.ok(sync.includes('epay.epayRequest("/payments"'),"consulta pagamentos oficiais");
+assert.ok(overview.includes("epayBalance:"),"overview devolve snapshot de saldo");
+console.log("testar-admin-epay-dashboard: OK");
