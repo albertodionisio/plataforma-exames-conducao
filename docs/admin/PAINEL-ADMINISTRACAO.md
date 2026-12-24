@@ -13,7 +13,7 @@ Criar uma área administrativa própria, separada da experiência dos alunos, pa
 - A área administrativa é exclusiva à identidade do proprietário. Ter uma assinatura paga ou ser utilizador normal nunca concede privilégios administrativos.
 - A autorização deve ser validada no servidor em todos os endpoints administrativos, usando identidade autenticada e uma lista/atributo administrativo configurado de forma segura.
 - Não basta ocultar o botão, a rota ou os elementos da interface. Um pedido directo ao endpoint sem autorização deve ser recusado.
-- Não codificar UID, email, tokens, palavras-passe ou segredos no frontend/repositório. O identificador exacto da conta proprietária ainda precisa de ser confirmado/configurado por mecanismo seguro antes de activar o acesso.
+- Não codificar UID, email, tokens, palavras-passe ou segredos no frontend/repositório. O servidor valida a identidade proprietária através de `ADMIN_OWNER_UID`; o valor permanece privado nas variáveis de ambiente.
 - Aplicar princípio de privilégio mínimo, registo de auditoria para acções administrativas e protecção dos dados pessoais. Mostrar apenas os dados pessoais necessários à gestão.
 - Nenhuma acção destrutiva (apagar contas, alterar pagamentos/assinaturas manualmente ou reembolsar) será incluída sem especificação e autorização próprias.
 
@@ -24,7 +24,7 @@ Criar uma área administrativa própria, separada da experiência dos alunos, pa
 3. **Exames:** tentativas, resultados, aprovações/reprovações e evolução da actividade.
 4. **Assinaturas:** plano, estado, início/fim, validade, renovações e expiração.
 5. **Pagamentos:** transacções confirmadas, pendentes, falhadas e respectivos identificadores, datas e valores; impedir duplicação por referência/ID único.
-6. **Receitas:** receita bruta, comissão de 8% e receita líquida, com totais e série temporal.
+6. **Receitas:** receita bruta, taxas reais do fornecedor e valor líquido apenas quando reconciliados; receitas publicitárias permanecem separadas.
 7. **Publicidade:** estado/posições e receitas publicitárias apenas quando houver integração e dados comprovados; não misturar com receitas de assinaturas.
 8. **Relatórios:** consulta por período, comparação, tabelas e possibilidade de exportação segura, a especificar na etapa própria.
 
@@ -41,6 +41,19 @@ Para pagamentos de assinaturas efectivamente confirmados, activados e deduplicad
 **Não aplicar uma comissão fixa de 8%, nem calcular automaticamente 92% como líquido.** A taxa aproximada observada num teste foi esclarecida pelo proprietário como custo do fornecedor ePay, não como comissão da plataforma. Não substituir dados ausentes por estimativas.
 
 A receita comercial de assinaturas e o registo do recebimento ePay são duas perspectivas da mesma operação. Nunca somar o valor do dashboard de assinaturas ao valor correspondente no dashboard ePay como se fossem receitas distintas.
+
+## 4.2 Contrato oficial ePay utilizado pelo dashboard
+
+Documentação oficial: [Documentação da API ePay](https://painel.epay.co.mz/docs/api) e [Programadores ePay](https://epay.co.mz/programadores).
+
+- Base URL: `https://checkout.epay.co.mz/api/v1`; autenticação `Authorization: Bearer` com chave privada no servidor.
+- `GET /payments`: lista pagamentos criados por API, paginados com `limit` (máximo 100) e `starting_after`; os estados documentados são `pending`, `paid`, `failed` e `cancelled`.
+- `fee` e `net_amount` são valores reais por pagamento e ficam disponíveis após pagamento; não estimar nem aplicar taxa fixa.
+- `GET /balance` é apenas de leitura e devolve saldo `available`, `maturing` e `in_transit` (ou os respectivos campos em cêntimos), além de `currency` e `livemode`. A API não efectua levantamentos.
+- O endpoint de listagem da API cobre pagamentos criados pela API; vendas por links, montra ou balcão podem não aparecer nessa listagem. O saldo da conta e a listagem de pagamentos têm, por isso, âmbitos diferentes.
+- A sincronização existente `/api/admin/epay-sync` é reutilizada. O dashboard não cria outro endpoint Serverless nem executa operações de liquidação/levantamento.
+- O dashboard mostra os registos locais da ESTRADA-JB com referência externa, ID ePay, método, estado, montante, taxa, líquido e data; permite filtrar, paginar, exportar a página CSV e iniciar a sincronização autenticada.
+- O saldo só é considerado actualizado quando existe timestamp de sincronização. O ambiente (produção/teste) é apresentado para evitar confundir dados Sandbox com dinheiro real.
 
 ## 4.1 Os três dashboards de receitas — execução sequencial
 
