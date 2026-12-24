@@ -2,6 +2,15 @@
 
 Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão lá.
 
+## ARQ-001 — consolidação do backend Hobby e Central Financeira
+- Estado: DOCUMENTADO / APROVADO COMO DIRECÇÃO — ainda não implementado.
+- Documento: `docs/ARQUITETURA-FINANCEIRA-E-CONSOLIDACAO-API.md`.
+- Âmbito: reduzir e consolidar funções Serverless para respeitar o plano Vercel Hobby, preservando rotas e funcionalidades; manter ePay para recebimentos; preparar PawaPay para levantamentos móveis, sujeito a elegibilidade/contrato; preparar AdCash Reporting API; criar a Central Financeira no GER-048.
+- A Central Financeira deverá separar receitas de assinaturas, receitas publicitárias, levantamentos, comissões, taxas/despesas, movimentos e relatórios/reconciliação. Não somar valores de naturezas diferentes nem duplicar movimentos.
+- Meta preliminar de arquitectura: 8–10 funções, confirmada apenas após auditoria do build Vercel. O inventário preliminar indicou 17 ficheiros em `api/`; ficheiros não equivalem automaticamente à contagem final de funções.
+- Próximas etapas: auditar todas as rotas e configuração Vercel; mapear contratos; desenhar dispatcher; consolidar; testar segurança/idempotência/webhooks; executar CI; obter Production READY; validar visualmente.
+- Não contratar Pro, alterar configurações/credenciais Live, efectuar transferências ou declarar AdCash/PawaPay activos sem autorização e validação. A documentação não significa implementação.
+
 ## DEF-008 — conclusão e actualização de Definições, Ajuda, Publicidade e Planos
 - Estado: EM CURSO — ChatGPT-1 — 2026-12-21 — correcções técnicas de conta, histórico e dimensões publicitárias integradas; resumo factual dos cinco pacotes acrescentado ao topo da página Planos; restantes etapas de DEF-008 em execução.
 - Detalhe e critérios: `docs/definicoes/PENDENTE.md` e `docs/definicoes/DEF-008.md`.
