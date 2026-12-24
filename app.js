@@ -1086,7 +1086,7 @@ function pararRelogio() {
       }
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, u=d.users||{}, e=d.exams||{}, sub=d.subscriptions||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div class='admin-title-group'><p class='admin-kicker'><span class='admin-status-dot'></span> ESTRADA-JB <span class='admin-kicker-divider'>/</span> ÁREA DO PROPRIETÁRIO</p><h1>Painel de Administração</h1><p class='admin-subtitle'>Centro de controlo da plataforma · indicadores, actividade e gestão</p></div><a class='admin-exit' href='#/exames'><span aria-hidden='true'>←</span> Sair do painel</a></header>";
-      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
+      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
       html+="<div id='admin-overview-content' "+(adminModule==="overview"?"":"hidden")+">";
       html+="<div class='admin-toolbar'><div class='admin-toolbar-copy'><span class='admin-toolbar-label'>PERÍODO DE ANÁLISE</span><span class='admin-toolbar-hint'>Actualiza os indicadores apresentados</span></div><label class='admin-period-label'><span>Período</span><select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='custom'>Intervalo personalizado</option></select></label></div>";
       if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
@@ -1198,6 +1198,63 @@ function pararRelogio() {
   }
   function carregarModuloAdmin(token, resetar) {
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
+    if(adminModule==="subscription-finance"){
+      destino.innerHTML="<h2>Receitas de assinaturas</h2><p class='admin-note'>A consultar pagamentos de assinaturas confirmados...</p>";
+      fetch(apiUrl(queryPeriodoAdmin("/api/admin/overview")),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+      .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+      .then(function(result){
+        if(!result.ok)throw new Error(result.data.error||"Não foi possível consultar as receitas de assinaturas.");
+        var finance=result.data.subscriptionRevenue||{};
+        function mt(value){return value==null?"Não disponível":String(value)+" MT";}
+        var kinds={initial:"Compras iniciais",renewal:"Renovações",unclassified:"Sem classificação"};
+        var kindRows=(finance.byPurchaseKind||[]).map(function(row){return "<tr><td>"+esc(kinds[row.purchaseKind]||row.purchaseKind)+"</td><td>"+esc(row.transactions)+"</td><td>"+esc(mt(row.gross))+"</td></tr>";}).join("");
+        var planRows=(finance.byPlan||[]).map(function(row){return "<tr><td>"+esc(row.planName)+"</td><td>"+esc(row.transactions)+"</td><td>"+esc(mt(row.gross))+"</td><td>"+esc(mt(row.fee))+"</td><td>"+esc(mt(row.net))+"</td></tr>";}).join("");
+        var comparison=finance.grossComparison&&finance.grossComparison.percentage!==null
+          ?(finance.grossComparison.percentage>0?"+":"")+String(finance.grossComparison.percentage)+"% face ao período anterior"
+          :"Sem base comparável no período anterior.";
+        var html="<div class='admin-toolbar'><label class='admin-period-label'><span>Período</span><select id='admin-subscription-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='custom'>Intervalo personalizado</option></select></label></div>";
+        if(adminPeriod==="custom")html+="<div class='admin-custom-period'><label>Desde <input id='admin-subscription-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-subscription-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-subscription-apply' type='button'>Aplicar período</button></div>";
+        html+="<div class='admin-grid'>"+
+          "<article class='admin-metric'><span>Receita bruta confirmada</span><strong>"+esc(mt(finance.gross))+"</strong><small>"+esc(finance.transactions||0)+" pagamentos · "+esc(comparison)+"</small></article>"+
+          "<article class='admin-metric'><span>Taxas ePay registadas</span><strong>"+esc(mt(finance.fee))+"</strong><small>"+esc(finance.transactionsWithFee||0)+" de "+esc(finance.transactions||0)+" pagamentos com taxa conhecida</small></article>"+
+          "<article class='admin-metric'><span>Valor líquido confirmado</span><strong>"+esc(mt(finance.net))+"</strong><small>"+esc(finance.transactionsWithNet||0)+" de "+esc(finance.transactions||0)+" pagamentos com líquido conhecido</small></article>"+
+          "<article class='admin-metric'><span>Transacções confirmadas</span><strong>"+esc(finance.transactions||0)+"</strong><small>Moeda: "+esc(finance.currency||"MZN")+"</small></article></div>";
+        html+="<h3>Receita por plano</h3>"+(planRows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Plano</th><th>Pagamentos</th><th>Bruto</th><th>Taxas ePay</th><th>Líquido</th></tr></thead><tbody>"+planRows+"</tbody></table></div>":"<p class='admin-empty'>Ainda não existem pagamentos de assinaturas confirmados neste período.</p>");
+        html+="<h3>Compras iniciais e renovações</h3>"+(kindRows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Tipo</th><th>Pagamentos</th><th>Bruto</th></tr></thead><tbody>"+kindRows+"</tbody></table></div>":"<p class='admin-empty'>Sem registos para classificar neste período.</p>");
+        if(Number(finance.unclassifiedTransactions||0)>0)html+="<p class='admin-note'>"+esc(finance.unclassifiedTransactions)+" transacções não têm classificação histórica fiável entre compra inicial e renovação. Não foram inferidas nem distribuídas artificialmente.</p>";
+        if(finance.fee==null||finance.net==null)html+="<p class='admin-note'>Taxas e valores líquidos só são apresentados quando todos os pagamentos do período têm os campos reais devolvidos pela ePay. Não é aplicada uma percentagem estimada.</p>";
+        html+="<p class='admin-note'>Os valores representam pagamentos de assinatura confirmados e activados. Pagamentos pendentes, falhados ou cancelados não entram na receita bruta confirmada.</p>";
+        html+="<button class='btn sec' type='button' id='admin-subscription-csv'>Exportar resumo CSV</button>";
+        destino.innerHTML=html;
+        var periodSelect=destino.querySelector("#admin-subscription-period");
+        if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){
+          adminPeriod=this.value;
+          if(adminPeriod==="custom"&&(!adminPeriodFrom||!adminPeriodTo)){
+            var today=new Date(),from=new Date(today.getTime()-29*86400000);
+            adminPeriodFrom=from.toISOString().slice(0,10);adminPeriodTo=today.toISOString().slice(0,10);
+          }
+          carregarModuloAdmin(token,true);
+        });}
+        var apply=destino.querySelector("#admin-subscription-apply");
+        if(apply)apply.addEventListener("click",function(){
+          var from=destino.querySelector("#admin-subscription-from").value,to=destino.querySelector("#admin-subscription-to").value;
+          if(!from||!to||from>to){apply.insertAdjacentHTML("afterend","<span class='admin-note' role='alert'>Indica um intervalo válido.</span>");return;}
+          adminPeriodFrom=from;adminPeriodTo=to;carregarModuloAdmin(token,true);
+        });
+        var csv=destino.querySelector("#admin-subscription-csv");
+        if(csv)csv.addEventListener("click",function(){
+          function cell(value){var v=value==null?"":String(value);if(/^[=+\\-@\\t\\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
+          var rows=[["Indicador","Valor"],["Receita bruta",finance.gross],["Taxas ePay",finance.fee],["Líquido",finance.net],["Transacções",finance.transactions]];
+          (finance.byPlan||[]).forEach(function(row){rows.push(["Plano "+row.planName+" · bruto",row.gross]);});
+          var content=rows.map(function(row){return row.map(cell).join(";");}).join("\\r\\n");
+          var blob=new Blob(["\\uFEFF"+content],{type:"text/csv;charset=utf-8"});
+          var url=URL.createObjectURL(blob),link=document.createElement("a");
+          link.href=url;link.download="estrada-jb-receitas-assinaturas.csv";
+          document.body.appendChild(link);link.click();link.remove();setTimeout(function(){URL.revokeObjectURL(url);},1000);
+        });
+      }).catch(function(error){destino.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
+      return;
+    }
     if(adminModule==="reports"){
       destino.innerHTML="<h2>Relatórios operacionais</h2><p class='admin-note'>A preparar o relatório...</p>";
       fetch(apiUrl(queryPeriodoAdmin("/api/admin/overview")),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
@@ -1809,7 +1866,7 @@ function pararRelogio() {
     if (acao === "auth-google") { entrarComGoogle(); return; }
     if (acao === "admin-module") {
       var modulo = alvo.getAttribute("data-module");
-      if (["overview","users","subscriptions","payments","reports"].indexOf(modulo) !== -1) {
+      if (["overview","users","subscriptions","subscription-finance","payments","reports"].indexOf(modulo) !== -1) {
         adminModule = modulo;
         adminListFilters = {search:"",status:"",plan:"",from:"",to:""};
         carregarPainelAdmin();
