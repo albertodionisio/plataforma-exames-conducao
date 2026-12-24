@@ -170,3 +170,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Parcial: link de navegação; campo opcional de convite com persistência até 30 dias; painel do afiliado com nível, histórico de progressão, saldo, código/link copiáveis, indicados, ledger e levantamentos; pré-visualização da taxa/líquido; página do proprietário para revisão manual. Teste de interface e first-touch integrados no CI; run 51450931329 SUCCESS no commit 5b5cf03. A confirmação visual em produção continua pendente.
 - Pronto quando: CI final aprovado; confirmar em telemóvel e computador registo com código, criação de perfil, cópia de link, painel, pedido de saque e gestão do proprietário.
 - Dependência: a autorização de registo e APIs é BE-003; não tocar em ficheiros reservados por GER-048.
+
+
+## INF-001 — integração do router e publicação integral no Render
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 22:05 — ficheiros: `server.js`, `scripts/testar-render-router.js`, `PENDENTE.md`, `INSTRUCOES.md` — último sinal: 2026-12-24 22:05.
+- Pedido do proprietário: adaptar a execução da aplicação ao Render e fazer com que os serviços Render publiquem as funcionalidades da `main`, reduzindo a dependência operacional do Vercel.
+- Âmbito deste bloco: encaminhar no servidor Node Render as rotas de API já implementadas e não reservadas; preservar métodos, autenticação, CORS, parsing JSON e corpo bruto de callbacks/webhooks; acrescentar testes locais do mapa de rotas; confirmar que o auto-deploy Render acompanha a `main`.
+- Não alterar neste bloco ficheiros reservados por BE-003, FE-016, FIN-003 ou GER-048; não alterar segredos, ePay Live, domínios externos, nem criar um segundo serviço Render.
+- Pronto quando: rotas existentes mapeadas sem 404; testes do router aprovados; CI relevante aprovado; deployment backend Render LIVE no commit final e health check confirmado. Rotas ainda não implementadas ficam explicitamente pendentes, sem criar respostas falsas.
