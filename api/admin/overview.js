@@ -20,6 +20,37 @@ module.exports = async function adminOverview(req, res) {
   if (req.method !== "GET") { res.setHeader("Allow", "GET"); return epay.json(res, 405, { error: "Método não permitido." }); }
   try {
     await adminAuth.authenticatedOwner(req);
+    if (String(req.query && req.query.source || "") === "adcash") {
+      if (!process.env.ADCASH_REPORTING_API_TOKEN) {
+        return epay.json(res, 503, { error: "Configura a variável privada ADCASH_REPORTING_API_TOKEN na Vercel para activar os relatórios AdCash." });
+      }
+      const adcash = require("../../lib/adcash-reporting");
+      const today = new Date().toISOString().slice(0, 10);
+      const fallbackStart = new Date(Date.now() - 6 * 86400000).toISOString().slice(0, 10);
+      const filters = {
+        zone: req.query && req.query["filters[zone]"],
+        country: req.query && req.query["filters[country]"],
+        site: req.query && req.query["filters[site]"],
+        device_type: req.query && req.query["filters[device_type]"]
+      };
+      const client = adcash.createClient({ apiToken: process.env.ADCASH_REPORTING_API_TOKEN });
+      const report = await client.getReport({
+        startDate: String(req.query.start_date || fallbackStart),
+        endDate: String(req.query.end_date || today),
+        groupBy: String(req.query.group_by || "date,zone"),
+        limit: req.query.limit == null ? 100 : Number(req.query.limit),
+        offset: req.query.offset == null ? 0 : Number(req.query.offset),
+        filters
+      });
+      let balance = null, balanceError = null;
+      try { balance = await client.getBalance(); }
+      catch (error) { balanceError = "Não foi possível consultar o saldo AdCash nesta tentativa."; }
+      return epay.json(res, 200, {
+        source: "adcash", report, balance, balanceError,
+        syncedAt: new Date().toISOString(),
+        cache: "access token em memória até expirar; os relatórios são pedidos ao fornecedor nesta consulta"
+      });
+    }
     const period = metrics.parsePeriod(req.query || {});
     const previous = { start: period.start - period.duration, end: period.start };
     const db = epay.getDb();
@@ -100,7 +131,7 @@ module.exports = async function adminOverview(req, res) {
     return epay.json(res, 200, result);
   } catch (error) {
     console.error("Falha no resumo administrativo:", error && error.message);
-    return epay.json(res, epay.safeError(error), { error: error && [400,401,403,503].includes(error.status)
+    return epay.json(res, epay.safeError(error), { error: error && [400,401,403,429,503].includes(error.status)
       ? error.message : "Não foi possível consultar o painel administrativo." });
   }
 };
