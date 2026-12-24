@@ -22,6 +22,8 @@ assert.equal(normalized.coverage.impressions,1);
 assert.equal(normalized.coverage.unique_users,0);
 assert.equal(normalized.currency,"EUR");
 assert.deepEqual(api.normalizeBalance({data:{balance:12.34,currency:"EUR"}}),{amount:"12.34",currency:"EUR"});
+assert.equal(api.getSharedClient("shared-token"),api.getSharedClient("shared-token"),"cliente quente reutilizado");
+assert.notEqual(api.getSharedClient("shared-token"),api.getSharedClient("rotated-token"),"rotação do segredo recria cliente");
 
 function response(status,payload){return {ok:status>=200&&status<300,status,json:async()=>payload};}
 (async function(){
