@@ -80,6 +80,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## FIN-002 — Dashboard ePay · Recebimentos
 - Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros reservados: `app.js`, `styles.css`, `api/admin/epay-sync.js`, `api/admin/overview.js`, `api/admin/list.js`, `scripts/testar-admin-epay-dashboard.js`, `.github/workflows/validar-firebase.yml` e `docs/admin/PAINEL-ADMINISTRACAO.md` — último sinal: 2026-12-24.
+- Parcial implementado: separador «ePay · Recebimentos» com saldo disponível/em maturação/em trânsito, bruto/taxa/líquido reais quando completos, estados pendentes/falhados, tabela de transacções com referência e ID ePay, método, pesquisa, filtros temporais/estado, paginação, exportação CSV e botão que reutiliza `/api/admin/epay-sync`. Sem nova função Serverless. Teste estático dedicado adicionado ao workflow. Commit da interface: `937b3a6`; teste: `7cda489`; workflow: `4c32a8f`; documentação: `c204650`.
 - Dependência concluída: FIN-005 (Assinaturas) foi implementada e os testes automatizados passaram; a classificação histórica sem fonte continua explicitamente «sem classificação».
 - Objectivo: painel próprio dos recebimentos ePay, reutilizando a integração e sincronização administrativa existente, sem duplicar chamadas nem criar nova função Serverless.
 - Exibir pagamentos locais por estado e referência, montante, moeda, método, taxa e valor líquido apenas quando efectivamente devolvidos pela ePay; distinguir valores desconhecidos e pagamentos não reconciliados.
