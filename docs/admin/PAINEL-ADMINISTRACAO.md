@@ -55,6 +55,21 @@ Documentação oficial: [Documentação da API ePay](https://painel.epay.co.mz/d
 - O dashboard mostra os registos locais da ESTRADA-JB com referência externa, ID ePay, método, estado, montante, taxa, líquido e data; permite filtrar, paginar, exportar a página CSV e iniciar a sincronização autenticada.
 - O saldo só é considerado actualizado quando existe timestamp de sincronização. O ambiente (produção/teste) é apresentado para evitar confundir dados Sandbox com dinheiro real.
 
+## 4.3 Contrato oficial AdCash — Publisher Reporting API v2 (pesquisa documental)
+
+Documentação oficial: [AdCash Publisher Reporting API v2](https://support.adcash.com/en/articles/424-publisher-reporting-api-v-2).
+
+- Base URL: `https://adcash.myadcash.com/api/v2`.
+- A conta deve activar/criar o Reporting API token em Statistics → API Tokens. O token de longa duração é enviado no corpo de `POST /auth/token`; a resposta fornece `data.access_token` para usar como Bearer.
+- O access token tem validade de 15 minutos; o limite documentado é 60 pedidos por minuto por token. A integração deverá reutilizar/cachear o token até perto da expiração e tratar HTTP 429 com espera/backoff.
+- `GET /publishers/reports` aceita `start_date`, `end_date`, `group_by`, `sort_by`, filtros por `zone`, `country`, `site` e `device_type`, e paginação `limit` + `offset` (ambos devem ser enviados quando um deles é usado).
+- Dimensões documentadas: `zone`, `site`, `country`, `date`, `month`, `week`, `device_type`, `sub1`, `sub2`; máximo de duas dimensões por consulta. O intervalo inicial não pode ultrapassar 120 dias.
+- Métricas documentadas: `earnings`, `clicks`, `impressions` e `unique_users`; a própria documentação avisa que impressões e visitantes únicos podem não estar disponíveis em algumas configurações de conta.
+- `GET /publishers/balance` devolve saldo e moeda da conta. A resposta de exemplo da documentação usa EUR; a interface deve respeitar a moeda efectivamente devolvida, sem converter para MZN por estimativa.
+- O relatório deve preservar os campos e a moeda da API, identificar período/dimensões, mostrar a última sincronização e não apresentar como zero uma métrica ausente. Receitas reportadas e saldo disponível são conceitos diferentes.
+- O segredo deve ficar numa variável privada Vercel (planeada: `ADCASH_REPORTING_API_TOKEN`), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
+- A implementação AdCash continua a aguardar a conclusão e testes do dashboard ePay, conforme a sequência aprovada.
+
 ## 4.1 Os três dashboards de receitas — execução sequencial
 
 A fase actual contempla exactamente três dashboards, a concluir e validar um de cada vez, nesta ordem:
