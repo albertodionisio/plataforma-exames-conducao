@@ -20,6 +20,7 @@ jobs:
         run: |
           node --check lib/admin.js
           node --check lib/admin-metrics.js
+          node --check lib/admin-subscription-finance.js
           node --check api/admin/overview.js
           node --check api/admin/list.js
           node --check api/admin/analytics.js
@@ -54,6 +55,8 @@ jobs:
         run: node scripts/testar-admin-auth.js
       - name: Testar filtros e cálculos financeiros administrativos
         run: node scripts/testar-admin-metrics.js
+      - name: Testar agregação e deduplicação das receitas de assinaturas
+        run: node scripts/testar-admin-subscription-finance.js
       - name: Testar séries, tendências e comparação dos gráficos administrativos
         run: node scripts/testar-admin-analytics.js
       - name: Testar sincronização financeira ePay e consulta de saldo
