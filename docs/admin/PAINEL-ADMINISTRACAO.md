@@ -71,14 +71,14 @@ Documentação oficial: [AdCash Publisher Reporting API v2](https://support.adca
 
 - Base URL: `https://adcash.myadcash.com/api/v2`.
 - A conta deve activar/criar o Reporting API token em Statistics → API Tokens. O token de longa duração é enviado no corpo de `POST /auth/token`; a resposta fornece `data.access_token` para usar como Bearer.
-- O access token tem validade de 15 minutos; o limite documentado é 60 pedidos por minuto por token. A integração deverá reutilizar/cachear o token até perto da expiração e tratar HTTP 429 com espera/backoff.
+- O access token tem validade de 15 minutos; o limite documentado é 60 pedidos por minuto por token. A integração reutiliza/cacheia o token até perto da expiração, actualiza-o após HTTP 401 e aplica uma tentativa limitada com backoff após HTTP 429.
 - `GET /publishers/reports` aceita `start_date`, `end_date`, `group_by`, `sort_by`, filtros por `zone`, `country`, `site` e `device_type`, e paginação `limit` + `offset` (ambos devem ser enviados quando um deles é usado).
 - Dimensões documentadas: `zone`, `site`, `country`, `date`, `month`, `week`, `device_type`, `sub1`, `sub2`; máximo de duas dimensões por consulta. O intervalo inicial não pode ultrapassar 120 dias.
 - Métricas documentadas: `earnings`, `clicks`, `impressions` e `unique_users`; a própria documentação avisa que impressões e visitantes únicos podem não estar disponíveis em algumas configurações de conta.
 - `GET /publishers/balance` devolve saldo e moeda da conta. A resposta de exemplo da documentação usa EUR; a interface deve respeitar a moeda efectivamente devolvida, sem converter para MZN por estimativa.
 - O relatório deve preservar os campos e a moeda da API, identificar período/dimensões, mostrar a última sincronização e não apresentar como zero uma métrica ausente. Receitas reportadas e saldo disponível são conceitos diferentes.
 - O segredo deve ficar numa variável privada Vercel (planeada: `ADCASH_REPORTING_API_TOKEN`), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
-- A implementação AdCash iniciou-se depois da conclusão e dos testes automatizados do dashboard ePay, conforme a sequência aprovada. A leitura real de dados continua dependente da configuração privada do Reporting API token pelo proprietário.
+- O cliente server-side e o dashboard AdCash estão implementados e os testes automatizados terminaram SUCCESS no workflow Firebase. A leitura real de dados continua dependente da criação do Reporting API token e da configuração privada `ADCASH_REPORTING_API_TOKEN` pelo proprietário; esta variável ainda não existe no projecto Vercel.
 
 ## 5. Filtros e indicadores temporais
 
