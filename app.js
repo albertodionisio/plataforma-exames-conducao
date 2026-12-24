@@ -19,6 +19,7 @@
   var adminPeriod = "30d", adminPeriodFrom = "", adminPeriodTo = "", adminModule = "overview", adminRequest = 0;
   var adminEpaySyncNotice = "";
   var adminEpayFilters = { search:"", status:"" }, adminEpayCursor = null, adminEpayCursorStack = [];
+  var adminAdcashPeriod="7d", adminAdcashFrom="", adminAdcashTo="", adminAdcashGroupBy="date,zone", adminAdcashOffset=0;
   var adminBalanceVisible = false;
   var adminListCursor = null, adminListCursorStack = [], adminListFilters = { search:"", status:"", plan:"", from:"", to:"" }, adminListToken = null;
 
@@ -1087,7 +1088,7 @@ function pararRelogio() {
       }
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, u=d.users||{}, e=d.exams||{}, sub=d.subscriptions||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div class='admin-title-group'><p class='admin-kicker'><span class='admin-status-dot'></span> ESTRADA-JB <span class='admin-kicker-divider'>/</span> ÁREA DO PROPRIETÁRIO</p><h1>Painel de Administração</h1><p class='admin-subtitle'>Centro de controlo da plataforma · indicadores, actividade e gestão</p></div><a class='admin-exit' href='#/exames'><span aria-hidden='true'>←</span> Sair do painel</a></header>";
-      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
+      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
       html+="<div id='admin-overview-content' "+(adminModule==="overview"?"":"hidden")+">";
       html+="<div class='admin-toolbar'><div class='admin-toolbar-copy'><span class='admin-toolbar-label'>PERÍODO DE ANÁLISE</span><span class='admin-toolbar-hint'>Actualiza os indicadores apresentados</span></div><label class='admin-period-label'><span>Período</span><select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='custom'>Intervalo personalizado</option></select></label></div>";
       if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
@@ -1199,6 +1200,80 @@ function pararRelogio() {
   }
   function carregarModuloAdmin(token, resetar) {
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
+    if(adminModule==="adcash"){
+      function localDate(date){return date.getFullYear()+"-"+String(date.getMonth()+1).padStart(2,"0")+"-"+String(date.getDate()).padStart(2,"0");}
+      var endDate=localDate(new Date()),startDate=endDate;
+      if(adminAdcashPeriod==="custom"){
+        if(!adminAdcashFrom||!adminAdcashTo){var initialEnd=new Date(),initialStart=new Date(initialEnd.getTime()-6*86400000);adminAdcashFrom=localDate(initialStart);adminAdcashTo=localDate(initialEnd);}
+        startDate=adminAdcashFrom;endDate=adminAdcashTo;
+      }else{
+        var days={"today":1,"7d":7,"15d":15,"30d":30}[adminAdcashPeriod]||7;
+        var start=new Date();start.setDate(start.getDate()-(days-1));startDate=localDate(start);
+      }
+      var adcashUrl="/api/admin/overview?source=adcash&start_date="+encodeURIComponent(startDate)+"&end_date="+encodeURIComponent(endDate)+
+        "&group_by="+encodeURIComponent(adminAdcashGroupBy)+"&limit=100&offset="+encodeURIComponent(adminAdcashOffset);
+      destino.innerHTML="<h2>AdCash · Publicidade</h2><p class='admin-note'>A consultar a Publisher Reporting API v2...</p>";
+      fetch(apiUrl(adcashUrl),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+      .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+      .then(function(result){
+        if(!result.ok)throw new Error(result.data.error||"Não foi possível consultar os relatórios AdCash.");
+        var data=result.data,report=data.report||{},totals=report.totals||{},balance=data.balance||{},currency=report.currency||"";
+        function metric(value,suffix){return value==null?"Não disponível":String(value)+(suffix?" "+suffix:"");}
+        function dimension(value){return value==null?"—":String(value);}
+        var html="<div class='admin-toolbar'><label class='admin-period-label'><span>Período</span><select id='admin-adcash-period'>"+
+          "<option value='today'>Hoje</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='custom'>Intervalo personalizado</option></select></label>"+
+          "<label class='admin-period-label'><span>Agrupar por</span><select id='admin-adcash-group'>"+
+          [["date,zone","Data e zona"],["date,country","Data e país"],["date,device_type","Data e dispositivo"],["zone","Zona"],["country","País"],["device_type","Dispositivo"]].map(function(item){return "<option value='"+item[0]+"'>"+item[1]+"</option>";}).join("")+
+          "</select></label></div>";
+        if(adminAdcashPeriod==="custom")html+="<div class='admin-custom-period'><label>Desde <input id='admin-adcash-from' type='date' value='"+esc(startDate)+"'></label><label>Até <input id='admin-adcash-to' type='date' value='"+esc(endDate)+"'></label><button class='btn' type='button' id='admin-adcash-apply'>Aplicar período</button></div>";
+        html+="<h3>Desempenho reportado pela AdCash</h3><div class='admin-grid'>"+
+          "<article class='admin-metric'><span>Ganhos reportados</span><strong>"+esc(metric(totals.earnings,currency))+"</strong></article>"+
+          "<article class='admin-metric'><span>Cliques</span><strong>"+esc(metric(totals.clicks,""))+"</strong></article>"+
+          "<article class='admin-metric'><span>Impressões</span><strong>"+esc(metric(totals.impressions,""))+"</strong></article>"+
+          "<article class='admin-metric'><span>Visitantes únicos</span><strong>"+esc(metric(totals.unique_users,""))+"</strong></article>"+
+          "<article class='admin-metric'><span>Saldo da conta</span><strong>"+esc(metric(balance.amount,balance.currency))+"</strong></article></div>";
+        html+="<p class='admin-note'>Ganhos do relatório e saldo da conta são indicadores diferentes. A moeda é a devolvida pela AdCash; não é convertida automaticamente para MZN.</p>";
+        if(totals.impressions==null||totals.unique_users==null)html+="<p class='admin-note'>A AdCash não disponibilizou todas as métricas de impressões/visitantes para esta consulta ou configuração da conta. Os campos ausentes são apresentados como «Não disponível», não como zero.</p>";
+        if(data.balanceError)html+="<p class='admin-note'>"+esc(data.balanceError)+"</p>";
+        if(data.syncedAt)html+="<p class='admin-note'>Consulta: "+esc(new Date(data.syncedAt).toLocaleString("pt-PT"))+(report.timezone?" · Fuso do relatório: "+esc(report.timezone):"")+".</p>";
+        var dimensions=adminAdcashGroupBy.split(",");
+        var metricHeaders=["Ganhos","Cliques","Impressões","Visitantes únicos"];
+        var rows=(report.rows||[]).map(function(row){
+          var cells=dimensions.map(function(key){return "<td>"+esc(dimension(row[key]))+"</td>";});
+          ["earnings","clicks","impressions","unique_users"].forEach(function(key){cells.push("<td>"+esc(dimension(row[key]))+"</td>");});
+          return "<tr>"+cells.join("")+"</tr>";
+        }).join("");
+        var headers=dimensions.map(function(key){return key==="device_type"?"Dispositivo":key==="country"?"País":key==="zone"?"Zona":key==="date"?"Data":key==="site"?"Site":key;}).concat(metricHeaders);
+        html+="<h3>Relatório por dimensão</h3>"+(rows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr>"+headers.map(function(h){return "<th>"+h+"</th>";}).join("")+"</tr></thead><tbody>"+rows+"</tbody></table></div>":"<p class='admin-empty'>A AdCash não devolveu linhas para este período.</p>");
+        var pagination=report.pagination||{},limit=Number(pagination.limit)||100,offset=Number(pagination.offset)||adminAdcashOffset,total=Number(pagination.total);
+        var hasPrev=offset>0,hasNext=Number.isFinite(total)&&total>offset+limit;
+        html+="<div class='admin-pagination'><button class='btn sec' type='button' id='admin-adcash-prev' "+(!hasPrev?"disabled":"")+">Página anterior</button><span>"+(Number.isFinite(total)?(offset+1)+"–"+Math.min(offset+limit,total)+" de "+total:"Até 100 registos")+" · máximo 120 dias</span><button class='btn sec' type='button' id='admin-adcash-next' "+(!hasNext?"disabled":"")+">Página seguinte</button></div>";
+        html+="<button class='btn sec' type='button' id='admin-adcash-csv'>Exportar página CSV</button>";
+        destino.innerHTML=html;
+        var periodSelect=destino.querySelector("#admin-adcash-period");periodSelect.value=adminAdcashPeriod;
+        periodSelect.addEventListener("change",function(){adminAdcashPeriod=this.value;adminAdcashOffset=0;carregarModuloAdmin(token,true);});
+        var groupSelect=destino.querySelector("#admin-adcash-group");groupSelect.value=adminAdcashGroupBy;
+        groupSelect.addEventListener("change",function(){adminAdcashGroupBy=this.value;adminAdcashOffset=0;carregarModuloAdmin(token,true);});
+        var apply=destino.querySelector("#admin-adcash-apply");
+        if(apply)apply.addEventListener("click",function(){
+          var from=destino.querySelector("#admin-adcash-from").value,to=destino.querySelector("#admin-adcash-to").value;
+          if(!from||!to||from>to){apply.insertAdjacentHTML("afterend","<span class='admin-note' role='alert'>Indica um intervalo válido.</span>");return;}
+          var span=(Date.parse(to+"T00:00:00Z")-Date.parse(from+"T00:00:00Z"))/86400000;
+          if(span>120){apply.insertAdjacentHTML("afterend","<span class='admin-note' role='alert'>A AdCash permite no máximo 120 dias de histórico por consulta.</span>");return;}
+          adminAdcashFrom=from;adminAdcashTo=to;adminAdcashOffset=0;carregarModuloAdmin(token,true);
+        });
+        destino.querySelector("#admin-adcash-prev").addEventListener("click",function(){adminAdcashOffset=Math.max(0,adminAdcashOffset-limit);carregarModuloAdmin(token,true);});
+        destino.querySelector("#admin-adcash-next").addEventListener("click",function(){adminAdcashOffset+=limit;carregarModuloAdmin(token,true);});
+        destino.querySelector("#admin-adcash-csv").addEventListener("click",function(){
+          function cell(value){var v=value==null?"":String(value);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
+          var fields=dimensions.concat(["earnings","clicks","impressions","unique_users"]);
+          var csv=[headers].concat((report.rows||[]).map(function(row){return fields.map(function(key){return row[key];});})).map(function(row){return row.map(cell).join(";");}).join("\r\n");
+          var blob=new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),link=document.createElement("a");
+          link.href=url;link.download="estrada-jb-adcash-relatorio.csv";document.body.appendChild(link);link.click();link.remove();setTimeout(function(){URL.revokeObjectURL(url);},1000);
+        });
+      }).catch(function(error){destino.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
+      return;
+    }
     if(adminModule==="epay-receipts"){
       destino.innerHTML="<h2>ePay · Recebimentos</h2><p class='admin-note'>A consultar pagamentos, reconciliação e saldo...</p>";
       var boundsEnd=new Date(),boundsStart=new Date(boundsEnd);
