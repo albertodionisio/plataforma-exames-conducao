@@ -1233,7 +1233,7 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Visitantes únicos</span><strong>"+esc(metric(totals.unique_users,""))+"</strong></article>"+
           "<article class='admin-metric'><span>Saldo da conta</span><strong>"+esc(metric(balance.amount,balance.currency))+"</strong></article></div>";
         html+="<p class='admin-note'>Ganhos do relatório e saldo da conta são indicadores diferentes. A moeda é a devolvida pela AdCash; não é convertida automaticamente para MZN.</p>";
-        if(totals.impressions==null||totals.unique_users==null)html+="<p class='admin-note'>A AdCash não disponibilizou todas as métricas de impressões/visitantes para esta consulta ou configuração da conta. Os campos ausentes são apresentados como «Não disponível», não como zero.</p>";
+        if(totals.impressions==null||totals.unique_users==null||(report.coverage&&((report.coverage.impressions||0)<(report.rows||[]).length||(report.coverage.unique_users||0)<(report.rows||[]).length)))html+="<p class='admin-note'>A AdCash não disponibilizou todas as métricas de impressões/visitantes para esta consulta ou configuração da conta. Quando uma métrica falta em algumas linhas, a cobertura parcial é assinalada; os campos ausentes não são tratados como zero.</p>";
         if(data.balanceError)html+="<p class='admin-note'>"+esc(data.balanceError)+"</p>";
         if(data.syncedAt)html+="<p class='admin-note'>Consulta: "+esc(new Date(data.syncedAt).toLocaleString("pt-PT"))+(report.timezone?" · Fuso do relatório: "+esc(report.timezone):"")+".</p>";
         var dimensions=adminAdcashGroupBy.split(",");
