@@ -30,15 +30,27 @@ Criar uma área administrativa própria, separada da experiência dos alunos, pa
 
 ## 4. Regra financeira
 
-Para pagamentos de assinaturas efectivamente confirmados e únicos:
+Para pagamentos de assinaturas efectivamente confirmados, activados e deduplicados:
 
-- **Receita bruta:** soma dos valores dos pagamentos confirmados no período.
-- **Comissão calculada (8%):** receita bruta × 0,08.
-- **Receita líquida calculada (92%):** receita bruta × 0,92.
+- **Receita bruta:** soma dos montantes dos pagamentos confirmados no período.
+- **Taxa ePay:** apenas a taxa real devolvida/registada pela ePay para cada transacção.
+- **Valor líquido:** apenas o valor líquido real devolvido/registado pela ePay.
+- **Receita líquida total:** só pode ser apresentada quando todos os pagamentos incluídos no total têm os campos reais necessários. Caso contrário, mostrar «não disponível / por reconciliar».
+- Pagamentos pendentes, falhados, cancelados, reembolsados ou duplicados não entram na receita confirmada. Reembolsos e reversões devem ser identificados separadamente e ligados à transacção original.
 
-Exemplo ilustrativo: 10.000 MT de pagamentos confirmados → 800 MT de comissão calculada → 9.200 MT de receita líquida calculada.
+**Não aplicar uma comissão fixa de 8%, nem calcular automaticamente 92% como líquido.** A taxa aproximada observada num teste foi esclarecida pelo proprietário como custo do fornecedor ePay, não como comissão da plataforma. Não substituir dados ausentes por estimativas.
 
-Os três valores devem ser apresentados separadamente. Pagamentos pendentes, falhados, cancelados ou duplicados não entram na receita confirmada. O painel deve distinguir a comissão calculada pela taxa definida pelo proprietário do valor de liquidação efectivamente reportado pela ePay, se essa informação estiver disponível; taxas reais, reembolsos, estornos e diferenças de liquidação devem ser reconciliados antes de afirmar que o valor líquido calculado corresponde ao dinheiro efectivamente recebido. Não alterar preços, credenciais, checkout ou fluxo de pagamentos nesta tarefa sem autorização específica.
+A receita comercial de assinaturas e o registo do recebimento ePay são duas perspectivas da mesma operação. Nunca somar o valor do dashboard de assinaturas ao valor correspondente no dashboard ePay como se fossem receitas distintas.
+
+## 4.1 Os três dashboards de receitas — execução sequencial
+
+A fase actual contempla exactamente três dashboards, a concluir e validar um de cada vez, nesta ordem:
+
+1. **Assinaturas ESTRADA-JB:** vendas pagas e activadas, renovações, receita bruta por plano/período, taxas ePay e líquido real quando completo. A distinção entre compra inicial e renovação só pode ser apresentada quando existir classificação fiável no registo; transacções históricas sem esse campo ficam como «sem classificação».
+2. **ePay · Recebimentos:** pagamentos e estados do fornecedor, saldo/snapshots, taxas, líquido, referências e reconciliação entre registos locais e externos. Reutilizar a integração administrativa existente.
+3. **AdCash · Publicidade:** receitas e métricas disponibilizadas pela Publisher Reporting API, por período e zona, com impressões/cliques e outras dimensões apenas quando a API as fornecer.
+
+O dashboard de assinaturas é a primeira entrega. Só depois dos seus testes se inicia o dashboard ePay; o AdCash só começa depois de concluído e testado o ePay. A navegação pode ligar os três, mas cada fonte mantém os seus próprios dados e significado contabilístico. PawaPay, comissões de afiliados e outras áreas financeiras não fazem parte destes três dashboards desta fase e não devem atrasar nem ser confundidas com as receitas.
 
 ## 5. Filtros e indicadores temporais
 
