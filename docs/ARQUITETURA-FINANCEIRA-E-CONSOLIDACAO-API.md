@@ -185,3 +185,102 @@ A consulta AdCash deve ser feita pelo servidor e não pelo browser. Os callbacks
 ## 9. Estado actual desta decisão
 
 Este documento regista o âmbito aprovado pelo proprietário para orientar a auditoria e implementação futuras. **Não representa implementação técnica, activação de fornecedores, publicação ou validação em produção.** A tarefa de consolidação de APIs e a Central Financeira devem ser abertas/geridas como trabalho pendente, com evidência em CI e Vercel antes de serem encerradas.
+
+
+## 10. Dashboards próprios dos fornecedores e área financeira do proprietário
+
+A Central Financeira não substitui os dashboards específicos de cada fornecedor. O proprietário deverá conseguir abrir páginas próprias, com dados e estados claramente identificados, e regressar à visão consolidada.
+
+### 10.1 Dashboard ePay — recebimentos e reconciliação
+
+Criar uma página **ePay · Recebimentos** dentro da área Financeiro, acessível apenas ao proprietário/administradores autorizados. Reaproveitar a integração administrativa ePay já existente no projecto, incluindo sincronização paginada, consulta de saldo e snapshots persistidos, sem duplicar chamadas nem criar uma função Serverless isolada.
+
+Apresentar, quando devolvidos pela API e confirmados:
+- saldo disponível, pendente/em maturação e em trânsito;
+- pagamentos por estado, período e referência;
+- montante bruto, taxa e líquido;
+- identificador externo e referência ESTRADA-JB;
+- transacções sem correspondência local, falhas e divergências;
+- data/hora da última sincronização e resultado da operação.
+
+Acções administrativas previstas: sincronizar agora, consultar detalhe, filtrar por período/estado/referência e exportar relatório. A sincronização deve ser idempotente, paginada e protegida; não criar transacções locais para movimentos externos sem correspondência validada. Não estimar taxas nem líquidos. Preservar a reconciliação existente e não alterar credenciais Live.
+
+### 10.2 Dashboard AdCash — receitas de publicidade
+
+Criar uma página **AdCash · Publicidade** com ligação server-side à Publisher Reporting API, separada do dashboard ePay e da visão geral.
+
+Apresentar, conforme a API realmente disponibilizar:
+- receita por período e evolução diária/semanal/mensal;
+- receita por zona publicitária;
+- impressões, cliques e métricas de desempenho;
+- desagregação por país/dispositivo;
+- saldo/valores disponíveis apenas se existir campo/API oficial compatível;
+- filtros, exportação e data/hora da última sincronização.
+
+A interface deve distinguir receita estimada de confirmada e receita de saldo levantável. Não assumir que impressões/cliques significam receita paga. Implementar cache, limitação de pedidos, renovação segura de token e mensagens de erro/indisponibilidade. Segredos ficam exclusivamente em variáveis de ambiente privadas.
+
+### 10.3 Dashboard PawaPay — levantamentos e pagamentos de saída
+
+Criar a página **PawaPay · Levantamentos** quando a conta e os serviços estiverem comercialmente habilitados. Apresentar pedidos, montantes, carteira de destino com exposição mascarada, operador, referência, estado, custos, tentativas, confirmações, falhas e reconciliação.
+
+O dashboard deve permitir acompanhar o ciclo completo e, mediante autorização e controlos adicionais, iniciar/reprocessar operações permitidas. Não disponibilizar acções que possam gerar transferência duplicada. Não activar pagamentos automáticos por defeito. Confirmar previamente cobertura e condições para M-Pesa e e-Mola/Movitel.
+
+### 10.4 Dashboard interno de assinaturas ESTRADA-JB
+
+Criar a página **Assinaturas · Receita** para a receita comercial da plataforma, independente dos relatórios brutos do fornecedor ePay. Deve apresentar:
+- vendas iniciais e renovações;
+- plano, período, estado e referência de pagamento;
+- receita bruta confirmada por plano/período;
+- taxas ePay efectivamente registadas;
+- líquido apenas quando todos os dados necessários forem conhecidos;
+- cancelamentos, reembolsos e pagamentos sem correspondência;
+- subscrições activadas e reconciliação com o estado interno.
+
+Não confundir valor de checkout iniciado com receita recebida. O dashboard operacional existente GER-048 deve ser reutilizado onde fizer sentido, evitando criar um segundo cálculo financeiro divergente.
+
+### 10.5 Dashboard de afiliados e comissões
+
+Manter a área de afiliados e os controlos administrativos associados, com visão financeira de comissões geradas, reversões, saldos, pedidos de levantamento, estado de pagamento e histórico. Comissões não são receita publicitária nem devem ser somadas às vendas brutas. Respeitar as regras já aprovadas: comissão apenas na primeira compra paga, níveis permanentes, reversão quando aplicável e mínimo de levantamento de 21 MT.
+
+### 10.6 Central Financeira — navegação e separação de dados
+
+A navegação proposta no GER-048 deverá disponibilizar:
+- Visão Financeira Geral;
+- Assinaturas ESTRADA-JB;
+- ePay · Recebimentos;
+- AdCash · Publicidade;
+- PawaPay · Levantamentos;
+- Afiliados · Comissões;
+- Taxas e Despesas;
+- Movimentos Financeiros;
+- Relatórios e Reconciliação.
+
+A visão geral mostra indicadores separados e atalhos para os dashboards de origem. Cada página deve indicar fornecedor, moeda, intervalo, estado, origem dos dados e última sincronização. Dados indisponíveis devem ser apresentados como indisponíveis/não sincronizados, nunca substituídos por números ilustrativos.
+
+## 11. Reserva de tarefas e ordem de implementação
+
+As tarefas abaixo ficam registadas como trabalho futuro e não como implementação concluída:
+
+1. **ARQ-001A — Auditoria e inventário Vercel:** confirmar todos os ficheiros de API, framework, configuração, rewrites, funções efectivamente geradas e chamadas de frontend/webhooks.
+2. **ARQ-001B — Arquitectura de consolidação:** mapa de rotas antigas para dispatchers/controladores internos; preservar URLs, métodos, payloads, cabeçalhos e códigos HTTP.
+3. **ARQ-001C — Consolidação e optimização:** implementar os dispatchers e módulos internos; procurar ficar em 8–10 funções, nunca exceder 12 no deployment Hobby. Avaliar alternativas compatíveis com o projecto (catch-all/dispatcher, rotas estáticas/rewrite, funções partilhadas e remoção apenas de duplicações comprovadas). Não migrar de plataforma nem contratar Pro sem decisão do proprietário.
+4. **FIN-001 — Modelo financeiro e ledger:** normalizar movimentos, referências, estados, moedas, taxas, reembolsos, reversões, reservas, idempotência e reconciliação, evitando dupla contagem.
+5. **FIN-002 — Dashboard ePay:** consolidar e completar a consulta de pagamentos, saldos, sincronização e reconciliação, reutilizando a integração existente.
+6. **FIN-003 — Dashboard AdCash:** integrar Publisher Reporting API, credenciais privadas, métricas, receitas por zona/período, cache e sincronização.
+7. **FIN-004 — Dashboard PawaPay:** confirmar elegibilidade comercial e cobertura; implementar levantamentos móveis, callbacks, idempotência, reservas e reconciliação só após autorização.
+8. **FIN-005 — Dashboard de assinaturas:** apresentar vendas/renovações, bruto, taxas reais, líquido calculável, cancelamentos e reembolsos.
+9. **FIN-006 — Dashboard de afiliados e movimentos:** integrar comissões, reversões, levantamentos e ledger no quadro financeiro.
+10. **FIN-007 — Central Financeira GER-048:** visão geral, navegação para dashboards específicos, relatórios, filtros, exportações e reconciliação.
+11. **QA-001 — Testes e publicação Hobby:** testes unitários, integração, contratos de rotas, webhooks, segurança, idempotência, concorrência, CI, contagem de funções no build e deployment Production READY.
+12. **QA-002 — Validação operacional:** validação visual e funcional em dispositivos reais, dados de fornecedores e fluxos autorizados; registar evidências antes de encerrar tarefas.
+
+### Regra de limite e de custos
+
+- O limite Hobby observado é de **12 funções Serverless por deployment**. A meta de projecto é 8–10 para manter margem, sujeita à contagem real da Vercel após build.
+- Os 17 ficheiros preliminarmente encontrados em `api/` são um inventário de ficheiros, não uma prova isolada da contagem final de funções.
+- O limite diário de deployments/builds é distinto do limite de funções; a consolidação não deve ser confundida com uma solução para rate limits diários.
+- Priorizar optimização de arquitectura e reutilização de código antes de qualquer upgrade pago.
+- Não assumir que um dispatcher único é automaticamente compatível: confirmar o framework e a semântica de roteamento Vercel no projecto antes de escolher a implementação.
+- Não remover APIs, páginas, segurança ou funcionalidades para caber no limite. Consolidar pontos de entrada, mantendo controladores e serviços modulares.
+- Não adicionar uma função Serverless por fornecedor/dashboard. Dashboards web podem partilhar o dispatcher administrativo; ePay, AdCash e PawaPay devem usar adaptadores internos próprios.
+- Só declarar uma integração activa quando existir acesso válido, implementação, testes e confirmação real de resposta do fornecedor.

@@ -11,6 +11,22 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Próximas etapas: auditar todas as rotas e configuração Vercel; mapear contratos; desenhar dispatcher; consolidar; testar segurança/idempotência/webhooks; executar CI; obter Production READY; validar visualmente.
 - Não contratar Pro, alterar configurações/credenciais Live, efectuar transferências ou declarar AdCash/PawaPay activos sem autorização e validação. A documentação não significa implementação.
 
+## ARQ-001 — consolidação do backend Hobby e Central Financeira
+- Estado: DOCUMENTADO / DIRECÇÃO APROVADA — implementação ainda não iniciada.
+- Documento principal: `docs/ARQUITETURA-FINANCEIRA-E-CONSOLIDACAO-API.md`.
+- Objectivo prioritário: manter a plataforma no Vercel Hobby e reorganizar a arquitectura para respeitar o máximo observado de 12 funções Serverless por deployment. Meta de trabalho: 8–10 funções, confirmada pela contagem real do build.
+- Inventário preliminar: 17 ficheiros em `api/`; não assumir que isso equivale automaticamente a 17 funções geradas.
+- Não contratar Pro nesta fase, não migrar de fornecedor sem autorização, não remover funcionalidades e não confundir limite de funções com limites diários de deployment/build.
+- A consolidação deverá usar dispatchers por domínio e módulos internos separados, preservando URLs, métodos, payloads, autenticação, permissões, CORS, webhooks assinados, idempotência e transacções.
+- Fornecedores: ePay para recebimentos/assinaturas; AdCash Publisher Reporting API para receitas publicitárias; PawaPay para levantamentos móveis, sujeito a elegibilidade, contrato e cobertura de M-Pesa/e-Mola.
+- Dashboards reservados: Visão Financeira Geral; Assinaturas ESTRADA-JB; ePay · Recebimentos; AdCash · Publicidade; PawaPay · Levantamentos; Afiliados · Comissões; Taxas e Despesas; Movimentos Financeiros; Relatórios e Reconciliação.
+- A integração ePay já tem contexto/código de sincronização administrativa e saldo; a tarefa é auditar e completar o dashboard próprio, sem duplicar a lógica existente. A página AdCash será nova e server-side. PawaPay depende de confirmação comercial e técnica.
+- Tarefas reservadas: ARQ-001A auditoria; ARQ-001B desenho; ARQ-001C consolidação; FIN-001 ledger; FIN-002 ePay; FIN-003 AdCash; FIN-004 PawaPay; FIN-005 receitas de assinaturas; FIN-006 afiliados/movimentos; FIN-007 Central Financeira GER-048; QA-001 testes/CI/deployment; QA-002 validação operacional.
+- Regras contabilísticas: separar receita de assinaturas e publicidade; distinguir bruto, taxas reais, líquido calculável, reembolsos, comissões, despesas, reservas e levantamentos; evitar dupla contagem; nunca estimar campos ausentes.
+- Segurança: segredos apenas em variáveis privadas; dashboards restritos a administradores autorizados; carteiras mascaradas; webhooks validados; operações financeiras idempotentes; nenhuma transferência real sem autorização.
+- Critérios de fecho: todas as rotas preservadas; CI aprovado no commit final; deployment Hobby Production READY; contagem real abaixo de 12; dashboards com dados reais e data de sincronização; validação visual/funcional documentada.
+- Não considerar esta reserva como implementação, integração activa ou deployment concluído.
+
 ## DEF-008 — conclusão e actualização de Definições, Ajuda, Publicidade e Planos
 - Estado: EM CURSO — ChatGPT-1 — 2026-12-21 — correcções técnicas de conta, histórico e dimensões publicitárias integradas; resumo factual dos cinco pacotes acrescentado ao topo da página Planos; restantes etapas de DEF-008 em execução.
 - Detalhe e critérios: `docs/definicoes/PENDENTE.md` e `docs/definicoes/DEF-008.md`.
