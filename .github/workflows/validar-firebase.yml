@@ -59,6 +59,8 @@ jobs:
         run: node scripts/testar-admin-subscription-finance.js
       - name: Testar integração da interface do dashboard de assinaturas
         run: node scripts/testar-admin-subscription-ui.js
+      - name: Testar integração da interface do dashboard ePay
+        run: node scripts/testar-admin-epay-dashboard.js
       - name: Testar séries, tendências e comparação dos gráficos administrativos
         run: node scripts/testar-admin-analytics.js
       - name: Testar sincronização financeira ePay e consulta de saldo
