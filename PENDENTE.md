@@ -78,14 +78,18 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Apresentação: etiqueta superior «ADS · PUBLICIDADE»; no centro, a dimensão correspondente, em píxeis (largura × altura); moldura clara discreta, consistente com os quadros identificadores já usados no conteúdo dos exames.
 - Formatos: 300×250, 728×90, 300×100 e 250×250, sempre ligados à posição própria. O marcador desaparece visualmente quando o criativo real ocupa o contentor.
 
-## FIN-005 — Dashboard de receitas de assinaturas ESTRADA-JB
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros reservados: `app.js`, `styles.css`, `api/admin/overview.js`, `lib/admin-subscription-finance.js`, `scripts/testar-admin-subscription-finance.js`, `scripts/testar-admin-subscription-ui.js`, `.github/workflows/validar-firebase.yml` e `docs/admin/PAINEL-ADMINISTRACAO.md` — último sinal: 2026-12-24.
-- Parcial implementado: novo separador «Receitas» no GER-048; endpoint existente `/api/admin/overview` devolve agregação por plano e tipo; bruto, taxa/líquido apenas se todos os registos tiverem dados reais; comparação temporal, filtros e exportação CSV; testes de agregação e integração visual adicionados ao workflow Firebase. Commits de código: `a47e5ea`, `dd52219`, `a872336`, `d1bdd33`, `f78c6be`, `65b4d46`, `cd5de89`, `1af3ca9`, `2be023d`.
-- Ordem aprovada pelo proprietário para esta sequência: (1) Assinaturas ESTRADA-JB; (2) ePay · Recebimentos; (3) AdCash · Publicidade. Não iniciar o dashboard seguinte antes de concluir e testar o actual.
-- Reutilizar endpoints administrativos existentes; não criar uma nova função Serverless por dashboard. Manter a autorização de proprietário e os filtros temporais existentes.
-- A integração BE-003 continua a reservar `lib/epay.js`; não alterar esse ficheiro enquanto BE-003 estiver em curso. Se a classificação histórica de compra inicial/renovação não estiver disponível nos registos, mostrar essa limitação e não inferir.
-- Bloqueio de classificação: os registos históricos não guardam um campo fiável que distinga compra inicial de renovação. A UI identifica os registos como «sem classificação» em vez de adivinhar. `lib/epay.js` continua reservado por BE-003; a classificação transaccional será integrada quando esse ficheiro ficar livre. A primeira execução CI detectou um erro na expressão de validação decimal; foi corrigido em `2be023d` e a nova execução está pendente de resultado.
-- Depois de concluir e testar esta primeira página, retirar FIN-005 de EM CURSO e avançar para FIN-002 (ePay); FIN-003 (AdCash) só começa depois da conclusão de FIN-002. Nenhum dashboard é declarado publicado sem CI e Vercel Production READY.
+## FIN-002 — Dashboard ePay · Recebimentos
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-24 — ficheiros reservados: `app.js`, `styles.css`, `api/admin/epay-sync.js`, `api/admin/overview.js`, `api/admin/list.js`, `scripts/testar-admin-epay-dashboard.js`, `.github/workflows/validar-firebase.yml` e `docs/admin/PAINEL-ADMINISTRACAO.md` — último sinal: 2026-12-24.
+- Dependência concluída: FIN-005 (Assinaturas) foi implementada e os testes automatizados passaram; a classificação histórica sem fonte continua explicitamente «sem classificação».
+- Objectivo: painel próprio dos recebimentos ePay, reutilizando a integração e sincronização administrativa existente, sem duplicar chamadas nem criar nova função Serverless.
+- Exibir pagamentos locais por estado e referência, montante, moeda, método, taxa e valor líquido apenas quando efectivamente devolvidos pela ePay; distinguir valores desconhecidos e pagamentos não reconciliados.
+- Exibir saldo disponível, em maturação e em trânsito com moeda, ambiente e hora da última sincronização; a API oficial de saldo é apenas de leitura.
+- Exibir resumo da última sincronização: verificados, associados, sem correspondência, falhas e campos financeiros actualizados; não contar pagamentos de teste como receita real.
+- Filtros: 24h, 7, 15 e 30 dias e intervalo personalizado; pesquisa/paginação; exportação CSV segura.
+- Segurança: proprietário validado no servidor; segredo ePay nunca no browser; sincronização idempotente; nenhuma operação de levantamento/settle ou alteração de pagamentos.
+- Critérios de conclusão: testes de agregação, estados, deduplicação, reconciliação, dados financeiros incompletos, permissões e integração visual aprovados. Publicação fica condicionada à resolução do limite Vercel de 12 funções.
+- Não iniciar FIN-003 (AdCash) antes de concluir e testar FIN-002.
+- Nota de publicação global: o deployment Production do commit `129f5d53b5bb874c7e05237d1746c7837870260a` falhou com o limite de 12 Serverless Functions no plano Hobby; consolidar a arquitectura sem remover rotas antes de voltar a publicar.
 
 ## GER-048 — Painel de Administração do proprietário
 
