@@ -1300,7 +1300,13 @@ function pararRelogio() {
         }
         var html="<div class='admin-toolbar'><label class='admin-period-label'><span>Período</span><select id='admin-epay-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='year'>Este ano</option><option value='all'>Todo o histórico</option><option value='lastYear'>Ano anterior</option><option value='custom'>Intervalo personalizado</option></select></label></div>";
         if(adminPeriod==="custom")html+="<div class='admin-custom-period'><label>Desde <input id='admin-epay-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-epay-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-epay-apply-period' type='button'>Aplicar período</button></div>";
-        html+="<h3>Saldo da conta ePay</h3><div class='admin-grid'>"+
+        html+="<section class='epay-virtual-card' aria-label='Cartão virtual financeiro ESTRADA-JB'>"+
+          "<div class='epay-card-heading'><span>ESTRADA·JB</span><span>ePay <i>·</i> FINANCEIRO</span></div>"+
+          "<div class='epay-card-chip-row'><span class='epay-card-arrow' aria-hidden='true'>⌃</span><span class='epay-card-chip' aria-hidden='true'><i></i><b></b><em></em></span><span class='epay-card-contactless' aria-hidden='true'>)))</span></div>"+
+          "<div class='epay-card-balance'><span>SALDO DISPONÍVEL</span><strong>"+esc(money(balance.available,balance.currency))+"</strong></div>"+
+          "<div class='epay-card-footer'><span><small>CONTA</small><b>ESTRADA-JB</b></span><span><small>SINCRONIZAÇÃO</small><b>"+(balance.syncedAt?esc(dateText(balance.syncedAt)):"A aguardar consulta")+"</b></span></div>"+
+          "</section>";
+        html+="<h3>Movimentação da conta</h3><div class='admin-grid'>"+
           "<article class='admin-metric'><span>Disponível para levantamento</span><strong>"+esc(money(balance.available,balance.currency))+"</strong></article>"+
           "<article class='admin-metric'><span>Em maturação</span><strong>"+esc(money(balance.maturing,balance.currency))+"</strong></article>"+
           "<article class='admin-metric'><span>Em trânsito</span><strong>"+esc(money(balance.inTransit,balance.currency))+"</strong></article></div>";
@@ -1308,7 +1314,11 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Bruto confirmado</span><strong>"+esc(money(revenue.gross,"MT"))+"</strong></article>"+
           "<article class='admin-metric'><span>Taxas ePay reais</span><strong>"+esc(money(revenue.epayFee,"MT"))+"</strong></article>"+
           "<article class='admin-metric'><span>Líquido real</span><strong>"+esc(money(revenue.epayNetAmount,"MT"))+"</strong></article>"+
-          "<article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(overview.payments&&overview.payments.confirmedTransactions||0)+"</strong></article></div>";
+          "<article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(overview.payments&&overview.payments.confirmedTransactions||0)+"</strong></article>"+
+          "<article class='admin-metric'><span>Pagamentos pendentes</span><strong>"+esc(overview.payments&&overview.payments.pendingCreatedInPeriod||0)+"</strong></article>"+
+          "<article class='admin-metric'><span>Pagamentos falhados</span><strong>"+esc(overview.payments&&overview.payments.failedCreatedInPeriod||0)+"</strong></article>"+
+          "<article class='admin-metric'><span>Reembolsos</span><strong>Não disponibilizado</strong></article></div>";
+        html+="<p class='admin-note'>O gráfico de evolução diária e a taxa de aprovação só serão apresentados quando a fonte disponibilizar uma série reconciliada que exclua os movimentos de teste ainda por classificar. Os reembolsos também não são devolvidos pela integração actual.</p>";
         if(revenue.epayFee==null||revenue.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido não estão completos em todos os pagamentos do período. Os campos em falta ficam por reconciliar; não são estimados.</p>";
         if(balance.syncedAt)html+="<p class='admin-note'>Última consulta do saldo: "+esc(dateText(balance.syncedAt))+" · Ambiente: "+esc(balance.environment||"não identificado")+" · Moeda do saldo: "+esc(balance.currency||"MZN")+".</p>";
         else html+="<p class='admin-note'>O saldo ainda não tem uma sincronização confirmada.</p>";
