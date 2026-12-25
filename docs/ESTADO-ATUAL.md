@@ -1,3 +1,15 @@
+## Adenda — migração operacional para Render (25/12/2026)
+
+- Frontend Render `https://estrada-jb.onrender.com` e backend Render `https://estrada-jb-api.onrender.com` estão ligados ao repositório `albertodionisio/plataforma-exames-conducao`, branch `main`, com auto-deploy por commit.
+- Ambos os serviços foram confirmados LIVE no commit `67283f5eb0caa70ab632360323c498b3c287314e`: frontend `dep-dcn0a5h42hec73bk6210`; backend `dep-dcn0a5h42hec73bk6270`.
+- `server.js` encaminha os 17 módulos existentes em `api/`. O workflow HTTP verifica `/healthz`, a recusa de pedidos anónimos nas APIs protegidas e o CORS: origens canónicas Render e Vercel aceites; origem não autorizada rejeitada.
+- CI: `Validar router Render` run 51735314338 SUCCESS; `Validar acompanhamento` run 51735314340 SUCCESS. `Validar integração Firebase` run 51735136535 SUCCESS no commit 28c2483, incluindo os testes de dashboards, ePay, afiliados e emuladores.
+- Os testes HTTP de rotas protegidas não substituem sessão real. Continuam por validar login real no domínio Render, operações administrativas autenticadas, pagamentos/callbacks Live, fluxos reais de afiliados e anúncios servidos.
+- Variáveis privadas ainda ausentes no backend Render: `EPAY_SECRET_KEY`, `EPAY_WEBHOOK_SECRET`, `PHONE_AUTH_PEPPER`; a API de relatórios AdCash também aguarda `ADCASH_REPORTING_API_TOKEN`. Não copiar segredos para o chat nem alterar credenciais Live sem rotação coordenada.
+- O backend foi criado manualmente no Render e está ligado à `main`; `render.yaml` continua a declarar apenas o frontend estático. A sincronização declarativa do backend fica separada para evitar criar um serviço duplicado.
+
+---
+
 ## Adenda — sistema de afiliados BE-003 / FE-016 (24/12/2026)
 
 - Reservadas na `main` as tarefas BE-003 (backend/ledger/ePay) e FE-016 (registo, painel e gestão de levantamentos). A implementação está em curso; não marcar concluída antes da validação integral.
