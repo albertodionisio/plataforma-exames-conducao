@@ -51,7 +51,8 @@
           <p>Preferências para adaptar a apresentação e a utilização da aplicação.</p>
           <ul>
             <li class="preferencia"><span>Aparência</span><div class="opcoes-tema" role="group" aria-label="Escolher aparência"><button type="button" data-theme-choice="light" aria-pressed="true">Claro</button><button type="button" data-theme-choice="dark" aria-pressed="false">Escuro</button></div><small id="estado-tema" aria-live="polite">Tema claro seleccionado. A preferência fica guardada neste dispositivo.</small></li>
-            <li class="preferencia-notificacoes"><span>Notificações neste dispositivo</span><p id="estado-notificacoes" class="estado-notificacoes" role="status" aria-live="polite">A verificar o suporte do navegador…</p><div class="acoes-notificacoes"><button type="button" id="activar-notificacoes">Activar notificações</button><button type="button" id="desactivar-notificacoes" hidden>Desactivar avisos</button><button type="button" id="testar-notificacao" hidden>Enviar notificação de teste</button></div><small>As notificações só são apresentadas enquanto a aplicação está aberta. A activação pede autorização ao navegador; não existem notificações push nem avisos automáticos de subscrição nesta versão.</small></li>\n            <li><span>Som</span><small>Indisponível: a aplicação ainda não possui efeitos sonoros para controlar.</small></li>
+            <li class="preferencia-notificacoes"><span>Notificações neste dispositivo</span><p id="estado-notificacoes" class="estado-notificacoes" role="status" aria-live="polite">A verificar o suporte do navegador…</p><div class="acoes-notificacoes"><button type="button" id="activar-notificacoes">Activar notificações</button><button type="button" id="desactivar-notificacoes" hidden>Desactivar avisos</button><button type="button" id="testar-notificacao" hidden>Enviar notificação de teste</button></div><small>As notificações só são apresentadas enquanto a aplicação está aberta. A activação pede autorização ao navegador; não existem notificações push nem avisos automáticos de subscrição nesta versão.</small></li>
+            <li><span>Som</span><small>Indisponível: a aplicação ainda não possui efeitos sonoros para controlar.</small></li>
             <li><span>Idioma</span><small>Português é o idioma disponível nesta versão; outros idiomas ainda não estão implementados.</small></li>
           </ul>
         </div>
@@ -107,15 +108,15 @@
         </div>
         <div class="categoria-conteudo">
           <h2 id="titulo-subscricao">Subscrição e pagamentos</h2>
-          <p>Consulta dos planos e, futuramente, gestão da subscrição.</p>
+          <p>Consulta os planos disponíveis e acompanha o estado da tua subscrição na área autenticada.</p>
           <div id="estado-subscricao" class="estado-subscricao" role="status" aria-live="polite">
             <strong>A consultar a configuração de acesso…</strong>
             <p>O estado será apresentado a partir da configuração actualmente publicada.</p>
           </div>
           <div class="detalhes-subscricao">
-            <div><strong>Plano individual e validade</strong><p id="plano-individual">Não existe conta nem subscrição individual consultável nesta versão.</p></div>
-            <div><strong>Histórico de pagamentos</strong><p>Indisponível: não foi encontrada integração de pagamentos ou registo de transacções no projecto.</p></div>
-            <div><strong>Renovar ou alterar plano</strong><p>Não activo. A selecção de um plano não cria subscrição nem efectua cobranças.</p></div>
+            <div><strong>Plano individual e validade</strong><p id="plano-individual">O plano individual, o estado da subscrição e as datas são consultados na área autenticada da plataforma.</p></div>
+            <div><strong>Histórico de pagamentos</strong><p>Os pagamentos de planos são processados pela ePay. Consulta o estado do pagamento e da subscrição na área autenticada; este ecrã não apresenta um extracto financeiro completo.</p></div>
+            <div><strong>Renovar ou alterar plano</strong><p>Podes consultar os planos e iniciar a adesão na página Planos. A subscrição só é activada após confirmação do pagamento pela ePay.</p></div>
           </div>
           <p class="link-planos"><a href="../../#/planos">Ver planos disponíveis</a></p>
         </div>
@@ -131,7 +132,7 @@
           <ul>
             <li><span>Perguntas frequentes</span><small><a href="../ajuda/index.html#faq">Abrir guia de utilização</a></small></li>
             <li><span>Contactar suporte</span><small><a href="../ajuda/index.html#contacto">Consultar disponibilidade do atendimento</a></small></li>
-            <li><span>Reportar um problema</span><small><a href="../ajuda/index.html#reportar">Consultar como comunicar um problema</a></small></li>
+            <li><span>Reportar um problema</span><small><a href="../ajuda/index.html#reportar">Enviar feedback ou reportar um problema</a></small></li>
           </ul>
         </div>
       </section>
@@ -147,8 +148,8 @@
           <p>Informações institucionais, legais e técnicas da plataforma.</p>
           <ul>
             <li><span>Sobre a aplicação</span><small><a href="../ajuda/index.html#sobre">Conhecer o ESTRADA-JB</a></small></li>
-            <li><span>Termos e condições</span><small><a href="../ajuda/index.html#termos">Consultar estado do documento</a></small></li>
-            <li><span>Política de privacidade</span><small><a href="../ajuda/index.html#privacidade">Consultar estado do documento</a></small></li>
+            <li><span>Termos e condições</span><small><a href="../ajuda/index.html#termos">Consultar projecto de Termos (revisão pendente)</a></small></li>
+            <li><span>Política de privacidade</span><small><a href="../ajuda/index.html#privacidade">Consultar projecto de Privacidade (revisão pendente)</a></small></li>
             <li><span>Fontes e legislação</span><small><a href="../ajuda/index.html#fontes">Consultar orientação sobre fontes</a></small></li>
           </ul>
         </div>
