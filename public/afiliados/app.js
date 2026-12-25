@@ -25,7 +25,7 @@
     var date = new Date(value);
     return Number.isNaN(date.getTime()) ? "—" : date.toLocaleDateString("pt-MZ");
   }
-  function money(value) { return Number(value || 0).toLocaleString("pt-MZ", {minimumFractionDigits:2,maximumFractionDigits:2}) + " MT"; }
+  function money(value) { var amount = Number(value); return Number.isFinite(amount) ? amount.toLocaleString("pt-MZ", {minimumFractionDigits:2,maximumFractionDigits:2}) + " MT" : "—"; }
   function renderInactive() {
     root.innerHTML = "<div class='af-header'><h1>Programa de afiliados</h1><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div><section class='card'><p>Partilha o teu código de convite, acompanha as primeiras assinaturas pagas e recebe comissões de acordo com o teu nível.</p><p class='af-muted'>A adesão não altera o teu plano de exames.</p><button class='btn' type='button' data-action='activate'>Activar perfil de afiliado</button></section>";
   }
@@ -35,13 +35,13 @@
   }
   function render() {
     if (!dashboard || !dashboard.active) return renderInactive();
-    var p = dashboard.profile, tier = Number(p.tier) || 1;
+    var p = dashboard.profile || {}, tierValue = Number(p.tier), tier = Number.isInteger(tierValue) && tierValue >= 1 && tierValue <= 3 ? tierValue : 1;
     var progress = tier === 3 ? 100 : tier === 1
-      ? Math.max(0, Math.min(100, Number(p.paidReferrals) / 7 * 100))
-      : Math.max(0, Math.min(100, (Number(p.paidReferrals) - 7) / 10 * 100));
+      ? Math.max(0, Math.min(100, paidReferrals / 7 * 100))
+      : Math.max(0, Math.min(100, (paidReferrals - 7) / 10 * 100));
     var referrals = dashboard.referrals || [], ledger = dashboard.ledger || [], withdrawals = dashboard.withdrawals || [];
     var totalWithdrawn = withdrawals.filter(x => x.status === "paid").reduce((sum, x) => sum + Number(x.net || 0), 0);
-    var missingForWithdrawal = Math.max(0, 21 - Number(p.balance || 0));
+    var missingForWithdrawal = Math.max(0, 21 - (Number.isFinite(Number(p.balance)) ? Number(p.balance) : 0));
     var refRows = referrals.map(r => "<tr><td>" + esc(r.id.slice(-7)) + "</td><td>" + esc(formatDate(r.registeredAt)) + "</td><td>" + esc(formatDate(r.firstPaidAt)) + "</td><td><span class='af-status'>" + esc(r.status) + "</span></td></tr>");
     var ledgerRows = ledger.map(x => "<tr><td>" + esc(formatDate(x.createdAt)) + "</td><td>" + esc(x.type === "commission" ? "Comissão" : x.type === "commission_reversal" ? "Reversão" : x.type === "withdrawal_request" ? "Levantamento pedido" : "Ajuste") + "</td><td>" + esc(x.ratePercent ? x.ratePercent + "%" : "—") + "</td><td>" + esc(money(x.amount)) + "</td></tr>");
     var tierRows = (p.tierHistory || []).map(x => "<tr><td>Nível " + esc(x.tier) + "</td><td>" + esc([15,20,25][Number(x.tier)-1] || "—") + "%</td><td>" + esc(formatDate(x.at)) + "</td><td>" + esc(x.paidReferrals || 0) + "</td></tr>");
@@ -51,12 +51,12 @@
       "<section class='card'><div class='af-grid'>" +
       "<div class='af-metric'><small>Nível actual</small><strong>Nível " + tier + " · " + esc(p.commissionPercent) + "%</strong></div>" +
       "<div class='af-metric'><small>Pessoas convidadas</small><strong>" + esc(referrals.length) + "</strong></div>" +
-      "<div class='af-metric'><small>Assinantes pagos indicados</small><strong>" + esc(p.paidReferrals) + "</strong></div>" +
+      "<div class='af-metric'><small>Assinantes pagos indicados</small><strong>" + esc(paidReferrals) + "</strong></div>" +
       "<div class='af-metric'><small>Saldo disponível</small><strong>" + esc(money(p.balance)) + "</strong></div>" +
       "<div class='af-metric'><small>Total de comissões geradas</small><strong>" + esc(money(p.totalEarned)) + "</strong></div>" +
       "<div class='af-metric'><small>Total recebido em levantamentos</small><strong>" + esc(money(totalWithdrawn)) + "</strong></div>" +
       "<div class='af-metric'><small>Falta para o mínimo de 21 MT</small><strong>" + esc(money(missingForWithdrawal)) + "</strong></div></div>" +
-      "<p class='af-muted'>" + (tier === 3 ? "Atingiste o nível máximo." : tier === 1 ? Math.max(0,7-Number(p.paidReferrals)) + " assinantes pagos para o Nível 2." : Math.max(0,17-Number(p.paidReferrals)) + " assinantes pagos para o Nível 3.") + "</p>" +
+      "<p class='af-muted'>" + (tier === 3 ? "Atingiste o nível máximo." : tier === 1 ? Math.max(0,7-paidReferrals) + " assinantes pagos para o Nível 2." : Math.max(0,17-Number(p.paidReferrals)) + " assinantes pagos para o Nível 3.") + "</p>" +
       "<div class='af-progress' role='progressbar' aria-valuemin='0' aria-valuemax='100' aria-valuenow='" + Math.round(progress) + "'><span style='width:" + progress + "%'></span></div></section>" +
       "<section class='card'><h2>O teu convite</h2><div class='af-code'><code>" + esc(p.code) + "</code><button class='btn sec' type='button' data-copy='" + esc(p.code) + "'>Copiar código</button></div>" +
       "<p class='af-muted'>Link de convite</p><div class='af-code'><input id='af-link' readonly value='" + esc(dashboard.referralLink || "") + "' aria-label='Link de convite' style='flex:1;min-width:180px;min-height:44px;padding:8px;border:1px solid var(--linha);border-radius:7px;background:var(--cartao);color:var(--texto)'><button class='btn sec' type='button' data-copy-link>Copiar link</button></div></section>" +
@@ -99,7 +99,7 @@
     root.querySelector("#af-fee").textContent = money(fee);
     root.querySelector("#af-net").textContent = money(net);
     var button = root.querySelector("#af-withdraw-submit");
-    button.disabled = amount < 21 || amount > Number(profile.balance);
+    button.disabled = amount < 21 || amount > (Number.isFinite(Number(profile && profile.balance)) ? Number(profile.balance) : 0);
   }
   async function submitWithdrawal(event) {
     event.preventDefault();
