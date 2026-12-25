@@ -9,6 +9,7 @@ on:
       - 'public/definicoes/**'
       - 'public/ajuda/**'
       - 'api/feedback.js'
+      - 'scripts/testar-feedback.js'
       - 'api/admin/overview.js'
       - 'server.js'
       - 'docs/GUIA-NOMENCLATURA.md'
@@ -42,9 +43,12 @@ jobs:
           node --check public/definicoes/definicoes.js
           node --check public/ajuda/ajuda.js
           node --check api/feedback.js
+          node --check scripts/testar-feedback.js
           node --check api/admin/overview.js
           node --check server.js
       - name: Testar estrutura e navegação
         run: node scripts/testar-definicoes.js
+      - name: Testar submissão e segurança do feedback
+        run: node scripts/testar-feedback.js
       - name: Validar configuração de alojamento Vercel
         run: node -e "JSON.parse(require('fs').readFileSync('vercel.json', 'utf8'))"
