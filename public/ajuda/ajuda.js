@@ -46,7 +46,7 @@
       submit.textContent = "A enviar…";
       try {
         var token = await auth.currentUser.getIdToken();
-        var response = await fetch((window.ESTRADA_API_BASE_URL || "") + "/api/feedback", {
+        var response = await fetch((window.ESTRADA_API_BASE_URL || "") + "/api/admin/overview?source=feedback", {
           method: "POST",
           headers: { "Authorization": "Bearer " + token, "Content-Type": "application/json" },
           body: JSON.stringify({
