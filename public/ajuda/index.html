@@ -47,11 +47,11 @@
       </details>
       <details>
         <summary>O histórico fica guardado?</summary>
-        <p>A aplicação mantém uma cópia local das últimas 20 tentativas neste navegador e sincroniza o progresso/histórico associado à conta quando tens sessão iniciada e ligação disponível. Limpar os dados do site pode apagar a cópia local; a recuperação depende de a sincronização ter sido concluída.</p>
+        <p>A aplicação mantém uma cópia local das últimas 20 tentativas neste navegador e sincroniza o progresso e histórico associado à conta quando tens sessão iniciada e ligação disponível. Limpar os dados do site pode apagar a cópia local; a recuperação depende de a sincronização ter sido concluída.</p>
       </details>
       <details>
         <summary>Já posso aderir e pagar um plano?</summary>
-        <p>Sim. Os planos pagos podem ser adquiridos através do checkout ePay. A subscrição só é activada depois de a plataforma receber a confirmação do pagamento. Seleccionar um plano, por si só, não activa o acesso nem confirma uma cobrança.</p>
+        <p>Sim. Os planos pagos são adquiridos através do checkout ePay. A subscrição só é activada depois de a plataforma receber e validar a confirmação do pagamento. Podes consultar o estado do teu plano na área autenticada. Seleccionar um plano, por si só, não activa o acesso nem confirma uma cobrança.</p>
       </details>
       <details>
         <summary>O ESTRADA-JB é uma entidade oficial?</summary>
@@ -61,12 +61,37 @@
 
     <section id="contacto">
       <h2>Contactar suporte</h2>
-      <p><strong>Atendimento ainda não disponível.</strong> Não existe actualmente um endereço de e-mail, número de telefone ou canal de atendimento oficial configurado no projecto. Não apresentamos contactos inventados.</p>
+      <p>O atendimento por telefone ou e-mail ainda não está configurado. Para comunicar uma dificuldade, sugestão, elogio ou reclamação, utiliza o formulário seguro abaixo. O envio fica registado para análise pelo proprietário; não equivale a atendimento em tempo real.</p>
+      <p><a href="#reportar">Ir para o formulário de feedback</a></p>
     </section>
 
     <section id="reportar">
-      <h2>Reportar um problema</h2>
-      <p>O formulário de reporte e o envio de relatórios ainda não estão implementados. Não introduzas palavras-passe, códigos de acesso ou dados pessoais em canais não verificados.</p>
+      <h2>Feedback e reporte</h2>
+      <p>Partilha uma dificuldade, sugestão, opinião ou experiência. É necessário iniciar sessão. Não incluas palavras-passe, códigos de autenticação, dados bancários ou informação sensível.</p>
+      <form id="feedback-form" class="feedback-form">
+        <label for="feedback-category">Assunto</label>
+        <select id="feedback-category" name="category" required>
+          <option value="problema">Reportar um problema</option>
+          <option value="sugestao">Sugestão de melhoria</option>
+          <option value="elogio">Elogio ou satisfação</option>
+          <option value="reclamacao">Reclamação ou insatisfação</option>
+          <option value="outro">Outro comentário</option>
+        </select>
+        <label for="feedback-rating">Como avalias a tua experiência? (opcional)</label>
+        <select id="feedback-rating" name="rating">
+          <option value="">Não quero avaliar</option>
+          <option value="5">5 — Muito boa</option>
+          <option value="4">4 — Boa</option>
+          <option value="3">3 — Razoável</option>
+          <option value="2">2 — Fraca</option>
+          <option value="1">1 — Muito fraca</option>
+        </select>
+        <label for="feedback-message">Mensagem</label>
+        <textarea id="feedback-message" name="message" minlength="20" maxlength="2000" rows="6" required placeholder="Descreve o que aconteceu ou a tua sugestão (20 a 2.000 caracteres)."></textarea>
+        <label class="feedback-consent"><input type="checkbox" name="privacyAccepted" required> Compreendo que a mensagem e o identificador da minha conta serão guardados para análise do feedback.</label>
+        <button type="submit" id="feedback-submit">Enviar feedback</button>
+        <p id="feedback-status" role="status" aria-live="polite"></p>
+      </form>
     </section>
 
     <section id="sobre">
@@ -77,13 +102,14 @@
 
     <section id="termos">
       <h2>Termos e condições</h2>
-      <p><strong>Documento ainda não publicado.</strong> Os termos e condições precisam de redacção e revisão jurídica antes de poderem ser apresentados como documento aplicável aos utilizadores. Esta página não substitui esse documento.</p>
+      <p><strong>Projecto de Termos de Utilização — sujeito a revisão jurídica e aprovação do proprietário.</strong> A ESTRADA-JB é uma plataforma independente de preparação para exames de condução. O utilizador deve fornecer dados correctos, proteger as credenciais e utilizar a plataforma de forma lícita. Os conteúdos destinam-se a estudo e não substituem legislação oficial, formação presencial ou instruções das entidades competentes. O acesso gratuito e os planos pagos têm os limites, preços e prazos apresentados na página Planos. A subscrição paga só é activada após confirmação do pagamento pela ePay. O acesso pode ser suspenso por fraude, abuso, tentativa de contornar controlos ou utilização ilícita. Não é garantida aprovação num exame oficial nem disponibilidade ininterrupta do serviço. As reclamações podem ser enviadas pelo formulário de feedback. Este projecto não entra em vigor como documento contratual até ser revisto e aprovado pelo responsável e por profissional jurídico competente.</p>
     </section>
 
     <section id="privacidade">
       <h2>Política de privacidade</h2>
-      <p><strong>Documento ainda não publicado.</strong> A política de privacidade precisa de identificar e rever os dados tratados, finalidades, prazos de conservação, direitos dos utilizadores e contactos responsáveis antes da publicação. Não afirmamos que exista uma política aprovada.</p>
-      <p>O histórico tem uma cópia local no navegador e pode ser sincronizado com a conta autenticada. Os dados de autenticação são geridos pelo Firebase e os pagamentos pelo serviço ePay. Os detalhes completos de tratamento, conservação e direitos ainda serão descritos na Política de Privacidade antes da sua publicação.</p>
+      <p><strong>Projecto de Política de Privacidade — sujeito a revisão jurídica e aprovação do proprietário.</strong> A plataforma pode tratar identificadores de conta (UID, e-mail, telefone e nome quando fornecidos), dados de autenticação geridos pelo Firebase, histórico e progresso de exames, estado de subscrições, referências e estados de pagamentos processados pela ePay, dados necessários ao programa de afiliados e mensagens de feedback. O histórico pode existir localmente no navegador e ser sincronizado com a conta. Os dados são utilizados para autenticar utilizadores, prestar o serviço, gerir acesso e pagamentos, prevenir fraude, calcular comissões, responder a pedidos e melhorar a plataforma.</p>
+      <p>Os pagamentos são processados pela ePay; a autenticação e a base de dados utilizam Firebase; a aplicação e a API são alojadas no Render e/ou Vercel conforme o ambiente; a publicidade pode ser servida pela AdCash, que aplica as próprias tecnologias e políticas. Estes fornecedores podem tratar dados técnicos necessários aos respectivos serviços. Não introduzas palavras-passe ou códigos de autenticação no feedback.</p>
+      <p>O utilizador deve poder solicitar acesso, correcção ou eliminação de dados através do canal de suporte a configurar pelo proprietário. Os prazos de conservação, localização de dados, contactos do responsável, procedimento de exercício de direitos e base jurídica específica ainda carecem de confirmação documental e revisão jurídica. Por esse motivo, este texto é um projecto informativo e não uma política final aprovada.</p>
     </section>
 
     <section id="fontes">
@@ -93,6 +119,10 @@
     </section>
     <footer><a href="../definicoes/index.html">Voltar às definições</a> · <a href="../../">Voltar ao início</a></footer>
   </main>
-  <script src="ajuda.js"></script>
+  <script defer src="../../config.js"></script>
+  <script defer src="../../public/api-config.js"></script>
+  <script defer src="../../vendor/firebase/firebase-app-compat.js"></script>
+  <script defer src="../../vendor/firebase/firebase-auth-compat.js"></script>
+  <script defer src="ajuda.js"></script>
 </body>
 </html>
