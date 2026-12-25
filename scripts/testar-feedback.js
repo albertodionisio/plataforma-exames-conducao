@@ -45,7 +45,7 @@ epay.authenticatedUser = async req => {
 epay.getDb = () => db;
 epay.safeError = error => error.status || 500;
 epay.json = (res, status, data) => { res.statusCode = status; res.data = data; return data; };
-const handler = require("../api/feedback");
+const handler = require("../lib/feedback").submit;
 
 async function call(body, authorization) {
   const req = { method: "POST", headers: { authorization: authorization === undefined ? "Bearer valid" : authorization }, body: body || {} };
