@@ -71,8 +71,13 @@
     var showAffiliate = show && currentSlot === "affiliate" && affiliateEligible;
     if (upgrade) {
       if (!show || showAffiliate) upgrade.hidden = true;
-      // Quando o banner de upgrade é o escolhido, app.js mantém a decisão
-      // sobre plano máximo e dispensa; o coordenador não o força a aparecer.
+      else if (upgrade.innerHTML.trim()) {
+        // Se o perfil não puder ser confirmado, nunca mostrar o convite de
+        // afiliado: manter a recomendação de plano que app.js já calculou.
+        // Um plano máximo ou uma dispensa continuam ocultos porque app.js
+        // deixa o contentor vazio nesses casos.
+        upgrade.hidden = false;
+      }
     }
     banner.hidden = !showAffiliate;
   }
