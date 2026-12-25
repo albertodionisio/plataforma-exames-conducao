@@ -41,7 +41,7 @@ for (const q of banco.perguntas) {
 assert.match(index, /href="#\/quiz-sinais"/, "A barra inferior deve apresentar o Quiz de Sinais.");
 assert.match(index, /public\/quiz-sinais\.js/, "O motor deve ser carregado no site.");
 assert.match(index, /public\/quiz-sinais\.css/, "Os estilos do Quiz devem ser carregados no site.");
-assert.doesNotMatch(motorFonte, /^\\s*\\+\\s*$/m, "O ecrã inicial não pode conter concatenação numérica solta que produza zero.");\nassert.doesNotMatch(motorFonte, /^\s*\+\s*$/m, "O ecrã inicial não pode conter concatenação numérica solta que produza zero.");
+assert.doesNotMatch(motorFonte, /^\s*\+\s*$/m, "O ecrã inicial não pode conter concatenação numérica solta que produza zero.");
 assert.match(motorFonte, /TREINO DE SINALIZAÇÃO/, "A apresentação deve usar linguagem directa e própria da plataforma.");
 assert.doesNotMatch(motorFonte, /extraídas do APK original|RESULTADO DO QUIZ|Não está correcto\.|Correcto!/, "A interface não deve expor notas técnicas nem mensagens inconsistentes.");
 assert.match(motorFonte, /Sem limite de tempo/, "O temporizador deve ser apresentado de forma clara.");
