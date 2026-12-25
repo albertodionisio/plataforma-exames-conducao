@@ -94,6 +94,10 @@ assert.match(css, /\.estado-subscricao/);
 
 const ajuda = fs.readFileSync(path.join(root, "public", "ajuda", "index.html"), "utf8");
 const ajudaCss = fs.readFileSync(path.join(root, "public", "ajuda", "ajuda.css"), "utf8");
+const ajudaJs = fs.readFileSync(path.join(root, "public", "ajuda", "ajuda.js"), "utf8");
+const feedbackApi = fs.readFileSync(path.join(root, "api", "feedback.js"), "utf8");
+const adminOverview = fs.readFileSync(path.join(root, "api", "admin", "overview.js"), "utf8");
+const server = fs.readFileSync(path.join(root, "server.js"), "utf8");
 assert.match(html, /\.\.\/ajuda\/index\.html#faq/);
 assert.match(html, /\.\.\/ajuda\/index\.html#contacto/);
 assert.match(html, /\.\.\/ajuda\/index\.html#reportar/);
@@ -128,10 +132,6 @@ assert.match(ajudaCss, /@media\(max-width:520px\)/);
 
 const menu = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const config = fs.readFileSync(path.join(root, "config.js"), "utf8");
-const ajudaJs = fs.readFileSync(path.join(root, "public", "ajuda", "ajuda.js"), "utf8");
-const feedbackApi = fs.readFileSync(path.join(root, "api", "feedback.js"), "utf8");
-const adminOverview = fs.readFileSync(path.join(root, "api", "admin", "overview.js"), "utf8");
-const server = fs.readFileSync(path.join(root, "server.js"), "utf8");
 const workflow = fs.readFileSync(path.join(root, ".github", "workflows", "testar-definicoes.yml"), "utf8");
 const vercel = JSON.parse(fs.readFileSync(path.join(root, "vercel.json"), "utf8"));
 assert.match(menu, /href="public\/definicoes\//);
