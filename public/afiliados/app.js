@@ -43,7 +43,8 @@
       : Math.max(0, Math.min(100, (paidReferrals - 7) / 10 * 100));
     var referrals = dashboard.referrals || [], ledger = dashboard.ledger || [], withdrawals = dashboard.withdrawals || [];
     var totalWithdrawn = withdrawals.filter(x => x.status === "paid").reduce((sum, x) => { var amount = Number(x.net); return sum + (Number.isFinite(amount) ? amount : 0); }, 0);
-    var balanceValue = Number(p.balance), balanceKnown = p.balance !== null && p.balance !== undefined && Number.isFinite(balanceValue);\n    var missingForWithdrawal = balanceKnown ? Math.max(0, 21 - balanceValue) : null;
+    var balanceValue = Number(p.balance), balanceKnown = p.balance !== null && p.balance !== undefined && Number.isFinite(balanceValue);
+    var missingForWithdrawal = balanceKnown ? Math.max(0, 21 - balanceValue) : null;
     var refRows = referrals.map(r => "<tr><td>" + esc(r.id.slice(-7)) + "</td><td>" + esc(formatDate(r.registeredAt)) + "</td><td>" + esc(formatDate(r.firstPaidAt)) + "</td><td><span class='af-status'>" + esc(r.status) + "</span></td></tr>");
     var ledgerRows = ledger.map(x => "<tr><td>" + esc(formatDate(x.createdAt)) + "</td><td>" + esc(x.type === "commission" ? "Comissão" : x.type === "commission_reversal" ? "Reversão" : x.type === "withdrawal_request" ? "Levantamento pedido" : "Ajuste") + "</td><td>" + esc(x.ratePercent ? x.ratePercent + "%" : "—") + "</td><td>" + esc(money(x.amount)) + "</td></tr>");
     var tierRows = (p.tierHistory || []).map(x => "<tr><td>Nível " + esc(x.tier) + "</td><td>" + esc([15,20,25][Number(x.tier)-1] || "—") + "%</td><td>" + esc(formatDate(x.at)) + "</td><td>" + esc(x.paidReferrals || 0) + "</td></tr>");
