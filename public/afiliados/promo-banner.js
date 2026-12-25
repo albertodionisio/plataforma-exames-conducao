@@ -1,24 +1,34 @@
 (function () {
   "use strict";
-  var ROUTES = ["/", "/exames", "/quiz-sinais", "/resultado", "/rever"];
+  var PROMO_ROUTES = ["/exames", "/quiz-sinais", "/resultado", "/rever"];
+  var CATALOG_ROUTE = "/exames";
   var root = document.getElementById("app");
   var banner = null;
   var currentUser;
   var checkedUid = null;
   var profileState = "pending";
   var requestVersion = 0;
+  var lastRoute = route();
+  var currentSlot = readSlot();
 
   function route() {
     return (window.location.hash.replace(/^#/, "") || "/").split("?")[0];
   }
+  function slotKey() {
+    return "estrada.promo.rotation.v1." +
+      (currentUser && currentUser.uid ? currentUser.uid : "visitor");
+  }
+  function readSlot() {
+    try { return window.localStorage.getItem(slotKey()) === "affiliate" ? "affiliate" : "upgrade"; }
+    catch (_) { return "upgrade"; }
+  }
+  function saveSlot() {
+    try { window.localStorage.setItem(slotKey(), currentSlot); } catch (_) {}
+  }
   function allowed() {
-    return ROUTES.indexOf(route()) !== -1;
-  }
-  function dismissedKey() {
-    return "estrada.affiliate-promo.dismissed." + (currentUser && currentUser.uid ? currentUser.uid : "visitor");
-  }
-  function isDismissed() {
-    try { return window.localStorage.getItem(dismissedKey()) === "1"; } catch (_) { return false; }
+    if (PROMO_ROUTES.indexOf(route()) === -1) return false;
+    // Não mostrar publicidade durante a resolução das perguntas.
+    return !(route() === "/quiz-sinais" && document.querySelector(".quiz-em-curso"));
   }
   function ensureBanner() {
     if (!root || !root.parentNode) return false;
@@ -27,19 +37,14 @@
       banner.id = "estrada-banner-afiliado";
       banner.className = "estrada-affiliate-promo";
       banner.hidden = true;
-      banner.setAttribute("aria-label", "Convite para o programa de afiliados ESTRADA-JB");
+      banner.setAttribute("aria-label", "Programa de afiliados ESTRADA-JB");
       banner.innerHTML =
         "<div class='estrada-affiliate-promo-copy'>" +
           "<p class='estrada-affiliate-promo-kicker'>PROGRAMA DE AFILIADOS</p>" +
-          "<h2 class='estrada-affiliate-promo-title'>Partilha a ESTRADA-JB e ganha comissões</h2>" +
-          "<p class='estrada-affiliate-promo-description'>Convida novos utilizadores e recebe 15% a 25% pela primeira assinatura paga de cada pessoa indicada.</p>" +
+          "<h2 class='estrada-affiliate-promo-title'>Ganhe comissões indicando novos assinantes</h2>" +
+          "<p class='estrada-affiliate-promo-description'>Partilhe a ESTRADA-JB e receba uma comissão pela primeira assinatura paga de cada pessoa que indicar.</p>" +
         "</div>" +
-        "<a class='estrada-affiliate-promo-action' href='/public/afiliados/'>Tornar-me afiliado</a>" +
-        "<button class='estrada-affiliate-promo-close' type='button' aria-label='Fechar convite'>×</button>";
-      banner.querySelector(".estrada-affiliate-promo-close").addEventListener("click", function () {
-        try { window.localStorage.setItem(dismissedKey(), "1"); } catch (_) {}
-        banner.hidden = true;
-      });
+        "<a class='estrada-affiliate-promo-action' href='/public/afiliados/'>Aceder ao Centro de Afiliados</a>";
     }
     var upgrade = document.getElementById("estrada-banner-upgrade");
     if (upgrade && upgrade.parentNode) {
@@ -51,21 +56,26 @@
   }
   function updateVisibility() {
     if (!ensureBanner()) return;
-    if (!allowed() || currentUser === undefined || isDismissed()) {
-      banner.hidden = true;
-      return;
+    var upgrade = document.getElementById("estrada-banner-upgrade");
+    var show = allowed() && currentUser !== undefined;
+    var affiliateEligible = !currentUser || profileState === "inactive";
+    if (currentUser && profileState !== "inactive" && profileState !== "active") affiliateEligible = false;
+    if (currentUser && profileState === "active") {
+      currentSlot = "upgrade";
+      saveSlot();
     }
-    if (currentUser && profileState !== "inactive") {
-      banner.hidden = true;
-      return;
+    var showAffiliate = show && currentSlot === "affiliate" && affiliateEligible;
+    if (upgrade) {
+      upgrade.hidden = !show || showAffiliate;
     }
-    banner.hidden = false;
+    banner.hidden = !showAffiliate;
   }
   async function checkProfile(user) {
     var version = ++requestVersion;
     if (!user) {
       checkedUid = null;
       profileState = "inactive";
+      currentSlot = readSlot();
       updateVisibility();
       return;
     }
@@ -74,6 +84,7 @@
       return;
     }
     checkedUid = user.uid;
+    currentSlot = readSlot();
     profileState = "pending";
     updateVisibility();
     try {
@@ -94,6 +105,13 @@
     updateVisibility();
   }
   function syncRoute() {
+    var nextRoute = route();
+    if (nextRoute === CATALOG_ROUTE && lastRoute !== CATALOG_ROUTE) {
+      currentSlot = currentSlot === "upgrade" ? "affiliate" : "upgrade";
+      if (currentUser && profileState === "active") currentSlot = "upgrade";
+      saveSlot();
+    }
+    lastRoute = nextRoute;
     updateVisibility();
   }
   function start() {
@@ -108,7 +126,7 @@
         checkProfile(currentUser);
       });
     } catch (error) {
-      console.warn("O convite de afiliados não pôde ser inicializado.", error && error.message);
+      console.warn("O sistema de banners não pôde ser inicializado.", error && error.message);
     }
     window.addEventListener("hashchange", syncRoute);
     if (typeof MutationObserver !== "undefined" && document.body) {
