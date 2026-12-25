@@ -23,7 +23,7 @@ jobs:
           node --check lib/admin-subscription-finance.js
           node --check lib/adcash-reporting.js
           node --check api/admin/overview.js
-          node --check api/feedback.js
+          node --check lib/feedback.js
           node --check scripts/testar-feedback.js
           node --check server.js
           node --check api/admin/list.js
