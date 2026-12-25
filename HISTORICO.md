@@ -1242,3 +1242,13 @@
 - A alteração é exclusivamente de apresentação: não modifica API, cálculos, dados, credenciais, permissões, sincronização nem contratos financeiros. Não inventa indicadores ou valores.
 - Ficheiros: `admin-finance-design.css` (novo) e `index.html` (carregamento do CSS). Commits: `5182816` e `a7d8247`.
 - Ainda por confirmar: execução de CI, deployment Render LIVE e revisão visual/funcional autenticada dos dois módulos com dados reais. A implementação visual no código não significa que os dados dos fornecedores estejam resolvidos.
+
+
+## 2026-12-25 — GER-048 / FIN-008 — foco financeiro e actualização dos dados
+- Aplicada a decisão do proprietário de manter o dashboard AdCash exactamente como está e alterar apenas a visão geral do administrador e os módulos ePay/Receitas.
+- A visão geral foi reduzida a receita bruta, taxas ePay reais, recebimento líquido, pagamentos confirmados, receita por plano e ano, e valores de saldo ePay disponível/em maturação/em trânsito quando existentes.
+- Os módulos financeiros passaram a permitir «Este ano», «Ano anterior» e «Todo o histórico». A agregação anual usa `paidAt`, deduplica por referência/ID e não estima taxas ou líquido em falta.
+- O botão «Actualizar dados» executa a sincronização paginada ePay, actualiza os registos correspondentes e o snapshot de saldo, e só apresenta sucesso depois de a operação terminar. A visão geral e o dashboard de receitas recebem o mesmo fluxo; ePay mantém o seu botão de sincronização com o rótulo alinhado.
+- O dashboard geral deixou de mostrar indicadores operacionais de utilizadores/exames/assinaturas e os gráficos gerais passaram a privilegiar pagamentos e receita. A tabela ePay foi simplificada para dados de movimentação monetária.
+- Ficheiros: `app.js`, `lib/admin-metrics.js`, `lib/admin-subscription-finance.js` e testes associados. O código do ramo AdCash foi preservado; a validação de regressão desse módulo continua obrigatória.
+- Estado: alterações gravadas na `main`; workflows, deployment Render LIVE, teste autenticado de actualização e confirmação dos dados reais ainda por concluir.
