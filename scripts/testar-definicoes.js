@@ -85,7 +85,7 @@ assert.match(html, /src="\.\.\/\.\.\/config\.js"/);
 assert.match(html, /id="estado-subscricao"/);
 assert.match(html, /id="plano-individual"/);
 assert.match(html, /Histórico de pagamentos/);
-assert.match(html, /não cria subscrição nem efectua cobranças/);
+assert.match(html, /só é activada após confirmação do pagamento pela ePay/);
 assert.match(js, /modoTesteAcessoPago/);
 assert.match(js, /examesAbertosTeste/);
 assert.match(js, /Modo de testes activo/);
