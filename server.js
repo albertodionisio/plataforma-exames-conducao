@@ -5,7 +5,6 @@ const { URL } = require("node:url");
 const routes = {
   "POST /api/auth/phone": "./api/auth/phone",
   "POST /api/auth/email-check": "./api/auth/email-check",
-  "POST /api/feedback": "./api/feedback",
   "POST /api/payments/create": "./api/payments/create",
   "GET /api/payments/status": "./api/payments/status",
   "POST /api/payments/callback": "./api/payments/callback",
