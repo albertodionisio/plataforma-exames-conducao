@@ -109,7 +109,7 @@ for (const id of ["faq","contacto","reportar","sobre","termos","privacidade","fo
 assert.match(ajuda, /atendimento por telefone ou e-mail ainda não está configurado/);
 assert.match(ajuda, /criar conta ou iniciar sessão/);
 assert.match(ajuda, /checkout ePay/);
-assert.match(ajuda, /sincroniza o progresso\/histórico associado à conta/);
+assert.match(ajuda, /sincroniza o progresso e histórico associado à conta/);
 assert.doesNotMatch(ajuda, /Ainda não existe registo nem início de sessão/);
 assert.doesNotMatch(ajuda, /adesão e os pagamentos ainda não estão activos/);
 assert.match(ajuda, /Projecto de Termos de Utilização/);
