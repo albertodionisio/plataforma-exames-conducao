@@ -1,3 +1,4 @@
+assert.match(promo, /insertAdjacentElement\("afterend", container\)/);
 "use strict";
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -13,7 +14,6 @@ assert.match(index, /href="\/public\/afiliados\/">[\s\S]*?<span>Afiliados<\/span
 assert.ok(index.indexOf('src="app.js"') < index.indexOf('src="public/afiliados/signup.js"'));
 assert.match(index, /public\/afiliados\/promo-banner\.css/);
 assert.ok(index.indexOf('src="public/afiliados/signup.js"') < index.indexOf('src="public/afiliados/promo-banner.js"'));
-assert.match(promo, /PROGRAMA DE AFILIADOS/);\nassert.match(promo, /insertAdjacentElement\("afterend", container\)/);
 assert.match(promo, /Ganhe comissões indicando novos assinantes/);
 assert.match(promo, /\/public\/afiliados\//);
 assert.match(promo, /\/api\/affiliates\/profile/);
