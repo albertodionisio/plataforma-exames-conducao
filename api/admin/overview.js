@@ -20,6 +20,15 @@ module.exports = async function adminOverview(req, res) {
   if (req.method !== "GET") { res.setHeader("Allow", "GET"); return epay.json(res, 405, { error: "Método não permitido." }); }
   try {
     await adminAuth.authenticatedOwner(req);
+    if (String(req.query && req.query.source || "") === "feedback") {
+      const snap = await epay.getDb().collection("user_feedback").orderBy("createdAt", "desc").limit(100).get();
+      const items = snap.docs.map(doc => {
+        const data = doc.data();
+        return { id: doc.id, uid: data.uid, category: data.category, rating: data.rating,
+          message: data.message, status: data.status, createdAt: isoTimestamp(data.createdAt) };
+      });
+      return epay.json(res, 200, { source: "feedback", items, syncedAt: new Date().toISOString() });
+    }
     if (String(req.query && req.query.source || "") === "adcash") {
       if (!process.env.ADCASH_REPORTING_API_TOKEN) {
         return epay.json(res, 503, { error: "Configura a variável privada ADCASH_REPORTING_API_TOKEN no ambiente do backend para activar os relatórios AdCash." });
