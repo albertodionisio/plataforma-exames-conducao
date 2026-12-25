@@ -36,7 +36,9 @@
   function render() {
     if (!dashboard || !dashboard.active) return renderInactive();
     var p = dashboard.profile || {}, tierValue = Number(p.tier), tier = Number.isInteger(tierValue) && tierValue >= 1 && tierValue <= 3 ? tierValue : 1;
-    var paidReferrals = Number(p.paidReferrals);\n    if (!Number.isFinite(paidReferrals) || paidReferrals < 0) paidReferrals = 0;\n    var progress = tier === 3 ? 100 : tier === 1
+    var paidReferrals = Number(p.paidReferrals);
+    if (!Number.isFinite(paidReferrals) || paidReferrals < 0) paidReferrals = 0;
+    var progress = tier === 3 ? 100 : tier === 1
       ? Math.max(0, Math.min(100, paidReferrals / 7 * 100))
       : Math.max(0, Math.min(100, (paidReferrals - 7) / 10 * 100));
     var referrals = dashboard.referrals || [], ledger = dashboard.ledger || [], withdrawals = dashboard.withdrawals || [];
