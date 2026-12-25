@@ -39,7 +39,10 @@ assert.match(epay, /payment\.paid_at/, "a reconciliação deve preservar a data 
 assert.match(analytics, /payment\.subscriptionActivated === true/, "a série de assinaturas deve contar pagamentos que activaram uma subscrição");
 assert.match(analytics, /series\(activatedPayments, "paidAt", period\)/, "a série de assinaturas deve contar cada renovação activada");
 assert.match(analytics, /series\(payments, "paidAt", period\)/, "a série de pagamentos deve contar todos os pagamentos confirmados");
-assert.match(app, /admin-epay-sync/, "o painel deve disponibilizar a sincronização financeira");\nassert.match(app, /Actualizar dados/, "os dashboards financeiros devem permitir actualizar os dados");\nassert.match(app, /sincronizarEpayCompleto/, "a actualização geral deve percorrer todos os lotes da ePay");\nassert.match(app, /Pagamentos por ano|Receita por ano/, "os relatórios financeiros devem apresentar valores agrupados por ano");
+assert.match(app, /admin-epay-sync/, "o painel deve disponibilizar a sincronização financeira");
+assert.match(app, /Actualizar dados/, "os dashboards financeiros devem permitir actualizar os dados");
+assert.match(app, /sincronizarEpayCompleto/, "a actualização geral deve percorrer todos os lotes da ePay");
+assert.match(app, /Pagamentos por ano|Receita por ano/, "os relatórios financeiros devem apresentar valores agrupados por ano");
 assert.match(app, /api\/admin\/epay-sync/, "o botão deve chamar o endpoint administrativo");
 assert.match(app, /function processarLote\(\)/, "o painel deve continuar automaticamente até terminar a paginação");
 assert.match(app, /if\(d\.hasMore\)[\s\S]*return processarLote\(\)/, "o painel deve pedir o lote seguinte enquanto houver mais pagamentos");
