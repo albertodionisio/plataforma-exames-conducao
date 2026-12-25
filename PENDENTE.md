@@ -170,3 +170,14 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Parcial: link de navegação; campo opcional de convite com persistência até 30 dias; painel do afiliado com nível, histórico de progressão, saldo, código/link copiáveis, indicados, ledger e levantamentos; pré-visualização da taxa/líquido; página do proprietário para revisão manual. Teste de interface e first-touch integrados no CI; run 51450931329 SUCCESS no commit 5b5cf03. A confirmação visual em produção continua pendente.
 - Pronto quando: CI final aprovado; confirmar em telemóvel e computador registo com código, criação de perfil, cópia de link, painel, pedido de saque e gestão do proprietário.
 - Dependência: a autorização de registo e APIs é BE-003; não tocar em ficheiros reservados por GER-048.
+
+
+## GER-048 / FIN-008 — simplificação dos dashboards de receita
+- Estado: IMPLEMENTAÇÃO NA MAIN — 2026-12-25; CI e publicação Render do commit final ainda por confirmar; validação com sessão proprietária e dados reais pendente.
+- Decisão do proprietário: **AdCash não deve ser alterado**. Preservar integralmente o dashboard actual, incluindo impressões, CPM, cliques, receitas, saldo, zonas, filtros e restantes relatórios.
+- Alterar apenas o dashboard geral do administrador e as áreas ePay/Receitas para se concentrarem nos dados monetários: receita bruta, taxas reais ePay, recebimento líquido, pagamentos confirmados, receita por plano, pagamentos/receita por ano e movimentação do saldo ePay (disponível, em maturação e em trânsito, quando fornecidos).
+- Acrescentados os períodos «Este ano», «Ano anterior» e «Todo o histórico» para permitir a consulta anual sem inferir datas. A agregação por ano usa a data real `paidAt` e deduplica por referência/ID; taxa e líquido continuam indisponíveis quando os dados reais não cobrem todos os pagamentos do grupo.
+- O botão **«Actualizar dados»** percorre a listagem paginada oficial da ePay, reconcilia os registos correspondentes, actualiza o snapshot de saldo e recarrega os indicadores. Deve mostrar progresso/erro e nunca simular sucesso. O botão de actualização está previsto na visão geral, ePay e receitas de assinaturas.
+- A tabela de movimentação ePay foi simplificada para data, referência, bruto, taxa, líquido e estado. O dashboard geral removeu métricas operacionais de utilizadores/exames/assinaturas e mantém apenas indicadores e gráficos financeiros.
+- Ficheiros alterados: `app.js`, `lib/admin-metrics.js`, `lib/admin-subscription-finance.js` e testes financeiros/administrativos. O ramo de apresentação e a lógica do módulo AdCash não foram intencionalmente alterados.
+- Critérios ainda pendentes: executar os workflows completos no commit final; confirmar deployment Render LIVE; entrar com a conta proprietária; testar «Actualizar dados» com ePay real; confirmar valores e timestamps; verificar que o AdCash permanece idêntico. Não declarar dados reais confirmados antes desses testes.
