@@ -14,5 +14,7 @@ assert.ok(app.includes("admin-adcash-csv"),"exportação CSV");
 assert.ok(app.includes("report.coverage"),"assinala cobertura incompleta de métricas");
 assert.ok(overview.includes('req.query && req.query.source || "") === "adcash"'),"dispatcher AdCash no overview existente");
 assert.ok(overview.includes("ADCASH_REPORTING_API_TOKEN"),"segredo apenas no servidor");
+assert.ok(overview.includes("ADCASH_REPORTING_API_TOKEN no ambiente do backend"),"mensagem de configuração independente do fornecedor de hosting");
+assert.ok(!overview.includes("ADCASH_REPORTING_API_TOKEN na Vercel"),"não direcciona a configuração para Vercel");
 assert.ok(helper.includes("/auth/token")&&helper.includes("/publishers/reports")&&helper.includes("/publishers/balance"),"endpoints oficiais AdCash");
 console.log("testar-adcash-dashboard-ui: OK");

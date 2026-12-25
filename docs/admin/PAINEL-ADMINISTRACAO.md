@@ -77,8 +77,8 @@ Documentação oficial: [AdCash Publisher Reporting API v2](https://support.adca
 - Métricas documentadas: `earnings`, `clicks`, `impressions` e `unique_users`; a própria documentação avisa que impressões e visitantes únicos podem não estar disponíveis em algumas configurações de conta.
 - `GET /publishers/balance` devolve saldo e moeda da conta. A resposta de exemplo da documentação usa EUR; a interface deve respeitar a moeda efectivamente devolvida, sem converter para MZN por estimativa.
 - O relatório deve preservar os campos e a moeda da API, identificar período/dimensões, mostrar a última sincronização e não apresentar como zero uma métrica ausente. Receitas reportadas e saldo disponível são conceitos diferentes.
-- O segredo deve ficar numa variável privada Vercel (planeada: `ADCASH_REPORTING_API_TOKEN`), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
-- O cliente server-side e o dashboard AdCash estão implementados e os testes automatizados terminaram SUCCESS no workflow Firebase. A leitura real de dados continua dependente da criação do Reporting API token e da configuração privada `ADCASH_REPORTING_API_TOKEN` pelo proprietário; esta variável ainda não existe no projecto Vercel.
+- O segredo deve ficar numa variável privada do backend (Render na configuração actual; Vercel apenas enquanto existir como cópia de segurança), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
+- O cliente server-side e o dashboard AdCash estão implementados e os testes automatizados terminaram SUCCESS no workflow Firebase. O código já está publicado no Render; a leitura real de dados continua dependente da criação do Reporting API token e da configuração privada `ADCASH_REPORTING_API_TOKEN` no backend Render pelo proprietário. A variável ainda não existe nesse ambiente.
 
 ## 5. Filtros e indicadores temporais
 

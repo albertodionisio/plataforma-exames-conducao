@@ -22,7 +22,7 @@ module.exports = async function adminOverview(req, res) {
     await adminAuth.authenticatedOwner(req);
     if (String(req.query && req.query.source || "") === "adcash") {
       if (!process.env.ADCASH_REPORTING_API_TOKEN) {
-        return epay.json(res, 503, { error: "Configura a variável privada ADCASH_REPORTING_API_TOKEN na Vercel para activar os relatórios AdCash." });
+        return epay.json(res, 503, { error: "Configura a variável privada ADCASH_REPORTING_API_TOKEN no ambiente do backend para activar os relatórios AdCash." });
       }
       const adcash = require("../../lib/adcash-reporting");
       const today = new Date().toISOString().slice(0, 10);
