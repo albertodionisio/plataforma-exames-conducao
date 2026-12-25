@@ -954,6 +954,7 @@ function pararRelogio() {
     }
 
     var planoActual = planoVigenteParaBanner();
+    if (planoActual === "monthly_full") { container.hidden = true; container.innerHTML = ""; return; }
     var recomendacoes = {
       free: { codigo:"weekly_basic", descricao:"Continua a preparação com acesso aos exames 1–25." },
       weekly_basic: { codigo:"weekly_full", descricao:"Passa a ter acesso a todos os 51 exames." },
