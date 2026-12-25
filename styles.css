@@ -1122,3 +1122,5 @@ body:has(.admin-shell) main#app{width:min(1440px,100%);max-width:1440px;padding:
     radial-gradient(ellipse at 8% 92%,rgba(202,164,91,.11),transparent 34%),
     linear-gradient(128deg,#1b2e68 0%,#142657 48%,#0d1b43 100%)}
 }
+
+.admin-feedback-message{min-width:260px;max-width:560px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}
