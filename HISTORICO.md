@@ -1252,3 +1252,12 @@
 - O dashboard geral deixou de mostrar indicadores operacionais de utilizadores/exames/assinaturas e os gráficos gerais passaram a privilegiar pagamentos e receita. A tabela ePay foi simplificada para dados de movimentação monetária.
 - Ficheiros: `app.js`, `lib/admin-metrics.js`, `lib/admin-subscription-finance.js` e testes associados. O código do ramo AdCash foi preservado; a validação de regressão desse módulo continua obrigatória.
 - Estado: alterações gravadas na `main` e publicadas no Render LIVE no commit `bfa7fd8` (deployment `dep-dcn2f1uu5ums73eveml0`). Workflow Firebase run `51754438739` SUCCESS, incluindo todos os testes financeiros/ePay/AdCash e emuladores; acompanhamento run `51754438683` SUCCESS. Falta testar a actualização com sessão proprietária e dados ePay reais. A lista de variáveis directas do backend não mostra `EPAY_SECRET_KEY`; grupos de ambiente não são incluídos nessa listagem, por isso a presença da chave ainda precisa de confirmação no Render.
+
+
+## 2026-12-25 — FE-017 — refinamento do banner promocional e diamante
+- Criado `public/upgrade-banner.css` e carregado pelo `index.html`.
+- Banner promocional refinado com identidade azul-marinho/dourado, melhor hierarquia tipográfica, botão de acção destacado, fecho acessível, adaptação a ecrãs móveis e respeito por `prefers-reduced-motion`.
+- O diamante passou do glifo simples para uma gema facetada em CSS, com brilho subtil. A recomendação contextual dos planos e o comportamento de fecho por plano foram preservados.
+- Preços, duração, benefícios, permissões, checkout e regras de subscrição não foram alterados. Não foram feitas alterações ao dashboard AdCash.
+- O teste `scripts/testar-fluxo.js` recebeu um DOM simulado mínimo e verificações do novo CSS. A primeira execução revelou ausência de `document.createElement` no mock; o mock foi corrigido e a repetição confirmou o passo «Testar fluxo completo dos exames» como SUCCESS.
+- Estado na última verificação: deployment do commit de código `458ad57` em build; workflows gerais ainda em execução. A validação visual autenticada permanece pendente.
