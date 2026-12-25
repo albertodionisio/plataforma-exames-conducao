@@ -126,6 +126,7 @@ assert.match(feedbackApi, /authenticatedUser/);
 assert.match(feedbackApi, /count >= 5/);
 assert.match(feedbackApi, /message.length > 2000/);
 assert.match(adminOverview, /source.*feedback/);
+assert.match(appJs, /"reports","feedback"\]\.indexOf\(modulo\)/, "O proprietário deve conseguir abrir o módulo Feedback.");
 assert.match(server, /POST \/api\/feedback/);
 assert.match(ajudaCss, /\.feedback-form/);
 assert.match(ajudaCss, /@media\(max-width:520px\)/);
