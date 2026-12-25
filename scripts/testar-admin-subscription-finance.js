@@ -17,7 +17,10 @@ assert.equal(result.net, null, "não estima líquido quando falta um valor real"
 assert.equal(result.transactionsWithFee, 2);
 assert.equal(result.unclassifiedTransactions, 1);
 assert.deepEqual(result.byPurchaseKind.map(x => x.purchaseKind), ["initial", "renewal", "unclassified"]);
-assert.equal(result.byPlan.length, 3);\nassert.deepEqual(result.byYear.map(row => row.year), [2025, 2026]);\nassert.equal(result.byYear.find(row => row.year === 2026).gross, "150.00");\nassert.equal(result.byYear.find(row => row.year === 2025).transactions, 1);
+assert.equal(result.byPlan.length, 3);
+assert.deepEqual(result.byYear.map(row => row.year), [2025, 2026]);
+assert.equal(result.byYear.find(row => row.year === 2026).gross, "150.00");
+assert.equal(result.byYear.find(row => row.year === 2025).transactions, 1);
 assert.equal(result.byPlan.find(x => x.planCode === "mensal-completo").fee, "12.00");
 assert.equal(finance.amountToCents("12.345"), null);
 console.log("testar-admin-subscription-finance: OK");
