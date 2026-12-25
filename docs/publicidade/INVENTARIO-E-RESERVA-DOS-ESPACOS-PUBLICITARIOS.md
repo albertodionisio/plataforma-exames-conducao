@@ -16,24 +16,31 @@ Remover/desactivar anúncios significa suspender a entrega; não significa remov
 
 ## 2. Inventário conhecido e pontos a reconciliar
 
-O ficheiro `PENDENTE.md` regista uma estrutura anterior de **15 posições tipadas**. Regista também formatos 728×90, 300×250, 300×100, 250×250 e 350×220, e uma política histórica de elegibilidade por plano. A listagem nominal completa das 15 posições ainda tem de ser reconciliada com o código e o histórico antes de se declarar o inventário fechado. Não inventar rotas, identificadores ou localizações em falta.
+O ficheiro `PENDENTE.md` regista uma estrutura anterior de **15 posições tipadas**. Regista também formatos 728×90, 300×250, 300×100, 250×250 e 350×220, e uma política histórica de elegibilidade por plano. A lista nominal de 15 posições foi recuperada de versões históricas e decisões posteriores. A correspondência de todas as posições com o código actualmente publicado continua a ser reconciliada; não inventar zonas nem declarar criativos activos sem prova.
 
-| ID provisório | Página/localização conhecida | Dimensão | Formato | Estado |
+| ID histórico | Página/localização | Dimensão | Formato | Estado actual |
 |---|---|---:|---|---|
-| ADS-CAT-TOP | Catálogo de exames — espaço inicial/topo | 728×90 | Display banner | Reservado; integração pendente |
-| ADS-CAT-BOTTOM | Catálogo de exames — espaço inferior | 250×250 | Display | Reservado; integração pendente |
-| ADS-QUIZ-TOP | Quiz de sinais — espaço superior | 728×90 | Display banner | Reservado; integração pendente |
-| ADS-QUIZ-BOTTOM | Quiz de sinais — espaço inferior | 250×250 | Display | Reservado; integração pendente |
+| `catalogo-superior` | Catálogo de exames — topo | 728×90 | Display | Reservado; integração a validar |
+| `quiz-sinais-superior` | Quiz de Sinais — ecrã inicial | 728×90 | Display | Histórico recuperado; posição a validar |
+| `catalogo-entre-exames` | Catálogo de exames — entre exames | 300×250 | Display | Histórico recuperado; posição a validar |
+| `catalogo-inferior` | Catálogo de exames — inferior | 250×250 | Display | Reservado; integração a validar |
+| `planos-superior` | Página de Planos — topo | 728×90 | Display | Histórico recuperado; posição a validar |
+| `planos-entre-semanal-mensal` | Página de Planos — entre Semanal Completo e Mensal Básico | 728×90 | Display | Histórico recuperado; posição a validar |
+| `planos-inferior` | Página de Planos — inferior | 350×220 | Display | Histórico recuperado; posição a validar |
+| `resultado-exame-inferior` | Resultado do exame — inferior | 300×250 | Display | Histórico recuperado; posição a validar |
+| `revisao-exame-superior` | Revisão do exame — superior | 300×250 | Display | Histórico recuperado; posição a validar |
+| `revisao-entre-perguntas` | Revisão do exame — entre perguntas | 300×250 | Display | Histórico recuperado; posição a validar |
+| `revisao-exame-inferior` | Revisão do exame — inferior | 300×250 | Display | Histórico recuperado; posição a validar |
+| `codigo-estrada-cabecalho` | Código da Estrada — cabeçalho | 728×90 | Display | Dimensão actualizada em histórico; integração a validar |
+| `sinais-transito-cabecalho` | Sinais de Trânsito — cabeçalho | 728×90 | Display | Dimensão actualizada em histórico; integração a validar |
+| `quiz-configuracao-inferior` | Quiz de Sinais — configuração | 250×250 | Display | Reservado; integração a validar |
+| `quiz-resultado-inferior` | Quiz de Sinais — resultado | 250×250 | Display | Histórico recuperado; posição a validar |
 
-Os IDs acima são identificadores documentais provisórios para tornar as posições inequívocas. Devem ser alinhados com os IDs técnicos existentes, se estes forem recuperados no código/histórico; não criar duplicados.
-
-### Inventário histórico ainda por localizar
-
-As restantes posições que completam as 15 registadas em `PENDENTE.md` devem ser recuperadas uma a uma, incluindo rota, ponto exacto da página, dimensão e plano elegível. Os formatos 300×250, 300×100 e 350×220 constam do histórico, mas não se atribuem a uma página sem evidência.
+A tabela recupera os 15 registos que constavam do histórico da interface e das decisões posteriores. As quatro posições de catálogo/quiz reafirmadas mais recentemente têm prioridade de implementação. As restantes mantêm-se como reservas históricas: a localização e dimensão precisam de ser comparadas com a interface actual antes de ligar um criativo. Os nomes são chaves documentais; não provam que exista um script ou zona activo.
 
 ## 3. Elegibilidade por plano — referência histórica
 
-O `PENDENTE.md` regista a seguinte política para as 15 posições:
+O `PENDENTE.md` regista a seguinte política histórica para as 15 posições; confirmar cada elegibilidade no código actual antes de activar:
 
 | Plano | Limite histórico de posições |
 |---|---:|
@@ -87,4 +94,4 @@ O inventário só pode ser declarado completo quando as 15 posições histórica
 - estado actual;
 - evidência de teste/publicação, quando activa.
 
-**Estado actual deste documento:** criado como registo central e com as quatro posições explicitamente confirmadas pelas instruções recentes. A reconciliação das restantes posições históricas e dos IDs técnicos continua pendente; não se afirma que os 15 pontos já foram todos recuperados.
+**Estado actual deste documento:** as 15 posições históricas estão agora individualizadas no registo e na página Definições. A reconciliação dos IDs técnicos, da posição exacta, da elegibilidade por plano e da ligação a scripts/zonas continua pendente. Nenhum anúncio é marcado como activo.
