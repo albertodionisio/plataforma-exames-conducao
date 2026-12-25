@@ -53,7 +53,7 @@ async function main() {
         assert.equal(body.ok, true, "Health check não confirmou ok=true.");
         assert.equal(body.service, "estrada-jb-api", "Health check respondeu com serviço inesperado.");
         await verifyProtectedRoutes(baseUrl);
-        console.log("Render HTTP smoke test: /healthz e 9 combinações de rotas protegidas responderam correctamente.");
+        console.log("Render HTTP smoke test: /healthz e as rotas protegidas de afiliados e administração responderam correctamente.");
         return;
       }
 
