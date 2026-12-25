@@ -44,7 +44,7 @@ assert.match(app, /Actualizar dados/, "os dashboards financeiros devem permitir 
 assert.match(app, /sincronizarEpayCompleto/, "a actualização geral deve percorrer todos os lotes da ePay");
 assert.match(app, /Pagamentos por ano|Receita por ano/, "os relatórios financeiros devem apresentar valores agrupados por ano");
 assert.match(app, /api\/admin\/epay-sync/, "o botão deve chamar o endpoint administrativo");
-assert.match(app, /function processarLote\(\)/, "o painel deve continuar automaticamente até terminar a paginação");
-assert.match(app, /if\(d\.hasMore\)[\s\S]*return processarLote\(\)/, "o painel deve pedir o lote seguinte enquanto houver mais pagamentos");
+assert.match(app, /function batch\(\)/, "o painel deve continuar automaticamente até terminar a paginação");
+assert.match(app, /if\(data\.hasMore\)[\s\S]*return batch\(\)/, "o painel deve pedir o lote seguinte enquanto houver mais pagamentos");
 assert.doesNotMatch(sync, /0\.08|8\s*%|0\.92/, "não pode estimar a taxa por percentagem fixa");
 console.log("GER-048 ePay: paginação, reconciliação, taxa/líquido reais, saldo e segurança do proprietário verificados.");
