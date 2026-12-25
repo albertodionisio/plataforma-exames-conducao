@@ -27,3 +27,16 @@ html[data-theme="dark"] body{background:var(--marfim);color:var(--texto)}
 html[data-theme="dark"] h1,html[data-theme="dark"] h2{color:var(--azul)}
 html[data-theme="dark"] section,html[data-theme="dark"] nav a{background:var(--branco);border-color:var(--linha);color:var(--texto)}
 html[data-theme="dark"] .introducao,html[data-theme="dark"] footer{color:var(--cinza)}
+
+
+.feedback-form{display:grid;gap:12px;max-width:760px;margin-top:18px}
+.feedback-form label{font-weight:600}
+.feedback-form select,.feedback-form textarea{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--linha,#d9deea);border-radius:10px;background:var(--cartao,#fff);color:inherit;font:inherit}
+.feedback-form textarea{resize:vertical;min-height:130px}
+.feedback-form .feedback-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400;line-height:1.5}
+.feedback-form .feedback-consent input{margin-top:4px}
+.feedback-form button{justify-self:start;min-height:44px;padding:10px 20px;border:0;border-radius:9px;background:#14284b;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.feedback-form button:disabled{opacity:.6;cursor:wait}
+#feedback-status{min-height:1.5em;margin:0}
+.feedback-form :focus-visible{outline:3px solid #4778bd;outline-offset:2px}
+@media(max-width:520px){.feedback-form button{width:100%}}
