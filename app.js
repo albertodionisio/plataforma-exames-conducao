@@ -915,7 +915,7 @@ function pararRelogio() {
       container.className = "estrada-upgrade-banner";
       container.hidden = true;
       container.setAttribute("aria-label", "Sugestão de plano ESTRADA-JB");
-      app.parentNode.insertBefore(container, app);
+      app.insertAdjacentElement("afterend", container);
     }
 
     if (!authReady || !subscriptionReady || rotasPermitidas.indexOf(hashRota) === -1) {
