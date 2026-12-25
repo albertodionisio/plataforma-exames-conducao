@@ -2078,7 +2078,7 @@ function pararRelogio() {
     if (acao === "auth-google") { entrarComGoogle(); return; }
     if (acao === "admin-module") {
       var modulo = alvo.getAttribute("data-module");
-      if (["overview","users","subscriptions","subscription-finance","epay-receipts","adcash","payments","reports"].indexOf(modulo) !== -1) {
+      if (["overview","users","subscriptions","subscription-finance","epay-receipts","adcash","payments","reports","feedback"].indexOf(modulo) !== -1) {
         adminModule = modulo;
         adminListFilters = {search:"",status:"",plan:"",from:"",to:""};
         carregarPainelAdmin();
