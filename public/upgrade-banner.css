@@ -1,40 +1,44 @@
-/* ESTRADA-JB — banner promocional compacto, claro e alinhado com a identidade visual. */
+/* ESTRADA-JB — banner promocional compacto, informativo e alinhado com a identidade visual. */
 body .estrada-upgrade-banner{
   box-sizing:border-box;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;
-  align-items:center;gap:8px 14px;width:calc(100% - 32px);max-width:760px;
-  margin:10px auto 0;padding:11px 42px 11px 15px;border:1px solid #dce3ec;border-radius:12px;
-  background:#fff;box-shadow:0 2px 8px rgba(20,40,75,.045);color:#26364d;font-family:Arial,sans-serif;
+  align-items:center;gap:6px 12px;width:calc(100% - 32px);max-width:680px;
+  margin:8px auto 0;padding:9px 38px 9px 12px;border:1px solid #dce3ec;border-left:1px solid #dce3ec;border-radius:10px;
+  background:#fff;box-shadow:0 1px 5px rgba(20,40,75,.04);color:#26364d;font-family:Arial,sans-serif;
 }
+body .estrada-upgrade-banner:before,body .estrada-upgrade-copy:before,body .estrada-upgrade-kicker:before{content:none!important;display:none!important;border:0!important}
 body .estrada-upgrade-banner[hidden]{display:none!important}
 body .estrada-upgrade-copy{min-width:0}
-body .estrada-upgrade-kicker{margin:0 0 3px;color:#526782;font-size:.64rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
-body .estrada-upgrade-kicker:before{content:none;display:none}
-body .estrada-upgrade-title{margin:0 0 3px;color:#14284b;font-size:.96rem;font-weight:800;line-height:1.28}
-body .estrada-upgrade-description{margin:0;color:#526174;font-size:.82rem;line-height:1.4}
+body .estrada-upgrade-kicker{margin:0 0 2px;color:#526782;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+body .estrada-upgrade-title{margin:0 0 3px;color:#14284b;font-size:.94rem;font-weight:800;line-height:1.25}
+body .estrada-upgrade-facts{display:flex;flex-wrap:wrap;gap:5px 12px;margin:0 0 3px;color:#26364d;font-size:.76rem;font-weight:700;line-height:1.35}
+body .estrada-upgrade-facts span{display:inline-block;white-space:nowrap}
+body .estrada-upgrade-description{margin:0;color:#526174;font-size:.78rem;line-height:1.35}
 body .estrada-upgrade-banner .estrada-upgrade-action{
-  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:8px 11px;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:7px 10px;
   border:1px solid #d8e1ed;border-radius:8px;background:#f3f6fa;box-shadow:none;color:#18385f;
-  text-decoration:none;text-align:center;font-size:.78rem;font-weight:750;line-height:1.2;white-space:nowrap;
+  text-decoration:none;text-align:center;font-size:.76rem;font-weight:750;line-height:1.2;white-space:nowrap;
 }
 body .estrada-upgrade-banner .estrada-upgrade-action:hover{background:#eaf0f7}
 body .estrada-upgrade-banner .estrada-upgrade-diamond{
-  position:relative;display:inline-block;flex:0 0 15px;width:15px;height:14px;margin:0;
-  overflow:hidden;color:transparent;font-size:0;line-height:0;background:#477eb8;
+  position:relative;display:inline-block;flex:0 0 12px;width:12px;height:11px;margin:0;
+  overflow:hidden;color:transparent;font-size:0;line-height:0;background:#3b82f6;
   clip-path:polygon(25% 0,75% 0,100% 35%,50% 100%,0 35%);filter:none;animation:none;
 }
 body .estrada-upgrade-banner .estrada-upgrade-diamond:before{content:none}
 body .estrada-upgrade-banner .estrada-upgrade-diamond:after{
-  content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;transform:translate(-50%,-50%);
+  content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;transform:translate(-50%,-50%);
   background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);
 }
 body .estrada-upgrade-banner .estrada-upgrade-close{
-  position:absolute;top:4px;right:5px;display:grid;place-items:center;width:28px;height:28px;
-  border:0;border-radius:50%;background:transparent;color:#66758a;font-size:1.2rem;cursor:pointer;
+  position:absolute;top:3px;right:4px;display:grid;place-items:center;width:26px;height:26px;
+  border:0;border-radius:50%;background:transparent;color:#66758a;font-size:1.15rem;cursor:pointer;
 }
 body .estrada-upgrade-banner .estrada-upgrade-close:hover{background:#edf1f6;color:#14284b}
 body .estrada-upgrade-banner .estrada-upgrade-action:focus-visible,
 body .estrada-upgrade-banner .estrada-upgrade-close:focus-visible{outline:2px solid #477eb8;outline-offset:2px}
 @media(max-width:560px){
-  body .estrada-upgrade-banner{grid-template-columns:minmax(0,1fr);gap:7px;width:calc(100% - 24px);margin-top:8px;padding:10px 38px 11px 12px}
-  body .estrada-upgrade-banner .estrada-upgrade-action{justify-self:start;white-space:normal;min-height:34px}
+  body .estrada-upgrade-banner{grid-template-columns:minmax(0,1fr);gap:6px;width:calc(100% - 24px);max-width:520px;margin-top:7px;padding:9px 34px 10px 11px}
+  body .estrada-upgrade-banner .estrada-upgrade-action{justify-self:start;white-space:normal;min-height:32px}
+  body .estrada-upgrade-facts{gap:4px 9px}
 }
+@media(prefers-reduced-motion:reduce){body .estrada-upgrade-banner *{transition:none!important;animation:none!important}}
