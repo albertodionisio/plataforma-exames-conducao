@@ -2,7 +2,7 @@
 "use strict";
 const assert = require("node:assert/strict");
 const metrics = require("../lib/admin-metrics");
-const period = metrics.parsePeriod({ period: "7d" }, 2000000000000);\nconst yearPeriod = metrics.parsePeriod({ period: "year" }, Date.UTC(2026, 5, 1));\nassert.equal(new Date(yearPeriod.start).toISOString(), "2026-01-01T00:00:00.000Z");\nconst previousYear = metrics.parsePeriod({ period: "lastYear" }, Date.UTC(2026, 5, 1));\nassert.equal(new Date(previousYear.start).toISOString(), "2025-01-01T00:00:00.000Z");\nassert.equal(new Date(previousYear.end).toISOString(), "2026-01-01T00:00:00.000Z");
+const period = metrics.parsePeriod({ period: "7d" }, 2000000000000);\nconst allPeriod = metrics.parsePeriod({ period: "all" }, Date.UTC(2026, 5, 1));\nassert.equal(allPeriod.start, 0);\nconst yearPeriod = metrics.parsePeriod({ period: "year" }, Date.UTC(2026, 5, 1));\nassert.equal(new Date(yearPeriod.start).toISOString(), "2026-01-01T00:00:00.000Z");\nconst previousYear = metrics.parsePeriod({ period: "lastYear" }, Date.UTC(2026, 5, 1));\nassert.equal(new Date(previousYear.start).toISOString(), "2025-01-01T00:00:00.000Z");\nassert.equal(new Date(previousYear.end).toISOString(), "2026-01-01T00:00:00.000Z");
 assert.equal(period.duration, 7 * 86400000);
 assert.throws(() => metrics.parsePeriod({ period: "custom", from: "2026-12-20", to: "2026-12-19" }, 2000000000000), /inválido/);
 assert.equal(metrics.amountToCents("50.00"), 5000);
