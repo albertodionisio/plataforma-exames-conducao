@@ -7,7 +7,10 @@ on:
       - 'index.html'
       - 'app.js'
       - 'public/definicoes/**'
-      - 'public/ajuda/**'\n      - 'api/feedback.js'\n      - 'api/admin/overview.js'\n      - 'server.js'
+      - 'public/ajuda/**'
+      - 'api/feedback.js'
+      - 'api/admin/overview.js'
+      - 'server.js'
       - 'docs/GUIA-NOMENCLATURA.md'
       - 'scripts/testar-definicoes.js'
       - '.github/workflows/testar-definicoes.yml'
@@ -37,7 +40,10 @@ jobs:
       - name: Verificar sintaxe JavaScript
         run: |
           node --check public/definicoes/definicoes.js
-          node --check public/ajuda/ajuda.js\n          node --check api/feedback.js\n          node --check api/admin/overview.js\n          node --check server.js
+          node --check public/ajuda/ajuda.js
+          node --check api/feedback.js
+          node --check api/admin/overview.js
+          node --check server.js
       - name: Testar estrutura e navegação
         run: node scripts/testar-definicoes.js
       - name: Validar configuração de alojamento Vercel
