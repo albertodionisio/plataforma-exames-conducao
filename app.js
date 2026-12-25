@@ -1123,7 +1123,7 @@ function pararRelogio() {
       }
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, sr=d.subscriptionRevenue||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div class='admin-title-group'><p class='admin-kicker'><span class='admin-status-dot'></span> ESTRADA-JB <span class='admin-kicker-divider'>/</span> ÁREA DO PROPRIETÁRIO</p><h1>Painel de Administração</h1><p class='admin-subtitle'>Centro de controlo da plataforma · indicadores, actividade e gestão</p></div><a class='admin-exit' href='#/exames'><span aria-hidden='true'>←</span> Sair do painel</a></header>";
-      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
+      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"],["feedback","Feedback","✉"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
       html+="<div id='admin-overview-content' "+(adminModule==="overview"?"":"hidden")+">";
       html+="<div class='admin-toolbar'><div class='admin-toolbar-copy'><span class='admin-toolbar-label'>PERÍODO DE ANÁLISE</span><span class='admin-toolbar-hint'>Actualiza os indicadores apresentados</span></div><label class='admin-period-label'><span>Período</span><select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='year'>Este ano</option><option value='all'>Todo o histórico</option><option value='lastYear'>Ano anterior</option><option value='custom'>Intervalo personalizado</option></select></label><button class='btn' id='admin-epay-sync' type='button'>Actualizar dados</button><span id='admin-overview-refresh-result' class='admin-note' role='status' aria-live='polite'>"+esc(adminEpaySyncNotice)+"</span></div>";
       if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
@@ -1196,6 +1196,26 @@ function pararRelogio() {
   }
   function carregarModuloAdmin(token, resetar) {
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
+    if(adminModule==="feedback"){
+      destino.innerHTML="<h2>Feedback dos utilizadores</h2><p class='admin-note'>Mensagens enviadas através da página Ajuda e suporte. Os registos são privados e visíveis apenas ao proprietário.</p><p class='admin-note'>A consultar mensagens…</p>";
+      fetch(apiUrl("/api/admin/overview?source=feedback"),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+      .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+      .then(function(result){
+        if(!result.ok)throw new Error(result.data.error||"Não foi possível consultar o feedback.");
+        var items=Array.isArray(result.data.items)?result.data.items:[];
+        var labels={problema:"Problema",sugestao:"Sugestão",elogio:"Elogio",reclamacao:"Reclamação",outro:"Outro"};
+        var rows=items.map(function(item){
+          var created=item.createdAt?new Date(item.createdAt):null;
+          var date=created&&!Number.isNaN(created.getTime())?created.toLocaleString("pt-MZ"):"—";
+          return "<tr><td>"+esc(date)+"</td><td>"+esc(labels[item.category]||"Outro")+"</td><td>"+esc(item.rating==null?"—":item.rating+"/5")+"</td><td>"+esc(item.uid||"—")+"</td><td class='admin-feedback-message'>"+esc(item.message||"")+"</td><td>"+esc(item.status||"new")+"</td></tr>";
+        }).join("");
+        destino.innerHTML="<div class='admin-toolbar'><div><h2>Feedback dos utilizadores</h2><p class='admin-note'>"+items.length+" registos · máximo de 100 por consulta</p></div><button class='btn sec' id='admin-feedback-refresh' type='button'>Actualizar</button></div>"+
+          (rows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Data</th><th>Tipo</th><th>Avaliação</th><th>UID</th><th>Mensagem</th><th>Estado</th></tr></thead><tbody>"+rows+"</tbody></table></div>":"<p class='admin-empty'>Ainda não foram recebidas mensagens.</p>");
+        var refresh=destino.querySelector("#admin-feedback-refresh");
+        if(refresh)refresh.addEventListener("click",function(){carregarModuloAdmin(token,true);});
+      }).catch(function(error){destino.innerHTML="<h2>Feedback dos utilizadores</h2><p class='admin-note' role='alert'>"+esc(error.message||"Não foi possível consultar o feedback.")+"</p>";});
+      return;
+    }
     if(adminModule==="adcash"){
       function localDate(date){return date.getFullYear()+"-"+String(date.getMonth()+1).padStart(2,"0")+"-"+String(date.getDate()).padStart(2,"0");}
       var endDate=localDate(new Date()),startDate=endDate;
