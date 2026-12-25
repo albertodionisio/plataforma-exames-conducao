@@ -102,14 +102,14 @@ assert.match(html, /\.\.\/ajuda\/index\.html#privacidade/);
 for (const id of ["faq","contacto","reportar","sobre","termos","privacidade","fontes"]) {
   assert.match(ajuda, new RegExp('id="' + id + '"'), "Falta a secção pública " + id);
 }
-assert.match(ajuda, /Atendimento ainda não disponível/);
+assert.match(ajuda, /atendimento por telefone ou e-mail ainda não está configurado/);
 assert.match(ajuda, /criar conta ou iniciar sessão/);
 assert.match(ajuda, /checkout ePay/);
 assert.match(ajuda, /sincroniza o progresso\/histórico associado à conta/);
 assert.doesNotMatch(ajuda, /Ainda não existe registo nem início de sessão/);
 assert.doesNotMatch(ajuda, /adesão e os pagamentos ainda não estão activos/);
-assert.match(ajuda, /Documento ainda não publicado/);
-assert.match(ajuda, /Não apresentamos contactos inventados/);
+assert.match(ajuda, /Projecto de Termos de Utilização/);\nassert.match(ajuda, /Projecto de Política de Privacidade/);\nassert.match(ajuda, /revisão jurídica e aprovação do proprietário/);
+assert.match(ajuda, /id="feedback-form"/);\nassert.match(ajuda, /id="feedback-message"/);\nassert.match(ajuda, /id="feedback-status"/);\nassert.match(ajuda, /Não incluas palavras-passe/);\nassert.match(ajudaJs, /\/api\/feedback/);\nassert.match(ajudaJs, /getIdToken/);\nassert.match(ajudaJs, /privacyAccepted/);\nassert.match(ajudaCss, /\.feedback-form/);
 assert.match(ajudaCss, /@media\(max-width:520px\)/);
 
 const menu = fs.readFileSync(path.join(root, "index.html"), "utf8");
