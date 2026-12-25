@@ -1623,7 +1623,6 @@ function pararRelogio() {
             "<svg viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path d='M12 3v12m-5-5 5 5 5-5M4 19v2h16v-2'/></svg>" +
           "</button>" +
         "</header>" +
-         +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
         
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
