@@ -22,6 +22,7 @@ const routes = {
   "GET /api/sync/state": "./api/sync/state",
   "POST /api/sync/state": "./api/sync/state",
   "GET /api/admin/overview": "./api/admin/overview",
+  "POST /api/admin/overview": "./api/admin/overview",
   "GET /api/admin/analytics": "./api/admin/analytics",
   "GET /api/admin/list": "./api/admin/list",
   "POST /api/admin/epay-sync": "./api/admin/epay-sync"
