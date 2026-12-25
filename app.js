@@ -1040,12 +1040,9 @@ function pararRelogio() {
     fetch(apiUrl(queryPeriodoAdmin("/api/admin/analytics")),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
     .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
     .then(function(result){if(!result.ok)throw new Error(result.data.error||"Falha ao carregar gráficos.");var d=result.data,html="";
-      if(d.users)html+=graficoLinhaAdmin("Crescimento de utilizadores",d.users.series,d.users.comparison,"registos");
-      if(d.subscriptions)html+=graficoLinhaAdmin("Novas assinaturas",d.subscriptions.series,d.subscriptions.comparison,"assinaturas");
       if(d.payments)html+=graficoLinhaAdmin("Pagamentos confirmados",d.payments.series,d.payments.comparison,"pagamentos");
       if(d.revenue)html+=graficoLinhaAdmin("Receita bruta",d.revenue.series,d.revenue.comparison,"MT");
       alvo.innerHTML=html||"<p class='admin-empty'>Ainda não existem dados suficientes para desenhar os gráficos.</p>";
-      if(d.subscriptions)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Novas assinaturas contam pagamentos confirmados que activaram uma subscrição; cada renovação paga e activada é incluída.</p>");
       if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
     }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
@@ -1058,6 +1055,28 @@ function pararRelogio() {
       query+="&to="+encodeURIComponent(endPeriod.toISOString());
     }
     return query;
+  }
+  function sincronizarEpayCompleto(token,onProgress) {
+    var cursor="",totals={checked:0,synced:0,financial:0,unmatched:0,failed:0};
+    function batch(){
+      return fetch(apiUrl("/api/admin/epay-sync"),{
+        method:"POST",headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"},
+        credentials:"same-origin",body:JSON.stringify(cursor?{starting_after:cursor}:{})
+      }).then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+      .then(function(result){
+        if(!result.ok)throw new Error(result.data.error||"Falha na sincronização ePay.");
+        var data=result.data;
+        ["checked","synced","financial","unmatched","failed"].forEach(function(key){totals[key]+=Number(data[key]||0);});
+        if(typeof onProgress==="function")onProgress("A actualizar · "+totals.checked+" pagamentos verificados...");
+        if(data.hasMore){
+          if(!data.nextCursor||data.nextCursor===cursor)throw new Error("A ePay devolveu um cursor de paginação inválido.");
+          cursor=data.nextCursor;return batch();
+        }
+        if(data.balanceError)totals.balanceError=data.balanceError;
+        return totals;
+      });
+    }
+    return batch();
   }
   function carregarPainelAdmin() {
     var pedido = ++adminRequest;
@@ -1086,85 +1105,46 @@ function pararRelogio() {
         app.innerHTML = "<section class='admin-shell'><h1>Acesso administrativo</h1><div class='card aviso'>"+esc(result.data.error || "Esta conta não está autorizada como proprietária.")+"</div><p><a class='btn sec' href='#/exames'>Voltar à plataforma</a></p></section>";
         return;
       }
-      var d=result.data, r=d.revenue||{}, p=d.payments||{}, u=d.users||{}, e=d.exams||{}, sub=d.subscriptions||{};
+      var d=result.data, r=d.revenue||{}, p=d.payments||{}, sr=d.subscriptionRevenue||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div class='admin-title-group'><p class='admin-kicker'><span class='admin-status-dot'></span> ESTRADA-JB <span class='admin-kicker-divider'>/</span> ÁREA DO PROPRIETÁRIO</p><h1>Painel de Administração</h1><p class='admin-subtitle'>Centro de controlo da plataforma · indicadores, actividade e gestão</p></div><a class='admin-exit' href='#/exames'><span aria-hidden='true'>←</span> Sair do painel</a></header>";
       html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
       html+="<div id='admin-overview-content' "+(adminModule==="overview"?"":"hidden")+">";
-      html+="<div class='admin-toolbar'><div class='admin-toolbar-copy'><span class='admin-toolbar-label'>PERÍODO DE ANÁLISE</span><span class='admin-toolbar-hint'>Actualiza os indicadores apresentados</span></div><label class='admin-period-label'><span>Período</span><select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='custom'>Intervalo personalizado</option></select></label></div>";
+      html+="<div class='admin-toolbar'><div class='admin-toolbar-copy'><span class='admin-toolbar-label'>PERÍODO DE ANÁLISE</span><span class='admin-toolbar-hint'>Actualiza os indicadores apresentados</span></div><label class='admin-period-label'><span>Período</span><select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='year'>Este ano</option><option value='lastYear'>Ano anterior</option><option value='custom'>Intervalo personalizado</option></select></label><button class='btn' id='admin-epay-sync' type='button'>Actualizar dados</button><span id='admin-overview-refresh-result' class='admin-note' role='status' aria-live='polite'>"+esc(adminEpaySyncNotice)+"</span></div>";
       if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
-      html+="<div class='admin-grid'><article class='admin-metric'><span>Utilizadores registados</span><strong>"+esc(u.totalRegisteredWithTimestamp||0)+"</strong></article>";
-      if (u.newRegistrations) html+="<article class='admin-metric'><span>Novos registos no período</span><strong>"+esc(u.newRegistrations)+"</strong></article>";
-      html+="<article class='admin-metric'><span>Assinaturas activas agora</span><strong>"+esc(sub.activeNow||0)+"</strong></article><article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
-      html+="<h2>Receitas · MZN</h2><div class='admin-grid'><article class='admin-metric'><span>Receita bruta paga</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article><article class='admin-metric'><span>Taxa real ePay disponível</span><strong>"+(r.epayFee==null?"Por reconciliar":esc(r.epayFee)+" MT")+"</strong></article><article class='admin-metric'><span>Valor líquido real ePay</span><strong>"+(r.epayNetAmount==null?"Por reconciliar":esc(r.epayNetAmount)+" MT")+"</strong></article></div>";
-      html+="<p class='admin-note'>Taxa e valor líquido são apresentados apenas quando recebidos da ePay e quando o período está totalmente reconciliado. Pendentes: "+esc(p.pendingCreatedInPeriod||0)+" · Falhados: "+esc(p.failedCreatedInPeriod||0)+".</p>";
+      html+="<h2>Receitas · MZN</h2><div class='admin-grid'>"+
+        "<article class='admin-metric'><span>Receita bruta</span><strong>"+esc(r.gross||"0.00")+" MT</strong></article>"+
+        "<article class='admin-metric'><span>Taxas ePay</span><strong>"+(r.epayFee==null?"Por reconciliar":esc(r.epayFee)+" MT")+"</strong></article>"+
+        "<article class='admin-metric'><span>Recebimento líquido</span><strong>"+(r.epayNetAmount==null?"Por reconciliar":esc(r.epayNetAmount)+" MT")+"</strong></article>"+
+        "<article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(p.confirmedTransactions||0)+"</strong></article></div>";
+      if(r.epayFee==null||r.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido só aparecem quando todos os pagamentos do período têm os valores reais devolvidos pela ePay. Não são estimados.</p>";
       var eb=d.epayBalance;
-      html+="<section class='admin-owner-card' aria-label='Cartão financeiro do proprietário'>";
-      html+="<div class='admin-owner-card-top'><span class='admin-owner-brand'>ESTRADA<span>·</span>JB</span><span class='admin-owner-card-mark'>ePay · FINANCEIRO</span></div>";
-      html+="<img class='admin-owner-card-chip' src='/docs/anexos/estrada-jb-chip-recorte-original.svg' alt='' aria-hidden='true'>";
-      html+="<div class='admin-owner-card-balance'><span>SALDO DISPONÍVEL</span><strong id='admin-balance-value'>"+(adminBalanceVisible&&eb&&eb.available!=null?esc(eb.available)+" "+esc(eb.currency||"MZN"):"•••••• MZN")+"</strong><button type='button' id='admin-balance-toggle' aria-label='"+(adminBalanceVisible?"Ocultar saldo":"Mostrar saldo")+"' title='"+(adminBalanceVisible?"Ocultar saldo":"Mostrar saldo")+"'>"+(adminBalanceVisible?"◉":"◎")+"</button></div>";
-      html+="<div class='admin-owner-card-footer'><div><span>PROPRIETÁRIO</span><strong>JOÃO JOSÉ BORJA</strong></div><div><span>PLATAFORMA</span><strong>ESTRADA-JB</strong></div></div>";
-      html+="<p class='admin-owner-card-note'>DADOS FINANCEIROS SINCRONIZADOS COM A EPAY</p></section>";
-      html+="<h2>Movimentos ePay</h2><div class='admin-grid'>";
-      html+="<article class='admin-metric'><span>Em maturação</span><strong>"+(eb&&eb.maturing!=null?esc(eb.maturing)+" "+esc(eb.currency||"MZN"):"—")+"</strong></article>";
-      html+="<article class='admin-metric'><span>Em trânsito</span><strong>"+(eb&&eb.inTransit!=null?esc(eb.inTransit)+" "+esc(eb.currency||"MZN"):"—")+"</strong></article></div>";
-      if(eb&&eb.syncedAt){
-        var syncedAt=eb.syncedAt._seconds?new Date(eb.syncedAt._seconds*1000):new Date(eb.syncedAt);
-        if(!Number.isNaN(syncedAt.getTime()))html+="<p class='admin-note'>Actualizado em "+esc(syncedAt.toLocaleString("pt-PT"))+" · Ambiente "+esc(eb.environment||"não identificado")+".</p>";
-      }
-      html+="<section class='admin-epay-sync'><div><h2>Sincronização ePay</h2><p class='admin-note'>Consultar os pagamentos registados e actualizar taxas, valores líquidos e estado das subscrições a partir da ePay.</p></div><button class='btn' id='admin-epay-sync' type='button'>Sincronizar agora</button><div id='admin-epay-sync-result' role='status' aria-live='polite'>"+esc(adminEpaySyncNotice)+"</div></section>";
-      html+="<h2>Evolução e crescimento</h2><div id='admin-growth-charts' class='admin-growth-charts'></div>";
-      if(Array.isArray(d.limitations)&&d.limitations.length) html+="<details class='admin-note'><summary>Limitações dos dados</summary><ul>"+d.limitations.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></details>";
+      function moneyOverview(value){return value==null?"—":String(value)+" "+String(eb&&eb.currency||"MZN");}
+      html+="<h2>Movimentação e saldo ePay</h2><div class='admin-grid'>"+
+        "<article class='admin-metric'><span>Saldo disponível</span><strong>"+esc(moneyOverview(eb&&eb.available))+"</strong></article>"+
+        "<article class='admin-metric'><span>Em maturação</span><strong>"+esc(moneyOverview(eb&&eb.maturing))+"</strong></article>"+
+        "<article class='admin-metric'><span>Em trânsito</span><strong>"+esc(moneyOverview(eb&&eb.inTransit))+"</strong></article></div>";
+      if(eb&&eb.syncedAt){var syncedAt=new Date(eb.syncedAt);if(!Number.isNaN(syncedAt.getTime()))html+="<p class='admin-note'>Saldo consultado em "+esc(syncedAt.toLocaleString("pt-PT"))+" · "+esc(eb.environment||"ambiente não identificado")+".</p>";}
+      else html+="<p class='admin-note'>O saldo ainda não tem uma sincronização confirmada.</p>";
+      var planRows=(sr.byPlan||[]).map(function(row){return "<tr><td>"+esc(row.planName)+"</td><td>"+esc(row.transactions)+"</td><td>"+esc(row.gross)+" MT</td><td>"+(row.fee==null?"Por reconciliar":esc(row.fee)+" MT")+"</td><td>"+(row.net==null?"Por reconciliar":esc(row.net)+" MT")+"</td></tr>";}).join("");
+      html+="<h2>Receita por plano</h2>"+(planRows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Plano</th><th>Pagamentos</th><th>Bruto</th><th>Taxas</th><th>Líquido</th></tr></thead><tbody>"+planRows+"</tbody></table></div>":"<p class='admin-empty'>Sem pagamentos de assinaturas confirmados neste período.</p>");
+      var yearRows=(sr.byYear||[]).map(function(row){return "<tr><td>"+esc(row.year)+"</td><td>"+esc(row.transactions)+"</td><td>"+esc(row.gross)+" MT</td><td>"+(row.fee==null?"Por reconciliar":esc(row.fee)+" MT")+"</td><td>"+(row.net==null?"Por reconciliar":esc(row.net)+" MT")+"</td></tr>";}).join("");
+      html+="<h2>Receita por ano</h2>"+(yearRows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Ano</th><th>Pagamentos</th><th>Bruto</th><th>Taxas</th><th>Líquido</th></tr></thead><tbody>"+yearRows+"</tbody></table></div>":"<p class='admin-empty'>Sem pagamentos com data confirmada neste período.</p>");
+      html+="<p class='admin-note'>A actualização consulta a ePay e volta a carregar os valores apresentados.</p>";
       html+="</div><div id='admin-module-content' class='admin-module-view'></div></section>";
       app.innerHTML=html;
-      var balanceToggle=app.querySelector("#admin-balance-toggle");
-      if(balanceToggle)balanceToggle.addEventListener("click",function(){
-        adminBalanceVisible=!adminBalanceVisible;
-        var balanceValue=app.querySelector("#admin-balance-value");
-        if(balanceValue)balanceValue.textContent=adminBalanceVisible&&eb&&eb.available!=null?String(eb.available)+" "+String(eb.currency||"MZN"):"•••••• MZN";
-        balanceToggle.textContent=adminBalanceVisible?"◉":"◎";
-        balanceToggle.setAttribute("aria-label",adminBalanceVisible?"Ocultar saldo":"Mostrar saldo");
-        balanceToggle.title=adminBalanceVisible?"Ocultar saldo":"Mostrar saldo";
-      });
       var syncButton=app.querySelector("#admin-epay-sync");
       if(syncButton)syncButton.addEventListener("click",function(){
-        var output=app.querySelector("#admin-epay-sync-result");
-        var cursor="", totals={checked:0,synced:0,financial:0,unmatched:0,failed:0};
-        syncButton.disabled=true;syncButton.textContent="A sincronizar...";
-        if(output)output.textContent="A consultar os pagamentos da ePay...";
-        function processarLote(){
-          return fetch(apiUrl("/api/admin/epay-sync"),{
-            method:"POST",
-            headers:{Authorization:"Bearer "+tokenAdmin,"Content-Type":"application/json"},
-            credentials:"same-origin",
-            body:JSON.stringify(cursor?{starting_after:cursor}:{})
-          }).then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
-          .then(function(result){
-            if(!result.ok)throw new Error(result.data.error||"Falha na sincronização.");
-            var d=result.data;
-            ["checked","synced","financial","unmatched","failed"].forEach(function(key){totals[key]+=Number(d[key]||0);});
-            if(d.hasMore){
-              if(!d.nextCursor||d.nextCursor===cursor)throw new Error("A ePay não devolveu um cursor válido para continuar.");
-              cursor=d.nextCursor;
-              if(output)output.textContent="A sincronizar: "+totals.checked+" pagamentos verificados; a continuar automaticamente...";
-              syncButton.textContent="A sincronizar ("+totals.checked+")...";
-              return processarLote();
-            }
-            var b=d.balance;
-            var message="Concluído · Verificadas: "+totals.checked+" · Sincronizadas: "+totals.synced+" · Taxas/líquidos actualizados: "+totals.financial+" · Sem correspondência: "+totals.unmatched+" · Falhas: "+totals.failed;
-            if(b){
-              message+=" · Saldo ePay"+(b.livemode===true?" (produção)":b.livemode===false?" (teste)":"")+": disponível "+(b.available??"—")+" "+(b.currency||"MZN")+" · em maturação "+(b.maturing??"—")+" · em trânsito "+(b.in_transit??"—");
-            }
-            if(d.balanceError)message+=" · Saldo: "+d.balanceError;
-            adminEpaySyncNotice=message;
-            if(output)output.textContent=message;
-            carregarPainelAdmin();
-          });
-        }
-        processarLote().catch(function(error){
-          var message="Sincronização interrompida após "+totals.checked+" pagamentos verificados: "+error.message;
-          adminEpaySyncNotice=message;
-          if(output)output.textContent=message;
-        }).finally(function(){syncButton.disabled=false;syncButton.textContent="Sincronizar agora";});
+        var output=app.querySelector("#admin-overview-refresh-result");
+        syncButton.disabled=true;syncButton.textContent="A actualizar...";
+        if(output)output.textContent="A sincronizar os pagamentos e o saldo ePay...";
+        sincronizarEpayCompleto(tokenAdmin,function(message){if(output)output.textContent=message;}).then(function(totals){
+          adminEpaySyncNotice="Actualizado · "+totals.checked+" pagamentos verificados · "+totals.financial+" com taxas/líquidos actualizados.";
+          carregarPainelAdmin();
+        }).catch(function(error){
+          adminEpaySyncNotice="Não foi possível actualizar: "+error.message;
+          if(output)output.textContent=adminEpaySyncNotice;
+          syncButton.disabled=false;syncButton.textContent="Actualizar dados";
+        });
       });
       var periodSelect=app.querySelector("#admin-period"); if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){
         adminPeriod=this.value;
