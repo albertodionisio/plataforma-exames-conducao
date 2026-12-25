@@ -19,7 +19,7 @@ assert.ok(app.includes("providerFee")&&app.includes("providerNetAmount"),"taxa e
 assert.ok(app.includes("epay-virtual-card")&&app.includes("ESTRADA·JB")&&app.includes("SALDO DISPONÍVEL"),"cartão virtual ePay restaurado");
 assert.ok(app.includes("epay-card-chip")&&app.includes("epay-card-contactless"),"chip e símbolo contactless presentes");
 assert.ok(app.includes("pendingCreatedInPeriod")&&app.includes("failedCreatedInPeriod"),"indicadores de pendentes e falhados");
-assert.ok(app.includes("A série diária")&&app.includes("movimentos de teste"),"limitação da série comercial explicitada");
+assert.ok(app.includes("O gráfico de evolução diária")&&app.includes("movimentos de teste"),"limitação da série comercial explicitada");
 assert.ok(financeCss.includes(".epay-virtual-card")&&financeCss.includes(".epay-card-chip"),"estilo do cartão e chip");
 assert.ok(financeCss.includes("admin-module-view:has(#admin-epay-period)"),"estilos do cartão limitados ao ePay");
 assert.ok(list.includes("providerPaymentId")&&list.includes("externalReference"),"API projecta referência e ID ePay");
