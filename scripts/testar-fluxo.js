@@ -6,8 +6,21 @@ const path = require("node:path");
 const vm = require("node:vm");
 
 (async function main() {
+  const createdNodes={};
+  class FakeElement {
+    constructor(tagName){this.tagName=tagName;this.id="";this.className="";this.hidden=false;this.textContent="";this.innerHTML="";this.attributes={};this.listeners={};this.closeButton=null;}
+    setAttribute(name,value){this.attributes[name]=String(value);}
+    addEventListener(name,fn){this.listeners[name]=fn;}
+    querySelector(selector){
+      if(selector===".estrada-upgrade-close"){
+        if(!this.closeButton)this.closeButton=new FakeElement("button");
+        return this.closeButton;
+      }
+      return null;
+    }
+  }
   class FakeApp {
-    constructor(){ this._html=""; this.listeners={}; this.lastFocused=null; }
+    constructor(){ this._html=""; this.listeners={}; this.lastFocused=null; this.parentNode={insertBefore(node){createdNodes[node.id]=node;}}; }
     set innerHTML(v){
       this._html=String(v);
       if (this._html.includes("id='tempo'")) timerNodes.tempo={textContent:""};
@@ -63,7 +76,9 @@ const vm = require("node:vm");
   const document={
     title:"",
     documentElement:{setAttribute(){},style:{}},
-    getElementById(id){ if(id==="app")return app;if(id==="nome")return name;return timerNodes[id]||null; }
+    head:{appendChild(node){createdNodes[node.id]=node;}},
+    createElement(tagName){return new FakeElement(tagName);},
+    getElementById(id){ if(id==="app")return app;if(id==="nome")return name;return timerNodes[id]||createdNodes[id]||null; }
   };
   const listeners={};
   let hash="";
@@ -177,6 +192,10 @@ const vm = require("node:vm");
   assert.match(appSource, /pedido !== subscriptionRequestId \|\| !authUser \|\| authUser\.uid !== uidPedido/,
     "Resultados antigos ou de outra conta devem ser ignorados antes de alterar o estado");
   const indexSource=fs.readFileSync(path.join(root,"index.html"),"utf8");
+  const bannerStyleSource=fs.readFileSync(path.join(root,"public","upgrade-banner.css"),"utf8");
+  assert.ok(indexSource.includes('href="public/upgrade-banner.css"'),"O estilo do banner deve ser carregado pela página");
+  assert.ok(bannerStyleSource.includes(".estrada-upgrade-banner .estrada-upgrade-diamond"),"O diamante premium deve ter estilo próprio");
+  assert.ok(bannerStyleSource.includes("@media(prefers-reduced-motion:reduce)"),"O brilho do diamante deve respeitar redução de movimento");
   const tagLegado='src="data/exames/perguntas-legado-dados082.js"';
   const tagDistribuicao='src="data/exames/distribuicao-global.js"';
   const tagApp='src="app.js"';
