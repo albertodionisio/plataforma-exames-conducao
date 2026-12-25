@@ -2,6 +2,16 @@
 
 Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão lá.
 
+## GER-051 — banners promocionais, momento de apresentação e auditoria de valores inválidos
+- Estado: IMPLEMENTAÇÃO NA MAIN — validação CI e publicação ainda pendentes.
+- Objectivo: manter um único espaço promocional no fim do conteúdo principal, alternando entre (1) recomendação do próximo plano e (2) convite para o Centro de Afiliados.
+- Regras implementadas nesta etapa: primeira entrada no catálogo mostra a recomendação de plano; cada regresso ao catálogo após sair alterna o banner; a escolha é guardada por UID; afiliado activo nunca vê convite de adesão; falha ao consultar o perfil não expõe o convite; plano Mensal Completo não recebe sugestão de upgrade; não mostrar promoções durante a resolução das perguntas nem na leitura do Código da Estrada.
+- Pesquisa UX consultada: W3C WAI recomenda limitar interrupções; Texas A&M e WebAIM alertam para banner rotativo automático e recomendam controlo do utilizador; recomenda-se alternância apenas por navegação/entrada, nunca por temporizador ou durante tarefas de leitura/resolução. Fontes: https://www.w3.org/WAI/WCAG2/supplemental/patterns/o5p01-minimal-interruptions/ ; https://web.tamu.edu/best-practices/avoid-automatic-forwarding-content/ ; https://webaim.org/techniques/carousels/
+- Erros confirmados nas capturas: operador unário `+` isolado na concatenação do ecrã inicial e resultado do Quiz de Sinais, gerando `0`; operador `+` isolado no cabeçalho do Código da Estrada, gerando `NaN`. Os três pontos foram corrigidos.
+- Testes adicionados/actualizados: verificações do ecrã inicial do Quiz, resultado, cabeçalho PDF, elegibilidade/alternância/posição dos banners e scanner de operadores isolados em `app.js` e JavaScript activo de `public/`.
+- Falta: confirmar workflows CI SUCCESS, validar comportamento com visitante, utilizador com cada plano, afiliado activo, retorno ao catálogo, quiz em curso, plano máximo e capturas reais em telemóvel. Não declarar visualmente concluído antes dessa validação.
+- Não alterar AdCash, checkout, preços, credenciais, APIs financeiras ou estado de assinaturas.
+
 ## ARQ-001 — consolidação do backend Hobby e Central Financeira
 - Estado: DOCUMENTADO / APROVADO COMO DIRECÇÃO — ainda não implementado.
 - Documento: `docs/ARQUITETURA-FINANCEIRA-E-CONSOLIDACAO-API.md`.
