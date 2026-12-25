@@ -27,6 +27,38 @@ const protectedRoutes = [
   ["GET", "/api/admin/list?resource=users"]
 ];
 
+async function verifyCors(baseUrl) {
+  const trustedOrigins = [
+    "https://estrada-jb.onrender.com",
+    "https://plataforma-exames-conducao.vercel.app"
+  ];
+
+  for (const origin of trustedOrigins) {
+    const response = await fetch(new URL("/api/affiliates/dashboard", baseUrl), {
+      method: "OPTIONS",
+      headers: {
+        origin,
+        "access-control-request-method": "GET",
+        "access-control-request-headers": "authorization,content-type"
+      },
+      signal: AbortSignal.timeout(10000)
+    });
+    assert.equal(response.status, 204, "CORS deve aceitar a origem de transição " + origin + "; recebeu " + response.status);
+    assert.equal(response.headers.get("access-control-allow-origin"), origin,
+      "CORS não devolveu Access-Control-Allow-Origin para " + origin);
+  }
+
+  const denied = await fetch(new URL("/api/affiliates/dashboard", baseUrl), {
+    method: "OPTIONS",
+    headers: {
+      origin: "https://origem-nao-autorizada.invalid",
+      "access-control-request-method": "GET"
+    },
+    signal: AbortSignal.timeout(10000)
+  });
+  assert.equal(denied.status, 403, "CORS deve rejeitar origens não autorizadas.");
+}
+
 async function verifyProtectedRoutes(baseUrl) {
   for (const [method, route] of protectedRoutes) {
     const response = await fetch(new URL(route, baseUrl), {
@@ -56,6 +88,7 @@ async function main() {
         const body = JSON.parse(responseText);
         assert.equal(body.ok, true, "Health check não confirmou ok=true.");
         assert.equal(body.service, "estrada-jb-api", "Health check respondeu com serviço inesperado.");
+        await verifyCors(baseUrl);
         await verifyProtectedRoutes(baseUrl);
         console.log("Render HTTP smoke test: /healthz e as rotas protegidas de afiliados e administração responderam correctamente.");
         return;
