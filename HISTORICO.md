@@ -1233,3 +1233,12 @@
 - No workflow Firebase run 3379, a sintaxe e os testes de autorização, métricas e listagem terminaram com sucesso. A instalação do Emulator Suite ainda estava em curso na última consulta; os testes de autenticação por telefone e emuladores ainda não tinham começado.
 - A validação de acompanhamento run 1173 foi iniciada para o commit de teste; resultado final ainda não confirmado.
 - A Vercel continua sem deployment associado ao commit verificado, com status de build rate limit. Não foi feita validação visual da nova versão em produção.
+
+
+## 2026-12-25 — GER-048 — Refinamento visual dos dashboards ePay e AdCash — IMPLEMENTADO NO CÓDIGO
+
+- Aplicada uma camada visual específica aos módulos ePay · Recebimentos e AdCash · Publicidade, inspirada nas metodologias Hallmark (direcção e hierarquia) e Unslop (remoção de padrões genéricos e acabamento).
+- ePay usa uma identidade financeira azul-marinho; AdCash usa uma identidade verde discreta. Ambos recebem hierarquia tipográfica, cartões de métricas mais limpos, filtros, tabelas e controlos responsivos, estados de foco e respeito por redução de movimento.
+- A alteração é exclusivamente de apresentação: não modifica API, cálculos, dados, credenciais, permissões, sincronização nem contratos financeiros. Não inventa indicadores ou valores.
+- Ficheiros: `admin-finance-design.css` (novo) e `index.html` (carregamento do CSS). Commits: `5182816` e `a7d8247`.
+- Ainda por confirmar: execução de CI, deployment Render LIVE e revisão visual/funcional autenticada dos dois módulos com dados reais. A implementação visual no código não significa que os dados dos fornecedores estejam resolvidos.
