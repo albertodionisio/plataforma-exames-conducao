@@ -1,10 +1,11 @@
 assert.match(app, /app\.insertAdjacentElement\("afterend", container\)/, "Os banners devem ficar no fim do conteúdo principal.");
-assert.match(app, /planoActual === "monthly_full".*container\.hidden = true/, "O plano máximo não deve receber uma sugestão de upgrade.");
 "use strict";
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const index = fs.readFileSync("index.html", "utf8");
 const app = fs.readFileSync("app.js", "utf8");
+assert.match(app, /app\.insertAdjacentElement\("afterend", container\)/, "Os banners devem ficar no fim do conteúdo principal.");
+assert.match(app, /planoActual === "monthly_full".*container\.hidden = true/, "O plano máximo não deve receber uma sugestão de upgrade.");
 const signup = fs.readFileSync("public/afiliados/signup.js", "utf8");
 const promo = fs.readFileSync("public/afiliados/promo-banner.js", "utf8");
 const promoCss = fs.readFileSync("public/afiliados/promo-banner.css", "utf8");
