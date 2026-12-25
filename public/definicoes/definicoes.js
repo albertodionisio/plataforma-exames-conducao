@@ -121,11 +121,16 @@
       var dados = JSON.parse(localStorage.getItem("hist") || "[]");
       if (!Array.isArray(dados)) return [];
       return dados.filter(function (item) {
-        return item && Number.isFinite(Number(item.n)) &&
-          Number.isFinite(Number(item.certas)) &&
-          Number.isFinite(Number(item.total)) &&
-          Number.isFinite(Number(item.nota)) &&
-          Number(item.total) > 0;
+        if (!item || ["n", "certas", "total", "nota"].some(function (key) {
+          return item[key] === null || item[key] === undefined || String(item[key]).trim() === "";
+        })) return false;
+        var numeroExame = Number(item.n);
+        var certas = Number(item.certas);
+        var total = Number(item.total);
+        var nota = Number(item.nota);
+        return Number.isInteger(numeroExame) && numeroExame >= 1 && numeroExame <= 51 &&
+          Number.isInteger(certas) && certas >= 0 && Number.isInteger(total) && total >= 1 && total <= 25 &&
+          certas <= total && Number.isFinite(nota) && nota >= 0 && nota <= 20;
       }).slice(0, 20);
     } catch (e) {
       return null;
