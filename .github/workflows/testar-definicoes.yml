@@ -8,7 +8,7 @@ on:
       - 'app.js'
       - 'public/definicoes/**'
       - 'public/ajuda/**'
-      - 'api/feedback.js'
+      - 'lib/feedback.js'
       - 'scripts/testar-feedback.js'
       - 'api/admin/overview.js'
       - 'server.js'
@@ -42,7 +42,7 @@ jobs:
         run: |
           node --check public/definicoes/definicoes.js
           node --check public/ajuda/ajuda.js
-          node --check api/feedback.js
+          node --check lib/feedback.js
           node --check scripts/testar-feedback.js
           node --check api/admin/overview.js
           node --check server.js
