@@ -1138,7 +1138,7 @@ function pararRelogio() {
         syncButton.disabled=true;syncButton.textContent="A actualizar...";
         if(output)output.textContent="A sincronizar os pagamentos e o saldo ePay...";
         sincronizarEpayCompleto(tokenAdmin,function(message){if(output)output.textContent=message;}).then(function(totals){
-          adminEpaySyncNotice="Actualizado · "+totals.checked+" pagamentos verificados · "+totals.financial+" com taxas/líquidos actualizados."+(totals.balanceError?" Saldo: "+totals.balanceError:"");
+          adminEpaySyncNotice=(totals.failed||totals.unmatched||totals.balanceError?"Actualizado com avisos":"Actualizado")+" · Verificados: "+totals.checked+" · associados: "+totals.synced+" · taxas/líquidos actualizados: "+totals.financial+" · sem correspondência: "+totals.unmatched+" · falhas: "+totals.failed+(totals.balanceError?" · Saldo: "+totals.balanceError:"");
           carregarPainelAdmin();
         }).catch(function(error){
           adminEpaySyncNotice="Não foi possível actualizar: "+error.message;
@@ -1385,7 +1385,7 @@ function pararRelogio() {
           var output=destino.querySelector("#admin-subscription-refresh-result");
           refreshFinance.disabled=true;refreshFinance.textContent="A actualizar...";
           sincronizarEpayCompleto(token,function(message){if(output)output.textContent=message;}).then(function(totals){
-            adminEpaySyncNotice="Actualizado · "+totals.checked+" pagamentos verificados · "+totals.financial+" com taxas/líquidos actualizados."+(totals.balanceError?" Saldo: "+totals.balanceError:"");
+            adminEpaySyncNotice=(totals.failed||totals.unmatched||totals.balanceError?"Actualizado com avisos":"Actualizado")+" · Verificados: "+totals.checked+" · associados: "+totals.synced+" · taxas/líquidos actualizados: "+totals.financial+" · sem correspondência: "+totals.unmatched+" · falhas: "+totals.failed+(totals.balanceError?" · Saldo: "+totals.balanceError:"");
             carregarModuloAdmin(token,true);
           }).catch(function(error){
             adminEpaySyncNotice="Não foi possível actualizar: "+error.message;
