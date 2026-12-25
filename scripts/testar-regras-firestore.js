@@ -105,7 +105,8 @@ async function main() {
     await assertFails(getDoc(doc(alice, "admin/secrets")));
     for (const path of [
       "affiliates/alice", "affiliate_codes/ALICE123", "affiliate_attributions/bob",
-      "affiliate_ledger/commission_test", "affiliate_withdrawals/payout_test",\n      "user_feedback/private", "feedback_rate_limits/alice"
+      "affiliate_ledger/commission_test", "affiliate_withdrawals/payout_test",
+      "user_feedback/private", "feedback_rate_limits/alice"
     ]) {
       await assertFails(getDoc(doc(alice, path)));
       await assertFails(setDoc(doc(alice, path), { forged: true }));
