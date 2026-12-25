@@ -1138,7 +1138,7 @@ function pararRelogio() {
         syncButton.disabled=true;syncButton.textContent="A actualizar...";
         if(output)output.textContent="A sincronizar os pagamentos e o saldo ePay...";
         sincronizarEpayCompleto(tokenAdmin,function(message){if(output)output.textContent=message;}).then(function(totals){
-          adminEpaySyncNotice="Actualizado · "+totals.checked+" pagamentos verificados · "+totals.financial+" com taxas/líquidos actualizados.";
+          adminEpaySyncNotice="Actualizado · "+totals.checked+" pagamentos verificados · "+totals.financial+" com taxas/líquidos actualizados."+(totals.balanceError?" Saldo: "+totals.balanceError:"");
           carregarPainelAdmin();
         }).catch(function(error){
           adminEpaySyncNotice="Não foi possível actualizar: "+error.message;
@@ -1345,7 +1345,7 @@ function pararRelogio() {
               if(!result.ok)throw new Error(result.data.error||"Falha na sincronização.");
               var data=result.data;["checked","synced","financial","unmatched","failed"].forEach(function(key){totals[key]+=Number(data[key]||0);});
               if(data.hasMore){if(!data.nextCursor||data.nextCursor===cursor)throw new Error("Cursor ePay inválido.");cursor=data.nextCursor;if(output)output.textContent="Verificados: "+totals.checked+" · a continuar...";return runBatch();}
-              var message="Concluído · Verificados: "+totals.checked+" · associados: "+totals.synced+" · taxas/líquidos actualizados: "+totals.financial+" · sem correspondência: "+totals.unmatched+" · falhas: "+totals.failed;
+              var message="Concluído · Verificados: "+totals.checked+" · associados: "+totals.synced+" · taxas/líquidos actualizados: "+totals.financial+" · sem correspondência: "+totals.unmatched+" · falhas: "+totals.failed;if(data.balanceError)message+=" · Saldo: "+data.balanceError;
               adminEpaySyncNotice=message;if(output)output.textContent=message;carregarModuloAdmin(token,true);
             });
           }
@@ -1385,7 +1385,7 @@ function pararRelogio() {
           var output=destino.querySelector("#admin-subscription-refresh-result");
           refreshFinance.disabled=true;refreshFinance.textContent="A actualizar...";
           sincronizarEpayCompleto(token,function(message){if(output)output.textContent=message;}).then(function(totals){
-            adminEpaySyncNotice="Actualizado · "+totals.checked+" pagamentos verificados · "+totals.financial+" com taxas/líquidos actualizados.";
+            adminEpaySyncNotice="Actualizado · "+totals.checked+" pagamentos verificados · "+totals.financial+" com taxas/líquidos actualizados."+(totals.balanceError?" Saldo: "+totals.balanceError:"");
             carregarModuloAdmin(token,true);
           }).catch(function(error){
             adminEpaySyncNotice="Não foi possível actualizar: "+error.message;
