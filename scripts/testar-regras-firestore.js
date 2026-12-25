@@ -105,14 +105,14 @@ async function main() {
     await assertFails(getDoc(doc(alice, "admin/secrets")));
     for (const path of [
       "affiliates/alice", "affiliate_codes/ALICE123", "affiliate_attributions/bob",
-      "affiliate_ledger/commission_test", "affiliate_withdrawals/payout_test"
+      "affiliate_ledger/commission_test", "affiliate_withdrawals/payout_test",\n      "user_feedback/private", "feedback_rate_limits/alice"
     ]) {
       await assertFails(getDoc(doc(alice, path)));
       await assertFails(setDoc(doc(alice, path), { forged: true }));
     }
     await assertFails(getDocs(collection(alice, "affiliate_ledger")));
 
-    console.log("APROVADO: regras Firestore — perfis email/telefone, claims, credenciais privadas, tentativas, assinaturas, pagamentos e afiliados server-only e default-deny.");
+    console.log("APROVADO: regras Firestore — perfis email/telefone, claims, credenciais privadas, tentativas, assinaturas, pagamentos, feedback e afiliados server-only e default-deny.");
   } finally {
     await testEnv.cleanup();
   }
