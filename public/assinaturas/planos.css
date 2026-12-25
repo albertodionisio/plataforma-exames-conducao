@@ -52,14 +52,17 @@
 
 /* Resumo dos pacotes — documentação recolhida por defeito, expansível por acção. */
 .assinaturas-resumo{padding:0;overflow:hidden}
-.assinaturas-resumo-toggle{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;width:100%;min-height:66px;padding:14px 18px;border:0;background:transparent;color:#14284b;text-align:left;cursor:pointer}
-.assinaturas-resumo-toggle-texto{font-size:1rem;font-weight:800;line-height:1.3}
-.assinaturas-resumo-toggle-ajuda{grid-column:1;color:#626a78;font-size:.82rem;line-height:1.35}
-.assinaturas-resumo-seta{grid-column:2;grid-row:1/3;display:grid;place-items:center;width:34px;height:34px;border:1px solid #d8dee8;border-radius:50%;color:#14284b;font-size:1.35rem;transition:transform .18s ease}
+.assinaturas-resumo-toggle{position:relative;display:grid;grid-template-columns:30px minmax(0,1fr) 52px;gap:4px 14px;align-items:center;width:100%;min-height:82px;padding:14px 18px;border:0;background:transparent;color:#14284b;text-align:left;cursor:pointer}
+.assinaturas-resumo-diamante{grid-column:1;grid-row:1/3;display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#e8f3ff;color:#fff;font:800 16px/1 Arial,sans-serif;position:relative;isolation:isolate}
+.assinaturas-resumo-diamante:before{content:"";position:absolute;width:17px;height:17px;background:#347ff0;clip-path:polygon(50% 0,100% 35%,50% 100%,0 35%);border-radius:2px}
+.assinaturas-resumo-diamante:after{content:"✦";position:absolute;z-index:1;color:#fff;font-size:9px;line-height:1;transform:translate(-1px,-1px)}
+.assinaturas-resumo-toggle-texto{grid-column:2;grid-row:1;font-size:1rem;font-weight:800;line-height:1.3}
+.assinaturas-resumo-toggle-ajuda{grid-column:2;grid-row:2;color:#626a78;font-size:.82rem;line-height:1.35}
+.assinaturas-resumo-seta{grid-column:3;grid-row:1/3;display:grid;place-items:center;width:52px;height:52px;border:1px solid #d8dee8;border-radius:50%;background:#f9fafc;color:#14284b;font:500 1.8rem/1 Georgia,serif;transition:transform .18s ease}
 .assinaturas-resumo-toggle:focus-visible{outline:3px solid #b8924a;outline-offset:-3px}
 .assinaturas-resumo-aberto .assinaturas-resumo-seta{transform:rotate(180deg)}
 .assinaturas-resumo-conteudo{padding:0 18px 18px}
 .assinaturas-resumo-conteudo[hidden]{display:none}
 .assinaturas-resumo-conteudo .assinaturas-resumo-intro{margin-top:0}
-@media(max-width:620px){.assinaturas-resumo-toggle{padding:13px 14px}.assinaturas-resumo-conteudo{padding:0 14px 14px}}
+@media(max-width:620px){.assinaturas-resumo-toggle{grid-template-columns:28px minmax(0,1fr) 46px;gap:4px 10px;padding:13px 14px}.assinaturas-resumo-seta{width:46px;height:46px}.assinaturas-resumo-conteudo{padding:0 14px 14px}}
 @media(prefers-reduced-motion:reduce){.assinaturas-resumo-seta{transition:none}}
