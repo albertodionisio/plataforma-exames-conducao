@@ -70,7 +70,9 @@
     }
     var showAffiliate = show && currentSlot === "affiliate" && affiliateEligible;
     if (upgrade) {
-      upgrade.hidden = !show || showAffiliate;
+      if (!show || showAffiliate) upgrade.hidden = true;
+      // Quando o banner de upgrade é o escolhido, app.js mantém a decisão
+      // sobre plano máximo e dispensa; o coordenador não o força a aparecer.
     }
     banner.hidden = !showAffiliate;
   }
