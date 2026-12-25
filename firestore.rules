@@ -97,6 +97,15 @@ service cloud.firestore {
       allow read, write: if false;
     }
 
+    // Feedback e limites anti-abuso são exclusivamente server-side.
+    // O proprietário consulta os registos através da API autenticada.
+    match /user_feedback/{feedbackId} {
+      allow read, write: if false;
+    }
+    match /feedback_rate_limits/{uid} {
+      allow read, write: if false;
+    }
+
     // Negar tudo o que não esteja explicitamente autorizado acima.
     match /{document=**} {
       allow read, write: if false;
