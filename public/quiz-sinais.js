@@ -301,7 +301,6 @@
         "<div><strong>" + estado.semResposta + "</strong><span>Não respondidas</span></div></div>" +
         "<button type='button' class='btn quiz-iniciar' data-quiz-acao='repetir'>Repetir categoria</button>" +
         "<button type='button' class='btn sec quiz-secundario' data-quiz-acao='categorias'>Escolher outra categoria</button>" +
-         +
         "<a class='quiz-voltar' href='#/exames'>Voltar à plataforma</a>" +
       "</section>";
   }
