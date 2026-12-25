@@ -180,3 +180,89 @@
   .admin-module-view:has(#admin-epay-period) *,
   .admin-module-view:has(#admin-adcash-period) *{transition:none!important;scroll-behavior:auto!important}
 }
+
+
+/* Cartão virtual original ePay — chip inteiro, horizontal e sem recorte. */
+.admin-module-view:has(#admin-epay-period) .epay-virtual-card{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;gap:18px;
+  width:100%;min-height:224px;margin:6px 0 26px;padding:22px 24px;
+  border:1px solid #263f60;border-radius:18px;
+  background:linear-gradient(125deg,#142c49 0%,#1d3d61 54%,#102640 100%);
+  color:#f5f8fc;box-shadow:0 12px 28px rgba(17,39,65,.14);
+}
+.admin-module-view:has(#admin-epay-period) .epay-virtual-card:before{
+  content:"";position:absolute;z-index:-1;width:260px;height:260px;right:-90px;top:-150px;
+  border:1px solid rgba(220,232,245,.12);border-radius:50%;
+  box-shadow:0 0 0 22px rgba(220,232,245,.025),0 0 0 48px rgba(220,232,245,.02);
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-heading,
+.admin-module-view:has(#admin-epay-period) .epay-card-footer{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-heading{
+  color:#f4f7fb;font-size:.82rem;font-weight:750;letter-spacing:.13em;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-heading span:last-child{
+  color:#d5e0ed;font-size:.68rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-heading i{font-style:normal;color:#a9c0d8}
+.admin-module-view:has(#admin-epay-period) .epay-card-chip-row{
+  position:relative;display:flex;align-items:center;gap:13px;min-height:48px;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-chip{
+  position:relative;display:block;flex:0 0 49px;width:49px;height:37px;
+  overflow:hidden;border:1px solid #b78b3c;border-radius:8px;
+  background:linear-gradient(145deg,#f0d58b 0%,#c89b4e 48%,#e6c779 100%);
+  box-shadow:inset 0 1px 2px rgba(255,255,255,.55),0 1px 3px rgba(0,0,0,.2);
+  transform:rotate(180deg);
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-chip:before{
+  content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(112,76,25,.72);
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-chip:after{
+  content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(112,76,25,.72);
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-chip i,
+.admin-module-view:has(#admin-epay-period) .epay-card-chip b,
+.admin-module-view:has(#admin-epay-period) .epay-card-chip em{
+  position:absolute;display:block;width:15px;height:11px;border:1px solid rgba(112,76,25,.68);
+  border-radius:3px;left:7px;top:6px;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-chip b{left:auto;right:7px}
+.admin-module-view:has(#admin-epay-period) .epay-card-chip em{left:7px;top:auto;bottom:6px}
+.admin-module-view:has(#admin-epay-period) .epay-card-arrow{
+  position:absolute;left:12px;top:-11px;color:#d7b66e;font-size:17px;line-height:1;
+  transform:rotate(180deg);
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-contactless{
+  color:#d7b66e;font-size:25px;line-height:1;letter-spacing:-.12em;
+  transform:rotate(180deg);opacity:.95;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-balance{
+  display:flex;flex-direction:column;gap:5px;min-width:0;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-balance span,
+.admin-module-view:has(#admin-epay-period) .epay-card-footer small{
+  color:#b9c9da;font-size:.61rem;font-weight:650;letter-spacing:.14em;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-balance strong{
+  color:#fff;font-size:clamp(1.45rem,3vw,2rem);font-weight:650;
+  letter-spacing:-.045em;line-height:1.1;font-variant-numeric:tabular-nums;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-footer{
+  padding-top:13px;border-top:1px solid rgba(221,233,246,.17);
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-footer>span{
+  display:flex;flex-direction:column;gap:4px;min-width:0;
+}
+.admin-module-view:has(#admin-epay-period) .epay-card-footer b{
+  overflow-wrap:anywhere;color:#f1f5fa;font-size:.68rem;font-weight:600;letter-spacing:.035em;
+}
+@media(max-width:520px){
+  .admin-module-view:has(#admin-epay-period) .epay-virtual-card{min-height:216px;padding:18px;gap:15px}
+  .admin-module-view:has(#admin-epay-period) .epay-card-heading{font-size:.72rem;letter-spacing:.09em}
+  .admin-module-view:has(#admin-epay-period) .epay-card-heading span:last-child{font-size:.59rem;letter-spacing:.08em}
+  .admin-module-view:has(#admin-epay-period) .epay-card-footer{align-items:flex-start}
+  .admin-module-view:has(#admin-epay-period) .epay-card-footer b{font-size:.61rem}
+}
