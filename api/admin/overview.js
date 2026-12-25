@@ -3,6 +3,7 @@ const epay = require("../../lib/epay");
 const adminAuth = require("../../lib/admin");
 const metrics = require("../../lib/admin-metrics");
 const subscriptionFinance = require("../../lib/admin-subscription-finance");
+const feedback = require("../../lib/feedback");
 
 function millis(value) {
   if (!value) return null;
@@ -17,7 +18,11 @@ function isoTimestamp(value) {
   return typeof value === "string" ? value : null;
 }
 module.exports = async function adminOverview(req, res) {
-  if (req.method !== "GET") { res.setHeader("Allow", "GET"); return epay.json(res, 405, { error: "Método não permitido." }); }
+  if (req.method === "POST") {
+    if (String(req.query && req.query.source || "") !== "feedback") return epay.json(res, 404, { error: "Origem não encontrada." });
+    return feedback.submit(req, res);
+  }
+  if (req.method !== "GET") { res.setHeader("Allow", "GET, POST"); return epay.json(res, 405, { error: "Método não permitido." }); }
   try {
     await adminAuth.authenticatedOwner(req);
     if (String(req.query && req.query.source || "") === "feedback") {
