@@ -1,0 +1,31 @@
+/* Convite de afiliados — acompanha o banner de planos sem competir com ele. */
+body .estrada-affiliate-promo{
+  box-sizing:border-box;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;gap:6px 12px;width:calc(100% - 32px);max-width:680px;
+  margin:8px auto 10px;padding:10px 38px 10px 12px;border:1px solid #dce3ec;
+  border-radius:10px;background:#fff;box-shadow:0 1px 5px rgba(20,40,75,.04);
+  color:#26364d;font-family:Arial,sans-serif;
+}
+body .estrada-affiliate-promo[hidden]{display:none!important}
+body .estrada-affiliate-promo-copy{min-width:0}
+body .estrada-affiliate-promo-kicker{margin:0 0 3px;color:#526782;font-size:.63rem;font-weight:700;letter-spacing:.07em}
+body .estrada-affiliate-promo-title{margin:0 0 3px;color:#14284b;font-size:.94rem;font-weight:800;line-height:1.28}
+body .estrada-affiliate-promo-description{margin:0;color:#526174;font-size:.78rem;line-height:1.4}
+body .estrada-affiliate-promo .estrada-affiliate-promo-action{
+  display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:8px 11px;
+  border:1px solid #d8e1ed;border-radius:8px;background:#f3f6fa;color:#18385f;
+  text-decoration:none;text-align:center;font-size:.77rem;font-weight:750;line-height:1.2;white-space:nowrap;
+}
+body .estrada-affiliate-promo .estrada-affiliate-promo-action:hover{background:#eaf0f7}
+body .estrada-affiliate-promo-close{
+  position:absolute;top:3px;right:4px;display:grid;place-items:center;width:26px;height:26px;
+  border:0;border-radius:50%;background:transparent;color:#66758a;font-size:1.15rem;cursor:pointer;
+}
+body .estrada-affiliate-promo-close:hover{background:#edf1f6;color:#14284b}
+body .estrada-affiliate-promo-action:focus-visible,body .estrada-affiliate-promo-close:focus-visible{
+  outline:2px solid #477eb8;outline-offset:2px;
+}
+@media(max-width:560px){
+  body .estrada-affiliate-promo{grid-template-columns:minmax(0,1fr);gap:7px;width:calc(100% - 24px);max-width:520px;margin:7px auto 9px;padding:10px 34px 11px 11px}
+  body .estrada-affiliate-promo .estrada-affiliate-promo-action{justify-self:start;white-space:normal;min-height:32px}
+}
