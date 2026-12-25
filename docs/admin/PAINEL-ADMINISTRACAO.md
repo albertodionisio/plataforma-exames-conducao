@@ -77,8 +77,8 @@ Documentação oficial: [AdCash Publisher Reporting API v2](https://support.adca
 - Métricas documentadas: `earnings`, `clicks`, `impressions` e `unique_users`; a própria documentação avisa que impressões e visitantes únicos podem não estar disponíveis em algumas configurações de conta.
 - `GET /publishers/balance` devolve saldo e moeda da conta. A resposta de exemplo da documentação usa EUR; a interface deve respeitar a moeda efectivamente devolvida, sem converter para MZN por estimativa.
 - O relatório deve preservar os campos e a moeda da API, identificar período/dimensões, mostrar a última sincronização e não apresentar como zero uma métrica ausente. Receitas reportadas e saldo disponível são conceitos diferentes.
-- O segredo deve ficar numa variável privada do backend (Render na configuração actual; Vercel apenas enquanto existir como cópia de segurança), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
-- O cliente server-side e o dashboard AdCash estão implementados e os testes automatizados terminaram SUCCESS no workflow Firebase. O código já está publicado no Render; a leitura real de dados continua dependente da criação do Reporting API token e da configuração privada `ADCASH_REPORTING_API_TOKEN` no backend Render pelo proprietário. A variável ainda não existe nesse ambiente.
+- O segredo deve ficar numa variável privada do backend (Render como ambiente principal; Vercel apenas enquanto existir como cópia de segurança), nunca no browser, HTML, logs ou Git. A integração só poderá apresentar dados reais depois de o proprietário criar o token e o configurar no ambiente de produção.
+- O cliente server-side e o dashboard AdCash estão implementados e os testes automatizados terminaram SUCCESS no workflow Firebase. O código já está publicado no Render; a leitura real depende da criação do Reporting API token e da configuração privada `ADCASH_REPORTING_API_TOKEN` no backend Render. A variável não apareceu na listagem directa consultada, mas essa listagem não inclui grupos de ambiente ligados; confirmar no painel antes de concluir que está ausente.
 
 ## 5. Filtros e indicadores temporais
 
@@ -399,7 +399,7 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - A interface limpa os filtros ao mudar de módulo, para impedir que filtros de pagamentos contaminem a consulta de utilizadores.
 - A projecção de pagamentos preserva valores zero válidos, incluindo fee ou net iguais a zero.
 - Foi actualizado o teste de autorização para reflectir os rótulos financeiros actuais e a ausência do módulo Exames. Foi criado `scripts/testar-admin-list.js` para testar paginação, pesquisa, detalhe, limite e recusa de acesso; o workflow Firebase foi actualizado para executar este teste.
-- **Ainda não validado:** o resultado do CI, consultas em Firestore de produção, login real do proprietário e recusa de uma conta normal. A Vercel está a reportar bloqueio por limite de builds, pelo que a publicação da versão actual não está confirmada.
+- **Ainda não validado:** consultas em Firestore de produção, login real do proprietário, recusa de uma conta normal e leitura de dados reais AdCash. O código administrativo está publicado no Render; o Vercel permanece apenas como cópia de segurança durante a migração.
 - O painel só será considerado concluído após CI verde, verificação de dados reais e validação visual em telemóvel/computador. A fase financeira e a fase de gráficos continuam separadas; publicidade permanece na última etapa.
 
 

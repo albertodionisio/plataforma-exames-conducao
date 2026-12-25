@@ -5,7 +5,7 @@
 - `server.js` encaminha os 17 módulos existentes em `api/`. O workflow HTTP verifica `/healthz`, a recusa de pedidos anónimos nas APIs protegidas e o CORS: origens canónicas Render e Vercel aceites; origem não autorizada rejeitada.
 - CI: `Validar router Render` run 51735314338 SUCCESS; `Validar acompanhamento` run 51735314340 SUCCESS. `Validar integração Firebase` run 51735136535 SUCCESS no commit 28c2483, incluindo os testes de dashboards, ePay, afiliados e emuladores.
 - Os testes HTTP de rotas protegidas não substituem sessão real. Continuam por validar login real no domínio Render, operações administrativas autenticadas, pagamentos/callbacks Live, fluxos reais de afiliados e anúncios servidos.
-- Variáveis privadas ainda ausentes no backend Render: `EPAY_SECRET_KEY`, `EPAY_WEBHOOK_SECRET`, `PHONE_AUTH_PEPPER`; a API de relatórios AdCash também aguarda `ADCASH_REPORTING_API_TOKEN`. Não copiar segredos para o chat nem alterar credenciais Live sem rotação coordenada.
+- As variáveis `EPAY_SECRET_KEY`, `EPAY_WEBHOOK_SECRET`, `PHONE_AUTH_PEPPER` e `ADCASH_REPORTING_API_TOKEN` não aparecem na lista de variáveis directas do serviço Render consultada. A listagem não inclui variáveis herdadas de grupos de ambiente ligados; confirmar no painel Render antes de as considerar em falta. Não copiar segredos para o chat nem alterar credenciais Live sem rotação coordenada.
 - O backend foi criado manualmente no Render e está ligado à `main`; `render.yaml` continua a declarar apenas o frontend estático. A sincronização declarativa do backend fica separada para evitar criar um serviço duplicado.
 
 ---
