@@ -59,7 +59,7 @@ assert.ok(!app.includes("<iframe class='visualizador-pdf'"), "O leitor não deve
 assert.match(app, /documento-toolbar/);
 assert.match(app, /documento-voltar/);
 assert.match(app, /documento-download/);
-assert.doesNotMatch(app, /^\s*\+\s*$/m, "O cabeçalho do Código da Estrada não pode conter concatenação numérica solta que produza NaN.");\nassert.doesNotMatch(app, /^\\s*\\+\\s*$/m, "O cabeçalho do Código da Estrada não pode conter concatenação numérica solta que produza NaN.");
+assert.doesNotMatch(app, /^\s*\+\s*$/m, "O cabeçalho do Código da Estrada não pode conter concatenação numérica solta que produza NaN.");
 assert.ok(!index.includes("pdf.min.js"), "PDF.js não deve bloquear o carregamento inicial do site.");
 assert.ok(app.includes("\"/vendor/pdfjs/pdf.min.js\""), "PDF.js deve ser carregado pelo domínio da própria plataforma.");
 assert.ok(app.includes('"/vendor/pdfjs/pdf.worker.min.js"'), "O worker PDF.js deve ser servido pelo domínio da própria plataforma.");
