@@ -928,7 +928,11 @@ function pararRelogio() {
       var estilos = document.createElement("style");
       estilos.id = "estrada-upgrade-banner-styles-v3";
       estilos.textContent = [
-        ".estrada-upgrade-banner{box-sizing:border-box!important;position:relative!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:8px 14px!important;align-items:center!important;width:calc(100% - 32px)!important;max-width:760px!important;margin:10px auto 0!important;padding:11px 42px 11px 15px!important;border:1px solid #dce3ec!important;border-radius:12px!important;background:#fff!important;background-image:none!important;box-shadow:0 2px 8px rgba(20,40,75,.045)!important;color:#26364d!important;font-family:Arial,sans-serif!important}",
+        ".estrada-upgrade-banner{box-sizing:border-box!important;position:relative!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:6px 12px!important;align-items:center!important;width:calc(100% - 32px)!important;max-width:680px!important;margin:8px auto 0!important;padding:9px 38px 9px 12px!important;border:1px solid #dce3ec!important;border-left:1px solid #dce3ec!important;border-radius:10px!important;background:#fff!important;background-image:none!important;box-shadow:0 1px 5px rgba(20,40,75,.04)!important;color:#26364d!important;font-family:Arial,sans-serif!important}",
+        ".estrada-upgrade-banner:before,.estrada-upgrade-copy:before,.estrada-upgrade-kicker:before{content:none!important;display:none!important;border:0!important}",
+        ".estrada-upgrade-facts{display:flex!important;flex-wrap:wrap!important;gap:5px 12px!important;margin:0 0 3px!important;color:#26364d!important;font-size:.76rem!important;font-weight:700!important;line-height:1.35!important}",
+        ".estrada-upgrade-facts span{display:inline-block!important;white-space:nowrap!important}",
+        ".estrada-upgrade-description{margin:0!important;color:#526174!important;font-size:.78rem!important;line-height:1.35!important}",
         ".estrada-upgrade-banner[hidden]{display:none!important}",
         ".estrada-upgrade-copy{min-width:0!important}",
         ".estrada-upgrade-kicker{margin:0 0 3px!important;color:#526782!important;font-size:.64rem!important;font-weight:700!important;letter-spacing:.07em!important;text-transform:uppercase!important}",
@@ -937,24 +941,25 @@ function pararRelogio() {
         ".estrada-upgrade-description{margin:0!important;color:#526174!important;font-size:.82rem!important;line-height:1.4!important}",
         ".estrada-upgrade-banner .estrada-upgrade-action{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;min-height:36px!important;padding:8px 11px!important;border:1px solid #d8e1ed!important;border-radius:8px!important;background:#f3f6fa!important;background-image:none!important;box-shadow:none!important;color:#18385f!important;text-decoration:none!important;text-align:center!important;font-size:.78rem!important;font-weight:750!important;line-height:1.2!important;white-space:nowrap!important}",
         ".estrada-upgrade-banner .estrada-upgrade-action:hover{background:#eaf0f7!important}",
-        ".estrada-upgrade-banner .estrada-upgrade-diamond{position:relative!important;display:inline-block!important;flex:0 0 15px!important;width:15px!important;height:14px!important;margin:0!important;overflow:hidden!important;color:transparent!important;font-size:0!important;line-height:0!important;background:#477eb8!important;clip-path:polygon(25% 0,75% 0,100% 35%,50% 100%,0 35%)!important;filter:none!important;animation:none!important}",
+        "@media(prefers-reduced-motion:reduce){.estrada-upgrade-banner *{transition:none!important;animation:none!important}}",
+        ".estrada-upgrade-banner .estrada-upgrade-diamond{position:relative!important;display:inline-block!important;flex:0 0 12px!important;width:12px!important;height:11px!important;margin:0!important;overflow:hidden!important;color:transparent!important;font-size:0!important;line-height:0!important;background:#3b82f6!important;clip-path:polygon(25% 0,75% 0,100% 35%,50% 100%,0 35%)!important;filter:none!important;animation:none!important}",
         ".estrada-upgrade-banner .estrada-upgrade-diamond:before{content:none!important}",
-        ".estrada-upgrade-banner .estrada-upgrade-diamond:after{content:\"\"!important;position:absolute!important;left:50%!important;top:50%!important;width:5px!important;height:5px!important;transform:translate(-50%,-50%)!important;background:#fff!important;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)!important}",
+        ".estrada-upgrade-banner .estrada-upgrade-diamond:after{content:\"\"!important;position:absolute!important;left:50%!important;top:50%!important;width:4px!important;height:4px!important;transform:translate(-50%,-50%)!important;background:#fff!important;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)!important}",
         ".estrada-upgrade-close{position:absolute!important;top:4px!important;right:5px!important;display:grid!important;place-items:center!important;width:28px!important;height:28px!important;border:0!important;border-radius:50%!important;background:transparent!important;color:#66758a!important;font-size:1.2rem!important;cursor:pointer!important}",
         ".estrada-upgrade-close:hover{background:#edf1f6!important;color:#14284b!important}",
         ".estrada-upgrade-action:focus-visible,.estrada-upgrade-close:focus-visible{outline:2px solid #477eb8!important;outline-offset:2px!important}",
-        "@media(max-width:560px){.estrada-upgrade-banner{grid-template-columns:minmax(0,1fr)!important;gap:7px!important;width:calc(100% - 24px)!important;margin-top:8px!important;padding:10px 38px 11px 12px!important}.estrada-upgrade-banner .estrada-upgrade-action{justify-self:start!important;white-space:normal!important;min-height:34px!important}}"
+        "@media(max-width:560px){.estrada-upgrade-banner{grid-template-columns:minmax(0,1fr)!important;gap:6px!important;width:calc(100% - 24px)!important;max-width:520px!important;margin-top:7px!important;padding:9px 34px 10px 11px!important}.estrada-upgrade-banner .estrada-upgrade-action{justify-self:start!important;white-space:normal!important;min-height:32px!important}.estrada-upgrade-facts{gap:4px 9px!important}}"
       ].join("");
       document.head.appendChild(estilos);
     }
 
     var planoActual = planoVigenteParaBanner();
     var recomendacoes = {
-      free: { codigo:"weekly_basic", titulo:"Desbloqueia mais exames com o Semanal Básico", descricao:"Acede aos exames 1–25 durante 7 dias e continua a tua preparação." },
-      weekly_basic: { codigo:"weekly_full", titulo:"Queres preparar-te com todos os exames?", descricao:"Passa para o Semanal Completo e desbloqueia os 51 exames durante 7 dias." },
-      weekly_full: { codigo:"monthly_full", titulo:"Mantém o acesso durante mais tempo", descricao:"Com o Mensal Completo, tens os 51 exames disponíveis durante 30 dias." },
-      monthly_basic: { codigo:"monthly_full", titulo:"Desbloqueia também os exames restantes", descricao:"Com o Mensal Completo, acedes aos exames 1–51 durante 30 dias." },
-      monthly_full: { codigo:"", titulo:"Tens o plano mais completo activo", descricao:"O teu Mensal Completo dá-te acesso aos 51 exames durante 30 dias." }
+      free: { codigo:"weekly_basic", descricao:"Continua a preparação com acesso aos exames 1–25." },
+      weekly_basic: { codigo:"weekly_full", descricao:"Passa a ter acesso a todos os 51 exames." },
+      weekly_full: { codigo:"monthly_full", descricao:"Mantém os 51 exames disponíveis durante 30 dias." },
+      monthly_basic: { codigo:"monthly_full", descricao:"Desbloqueia os exames 1–51 por 30 dias." },
+      monthly_full: { codigo:"", descricao:"Acesso aos 51 exames durante 30 dias, sem anúncios." }
     };
     var recomendacao = recomendacoes[planoActual] || recomendacoes.free;
     var planos = window.APP && Array.isArray(window.APP.planos) ? window.APP.planos : [];
@@ -972,15 +977,24 @@ function pararRelogio() {
       }
     } catch (_) {}
 
+    var planoCartao = planoDestino || planos[codigos.indexOf(planoActual)] || null;
+    var nomeCartao = planoCartao && planoCartao.nome ? planoCartao.nome : "Plano completo";
+    var quantidadeExames = planoCartao && planoCartao.exames ? String(planoCartao.exames) : "";
+    var textoExames = quantidadeExames === "25" ? "Exames 1–25" :
+      (quantidadeExames === "51" ? "Exames 1–51" :
+      (quantidadeExames ? quantidadeExames + " exames" : ""));
+    var factosPlano = [textoExames, planoCartao && planoCartao.validade, planoCartao && planoCartao.preco];
+    if (planoCartao && planoCartao.anuncios === "Sem anúncios") factosPlano.push("Sem anúncios");
+    factosPlano = factosPlano.filter(Boolean);
     var chamada = planoActual === "monthly_full" ?
-      '<span class="estrada-upgrade-action" aria-label="Plano completo activo"><span class="estrada-upgrade-diamond" aria-hidden="true">◆</span> Plano completo</span>' :
-      '<a class="estrada-upgrade-action" href="#/planos"><span class="estrada-upgrade-diamond" aria-hidden="true">◆</span> Conhecer ' + esc(nomeDestino) + '</a>';
+      '<span class="estrada-upgrade-action" aria-label="Plano completo activo"><span class="estrada-upgrade-diamond" aria-hidden="true">◆</span> Activo</span>' :
+      '<a class="estrada-upgrade-action" href="#/planos"><span class="estrada-upgrade-diamond" aria-hidden="true">◆</span> Ver ' + esc(nomeCartao) + '</a>';
     container.innerHTML =
       '<div class="estrada-upgrade-copy">' +
-        '<p class="estrada-upgrade-kicker">ESTRADA-JB · ' + (planoActual === "free" ? "Mais possibilidades de preparação" : "Uma opção para evoluir") + '</p>' +
-        '<p class="estrada-upgrade-title">' + esc(recomendacao.titulo) + '</p>' +
-        '<p class="estrada-upgrade-description">' + esc(recomendacao.descricao) +
-        (planoDestino && planoDestino.preco ? ' · ' + esc(planoDestino.preco) : '') + '</p>' +
+        '<p class="estrada-upgrade-kicker">' + (planoActual === "monthly_full" ? "PLANO ACTIVO" : "PRÓXIMO PLANO") + '</p>' +
+        '<p class="estrada-upgrade-title">' + esc(nomeCartao) + '</p>' +
+        '<p class="estrada-upgrade-facts">' + factosPlano.map(function (facto) { return '<span>' + esc(facto) + '</span>'; }).join('') + '</p>' +
+        '<p class="estrada-upgrade-description">' + esc(recomendacao.descricao) + '</p>' +
       '</div>' + chamada +
       '<button class="estrada-upgrade-close" type="button" aria-label="Fechar sugestão">×</button>';
     container.hidden = false;
