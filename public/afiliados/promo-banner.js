@@ -22,6 +22,9 @@
     try { return window.localStorage.getItem(slotKey()) === "affiliate" ? "affiliate" : "upgrade"; }
     catch (_) { return "upgrade"; }
   }
+  function hasSavedSlot() {
+    try { return window.localStorage.getItem(slotKey()) !== null; } catch (_) { return false; }
+  }
   function saveSlot() {
     try { window.localStorage.setItem(slotKey(), currentSlot); } catch (_) {}
   }
@@ -58,6 +61,7 @@
     if (!ensureBanner()) return;
     var upgrade = document.getElementById("estrada-banner-upgrade");
     var show = allowed() && currentUser !== undefined;
+    if (route() === CATALOG_ROUTE && !hasSavedSlot()) saveSlot();
     var affiliateEligible = !currentUser || profileState === "inactive";
     if (currentUser && profileState !== "inactive" && profileState !== "active") affiliateEligible = false;
     if (currentUser && profileState === "active") {
@@ -107,7 +111,7 @@
   function syncRoute() {
     var nextRoute = route();
     if (nextRoute === CATALOG_ROUTE && lastRoute !== CATALOG_ROUTE) {
-      currentSlot = currentSlot === "upgrade" ? "affiliate" : "upgrade";
+      currentSlot = hasSavedSlot() ? (currentSlot === "upgrade" ? "affiliate" : "upgrade") : "upgrade";
       if (currentUser && profileState === "active") currentSlot = "upgrade";
       saveSlot();
     }
