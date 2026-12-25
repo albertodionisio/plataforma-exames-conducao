@@ -1,4 +1,3 @@
-assert.match(app, /app\.insertAdjacentElement\("afterend", container\)/, "Os banners devem ficar no fim do conteúdo principal.");
 "use strict";
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
