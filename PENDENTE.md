@@ -183,6 +183,14 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Critérios ainda pendentes: entrar com a conta proprietária; testar «Actualizar dados» com ePay real; confirmar valores e timestamps. A comparação do código confirmou que o bloco AdCash em `app.js` permaneceu byte-a-byte igual ao anterior. A listagem de variáveis directas do backend Render não mostra `EPAY_SECRET_KEY`; variáveis herdadas de grupos não aparecem nessa listagem, pelo que é necessário confirmar no ambiente/grupo antes da sincronização real. Não declarar dados reais confirmados antes desses testes.
 
 
+## GER-050 — recuperação do cartão virtual ePay e evolução do dashboard de recebimentos
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-25 14:40 +02:00 — ficheiros: `app.js`, `admin-finance-design.css`, `scripts/testar-admin-epay-dashboard.js`, documentação — último sinal: 2026-12-25 14:40 +02:00.
+- Pedido do proprietário: adaptar o dashboard ePay à referência de recebimentos enviada; recuperar o cartão virtual azul ESTRADA·JB/ePay com chip dourado e símbolo contactless, corrigindo o recorte anterior.
+- Escopo: cartão virtual original com chip completo, saldo disponível, titular mascarado e estado/data de sincronização; filtros temporais; indicadores de recebimentos confirmados, pendentes e falhados; gráfico diário apenas com séries provenientes de dados reais; tabela de transacções recentes com estado, referência, data, bruto, taxa e líquido. Preservar sincronização, paginação, filtros, exportação CSV e APIs existentes.
+- Limites: AdCash intocado; não criar endpoints Serverless novos; não inventar valores, taxa, reembolsos ou série diária; não incluir pagamentos de teste na receita comercial sem classificação auditável. Não efectuar operações financeiras.
+- Critérios: teste dedicado actualizado e aprovado, validação CI, confirmação do commit e deployment Render; validação visual autenticada fica explicitamente pendente se não houver sessão/captura real.
+- Evidência visual original: `docs/anexos/2026-12-21_cartao-azul-chip-dourado-recorte.png`, `docs/anexos/2026-12-21_financeiro-epay-cartao-da-plataforma.png` e `docs/anexos/2026-12-21_financeiro-epay-chip-marcado-a-vermelho.png`.
+
 ## FE-017 — refinamento visual do banner de adesão e diamante
 - Estado: IMPLEMENTAÇÃO NA MAIN — 2026-12-25; deployment Render em curso no commit `458ad57e648e28a5433bbead1fa2186de47d6aea`; CI do fluxo dos exames e Firebase ainda em execução na última verificação.
 - O banner conserva a recomendação por plano: Free → Semanal Básico; Semanal Básico → Semanal Completo; Semanal Completo → Mensal Completo; Mensal Básico → Mensal Completo; Mensal Completo → identificação de plano completo activo.
