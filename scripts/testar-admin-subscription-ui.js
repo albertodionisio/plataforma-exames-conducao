@@ -9,8 +9,8 @@ assert.ok(app.includes('["subscription-finance","Receitas","¤"]'), "tab Receita
 assert.ok(app.includes('if(adminModule==="subscription-finance")'), "vista do dashboard de assinaturas");
 assert.ok(app.includes('queryPeriodoAdmin("/api/admin/overview")'), "usa endpoint administrativo existente");
 assert.ok(app.includes("finance.byPlan"), "apresenta receita por plano");
-assert.ok(app.includes("finance.byPurchaseKind"), "apresenta classificação de compra");
-assert.ok(app.includes("unclassifiedTransactions"), "expõe classificação histórica em falta");
+assert.ok(app.includes("finance.byYear"), "apresenta pagamentos e receitas por ano");
+assert.ok(app.includes("admin-subscription-refresh"), "permite actualizar a receita de assinaturas");
 assert.ok(app.includes("admin-subscription-csv"), "exportação CSV");
 assert.ok(api.includes('const subscriptionFinance = require("../../lib/admin-subscription-finance")'), "agregador no backend");
 assert.ok(api.includes("subscriptionRevenue:"), "resumo financeiro devolvido pela API");
