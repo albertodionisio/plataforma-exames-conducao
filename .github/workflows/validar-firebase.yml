@@ -43,6 +43,7 @@ jobs:
           node --check scripts/testar-afiliados-ui.js
           node --check public/afiliados/signup.js
           node --check public/afiliados/promo-banner.js
+          node --check scripts/testar-saidas-invalidas.js
           node --check public/afiliados/app.js
           node --check public/afiliados/admin.js
           node --check lib/email-validation.js
@@ -75,6 +76,8 @@ jobs:
         run: node scripts/testar-admin-list.js
       - name: Testar ledger, níveis, reversões, timestamps e levantamentos de afiliados
         run: node scripts/testar-afiliados.js
+      - name: Detectar concatenações numéricas soltas na interface
+        run: node scripts/testar-saidas-invalidas.js
       - name: Testar painel, métricas, histórico de níveis e atribuição first-touch
         run: node scripts/testar-afiliados-ui.js
       - name: Testar integração ePay (sem chamadas externas)
