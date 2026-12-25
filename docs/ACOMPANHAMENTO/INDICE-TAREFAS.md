@@ -52,7 +52,7 @@
 | DADOS-079 | Fase 2 | Auditoria de correspondência e qualidade dos sinais nos Exames 1–30 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-080 | Fase 2 | Sinais do PDF nas perguntas que precisam deles dos Exames 36, 37 e 39 | ADIADA PARA O FINAL DA FASE 2 | data/exames/PENDENTE.md | — |
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
-| FE-016 | Transversal / fase por mapear | registo com código de convite e painel do afiliado | EM CURSO | PENDENTE.md | 2026-12-25 22:25 +02:00. |
+| FE-016 | Transversal / fase por mapear | registo com código de convite e painel do afiliado | EM CURSO | PENDENTE.md | 2026-12-25 22:42 +02:00. |
 | FE-017 | Transversal / fase por mapear | refinamento visual do banner de adesão e diamante | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | 2026-12-24. |
 | GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário | **EM CURSO | PENDENTE.md | — |
