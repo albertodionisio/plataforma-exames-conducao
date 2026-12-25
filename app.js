@@ -1138,7 +1138,7 @@ function pararRelogio() {
         syncButton.disabled=true;syncButton.textContent="A actualizar...";
         if(output)output.textContent="A sincronizar os pagamentos e o saldo ePay...";
         sincronizarEpayCompleto(tokenAdmin,function(message){if(output)output.textContent=message;}).then(function(totals){
-          adminEpaySyncNotice=(totals.failed||totals.unmatched||totals.balanceError?"Actualizado com avisos":"Actualizado")+" · Verificados: "+totals.checked+" · associados: "+totals.synced+" · taxas/líquidos actualizados: "+totals.financial+" · sem correspondência: "+totals.unmatched+" · falhas: "+totals.failed+(totals.balanceError?" · Saldo: "+totals.balanceError:"");
+          adminEpaySyncNotice=(totals.failed||totals.unmatched||totals.balanceError?"Actualizado com avisos":"Actualizado")+" · Verificados: "+totals.checked+" · associados: "+totals.synced+" · taxas/líquidos actualizados: "+totals.financial+" · sem correspondência: "+totals.unmatched+" · falhas: "+totals.failed+(totals.balanceError?" · Saldo: "+totals.balanceError:"")+" · "+new Date().toLocaleString("pt-PT");
           carregarPainelAdmin();
         }).catch(function(error){
           adminEpaySyncNotice="Não foi possível actualizar: "+error.message;
@@ -1290,9 +1290,9 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Em maturação</span><strong>"+esc(money(balance.maturing,balance.currency))+"</strong></article>"+
           "<article class='admin-metric'><span>Em trânsito</span><strong>"+esc(money(balance.inTransit,balance.currency))+"</strong></article></div>";
         html+="<h3>Recebimentos no período · MZN</h3><div class='admin-grid'>"+
-          "<article class='admin-metric'><span>Bruto confirmado</span><strong>"+esc(money(revenue.gross,"MT"))+"</strong><small>"+esc(overview.payments&&overview.payments.confirmedTransactions||0)+" pagamentos confirmados</small></article>"+
-          "<article class='admin-metric'><span>Taxas ePay reais</span><strong>"+esc(money(revenue.epayFee,"MT"))+"</strong><small>"+esc(revenue.transactionsWithFee||0)+" pagamentos com taxa conhecida</small></article>"+
-          "<article class='admin-metric'><span>Líquido real</span><strong>"+esc(money(revenue.epayNetAmount,"MT"))+"</strong><small>"+esc(revenue.transactionsWithNetAmount||0)+" pagamentos com líquido conhecido</small></article>"+
+          "<article class='admin-metric'><span>Bruto confirmado</span><strong>"+esc(money(revenue.gross,"MT"))+"</strong></article>"+
+          "<article class='admin-metric'><span>Taxas ePay reais</span><strong>"+esc(money(revenue.epayFee,"MT"))+"</strong></article>"+
+          "<article class='admin-metric'><span>Líquido real</span><strong>"+esc(money(revenue.epayNetAmount,"MT"))+"</strong></article>"+
           "<article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(overview.payments&&overview.payments.confirmedTransactions||0)+"</strong></article></div>";
         if(revenue.epayFee==null||revenue.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido não estão completos em todos os pagamentos do período. Os campos em falta ficam por reconciliar; não são estimados.</p>";
         if(balance.syncedAt)html+="<p class='admin-note'>Última consulta do saldo: "+esc(dateText(balance.syncedAt))+" · Ambiente: "+esc(balance.environment||"não identificado")+" · Moeda do saldo: "+esc(balance.currency||"MZN")+".</p>";
@@ -1370,8 +1370,8 @@ function pararRelogio() {
         if(adminPeriod==="custom")html+="<div class='admin-custom-period'><label>Desde <input id='admin-subscription-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-subscription-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-subscription-apply' type='button'>Aplicar período</button></div>";
         html+="<div class='admin-grid'>"+
           "<article class='admin-metric'><span>Receita bruta confirmada</span><strong>"+esc(mt(finance.gross))+"</strong><small>"+esc(finance.transactions||0)+" pagamentos · "+esc(comparison)+"</small></article>"+
-          "<article class='admin-metric'><span>Taxas ePay registadas</span><strong>"+esc(mt(finance.fee))+"</strong><small>"+esc(finance.transactionsWithFee||0)+" de "+esc(finance.transactions||0)+" pagamentos com taxa conhecida</small></article>"+
-          "<article class='admin-metric'><span>Valor líquido confirmado</span><strong>"+esc(mt(finance.net))+"</strong><small>"+esc(finance.transactionsWithNet||0)+" de "+esc(finance.transactions||0)+" pagamentos com líquido conhecido</small></article>"+
+          "<article class='admin-metric'><span>Taxas ePay registadas</span><strong>"+esc(mt(finance.fee))+"</strong></article>"+
+          "<article class='admin-metric'><span>Valor líquido confirmado</span><strong>"+esc(mt(finance.net))+"</strong></article>"+
           "<article class='admin-metric'><span>Transacções confirmadas</span><strong>"+esc(finance.transactions||0)+"</strong><small>Moeda: "+esc(finance.currency||"MZN")+"</small></article></div>";
         html+="<h3>Receita por plano</h3>"+(planRows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Plano</th><th>Pagamentos</th><th>Bruto</th><th>Taxas ePay</th><th>Líquido</th></tr></thead><tbody>"+planRows+"</tbody></table></div>":"<p class='admin-empty'>Ainda não existem pagamentos de assinaturas confirmados neste período.</p>");
         var yearRows=(finance.byYear||[]).map(function(row){return "<tr><td>"+esc(row.year)+"</td><td>"+esc(row.transactions)+"</td><td>"+esc(mt(row.gross))+"</td><td>"+esc(mt(row.fee))+"</td><td>"+esc(mt(row.net))+"</td></tr>";}).join("");
