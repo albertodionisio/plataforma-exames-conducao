@@ -7,6 +7,36 @@ const healthUrl = new URL("/healthz", baseUrl);
 const attempts = Number(process.env.RENDER_SMOKE_ATTEMPTS || 30);
 const delayMs = Number(process.env.RENDER_SMOKE_DELAY_MS || 5000);
 
+
+const protectedRoutes = [
+  ["POST", "/api/affiliates/attribute"],
+  ["GET", "/api/affiliates/dashboard"],
+  ["GET", "/api/affiliates/profile"],
+  ["POST", "/api/affiliates/profile"],
+  ["GET", "/api/affiliates/withdrawal"],
+  ["POST", "/api/affiliates/withdrawal"],
+  ["POST", "/api/admin/affiliates/reverse"],
+  ["GET", "/api/admin/affiliates/withdrawal"],
+  ["POST", "/api/admin/affiliates/withdrawal"],
+  ["GET", "/api/admin/overview"],
+  ["GET", "/api/admin/analytics"],
+  ["GET", "/api/admin/list?resource=users"]
+];
+
+async function verifyProtectedRoutes(baseUrl) {
+  for (const [method, route] of protectedRoutes) {
+    const response = await fetch(new URL(route, baseUrl), {
+      method,
+      headers: { accept: "application/json", ...(method === "POST" ? { "content-type": "application/json" } : {}) },
+      body: method === "POST" ? "{}" : undefined,
+      signal: AbortSignal.timeout(10000)
+    });
+    const responseText = await response.text();
+    assert.equal(response.status, 401,
+      method + " " + route + " deveria exigir autenticação (401), recebeu " + response.status + ": " + responseText.slice(0, 240));
+  }
+}
+
 async function main() {
   let lastFailure;
 
@@ -22,7 +52,8 @@ async function main() {
         const body = JSON.parse(responseText);
         assert.equal(body.ok, true, "Health check não confirmou ok=true.");
         assert.equal(body.service, "estrada-jb-api", "Health check respondeu com serviço inesperado.");
-        console.log("Render HTTP smoke test: /healthz respondeu 200 e identificou estrada-jb-api.");
+        await verifyProtectedRoutes(baseUrl);
+        console.log("Render HTTP smoke test: /healthz e 9 combinações de rotas protegidas responderam correctamente.");
         return;
       }
 
