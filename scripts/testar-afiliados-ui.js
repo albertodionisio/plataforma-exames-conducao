@@ -14,7 +14,7 @@ assert.ok(index.indexOf('src="app.js"') < index.indexOf('src="public/afiliados/s
 assert.match(index, /public\/afiliados\/promo-banner\.css/);
 assert.ok(index.indexOf('src="public/afiliados/signup.js"') < index.indexOf('src="public/afiliados/promo-banner.js"'));
 assert.match(promo, /PROGRAMA DE AFILIADOS/);
-assert.match(promo, /15% a 25%/);
+assert.match(promo, /Ganhe comissões indicando novos assinantes/);
 assert.match(promo, /\/public\/afiliados\//);
 assert.match(promo, /\/api\/affiliates\/profile/);
 assert.match(promo, /data\.active \? "active" : "inactive"/);
