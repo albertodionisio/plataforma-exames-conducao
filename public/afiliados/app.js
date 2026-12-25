@@ -25,7 +25,7 @@
     var date = new Date(value);
     return Number.isNaN(date.getTime()) ? "—" : date.toLocaleDateString("pt-MZ");
   }
-  function money(value) { var amount = Number(value); return Number.isFinite(amount) ? amount.toLocaleString("pt-MZ", {minimumFractionDigits:2,maximumFractionDigits:2}) + " MT" : "—"; }
+  function money(value) { if (value === null || value === undefined || value === "") return "—"; var amount = Number(value); return Number.isFinite(amount) ? amount.toLocaleString("pt-MZ", {minimumFractionDigits:2,maximumFractionDigits:2}) + " MT" : "—"; }
   function renderInactive() {
     root.innerHTML = "<div class='af-header'><h1>Programa de afiliados</h1><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div><section class='card'><p>Partilha o teu código de convite, acompanha as primeiras assinaturas pagas e recebe comissões de acordo com o teu nível.</p><p class='af-muted'>A adesão não altera o teu plano de exames.</p><button class='btn' type='button' data-action='activate'>Activar perfil de afiliado</button></section>";
   }
@@ -43,7 +43,7 @@
       : Math.max(0, Math.min(100, (paidReferrals - 7) / 10 * 100));
     var referrals = dashboard.referrals || [], ledger = dashboard.ledger || [], withdrawals = dashboard.withdrawals || [];
     var totalWithdrawn = withdrawals.filter(x => x.status === "paid").reduce((sum, x) => { var amount = Number(x.net); return sum + (Number.isFinite(amount) ? amount : 0); }, 0);
-    var missingForWithdrawal = Math.max(0, 21 - (Number.isFinite(Number(p.balance)) ? Number(p.balance) : 0));
+    var balanceValue = Number(p.balance), balanceKnown = p.balance !== null && p.balance !== undefined && Number.isFinite(balanceValue);\n    var missingForWithdrawal = balanceKnown ? Math.max(0, 21 - balanceValue) : null;
     var refRows = referrals.map(r => "<tr><td>" + esc(r.id.slice(-7)) + "</td><td>" + esc(formatDate(r.registeredAt)) + "</td><td>" + esc(formatDate(r.firstPaidAt)) + "</td><td><span class='af-status'>" + esc(r.status) + "</span></td></tr>");
     var ledgerRows = ledger.map(x => "<tr><td>" + esc(formatDate(x.createdAt)) + "</td><td>" + esc(x.type === "commission" ? "Comissão" : x.type === "commission_reversal" ? "Reversão" : x.type === "withdrawal_request" ? "Levantamento pedido" : "Ajuste") + "</td><td>" + esc(x.ratePercent ? x.ratePercent + "%" : "—") + "</td><td>" + esc(money(x.amount)) + "</td></tr>");
     var tierRows = (p.tierHistory || []).map(x => "<tr><td>Nível " + esc(x.tier) + "</td><td>" + esc([15,20,25][Number(x.tier)-1] || "—") + "%</td><td>" + esc(formatDate(x.at)) + "</td><td>" + esc(x.paidReferrals || 0) + "</td></tr>");
@@ -101,7 +101,7 @@
     root.querySelector("#af-fee").textContent = money(fee);
     root.querySelector("#af-net").textContent = money(net);
     var button = root.querySelector("#af-withdraw-submit");
-    button.disabled = amount < 21 || amount > (Number.isFinite(Number(profile && profile.balance)) ? Number(profile.balance) : 0);
+    button.disabled = amount < 21 || !profile || profile.balance == null || !Number.isFinite(Number(profile.balance)) || amount > Number(profile.balance);
   }
   async function submitWithdrawal(event) {
     event.preventDefault();
