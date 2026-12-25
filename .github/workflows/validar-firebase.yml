@@ -23,6 +23,8 @@ jobs:
           node --check lib/admin-subscription-finance.js
           node --check lib/adcash-reporting.js
           node --check api/admin/overview.js
+          node --check api/feedback.js
+          node --check server.js
           node --check api/admin/list.js
           node --check api/admin/analytics.js
           node --check lib/admin-analytics.js
@@ -31,6 +33,7 @@ jobs:
           node --check scripts/testar-admin-epay-sync.js
           node --check scripts/testar-admin-list.js
           node --check app.js
+          node --check scripts/testar-definicoes.js
           node --check lib/epay.js
           node --check lib/affiliates.js
           node --check api/affiliates/profile.js
@@ -54,6 +57,8 @@ jobs:
           node --check api/payments/status.js
           node --check lib/sync.js
           node --check api/sync/state.js
+      - name: Testar Definições, Ajuda, feedback e inventário publicitário
+        run: node scripts/testar-definicoes.js
       - name: Testar autorização administrativa exclusiva do proprietário
         run: node scripts/testar-admin-auth.js
       - name: Testar filtros e cálculos financeiros administrativos
