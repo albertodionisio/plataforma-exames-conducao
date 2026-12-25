@@ -146,7 +146,7 @@ assert.ok(guiaNomenclatura.startsWith("# Guia de nomenclatura oficial — ESTRAD
 assert.ok(guiaNomenclatura.includes("nome da avaliação da plataforma ESTRADA-JB"), "O guia deve usar a marca oficial ao definir a nomenclatura");
 assert.ok(guiaNomenclatura.includes("Designação oficial das avaliações: exame/exames"), "O guia deve definir exame/exames como designação oficial");
 assert.ok(guiaNomenclatura.includes("Não usar «teste», «prova» ou «simulado» como nome da avaliação"), "O guia deve distinguir avaliações de testes técnicos");
-assert.match(html, /Algumas opções já funcionam neste dispositivo/);
+assert.match(html, /As informações abaixo reflectem as funções actualmente disponíveis/);
 assert.ok(!html.includes("A preparar"), "Não devem ficar opções antigas sem destino");
 assert.match(ajuda, /<h1>Ajuda e suporte<\/h1>/, "A página de ajuda deve usar o nome oficial Ajuda e suporte");
 assert.match(ajuda, /src="ajuda\.js"/);
