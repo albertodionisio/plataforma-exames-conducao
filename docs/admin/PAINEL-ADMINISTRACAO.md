@@ -409,3 +409,13 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - O intervalo personalizado envia datas UTC para os endpoints protegidos de resumo e analytics; o fim do período é limitado ao momento actual para não pedir dados futuros.
 - A secção Relatórios exporta CSV com indicadores operacionais. A geração protege contra fórmulas de folhas de cálculo iniciadas por `=`, `+`, `-`, `@`, tabulação ou retorno de carro. O ficheiro não inclui nomes, emails, telefones nem UIDs.
 - A exportação e o filtro foram acrescentados ao teste estático da interface. A validação funcional em browser e o CI continuam necessários.
+
+
+## 4.4 Decisão de apresentação financeira do proprietário (25/12/2026)
+- A área **AdCash · Publicidade** mantém integralmente o conceito e os relatórios existentes: ganhos, saldo, impressões, CPM quando disponível, cliques, zonas e dimensões suportadas pela API. Não aplicar a simplificação financeira a este módulo.
+- A **Visão geral** e os módulos **ePay · Recebimentos / Receitas** devem priorizar apenas informação financeira: bruto, taxas reais, líquido real, número de pagamentos confirmados, receita por plano, pagamentos por ano e movimentação do saldo ePay.
+- Períodos suportados nos relatórios financeiros: 24 horas, 7, 15 e 30 dias, ano actual, ano anterior, todo o histórico e intervalo personalizado.
+- A agregação anual utiliza `paidAt` e pagamentos confirmados/activados, com deduplicação por referência/ID. Taxa e líquido por plano/ano só são totais quando todos os pagamentos desse grupo têm os campos reais; não preencher lacunas com estimativas.
+- «Actualizar dados» inicia a sincronização administrativa paginada ePay (`POST /api/admin/epay-sync`), percorre os cursores, actualiza o snapshot de saldo e volta a consultar o resumo. O estado visual deve distinguir a sincronização em curso, conclusão e erro.
+- O painel geral não deve voltar a incluir contagens de utilizadores, exames ou actividade operacional como indicadores principais de receita. Os gráficos gerais ficam limitados a pagamentos e receita.
+- Esta decisão substitui, para a visão geral ePay/Receitas, a lista genérica de indicadores operacionais descrita na secção 5 anterior. Não altera os módulos de gestão de utilizadores, assinaturas e pagamentos, nem o dashboard AdCash.
