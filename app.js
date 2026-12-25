@@ -924,26 +924,26 @@ function pararRelogio() {
       return;
     }
 
-    if (!document.getElementById("estrada-upgrade-banner-styles")) {
+    if (!document.getElementById("estrada-upgrade-banner-styles-v3")) {
       var estilos = document.createElement("style");
-      estilos.id = "estrada-upgrade-banner-styles-v2";
+      estilos.id = "estrada-upgrade-banner-styles-v3";
       estilos.textContent = [
-        ".estrada-upgrade-banner{box-sizing:border-box!important;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:center;width:calc(100% - 28px);max-width:900px;margin:14px auto 0;padding:15px 48px 15px 17px;border:1px solid #e3d8bd;border-radius:15px;background:#fffaf0!important;background-image:none!important;box-shadow:0 3px 12px rgba(20,40,75,.06);color:#192b49;font-family:Arial,sans-serif}",
+        ".estrada-upgrade-banner{box-sizing:border-box!important;position:relative!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:8px 14px!important;align-items:center!important;width:calc(100% - 32px)!important;max-width:760px!important;margin:10px auto 0!important;padding:11px 42px 11px 15px!important;border:1px solid #dce3ec!important;border-radius:12px!important;background:#fff!important;background-image:none!important;box-shadow:0 2px 8px rgba(20,40,75,.045)!important;color:#26364d!important;font-family:Arial,sans-serif!important}",
         ".estrada-upgrade-banner[hidden]{display:none!important}",
-        ".estrada-upgrade-copy{min-width:0}",
-        ".estrada-upgrade-kicker{margin:0 0 4px;color:#8a6b2e;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}",
-        ".estrada-upgrade-title{margin:0 0 4px;color:#14284b;font-size:1rem;font-weight:800;line-height:1.3}",
-        ".estrada-upgrade-description{margin:0;color:#5d6879;font-size:.84rem;line-height:1.45}",
-        ".estrada-upgrade-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 13px;border:0;border-radius:9px;background:#14284b;color:#fff;text-decoration:none;text-align:center;font-size:.82rem;font-weight:800;line-height:1.25}",
-        ".estrada-upgrade-action:hover{background:#24436f}",
-        ".estrada-upgrade-diamond{position:relative;display:inline-block;flex:0 0 22px;width:22px;height:20px;margin:0;color:transparent;font-size:0;line-height:0;text-shadow:none;background:#3b82f6;clip-path:polygon(25% 0,75% 0,100% 35%,50% 100%,0 35%);filter:none;animation:none}",
-        ".estrada-upgrade-diamond:after{content:\"\";position:absolute;left:50%;top:50%;width:8px;height:8px;transform:translate(-50%,-50%);background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}",
-        ".estrada-upgrade-close{position:absolute;top:7px;right:8px;display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#657084;font-size:1.35rem;cursor:pointer}",
-        ".estrada-upgrade-close:hover{background:rgba(20,40,75,.08);color:#14284b}",
-        ".estrada-upgrade-action:focus-visible,.estrada-upgrade-close:focus-visible{outline:3px solid #b8924a;outline-offset:3px}",
-        "@keyframes estrada-diamante-brilho{0%,100%{transform:scale(.94);filter:brightness(.95)}50%{transform:scale(1.16);filter:brightness(1.35)}}",
-        "@media(max-width:560px){.estrada-upgrade-banner{grid-template-columns:minmax(0,1fr);gap:10px;width:calc(100% - 22px);margin-top:10px;padding:13px 42px 14px 14px}.estrada-upgrade-action{justify-self:start;min-height:40px}}",
-        "@media(prefers-reduced-motion:reduce){.estrada-upgrade-diamond{animation:none}}"
+        ".estrada-upgrade-copy{min-width:0!important}",
+        ".estrada-upgrade-kicker{margin:0 0 3px!important;color:#526782!important;font-size:.64rem!important;font-weight:700!important;letter-spacing:.07em!important;text-transform:uppercase!important}",
+        ".estrada-upgrade-kicker:before{content:none!important;display:none!important}",
+        ".estrada-upgrade-title{margin:0 0 3px!important;color:#14284b!important;font-size:.96rem!important;font-weight:800!important;line-height:1.28!important}",
+        ".estrada-upgrade-description{margin:0!important;color:#526174!important;font-size:.82rem!important;line-height:1.4!important}",
+        ".estrada-upgrade-banner .estrada-upgrade-action{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;min-height:36px!important;padding:8px 11px!important;border:1px solid #d8e1ed!important;border-radius:8px!important;background:#f3f6fa!important;background-image:none!important;box-shadow:none!important;color:#18385f!important;text-decoration:none!important;text-align:center!important;font-size:.78rem!important;font-weight:750!important;line-height:1.2!important;white-space:nowrap!important}",
+        ".estrada-upgrade-banner .estrada-upgrade-action:hover{background:#eaf0f7!important}",
+        ".estrada-upgrade-banner .estrada-upgrade-diamond{position:relative!important;display:inline-block!important;flex:0 0 15px!important;width:15px!important;height:14px!important;margin:0!important;overflow:hidden!important;color:transparent!important;font-size:0!important;line-height:0!important;background:#477eb8!important;clip-path:polygon(25% 0,75% 0,100% 35%,50% 100%,0 35%)!important;filter:none!important;animation:none!important}",
+        ".estrada-upgrade-banner .estrada-upgrade-diamond:before{content:none!important}",
+        ".estrada-upgrade-banner .estrada-upgrade-diamond:after{content:\"\"!important;position:absolute!important;left:50%!important;top:50%!important;width:5px!important;height:5px!important;transform:translate(-50%,-50%)!important;background:#fff!important;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)!important}",
+        ".estrada-upgrade-close{position:absolute!important;top:4px!important;right:5px!important;display:grid!important;place-items:center!important;width:28px!important;height:28px!important;border:0!important;border-radius:50%!important;background:transparent!important;color:#66758a!important;font-size:1.2rem!important;cursor:pointer!important}",
+        ".estrada-upgrade-close:hover{background:#edf1f6!important;color:#14284b!important}",
+        ".estrada-upgrade-action:focus-visible,.estrada-upgrade-close:focus-visible{outline:2px solid #477eb8!important;outline-offset:2px!important}",
+        "@media(max-width:560px){.estrada-upgrade-banner{grid-template-columns:minmax(0,1fr)!important;gap:7px!important;width:calc(100% - 24px)!important;margin-top:8px!important;padding:10px 38px 11px 12px!important}.estrada-upgrade-banner .estrada-upgrade-action{justify-self:start!important;white-space:normal!important;min-height:34px!important}}"
       ].join("");
       document.head.appendChild(estilos);
     }
