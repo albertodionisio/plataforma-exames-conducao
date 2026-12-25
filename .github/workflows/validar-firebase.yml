@@ -42,6 +42,7 @@ jobs:
           node --check scripts/testar-afiliados.js
           node --check scripts/testar-afiliados-ui.js
           node --check public/afiliados/signup.js
+          node --check public/afiliados/promo-banner.js
           node --check public/afiliados/app.js
           node --check public/afiliados/admin.js
           node --check lib/email-validation.js
