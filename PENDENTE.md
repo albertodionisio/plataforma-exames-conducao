@@ -181,3 +181,12 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - A tabela de movimentação ePay foi simplificada para data, referência, bruto, taxa, líquido e estado. O dashboard geral removeu métricas operacionais de utilizadores/exames/assinaturas e mantém apenas indicadores e gráficos financeiros.
 - Ficheiros alterados: `app.js`, `lib/admin-metrics.js`, `lib/admin-subscription-finance.js` e testes financeiros/administrativos. O ramo de apresentação e a lógica do módulo AdCash não foram intencionalmente alterados.
 - Critérios ainda pendentes: entrar com a conta proprietária; testar «Actualizar dados» com ePay real; confirmar valores e timestamps. A comparação do código confirmou que o bloco AdCash em `app.js` permaneceu byte-a-byte igual ao anterior. A listagem de variáveis directas do backend Render não mostra `EPAY_SECRET_KEY`; variáveis herdadas de grupos não aparecem nessa listagem, pelo que é necessário confirmar no ambiente/grupo antes da sincronização real. Não declarar dados reais confirmados antes desses testes.
+
+
+## FE-017 — refinamento visual do banner de adesão e diamante
+- Estado: IMPLEMENTAÇÃO NA MAIN — 2026-12-25; deployment Render em curso no commit `458ad57e648e28a5433bbead1fa2186de47d6aea`; CI do fluxo dos exames e Firebase ainda em execução na última verificação.
+- O banner conserva a recomendação por plano: Free → Semanal Básico; Semanal Básico → Semanal Completo; Semanal Completo → Mensal Completo; Mensal Básico → Mensal Completo; Mensal Completo → identificação de plano completo activo.
+- Mantidos botão «Conhecer [plano]», fecho X persistente por utilizador/plano, textos, preços e regras de subscrição. Não foi alterada a lógica de compra nem a elegibilidade dos exames.
+- Criado `public/upgrade-banner.css`, ligado no `index.html`: banner azul-marinho com detalhes dourados, tipografia/hierarquia refinadas, acção com contraste elevado, responsividade e diamante facetado com brilho discreto; respeita `prefers-reduced-motion`.
+- Ajustado o DOM simulado de `scripts/testar-fluxo.js` para cobrir a criação do banner e validar a inclusão do CSS. A falha anterior do teste de fluxo foi reproduzida e o teste passou depois da correcção; a execução completa da suite continua pendente.
+- Pronto quando: deployment Render final LIVE; CI final SUCCESS; validação visual autenticada em telemóvel e computador. A confirmação visual por captura real ainda não foi feita.
