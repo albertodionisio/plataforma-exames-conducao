@@ -301,9 +301,10 @@
     abrirResumo.type = "button";
     abrirResumo.setAttribute("aria-expanded", "false");
     abrirResumo.setAttribute("aria-controls", "assinaturas-resumo-conteudo");
+    abrirResumo.appendChild(elemento("span", "assinaturas-resumo-diamante", "✦"));
     abrirResumo.appendChild(elemento("span", "assinaturas-resumo-toggle-texto", "Resumo dos pacotes"));
     abrirResumo.appendChild(elemento("span", "assinaturas-resumo-toggle-ajuda", "Consultar documentação completa dos planos"));
-    abrirResumo.appendChild(elemento("span", "assinaturas-resumo-seta", "⌄"));
+    abrirResumo.appendChild(elemento("span", "assinaturas-resumo-seta", "V"));
     resumo.appendChild(abrirResumo);
 
     var conteudoResumo = elemento("div", "assinaturas-resumo-conteudo");
