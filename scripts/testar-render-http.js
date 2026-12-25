@@ -27,7 +27,10 @@ async function main() {
       }
 
       const failure = new Error("HTTP " + response.status + " em /healthz: " + responseText.slice(0, 300));
-      if (response.status < 500 && response.status !== 429) throw failure;
+      if (response.status < 500 && response.status !== 429) {
+        lastFailure = failure;
+        break;
+      }
       lastFailure = failure;
     } catch (error) {
       if (error instanceof SyntaxError || error.code === "ERR_ASSERTION") throw error;
