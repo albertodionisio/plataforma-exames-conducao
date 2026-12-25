@@ -48,7 +48,7 @@ epay.json = (res, status, data) => { res.statusCode = status; res.data = data; r
 const handler = require("../api/feedback");
 
 async function call(body, authorization) {
-  const req = { method: "POST", headers: { authorization: authorization || "Bearer valid" }, body: body || {} };
+  const req = { method: "POST", headers: { authorization: authorization === undefined ? "Bearer valid" : authorization }, body: body || {} };
   const res = { statusCode: 200, headers: {}, status(code) { this.statusCode = code; return this; },
     setHeader(name, value) { this.headers[name] = value; return this; }, json(data) { this.data = data; return this; } };
   await handler(req, res);
