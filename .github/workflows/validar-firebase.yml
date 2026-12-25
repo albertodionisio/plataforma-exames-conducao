@@ -24,6 +24,7 @@ jobs:
           node --check lib/adcash-reporting.js
           node --check api/admin/overview.js
           node --check api/feedback.js
+          node --check scripts/testar-feedback.js
           node --check server.js
           node --check api/admin/list.js
           node --check api/admin/analytics.js
@@ -58,7 +59,7 @@ jobs:
           node --check lib/sync.js
           node --check api/sync/state.js
       - name: Testar Definições, Ajuda, feedback e inventário publicitário
-        run: node scripts/testar-definicoes.js
+        run: node scripts/testar-definicoes.js && node scripts/testar-feedback.js
       - name: Testar autorização administrativa exclusiva do proprietário
         run: node scripts/testar-admin-auth.js
       - name: Testar filtros e cálculos financeiros administrativos
