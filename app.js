@@ -1302,7 +1302,7 @@ function pararRelogio() {
         if(adminPeriod==="custom")html+="<div class='admin-custom-period'><label>Desde <input id='admin-epay-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-epay-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-epay-apply-period' type='button'>Aplicar período</button></div>";
         html+="<section class='epay-virtual-card' aria-label='Cartão virtual financeiro ESTRADA-JB'>"+
           "<div class='epay-card-heading'><span>ESTRADA·JB</span><span>ePay <i>·</i> FINANCEIRO</span></div>"+
-          "<div class='epay-card-chip-row'><span class='epay-card-arrow' aria-hidden='true'>⌃</span><span class='epay-card-chip' aria-hidden='true'><i></i><b></b><em></em></span><span class='epay-card-contactless' aria-hidden='true'>)))</span></div>"+
+          "<div class='epay-card-chip-row'><span class='epay-card-arrow' aria-hidden='true'>⌃</span><span class='epay-card-chip' aria-hidden='true'><i></i><b></b><em></em></span><svg class='epay-card-contactless' viewBox='0 0 32 32' aria-hidden='true'><path d='M10 10c4 4 4 8 0 12M16 6c7 7 7 13 0 20M22 2c10 10 10 18 0 28'/></svg></div>"+
           "<div class='epay-card-balance'><span>SALDO DISPONÍVEL</span><strong>"+esc(money(balance.available,balance.currency))+"</strong></div>"+
           "<div class='epay-card-footer'><span><small>CONTA</small><b>ESTRADA-JB</b></span><span><small>SINCRONIZAÇÃO</small><b>"+(balance.syncedAt?esc(dateText(balance.syncedAt)):"A aguardar consulta")+"</b></span></div>"+
           "</section>";
