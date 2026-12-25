@@ -9,6 +9,10 @@ const delayMs = Number(process.env.RENDER_SMOKE_DELAY_MS || 5000);
 
 
 const protectedRoutes = [
+  ["POST", "/api/payments/create"],
+  ["GET", "/api/payments/status"],
+  ["GET", "/api/sync/state"],
+  ["POST", "/api/sync/state"],
   ["POST", "/api/affiliates/attribute"],
   ["GET", "/api/affiliates/dashboard"],
   ["GET", "/api/affiliates/profile"],
