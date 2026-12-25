@@ -128,6 +128,7 @@ assert.match(feedbackLib, /message.length > 2000/);
 assert.match(adminOverview, /source.*feedback/);
 assert.match(appJs, /"reports","feedback"\]\.indexOf\(modulo\)/, "O proprietário deve conseguir abrir o módulo Feedback.");
 assert.match(server, /POST \/api\/admin\/overview/);
+assert.equal(fs.existsSync(path.join(root, "api", "feedback.js")), false, "Feedback deve reutilizar o dispatcher existente, sem nova função Serverless.");
 assert.match(ajudaCss, /\.feedback-form/);
 assert.match(ajudaCss, /@media\(max-width:520px\)/);
 
