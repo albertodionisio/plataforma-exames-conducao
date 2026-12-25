@@ -29,6 +29,7 @@ assert.match(promo, /PROMO_ROUTES/);
 assert.match(promo, /quiz-em-curso/);
 assert.match(promo, /profileState === "active"/);
 assert.doesNotMatch(promo, /setInterval|setTimeout/);
+assert.match(promo, /upgrade\.innerHTML\.trim\(\)/);
 assert.match(panel, /Number\.isFinite\(paidReferrals\)/);
 assert.match(panel, /Number\.isFinite\(amount\).*MT.*"—"/);
 assert.match(promoCss, /max-width:680px/);
