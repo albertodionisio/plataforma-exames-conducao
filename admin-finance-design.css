@@ -1,0 +1,182 @@
+/* Hallmark + Unslop — acabamento dos dashboards ePay e AdCash.
+   Só apresentação: não altera contratos API, cálculos, credenciais ou dados financeiros. */
+.admin-module-view:has(#admin-epay-period),
+.admin-module-view:has(#admin-adcash-period){
+  --finance-ink:#172b43;
+  --finance-muted:#687789;
+  --finance-line:#e2e7eb;
+  --finance-surface:#ffffff;
+  --finance-canvas:#f7f8f7;
+  min-width:0;
+  color:var(--finance-ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+.admin-module-view:has(#admin-epay-period){--finance-accent:#23466d;--finance-accent-soft:#edf2f7;--finance-accent-line:#cbd8e5}
+.admin-module-view:has(#admin-adcash-period){--finance-accent:#35664f;--finance-accent-soft:#edf4ef;--finance-accent-line:#cbded1}
+.admin-module-view:has(#admin-epay-period)>h2:first-child,
+.admin-module-view:has(#admin-adcash-period)>h2:first-child{
+  display:flex;align-items:center;gap:12px;
+  margin:8px 0 20px;padding:0 0 16px;
+  border-bottom:1px solid var(--finance-line);
+  color:var(--finance-ink);font-size:clamp(1.35rem,2.5vw,1.85rem);
+  font-weight:650;letter-spacing:-.045em;line-height:1.15;
+}
+.admin-module-view:has(#admin-epay-period)>h2:first-child:before,
+.admin-module-view:has(#admin-adcash-period)>h2:first-child:before{
+  content:"";display:block;width:5px;height:34px;flex:0 0 5px;
+  border-radius:3px;background:var(--finance-accent);
+}
+.admin-module-view:has(#admin-epay-period)>h2:first-child:after{
+  content:"RECEBIMENTOS";margin-left:auto;color:var(--finance-muted);
+  font-size:.64rem;font-weight:650;letter-spacing:.09em;
+}
+.admin-module-view:has(#admin-adcash-period)>h2:first-child:after{
+  content:"RECEITA PUBLICITÁRIA";margin-left:auto;color:var(--finance-muted);
+  font-size:.64rem;font-weight:650;letter-spacing:.09em;
+}
+.admin-module-view:has(#admin-epay-period) h3,
+.admin-module-view:has(#admin-adcash-period) h3{
+  margin:26px 0 12px;color:var(--finance-ink);
+  font-size:1rem;font-weight:650;letter-spacing:-.02em;
+}
+.admin-module-view:has(#admin-epay-period) .admin-toolbar,
+.admin-module-view:has(#admin-adcash-period) .admin-toolbar{
+  align-items:flex-end;gap:18px;flex-wrap:wrap;
+  margin:0 0 20px;padding:16px 18px;
+  border:1px solid var(--finance-line);border-radius:13px;
+  background:var(--finance-surface);box-shadow:none;
+}
+.admin-module-view:has(#admin-epay-period) .admin-period-label,
+.admin-module-view:has(#admin-adcash-period) .admin-period-label{
+  display:flex;flex-direction:column;align-items:stretch;gap:6px;
+  min-width:min(220px,100%);margin:0;color:var(--finance-muted);
+  font-size:.76rem;font-weight:600;
+}
+.admin-module-view:has(#admin-epay-period) .admin-period-label select,
+.admin-module-view:has(#admin-adcash-period) .admin-period-label select,
+.admin-module-view:has(#admin-epay-period) .admin-custom-period input,
+.admin-module-view:has(#admin-adcash-period) .admin-custom-period input{
+  min-height:43px;border:1px solid var(--finance-line);border-radius:8px;
+  background:#fff;color:var(--finance-ink);font:inherit;font-size:.86rem;
+}
+.admin-module-view:has(#admin-epay-period) .admin-grid,
+.admin-module-view:has(#admin-adcash-period) .admin-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;margin:12px 0 22px;
+}
+.admin-module-view:has(#admin-epay-period) .admin-metric,
+.admin-module-view:has(#admin-adcash-period) .admin-metric{
+  position:relative;min-width:0;min-height:116px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:14px;
+  padding:17px 17px 16px;border:1px solid var(--finance-line);
+  border-radius:12px;background:var(--finance-surface);box-shadow:none;
+  transition:border-color .16s,background-color .16s;
+}
+.admin-module-view:has(#admin-epay-period) .admin-metric:before,
+.admin-module-view:has(#admin-adcash-period) .admin-metric:before{
+  content:"";position:absolute;top:0;left:17px;right:17px;height:2px;
+  border-radius:0 0 2px 2px;background:var(--finance-accent-line);
+}
+.admin-module-view:has(#admin-epay-period) .admin-metric:hover,
+.admin-module-view:has(#admin-adcash-period) .admin-metric:hover{
+  transform:none;border-color:var(--finance-accent-line);background:var(--finance-canvas);box-shadow:none;
+}
+.admin-module-view:has(#admin-epay-period) .admin-metric span,
+.admin-module-view:has(#admin-adcash-period) .admin-metric span{
+  color:var(--finance-muted);font-size:.75rem;font-weight:550;letter-spacing:0;line-height:1.4;
+}
+.admin-module-view:has(#admin-epay-period) .admin-metric strong,
+.admin-module-view:has(#admin-adcash-period) .admin-metric strong{
+  color:var(--finance-ink);font-size:clamp(1.2rem,2vw,1.65rem);
+  font-weight:650;letter-spacing:-.045em;line-height:1.12;
+  font-variant-numeric:tabular-nums;
+}
+.admin-module-view:has(#admin-epay-period) .admin-metric small,
+.admin-module-view:has(#admin-adcash-period) .admin-metric small{
+  color:var(--finance-muted);font-size:.7rem;line-height:1.4;
+}
+.admin-module-view:has(#admin-epay-period) .admin-note,
+.admin-module-view:has(#admin-adcash-period) .admin-note,
+.admin-module-view:has(#admin-epay-period) .admin-empty,
+.admin-module-view:has(#admin-adcash-period) .admin-empty{
+  color:var(--finance-muted);font-size:.8rem;line-height:1.6;
+}
+.admin-module-view:has(#admin-epay-period) .admin-epay-sync,
+.admin-module-view:has(#admin-adcash-period) .admin-epay-sync{
+  align-items:center;gap:16px;margin:18px 0 22px;padding:18px;
+  border:1px solid var(--finance-accent-line);border-radius:12px;
+  background:var(--finance-accent-soft);box-shadow:none;
+}
+.admin-module-view:has(#admin-epay-period) .admin-epay-sync h3,
+.admin-module-view:has(#admin-adcash-period) .admin-epay-sync h3{margin:0 0 5px}
+.admin-module-view:has(#admin-epay-period) .admin-epay-sync .admin-note,
+.admin-module-view:has(#admin-adcash-period) .admin-epay-sync .admin-note{margin:0;padding:0}
+.admin-module-view:has(#admin-epay-period) .btn,
+.admin-module-view:has(#admin-adcash-period) .btn{
+  min-height:42px;padding:9px 15px;border-radius:8px;
+  font:600 .82rem/1.2 Inter,ui-sans-serif,system-ui,sans-serif;
+  transition:background-color .16s,border-color .16s,color .16s;
+}
+.admin-module-view:has(#admin-epay-period) .btn:not(.sec){background:var(--finance-accent);color:#fff}
+.admin-module-view:has(#admin-adcash-period) .btn:not(.sec){background:var(--finance-accent);color:#fff}
+.admin-module-view:has(#admin-epay-period) .btn.sec,
+.admin-module-view:has(#admin-adcash-period) .btn.sec{
+  border:1px solid var(--finance-line);background:#fff;color:var(--finance-ink);
+}
+.admin-module-view:has(#admin-epay-period) .admin-list-tools,
+.admin-module-view:has(#admin-adcash-period) .admin-list-tools{
+  padding:15px;border:1px solid var(--finance-line);border-radius:12px;
+  background:var(--finance-surface);box-shadow:none;
+}
+.admin-module-view:has(#admin-epay-period) .admin-table-wrap,
+.admin-module-view:has(#admin-adcash-period) .admin-table-wrap{
+  overflow:auto;border:1px solid var(--finance-line);border-radius:12px;
+  background:var(--finance-surface);box-shadow:none;
+}
+.admin-module-view:has(#admin-epay-period) .admin-table,
+.admin-module-view:has(#admin-adcash-period) .admin-table{
+  min-width:680px;border-collapse:separate;border-spacing:0;
+  color:var(--finance-ink);font-size:.78rem;
+}
+.admin-module-view:has(#admin-epay-period) .admin-table th,
+.admin-module-view:has(#admin-adcash-period) .admin-table th{
+  padding:12px 14px;border-bottom:1px solid var(--finance-line);
+  background:var(--finance-canvas);color:var(--finance-muted);
+  font-size:.68rem;font-weight:650;letter-spacing:.035em;text-transform:none;
+}
+.admin-module-view:has(#admin-epay-period) .admin-table td,
+.admin-module-view:has(#admin-adcash-period) .admin-table td{
+  padding:12px 14px;border-bottom:1px solid #edf0f1;
+  font-variant-numeric:tabular-nums;
+}
+.admin-module-view:has(#admin-epay-period) .admin-table tbody tr:hover,
+.admin-module-view:has(#admin-adcash-period) .admin-table tbody tr:hover{background:var(--finance-canvas)}
+.admin-module-view:has(#admin-epay-period) .admin-custom-period,
+.admin-module-view:has(#admin-adcash-period) .admin-custom-period{
+  margin:0 0 18px;padding:15px;border:1px solid var(--finance-line);
+  border-radius:12px;background:#fff;
+}
+.admin-module-view:has(#admin-epay-period) .admin-pagination,
+.admin-module-view:has(#admin-adcash-period) .admin-pagination{gap:10px;margin:16px 0}
+.admin-module-view:has(#admin-epay-period) :focus-visible,
+.admin-module-view:has(#admin-adcash-period) :focus-visible{
+  outline:2px solid var(--finance-accent);outline-offset:3px;
+}
+@media(max-width:760px){
+  .admin-module-view:has(#admin-epay-period) .admin-grid,
+  .admin-module-view:has(#admin-adcash-period) .admin-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .admin-module-view:has(#admin-epay-period) .admin-toolbar,
+  .admin-module-view:has(#admin-adcash-period) .admin-toolbar{align-items:stretch;flex-direction:column}
+  .admin-module-view:has(#admin-epay-period) .admin-period-label,
+  .admin-module-view:has(#admin-adcash-period) .admin-period-label{width:100%;min-width:0}
+}
+@media(max-width:380px){
+  .admin-module-view:has(#admin-epay-period) .admin-grid,
+  .admin-module-view:has(#admin-adcash-period) .admin-grid{grid-template-columns:1fr}
+  .admin-module-view:has(#admin-epay-period)>h2:first-child:after,
+  .admin-module-view:has(#admin-adcash-period)>h2:first-child:after{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .admin-module-view:has(#admin-epay-period) *,
+  .admin-module-view:has(#admin-adcash-period) *{transition:none!important;scroll-behavior:auto!important}
+}
