@@ -926,9 +926,9 @@ function pararRelogio() {
 
     if (!document.getElementById("estrada-upgrade-banner-styles")) {
       var estilos = document.createElement("style");
-      estilos.id = "estrada-upgrade-banner-styles";
+      estilos.id = "estrada-upgrade-banner-styles-v2";
       estilos.textContent = [
-        ".estrada-upgrade-banner{box-sizing:border-box;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:center;width:calc(100% - 28px);max-width:900px;margin:14px auto 0;padding:15px 48px 15px 17px;border:1px solid #d9c58e;border-radius:15px;background:linear-gradient(115deg,#fffaf0 0%,#f3f6fb 100%);box-shadow:0 5px 18px rgba(20,40,75,.08);color:#192b49;font-family:Arial,sans-serif}",
+        ".estrada-upgrade-banner{box-sizing:border-box!important;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:center;width:calc(100% - 28px);max-width:900px;margin:14px auto 0;padding:15px 48px 15px 17px;border:1px solid #e3d8bd;border-radius:15px;background:#fffaf0!important;background-image:none!important;box-shadow:0 3px 12px rgba(20,40,75,.06);color:#192b49;font-family:Arial,sans-serif}",
         ".estrada-upgrade-banner[hidden]{display:none!important}",
         ".estrada-upgrade-copy{min-width:0}",
         ".estrada-upgrade-kicker{margin:0 0 4px;color:#8a6b2e;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}",
@@ -936,7 +936,8 @@ function pararRelogio() {
         ".estrada-upgrade-description{margin:0;color:#5d6879;font-size:.84rem;line-height:1.45}",
         ".estrada-upgrade-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 13px;border:0;border-radius:9px;background:#14284b;color:#fff;text-decoration:none;text-align:center;font-size:.82rem;font-weight:800;line-height:1.25}",
         ".estrada-upgrade-action:hover{background:#24436f}",
-        ".estrada-upgrade-diamond{display:inline-block;color:#f4d477;font-size:1.2rem;line-height:1;text-shadow:0 0 5px rgba(255,214,111,.9),0 0 12px rgba(255,190,64,.75);animation:estrada-diamante-brilho 1.8s ease-in-out infinite}",
+        ".estrada-upgrade-diamond{position:relative;display:inline-block;flex:0 0 22px;width:22px;height:20px;margin:0;color:transparent;font-size:0;line-height:0;text-shadow:none;background:#3b82f6;clip-path:polygon(25% 0,75% 0,100% 35%,50% 100%,0 35%);filter:none;animation:none}",
+        ".estrada-upgrade-diamond:after{content:\"\";position:absolute;left:50%;top:50%;width:8px;height:8px;transform:translate(-50%,-50%);background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}",
         ".estrada-upgrade-close{position:absolute;top:7px;right:8px;display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#657084;font-size:1.35rem;cursor:pointer}",
         ".estrada-upgrade-close:hover{background:rgba(20,40,75,.08);color:#14284b}",
         ".estrada-upgrade-action:focus-visible,.estrada-upgrade-close:focus-visible{outline:3px solid #b8924a;outline-offset:3px}",
