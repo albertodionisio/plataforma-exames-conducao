@@ -57,7 +57,7 @@
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | 2026-12-24. |
 | GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário | **EM CURSO | PENDENTE.md | — |
 | GER-049 | Transversal / fase por mapear | Resiliência do SDK Firebase no Android instalado | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
-| GER-050 | Transversal / fase por mapear | recuperação do cartão virtual ePay e evolução do dashboard de recebimentos | EM CURSO | PENDENTE.md | 2026-12-25 14:40 +02:00. |
+| GER-050 | Transversal / fase por mapear | recuperação do cartão virtual ePay e evolução do dashboard de recebimentos | EM CURSO | PENDENTE.md | 2026-12-25 14:43 +02:00. |
 
 ## Próxima acção indicada no plano
 
