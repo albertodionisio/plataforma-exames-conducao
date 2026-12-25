@@ -236,7 +236,8 @@
   transform:rotate(180deg);
 }
 .admin-module-view:has(#admin-epay-period) .epay-card-contactless{
-  color:#d7b66e;font-size:25px;line-height:1;letter-spacing:-.12em;
+  display:block;width:31px;height:31px;overflow:visible;
+  fill:none;stroke:#d7b66e;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;
   transform:rotate(180deg);opacity:.95;
 }
 .admin-module-view:has(#admin-epay-period) .epay-card-balance{
