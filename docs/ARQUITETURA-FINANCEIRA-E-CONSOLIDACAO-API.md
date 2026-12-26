@@ -240,7 +240,7 @@ Não confundir valor de checkout iniciado com receita recebida. O dashboard oper
 
 ### 10.5 Dashboard de afiliados e comissões
 
-Manter a área de afiliados e os controlos administrativos associados, com visão financeira de comissões geradas, reversões, saldos, pedidos de levantamento, estado de pagamento e histórico. Comissões não são receita publicitária nem devem ser somadas às vendas brutas. Respeitar as regras já aprovadas: comissão apenas na primeira compra paga, níveis permanentes, reversão quando aplicável e mínimo de levantamento de 21 MT.
+Manter a área de afiliados e os controlos administrativos associados, com visão financeira de comissões geradas, reversões, saldos, pedidos de levantamento, estado de pagamento e histórico. Comissões não são receita publicitária nem devem ser somadas às vendas brutas. Respeitar as regras já aprovadas: comissão apenas na primeira compra paga, níveis permanentes, reversão quando aplicável e mínimo de levantamento de 225 MT.
 
 ### 10.6 Central Financeira — navegação e separação de dados
 
