@@ -1661,7 +1661,7 @@ function pararRelogio() {
     app.innerHTML = "<h1>" + esc(A.slogan) + "</h1>" +
       "<p>Acede a " + esc(A.totalExames) + " exames, cada um com " +
       esc(A.perguntasPorExame) + " perguntas.</p>" +
-      "<p><a class='btn' href='/?ir=exames#/exames'>Ver exames</a> " +
+      "<p><a class='btn' href='#/exames'>Ver exames</a> " +
       "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult;
 
   }
