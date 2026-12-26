@@ -44,6 +44,7 @@ jobs:
           node --check api/affiliates/withdrawal.js
           node --check api/admin/affiliates/withdrawal.js
           node --check scripts/testar-admin-affiliate-finance.js
+          node --check scripts/testar-adcash-placements.js
           node --check api/admin/affiliates/reverse.js
           node --check scripts/testar-afiliados.js
           node --check scripts/testar-afiliados-ui.js
@@ -70,6 +71,8 @@ jobs:
         run: node scripts/testar-admin-subscription-finance.js
       - name: Testar ledger e resumo financeiro dos afiliados
         run: node scripts/testar-admin-affiliate-finance.js
+      - name: Testar posições e elegibilidade AdCash
+        run: node scripts/testar-adcash-placements.js
       - name: Testar integração da interface do dashboard de assinaturas
         run: node scripts/testar-admin-subscription-ui.js
       - name: Testar integração da interface do dashboard ePay
