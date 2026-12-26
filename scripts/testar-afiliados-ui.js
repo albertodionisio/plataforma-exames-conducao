@@ -50,6 +50,7 @@ assert.match(panel, /\/api\/affiliates\/withdrawal/);
 assert.match(panel, /Mínimo: 255 MT/i);
 assert.match(panel, /min='255'/);
 assert.match(panel, /af-level-card/);
+assert.match(panel, /renderInactive[\s\S]*Nível 1[\s\S]*15%[\s\S]*Nível 2[\s\S]*20%[\s\S]*Nível 3[\s\S]*25%/, "Os três cartões de comissão devem aparecer antes da adesão ao programa.");
 assert.match(panel, /Como funciona\?/);
 assert.match(panel, /Taxa: 21%/);
 assert.match(panel, /Percurso dos níveis/);
