@@ -930,7 +930,7 @@ function pararRelogio() {
       container.className = "estrada-upgrade-banner";
       container.hidden = true;
       container.setAttribute("aria-label", "Sugestão de plano ESTRADA-JB");
-      app.insertAdjacentElement("afterend", container);
+      app.insertAdjacentElement("beforebegin", container);
     }
 
     if (!authReady || !subscriptionReady || rotasPermitidas.indexOf(hashRota) === -1) {
