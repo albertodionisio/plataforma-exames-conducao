@@ -79,8 +79,8 @@ module.exports = async function adminOverview(req, res) {
       usersRef.where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(period.start)).where("paidAt", "<", new Date(period.end)).get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(previous.end)).get(),
-      paymentsRef.where("status", "==", "pending").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
-      paymentsRef.where("status", "==", "failed").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
+      paymentsRef.where("status", "==", "pending").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
+      paymentsRef.where("status", "==", "failed").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
       paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(period.start)).where("refundedAt", "<", new Date(period.end)).get(),
       paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(previous.start)).where("refundedAt", "<", new Date(previous.end)).get(),
       historyRef.get(),
@@ -94,6 +94,8 @@ module.exports = async function adminOverview(req, res) {
     const previousRevenue = metrics.revenue(previousPayments);
     const currentRefunds = metrics.refunds(currentRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
     const previousRefunds = metrics.refunds(previousRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
+    const commercialPending = pendingSnap.docs.filter(doc => doc.data().commercialClass === "commercial").length;
+    const commercialFailed = failedSnap.docs.filter(doc => doc.data().commercialClass === "commercial").length;
     const currentSubscriptionRevenue = subscriptionFinance.aggregate(currentPayments);
     const previousSubscriptionRevenue = subscriptionFinance.aggregate(previousPayments);
     const examAttempts = [];
@@ -116,8 +118,10 @@ module.exports = async function adminOverview(req, res) {
       exams: { attemptsInPeriod: examAttempts.length, source: "exam_attempts.items", historyRetention: "máximo 20 resultados por utilizador" },
       subscriptions: { activeNow: activeSubscriptionsSnap.data().count },
       payments: { confirmedTransactions: currentRevenue.transactions,
-        pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count,
-        refundedTransactions: currentRefunds.transactions },
+        pendingCreatedInPeriod: commercialPending, failedCreatedInPeriod: commercialFailed,
+        refundedTransactions: currentRefunds.transactions,
+        unclassifiedPaidTransactions: currentRevenue.unclassifiedTransactions,
+        testPaidTransactions: currentRevenue.testTransactions },
       refunds: {
         currency: currentRefunds.currency, transactions: currentRefunds.transactions,
         gross: currentRefunds.gross, grossCents: currentRefunds.grossCents,
@@ -151,7 +155,8 @@ module.exports = async function adminOverview(req, res) {
       limitations: ["Utilizadores activos não são medidos; o indicador disponível é utilizadores com tentativas no período.",
         "O histórico de exames conserva no máximo 20 resultados por utilizador.",
         "Taxas e valores líquidos só são apresentados quando recebidos e guardados a partir da ePay; transacções antigas sem estes campos ficam por reconciliar.",
-        "O saldo ePay apresentado corresponde à última consulta autenticada e não é um saldo bancário independente."]
+        "O saldo ePay apresentado corresponde à última consulta autenticada e não é um saldo bancário independente.",
+        "Receitas comerciais incluem apenas pagamentos Live de planos com preço validado e subscrição activada; Sandbox, valores divergentes e registos antigos sem classificação ficam excluídos e são assinalados para reconciliação."]
     };
     if (newUsersSnap.size > 0) result.users.newRegistrations = newUsersSnap.size;
     return epay.json(res, 200, result);
