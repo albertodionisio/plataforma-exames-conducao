@@ -73,18 +73,17 @@ module.exports = async function adminOverview(req, res) {
     const historyRef = db.collection("exam_attempts").where("kind", "==", "history");
 
     const [newUsersSnap, totalUsersSnap, currentPaymentsSnap, previousPaymentsSnap,
-      pendingSnap, failedSnap, currentRefundsSnap, previousRefundsSnap,
+      pendingSnap, failedSnap, refundsSnap,
       historySnap, activeSubscriptionsSnap, epayBalanceSnap] = await Promise.all([
       usersRef.where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
       usersRef.where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(period.start)).where("paidAt", "<", new Date(period.end)).get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(previous.end)).get(),
-      paymentsRef.where("status", "==", "pending").where("commercialClass", "==", "commercial")
-        .where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
-      paymentsRef.where("status", "==", "failed").where("commercialClass", "==", "commercial")
-        .where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
-      paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(period.start)).where("refundedAt", "<", new Date(period.end)).get(),
-      paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(previous.start)).where("refundedAt", "<", new Date(previous.end)).get(),
+      paymentsRef.where("status", "==", "pending").where("createdAt", ">=", new Date(period.start))
+        .where("createdAt", "<", new Date(period.end)).limit(5000).get(),
+      paymentsRef.where("status", "==", "failed").where("createdAt", ">=", new Date(period.start))
+        .where("createdAt", "<", new Date(period.end)).limit(5000).get(),
+      paymentsRef.where("status", "==", "refunded").limit(5000).get(),
       historyRef.get(),
       db.collection("subscriptions").where("status", "==", "active").count().get(),
       db.collection("admin_financial_snapshots").doc("epay_balance").get()
@@ -94,8 +93,15 @@ module.exports = async function adminOverview(req, res) {
     const previousPayments = previousPaymentsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
     const currentRevenue = metrics.revenue(currentPayments);
     const previousRevenue = metrics.revenue(previousPayments);
-    const currentRefunds = metrics.refunds(currentRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
-    const previousRefunds = metrics.refunds(previousRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
+    const refundRows = refundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+    const inRange = (row, start, end) => {
+      const at = millis(row.refundedAt);
+      return at !== null && at >= start && at < end;
+    };
+    const currentRefunds = metrics.refunds(refundRows.filter(row => inRange(row, period.start, period.end)));
+    const previousRefunds = metrics.refunds(refundRows.filter(row => inRange(row, previous.start, previous.end)));
+    const commercialPending = pendingSnap.docs.filter(doc => doc.data().commercialClass === "commercial").length;
+    const commercialFailed = failedSnap.docs.filter(doc => doc.data().commercialClass === "commercial").length;
 
     const currentSubscriptionRevenue = subscriptionFinance.aggregate(currentPayments);
     const previousSubscriptionRevenue = subscriptionFinance.aggregate(previousPayments);
@@ -119,7 +125,9 @@ module.exports = async function adminOverview(req, res) {
       exams: { attemptsInPeriod: examAttempts.length, source: "exam_attempts.items", historyRetention: "máximo 20 resultados por utilizador" },
       subscriptions: { activeNow: activeSubscriptionsSnap.data().count },
       payments: { confirmedTransactions: currentRevenue.transactions,
-        pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count,
+        pendingCreatedInPeriod: commercialPending, failedCreatedInPeriod: commercialFailed,
+        pendingLimited: pendingSnap.size >= 5000, failedLimited: failedSnap.size >= 5000,
+        refundsLimited: refundsSnap.size >= 5000,
         refundedTransactions: currentRefunds.transactions,
         unclassifiedPaidTransactions: currentRevenue.unclassifiedTransactions,
         testPaidTransactions: currentRevenue.testTransactions },
@@ -158,6 +166,11 @@ module.exports = async function adminOverview(req, res) {
         "Taxas e valores líquidos só são apresentados quando recebidos e guardados a partir da ePay; transacções antigas sem estes campos ficam por reconciliar.",
         "O saldo ePay apresentado corresponde à última consulta autenticada e não é um saldo bancário independente.",
         "Receitas comerciais incluem apenas pagamentos Live de planos com preço validado e subscrição activada; Sandbox, valores divergentes e registos antigos sem classificação ficam excluídos e são assinalados para reconciliação."]
+    };
+    result.coverage = {
+      pendingLimited: pendingSnap.size >= 5000,
+      failedLimited: failedSnap.size >= 5000,
+      refundsLimited: refundsSnap.size >= 5000
     };
     if (newUsersSnap.size > 0) result.users.newRegistrations = newUsersSnap.size;
     return epay.json(res, 200, result);
