@@ -40,7 +40,7 @@ assert.equal(result.users.comparison.previous, 3);
 assert.equal(result.users.comparison.percentage, -33.33);
 assert.equal(sum(result.subscriptions.series), 1, "a série de assinaturas só deve contar pagamentos que activaram uma subscrição");
 assert.equal(result.subscriptions.comparison.previous, 2, "as renovações pagas e activadas no período anterior também contam");
-assert.equal(sum(result.payments.series), 4, "a série de pagamentos deve contar apenas pagamentos comerciais confirmados");
+assert.equal(sum(result.payments.series), 3, "a série de pagamentos deve contar apenas pagamentos comerciais confirmados em MZN");
 assert.equal(sum(result.revenue.series), 100, "a série de receita deve excluir pagamentos não activados e noutra moeda");
 assert.notEqual(sum(result.subscriptions.series), sum(result.payments.series), "assinaturas e pagamentos não devem ser gráficos duplicados");
 assert.equal(sum(result.revenue.series), 100, "a receita deve somar apenas pagamentos comerciais activados");
