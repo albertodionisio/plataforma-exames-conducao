@@ -166,7 +166,6 @@
         "</section>";
       if (window.ESTRADA_ADS) {
         window.ESTRADA_ADS.mount(app);
-        window.ESTRADA_ADS.runInPagePush("quiz-sinais");
       }
       var select = app.querySelector("#quiz-categoria");
       if (estado && select && lista.some(function (c) { return c.id === estado.categoria; })) select.value = estado.categoria;
