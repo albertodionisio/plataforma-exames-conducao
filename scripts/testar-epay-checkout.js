@@ -106,6 +106,7 @@ function seed(key, planCode, status, updatedAt) {
   assert.equal(saved1.uid, "uid-from-token", "o beneficiário deve vir do token, não do corpo");
   assert.equal(saved1.accountUid, "uid-from-token");
   assert.equal(saved1.providerEnvironment, "sandbox");
+  assert.equal(saved1.commercialClass, "test", "checkouts Sandbox devem ser classificados como testes");
   assert.equal(providerCalls.length, 1);
   assert.equal(providerCalls[0].headers["Idempotency-Key"], id1);
   assert.equal(providerCalls[0].body.external_reference, "estrada_" + id1);
