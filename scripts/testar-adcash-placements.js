@@ -52,9 +52,10 @@ assert.ok(index.includes("public/ads/adcash.js") && index.includes("public/ads/a
 assert.ok(app.includes('adSlotHTML("catalogo-superior")') && app.includes('adSlotHTML("catalogo-inferior")'));
 assert.ok(app.includes('adSlotHTML("resultado-exame-inferior")') && app.includes('adSlotHTML("revisao-entre-perguntas")'));
 assert.ok(quiz.includes('html("quiz-configuracao-inferior")') && quiz.includes('html("quiz-resultado-inferior")'));
-assert.ok(quiz.includes('runInPagePush("quiz-sinais")'));
+assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"), "manter a zona In-Page Push identificada sem adivinhar o seu método de execução");
+assert.ok(!source.includes("runInPagePush"), "não executar um método de In-Page Push sem a etiqueta oficial verificada");
 assert.ok(plans.includes('html("planos-entre-semanal-mensal")'));
 assert.ok(source.includes('aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id })'));
-assert.ok(source.includes('aclib.runInPagePush({ zoneId: zoneId })'));
+
 assert.ok(!source.includes("AdSense") && !source.includes("AdMob"));
 console.log("testar-adcash-placements: OK — 15 posições, política por plano, zonas configuráveis e sem placeholders.");
