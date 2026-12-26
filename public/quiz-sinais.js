@@ -150,6 +150,7 @@
       }).join("");
       app.innerHTML =
         "<section class='quiz-sinais'>" +
+          (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-sinais-superior") : "") +
           "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>TREINO DE SINALIZAÇÃO</p><div class='quiz-cabecalho-topo'><h1>Quiz de Sinais</h1>" + controloSomHTML() + "</div>" +
           "<p>Escolhe uma categoria e identifica o significado dos sinais. Podes treinar com ou sem limite de tempo.</p></header>" +
           "<div class='quiz-cartao quiz-configuracao'>" +
@@ -159,9 +160,14 @@
             "<label for='quiz-temporizador'>Tempo por pergunta</label>" +
             "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Sem limite de tempo</option><option value='30'>30 segundos</option></select>" +
             "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Iniciar quiz</button>" +
+            (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-configuracao-inferior") : "") +
           "</div>" +
           (mensagem ? "<p class='quiz-erro' role='alert'>" + escapar(mensagem) + "</p>" : "") +
         "</section>";
+      if (window.ESTRADA_ADS) {
+        window.ESTRADA_ADS.mount(app);
+        window.ESTRADA_ADS.runInPagePush("quiz-sinais");
+      }
       var select = app.querySelector("#quiz-categoria");
       if (estado && select && lista.some(function (c) { return c.id === estado.categoria; })) select.value = estado.categoria;
       actualizarTotal(app, lista);
@@ -302,7 +308,9 @@
         "<button type='button' class='btn quiz-iniciar' data-quiz-acao='repetir'>Repetir categoria</button>" +
         "<button type='button' class='btn sec quiz-secundario' data-quiz-acao='categorias'>Escolher outra categoria</button>" +
         "<a class='quiz-voltar' href='#/exames'>Voltar à plataforma</a>" +
+        (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-resultado-inferior") : "") +
       "</section>";
+    if (window.ESTRADA_ADS) window.ESTRADA_ADS.mount(app);
   }
 
   function ligarEventos(app) {
