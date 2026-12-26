@@ -65,7 +65,12 @@ const paymentSource = fs.readFileSync(require.resolve("../lib/epay"), "utf8");
 const createSource = fs.readFileSync(require.resolve("../api/payments/create"), "utf8");
 assert.ok(paymentSource.includes('db.collection("subscriptions").doc(accountUid)'), "a assinatura deve ser gravada no UID da conta iniciadora");
 assert.ok(createSource.includes("uid: user.uid, accountUid: user.uid"), "o UID da conta deve ser fixado antes do checkout");
-assert.ok(createSource.includes("providerEnvironment: lib.epayEnvironment()"), "cada transacção deve registar se nasceu em Sandbox ou Live");
+assert.ok(createSource.includes("providerEnvironment,") && createSource.includes("commercialClassification"), "cada transacção deve guardar ambiente e classe comercial no checkout");
+assert.ok(createSource.includes("commercialClassifiedAt"), "a classificação comercial deve ter timestamp de auditoria");
+assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"50.00",providerEnvironment:"live"}).commercialClass,"commercial");
+assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"50.00",providerEnvironment:"sandbox"}).commercialClass,"test");
+assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"1.00",providerEnvironment:"live"}).commercialClass,"unclassified");
+assert.equal(lib.commercialClassForTransaction({planCode:"unknown",amount:"50.00",providerEnvironment:"live"}).commercialClass,"unclassified");
 assert.ok(paymentSource.includes('providerEnvironment: current.providerEnvironment || "legacy_unknown"'), "a subscrição deve conservar a origem do pagamento e identificar registos antigos sem origem");
 assert.doesNotMatch(paymentSource, /payment\\.phone|payer\\.phone|customer\\.phone/, "o telefone do pagador não pode determinar a conta beneficiária");
 
