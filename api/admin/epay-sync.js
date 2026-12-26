@@ -65,7 +65,6 @@ module.exports = async function adminEpaySync(req, res) {
           const update = {
             provider: "epay",
             providerPaymentId: String(payment.id),
-            providerEnvironment: epay.epayEnvironment(),
             paymentType: payment.payment_type || null
           };
           if (payment.status === "paid" && payment.paid_at) {
