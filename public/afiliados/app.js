@@ -147,7 +147,17 @@
     } catch (error) { notice(error.message, true); }
   }
   function showLogin() {
-    root.innerHTML = "<div class='af-header'><h1>Programa de afiliados</h1><a class='btn sec' href='/'>Voltar</a></div><section class='card'><p>Inicia sessão na tua conta ESTRADA-JB para acederes ao painel de afiliado.</p><a class='btn' href='/#/entrar'>Entrar na conta</a></section>";
+    // Manter a escala pública de comissões visível mesmo sem sessão iniciada.
+    renderInactive();
+    var activateButton = root.querySelector("[data-action='activate']");
+    if (activateButton) {
+      var activationSection = activateButton.closest("section");
+      if (activationSection) activationSection.remove();
+    }
+    var loginSection = document.createElement("section");
+    loginSection.className = "card";
+    loginSection.innerHTML = "<p>Inicia sessão na tua conta ESTRADA-JB para aderires ao programa e acederes ao teu painel de afiliado.</p><a class='btn' href='/#/entrar'>Entrar na conta</a>";
+    root.appendChild(loginSection);
   }
   root.addEventListener("click", function (event) {
     if (event.target && event.target.getAttribute("data-action") === "activate") activate();
