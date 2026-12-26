@@ -134,7 +134,7 @@ async function main() {
   const blockedDb = new FakeDb();
   blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: 50000, totalEarnedCents: 50000 });
   const blockedRequest = await affiliates.requestWithdrawal(blockedDb, "blockedOwner", {
-    amount: "225", method: "mpesa", phone: "841234567"
+    amount: "255", method: "mpesa", phone: "841234567"
   }, admin);
   blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: -750, totalEarnedCents: 5000 });
   const blockedApproval = await affiliates.reviewWithdrawal(blockedDb, blockedRequest.id, "approve", admin).then(() => false, error => error.status === 409);
