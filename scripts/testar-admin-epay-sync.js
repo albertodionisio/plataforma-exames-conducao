@@ -16,7 +16,7 @@ assert.match(sync, /nextCursor/, "deve devolver o cursor para continuar a sincro
 assert.match(sync, /limit=100/, "cada pedido deve processar apenas um lote limitado");
 assert.match(sync, /applyProviderPayment\(db, payment\)/, "deve reconciliar o pagamento com a assinatura");
 assert.match(sync, /providerPaymentId: String\(payment\.id\)/, "deve guardar o ID ePay mesmo quando a transacção já estava activada");
-assert.doesNotMatch(sync, /providerEnvironment:\\s*epay\\.epayEnvironment\\(\\)/, "a sincronização não pode substituir o ambiente original pelo ambiente da chave actual");
+assert.doesNotMatch(sync, /providerEnvironment:\s*epay\.epayEnvironment\(\)/, "a sincronização não pode substituir o ambiente original pelo ambiente da chave actual");
 assert.match(sync, /txIdFromReference/, "deve associar pela referência ESTRADA-JB");
 assert.match(sync, /providerFee = fee/, "deve guardar a taxa real");
 assert.match(sync, /providerNetAmount = net/, "deve guardar o líquido real");
