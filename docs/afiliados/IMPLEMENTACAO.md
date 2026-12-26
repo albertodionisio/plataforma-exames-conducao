@@ -11,7 +11,7 @@ Implementação progressiva em curso. Esta documentação descreve o código int
 - Cada UID indicado só conta uma vez. Renovações não geram comissão nem contam para progressão.
 - Os níveis alcançados são permanentes. Uma reversão de comissão não apaga a progressão histórica.
 - Reembolso/cancelamento da primeira compra cria um movimento negativo idempotente no ledger.
-- Levantamento mínimo: 255 MT. Taxa: 21% sobre o valor pedido. O líquido é calculado antes da confirmação.
+- Levantamento mínimo: 225 MT. Taxa: 21% sobre o valor pedido. O líquido é calculado antes da confirmação.
 - Carteiras aceites: M-Pesa e e-Mola.
 - Levantamentos são pedidos, revistos e transferidos manualmente pelo proprietário. O sistema não envia dinheiro automaticamente.
 
