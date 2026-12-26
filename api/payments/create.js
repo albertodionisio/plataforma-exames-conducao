@@ -15,6 +15,10 @@ module.exports = async function createPayment(req, res) {
 
     // A mesma conta + chave do cliente produz sempre a mesma transacção e referência.
     const requestId = lib.checkoutTransactionId(user.uid, idempotencyKey);
+    const providerEnvironment = lib.epayEnvironment();
+    const commercialClassification = lib.commercialClassForTransaction({
+      planCode: body.planCode, amount: plan.amount.toFixed(2), providerEnvironment
+    });
     const db = lib.getDb();
     paymentRef = db.collection("payment_transactions").doc(requestId);
     const externalReference = "estrada_" + requestId;
@@ -47,7 +51,8 @@ module.exports = async function createPayment(req, res) {
         // A conta destinatária é fixada antes do checkout; o pagador pode ser terceiro.
         uid: user.uid, accountUid: user.uid, planCode: body.planCode, planName: plan.name, exams: plan.exams,
         amount: plan.amount.toFixed(2), currency: "MZN", durationDays: plan.days, graceDays: plan.graceDays,
-        status: "creating", provider: "epay", providerEnvironment: lib.epayEnvironment(),
+        status: "creating", provider: "epay", providerEnvironment,
+        ...commercialClassification, commercialClassifiedAt: lib.serverTimestamp(),
         externalReference, idempotencyKey,
         createdAt: lib.serverTimestamp(), updatedAt: lib.serverTimestamp()
       });
