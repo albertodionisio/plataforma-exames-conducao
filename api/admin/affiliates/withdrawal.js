@@ -17,12 +17,10 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
     if (req.method === "GET") {
       const period = metrics.parsePeriod(req.query || {});
       const start = new Date(period.start), end = new Date(period.end);
-      const [snap, commissionSnap, reversalSnap, withdrawalFinanceSnap] = await Promise.all([
+      const [snap, ledgerSnap, withdrawalFinanceSnap] = await Promise.all([
         db.collection("affiliate_withdrawals").orderBy("createdAt", "desc").limit(100).get(),
-        db.collection("affiliate_ledger").where("type", "==", "commission")
-          .where("createdAt", ">=", start).where("createdAt", "<", end).limit(1000).get(),
-        db.collection("affiliate_ledger").where("type", "==", "commission_reversal")
-          .where("createdAt", ">=", start).where("createdAt", "<", end).limit(1000).get(),
+        db.collection("affiliate_ledger").where("createdAt", ">=", start)
+          .where("createdAt", "<", end).limit(1000).get(),
         db.collection("affiliate_withdrawals").where("createdAt", ">=", start)
           .where("createdAt", "<", end).limit(1000).get()
       ]);
@@ -32,12 +30,11 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
           fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
           method: d.method, phone: d.phone, status: d.status, createdAt: iso(d.createdAt) };
       });
-      const ledger = commissionSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }))
-        .concat(reversalSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
+      const ledger = ledgerSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
       const withdrawals = withdrawalFinanceSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
       const finance = affiliateFinance.buildAffiliateFinance(ledger, withdrawals, {
-        commissionsComplete: commissionSnap.size < 1000,
-        reversalsComplete: reversalSnap.size < 1000,
+        commissionsComplete: ledgerSnap.size < 1000,
+        reversalsComplete: ledgerSnap.size < 1000,
         withdrawalsComplete: withdrawalFinanceSnap.size < 1000
       });
       return epay.json(res, 200, {
