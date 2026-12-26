@@ -19,11 +19,18 @@ module.exports = async function adminAnalytics(req, res) {
         .where("createdAt", ">=", new Date(previous.start)).where("createdAt", "<", new Date(period.end)).limit(5000).get()
     ]);
     const users = usersSnap.docs.map(document => document.data()).filter(Boolean);
-    const payments = paymentsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
-    const refunds = refundsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
-    const attempts = attemptsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
+    const allPayments = paymentsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
+    const allRefunds = refundsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
+    const allAttempts = attemptsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
+    const payments = allPayments.filter(payment => payment.commercialClass === "commercial");
+    const refunds = allRefunds.filter(payment => payment.commercialClass === "commercial");
+    const attempts = allAttempts.filter(payment => payment.commercialClass === "commercial");
     const result = analytics.buildAnalytics(users, payments, period, refunds, attempts);
-    result.coverage = { paymentAttemptsLimited: attemptsSnap.size >= 5000 };
+    result.coverage = {
+      paymentAttemptsLimited: attemptsSnap.size >= 5000,
+      unclassifiedPaymentAttempts: allAttempts.filter(payment => !payment.commercialClass || payment.commercialClass === "unclassified").length,
+      testPaymentAttempts: allAttempts.filter(payment => payment.commercialClass === "test").length
+    };
     return epay.json(res, 200, result);
   } catch (error) {
     console.error("Falha nas séries administrativas:", error && error.message);
