@@ -93,30 +93,12 @@
     if (!root || !config.enabled) return;
     Array.prototype.forEach.call(root.querySelectorAll("[data-adcash-slot]"), render);
   }
-  function runInPagePush(routeKey) {
-    var zoneId = String(config.zones && config.zones.quizInPagePush || "").trim();
-    var plan = planCode();
-    if (!config.enabled || !zoneId || !["free", "weekly_basic", "weekly_full"].includes(plan)) return Promise.resolve(false);
-    var key = String(routeKey || "quiz");
-    if (pushRoutes[key]) return Promise.resolve(false);
-    pushRoutes[key] = true;
-    return loadLibrary().then(function (aclib) {
-      if (!aclib || typeof aclib.runInPagePush !== "function") {
-        throw new Error("A função runInPagePush não está disponível; zona não executada.");
-      }
-      aclib.runInPagePush({ zoneId: zoneId });
-      return true;
-    }).catch(function (error) {
-      if (window.console && console.warn) console.warn("AdCash In-Page Push:", error.message);
-      return false;
-    });
-  }
+
 
   window.ESTRADA_ADS = {
     slots: slots,
     html: html,
     mount: mount,
-    runInPagePush: runInPagePush,
     setPlanProvider: function (provider) {
       if (typeof provider === "function") planProvider = provider;
     }
