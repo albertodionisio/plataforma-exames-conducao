@@ -1,0 +1,22 @@
+.adcash-slot {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 100%;
+  min-height: 0;
+  margin: 18px auto;
+  overflow: hidden;
+  opacity: 0;
+}
+.adcash-slot--loaded {
+  opacity: 1;
+}
+.adcash-slot iframe,
+.adcash-slot img,
+.adcash-slot object,
+.adcash-slot embed {
+  display: block;
+  max-width: 100%;
+  border: 0;
+}
