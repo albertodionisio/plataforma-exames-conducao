@@ -24,7 +24,9 @@ const protectedRoutes = [
   ["POST", "/api/admin/affiliates/withdrawal"],
   ["GET", "/api/admin/overview"],
   ["GET", "/api/admin/analytics"],
-  ["GET", "/api/admin/list?resource=users"]
+  ["GET", "/api/admin/list?resource=users"],
+  ["POST", "/api/admin/epay-sync"],
+  ["POST", "/api/admin/overview?source=feedback"]
 ];
 
 async function verifyCors(baseUrl) {
@@ -90,7 +92,7 @@ async function main() {
         assert.equal(body.service, "estrada-jb-api", "Health check respondeu com serviço inesperado.");
         await verifyCors(baseUrl);
         await verifyProtectedRoutes(baseUrl);
-        console.log("Render HTTP smoke test: /healthz e as rotas protegidas de afiliados e administração responderam correctamente.");
+        console.log("Render HTTP smoke test: /healthz, CORS e todas as rotas protegidas de pagamentos, sincronização, afiliados e administração responderam correctamente.");
         return;
       }
 
