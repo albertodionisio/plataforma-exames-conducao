@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  var PROMO_ROUTES = ["/exames", "/quiz-sinais", "/resultado", "/rever"];
+  var PROMO_ROUTES = ["/exames", "/quiz-sinais", "/resultado", "/rever", "/planos"];
   var CATALOG_ROUTE = "/exames";
   var root = document.getElementById("app");
   var banner = null;
@@ -62,15 +62,21 @@
     var upgrade = document.getElementById("estrada-banner-upgrade");
     var show = allowed() && currentUser !== undefined;
     if (route() === CATALOG_ROUTE && !hasSavedSlot()) saveSlot();
-    var affiliateEligible = !currentUser || profileState === "inactive";
-    if (currentUser && profileState !== "inactive" && profileState !== "active") affiliateEligible = false;
+    var plansRoute = route() === "/planos";
+    var affiliateEligible = !currentUser || profileState === "inactive" ||
+      (plansRoute && profileState === "active");
+    if (currentUser && profileState !== "inactive" &&
+        !(plansRoute && profileState === "active")) affiliateEligible = false;
     if (currentUser && profileState === "active") {
       currentSlot = "upgrade";
       saveSlot();
     }
-    var showAffiliate = show && currentSlot === "affiliate" && affiliateEligible;
+    // Em Planos, o convite de afiliados é obrigatório e substitui o upgrade,
+    // inclusive para quem já aderiu ao programa (atalho para o seu centro).
+    var showAffiliate = show && affiliateEligible &&
+      (plansRoute || currentSlot === "affiliate");
     if (upgrade) {
-      if (!show || showAffiliate) upgrade.hidden = true;
+      if (!show || plansRoute || showAffiliate) upgrade.hidden = true;
       else if (upgrade.innerHTML.trim()) {
         // Se o perfil não puder ser confirmado, nunca mostrar o convite de
         // afiliado: manter a recomendação de plano que app.js já calculou.
