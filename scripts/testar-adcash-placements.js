@@ -1,0 +1,60 @@
+"use strict";
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+
+const source = fs.readFileSync("public/ads/adcash.js", "utf8");
+const sandbox = {
+  window: { ESTRADA_ADS_CONFIG: { enabled: true, zones: {
+    catalogTop: "zone-top", catalogBottom250: "zone-catalog-250",
+    quizBottom250: "zone-quiz-250", quizSigns: "zone-signs",
+    quizInPagePush: "zone-push"
+  } } },
+  document: {}
+};
+vm.runInNewContext(source, sandbox);
+const ads = sandbox.window.ESTRADA_ADS;
+assert.ok(ads, "a API AdCash deve ser publicada");
+assert.equal(Object.keys(ads.slots).length, 15, "manter as 15 posições inventariadas");
+const counts = {};
+Object.keys(ads.slots).forEach(function (id) {
+  ads.slots[id].plans.forEach(function (plan) { counts[plan] = (counts[plan] || 0) + 1; });
+});
+assert.equal(counts.free, 15);
+assert.equal(counts.weekly_basic, 9);
+assert.equal(counts.weekly_full, 6);
+assert.equal(counts.monthly_basic, 3);
+assert.equal(counts.monthly_full, undefined);
+
+ads.setPlanProvider(function () { return "free"; });
+assert.ok(ads.html("catalogo-superior").includes("estrada-ad-catalogo-superior"));
+assert.ok(ads.html("catalogo-inferior").includes("250x250"));
+ads.setPlanProvider(function () { return "monthly_full"; });
+assert.equal(ads.html("catalogo-superior"), "", "Mensal Completo não deve criar qualquer contentor publicitário");
+assert.equal(ads.html("quiz-configuracao-inferior"), "");
+ads.setPlanProvider(function () { return "monthly_basic"; });
+assert.ok(ads.html("catalogo-superior"), "Mensal Básico mantém apenas as posições autorizadas");
+assert.equal(ads.html("catalogo-inferior"), "", "Mensal Básico não recebe a posição inferior do catálogo");
+assert.equal(ads.html("planos-superior"), "", "sem zona confirmada não deve existir contentor vazio");
+sandbox.window.ESTRADA_ADS_CONFIG.enabled = false;
+assert.equal(ads.html("catalogo-superior"), "", "desactivar publicidade remove o contentor");
+
+const build = fs.readFileSync("scripts/build-api-config.js", "utf8");
+const index = fs.readFileSync("index.html", "utf8");
+const app = fs.readFileSync("app.js", "utf8");
+const quiz = fs.readFileSync("public/quiz-sinais.js", "utf8");
+const plans = fs.readFileSync("public/assinaturas/planos.js", "utf8");
+assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_728X90"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_INFERIOR_250X250"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"));
+assert.ok(index.includes("public/ads/adcash.js") && index.includes("public/ads/adcash.css"));
+assert.ok(app.includes('adSlotHTML("catalogo-superior")') && app.includes('adSlotHTML("catalogo-inferior")'));
+assert.ok(app.includes('adSlotHTML("resultado-exame-inferior")') && app.includes('adSlotHTML("revisao-entre-perguntas")'));
+assert.ok(quiz.includes('html("quiz-configuracao-inferior")') && quiz.includes('html("quiz-resultado-inferior")'));
+assert.ok(quiz.includes('runInPagePush("quiz-sinais")'));
+assert.ok(plans.includes('html("planos-entre-semanal-mensal")'));
+assert.ok(source.includes('aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id })'));
+assert.ok(source.includes('aclib.runInPagePush({ zoneId: zoneId })'));
+assert.ok(!source.includes("AdSense") && !source.includes("AdMob"));
+console.log("testar-adcash-placements: OK — 15 posições, política por plano, zonas configuráveis e sem placeholders.");
