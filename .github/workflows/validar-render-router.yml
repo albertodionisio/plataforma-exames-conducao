@@ -5,8 +5,7 @@ on:
     branches: [main]
     paths:
       - "server.js"
-      - "api/affiliates/**"
-      - "api/admin/affiliates/**"
+      - "api/**"
       - "scripts/testar-render-router.js"
       - "scripts/testar-render-http.js"
       - ".github/workflows/validar-render-router.yml"
@@ -25,7 +24,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Validar rotas do servidor Render
+      - name: Validar todas as rotas e módulos do servidor Render
         run: node scripts/testar-render-router.js
-      - name: Confirmar health endpoint público do Render
+      - name: Confirmar health endpoint, CORS e autenticação do Render
         run: node scripts/testar-render-http.js
