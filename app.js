@@ -906,6 +906,21 @@ function pararRelogio() {
     return codigo;
   }
 
+  function planoParaAnuncios() {
+    if (authUser && !subscriptionReady) return "unknown";
+    return planoVigenteParaBanner();
+  }
+  if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.setPlanProvider === "function")
+    window.ESTRADA_ADS.setPlanProvider(planoParaAnuncios);
+  function adSlotHTML(id) {
+    return window.ESTRADA_ADS && typeof window.ESTRADA_ADS.html === "function"
+      ? window.ESTRADA_ADS.html(id) : "";
+  }
+  function montarAnuncios(root) {
+    if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.mount === "function")
+      window.ESTRADA_ADS.mount(root || app);
+  }
+
   function renderizarBannerUpgradeEstrada(hashRota) {
     var rotasPermitidas = ["/", "/exames", "/quiz-sinais", "/resultado", "/rever"];
     var container = document.getElementById("estrada-banner-upgrade");
@@ -1652,7 +1667,8 @@ function pararRelogio() {
   }
   function catalogo() {
     var html = "<h1>Exames</h1><p>Os " + esc(A.gratuitos) +
-      " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p><div class='grelha'>";
+      " primeiros exames são gratuitos. Os Exames 4–25 exigem um plano Básico ou Completo; os Exames 26–51 exigem um plano Completo.</p>" +
+      adSlotHTML("catalogo-superior") + "<div class='grelha'>";
     for (var n = 1; n <= Number(A.totalExames || 0); n++) {
       var pronto = Array.isArray(EX[n]), livre = pronto && temAcesso(n);
       var aVerificar = pronto && authUser && !subscriptionReady && n > Number(A.gratuitos || 0);
@@ -1663,13 +1679,19 @@ function pararRelogio() {
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
+      if (n === 25) html += adSlotHTML("catalogo-entre-exames");
     }
-    app.innerHTML = html + "</div>";
+    app.innerHTML = html + "</div>" + adSlotHTML("catalogo-inferior");
+    montarAnuncios();
   }
   function planos() {
-    app.innerHTML = "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>";
-    if (typeof window.renderizarPlanosEstrada === "function") window.renderizarPlanosEstrada();
-    else app.innerHTML = "<h1>Planos</h1><div class='aviso'>Não foi possível carregar os planos.</div>";
+    app.innerHTML = adSlotHTML("planos-superior") +
+      "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>" +
+      adSlotHTML("planos-inferior");
+    if (typeof window.renderizarPlanosEstrada === "function") {
+      window.renderizarPlanosEstrada();
+      montarAnuncios();
+    } else app.innerHTML = "<h1>Planos</h1><div class='aviso'>Não foi possível carregar os planos.</div>";
   }
 
   var pdfJsCarregamento = null;
@@ -1739,11 +1761,13 @@ function pararRelogio() {
             "<svg viewBox='0 0 24 24' aria-hidden='true' focusable='false'><path d='M12 3v12m-5-5 5 5 5-5M4 19v2h16v-2'/></svg>" +
           "</button>" +
         "</header>" +
+        adSlotHTML(ficheiro === "sinais.pdf" ? "sinais-transito-cabecalho" : "codigo-estrada-cabecalho") +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
         
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
         "<noscript>É necessário activar JavaScript para visualizar este documento.</noscript>" +
       "</section>";
+    montarAnuncios();
     // GER-031: os Sinais são mostrados como imagens leves (69 páginas WebP, carregadas à medida
     // que se desce), sem processar o PDF no telemóvel. Se as imagens falharem, recorre ao PDF.js.
     if (ficheiro === "sinais.pdf") renderizarPaginasSinais(caminho);
@@ -2100,8 +2124,9 @@ function pararRelogio() {
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    h += acoesResultado(r.n, false);
+    h += acoesResultado(r.n, false) + adSlotHTML("resultado-exame-inferior");
     app.innerHTML = h;
+    montarAnuncios();
   }
   function acoesResultado(numeroExame, revisao) {
     var classe = revisao ? "acoes-resultado acoes-revisao" : "acoes-resultado";
@@ -2116,7 +2141,7 @@ function pararRelogio() {
   function rever() {
     if (estado === null) restaurarUltimo();
     if (!estado || !estado.res) return resultado();
-    var h = acoesResultado(estado.n, true) +
+    var h = adSlotHTML("revisao-exame-superior") + acoesResultado(estado.n, true) +
       "<h1>Revisão do exame " + estado.n + "</h1>" +
       "<p>Consulta as tuas respostas, a resposta correcta e a explicação de cada pergunta.</p>";
     estado.Q.forEach(function (q, i) {
@@ -2136,9 +2161,11 @@ function pararRelogio() {
       h += "</ol><p class='explicacao-revisao'>" + (sel === null ? "<b>Não respondida.</b> " :
         (acertou ? "<b>Resposta correcta.</b> " : "<b>Resposta incorrecta.</b> ")) +
         esc(q.explicacao) + "</p></article>";
+      if (i === 11) h += adSlotHTML("revisao-entre-perguntas");
     });
-    h += acoesResultado(estado.n, true);
+    h += acoesResultado(estado.n, true) + adSlotHTML("revisao-exame-inferior");
     app.innerHTML = h;
+    montarAnuncios();
   }
   app.addEventListener("submit", terminarAutenticacao);
   // O botão Sair é renderizado em #conta-utilizador, fora de #app.
