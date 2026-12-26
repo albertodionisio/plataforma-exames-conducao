@@ -27,7 +27,13 @@
   }
   function money(value) { if (value === null || value === undefined || value === "") return "—"; var amount = Number(value); return Number.isFinite(amount) ? amount.toLocaleString("pt-MZ", {minimumFractionDigits:2,maximumFractionDigits:2}) + " MT" : "—"; }
   function renderInactive() {
-    root.innerHTML = "<div class='af-header'><h1>Programa de afiliados</h1><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div><section class='card'><p>Partilha o teu código de convite, acompanha as primeiras assinaturas pagas e recebe comissões de acordo com o teu nível.</p><p class='af-muted'>A adesão não altera o teu plano de exames.</p><button class='btn' type='button' data-action='activate'>Activar perfil de afiliado</button></section>";
+    root.innerHTML = "<div class='af-header'><h1>Programa de afiliados</h1><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div>" +
+      "<section class='af-levels' aria-label='Níveis e comissões'>" +
+      "<article class='af-level-card is-current'><span class='af-level-kicker'>Nível 1</span><strong class='af-level-rate'>15%</strong><span class='af-level-caption'>Comissão inicial</span><small>Taxa aplicada às primeiras 7 assinaturas pagas indicadas.</small><span class='af-level-state'>Nível de entrada</span></article>" +
+      "<article class='af-level-card'><span class='af-level-kicker'>Nível 2</span><strong class='af-level-rate'>20%</strong><span class='af-level-caption'>Comissão intermédia</span><small>Alcançado após 7 primeiras assinaturas pagas; aplica-se a partir da 8.ª.</small><span class='af-level-state'>Próximo nível</span></article>" +
+      "<article class='af-level-card'><span class='af-level-kicker'>Nível 3</span><strong class='af-level-rate'>25%</strong><span class='af-level-caption'>Comissão máxima</span><small>Alcançado após 17 primeiras assinaturas pagas; aplica-se a partir da 18.ª.</small><span class='af-level-state'>Nível máximo</span></article>" +
+      "</section>" +
+      "<section class='card'><p>Partilha o teu código de convite, acompanha as primeiras assinaturas pagas e recebe comissões de acordo com o teu nível.</p><p class='af-muted'>A adesão não altera o teu plano de exames.</p><button class='btn' type='button' data-action='activate'>Activar perfil de afiliado</button></section>";
   }
   function table(headers, rows, empty) {
     if (!rows.length) return "<p class='af-muted'>" + esc(empty) + "</p>";
