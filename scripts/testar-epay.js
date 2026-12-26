@@ -67,8 +67,9 @@ assert.ok(paymentSource.includes('db.collection("subscriptions").doc(accountUid)
 assert.ok(createSource.includes("uid: user.uid, accountUid: user.uid"), "o UID da conta deve ser fixado antes do checkout");
 assert.ok(createSource.includes("providerEnvironment,") && createSource.includes("commercialClassification"), "cada transacção deve guardar ambiente e classe comercial no checkout");
 assert.ok(createSource.includes("commercialClassifiedAt"), "a classificação comercial deve ter timestamp de auditoria");
-assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"50.00",providerEnvironment:"live"}).commercialClass,"commercial");
-assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"50.00",providerEnvironment:"sandbox"}).commercialClass,"test");
+assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"2.00",providerEnvironment:"live"}).commercialClass,"commercial");
+assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"50.00",providerEnvironment:"live"}).commercialClass,"unclassified");
+assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"2.00",providerEnvironment:"sandbox"}).commercialClass,"test");
 assert.equal(lib.commercialClassForTransaction({planCode:"weekly_basic",amount:"1.00",providerEnvironment:"live"}).commercialClass,"unclassified");
 assert.equal(lib.commercialClassForTransaction({planCode:"unknown",amount:"50.00",providerEnvironment:"live"}).commercialClass,"unclassified");
 assert.ok(paymentSource.includes('providerEnvironment: current.providerEnvironment || "legacy_unknown"'), "a subscrição deve conservar a origem do pagamento e identificar registos antigos sem origem");
@@ -91,11 +92,11 @@ assert.ok(frontendSource.includes("function estadoDaAssinatura(assinatura, uid)"
 assert.ok(frontendSource.includes('"Mudar para " + nomeDestino'), "os cartões devem apresentar a acção de mudança quando existe plano activo");
 assert.ok(frontendSource.includes('acao.textContent = estado === "EM CARÊNCIA" ? "Plano em carência" : "Plano activo"'), "o cartão do plano activo deve indicar o seu estado");
 assert.deepEqual(Object.keys(lib.PLANS).sort(), ["monthly_basic","monthly_full","weekly_basic","weekly_full"].sort());
-assert.equal(lib.PLANS.weekly_basic.amount, 50, "O Semanal Básico deve cobrar o preço normal de 50 MT");
+assert.equal(lib.PLANS.weekly_basic.amount, 2, "O Semanal Básico deve cobrar temporariamente 2 MT durante o teste");
 assert.equal(lib.PLANS.weekly_basic.days, 7, "O Semanal Básico mantém os sete dias de validade");
 assert.equal(lib.PLANS.weekly_basic.exams, 25, "O Semanal Básico mantém o acesso aos Exames 1–25");
 const configSource = fs.readFileSync(require.resolve("../config.js"), "utf8");
-assert.match(configSource, /nome: "Semanal Básico", preco: "50 MT", validade: "7 dias", exames: "25"/,
+assert.match(configSource, /nome: "Semanal Básico", preco: "2 MT", validade: "7 dias", exames: "25"/,
   "o preço público apresentado deve corresponder ao valor cobrado no servidor");
 assert.equal(lib.PLANS.weekly_full.amount, 80);
 assert.equal(lib.PLANS.monthly_basic.amount, 80);
