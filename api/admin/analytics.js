@@ -11,13 +11,20 @@ module.exports = async function adminAnalytics(req, res) {
     const period = metrics.parsePeriod(req.query || {});
     const previous = { start: period.start - period.duration, end: period.start };
     const db = epay.getDb();
-    const [usersSnap, paymentsSnap] = await Promise.all([
+    const [usersSnap, paymentsSnap, refundsSnap, attemptsSnap] = await Promise.all([
       db.collection("users").where("createdAt", ">=", new Date(previous.start)).where("createdAt", "<", new Date(period.end)).get(),
-      db.collection("payment_transactions").where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(period.end)).get()
+      db.collection("payment_transactions").where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(period.end)).get(),
+      db.collection("payment_transactions").where("status", "==", "refunded").where("refundedAt", ">=", new Date(previous.start)).where("refundedAt", "<", new Date(period.end)).get(),
+      db.collection("payment_transactions").where("status", "in", ["paid", "failed", "cancelled", "refunded"])
+        .where("createdAt", ">=", new Date(previous.start)).where("createdAt", "<", new Date(period.end)).limit(5000).get()
     ]);
     const users = usersSnap.docs.map(document => document.data()).filter(Boolean);
     const payments = paymentsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
-    return epay.json(res, 200, analytics.buildAnalytics(users, payments, period));
+    const refunds = refundsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
+    const attempts = attemptsSnap.docs.map(document => ({ id: document.id, ...document.data() })).filter(Boolean);
+    const result = analytics.buildAnalytics(users, payments, period, refunds, attempts);
+    result.coverage = { paymentAttemptsLimited: attemptsSnap.size >= 5000 };
+    return epay.json(res, 200, result);
   } catch (error) {
     console.error("Falha nas séries administrativas:", error && error.message);
     return epay.json(res, epay.safeError(error), {
