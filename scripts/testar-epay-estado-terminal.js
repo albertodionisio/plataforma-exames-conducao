@@ -123,6 +123,25 @@ const db = {
   assert.equal(documents.get(key).subscriptionActivated, false);
   assert.equal(writes.length, 0);
 
+  // Cancelamento mantém estado próprio; um reembolso posterior promove-o
+  // sem repetir qualquer reversão já processada.
+  const id2 = "123e4567-e89b-42d3-a456-426614174001";
+  const key2 = "payment_transactions/" + id2;
+  documents.set(key2, { ...base, providerPaymentId: "provider-2", status: "paid", subscriptionActivated: false });
+  const cancellation = await lib.applyProviderPayment(db, {
+    id: "provider-2", external_reference: "estrada_" + id2,
+    amount: "150.00", currency: "MZN", status: "cancelled"
+  });
+  assert.equal(cancellation.status, "cancelled");
+  assert.ok(documents.get(key2).cancelledAt);
+  assert.equal(documents.get(key2).refundedAt, undefined);
+  const refundAfterCancellation = await lib.applyProviderPayment(db, {
+    id: "provider-2", external_reference: "estrada_" + id2,
+    amount: "150.00", currency: "MZN", status: "refunded"
+  });
+  assert.equal(refundAfterCancellation.status, "refunded");
+  assert.ok(documents.get(key2).refundedAt);
+
   console.log("testar-epay-estado-terminal: OK");
 })().catch(error => {
   console.error(error);
