@@ -14,7 +14,7 @@ module.exports = async function adminAnalytics(req, res) {
     const [usersSnap, paymentsSnap, refundsSnap, attemptsSnap] = await Promise.all([
       db.collection("users").where("createdAt", ">=", new Date(previous.start)).where("createdAt", "<", new Date(period.end)).get(),
       db.collection("payment_transactions").where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(period.end)).get(),
-      db.collection("payment_transactions").where("status", "==", "refunded").where("refundedAt", ">=", new Date(previous.start)).where("refundedAt", "<", new Date(period.end)).get(),
+      db.collection("payment_transactions").where("status", "==", "refunded").limit(5000).get(),
       db.collection("payment_transactions").where("status", "in", ["paid", "failed", "cancelled", "refunded"])
         .where("createdAt", ">=", new Date(previous.start)).where("createdAt", "<", new Date(period.end)).limit(5000).get()
     ]);
@@ -28,6 +28,7 @@ module.exports = async function adminAnalytics(req, res) {
     const result = analytics.buildAnalytics(users, payments, period, refunds, attempts);
     result.coverage = {
       paymentAttemptsLimited: attemptsSnap.size >= 5000,
+      refundsLimited: refundsSnap.size >= 5000,
       unclassifiedPaymentAttempts: allAttempts.filter(payment => !payment.commercialClass || payment.commercialClass === "unclassified").length,
       testPaymentAttempts: allAttempts.filter(payment => payment.commercialClass === "test").length
     };
