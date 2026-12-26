@@ -1123,7 +1123,7 @@ function pararRelogio() {
       }
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, sr=d.subscriptionRevenue||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div class='admin-title-group'><p class='admin-kicker'><span class='admin-status-dot'></span> ESTRADA-JB <span class='admin-kicker-divider'>/</span> ÁREA DO PROPRIETÁRIO</p><h1>Painel de Administração</h1><p class='admin-subtitle'>Centro de controlo da plataforma · indicadores, actividade e gestão</p></div><a class='admin-exit' href='#/exames'><span aria-hidden='true'>←</span> Sair do painel</a></header>";
-      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"],["feedback","Feedback","✉"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
+      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["finance-center","Central Financeira","¤"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"],["feedback","Feedback","✉"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
       html+="<div id='admin-overview-content' "+(adminModule==="overview"?"":"hidden")+">";
       html+="<div class='admin-toolbar'><div class='admin-toolbar-copy'><span class='admin-toolbar-label'>PERÍODO DE ANÁLISE</span><span class='admin-toolbar-hint'>Actualiza os indicadores apresentados</span></div><label class='admin-period-label'><span>Período</span><select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='year'>Este ano</option><option value='all'>Todo o histórico</option><option value='lastYear'>Ano anterior</option><option value='custom'>Intervalo personalizado</option></select></label><button class='btn' id='admin-epay-sync' type='button'>Actualizar dados</button><span id='admin-overview-refresh-result' class='admin-note' role='status' aria-live='polite'>"+esc(adminEpaySyncNotice)+"</span></div>";
       if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
@@ -1196,6 +1196,83 @@ function pararRelogio() {
   }
   function carregarModuloAdmin(token, resetar) {
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
+    if(adminModule==="finance-center"){
+      function readFinanceJson(url){
+        return fetch(apiUrl(url),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+          .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});});
+      }
+      function localFinanceDate(date){return date.getFullYear()+"-"+String(date.getMonth()+1).padStart(2,"0")+"-"+String(date.getDate()).padStart(2,"0");}
+      var adcashEnd=localFinanceDate(new Date()),adcashStartDate=new Date();
+      adcashStartDate.setDate(adcashStartDate.getDate()-6);
+      var adcashStart=localFinanceDate(adcashStartDate);
+      var adcashUrl="/api/admin/overview?source=adcash&start_date="+encodeURIComponent(adcashStart)+
+        "&end_date="+encodeURIComponent(adcashEnd)+"&group_by=date,zone&limit=100&offset=0";
+      destino.innerHTML="<h2>Central Financeira</h2><p class='admin-note'>A consolidar os dados financeiros por origem, sem misturar moedas nem contar reservas como pagamentos.</p><p class='admin-note'>A consultar ePay, comissões de afiliados e relatórios AdCash...</p>";
+      Promise.all([
+        readFinanceJson(queryPeriodoAdmin("/api/admin/overview")),
+        readFinanceJson(queryPeriodoAdmin("/api/admin/affiliates/withdrawal")),
+        readFinanceJson(adcashUrl).catch(function(error){return {ok:false,data:{error:error.message||"AdCash indisponível."}};})
+      ]).then(function(results){
+        if(!results[0].ok)throw new Error(results[0].data.error||"Não foi possível consultar a receita de assinaturas.");
+        if(!results[1].ok)throw new Error(results[1].data.error||"Não foi possível consultar os movimentos de afiliados.");
+        var overview=results[0].data||{},affiliate=results[1].data||{},finance=affiliate.finance||{};
+        var revenue=overview.subscriptionRevenue||{},commissions=finance.commissions||{},withdrawals=finance.withdrawals||{};
+        var adcashResult=results[2],ads=adcashResult.ok?adcashResult.data||{}:{},report=ads.report||{},adTotals=report.totals||{},balance=ads.balance||{};
+        function mt(value){return value==null?"Por reconciliar":String(value)+" MT";}
+        function count(value){return Number(value||0).toLocaleString("pt-PT");}
+        function card(label,value,detail){return "<article class='admin-metric'><span>"+label+"</span><strong>"+esc(value)+"</strong>"+(detail?"<small>"+esc(detail)+"</small>":"")+"</article>";}
+        var html="<div class='admin-toolbar'><label class='admin-period-label'><span>Período financeiro</span><select id='admin-finance-period'>"+
+          "<option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='year'>Este ano</option><option value='all'>Todo o histórico</option><option value='lastYear'>Ano anterior</option><option value='custom'>Intervalo personalizado</option></select></label>"+
+          "<button class='btn sec' id='admin-finance-refresh' type='button'>Actualizar resumo</button></div>";
+        if(adminPeriod==="custom")html+="<div class='admin-custom-period'><label>Desde <input id='admin-finance-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-finance-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-finance-apply' type='button'>Aplicar período</button></div>";
+        html+="<h3>Assinaturas · ePay · MZN</h3><div class='admin-grid'>"+
+          card("Receita bruta confirmada",mt(revenue.gross),count(revenue.transactions)+" pagamentos confirmados")+
+          card("Taxas ePay registadas",mt(revenue.fee))+
+          card("Recebimento líquido real",mt(revenue.net))+
+          card("Pagamentos associados",count(revenue.transactions),"Apenas pagamentos confirmados")+"</div>";
+        if(revenue.fee==null||revenue.net==null)html+="<p class='admin-note'>Existem pagamentos sem taxa ou líquido devolvido pela ePay. Os totais incompletos permanecem por reconciliar; não são estimados.</p>";
+        html+="<h3>Afiliados · comissões e levantamentos · MZN</h3><div class='admin-grid'>"+
+          card("Comissões geradas",mt(commissions.gross))+
+          card("Comissões revertidas",mt(commissions.reversed))+
+          card("Comissões líquidas",mt(commissions.net),"Geradas menos reversões idempotentes")+
+          card("Levantamentos pendentes",mt(withdrawals.pending&&withdrawals.pending.amount),count(withdrawals.pending&&withdrawals.pending.count)+" pedidos")+
+          card("Levantamentos aprovados",mt(withdrawals.approved&&withdrawals.approved.amount),count(withdrawals.approved&&withdrawals.approved.count)+" pedidos")+
+          card("Levantamentos pagos",mt(withdrawals.paid&&withdrawals.paid.amount),count(withdrawals.paid&&withdrawals.paid.count)+" pedidos · líquido pago "+mt(withdrawals.paid&&withdrawals.paid.net))+"</div>";
+        if(commissions.complete===false||!finance.coverage||finance.coverage.withdrawalsComplete===false)html+="<p class='admin-note'>A consulta de movimentos de afiliados atingiu o limite de registos. Os totais estão identificados como incompletos e não devem ser tratados como totais históricos.</p>";
+        html+="<p class='admin-note'>Os levantamentos pendentes e aprovados são reservas/pedidos, não saídas pagas. O montante pago é apresentado separadamente e não volta a ser subtraído às comissões líquidas.</p>";
+        html+="<h3>Publicidade · AdCash · últimos 7 dias</h3>";
+        if(adcashResult.ok){
+          var currency=report.currency||balance.currency||"moeda não indicada";
+          html+="<div class='admin-grid'>"+
+            card("Ganhos reportados",adTotals.earnings==null?"Não disponível":String(adTotals.earnings)+" "+currency,"Relatório AdCash · "+adcashStart+" a "+adcashEnd)+
+            card("Impressões",adTotals.impressions==null?"Não disponível":count(adTotals.impressions))+
+            card("Cliques",adTotals.clicks==null?"Não disponível":count(adTotals.clicks))+
+            card("Saldo AdCash",balance.amount==null?"Não disponível":String(balance.amount)+" "+(balance.currency||currency))+"</div>";
+          html+="<p class='admin-note'>Os ganhos AdCash são reportados pelo fornecedor e mantêm a moeda original. Não são somados à receita ePay em MZN.</p>";
+        }else{
+          html+="<p class='admin-note' role='status'>Relatório AdCash indisponível nesta consulta: "+esc(ads.error||"sem resposta do fornecedor")+". Os indicadores publicitários continuam disponíveis no separador próprio quando a API responder.</p>";
+        }
+        html+="<h3>Levantamentos móveis · PawaPay</h3><p class='admin-note'>Não existe integração PawaPay activa/configurada nesta versão. Não são apresentados saldos, custos ou transferências fictícias; a activação depende de elegibilidade comercial, contrato e credenciais do fornecedor.</p>";
+        html+="<div class='admin-toolbar'><button class='btn sec' type='button' data-action='admin-module' data-module='subscription-finance'>Abrir receitas de assinaturas</button><button class='btn sec' type='button' data-action='admin-module' data-module='epay-receipts'>Abrir ePay · Recebimentos</button><button class='btn sec' type='button' data-action='admin-module' data-module='adcash'>Abrir AdCash · Publicidade</button></div>";
+        html+="<p class='admin-note'>Resumo consultado em "+esc(new Date().toLocaleString("pt-PT"))+". As secções de origem mantêm os detalhes, filtros e exportações próprios.</p>";
+        destino.innerHTML=html;
+        var periodSelect=destino.querySelector("#admin-finance-period");
+        if(periodSelect){periodSelect.value=adminPeriod;periodSelect.addEventListener("change",function(){
+          adminPeriod=this.value;
+          if(adminPeriod==="custom"&&(!adminPeriodFrom||!adminPeriodTo)){var today=new Date(),from=new Date(today.getTime()-29*86400000);adminPeriodFrom=from.toISOString().slice(0,10);adminPeriodTo=today.toISOString().slice(0,10);}
+          carregarPainelAdmin();
+        });}
+        var apply=destino.querySelector("#admin-finance-apply");
+        if(apply)apply.addEventListener("click",function(){
+          var from=destino.querySelector("#admin-finance-from").value,to=destino.querySelector("#admin-finance-to").value;
+          if(!from||!to||from>to){apply.insertAdjacentHTML("afterend","<span class='admin-note' role='alert'>Indica um intervalo válido.</span>");return;}
+          adminPeriodFrom=from;adminPeriodTo=to;carregarPainelAdmin();
+        });
+        var refresh=destino.querySelector("#admin-finance-refresh");
+        if(refresh)refresh.addEventListener("click",function(){carregarModuloAdmin(token,true);});
+      }).catch(function(error){destino.innerHTML="<h2>Central Financeira</h2><p class='admin-empty' role='alert'>"+esc(error.message||"Não foi possível consultar a Central Financeira.")+"</p>";});
+      return;
+    }
     if(adminModule==="feedback"){
       destino.innerHTML="<h2>Feedback dos utilizadores</h2><p class='admin-note'>Mensagens enviadas através da página Ajuda e suporte. Os registos são privados e visíveis apenas ao proprietário.</p><p class='admin-note'>A consultar mensagens…</p>";
       fetch(apiUrl("/api/admin/overview?source=feedback"),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
@@ -2078,7 +2155,7 @@ function pararRelogio() {
     if (acao === "auth-google") { entrarComGoogle(); return; }
     if (acao === "admin-module") {
       var modulo = alvo.getAttribute("data-module");
-      if (["overview","users","subscriptions","subscription-finance","epay-receipts","adcash","payments","reports","feedback"].indexOf(modulo) !== -1) {
+      if (["overview","finance-center","users","subscriptions","subscription-finance","epay-receipts","adcash","payments","reports","feedback"].indexOf(modulo) !== -1) {
         adminModule = modulo;
         adminListFilters = {search:"",status:"",plan:"",from:"",to:""};
         carregarPainelAdmin();
