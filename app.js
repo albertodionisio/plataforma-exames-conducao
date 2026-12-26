@@ -1066,6 +1066,7 @@ function pararRelogio() {
       alvo.innerHTML=html||"<p class='admin-empty'>Ainda não existem dados suficientes para desenhar os gráficos.</p>";
       if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
       if(d.coverage&&d.coverage.paymentAttemptsLimited)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>A série de taxa de aprovação atingiu o limite de 5.000 transacções. O indicador está limitado aos registos consultados.</p>");
+      if(d.coverage&&d.coverage.refundsLimited)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>A consulta de reembolsos atingiu o limite de 5.000 registos. O total está limitado aos registos consultados.</p>");
       if(d.coverage&&(d.coverage.unclassifiedPaymentAttempts||d.coverage.testPaymentAttempts))alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Tentativas excluídas das séries comerciais: "+esc(d.coverage.testPaymentAttempts||0)+" testes e "+esc(d.coverage.unclassifiedPaymentAttempts||0)+" registos sem classificação. Não são somadas às receitas.</p>");
     }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
@@ -1249,6 +1250,7 @@ function pararRelogio() {
           card("Levantamentos aprovados",mt(withdrawals.approved&&withdrawals.approved.amount),count(withdrawals.approved&&withdrawals.approved.count)+" pedidos")+
           card("Levantamentos pagos",mt(withdrawals.paid&&withdrawals.paid.amount),count(withdrawals.paid&&withdrawals.paid.count)+" pedidos · líquido pago "+mt(withdrawals.paid&&withdrawals.paid.net))+"</div>";
         if(commissions.complete===false||!finance.coverage||finance.coverage.withdrawalsComplete===false)html+="<p class='admin-note'>A consulta de movimentos de afiliados atingiu o limite de registos. Os totais estão identificados como incompletos e não devem ser tratados como totais históricos.</p>";
+        if(overview.coverage&&(overview.coverage.pendingLimited||overview.coverage.failedLimited||overview.coverage.refundsLimited))html+="<p class='admin-note'>Uma ou mais consultas ePay atingiram o limite de 5.000 registos; os respectivos indicadores estão limitados ao lote consultado.</p>";
         html+="<p class='admin-note'>Os levantamentos pendentes e aprovados são reservas/pedidos, não saídas pagas. O montante pago é apresentado separadamente e não volta a ser subtraído às comissões líquidas.</p>";
         html+="<h3>Publicidade · AdCash · últimos 7 dias</h3>";
         if(adcashResult.ok){
@@ -1429,6 +1431,7 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Valor reembolsado</span><strong>"+esc(money(refunds.gross,"MT"))+"</strong></article>"+
           "<article class='admin-metric'><span>Pagamentos por classificar</span><strong>"+esc(overview.payments&&overview.payments.unclassifiedPaidTransactions||0)+"</strong><small>"+esc(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos</small></article></div>";
         html+="<p class='admin-note'>A evolução diária, a taxa de aprovação e os reembolsos usam apenas transacções comerciais classificadas. Pagamentos Sandbox e registos antigos sem classificação ficam excluídos das receitas e assinalados para reconciliação.</p>";
+        if(overview.coverage&&overview.coverage.refundsLimited)html+="<p class='admin-note'>A consulta de reembolsos atingiu o limite de 5.000 registos; o total apresentado é parcial.</p>";
         if(revenue.epayFee==null||revenue.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido não estão completos em todos os pagamentos do período. Os campos em falta ficam por reconciliar; não são estimados.</p>";
         if(balance.syncedAt)html+="<p class='admin-note'>Última consulta do saldo: "+esc(dateText(balance.syncedAt))+" · Ambiente: "+esc(balance.environment||"não identificado")+" · Moeda do saldo: "+esc(balance.currency||"MZN")+".</p>";
         else html+="<p class='admin-note'>O saldo ainda não tem uma sincronização confirmada.</p>";
