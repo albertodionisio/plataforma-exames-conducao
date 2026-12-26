@@ -29,9 +29,9 @@
   function renderInactive() {
     root.innerHTML = "<div class='af-header'><h1>Programa de afiliados</h1><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div>" +
       "<section class='af-levels' aria-label='Níveis e comissões'>" +
-      "<article class='af-level-card is-current'><span class='af-level-kicker'>Nível 1</span><strong class='af-level-rate'>15%</strong><span class='af-level-caption'>Comissão inicial</span><small>Taxa aplicada às primeiras 7 assinaturas pagas indicadas.</small><span class='af-level-state'>Nível de entrada</span></article>" +
-      "<article class='af-level-card'><span class='af-level-kicker'>Nível 2</span><strong class='af-level-rate'>20%</strong><span class='af-level-caption'>Comissão intermédia</span><small>Alcançado após 7 primeiras assinaturas pagas; aplica-se a partir da 8.ª.</small><span class='af-level-state'>Próximo nível</span></article>" +
-      "<article class='af-level-card'><span class='af-level-kicker'>Nível 3</span><strong class='af-level-rate'>25%</strong><span class='af-level-caption'>Comissão máxima</span><small>Alcançado após 17 primeiras assinaturas pagas; aplica-se a partir da 18.ª.</small><span class='af-level-state'>Nível máximo</span></article>" +
+      "<article class='af-level-card is-current'><span class='af-level-kicker'>Nível 1</span><span class='af-level-caption'>Comissão</span><strong class='af-level-rate'>15%</strong><span class='af-level-state'>Nível de entrada</span></article>" +
+      "<article class='af-level-card'><span class='af-level-kicker'>Nível 2</span><span class='af-level-caption'>Comissão</span><strong class='af-level-rate'>20%</strong><span class='af-level-state'>Próximo nível</span></article>" +
+      "<article class='af-level-card'><span class='af-level-kicker'>Nível 3</span><span class='af-level-caption'>Comissão</span><strong class='af-level-rate'>25%</strong><span class='af-level-state'>Nível máximo</span></article>" +
       "</section>" +
       "<section class='card'><p>Partilha o teu código de convite, acompanha as primeiras assinaturas pagas e recebe comissões de acordo com o teu nível.</p><p class='af-muted'>A adesão não altera o teu plano de exames.</p><button class='btn' type='button' data-action='activate'>Activar perfil de afiliado</button></section>";
   }
@@ -59,7 +59,7 @@
     root.innerHTML =
       "<div class='af-header'><div><h1>O meu painel de afiliado</h1><p class='af-muted'>Acompanha os teus convites e comissões.</p></div><a class='btn sec' href='/#/exames'>Voltar à plataforma</a></div>" +
       "<section class='af-levels' aria-label='Níveis e comissões'>" +
-      [1,2,3].map(function (level) { var rates = [15,20,25], targets = ["Entrada no programa","7 primeiras assinaturas pagas indicadas","17 primeiras assinaturas pagas indicadas"]; return "<article class='af-level-card" + (tier === level ? " is-current" : "") + "'><span class='af-level-kicker'>Nível " + level + "</span><strong class='af-level-rate'>" + rates[level-1] + "%</strong><span class='af-level-caption'>Comissão</span><small>" + targets[level-1] + "</small><span class='af-level-state'>" + (tier === level ? "Nível actual" : tier > level ? "Nível alcançado" : "Próximo nível") + "</span></article>"; }).join("") +
+      [1,2,3].map(function (level) { var rates = [15,20,25]; return "<article class='af-level-card" + (tier === level ? " is-current" : "") + "'><span class='af-level-kicker'>Nível " + level + "</span><span class='af-level-caption'>Comissão</span><strong class='af-level-rate'>" + rates[level-1] + "%</strong><span class='af-level-state'>" + (tier === level ? "Nível actual" : tier > level ? "Nível alcançado" : "Próximo nível") + "</span></article>"; }).join("") +
       "</section>" +
       "<section class='card'><div class='af-grid'>" +
       "<div class='af-metric'><small>Nível actual</small><strong>Nível " + tier + " · " + esc(p.commissionPercent) + "%</strong></div>" +
