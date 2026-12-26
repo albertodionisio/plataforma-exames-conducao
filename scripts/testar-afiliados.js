@@ -109,24 +109,24 @@ async function main() {
   assert.equal(tierProfile.paidReferrals, 18);
   assert.deepEqual(tierProfile.tierHistory.map(item => item.tier), [1, 2, 3]);
 
-  assert.equal(affiliates.POLICY.minimumWithdrawalCents, 22500);
+  assert.equal(affiliates.POLICY.minimumWithdrawalCents, 25500);
   const payoutDb = new FakeDb();
   payoutDb.seed("affiliates", "payoutOwner", { uid: "payoutOwner", tier: 1, paidReferrals: 0, balanceCents: 50000, totalEarnedCents: 50000 });
   const payout = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "225", method: "mpesa", phone: "841234567"
+    amount: "255", method: "mpesa", phone: "841234567"
   }, admin);
-  assert.equal(payout.amount, "225.00");
-  assert.equal(payout.fee, "47.25");
-  assert.equal(payout.net, "177.75");
-  assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 27500);
+  assert.equal(payout.amount, "255.00");
+  assert.equal(payout.fee, "53.55");
+  assert.equal(payout.net, "201.45");
+  assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 24500);
   await affiliates.reviewWithdrawal(payoutDb, payout.id, "reject", admin);
   assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 50000);
   const belowMinimum = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "224.99", method: "emola", phone: "861234567"
+    amount: "254.99", method: "emola", phone: "861234567"
   }, admin).then(() => false, () => true);
   assert.equal(belowMinimum, true);
   const approved = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "225", method: "emola", phone: "+258861234567"
+    amount: "255", method: "emola", phone: "+258861234567"
   }, admin);
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "approve", admin)).status, "approved");
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin)).status, "paid");
