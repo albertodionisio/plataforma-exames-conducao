@@ -1238,6 +1238,7 @@ function pararRelogio() {
           card("Receita bruta confirmada",mt(revenue.gross),count(revenue.transactions)+" pagamentos confirmados")+
           card("Reembolsos confirmados",mt(refunds.gross),count(refunds.transactions)+" transacções")+
           card("Pagamentos por classificar",count(overview.payments&&overview.payments.unclassifiedPaidTransactions||0),count(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos")+
+          card("Pagamentos sem activação",count(overview.payments&&overview.payments.unactivatedPaidTransactions||0))+
           card("Taxas ePay registadas",mt(revenue.fee))+
           card("Recebimento líquido real",mt(revenue.net))+
           card("Pagamentos associados",count(revenue.transactions),"Apenas pagamentos comerciais confirmados")+"</div>";
@@ -1429,7 +1430,8 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Pagamentos falhados</span><strong>"+esc(overview.payments&&overview.payments.failedCreatedInPeriod||0)+"</strong></article>"+
           "<article class='admin-metric'><span>Reembolsos confirmados</span><strong>"+esc(refunds.transactions||0)+"</strong></article>"+
           "<article class='admin-metric'><span>Valor reembolsado</span><strong>"+esc(money(refunds.gross,"MT"))+"</strong></article>"+
-          "<article class='admin-metric'><span>Pagamentos por classificar</span><strong>"+esc(overview.payments&&overview.payments.unclassifiedPaidTransactions||0)+"</strong><small>"+esc(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos</small></article></div>";
+          "<article class='admin-metric'><span>Pagamentos por classificar</span><strong>"+esc(overview.payments&&overview.payments.unclassifiedPaidTransactions||0)+"</strong><small>"+esc(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos</small></article>"+
+          "<article class='admin-metric'><span>Pagamentos sem activação</span><strong>"+esc(overview.payments&&overview.payments.unactivatedPaidTransactions||0)+"</strong></article></div>";
         html+="<p class='admin-note'>A evolução diária, a taxa de aprovação e os reembolsos usam apenas transacções comerciais classificadas. Pagamentos Sandbox e registos antigos sem classificação ficam excluídos das receitas e assinalados para reconciliação.</p>";
         if(overview.coverage&&overview.coverage.refundsLimited)html+="<p class='admin-note'>A consulta de reembolsos atingiu o limite de 5.000 registos; o total apresentado é parcial.</p>";
         if(revenue.epayFee==null||revenue.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido não estão completos em todos os pagamentos do período. Os campos em falta ficam por reconciliar; não são estimados.</p>";
@@ -1515,7 +1517,7 @@ function pararRelogio() {
         var yearRows=(finance.byYear||[]).map(function(row){return "<tr><td>"+esc(row.year)+"</td><td>"+esc(row.transactions)+"</td><td>"+esc(mt(row.gross))+"</td><td>"+esc(mt(row.fee))+"</td><td>"+esc(mt(row.net))+"</td></tr>";}).join("");
         html+="<h3>Pagamentos por ano</h3>"+(yearRows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Ano</th><th>Pagamentos</th><th>Bruto</th><th>Taxas</th><th>Líquido</th></tr></thead><tbody>"+yearRows+"</tbody></table></div>":"<p class='admin-empty'>Sem pagamentos com data confirmada neste período.</p>");
         if(finance.fee==null||finance.net==null)html+="<p class='admin-note'>Taxas e valores líquidos só são apresentados quando todos os pagamentos do período têm os campos reais devolvidos pela ePay. Não é aplicada uma percentagem estimada.</p>";
-        if(finance.unclassifiedCommercialTransactions||finance.testTransactions)html+="<p class='admin-note'>Excluídos da receita: "+esc(finance.testTransactions||0)+" pagamentos de teste e "+esc(finance.unclassifiedCommercialTransactions||0)+" pagamentos sem classificação comercial confirmada.</p>";
+        if(finance.unclassifiedCommercialTransactions||finance.unactivatedTransactions||finance.testTransactions)html+="<p class='admin-note'>Excluídos da receita: "+esc(finance.testTransactions||0)+" pagamentos de teste, "+esc(finance.unclassifiedCommercialTransactions||0)+" sem classe comercial e "+esc(finance.unactivatedTransactions||0)+" ainda sem subscrição activada.</p>";
         html+="<p class='admin-note'>Os valores representam pagamentos de assinatura confirmados e activados. Pagamentos pendentes, falhados ou cancelados não entram na receita bruta confirmada.</p>";
         html+="<button class='btn sec' type='button' id='admin-subscription-csv'>Exportar resumo CSV</button>";
         destino.innerHTML=html;
