@@ -79,8 +79,10 @@ module.exports = async function adminOverview(req, res) {
       usersRef.where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(period.start)).where("paidAt", "<", new Date(period.end)).get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(previous.end)).get(),
-      paymentsRef.where("status", "==", "pending").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
-      paymentsRef.where("status", "==", "failed").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
+      paymentsRef.where("status", "==", "pending").where("commercialClass", "==", "commercial")
+        .where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
+      paymentsRef.where("status", "==", "failed").where("commercialClass", "==", "commercial")
+        .where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(period.start)).where("refundedAt", "<", new Date(period.end)).get(),
       paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(previous.start)).where("refundedAt", "<", new Date(previous.end)).get(),
       historyRef.get(),
@@ -94,8 +96,7 @@ module.exports = async function adminOverview(req, res) {
     const previousRevenue = metrics.revenue(previousPayments);
     const currentRefunds = metrics.refunds(currentRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
     const previousRefunds = metrics.refunds(previousRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
-    const commercialPending = pendingSnap.docs.filter(doc => doc.data().commercialClass === "commercial").length;
-    const commercialFailed = failedSnap.docs.filter(doc => doc.data().commercialClass === "commercial").length;
+
     const currentSubscriptionRevenue = subscriptionFinance.aggregate(currentPayments);
     const previousSubscriptionRevenue = subscriptionFinance.aggregate(previousPayments);
     const examAttempts = [];
@@ -118,7 +119,7 @@ module.exports = async function adminOverview(req, res) {
       exams: { attemptsInPeriod: examAttempts.length, source: "exam_attempts.items", historyRetention: "máximo 20 resultados por utilizador" },
       subscriptions: { activeNow: activeSubscriptionsSnap.data().count },
       payments: { confirmedTransactions: currentRevenue.transactions,
-        pendingCreatedInPeriod: commercialPending, failedCreatedInPeriod: commercialFailed,
+        pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count,
         refundedTransactions: currentRefunds.transactions,
         unclassifiedPaidTransactions: currentRevenue.unclassifiedTransactions,
         testPaidTransactions: currentRevenue.testTransactions },
