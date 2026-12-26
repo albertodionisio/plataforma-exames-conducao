@@ -60,7 +60,7 @@ const db = {
     uid: "uid-account", accountUid: "uid-account", planCode: "monthly_full",
     planName: "Mensal Completo", exams: 51, amount: "150.00", currency: "MZN",
     durationDays: 30, graceDays: 5, providerPaymentId: "provider-1",
-    providerEnvironment: "sandbox"
+    providerEnvironment: "sandbox", commercialClass: "test"
   };
   documents.set(key, { ...base, status: "paid", subscriptionActivated: true });
   for (const status of ["pending", "failed"]) {
