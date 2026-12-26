@@ -117,3 +117,12 @@ assert.match(depoisLeitura, /Exame 5<\/b><small>Bloqueado — requer plano<\/sma
     "uma falha de leitura deve manter o acesso pago fechado");
   console.log("GER-035: catálogo imediato, bloqueio seguro e concorrência de subscrições por UID aprovados.");
 })().catch(error => { console.error(error); process.exitCode = 1; });
+
+// A navegação para o catálogo deve usar a rota hash interna, sem recarregar o documento.
+const indexHtml = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
+assert.doesNotMatch(indexHtml, /href=["']\\/?\\?ir=exames#\\/exames["']/,
+  "a navegação principal para Exames não deve forçar novo carregamento");
+assert.match(indexHtml, /href=["']#\\/exames["']/,
+  "o link principal de Exames deve usar a navegação interna");
+assert.doesNotMatch(app, /href=["']\\/?\\?ir=exames#\\/exames["']/,
+  "os links internos de regresso ao catálogo não devem recarregar a página");
