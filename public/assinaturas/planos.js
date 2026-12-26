@@ -428,6 +428,14 @@
       cartao.appendChild(lista);
       cartao.appendChild(botao);
       grupo.appendChild(cartao);
+      if (indice === 2 && window.ESTRADA_ADS) {
+        var adMarkup = window.ESTRADA_ADS.html("planos-entre-semanal-mensal");
+        if (adMarkup) {
+          var adHolder = document.createElement("div");
+          adHolder.innerHTML = adMarkup;
+          while (adHolder.firstChild) grupo.appendChild(adHolder.firstChild);
+        }
+      }
 
     });
 
@@ -445,6 +453,7 @@
     raiz.appendChild(elemento("p", "assinaturas-nota", "Os preços e as condições apresentados correspondem aos planos actualmente definidos na ESTRADA-JB."));
 
     verificarRetornoPagamento(aviso);
+    if (window.ESTRADA_ADS) window.ESTRADA_ADS.mount(raiz);
   }
 
   window.renderizarPlanosEstrada = renderizar;
