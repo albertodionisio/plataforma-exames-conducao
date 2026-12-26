@@ -54,7 +54,7 @@ assert.equal(sum(result.refunds.amountSeries), 50);
 assert.equal(result.approvalRate.attempts, 4);
 assert.equal(result.approvalRate.approved, 2);
 assert.equal(result.approvalRate.percentage, 50);
-assert.equal(sum(result.approvalRate.series), 150, "a série diária deve conter percentagens apenas dos dias com tentativas");
+assert.deepEqual(result.approvalRate.series.map(point => point.value), [100, 0, 100, 0], "a série diária deve conter percentagens apenas dos dias com tentativas comerciais");
 const down = analytics.buildAnalytics(
   [{ createdAt: new Date(start - DAY) }, { createdAt: new Date(start - 2 * DAY) }],
   [],
