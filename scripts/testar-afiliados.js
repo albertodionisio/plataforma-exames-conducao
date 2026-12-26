@@ -120,7 +120,7 @@ async function main() {
   assert.equal(payout.net, "177.75");
   assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 27500);
   await affiliates.reviewWithdrawal(payoutDb, payout.id, "reject", admin);
-  assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 5000);
+  assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 50000);
   const belowMinimum = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
     amount: "224.99", method: "emola", phone: "861234567"
   }, admin).then(() => false, () => true);
