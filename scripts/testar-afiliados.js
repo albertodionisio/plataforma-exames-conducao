@@ -109,31 +109,32 @@ async function main() {
   assert.equal(tierProfile.paidReferrals, 18);
   assert.deepEqual(tierProfile.tierHistory.map(item => item.tier), [1, 2, 3]);
 
+  assert.equal(affiliates.POLICY.minimumWithdrawalCents, 22500);
   const payoutDb = new FakeDb();
-  payoutDb.seed("affiliates", "payoutOwner", { uid: "payoutOwner", tier: 1, paidReferrals: 0, balanceCents: 5000, totalEarnedCents: 5000 });
+  payoutDb.seed("affiliates", "payoutOwner", { uid: "payoutOwner", tier: 1, paidReferrals: 0, balanceCents: 50000, totalEarnedCents: 50000 });
   const payout = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "21", method: "mpesa", phone: "841234567"
+    amount: "225", method: "mpesa", phone: "841234567"
   }, admin);
-  assert.equal(payout.amount, "21.00");
-  assert.equal(payout.fee, "4.41");
-  assert.equal(payout.net, "16.59");
-  assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 2900);
+  assert.equal(payout.amount, "225.00");
+  assert.equal(payout.fee, "47.25");
+  assert.equal(payout.net, "177.75");
+  assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 27500);
   await affiliates.reviewWithdrawal(payoutDb, payout.id, "reject", admin);
   assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 5000);
   const belowMinimum = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "20.99", method: "emola", phone: "861234567"
+    amount: "224.99", method: "emola", phone: "861234567"
   }, admin).then(() => false, () => true);
   assert.equal(belowMinimum, true);
   const approved = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "21", method: "emola", phone: "+258861234567"
+    amount: "225", method: "emola", phone: "+258861234567"
   }, admin);
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "approve", admin)).status, "approved");
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin)).status, "paid");
 
   const blockedDb = new FakeDb();
-  blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: 5000, totalEarnedCents: 5000 });
+  blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: 50000, totalEarnedCents: 50000 });
   const blockedRequest = await affiliates.requestWithdrawal(blockedDb, "blockedOwner", {
-    amount: "21", method: "mpesa", phone: "841234567"
+    amount: "225", method: "mpesa", phone: "841234567"
   }, admin);
   blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: -750, totalEarnedCents: 5000 });
   const blockedApproval = await affiliates.reviewWithdrawal(blockedDb, blockedRequest.id, "approve", admin).then(() => false, error => error.status === 409);
