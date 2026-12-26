@@ -1046,7 +1046,7 @@ function pararRelogio() {
     if(!Array.isArray(dados)||!dados.length||(!dados.some(function(p){return Number(p.value)>0;})&&!(comparacao&&Number(comparacao.previous)>0)))return "";
     var vals=dados.map(function(p){return Number(p.value)||0;}),max=Math.max.apply(Math,vals),min=Math.min.apply(Math,vals),range=max-min||Math.max(max,1);
     var pts=vals.map(function(v,i){var x=34+(dados.length===1?0:i*536/(dados.length-1)),y=132-(v-min)/range*120;return x.toFixed(1)+","+y.toFixed(1);}).join(" ");
-    var total=vals.reduce(function(a,b){return a+b;},0),pct=comparacao&&comparacao.percentage!==null?comparacao.percentage.toFixed(1)+"%":"sem base anterior";
+    var total=unidade==="%"&&comparacao&&Number.isFinite(comparacao.current)?comparacao.current:vals.reduce(function(a,b){return a+b;},0),pct=comparacao&&comparacao.percentage!==null?comparacao.percentage.toFixed(1)+"%":"sem base anterior";
     var trend=comparacao&&comparacao.difference>0?"aumento":comparacao&&comparacao.difference<0?"redução":"estável";
     return "<article class='admin-chart'><h3>"+esc(titulo)+"</h3><p>Total: <strong>"+esc(total.toLocaleString("pt-PT",{maximumFractionDigits:2}))+" "+esc(unidade)+"</strong> · "+esc(trend)+" ("+esc(pct)+") face ao período anterior</p><svg viewBox='0 0 600 158' role='img' aria-label='"+esc(titulo)+"' style='width:100%;height:auto'><line x1='34' y1='132' x2='570' y2='132' stroke='currentColor' opacity='.2'/><polyline points='"+pts+"' fill='none' stroke='#2678d4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><text x='34' y='151' font-size='11' fill='currentColor'>"+esc(new Date(dados[0].at).toLocaleDateString("pt-PT"))+"</text><text x='570' y='151' text-anchor='end' font-size='11' fill='currentColor'>"+esc(new Date(dados[dados.length-1].at).toLocaleDateString("pt-PT"))+"</text></svg></article>";
   }
@@ -1058,8 +1058,14 @@ function pararRelogio() {
     .then(function(result){if(!result.ok)throw new Error(result.data.error||"Falha ao carregar gráficos.");var d=result.data,html="";
       if(d.payments)html+=graficoLinhaAdmin("Pagamentos confirmados",d.payments.series,d.payments.comparison,"pagamentos");
       if(d.revenue)html+=graficoLinhaAdmin("Receita bruta",d.revenue.series,d.revenue.comparison,"MT");
+      if(d.approvalRate&&d.approvalRate.series&&d.approvalRate.series.length)html+=graficoLinhaAdmin("Taxa de aprovação",d.approvalRate.series,d.approvalRate.comparison,"%");
+      if(d.refunds){
+        html+=graficoLinhaAdmin("Reembolsos confirmados",d.refunds.series,d.refunds.comparison,"reembolsos");
+        html+=graficoLinhaAdmin("Valor reembolsado",d.refunds.amountSeries,d.refunds.amountComparison,"MT");
+      }
       alvo.innerHTML=html||"<p class='admin-empty'>Ainda não existem dados suficientes para desenhar os gráficos.</p>";
       if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
+      if(d.coverage&&d.coverage.paymentAttemptsLimited)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>A série de taxa de aprovação atingiu o limite de 5.000 transacções. O indicador está limitado aos registos consultados.</p>");
     }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
   function queryPeriodoAdmin(path) {
@@ -1225,8 +1231,10 @@ function pararRelogio() {
           "<option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='year'>Este ano</option><option value='all'>Todo o histórico</option><option value='lastYear'>Ano anterior</option><option value='custom'>Intervalo personalizado</option></select></label>"+
           "<button class='btn sec' id='admin-finance-refresh' type='button'>Actualizar resumo</button></div>";
         if(adminPeriod==="custom")html+="<div class='admin-custom-period'><label>Desde <input id='admin-finance-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-finance-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-finance-apply' type='button'>Aplicar período</button></div>";
+        var refunds=overview.refunds||{};
         html+="<h3>Assinaturas · ePay · MZN</h3><div class='admin-grid'>"+
           card("Receita bruta confirmada",mt(revenue.gross),count(revenue.transactions)+" pagamentos confirmados")+
+          card("Reembolsos confirmados",mt(refunds.gross),count(refunds.transactions)+" transacções");
           card("Taxas ePay registadas",mt(revenue.fee))+
           card("Recebimento líquido real",mt(revenue.net))+
           card("Pagamentos associados",count(revenue.transactions),"Apenas pagamentos confirmados")+"</div>";
@@ -1388,7 +1396,7 @@ function pararRelogio() {
       ]).then(function(results){
         if(!results[0].ok)throw new Error(results[0].data.error||"Não foi possível consultar os indicadores ePay.");
         if(!results[1].ok)throw new Error(results[1].data.error||"Não foi possível consultar os recebimentos.");
-        var overview=results[0].data, revenue=overview.revenue||{}, balance=overview.epayBalance||{}, page=results[1].data, items=page.items||[];
+        var overview=results[0].data, revenue=overview.revenue||{}, balance=overview.epayBalance||{}, refunds=overview.refunds||{}, page=results[1].data, items=page.items||[];
         function money(value,currency){return value==null?"—":String(value)+" "+(currency||"MZN");}
         function dateText(value){
           if(!value)return "—";
@@ -1415,7 +1423,8 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Pagamentos confirmados</span><strong>"+esc(overview.payments&&overview.payments.confirmedTransactions||0)+"</strong></article>"+
           "<article class='admin-metric'><span>Pagamentos pendentes</span><strong>"+esc(overview.payments&&overview.payments.pendingCreatedInPeriod||0)+"</strong></article>"+
           "<article class='admin-metric'><span>Pagamentos falhados</span><strong>"+esc(overview.payments&&overview.payments.failedCreatedInPeriod||0)+"</strong></article>"+
-          "<article class='admin-metric'><span>Reembolsos</span><strong>Não disponibilizado</strong></article></div>";
+          "<article class='admin-metric'><span>Reembolsos confirmados</span><strong>"+esc(refunds.transactions||0)+"</strong></article>"+
+          "<article class='admin-metric'><span>Valor reembolsado</span><strong>"+esc(money(refunds.gross,"MT"))+"</strong></article></div>";
         html+="<p class='admin-note'>O gráfico de evolução diária e a taxa de aprovação só serão apresentados quando a fonte disponibilizar uma série reconciliada que exclua os movimentos de teste ainda por classificar. Os reembolsos também não são devolvidos pela integração actual.</p>";
         if(revenue.epayFee==null||revenue.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido não estão completos em todos os pagamentos do período. Os campos em falta ficam por reconciliar; não são estimados.</p>";
         if(balance.syncedAt)html+="<p class='admin-note'>Última consulta do saldo: "+esc(dateText(balance.syncedAt))+" · Ambiente: "+esc(balance.environment||"não identificado")+" · Moeda do saldo: "+esc(balance.currency||"MZN")+".</p>";
