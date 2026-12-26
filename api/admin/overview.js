@@ -130,6 +130,7 @@ module.exports = async function adminOverview(req, res) {
         refundsLimited: refundsSnap.size >= 5000,
         refundedTransactions: currentRefunds.transactions,
         unclassifiedPaidTransactions: currentRevenue.unclassifiedTransactions,
+        unactivatedPaidTransactions: currentRevenue.unactivatedTransactions,
         testPaidTransactions: currentRevenue.testTransactions },
       refunds: {
         currency: currentRefunds.currency, transactions: currentRefunds.transactions,
