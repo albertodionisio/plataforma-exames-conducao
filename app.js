@@ -1428,7 +1428,7 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Reembolsos confirmados</span><strong>"+esc(refunds.transactions||0)+"</strong></article>"+
           "<article class='admin-metric'><span>Valor reembolsado</span><strong>"+esc(money(refunds.gross,"MT"))+"</strong></article>"+
           "<article class='admin-metric'><span>Pagamentos por classificar</span><strong>"+esc(overview.payments&&overview.payments.unclassifiedPaidTransactions||0)+"</strong><small>"+esc(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos</small></article></div>";
-        html+="<p class='admin-note'>O gráfico de evolução diária e a taxa de aprovação só serão apresentados quando a fonte disponibilizar uma série reconciliada que exclua os movimentos de teste ainda por classificar. Os reembolsos também não são devolvidos pela integração actual.</p>";
+        html+="<p class='admin-note'>A evolução diária, a taxa de aprovação e os reembolsos usam apenas transacções comerciais classificadas. Pagamentos Sandbox e registos antigos sem classificação ficam excluídos das receitas e assinalados para reconciliação.</p>";
         if(revenue.epayFee==null||revenue.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido não estão completos em todos os pagamentos do período. Os campos em falta ficam por reconciliar; não são estimados.</p>";
         if(balance.syncedAt)html+="<p class='admin-note'>Última consulta do saldo: "+esc(dateText(balance.syncedAt))+" · Ambiente: "+esc(balance.environment||"não identificado")+" · Moeda do saldo: "+esc(balance.currency||"MZN")+".</p>";
         else html+="<p class='admin-note'>O saldo ainda não tem uma sincronização confirmada.</p>";
