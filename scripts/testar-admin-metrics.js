@@ -35,11 +35,13 @@ assert.equal(incomplete.financialsReconciled, false);
 const classified = metrics.revenue([
   { id: "live", status: "paid", currency: "MZN", commercialClass: "commercial", subscriptionActivated: true, amount: "50.00" },
   { id: "sandbox", status: "paid", currency: "MZN", commercialClass: "test", subscriptionActivated: true, amount: "50.00" },
-  { id: "legacy", status: "paid", currency: "MZN", subscriptionActivated: true, amount: "150.00" }
+  { id: "legacy", status: "paid", currency: "MZN", subscriptionActivated: true, amount: "150.00" },
+  { id: "not-activated", status: "paid", currency: "MZN", commercialClass: "commercial", subscriptionActivated: false, amount: "80.00" }
 ]);
 assert.equal(classified.transactions, 1, "só pagamentos classificados como comerciais entram na receita");
 assert.equal(classified.testTransactions, 1, "pagamentos Sandbox ficam classificados como teste");
 assert.equal(classified.unclassifiedTransactions, 1, "registos antigos sem classificação ficam fora da receita");
+assert.equal(classified.unactivatedTransactions, 1, "pagamentos sem activação não entram na receita de subscrições");
 const refunds = metrics.refunds([
   { id: "r1", status: "refunded", currency: "MZN", commercialClass: "commercial", amount: "50.00" },
   { id: "r2", status: "refunded", currency: "MZN", commercialClass: "test", amount: "1.00" }
