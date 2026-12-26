@@ -17,12 +17,13 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
     if (req.method === "GET") {
       const period = metrics.parsePeriod(req.query || {});
       const start = new Date(period.start), end = new Date(period.end);
-      const [snap, ledgerSnap, withdrawalFinanceSnap] = await Promise.all([
+      const [snap, ledgerSnap, withdrawalFinanceSnap, affiliatesSnap] = await Promise.all([
         db.collection("affiliate_withdrawals").orderBy("createdAt", "desc").limit(100).get(),
         db.collection("affiliate_ledger").where("createdAt", ">=", start)
           .where("createdAt", "<", end).limit(1000).get(),
         db.collection("affiliate_withdrawals").where("createdAt", ">=", start)
-          .where("createdAt", "<", end).limit(1000).get()
+          .where("createdAt", "<", end).limit(1000).get(),
+        db.collection("affiliates").limit(1000).get()
       ]);
       const items = snap.docs.map(doc => {
         const d = doc.data();
@@ -37,8 +38,33 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
         reversalsComplete: ledgerSnap.size < 1000,
         withdrawalsComplete: withdrawalFinanceSnap.size < 1000
       });
+      const affiliateProfiles = affiliatesSnap.docs.map(doc => {
+        const profile = doc.data();
+        const tier = Math.max(1, Math.min(3, Number(profile.tier) || 1));
+        return {
+          uid: doc.id, tier, commissionPercent: [15, 20, 25][tier - 1],
+          paidReferrals: Number(profile.paidReferrals) || 0,
+          balance: affiliates.money(Number(profile.balanceCents) || 0),
+          totalEarned: affiliates.money(Number(profile.totalEarnedCents) || 0),
+          createdAt: iso(profile.createdAt)
+        };
+      }).sort((a, b) => b.paidReferrals - a.paidReferrals);
+      const tierCounts = { 1: 0, 2: 0, 3: 0 };
+      let affiliateBalanceCents = 0, affiliateEarnedCents = 0, paidReferralCount = 0;
+      for (const profile of affiliateProfiles) {
+        tierCounts[profile.tier] += 1;
+        affiliateBalanceCents += Math.round(Number(profile.balance) * 100);
+        affiliateEarnedCents += Math.round(Number(profile.totalEarned) * 100);
+        paidReferralCount += profile.paidReferrals;
+      }
+      const affiliateSummary = {
+        count: affiliateProfiles.length, tierCounts, paidReferrals: paidReferralCount,
+        balance: affiliates.money(affiliateBalanceCents),
+        totalEarned: affiliates.money(affiliateEarnedCents),
+        complete: affiliatesSnap.size < 1000
+      };
       return epay.json(res, 200, {
-        items, finance,
+        items, finance, affiliates: affiliateProfiles.slice(0, 100), affiliateSummary,
         period: { from: start.toISOString(), to: end.toISOString(), timezone: "UTC" },
         syncedAt: new Date().toISOString()
       });
