@@ -2,3 +2,17 @@
 .af-header-nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.af-header-nav a{color:var(--marfim);text-decoration:none;padding:8px 4px;min-height:40px}
 
 .af-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:0;margin:22px 0 18px}.af-level-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;padding:16px 14px;border:1px solid var(--linha);border-left-width:4px;border-radius:0;background:var(--cartao)}.af-level-card:first-child{border-radius:12px 0 0 12px}.af-level-card:last-child{border-radius:0 12px 12px 0}.af-level-1{min-height:174px;border-left-color:#b7d7c0;background:linear-gradient(155deg,rgba(183,215,192,.10),var(--cartao) 76%)}.af-level-2{min-height:198px;border-left-color:#bfd5e9;background:linear-gradient(155deg,rgba(191,213,233,.11),var(--cartao) 76%)}.af-level-3{min-height:222px;border-left-color:#eadfbe;background:linear-gradient(155deg,rgba(234,223,190,.12),var(--cartao) 76%)}.af-level-card.is-current{box-shadow:inset 0 0 0 2px currentColor}.af-level-1 .af-level-kicker,.af-level-1 .af-level-rate,.af-level-1 .af-level-state{color:#789b82}.af-level-2 .af-level-kicker,.af-level-2 .af-level-rate,.af-level-2 .af-level-state{color:#829fba}.af-level-3 .af-level-kicker,.af-level-3 .af-level-rate,.af-level-3 .af-level-state{color:#ad9c73}.af-level-kicker{font-weight:700}.af-level-rate{font-size:2rem;line-height:1.1}.af-level-caption,.af-level-card small{color:var(--cinza)}.af-level-range{font-size:.84rem;line-height:1.4;color:var(--texto);font-weight:600}.af-level-state{margin-top:auto;padding-top:5px;font-size:.82rem;font-weight:700}.af-how details{border:1px solid var(--linha);border-radius:10px;padding:0 14px}.af-how summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;cursor:pointer;font-weight:700;color:var(--azul);list-style:none}.af-how summary::-webkit-details-marker{display:none}.af-how summary span{font-size:1.35rem;transition:transform .2s}.af-how details[open] summary span{transform:rotate(180deg)}.af-how-content{padding:4px 0 12px}.af-how-content h3{margin:14px 0 6px;color:var(--azul)}.af-how-content p{margin:6px 0 12px;line-height:1.55}@media(max-width:600px){.af-levels{grid-template-columns:1fr;align-items:stretch}.af-level-card,.af-level-1,.af-level-2,.af-level-3{min-height:0;padding:13px 14px;border-left-width:4px;border-radius:0}.af-level-card:first-child{border-radius:12px 12px 0 0}.af-level-card:last-child{border-radius:0 0 12px 12px}.af-level-range{font-size:.82rem}.af-level-state{margin-top:0;padding-top:2px}.af-level-rate{font-size:1.7rem}}
+
+/* Cartões de níveis: cor uniforme em toda a superfície e apresentação compacta. */
+.af-level-card.af-level-1{background:#edf5ee;min-height:148px;padding:12px 12px}
+.af-level-card.af-level-2{background:#eaf2f9;min-height:162px;padding:12px 12px}
+.af-level-card.af-level-3{background:#f6f1e4;min-height:176px;padding:12px 12px}
+@media(max-width:600px){
+  .af-levels{gap:7px;margin:14px 0 14px}
+  .af-level-card.af-level-1,.af-level-card.af-level-2,.af-level-card.af-level-3{min-height:0;padding:9px 11px;border:1px solid var(--linha);border-left-width:4px;border-radius:10px;gap:4px}
+  .af-level-kicker{font-size:.9rem}
+  .af-level-caption{font-size:.82rem}
+  .af-level-rate{font-size:1.45rem;line-height:1.05}
+  .af-level-range{font-size:.76rem;line-height:1.3}
+  .af-level-state{font-size:.74rem;padding-top:1px}
+}
