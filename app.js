@@ -1066,6 +1066,7 @@ function pararRelogio() {
       alvo.innerHTML=html||"<p class='admin-empty'>Ainda não existem dados suficientes para desenhar os gráficos.</p>";
       if(d.revenue&&!d.revenue.financialsReconciled)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Taxa ePay e valor líquido só serão apresentados quando estiverem reconciliados em todas as transacções do período.</p>");
       if(d.coverage&&d.coverage.paymentAttemptsLimited)alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>A série de taxa de aprovação atingiu o limite de 5.000 transacções. O indicador está limitado aos registos consultados.</p>");
+      if(d.coverage&&(d.coverage.unclassifiedPaymentAttempts||d.coverage.testPaymentAttempts))alvo.insertAdjacentHTML("beforeend","<p class='admin-note'>Tentativas excluídas das séries comerciais: "+esc(d.coverage.testPaymentAttempts||0)+" testes e "+esc(d.coverage.unclassifiedPaymentAttempts||0)+" registos sem classificação. Não são somadas às receitas.</p>");
     }).catch(function(error){alvo.innerHTML="<p class='admin-empty'>"+esc(error.message)+"</p>";});
   }
   function queryPeriodoAdmin(path) {
@@ -1234,7 +1235,8 @@ function pararRelogio() {
         var refunds=overview.refunds||{};
         html+="<h3>Assinaturas · ePay · MZN</h3><div class='admin-grid'>"+
           card("Receita bruta confirmada",mt(revenue.gross),count(revenue.transactions)+" pagamentos confirmados")+
-          card("Reembolsos confirmados",mt(refunds.gross),count(refunds.transactions)+" transacções");
+          card("Reembolsos confirmados",mt(refunds.gross),count(refunds.transactions)+" transacções")+
+          card("Pagamentos por classificar",count(overview.payments&&overview.payments.unclassifiedPaidTransactions||0),count(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos");
           card("Taxas ePay registadas",mt(revenue.fee))+
           card("Recebimento líquido real",mt(revenue.net))+
           card("Pagamentos associados",count(revenue.transactions),"Apenas pagamentos confirmados")+"</div>";
@@ -1424,7 +1426,8 @@ function pararRelogio() {
           "<article class='admin-metric'><span>Pagamentos pendentes</span><strong>"+esc(overview.payments&&overview.payments.pendingCreatedInPeriod||0)+"</strong></article>"+
           "<article class='admin-metric'><span>Pagamentos falhados</span><strong>"+esc(overview.payments&&overview.payments.failedCreatedInPeriod||0)+"</strong></article>"+
           "<article class='admin-metric'><span>Reembolsos confirmados</span><strong>"+esc(refunds.transactions||0)+"</strong></article>"+
-          "<article class='admin-metric'><span>Valor reembolsado</span><strong>"+esc(money(refunds.gross,"MT"))+"</strong></article></div>";
+          "<article class='admin-metric'><span>Valor reembolsado</span><strong>"+esc(money(refunds.gross,"MT"))+"</strong></article>"+
+          "<article class='admin-metric'><span>Pagamentos por classificar</span><strong>"+esc(overview.payments&&overview.payments.unclassifiedPaidTransactions||0)+"</strong><small>"+esc(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos</small></article></div>";
         html+="<p class='admin-note'>O gráfico de evolução diária e a taxa de aprovação só serão apresentados quando a fonte disponibilizar uma série reconciliada que exclua os movimentos de teste ainda por classificar. Os reembolsos também não são devolvidos pela integração actual.</p>";
         if(revenue.epayFee==null||revenue.epayNetAmount==null)html+="<p class='admin-note'>Taxas e líquido não estão completos em todos os pagamentos do período. Os campos em falta ficam por reconciliar; não são estimados.</p>";
         if(balance.syncedAt)html+="<p class='admin-note'>Última consulta do saldo: "+esc(dateText(balance.syncedAt))+" · Ambiente: "+esc(balance.environment||"não identificado")+" · Moeda do saldo: "+esc(balance.currency||"MZN")+".</p>";
@@ -1509,6 +1512,7 @@ function pararRelogio() {
         var yearRows=(finance.byYear||[]).map(function(row){return "<tr><td>"+esc(row.year)+"</td><td>"+esc(row.transactions)+"</td><td>"+esc(mt(row.gross))+"</td><td>"+esc(mt(row.fee))+"</td><td>"+esc(mt(row.net))+"</td></tr>";}).join("");
         html+="<h3>Pagamentos por ano</h3>"+(yearRows?"<div class='admin-table-wrap'><table class='admin-table'><thead><tr><th>Ano</th><th>Pagamentos</th><th>Bruto</th><th>Taxas</th><th>Líquido</th></tr></thead><tbody>"+yearRows+"</tbody></table></div>":"<p class='admin-empty'>Sem pagamentos com data confirmada neste período.</p>");
         if(finance.fee==null||finance.net==null)html+="<p class='admin-note'>Taxas e valores líquidos só são apresentados quando todos os pagamentos do período têm os campos reais devolvidos pela ePay. Não é aplicada uma percentagem estimada.</p>";
+        if(finance.unclassifiedCommercialTransactions||finance.testTransactions)html+="<p class='admin-note'>Excluídos da receita: "+esc(finance.testTransactions||0)+" pagamentos de teste e "+esc(finance.unclassifiedCommercialTransactions||0)+" pagamentos sem classificação comercial confirmada.</p>";
         html+="<p class='admin-note'>Os valores representam pagamentos de assinatura confirmados e activados. Pagamentos pendentes, falhados ou cancelados não entram na receita bruta confirmada.</p>";
         html+="<button class='btn sec' type='button' id='admin-subscription-csv'>Exportar resumo CSV</button>";
         destino.innerHTML=html;
