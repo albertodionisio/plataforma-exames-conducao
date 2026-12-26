@@ -92,9 +92,10 @@ const db = {
     id: "provider-1", external_reference: "estrada_" + id,
     amount: "150.00", currency: "MZN", status: "refunded"
   });
-  assert.equal(cancelled.status, "cancelled");
+  assert.equal(cancelled.status, "refunded");
   assert.equal(cancelled.commissionReversed, true);
-  assert.equal(documents.get(key).status, "cancelled");
+  assert.equal(documents.get(key).status, "refunded");
+  assert.ok(documents.get(key).refundedAt, "o instante do reembolso deve ficar registado");
   assert.equal(documents.get("affiliates/affiliate-owner").balanceCents, 0);
   assert.equal(documents.get("affiliate_attributions/uid-account").commissionReversed, true);
   assert.ok(documents.has("affiliate_ledger/reversal_" + id));
@@ -104,7 +105,7 @@ const db = {
     id: "provider-1", external_reference: "estrada_" + id,
     amount: "150.00", currency: "MZN", status: "paid"
   });
-  assert.equal(latePaid.status, "cancelled");
+  assert.equal(latePaid.status, "refunded");
   assert.equal(latePaid.duplicate, true);
   assert.equal(writes.length, 0);
 
