@@ -28,7 +28,8 @@ assert.match(overview, /refundRows/, "o resumo deve filtrar os reembolsos pela d
 assert.match(overview, /refundedAt/, "o resumo deve usar a data de reembolso e não a data de pagamento");
 assert.match(overview, /metrics\.refunds/, "o resumo deve agregar apenas reembolsos classificados");
 assert.match(overview, /unclassifiedPaidTransactions/, "o resumo deve sinalizar pagamentos não classificados");
-assert.match(analyticsApi, /refundedAt/, "a API de gráficos deve consultar reembolsos reais");
+assert.match(analyticsApi, /status.*refunded/, "a API de gráficos deve consultar reembolsos reais");
+assert.match(analytics, /refundedAt/, "o agregador deve classificar reembolsos pela data do reembolso");
 assert.match(analyticsApi, /status.*in.*paid.*failed.*cancelled.*refunded/, "a taxa de aprovação deve usar tentativas em estados terminais");
 assert.match(analytics, /approvalRate:/, "o agregador deve calcular a taxa de aprovação");
 assert.match(analytics, /amountSeries\(currentRefunds/, "o agregador deve construir a série diária do valor reembolsado");
