@@ -76,7 +76,7 @@ Fluxo planeado:
 6. O ledger é actualizado uma única vez após confirmação.
 7. Em falha definitiva/cancelamento, a reserva é libertada ou revertida de forma idempotente.
 
-Não marcar pedido como pago apenas porque foi enviado ao fornecedor. Não activar transferências automáticas antes de autorização explícita, testes e confirmação comercial. O mínimo de 21 MT e as regras de taxa já definidas para o programa de afiliados devem continuar visíveis, mas a taxa real do fornecedor deve ser contabilizada separadamente; não presumir que a taxa cobrada ao utilizador cobre sempre o custo PawaPay.
+Não marcar pedido como pago apenas porque foi enviado ao fornecedor. Não activar transferências automáticas antes de autorização explícita, testes e confirmação comercial. O mínimo de 225 MT e as regras de taxa já definidas para o programa de afiliados devem continuar visíveis, mas a taxa real do fornecedor deve ser contabilizada separadamente; não presumir que a taxa cobrada ao utilizador cobre sempre o custo PawaPay.
 
 ### AdCash — publicidade e reporting
 
