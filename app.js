@@ -1239,7 +1239,7 @@ function pararRelogio() {
         if(!results[0].ok)throw new Error(results[0].data.error||"Não foi possível consultar a receita de assinaturas.");
         if(!results[1].ok)throw new Error(results[1].data.error||"Não foi possível consultar os movimentos de afiliados.");
         var overview=results[0].data||{},affiliate=results[1].data||{},finance=affiliate.finance||{};
-        var revenue=overview.subscriptionRevenue||{},commissions=finance.commissions||{},withdrawals=finance.withdrawals||{};
+        var revenue=overview.subscriptionRevenue||{},commissions=finance.commissions||{},withdrawals=finance.withdrawals||{},affiliateSummary=affiliate.affiliateSummary||{},affiliateTiers=affiliateSummary.tierCounts||{};
         var adcashResult=results[2],ads=adcashResult.ok?adcashResult.data||{}:{},report=ads.report||{},adTotals=report.totals||{},balance=ads.balance||{};
         function mt(value){return value==null?"Por reconciliar":String(value)+" MT";}
         function count(value){return Number(value||0).toLocaleString("pt-PT");}
@@ -1264,7 +1264,14 @@ function pararRelogio() {
           card("Comissões líquidas",mt(commissions.net),"Geradas menos reversões idempotentes")+
           card("Levantamentos pendentes",mt(withdrawals.pending&&withdrawals.pending.amount),count(withdrawals.pending&&withdrawals.pending.count)+" pedidos")+
           card("Levantamentos aprovados",mt(withdrawals.approved&&withdrawals.approved.amount),count(withdrawals.approved&&withdrawals.approved.count)+" pedidos")+
-          card("Levantamentos pagos",mt(withdrawals.paid&&withdrawals.paid.amount),count(withdrawals.paid&&withdrawals.paid.count)+" pedidos · líquido pago "+mt(withdrawals.paid&&withdrawals.paid.net))+"</div>";
+          card("Levantamentos pagos",mt(withdrawals.paid&&withdrawals.paid.amount),count(withdrawals.paid&&withdrawals.paid.count)+" pedidos · líquido pago "+mt(withdrawals.paid&&withdrawals.paid.net))+"</div>"+
+          "<h4>Perfis e progressão dos afiliados</h4><div class='admin-grid'>"+
+          card("Perfis de afiliado",count(affiliateSummary.count),"Nível 1: "+count(affiliateTiers[1])+" · Nível 2: "+count(affiliateTiers[2])+" · Nível 3: "+count(affiliateTiers[3]))+
+          card("Primeiras assinaturas pagas indicadas",count(affiliateSummary.paidReferrals))+
+          card("Saldo agregado disponível",mt(affiliateSummary.balance))+
+          card("Total de comissões geradas",mt(affiliateSummary.totalEarned))+"</div>"+
+          (affiliateSummary.complete===false?"<p class='admin-note'>A lista de perfis atingiu o limite de consulta; os totais podem estar incompletos.</p>":"")+
+          "<p><a class='btn sec' href='/public/afiliados/admin.html'>Abrir gestão completa de afiliados</a></p>";
         if(commissions.complete===false||!finance.coverage||finance.coverage.withdrawalsComplete===false)html+="<p class='admin-note'>A consulta de movimentos de afiliados atingiu o limite de registos. Os totais estão identificados como incompletos e não devem ser tratados como totais históricos.</p>";
         if(overview.coverage&&(overview.coverage.pendingLimited||overview.coverage.failedLimited||overview.coverage.refundsLimited))html+="<p class='admin-note'>Uma ou mais consultas ePay atingiram o limite de 5.000 registos; os respectivos indicadores estão limitados ao lote consultado.</p>";
         html+="<p class='admin-note'>Os levantamentos pendentes e aprovados são reservas/pedidos, não saídas pagas. O montante pago é apresentado separadamente e não volta a ser subtraído às comissões líquidas.</p>";
