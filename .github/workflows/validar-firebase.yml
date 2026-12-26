@@ -21,6 +21,7 @@ jobs:
           node --check lib/admin.js
           node --check lib/admin-metrics.js
           node --check lib/admin-subscription-finance.js
+          node --check lib/admin-affiliate-finance.js
           node --check lib/adcash-reporting.js
           node --check api/admin/overview.js
           node --check lib/feedback.js
@@ -42,6 +43,7 @@ jobs:
           node --check api/affiliates/dashboard.js
           node --check api/affiliates/withdrawal.js
           node --check api/admin/affiliates/withdrawal.js
+          node --check scripts/testar-admin-affiliate-finance.js
           node --check api/admin/affiliates/reverse.js
           node --check scripts/testar-afiliados.js
           node --check scripts/testar-afiliados-ui.js
@@ -66,6 +68,8 @@ jobs:
         run: node scripts/testar-admin-metrics.js
       - name: Testar agregação e deduplicação das receitas de assinaturas
         run: node scripts/testar-admin-subscription-finance.js
+      - name: Testar ledger e resumo financeiro dos afiliados
+        run: node scripts/testar-admin-affiliate-finance.js
       - name: Testar integração da interface do dashboard de assinaturas
         run: node scripts/testar-admin-subscription-ui.js
       - name: Testar integração da interface do dashboard ePay
