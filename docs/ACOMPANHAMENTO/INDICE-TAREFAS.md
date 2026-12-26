@@ -2,7 +2,7 @@
 
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
-**Gerado em:** 2026-12-25
+**Gerado em:** 2026-12-26
 **Tarefas registadas nas pendências:** 37
 
 ## Estado das oito fases
@@ -58,7 +58,7 @@
 | GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário | **EM CURSO | PENDENTE.md | — |
 | GER-049 | Transversal / fase por mapear | Resiliência do SDK Firebase no Android instalado | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
 | GER-050 | Transversal / fase por mapear | recuperação do cartão virtual ePay e evolução do dashboard de recebimentos | EM CURSO | PENDENTE.md | 2026-12-25 14:43 +02:00. |
-| GER-051 | Transversal / fase por mapear | banners promocionais, momento de apresentação e auditoria de valores inválidos | IMPLEMENTADO NA MAIN | PENDENTE.md | 2026-12-25 22:48 +02:00. |
+| GER-051 | Transversal / fase por mapear | banners promocionais, momento de apresentação e auditoria de valores inválidos | IMPLEMENTADO NA MAIN | PENDENTE.md | 2026-12-26 08:00 +02:00. |
 
 ## Próxima acção indicada no plano
 
