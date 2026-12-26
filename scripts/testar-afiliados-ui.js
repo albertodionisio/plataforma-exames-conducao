@@ -63,6 +63,9 @@ assert.match(affiliateCss, /@media\(max-width:600px\)\{\.af-levels\{grid-templat
 assert.match(panel, /renderInactive[\s\S]*Nível 1[\s\S]*15%[\s\S]*Nível 2[\s\S]*20%[\s\S]*Nível 3[\s\S]*25%/, "Os três cartões de comissão devem aparecer antes da adesão ao programa.");
 assert.match(panel, /Como funciona\?/);
 assert.match(panel, /Taxa: 21%/);
+assert.match(panel, /desconto de 21%[\s\S]*transferência para a tua carteira móvel[\s\S]*processamento do levantamento/i);
+assert.match(panel, /taxa de transferência e processamento/i);
+assert.match(admin, /desconto de 21%[\s\S]*transferência para a carteira móvel[\s\S]*processamento do valor/i);
 assert.match(panel, /Percurso dos níveis/);
 assert.match(panel, /Pessoas convidadas/);
 assert.match(panel, /Total recebido em levantamentos/);
