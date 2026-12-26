@@ -73,13 +73,16 @@ module.exports = async function adminOverview(req, res) {
     const historyRef = db.collection("exam_attempts").where("kind", "==", "history");
 
     const [newUsersSnap, totalUsersSnap, currentPaymentsSnap, previousPaymentsSnap,
-      pendingSnap, failedSnap, historySnap, activeSubscriptionsSnap, epayBalanceSnap] = await Promise.all([
+      pendingSnap, failedSnap, currentRefundsSnap, previousRefundsSnap,
+      historySnap, activeSubscriptionsSnap, epayBalanceSnap] = await Promise.all([
       usersRef.where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).get(),
       usersRef.where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(period.start)).where("paidAt", "<", new Date(period.end)).get(),
       paymentsRef.where("status", "==", "paid").where("paidAt", ">=", new Date(previous.start)).where("paidAt", "<", new Date(previous.end)).get(),
       paymentsRef.where("status", "==", "pending").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
       paymentsRef.where("status", "==", "failed").where("createdAt", ">=", new Date(period.start)).where("createdAt", "<", new Date(period.end)).count().get(),
+      paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(period.start)).where("refundedAt", "<", new Date(period.end)).get(),
+      paymentsRef.where("status", "==", "refunded").where("refundedAt", ">=", new Date(previous.start)).where("refundedAt", "<", new Date(previous.end)).get(),
       historyRef.get(),
       db.collection("subscriptions").where("status", "==", "active").count().get(),
       db.collection("admin_financial_snapshots").doc("epay_balance").get()
@@ -89,6 +92,8 @@ module.exports = async function adminOverview(req, res) {
     const previousPayments = previousPaymentsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
     const currentRevenue = metrics.revenue(currentPayments);
     const previousRevenue = metrics.revenue(previousPayments);
+    const currentRefunds = metrics.refunds(currentRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
+    const previousRefunds = metrics.refunds(previousRefundsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() })));
     const currentSubscriptionRevenue = subscriptionFinance.aggregate(currentPayments);
     const previousSubscriptionRevenue = subscriptionFinance.aggregate(previousPayments);
     const examAttempts = [];
@@ -111,7 +116,14 @@ module.exports = async function adminOverview(req, res) {
       exams: { attemptsInPeriod: examAttempts.length, source: "exam_attempts.items", historyRetention: "máximo 20 resultados por utilizador" },
       subscriptions: { activeNow: activeSubscriptionsSnap.data().count },
       payments: { confirmedTransactions: currentRevenue.transactions,
-        pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count },
+        pendingCreatedInPeriod: pendingSnap.data().count, failedCreatedInPeriod: failedSnap.data().count,
+        refundedTransactions: currentRefunds.transactions },
+      refunds: {
+        currency: currentRefunds.currency, transactions: currentRefunds.transactions,
+        gross: currentRefunds.gross, grossCents: currentRefunds.grossCents,
+        previousPeriodGross: previousRefunds.gross,
+        grossComparison: metrics.comparison(currentRefunds.grossCents, previousRefunds.grossCents)
+      },
       epayBalance: epayBalanceSnap.exists ? {
         available: epayBalanceSnap.data().available ?? null,
         maturing: epayBalanceSnap.data().maturing ?? null,
