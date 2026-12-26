@@ -26,11 +26,11 @@ const refunds = [
   { id: "r2", status: "refunded", currency: "MZN", commercialClass: "test", amount: "1.00", refundedAt: new Date(start + 3 * DAY) }
 ];
 const attempts = [
-  { id: "a1", status: "paid", commercialClass: "commercial", createdAt: new Date(start + DAY), paidAt: new Date(start + DAY) },
-  { id: "a2", status: "failed", commercialClass: "commercial", createdAt: new Date(start + 2 * DAY) },
-  { id: "a3", status: "refunded", commercialClass: "commercial", createdAt: new Date(start + 3 * DAY), paidAt: new Date(start + 3 * DAY) },
-  { id: "a4", status: "cancelled", commercialClass: "commercial", createdAt: new Date(start + 4 * DAY) },
-  { id: "a5", status: "failed", commercialClass: "test", createdAt: new Date(start + 5 * DAY) }
+  { id: "a1", status: "paid", currency: "MZN", commercialClass: "commercial", createdAt: new Date(start + DAY), paidAt: new Date(start + DAY) },
+  { id: "a2", status: "failed", currency: "MZN", commercialClass: "commercial", createdAt: new Date(start + 2 * DAY) },
+  { id: "a3", status: "refunded", currency: "MZN", commercialClass: "commercial", createdAt: new Date(start + 3 * DAY), paidAt: new Date(start + 3 * DAY) },
+  { id: "a4", status: "cancelled", currency: "MZN", commercialClass: "commercial", createdAt: new Date(start + 4 * DAY) },
+  { id: "a5", status: "failed", currency: "MZN", commercialClass: "test", createdAt: new Date(start + 5 * DAY) }
 ];
 const result = analytics.buildAnalytics(users, payments, period, refunds, attempts);
 const sum = series => series.reduce((total, point) => total + point.value, 0);
