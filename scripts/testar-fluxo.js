@@ -28,6 +28,7 @@ const vm = require("node:vm");
     }
     get innerHTML(){ return this._html; }
     addEventListener(n,fn){ this.listeners[n]=fn; }
+    insertAdjacentElement(position,node){ if(position==="afterend")this.parentNode.insertBefore(node,null); return node; }
     querySelector(selector){
       if (selector === "#titulo-pergunta" && this._html.includes("id='titulo-pergunta'")) {
         return {focus:()=>{this.lastFocused="titulo";}};
