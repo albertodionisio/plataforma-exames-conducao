@@ -14,6 +14,7 @@ const result = finance.aggregate([
 ]);
 assert.equal(result.transactions, 3);
 assert.equal(result.testTransactions, 1);
+assert.equal(result.unclassifiedCommercialTransactions, 1);
 assert.equal(result.unclassifiedTransactions, 1);
 assert.equal(result.gross, "300.00");
 assert.equal(result.fee, null, "não estima taxas quando falta um valor real");
