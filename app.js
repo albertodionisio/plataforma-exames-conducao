@@ -1236,10 +1236,10 @@ function pararRelogio() {
         html+="<h3>Assinaturas · ePay · MZN</h3><div class='admin-grid'>"+
           card("Receita bruta confirmada",mt(revenue.gross),count(revenue.transactions)+" pagamentos confirmados")+
           card("Reembolsos confirmados",mt(refunds.gross),count(refunds.transactions)+" transacções")+
-          card("Pagamentos por classificar",count(overview.payments&&overview.payments.unclassifiedPaidTransactions||0),count(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos");
+          card("Pagamentos por classificar",count(overview.payments&&overview.payments.unclassifiedPaidTransactions||0),count(overview.payments&&overview.payments.testPaidTransactions||0)+" testes excluídos")+
           card("Taxas ePay registadas",mt(revenue.fee))+
           card("Recebimento líquido real",mt(revenue.net))+
-          card("Pagamentos associados",count(revenue.transactions),"Apenas pagamentos confirmados")+"</div>";
+          card("Pagamentos associados",count(revenue.transactions),"Apenas pagamentos comerciais confirmados")+"</div>";
         if(revenue.fee==null||revenue.net==null)html+="<p class='admin-note'>Existem pagamentos sem taxa ou líquido devolvido pela ePay. Os totais incompletos permanecem por reconciliar; não são estimados.</p>";
         html+="<h3>Afiliados · comissões e levantamentos · MZN</h3><div class='admin-grid'>"+
           card("Comissões geradas",mt(commissions.gross))+
