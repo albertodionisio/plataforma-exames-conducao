@@ -59,6 +59,14 @@ assert.match(affiliateCss, /align-items:end/);
 assert.match(affiliateCss, /border-left-color:#b7d7c0/);
 assert.match(affiliateCss, /border-left-color:#bfd5e9/);
 assert.match(affiliateCss, /border-left-color:#eadfbe/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-1\{background:#edf5ee/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-2\{background:#eaf2f9/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-3\{background:#f6f1e4/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-1\{background:#edf5ee;min-height:148px/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-2\{background:#eaf2f9;min-height:162px/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-3\{background:#f6f1e4;min-height:176px/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-1,.af-level-card\.af-level-2,.af-level-card\.af-level-3\{min-height:0;padding:9px 11px/);
+
 assert.match(affiliateCss, /@media\(max-width:600px\)\{\.af-levels\{grid-template-columns:1fr/);
 assert.match(panel, /renderInactive[\s\S]*Nível 1[\s\S]*15%[\s\S]*Nível 2[\s\S]*20%[\s\S]*Nível 3[\s\S]*25%/, "Os três cartões de comissão devem aparecer antes da adesão ao programa.");
 assert.match(panel, /Como funciona\?/);
