@@ -95,10 +95,25 @@
   }
 
 
+  function runInterstitial(zoneId, allowedPlans) {
+    if (!config.enabled || !String(zoneId || "").trim()) return Promise.resolve(false);
+    if (Array.isArray(allowedPlans) && allowedPlans.indexOf(planCode()) === -1) return Promise.resolve(false);
+    return loadLibrary().then(function (aclib) {
+      if (!aclib || typeof aclib.runInterstitial !== "function")
+        throw new Error("runInterstitial não está disponível na biblioteca AdCash.");
+      aclib.runInterstitial({ zoneId: String(zoneId).trim() });
+      return true;
+    }).catch(function (error) {
+      if (window.console && console.warn) console.warn("AdCash [interstitial]:", error.message);
+      return false;
+    });
+  }
+
   window.ESTRADA_ADS = {
     slots: slots,
     html: html,
     mount: mount,
+    runInterstitial: runInterstitial,
     setPlanProvider: function (provider) {
       if (typeof provider === "function") planProvider = provider;
     }
