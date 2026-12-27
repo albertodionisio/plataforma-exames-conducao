@@ -15,6 +15,7 @@ const sandbox = {
 vm.runInNewContext(source, sandbox);
 const ads = sandbox.window.ESTRADA_ADS;
 assert.ok(ads, "a API AdCash deve ser publicada");
+assert.equal(typeof ads.runInterstitial, "function", "expor o executor do formato Interstitial");
 assert.equal(Object.keys(ads.slots).length, 15, "manter as 15 posições inventariadas");
 const counts = {};
 Object.keys(ads.slots).forEach(function (id) {
@@ -56,6 +57,9 @@ assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"), "manter a zona I
 assert.ok(!source.includes("runInPagePush"), "não executar um método de In-Page Push sem a etiqueta oficial verificada");
 assert.ok(plans.includes('html("planos-entre-semanal-mensal")'));
 assert.ok(source.includes('aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id })'));
+assert.ok(source.includes('aclib.runInterstitial({ zoneId: String(zoneId).trim() })'));
+assert.ok(app.includes('runInterstitial("12605082", ["free", "weekly_basic"])'),
+  "o Interstitial 12605082 deve ser chamado depois de uma nova submissão do exame");
 
 assert.ok(!source.includes("AdSense") && !source.includes("AdMob"));
-console.log("testar-adcash-placements: OK — 15 posições, política por plano, zonas configuráveis e sem placeholders.");
+console.log("testar-adcash-placements: OK — 15 posições, política por plano, Display, Interstitial de resultado e sem placeholders.");
