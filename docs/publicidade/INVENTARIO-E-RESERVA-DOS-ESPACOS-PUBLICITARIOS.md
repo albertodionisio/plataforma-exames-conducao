@@ -1,6 +1,6 @@
 # Inventário e reserva dos espaços publicitários — ESTRADA-JB
 
-**Fonte de verdade:** este inventário. Não eliminar uma posição apenas porque a respectiva zona AdCash ainda não foi criada/configurada. A interface só cria um contentor quando a posição é elegível, a publicidade está activada e existe uma zona válida; não apresenta caixas brancas, imagens ilustrativas ou placeholders.
+**Fonte de verdade:** este inventário. Não eliminar uma posição apenas porque a respectiva zona AdCash ainda não foi criada/configurada. A interface cria o contentor quando a posição é elegível, a publicidade está activada e existe uma zona válida; reserva a dimensão da posição mesmo sem criativo, sem apresentar caixas brancas, imagens ilustrativas ou placeholders.
 
 ## Política de elegibilidade por plano
 
@@ -39,7 +39,7 @@ A elegibilidade é explícita por posição no registo `public/ads/adcash.js`; n
 - Provedor único: **AdCash**. Não integrar AdSense nem AdMob.
 - O build do frontend publica em `public/api-config.js` apenas a configuração necessária para o cliente. Os valores das zonas não são escritos nos logs; os logs indicam somente quais variáveis estão preenchidas.
 - A biblioteca `https://www.acscdn.com/script/aclib.js` é carregada uma vez e as posições Display usam `aclib.runBanner({ zoneId, renderIn })`. Cada posição tem a sua própria zona e contentor; os IDs nunca são reutilizados entre locais.
-- O contentor só é criado quando `VITE_ADS_ENABLED=true`, a zona está preenchida e o plano tem direito à posição. Se a biblioteca falhar ou não surgir uma peça publicitária, o contentor é removido; não fica um espaço vazio.
+- O contentor só é criado quando `VITE_ADS_ENABLED=true`, a zona está preenchida e o plano tem direito à posição. A elegibilidade é avaliada por posição: cada pacote desliga apenas as posições excluídas pela respectiva matriz; as restantes continuam ligadas. Sem pacote válido, incluindo depois do fim da tolerância, aplica-se automaticamente o plano Free. Se a biblioteca falhar ou não surgir uma peça publicitária, o espaço elegível mantém a sua dimensão reservada; não se apresenta placeholder nem se simula uma impressão.
 - As posições sem zona continuam registadas, mas não mostram conteúdo nem caixas ilustrativas. As quatro zonas criadas em 27/12/2026 estão individualmente associadas: Sinais `12605654` (728×90), Código `12605662` (728×90), Quiz abaixo da configuração `12605690` (336×280) e último espaço do Catálogo `12605718` (336×280). O espaço do resultado do Quiz permanece sem zona até nova decisão do proprietário.
 - A zona In-Page Push está registada em `VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH`, destinada ao Quiz de Sinais. A execução permanece deliberadamente desactivada até ser incorporada a etiqueta exacta gerada no painel AdCash; não se deve adivinhar o nome do método. In-Page Push não substitui o Display 250×250.
 - As métricas de impressões, cliques, CPM e ganhos continuam no separador AdCash do painel administrativo, separadas das receitas ePay.
