@@ -2136,11 +2136,9 @@ function pararRelogio() {
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    // Indicação visual do ponto central de espera para o anúncio Interstitial.
-    // A seta orienta o utilizador sem bloquear o resultado ou simular a entrega do anúncio.
-    h += "<div class='adcash-espera-interstitial' role='status' aria-live='polite'>" +
-      "<span class='adcash-espera-seta' aria-hidden='true'>↓</span>" +
-      "<span class='adcash-espera-texto'>Aguarde aqui pelo anúncio</span></div>";
+    // Mostrar a seta apenas quando o Interstitial estiver activo e o plano for elegível.
+    if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.interstitialHintHTML === "function")
+      h += window.ESTRADA_ADS.interstitialHintHTML("12605082", ["free", "weekly_basic"]);
     h += acoesResultado(r.n, false) + adSlotHTML("resultado-exame-inferior");
     app.innerHTML = h;
     montarAnuncios();
