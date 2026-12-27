@@ -2113,11 +2113,6 @@ function pararRelogio() {
     enviarResultado(idResultado, instante, estado.res, ultimoGuardado);
     location.hash = "#/resultado";
     resultado();
-    // Piloto AdCash: chamar o Interstitial apenas após uma nova submissão,
-    // mantendo o resultado e o semáforo já renderizados. A elegibilidade
-    // segue a posição de resultado reservada aos planos Free e Semanal Básico.
-    if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.runInterstitial === "function")
-      window.ESTRADA_ADS.runInterstitial("12605082", ["free", "weekly_basic"]);
   }
   function semaforo(aprovado) {
     return "<div class='semaforo " + (aprovado ? "aprovado" : "reprovado") +
@@ -2136,9 +2131,6 @@ function pararRelogio() {
       "<p>Certas: <b>" + r.certas + "</b> · Erradas: <b>" + r.erradas +
       "</b> · Em branco: <b>" + r.branco + "</b></p>" +
       "<p>Tempo: " + (r.motivo === "tempo" ? "terminou; exame submetido automaticamente." : "submissão pelo candidato.") + "</p></div>";
-    // Mostrar a seta apenas quando o Interstitial estiver activo e o plano for elegível.
-    if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.interstitialHintHTML === "function")
-      h += window.ESTRADA_ADS.interstitialHintHTML("12605082", ["free", "weekly_basic"]);
     h += acoesResultado(r.n, false) + adSlotHTML("resultado-exame-inferior");
     app.innerHTML = h;
     montarAnuncios();
