@@ -12,6 +12,7 @@ const adsEnabled = /^(1|true|yes)$/i.test(env("VITE_ADS_ENABLED"));
 const zones = {
   catalogTop: env("VITE_ADCASH_ZONE_CATALOGO_728X90") || env("VITE_ADCASH_ZONE_CATALOGO"),
   catalogBottom336: env("VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280"),
+  catalogMiddle300x100: env("VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100"),
   quizConfig336: env("VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280"),
   trafficSignsHeader: env("VITE_ADCASH_ZONE_SINAIS_TRANSITO_728X90"),
   roadCodeHeader: env("VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90"),
