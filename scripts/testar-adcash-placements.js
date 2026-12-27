@@ -69,6 +69,7 @@ assert.ok(build.includes("VITE_ADCASH_ZONE_SINAIS_TRANSITO_728X90"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_PLANOS_VIDEO_SLIDER"));
 assert.ok(index.includes("public/ads/adcash.js") && index.includes("public/ads/adcash.css"));
 assert.ok(app.includes('adSlotHTML("catalogo-superior")') && app.includes('adSlotHTML("catalogo-inferior")'));
 assert.ok(app.includes('adSlotHTML("resultado-exame-inferior")') && app.includes('adSlotHTML("revisao-entre-perguntas")'));
@@ -76,10 +77,11 @@ assert.ok(quiz.includes('html("quiz-configuracao-inferior")') && quiz.includes('
 assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"), "manter a zona In-Page Push identificada sem adivinhar o seu método de execução");
 assert.ok(!source.includes("runInPagePush"), "não executar um método de In-Page Push sem a etiqueta oficial verificada");
 assert.ok(plans.includes('html("planos-entre-semanal-mensal")'));
-assert.ok(source.includes('invocationScript.text = "aclib.runBanner({ zoneId: " + JSON.stringify(zoneId) + " });"'), "executar a etiqueta oficial dentro do contentor pai");
+assert.ok(source.includes('invocationScript.text = "aclib." + method + "({ zoneId: " + JSON.stringify(zoneId) + " });"'), "executar a etiqueta oficial correspondente ao formato dentro do contentor pai");
+assert.ok(source.includes('slot.format === "videoSlider" ? "runVideoSlider" : "runBanner"'), "usar runVideoSlider apenas para a zona de Planos");
 assert.ok(!source.includes("renderIn"), "não usar parâmetro ausente da etiqueta oficial AdCash");
 assert.ok(source.includes("element.appendChild(invocationScript)"), "o script de execução deve ser filho do contentor da posição");
-assert.ok(source.includes('element.style.minHeight = slot.height + "px"'), "reservar a altura real da posição elegível");
+assert.ok(source.includes('element.style.minHeight = slot.height > 0 ? slot.height + "px" : "0"'), "reservar altura Display sem forçar uma caixa para Video Slider");
 assert.ok(!source.includes("window.setTimeout"), "não apagar posições por timeout sem criativo");
 assert.ok(source.includes("A posição permanece reservada mesmo quando a AdCash demora ou não entrega criativo."), "falha de entrega mantém o espaço reservado");
 assert.ok(css.includes("min-height: 1px"), "o espaço reservado não pode colapsar quando o AdCash não entrega criativo");
@@ -88,4 +90,4 @@ assert.ok(!source.includes("runInterstitial"), "o Interstitial temporário não 
 assert.ok(!app.includes("12605082"), "a zona de teste não pode ser chamada pela aplicação");
 
 assert.ok(!source.includes("AdSense") && !source.includes("AdMob"));
-console.log("testar-adcash-placements: OK — 15 posições, quatro zonas individuais, dimensões, política por plano e sem Interstitial/placeholder.");
+console.log("testar-adcash-placements: OK — 15 posições, cinco zonas Display, Video Slider, dimensões, política por plano e sem Interstitial/placeholder.");
