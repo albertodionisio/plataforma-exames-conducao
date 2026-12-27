@@ -114,6 +114,13 @@
     html: html,
     mount: mount,
     runInterstitial: runInterstitial,
+    interstitialHintHTML: function (zoneId, allowedPlans) {
+      if (!config.enabled || !String(zoneId || "").trim()) return "";
+      if (Array.isArray(allowedPlans) && allowedPlans.indexOf(planCode()) === -1) return "";
+      return "<div class='adcash-espera-interstitial' role='status' aria-live='polite'>" +
+        "<span class='adcash-espera-seta' aria-hidden='true'>↓</span>" +
+        "<span class='adcash-espera-texto'>Aguarde aqui pelo anúncio</span></div>";
+    },
     setPlanProvider: function (provider) {
       if (typeof provider === "function") planProvider = provider;
     }
