@@ -6,7 +6,7 @@ const vm = require("node:vm");
 const source = fs.readFileSync("public/ads/adcash.js", "utf8");
 const sandbox = {
   window: { ESTRADA_ADS_CONFIG: { enabled: true, zones: {
-    catalogTop: "zone-top", catalogBottom336: "zone-catalog-336",
+    catalogTop: "zone-top", catalogBottom336: "zone-catalog-336", catalogMiddle300x100: "12606070",
     quizConfig336: "zone-quiz-config-336", trafficSignsHeader: "zone-signs-header",
     roadCodeHeader: "zone-road-header", quizBottom250: "zone-quiz-250", quizSigns: "zone-signs",
     quizInPagePush: "zone-push"
@@ -31,6 +31,10 @@ assert.equal(counts.monthly_full, undefined);
 ads.setPlanProvider(function () { return "free"; });
 assert.ok(ads.html("catalogo-superior").includes("estrada-ad-catalogo-superior"));
 assert.ok(ads.html("catalogo-inferior").includes("336x280"));
+assert.ok(ads.html("catalogo-entre-exames").includes("300x100"), "o anúncio central do catálogo usa 300×100");
+assert.equal(ads.slots["catalogo-entre-exames"].zone, "catalogMiddle300x100");
+assert.equal(ads.slots["catalogo-entre-exames"].height, 100);
+assert.equal(ads.slots["catalogo-entre-exames"].plans.join(","), "free");
 assert.ok(ads.html("quiz-configuracao-inferior").includes("336x280"));
 assert.ok(ads.html("sinais-transito-cabecalho"));
 assert.ok(ads.html("codigo-estrada-cabecalho"));
@@ -56,6 +60,7 @@ const css = fs.readFileSync("public/ads/adcash.css", "utf8");
 const plans = fs.readFileSync("public/assinaturas/planos.js", "utf8");
 assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_728X90"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_SINAIS_TRANSITO_728X90"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90"));
