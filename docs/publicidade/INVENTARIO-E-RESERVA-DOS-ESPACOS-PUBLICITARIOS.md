@@ -1,5 +1,7 @@
 # Inventário e reserva dos espaços publicitários — ESTRADA-JB
 
+**Dossier técnico de integração:** consultar [INTEGRACAO-ADCASH.md](../adcash/INTEGRACAO-ADCASH.md) para as etiquetas Standard completas, IDs de zona, variáveis de ambiente, ficheiros, passos de diagnóstico e continuidade entre sessões.
+
 **Fonte de verdade:** este inventário. Não eliminar uma posição apenas porque a respectiva zona AdCash ainda não foi criada/configurada. A interface cria o contentor quando a posição é elegível, a publicidade está activada e existe uma zona válida; reserva a dimensão da posição mesmo sem criativo, sem apresentar caixas brancas, imagens ilustrativas ou placeholders.
 
 ## Política de elegibilidade por plano
