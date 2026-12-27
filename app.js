@@ -2113,6 +2113,11 @@ function pararRelogio() {
     enviarResultado(idResultado, instante, estado.res, ultimoGuardado);
     location.hash = "#/resultado";
     resultado();
+    // Piloto AdCash: chamar o Interstitial apenas após uma nova submissão,
+    // mantendo o resultado e o semáforo já renderizados. A elegibilidade
+    // segue a posição de resultado reservada aos planos Free e Semanal Básico.
+    if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.runInterstitial === "function")
+      window.ESTRADA_ADS.runInterstitial("12605082", ["free", "weekly_basic"]);
   }
   function semaforo(aprovado) {
     return "<div class='semaforo " + (aprovado ? "aprovado" : "reprovado") +
