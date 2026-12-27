@@ -68,6 +68,7 @@
     element.dataset.adcashStarted = "1";
     element.style.width = slot.width + "px";
     element.style.maxWidth = "100%";
+    element.style.minHeight = slot.height + "px";
     loadLibrary().then(function (aclib) {
       if (!element.isConnected) return;
       if (!aclib || typeof aclib.runBanner !== "function") throw new Error("runBanner não está disponível na biblioteca AdCash.");
@@ -79,13 +80,10 @@
       }) : null;
       if (observer) observer.observe(element, { childList: true, subtree: true });
       aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id });
-      window.setTimeout(function () {
-        if (observer) observer.disconnect();
-        if (!hasCreative(element) && element.parentNode) element.remove();
-        else if (hasCreative(element)) element.classList.add("adcash-slot--loaded");
-      }, 12000);
+      // A posição permanece reservada mesmo quando a AdCash demora ou não entrega criativo.
+      if (hasCreative(element)) element.classList.add("adcash-slot--loaded");
     }).catch(function (error) {
-      if (element.parentNode) element.remove();
+      // Falha de biblioteca/rede não desliga a posição elegível nem apaga o espaço.
       if (window.console && console.warn) console.warn("AdCash [" + slotId + "]:", error.message);
     });
   }
