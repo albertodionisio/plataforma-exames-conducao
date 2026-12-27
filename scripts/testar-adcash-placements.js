@@ -52,6 +52,7 @@ const build = fs.readFileSync("scripts/build-api-config.js", "utf8");
 const index = fs.readFileSync("index.html", "utf8");
 const app = fs.readFileSync("app.js", "utf8");
 const quiz = fs.readFileSync("public/quiz-sinais.js", "utf8");
+const css = fs.readFileSync("public/ads/adcash.css", "utf8");
 const plans = fs.readFileSync("public/assinaturas/planos.js", "utf8");
 assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_728X90"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280"));
@@ -68,6 +69,11 @@ assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"), "manter a zona I
 assert.ok(!source.includes("runInPagePush"), "não executar um método de In-Page Push sem a etiqueta oficial verificada");
 assert.ok(plans.includes('html("planos-entre-semanal-mensal")'));
 assert.ok(source.includes('aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id })'));
+assert.ok(source.includes('element.style.minHeight = slot.height + "px"'), "reservar a altura real da posição elegível");
+assert.ok(!source.includes("window.setTimeout"), "não apagar posições por timeout sem criativo");
+assert.ok(source.includes("Falha de biblioteca/rede não desliga a posição elegível"), "falha de entrega mantém o espaço reservado");
+assert.ok(css.includes("min-height: 1px"), "o espaço reservado não pode colapsar quando o AdCash não entrega criativo");
+assert.ok(!css.includes("opacity: 0"), "a posição reservada não pode ficar invisível por falta de criativo");
 assert.ok(!source.includes("runInterstitial"), "o Interstitial temporário não pode permanecer na integração");
 assert.ok(!app.includes("12605082"), "a zona de teste não pode ser chamada pela aplicação");
 
