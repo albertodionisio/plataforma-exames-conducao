@@ -78,7 +78,7 @@ assert.ok(!source.includes("renderIn"), "não usar parâmetro ausente da etiquet
 assert.ok(source.includes("element.appendChild(invocationScript)"), "o script de execução deve ser filho do contentor da posição");
 assert.ok(source.includes('element.style.minHeight = slot.height + "px"'), "reservar a altura real da posição elegível");
 assert.ok(!source.includes("window.setTimeout"), "não apagar posições por timeout sem criativo");
-assert.ok(source.includes("Falha de biblioteca/rede não desliga a posição elegível"), "falha de entrega mantém o espaço reservado");
+assert.ok(source.includes("A posição permanece reservada mesmo quando a AdCash demora ou não entrega criativo."), "falha de entrega mantém o espaço reservado");
 assert.ok(css.includes("min-height: 1px"), "o espaço reservado não pode colapsar quando o AdCash não entrega criativo");
 assert.ok(!css.includes("opacity: 0"), "a posição reservada não pode ficar invisível por falta de criativo");
 assert.ok(!source.includes("runInterstitial"), "o Interstitial temporário não pode permanecer na integração");
