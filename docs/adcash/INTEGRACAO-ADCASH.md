@@ -2,7 +2,7 @@
 
 > **Objectivo:** servir de ponto único de continuidade para qualquer sessão que vá configurar, integrar, diagnosticar ou validar anúncios AdCash na ESTRADA-JB. Ler este documento antes de alterar publicidade. A fonte de código é a branch `main`; não criar branches nem PRs.
 
-**Estado geral em 27/12/2026:** as quatro zonas Display abaixo estão identificadas no código e as alterações de integração foram publicadas no Render. **A entrega de anúncios reais continua NÃO CONFIRMADA**: o proprietário reporta que os espaços continuam sem publicidade visível. Não confundir zona criada, código publicado, chamada executada, impressão registada e criativo visível — são estados diferentes.
+**Estado geral em 27/12/2026:** as cinco zonas Display abaixo estão identificadas no código e as alterações de integração foram publicadas no Render. **A entrega de anúncios reais continua NÃO CONFIRMADA**: o proprietário reporta que os espaços continuam sem publicidade visível. Não confundir zona criada, código publicado, chamada executada, impressão registada e criativo visível — são estados diferentes.
 
 ## 1. Conta, website e publicação
 
@@ -27,6 +27,7 @@ As quatro etiquetas abaixo foram copiadas dos códigos Standard gerados pelo pai
 | Código da Estrada — cabeçalho | `12605662` | 728×90 | `VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90` |
 | Quiz de Sinais — abaixo da configuração | `12605690` | 336×280 | `VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280` |
 | Catálogo de Exames — posição inferior | `12605718` | 336×280 | `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280` |
+| Catálogo de Exames — entre Exames 25 e 26 | `12606070` | 300×100 | `VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100` |
 
 ### Etiquetas Standard exactas
 
@@ -80,6 +81,20 @@ O painel forneceu a estrutura seguinte para cada zona. Os IDs são os únicos el
 </div>
 ```
 
+
+
+**Catálogo de Exames — 12606070**
+```html
+<script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
+<div>
+  <script type="text/javascript">
+    aclib.runBanner({
+      zoneId: '12606070',
+    });
+  </script>
+</div>
+```
+
 **Importante para a implementação SPA:** não copiar quatro vezes a etiqueta completa com quatro bibliotecas. A aplicação carrega `aclib.js` uma vez e executa a chamada oficial de cada zona no script filho do respectivo contentor. O código actual usa apenas `aclib.runBanner({ zoneId })`; não usa `renderIn`, porque esse parâmetro não consta das etiquetas oficiais enviadas.
 
 ## 3. Mapa das posições publicitárias da plataforma
@@ -90,7 +105,7 @@ O inventário persistente completo está em [INVENTARIO-E-RESERVA-DOS-ESPACOS-PU
 |---|---|---:|---|
 | `catalogo-superior` | Catálogo, depois da introdução | 728×90 | `catalogTop` |
 | `quiz-sinais-superior` | Quiz de Sinais, antes do cabeçalho | 728×90 | `quizSigns` |
-| `catalogo-entre-exames` | Catálogo, entre Exames 25 e 26 | 300×250 | Sem zona |
+| `catalogo-entre-exames` | Catálogo, entre Exames 25 e 26 | 300×100 | `catalogMiddle300x100` — zona 12606070 |
 | `catalogo-inferior` | Catálogo, posição inferior depois da grelha | 336×280 | `catalogBottom336` — zona 12605718 |
 | `planos-superior` | Planos, acima dos cartões | 728×90 | Sem zona |
 | `planos-entre-semanal-mensal` | Planos, entre Semanal Completo e Mensal Básico | 728×90 | Sem zona |
@@ -104,7 +119,7 @@ O inventário persistente completo está em [INVENTARIO-E-RESERVA-DOS-ESPACOS-PU
 | `quiz-configuracao-inferior` | Quiz de Sinais, abaixo da configuração | 336×280 | `quizConfig336` — zona 12605690 |
 | `quiz-resultado-inferior` | Quiz de Sinais, depois do resultado | 250×250 | `quizBottom250` — sem zona confirmada |
 
-**Não confundir formatos:** as quatro zonas novas fornecidas pelo proprietário são 728×90 e 336×280. Existem reservas antigas de 250×250 e 300×250; não alterar essas dimensões nem atribuir-lhes os IDs das zonas novas.
+**Não confundir formatos:** as cinco zonas Display activas/configuradas têm dimensões 728×90, 336×280 e 300×100. A posição central do Catálogo foi actualizada para 300×100 por indicação do proprietário e mantém-se entre Exames 25 e 26. As outras reservas de 250×250, 300×250 e 350×220 permanecem inalteradas.
 
 ## 4. Ficheiros e fluxo de configuração
 
@@ -127,6 +142,7 @@ O inventário persistente completo está em [INVENTARIO-E-RESERVA-DOS-ESPACOS-PU
 - `VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90=12605662`
 - `VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280=12605690`
 - `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280=12605718`
+- `VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100=12606070`
 
 Também existem variáveis antigas/reservadas, como `VITE_ADCASH_ZONE_CATALOGO_728X90`, `VITE_ADCASH_ZONE_CATALOGO`, `VITE_ADCASH_ZONE_QUIZ_SINAIS`, `VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250` e `VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH`. Não lhes atribuir IDs por suposição. Confirmar a correspondência no painel e no inventário antes de as activar.
 
