@@ -2,7 +2,7 @@
 
 > **Objectivo:** servir de ponto único de continuidade para qualquer sessão que vá configurar, integrar, diagnosticar ou validar anúncios AdCash na ESTRADA-JB. Ler este documento antes de alterar publicidade. A fonte de código é a branch `main`; não criar branches nem PRs.
 
-**Estado geral em 27/12/2026:** cinco zonas Display e uma zona Video Slider estão identificadas; a entrega de anúncios reais continua NÃO CONFIRMADA. **A entrega de anúncios reais continua NÃO CONFIRMADA**: o proprietário reporta que os espaços continuam sem publicidade visível. Não confundir zona criada, código publicado, chamada executada, impressão registada e criativo visível — são estados diferentes.
+**Estado geral em 27/12/2026:** cinco zonas Display e uma zona Video Slider estão identificadas no código. **A entrega de anúncios reais continua NÃO CONFIRMADA**: o proprietário reporta que os espaços continuam sem publicidade visível. Não confundir zona criada, código publicado, chamada executada, impressão registada e criativo visível — são estados diferentes.
 
 ## 1. Conta, website e publicação
 
@@ -19,7 +19,7 @@
 
 ## 2. Zonas Display oficiais e etiquetas fornecidas pelo proprietário
 
-As cinco etiquetas Display abaixo foram copiadas dos códigos Standard gerados pelo painel AdCash e enviados pelo proprietário. A sexta zona usa o formato Video Slider e o método próprio `aclib.runVideoSlider`. Todas usam a mesma biblioteca e o método `aclib.runBanner`. O painel instrui carregar a biblioteca no `<head>`, tão alto quanto possível; se já estiver carregada, não a duplicar. O criativo Display é injectado no elemento pai do script que chama `runBanner`.
+As cinco etiquetas Display abaixo foram copiadas dos códigos Standard gerados pelo painel AdCash e enviados pelo proprietário. Todas usam a mesma biblioteca: as cinco zonas Display executam `aclib.runBanner`, enquanto a sexta zona, Video Slider, executa `aclib.runVideoSlider`. O painel instrui carregar a biblioteca no `<head>`, tão alto quanto possível; se já estiver carregada, não a duplicar. O criativo Display é injectado no elemento pai do script que chama `runBanner`.
 
 | Posição funcional | Zone ID | Formato | Variável de ambiente no build |
 |---|---:|---:|---|
@@ -103,7 +103,7 @@ O painel forneceu a estrutura seguinte para cada zona. Os IDs são os únicos el
 </div>
 ```
 
-**Importante para a implementação SPA:** não copiar quatro vezes a etiqueta completa com quatro bibliotecas. A aplicação carrega `aclib.js` uma vez e executa a chamada oficial de cada zona no script filho do respectivo contentor. O código actual usa apenas `aclib.runBanner({ zoneId })`; não usa `renderIn`, porque esse parâmetro não consta das etiquetas oficiais enviadas.
+**Importante para a implementação SPA:** não copiar várias vezes a etiqueta da biblioteca. A aplicação carrega `aclib.js` uma vez e executa a chamada oficial no script filho do contentor correspondente: `aclib.runBanner({ zoneId })` para Display e `aclib.runVideoSlider({ zoneId })` apenas na última posição da página Planos. Não usar `renderIn`, que não consta das etiquetas oficiais enviadas.
 
 ## 3. Mapa das posições publicitárias da plataforma
 
