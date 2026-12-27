@@ -6,8 +6,9 @@ const vm = require("node:vm");
 const source = fs.readFileSync("public/ads/adcash.js", "utf8");
 const sandbox = {
   window: { ESTRADA_ADS_CONFIG: { enabled: true, zones: {
-    catalogTop: "zone-top", catalogBottom250: "zone-catalog-250",
-    quizBottom250: "zone-quiz-250", quizSigns: "zone-signs",
+    catalogTop: "zone-top", catalogBottom336: "zone-catalog-336",
+    quizConfig336: "zone-quiz-config-336", trafficSignsHeader: "zone-signs-header",
+    roadCodeHeader: "zone-road-header", quizBottom250: "zone-quiz-250", quizSigns: "zone-signs",
     quizInPagePush: "zone-push"
   } } },
   document: {}
@@ -15,7 +16,7 @@ const sandbox = {
 vm.runInNewContext(source, sandbox);
 const ads = sandbox.window.ESTRADA_ADS;
 assert.ok(ads, "a API AdCash deve ser publicada");
-assert.equal(typeof ads.runInterstitial, "function", "expor o executor do formato Interstitial");
+assert.equal(typeof ads.runInterstitial, "undefined", "não expor nem executar o Interstitial de teste");
 assert.equal(Object.keys(ads.slots).length, 15, "manter as 15 posições inventariadas");
 const counts = {};
 Object.keys(ads.slots).forEach(function (id) {
@@ -29,7 +30,14 @@ assert.equal(counts.monthly_full, undefined);
 
 ads.setPlanProvider(function () { return "free"; });
 assert.ok(ads.html("catalogo-superior").includes("estrada-ad-catalogo-superior"));
-assert.ok(ads.html("catalogo-inferior").includes("250x250"));
+assert.ok(ads.html("catalogo-inferior").includes("336x280"));
+assert.ok(ads.html("quiz-configuracao-inferior").includes("336x280"));
+assert.ok(ads.html("sinais-transito-cabecalho"));
+assert.ok(ads.html("codigo-estrada-cabecalho"));
+assert.equal(ads.slots["sinais-transito-cabecalho"].zone, "trafficSignsHeader");
+assert.equal(ads.slots["codigo-estrada-cabecalho"].zone, "roadCodeHeader");
+assert.equal(ads.slots["quiz-configuracao-inferior"].zone, "quizConfig336");
+assert.equal(ads.slots["quiz-resultado-inferior"].zone, "quizBottom250", "posição de resultado mantém zona separada ainda não configurada");
 ads.setPlanProvider(function () { return "monthly_full"; });
 assert.equal(ads.html("catalogo-superior"), "", "Mensal Completo não deve criar qualquer contentor publicitário");
 assert.equal(ads.html("quiz-configuracao-inferior"), "");
@@ -46,7 +54,10 @@ const app = fs.readFileSync("app.js", "utf8");
 const quiz = fs.readFileSync("public/quiz-sinais.js", "utf8");
 const plans = fs.readFileSync("public/assinaturas/planos.js", "utf8");
 assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_728X90"));
-assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_INFERIOR_250X250"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_SINAIS_TRANSITO_728X90"));
+assert.ok(build.includes("VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"));
 assert.ok(index.includes("public/ads/adcash.js") && index.includes("public/ads/adcash.css"));
@@ -57,9 +68,8 @@ assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"), "manter a zona I
 assert.ok(!source.includes("runInPagePush"), "não executar um método de In-Page Push sem a etiqueta oficial verificada");
 assert.ok(plans.includes('html("planos-entre-semanal-mensal")'));
 assert.ok(source.includes('aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id })'));
-assert.ok(source.includes('aclib.runInterstitial({ zoneId: String(zoneId).trim() })'));
-assert.ok(app.includes('runInterstitial("12605082", ["free", "weekly_basic"])'),
-  "o Interstitial 12605082 deve ser chamado depois de uma nova submissão do exame");
+assert.ok(!source.includes("runInterstitial"), "o Interstitial temporário não pode permanecer na integração");
+assert.ok(!app.includes("12605082"), "a zona de teste não pode ser chamada pela aplicação");
 
 assert.ok(!source.includes("AdSense") && !source.includes("AdMob"));
-console.log("testar-adcash-placements: OK — 15 posições, política por plano, Display, Interstitial de resultado e sem placeholders.");
+console.log("testar-adcash-placements: OK — 15 posições, quatro zonas individuais, dimensões, política por plano e sem Interstitial/placeholder.");
