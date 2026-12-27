@@ -20,7 +20,6 @@
   };
   var planProvider = function () { return "free"; };
   var libraryPromise = null;
-  var pushRoutes = Object.create(null);
 
   function planCode() {
     try { return String(planProvider() || "free"); } catch (_) { return "free"; }
@@ -54,8 +53,11 @@
     });
     return libraryPromise;
   }
-  function hasCreative(element) {
-    return !!(element && element.children && element.children.length);
+  function hasCreative(element, invocationScript) {
+    if (!element || !element.children) return false;
+    return Array.prototype.some.call(element.children, function (child) {
+      return child !== invocationScript && String(child.tagName || "").toLowerCase() !== "script";
+    });
   }
   function render(element) {
     var slotId = element && element.getAttribute("data-adcash-slot");
@@ -72,18 +74,24 @@
     loadLibrary().then(function (aclib) {
       if (!element.isConnected) return;
       if (!aclib || typeof aclib.runBanner !== "function") throw new Error("runBanner não está disponível na biblioteca AdCash.");
+      var invocationScript = document.createElement("script");
+      invocationScript.type = "text/javascript";
       var observer = typeof MutationObserver === "function" ? new MutationObserver(function () {
-        if (hasCreative(element)) {
+        if (hasCreative(element, invocationScript)) {
           element.classList.add("adcash-slot--loaded");
           observer.disconnect();
         }
       }) : null;
       if (observer) observer.observe(element, { childList: true, subtree: true });
-      aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id });
+      // A etiqueta oficial AdCash executa dentro do contentor: o criativo é injectado no elemento pai do script.
+      invocationScript.text = "aclib.runBanner({ zoneId: " + JSON.stringify(zoneId) + " });";
+      element.appendChild(invocationScript);
+      if (hasCreative(element, invocationScript)) {
+        element.classList.add("adcash-slot--loaded");
+        if (observer) observer.disconnect();
+      }
       // A posição permanece reservada mesmo quando a AdCash demora ou não entrega criativo.
-      if (hasCreative(element)) element.classList.add("adcash-slot--loaded");
     }).catch(function (error) {
-      // Falha de biblioteca/rede não desliga a posição elegível nem apaga o espaço.
       if (window.console && console.warn) console.warn("AdCash [" + slotId + "]:", error.message);
     });
   }
@@ -91,7 +99,6 @@
     if (!root || !config.enabled) return;
     Array.prototype.forEach.call(root.querySelectorAll("[data-adcash-slot]"), render);
   }
-
 
   window.ESTRADA_ADS = {
     slots: slots,
