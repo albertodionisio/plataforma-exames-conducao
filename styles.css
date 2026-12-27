@@ -108,10 +108,12 @@ table{
   h1{font-size:1.35rem}
   .card{padding:12px}
   .grelha{
-    grid-template-columns:repeat(auto-fill,minmax(min(100%,130px),1fr));
+    grid-template-columns:repeat(3,minmax(0,1fr));
     gap:8px;
   }
-  .sim{padding:12px 10px}
+  .sim{min-width:0;padding:8px 6px;overflow-wrap:anywhere}
+  .sim b{font-size:.88rem;line-height:1.2}
+  .sim small{font-size:.72rem;line-height:1.2}
   .btn{
     padding:10px 14px;
     white-space:normal;
@@ -125,7 +127,7 @@ table{
   .rodape{padding:18px 12px calc(78px + env(safe-area-inset-bottom))}
 }
 @media (max-width:360px){
-  .grelha{grid-template-columns:1fr}
+  .grelha{grid-template-columns:repeat(3,minmax(0,1fr))}
   .estado{flex-direction:column}
 }
 

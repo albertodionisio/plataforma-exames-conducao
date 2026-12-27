@@ -18,7 +18,8 @@ const zones = {
   roadCodeHeader: env("VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90"),
   quizBottom250: env("VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250"),
   quizInPagePush: env("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"),
-  quizSigns: env("VITE_ADCASH_ZONE_QUIZ_SINAIS")
+  quizSigns: env("VITE_ADCASH_ZONE_QUIZ_SINAIS"),
+  plansVideoSlider: env("VITE_ADCASH_ZONE_PLANOS_VIDEO_SLIDER")
 };
 const configured = Object.keys(zones).filter(key => Boolean(zones[key]));
 const content = "window.ESTRADA_API_BASE_URL = " + JSON.stringify(base) + ";\n" +

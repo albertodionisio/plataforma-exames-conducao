@@ -9,6 +9,11 @@
   overflow: hidden;
   grid-column: 1 / -1;
 }
+.adcash-slot--video-slider {
+  min-height: 0 !important;
+  margin: 0 auto 18px;
+  overflow: visible;
+}
 .adcash-slot iframe,
 .adcash-slot img,
 .adcash-slot object,

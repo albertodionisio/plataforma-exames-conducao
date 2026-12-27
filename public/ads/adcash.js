@@ -8,7 +8,7 @@
     "catalogo-inferior": { zone: "catalogBottom336", width: 336, height: 280, plans: ["free", "weekly_basic", "weekly_full"] },
     "planos-superior": { zone: null, width: 728, height: 90, plans: ["free", "weekly_basic", "weekly_full", "monthly_basic"] },
     "planos-entre-semanal-mensal": { zone: null, width: 728, height: 90, plans: ["free", "weekly_basic"] },
-    "planos-inferior": { zone: null, width: 350, height: 220, plans: ["free"] },
+    "planos-inferior": { zone: "plansVideoSlider", format: "videoSlider", width: "100%", height: 0, plans: ["free"] },
     "resultado-exame-inferior": { zone: null, width: 300, height: 250, plans: ["free", "weekly_basic"] },
     "revisao-exame-superior": { zone: null, width: 300, height: 250, plans: ["free"] },
     "revisao-entre-perguntas": { zone: null, width: 300, height: 250, plans: ["free"] },
@@ -30,7 +30,8 @@
   function html(slotId) {
     var slot = slots[slotId], plan = planCode();
     if (!config.enabled || !slot || !slot.plans.includes(plan) || !zoneFor(slot)) return "";
-    return "<div class='adcash-slot adcash-slot--" + slot.width + "x" + slot.height +
+    var sizeClass = slot.format === "videoSlider" ? "adcash-slot--video-slider" : "adcash-slot--" + slot.width + "x" + slot.height;
+    return "<div class='adcash-slot " + sizeClass +
       "' id='estrada-ad-" + slotId + "' data-adcash-slot='" + slotId +
       "' aria-label='Publicidade'></div>";
   }
@@ -68,12 +69,13 @@
     }
     if (element.dataset.adcashStarted === "1") return;
     element.dataset.adcashStarted = "1";
-    element.style.width = slot.width + "px";
+    element.style.width = typeof slot.width === "number" ? slot.width + "px" : String(slot.width || "100%");
     element.style.maxWidth = "100%";
-    element.style.minHeight = slot.height + "px";
+    element.style.minHeight = slot.height > 0 ? slot.height + "px" : "0";
     loadLibrary().then(function (aclib) {
       if (!element.isConnected) return;
-      if (!aclib || typeof aclib.runBanner !== "function") throw new Error("runBanner não está disponível na biblioteca AdCash.");
+      var method = slot.format === "videoSlider" ? "runVideoSlider" : "runBanner";
+      if (!aclib || typeof aclib[method] !== "function") throw new Error(method + " não está disponível na biblioteca AdCash.");
       var invocationScript = document.createElement("script");
       invocationScript.type = "text/javascript";
       var observer = typeof MutationObserver === "function" ? new MutationObserver(function () {
@@ -84,7 +86,7 @@
       }) : null;
       if (observer) observer.observe(element, { childList: true, subtree: true });
       // A etiqueta oficial AdCash executa dentro do contentor: o criativo é injectado no elemento pai do script.
-      invocationScript.text = "aclib.runBanner({ zoneId: " + JSON.stringify(zoneId) + " });";
+      invocationScript.text = "aclib." + method + "({ zoneId: " + JSON.stringify(zoneId) + " });";
       element.appendChild(invocationScript);
       if (hasCreative(element, invocationScript)) {
         element.classList.add("adcash-slot--loaded");

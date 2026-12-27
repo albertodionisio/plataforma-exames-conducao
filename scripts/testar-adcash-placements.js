@@ -9,7 +9,7 @@ const sandbox = {
     catalogTop: "zone-top", catalogBottom336: "zone-catalog-336", catalogMiddle300x100: "12606070",
     quizConfig336: "zone-quiz-config-336", trafficSignsHeader: "zone-signs-header",
     roadCodeHeader: "zone-road-header", quizBottom250: "zone-quiz-250", quizSigns: "zone-signs",
-    quizInPagePush: "zone-push"
+    quizInPagePush: "zone-push", plansVideoSlider: "12606110"
   } } },
   document: {}
 };
@@ -42,6 +42,9 @@ assert.equal(ads.slots["sinais-transito-cabecalho"].zone, "trafficSignsHeader");
 assert.equal(ads.slots["codigo-estrada-cabecalho"].zone, "roadCodeHeader");
 assert.equal(ads.slots["quiz-configuracao-inferior"].zone, "quizConfig336");
 assert.equal(ads.slots["quiz-resultado-inferior"].zone, "quizBottom250", "posição de resultado mantém zona separada ainda não configurada");
+assert.equal(ads.slots["planos-inferior"].zone, "plansVideoSlider");
+assert.equal(ads.slots["planos-inferior"].format, "videoSlider");
+assert.ok(ads.html("planos-inferior").includes("adcash-slot--video-slider"));
 ads.setPlanProvider(function () { return "monthly_full"; });
 assert.equal(ads.html("catalogo-superior"), "", "Mensal Completo não deve criar qualquer contentor publicitário");
 assert.equal(ads.html("quiz-configuracao-inferior"), "");
