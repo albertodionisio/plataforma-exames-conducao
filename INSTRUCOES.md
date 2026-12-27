@@ -52,6 +52,7 @@ O endereço verdadeiro é o único que existe: cada alteração aprovada muda es
 | `REGRAS.md` | Regras de negócio, decisões do dono (não reabrir) e regras do repositório | Antes de mexer em preços, planos, nota ou segredos |
 | `docs/GUIA-PERGUNTAS.md` | Como escrever perguntas, alternativas e explicações dos exames | Antes de criar ou rever qualquer exame |
 | `docs/firebase/README.md` | Projecto Firebase, domínios autorizados e link estável de Preview para autenticação | Antes e depois de cada deployment/Preview e ao testar Google login |
+| `docs/adcash/INTEGRACAO-ADCASH.md` | Dossier completo AdCash: etiquetas oficiais, IDs, posições, variáveis, planos e diagnóstico | Sempre que trabalhar em publicidade/AdCash |
 
 ## Áreas e IDs
 
