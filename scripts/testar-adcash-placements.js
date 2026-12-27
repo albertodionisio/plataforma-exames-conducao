@@ -68,7 +68,9 @@ assert.ok(quiz.includes('html("quiz-configuracao-inferior")') && quiz.includes('
 assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"), "manter a zona In-Page Push identificada sem adivinhar o seu método de execução");
 assert.ok(!source.includes("runInPagePush"), "não executar um método de In-Page Push sem a etiqueta oficial verificada");
 assert.ok(plans.includes('html("planos-entre-semanal-mensal")'));
-assert.ok(source.includes('aclib.runBanner({ zoneId: zoneId, renderIn: "#" + element.id })'));
+assert.ok(source.includes('invocationScript.text = "aclib.runBanner({ zoneId: " + JSON.stringify(zoneId) + " });"'), "executar a etiqueta oficial dentro do contentor pai");
+assert.ok(!source.includes("renderIn"), "não usar parâmetro ausente da etiqueta oficial AdCash");
+assert.ok(source.includes("element.appendChild(invocationScript)"), "o script de execução deve ser filho do contentor da posição");
 assert.ok(source.includes('element.style.minHeight = slot.height + "px"'), "reservar a altura real da posição elegível");
 assert.ok(!source.includes("window.setTimeout"), "não apagar posições por timeout sem criativo");
 assert.ok(source.includes("Falha de biblioteca/rede não desliga a posição elegível"), "falha de entrega mantém o espaço reservado");
