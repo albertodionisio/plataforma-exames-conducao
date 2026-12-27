@@ -44,14 +44,11 @@ A elegibilidade é explícita por posição no registo `public/ads/adcash.js`; n
 - A zona In-Page Push está registada em `VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH`, destinada ao Quiz de Sinais. A execução permanece deliberadamente desactivada até ser incorporada a etiqueta exacta gerada no painel AdCash; não se deve adivinhar o nome do método. In-Page Push não substitui o Display 250×250.
 - As métricas de impressões, cliques, CPM e ganhos continuam no separador AdCash do painel administrativo, separadas das receitas ePay.
 
-## Piloto Interstitial no resultado do exame
+## Teste Interstitial temporário
 
-- Zona AdCash criada pelo proprietário em 2026-12-27: **12605082** (website AdCash **1682520**).
-- Etiqueta usada conforme o painel: biblioteca aclib.js partilhada e chamada aclib.runInterstitial({ zoneId: '12605082' }).
-- Gatilho: imediatamente depois de uma nova submissão do exame, após o cálculo e a apresentação do resultado/semafóro. Não é disparado ao abrir ou actualizar um resultado antigo.
-- Elegibilidade do piloto: Free e Semanal Básico, seguindo a política já definida para a posição de resultado; Semanal Completo, Mensal Básico e Mensal Completo não recebem este Interstitial.
-- Este piloto é um formato sobreposto (Interstitial), não um banner Display de 300×250 e não acrescenta uma 16.ª posição ao inventário de espaços Display.
-- Estado: integração no código; entrega efectiva e registo de impressões ainda por confirmar no painel AdCash. Depende de VITE_ADS_ENABLED=true no build de produção.
+- A zona **12605082** (website AdCash **1682520**) foi usada apenas para comprovar que a biblioteca AdCash consegue apresentar um anúncio real sobre o resultado.
+- O teste foi concluído com apresentação visível no dispositivo. A chamada `runInterstitial` e a indicação visual de espera foram removidas da aplicação; esta zona não será executada no fluxo normal.
+- A biblioteca `aclib.js` permanece partilhada e é carregada sob necessidade para os formatos Display através de `aclib.runBanner`. Não remover essa lógica.
 
 ## Verificação de produção
 
