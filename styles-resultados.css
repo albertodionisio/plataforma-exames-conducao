@@ -20,3 +20,40 @@
 .lista-revisao .resposta-errada{background:#f7e6e6;border-left:3px solid #9b2c2c}
 .explicacao-revisao{background:#f8f5ed;padding:10px 12px;border-radius:6px}
 @media(max-width:480px){.navegacao-exame,.rodape-exame{align-items:stretch;flex-wrap:wrap}.navegacao-exame .btn{flex:1}.rodape-exame .terminar{width:100%}}
+
+/* Orientação visual para o Interstitial AdCash no ecrã de resultado. */
+.adcash-espera-interstitial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  margin: 14px auto 18px;
+  padding: 8px 18px 10px;
+  border: 1px solid #d9e2ef;
+  border-radius: 12px;
+  background: #f3f6fb;
+  color: #14284b;
+  text-align: center;
+}
+.adcash-espera-seta {
+  display: block;
+  font-size: 2.35rem;
+  font-weight: 900;
+  line-height: 1;
+  animation: adcash-seta-pulso 1s ease-in-out infinite;
+}
+.adcash-espera-texto {
+  font-size: .88rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+@keyframes adcash-seta-pulso {
+  0%, 100% { transform: translateY(-3px); opacity: .72; }
+  50% { transform: translateY(5px); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .adcash-espera-seta { animation: none; }
+}
