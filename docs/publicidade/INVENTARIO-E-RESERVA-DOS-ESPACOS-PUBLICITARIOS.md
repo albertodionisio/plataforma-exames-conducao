@@ -21,7 +21,7 @@ A elegibilidade é explícita por posição no registo `public/ads/adcash.js`; n
 | catalogo-superior | Catálogo, depois da introdução | 728×90 | Display | ✓ | ✓ | ✓ | ✓ | — | `VITE_ADCASH_ZONE_CATALOGO_728X90` (fallback `VITE_ADCASH_ZONE_CATALOGO`) | Integrado no código; entrega real por validar |
 | quiz-sinais-superior | Quiz de Sinais, antes do cabeçalho | 728×90 | Display | ✓ | ✓ | ✓ | ✓ | — | `VITE_ADCASH_ZONE_QUIZ_SINAIS` | Integrado no código; entrega real por validar |
 | catalogo-entre-exames | Catálogo, entre Exames 25 e 26 | 300×250 | Display | ✓ | — | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
-| catalogo-inferior | Catálogo, depois da grelha | 250×250 | Display | ✓ | ✓ | ✓ | — | — | `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_250X250` | Integrado no código; entrega real por validar |
+| catalogo-inferior | Catálogo, último espaço depois da grelha | 336×280 | Display | ✓ | ✓ | ✓ | — | — | Zona `12605718` / `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280` | Zona criada; integração em publicação e entrega real por validar |
 | planos-superior | Planos, acima dos cartões | 728×90 | Display | ✓ | ✓ | ✓ | ✓ | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
 | planos-entre-semanal-mensal | Planos, entre Semanal Completo e Mensal Básico | 728×90 | Display | ✓ | ✓ | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
 | planos-inferior | Planos, depois dos cartões | 350×220 | Display | ✓ | — | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
@@ -29,18 +29,18 @@ A elegibilidade é explícita por posição no registo `public/ads/adcash.js`; n
 | revisao-exame-superior | Revisão, antes das perguntas | 300×250 | Display | ✓ | — | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
 | revisao-entre-perguntas | Revisão, depois da pergunta 12 | 300×250 | Display | ✓ | — | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
 | revisao-exame-inferior | Revisão, depois das perguntas | 300×250 | Display | ✓ | — | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
-| codigo-estrada-cabecalho | Código da Estrada, abaixo da barra de documento | 728×90 | Display | ✓ | ✓ | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
-| sinais-transito-cabecalho | Sinais de Trânsito, abaixo da barra de documento | 728×90 | Display | ✓ | — | — | — | — | Zona própria ainda não indicada | Reservado; sem contentor enquanto não houver zona |
-| quiz-configuracao-inferior | Quiz de Sinais, abaixo da configuração | 250×250 | Display | ✓ | ✓ | ✓ | — | — | `VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250` | Integrado no código; entrega real por validar |
+| codigo-estrada-cabecalho | Código da Estrada, abaixo da barra de documento | 728×90 | Display | ✓ | ✓ | — | — | — | Zona `12605662` / `VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90` | Zona criada; integração em publicação e entrega real por validar |
+| sinais-transito-cabecalho | Sinais de Trânsito, abaixo da barra de documento | 728×90 | Display | ✓ | — | — | — | — | Zona `12605654` / `VITE_ADCASH_ZONE_SINAIS_TRANSITO_728X90` | Zona criada; integração em publicação e entrega real por validar |
+| quiz-configuracao-inferior | Quiz de Sinais, abaixo da configuração | 336×280 | Display | ✓ | ✓ | ✓ | — | — | Zona `12605690` / `VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280` | Zona criada; integração em publicação e entrega real por validar |
 | quiz-resultado-inferior | Quiz de Sinais, depois do resultado | 250×250 | Display | ✓ | ✓ | ✓ | — | — | `VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250` | Integrado no código; entrega real por validar |
 
 ## Integração técnica
 
 - Provedor único: **AdCash**. Não integrar AdSense nem AdMob.
 - O build do frontend publica em `public/api-config.js` apenas a configuração necessária para o cliente. Os valores das zonas não são escritos nos logs; os logs indicam somente quais variáveis estão preenchidas.
-- A biblioteca `https://www.acscdn.com/script/aclib.js` é carregada uma vez e as posições Display usam `aclib.runBanner({ zoneId, renderIn })`.
+- A biblioteca `https://www.acscdn.com/script/aclib.js` é carregada uma vez e as posições Display usam `aclib.runBanner({ zoneId, renderIn })`. Cada posição tem a sua própria zona e contentor; os IDs nunca são reutilizados entre locais.
 - O contentor só é criado quando `VITE_ADS_ENABLED=true`, a zona está preenchida e o plano tem direito à posição. Se a biblioteca falhar ou não surgir uma peça publicitária, o contentor é removido; não fica um espaço vazio.
-- As posições sem zona continuam registadas, mas não mostram conteúdo nem caixas ilustrativas.
+- As posições sem zona continuam registadas, mas não mostram conteúdo nem caixas ilustrativas. As quatro zonas criadas em 27/12/2026 estão individualmente associadas: Sinais `12605654` (728×90), Código `12605662` (728×90), Quiz abaixo da configuração `12605690` (336×280) e último espaço do Catálogo `12605718` (336×280). O espaço do resultado do Quiz permanece sem zona até nova decisão do proprietário.
 - A zona In-Page Push está registada em `VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH`, destinada ao Quiz de Sinais. A execução permanece deliberadamente desactivada até ser incorporada a etiqueta exacta gerada no painel AdCash; não se deve adivinhar o nome do método. In-Page Push não substitui o Display 250×250.
 - As métricas de impressões, cliques, CPM e ganhos continuam no separador AdCash do painel administrativo, separadas das receitas ePay.
 
