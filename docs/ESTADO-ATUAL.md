@@ -9,9 +9,9 @@
 - O projecto ainda **não está declarado concluído nem pronto para lançamento**. Permanecem tarefas de conteúdo, produto/infraestrutura, painel/financeiro, definições/publicidade, validações reais e preparação Android.
 
 ### Pendências gerais visíveis
-- FE-018 — transição global e montagem AdCash: código e testes principais implementados; deployment Render LIVE no commit actual da documentação. Percepção visual final por confirmar; entrega de criativos AdCash é validação separada.
-- ARQ-001 — consolidação de backend/Central Financeira: em curso; auditoria e consolidação de rotas/arquitectura por fechar. Não activar PawaPay nem alterar credenciais sem autorização.
-- DEF-008 — Definições/Ajuda/feedback/publicidade: implementação parcial; faltam reconciliação das 15 posições Display, confirmação de factos legais e revisão/aprovação jurídica de Termos/Privacidade.
+- FE-018 / FIN-003 / PUB-003 / GER-051 — publicidade e navegação: ADIADAS por decisão do proprietário até concluir DEF-008; preservar implementação e testes existentes.
+- ARQ-001 — arquitectura/Central Financeira: implementação e validações automáticas concluídas; retirada da sequência de frentes activas. A validação operacional do proprietário fica identificada no lote final. Não activar PawaPay nem alterar credenciais sem autorização.
+- DEF-008 — prioridade activa após GER-048: concluir integralmente todos os controlos, botões, ligações, atalhos e formulários com funções concretas, persistência, feedback e testes. Factos e aprovação jurídica dependentes do proprietário ficam separados; o inventário publicitário é documental nesta etapa.
 - BE-003 / FE-016 — afiliados: motor, ledger, UI e integrações implementados/publicados em etapas; validação autenticada/comercial real permanece separada. Não efectuar levantamentos.
 - GER-039 — Android TWA: aguarda o proprietário gerar o APK e fornecer SHA-256 do certificado; depois pode ser gerado/publicado o assetlinks. Não partilhar keystore/password.
 - GER-048 / FIN-008 / GER-050 — painel administrativo ePay/receitas: implementação, dashboards e testes existentes; faltam validações autenticadas com dados ePay reais e etapas visuais/dados dependentes de fonte real.
@@ -495,3 +495,10 @@ Foi removida de `lib/epay.js` a dependência dos domínios/variáveis Vercel: `r
 **Estado de publicação na última consulta:** o backend Render tinha o commit `f3100be` em `update_in_progress` e o commit `4f468f6` em `queued`; o frontend tinha o commit `d2c0606` em `build_in_progress` e o commit `4f468f6` em `queued`. Os workflows GitHub Actions `Validar integração Firebase` (run 52314539758) e `Validar acompanhamento` (run 52314539927) estavam `queued` no HEAD `4f468f6633400724b25484763638487eaa32419a`. Não declarar estas alterações como LIVE nem os testes como aprovados até consultar os resultados finais.
 
 Não foram alterados segredos, variáveis privadas, credenciais ePay, Firebase, AdCash, planos ou dados financeiros. O backend Render existente não foi duplicado nem recriado.
+
+## Decisão de sequência — 28/12/2026
+
+- ARQ-001 foi retirada da lista de frentes activas; implementação e validações automáticas concluídas. Não reabrir sem evidência de defeito.
+- Sequência: GER-048/ePay/Afiliados → DEF-008 integral → publicidade/navegação (adiada) → Android/validação final.
+- Em DEF-008, nenhum controlo interactivo pode ficar sem função concreta; todos devem ter destino/acção, validação, feedback e teste. A revisão jurídica/factos externos não bloqueia o restante trabalho técnico.
+- Nos levantamentos, concluir a lógica interna e deixar apenas a credencial do fornecedor e a adaptação específica à API externa como dependências.
