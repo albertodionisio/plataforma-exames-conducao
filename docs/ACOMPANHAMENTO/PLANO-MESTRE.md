@@ -26,10 +26,10 @@
 > **ADENDA DE PRIORIDADES — decisão do proprietário (28/12/2026; prevalece sobre sequências antigas abaixo)**
 >
 > - ARQ-001 sai da lista de frentes activas: implementação da arquitectura/Central Financeira e validações automáticas concluídas; evidências preservadas no histórico. A validação operacional residual do proprietário fica no lote final.
-> - Ordem operacional actual: (1) GER-048 / ePay / Afiliados; (2) DEF-008 — execução técnica integral; (3) FE-018 / FIN-003 / PUB-003 / GER-051 — publicidade e navegação, temporariamente ADIADA; (4) GER-039 / GER-049 — Android e validação final.
+> - Ordem operacional actual: GER-048/ePay/Afiliados — implementação e testes concluídos, restam acções externas do proprietário; DEF-008 — implementação técnica e CI concluídos; GER-039/GER-049 — próxima frente Android; FE-018/FIN-003/PUB-003/GER-051 — publicidade ADIADA e fora da sequência imediata até nova decisão do proprietário.
 > - DEF-008 exige que cada botão, ligação, atalho, opção e formulário tenha comportamento real, validação, feedback e tratamento de falhas. Não deixar controlos decorativos ou sem função. Implementar e testar tudo o que não dependa de factos/aprovação jurídica do proprietário.
 > - Para levantamentos de afiliados, concluir toda a lógica, programação, segurança, estados, gestão, testes e configuração interna. Deixar em aberto apenas credencial do fornecedor e eventual adaptação à API/documentação real escolhida; não simular nem efectuar transferências reais.
-> - O bloco publicitário é adiado, não cancelado. Preservar código, zonas, regras, inventário e testes existentes; não o executar antes de concluir DEF-008.
+> - O bloco publicitário é adiado, não cancelado. Preservar código, zonas, regras, inventário e testes existentes; não o retomar automaticamente após DEF-008 nem antes do Android sem nova decisão do proprietário.
 >
 
 > **ADENDA OPERACIONAL — 09/12/2026 (estado ePay Live e continuidade)**
@@ -51,7 +51,7 @@
 > **ADENDA OPERACIONAL — 04/12/2026 (prevalece sobre instruções antigas abaixo)**
 >
 > - **Única linha de trabalho: `main`.** Não criar branches, PRs ou Preview, não fazer merge e não apagar branches sem autorização expressa. A produção Render é actualizada a partir da `main`.
-> - A auditoria da lixeira foi complementada. A única branch antiga preservada é `feat/cache-dupla-estrada`; a comparação confirmou que a sua implementação é anterior e está superada pela GER-023/Vercel. Não há conteúdo necessário a integrar. PR #9 está fechada sem merge e não há PRs abertas.
+> - A auditoria da lixeira foi complementada. A única branch antiga preservada é `feat/cache-dupla-estrada`; a comparação confirmou que a sua implementação é anterior e está superada pela GER-023/implementação actual. Não há conteúdo necessário a integrar. PR #9 está fechada sem merge e não há PRs abertas.
 > - **GER-023:** cache individual por UID, cache estática local e cache CDN Vercel implementadas na `main`. Teste de fluxo/cache no run `47337849437` SUCCESS e integração Firebase no run `47337850454` SUCCESS. Falta apenas o teste prático no mesmo navegador, alternando duas contas de teste.
 > - **Conteúdo dos exames:** o proprietário confirmou em 04/12 que a ordem do catálogo está embaralhada como pretendido e que as situações dos Exames 31–51 já estão ilustradas correctamente. Não alterar a ordem nem reabrir essa validação.
 > > > - **Prioridades activas:** validação prática GER-023 com duas contas no mesmo navegador, GER-037 com dois dispositivos, GER-035 (leitura Firestore/acesso final), prova de retry no ePay Sandbox, pacote Android e auditoria global. A integração final DADOS-079/080/082 continua adiada para o fecho da Fase 2. O lançamento continua sujeito à autorização expressa do proprietário.
@@ -161,7 +161,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 # Fase 4 — Consolidação da main e publicação Web
 
-**Objectivo:** manter uma única versão válida, consolidada directamente na `main`, e garantir que cada alteração aprovada chega à produção Vercel.
+**Objectivo:** manter uma única versão válida, consolidada directamente na `main`, e garantir que cada alteração aprovada chega à produção Render.
 
 ### Etapa 4.1 — Trabalhar exclusivamente na main
 **Estado: REGRA ACTIVA — 04/12/2026**
@@ -182,8 +182,8 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 ### Etapa 4.3 — Publicação e validação Web em produção
 **Estado: PRODUÇÃO ACTIVA; validação contínua**
 
-- Cada commit aprovado na `main` desencadeia o deployment de produção Vercel.
-- Confirmar sempre que o deployment correspondente ao commit fica READY e que os domínios Firebase Authentication autorizados continuam correctos.
+- Cada commit aprovado na `main` desencadeia o deployment de produção Render.
+- Confirmar sempre que o deployment correspondente ao commit fica LIVE e que os domínios Firebase Authentication autorizados continuam correctos.
 - Testar os fluxos críticos no domínio de produção, sem criar Preview.
 - **Critério de saída:** a versão da `main` está READY em produção e os fluxos críticos foram validados pelo proprietário.
 
@@ -267,12 +267,10 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 ## Próxima acção recomendada — sequência actual
 
-1. Concluir GER-048 / ePay / Afiliados, incluindo toda a lógica interna de levantamentos; só credencial/fornecedor e adaptação da API ficam externos.
-2. Executar DEF-008 por completo: todos os botões, ligações, atalhos, opções e formulários funcionais, com testes e tratamento de erros; apenas factos/aprovação jurídica dependentes do proprietário ficam externos.
-3. Retomar FE-018 / FIN-003 / PUB-003 / GER-051, actualmente adiadas por decisão do proprietário.
-4. Executar GER-039 / GER-049 e a validação final Android.
+1. **GER-039 / GER-049 — Android e validação final.** Auditar TWA/manifest, preparar APK e assetlinks, confirmar a impressão digital SHA-256 fornecida pelo proprietário e executar testes instalados. Não partilhar keystore/password.
+2. **FE-018 / FIN-003 / PUB-003 / GER-051 — publicidade e navegação:** permanece adiada; só retomar por nova decisão do proprietário.
 
-ARQ-001 já não integra a sequência activa. A validação operacional que depende do proprietário será tratada no lote de validação final. Não recuperar a sequência histórica antiga desta secção enquanto esta adenda estiver em vigor.
+GER-048/ePay/Afiliados e DEF-008 têm a implementação técnica e os testes automatizados concluídos. Para pagamentos e levantamentos, permanecem validações reais do proprietário e credencial/API do fornecedor de payouts. Para DEF-008, permanecem aprovação jurídica/factos externos e validação visual global do proprietário. ARQ-001 está arquivada. Não reintroduzir a publicidade na sequência imediata sem autorização.
 
 ## Regra de manutenção deste plano
 
