@@ -19,7 +19,7 @@
 - PUB-003 — quadros/identificação dos espaços publicitários: código e testes documentados; validação visual e criativos reais dependem da integração confirmada.
 - GER-049 — resiliência Firebase Android: implementação na main; falta prova no Android instalado.
 - FE-017 / GER-051 — banners: implementação na main e testes documentados; revisão visual final permanece no lote global.
-- DADOS-001… — tarefas de exames: ver data/exames/PENDENTE.md individualmente; não presumir que todos os 51 exames têm a mesma pendência.
+- Exames e Quiz de Sinais — retirados da sequência geral de encerramento. O trabalho substancial de conteúdo, imagens, distribuição e integração já foi executado e tem validações automatizadas registadas. Eventuais verificações residuais ficam exclusivamente nos registos especializados; não constituem uma frente geral nem devem atrasar as cinco frentes executivas.
 - Quiz: ver original/extraido/quizz/PENDENTE.md; não reabrir etapas marcadas concluídas sem evidência concreta.
 
 ### Publicação Render — consulta efectuada
