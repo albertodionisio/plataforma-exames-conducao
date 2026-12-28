@@ -1311,3 +1311,12 @@
 - Exames e Quiz de Sinais deixam de figurar como frente geral de pendências. O conteúdo dos 51 exames e as 417 perguntas do Quiz têm trabalho substancial concluído e validações automatizadas documentadas. Registos específicos podem conservar verificações residuais, mas ficam no acompanhamento especializado e não são tratados como bloqueio geral.
 - A reorganização não marca como concluídas integrações externas, validações autenticadas, entrega de anúncios reais, revisão jurídica ou acções que dependem do proprietário.
 - Documentos alinhados: `PENDENTE.md` e `docs/ESTADO-ATUAL.md`.
+
+
+## 2026-12-28 — GER-039 / GER-049 — preparação Android alinhada com Render
+
+- Auditoria encontrou o guia PWABuilder ainda a apontar para o domínio Vercel e um `assetlinks.json` com Package ID antigo (`app.vercel.plataforma_exames_conducao.twa`) e SHA-256 correspondente. O pacote aprovado no projecto é `mz.estradajb.app`; a impressão digital antiga não pode ser reutilizada.
+- Actualizado `docs/android/GUIA-GERAR-APK.md` para usar `https://estrada-jb.onrender.com`, manter o Package ID aprovado e reforçar a protecção da keystore. O teste do APK não deve executar pagamentos reais.
+- Neutralizado `public/well-known/assetlinks.json` para `[]` até receber a SHA-256 do certificado do APK definitivo. O Render já possui rewrite para publicar o caminho `/.well-known/assetlinks.json`.
+- Actualizados os registos GER-039/GER-049 e a estratégia Android para distinguir os dados históricos Vercel da configuração operacional actual.
+- Pendente do proprietário: gerar/assinar APK com Package ID `mz.estradajb.app`, fornecer apenas a SHA-256 pública e testar instalação no Android. A equipa poderá então gerar/publicar o assetlinks e validar o endpoint.
