@@ -1082,30 +1082,22 @@ function pararRelogio() {
     estilos.id = "estrada-transicoes-globais";
     estilos.textContent =
       "@media (prefers-reduced-motion:no-preference){" +
-        "#app{position:relative;}" +
-        "#app.estrada-page-exit{opacity:.42;transform:translateY(-3px);pointer-events:none;transition:opacity 100ms ease,transform 100ms ease;}" +
-        "#app.estrada-page-enter{animation:estradaPageEnter 220ms cubic-bezier(.2,.7,.25,1) both;}" +
-        "@keyframes estradaPageEnter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}" +
-        "#app[aria-busy='true']:before{content:'';position:absolute;z-index:20;top:0;left:0;width:28%;height:2px;border-radius:2px;background:currentColor;opacity:.55;animation:estradaPageProgress 700ms ease-in-out infinite alternate;pointer-events:none;}" +
-        "@keyframes estradaPageProgress{from{transform:translateX(0)}to{transform:translateX(250%)}}" +
+        "#app.estrada-page-enter{animation:estradaPageEnter 140ms ease-out both;}" +
+        "@keyframes estradaPageEnter{from{opacity:.94}to{opacity:1}}" +
       "}" +
-      "@media (prefers-reduced-motion:reduce){#app.estrada-page-exit,#app.estrada-page-enter{animation:none!important;transition:none!important;transform:none!important;opacity:1!important;pointer-events:auto!important}#app[aria-busy='true']:before{display:none!important}}";
+      "@media (prefers-reduced-motion:reduce){#app.estrada-page-enter{animation:none!important;opacity:1!important}}";
     document.head.appendChild(estilos);
   }
   function finalizarRota(token, animar) {
     if (token !== rotaTransicaoToken) return;
     montarAnuncios(app);
     app.setAttribute("aria-busy", "false");
-    app.classList.remove("estrada-page-exit");
-    if (!animar) {
-      app.classList.remove("estrada-page-enter");
-      return;
-    }
     app.classList.remove("estrada-page-enter");
+    if (!animar) return;
     app.classList.add("estrada-page-enter");
     window.setTimeout(function () {
       if (token === rotaTransicaoToken) app.classList.remove("estrada-page-enter");
-    }, 260);
+    }, 160);
   }
   function rota() {
     instalarTransicoesGlobais();
@@ -1116,21 +1108,10 @@ function pararRelogio() {
     rotaInicializada = true;
     rotaActual = destino;
     var movimentoReduzido = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-    if (primeiraRenderizacao || mesmaRota || movimentoReduzido) {
-      renderizarRota();
-      finalizarRota(token, false);
-      return;
-    }
-    pararRelogio();
-    if (window.destruirQuizSinais) window.destruirQuizSinais();
-    app.setAttribute("aria-busy", "true");
-    app.classList.remove("estrada-page-enter");
-    app.classList.add("estrada-page-exit");
-    window.setTimeout(function () {
-      if (token !== rotaTransicaoToken) return;
-      renderizarRota();
-      finalizarRota(token, true);
-    }, 100);
+    // A página muda imediatamente. A animação é apenas um acabamento visual curto,
+    // nunca uma espera antes de apresentar o destino.
+    renderizarRota();
+    finalizarRota(token, !primeiraRenderizacao && !mesmaRota && !movimentoReduzido);
   }
   function graficoLinhaAdmin(titulo,dados,comparacao,unidade){
     if(!Array.isArray(dados)||!dados.length||(!dados.some(function(p){return Number(p.value)>0;})&&!(comparacao&&Number(comparacao.previous)>0)))return "";
