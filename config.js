@@ -3,10 +3,10 @@ window.APP = {
   nome: "ESTRADA-JB",
   slogan: "Exames de condução em Moçambique",
   // Configuração pública da aplicação Web Firebase (a apiKey do Firebase é identificador público).
-  // O domínio Vercel é usado como authDomain através do proxy /__/auth configurado em vercel.json.
+  // O domínio Firebase padrão é servido através do proxy /__/auth configurado no Render.
   firebase: {
     apiKey: "AIzaSyBTkZuf3RabULuWA9mFQDIqUBbvMHUBQSI",
-    authDomain: (window.location && window.location.hostname === "plataforma-exames-conducao.vercel.app") ? "plataforma-exames-conducao.vercel.app" : "plataforma-exames-conducao.firebaseapp.com",
+    authDomain: "plataforma-exames-conducao.firebaseapp.com",
     projectId: "plataforma-exames-conducao",
     storageBucket: "plataforma-exames-conducao.firebasestorage.app",
     messagingSenderId: "779881429626",
@@ -15,8 +15,6 @@ window.APP = {
   googleOAuthEnabled: true,
   // ID de cliente Web do Google (identificador público, não é segredo) para o botão oficial Sign in with Google.
   googleWebClientId: "779881429626-meccp1lf9lcr8gb5n8l17q9j97p2ii53.apps.googleusercontent.com",
-  // Alias estável da branch para autenticação nos Preview deployments efémeros.
-  googleOAuthCanonicalHost: "plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app",
   totalExames: 51,
   gratuitos: 3,
   perguntasPorExame: 25,
