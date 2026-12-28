@@ -139,8 +139,12 @@ async function main() {
   const approved = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
     amount: "225", method: "emola", phone: "+258861234567", idempotencyKey: "withdrawal-test-key-003"
   }, admin);
-  assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "approve", admin)).status, "approved");
-  assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin)).status, "paid");
+  assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "approve", admin, { actorUid: "owner" })).status, "approved");
+  const paidWithoutReference = await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin, { actorUid: "owner" }).then(() => false, error => error.status === 400);
+  assert.equal(paidWithoutReference, true, "não se pode marcar como pago sem referência da transferência");
+  assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin, { actorUid: "owner", paymentReference: "MPESA-20261228-001" })).status, "paid");
+  const paidAgain = await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin, { actorUid: "owner", paymentReference: "MPESA-20261228-001" });
+  assert.equal(paidAgain.duplicate, true, "repetir a confirmação com a mesma referência deve ser idempotente");
 
   const concurrentDb = new FakeDb();
   concurrentDb.seed("affiliates", "concurrentOwner", { uid: "concurrentOwner", tier: 1, paidReferrals: 0, balanceCents: 22500, totalEarnedCents: 22500 });
