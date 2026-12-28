@@ -1281,3 +1281,10 @@
 - Actualizado `INSTRUCOES.md` para obrigar todas as sessões a verificar o estado no início e no fim, com data/hora, pendências, evidências, CI e Render. Actualizado `PENDENTE.md` para alinhar FE-018 com os deployments Render verificados.
 - A fotografia é explicitamente datada e não deve ser apresentada como estado em tempo real. A próxima sessão deve consultar novamente as fontes oficiais e actualizar o snapshot se necessário.
 - Commits: memória `81e4174a0bab228cf6c77e6dbff85b32a56232fc`; estado actual `d1fb960b6c56c2e7e4982c65c54f87f1e17f85eb`; instruções `7a03f153987bed7dac53777194b03b27bc0bc1ae`; pendências `b6701e53d16a1ab2347411a3007b73decf8d2f69`.
+
+## 2026-12-28 — Reorganização da sequência geral de encerramento — 5 frentes
+
+- A lista geral foi reorganizada em cinco frentes executivas: (1) arquitectura/Central Financeira; (2) administração, ePay e afiliados; (3) publicidade e navegação; (4) Definições/Ajuda/Planos e documentação legal; (5) Android e validação final.
+- Exames e Quiz de Sinais deixam de figurar como frente geral de pendências. O conteúdo dos 51 exames e as 417 perguntas do Quiz têm trabalho substancial concluído e validações automatizadas documentadas. Registos específicos podem conservar verificações residuais, mas ficam no acompanhamento especializado e não são tratados como bloqueio geral.
+- A reorganização não marca como concluídas integrações externas, validações autenticadas, entrega de anúncios reais, revisão jurídica ou acções que dependem do proprietário.
+- Documentos alinhados: `PENDENTE.md` e `docs/ESTADO-ATUAL.md`.
