@@ -96,6 +96,9 @@ service cloud.firestore {
     match /affiliate_withdrawals/{withdrawalId} {
       allow read, write: if false;
     }
+    match /affiliate_payout_references/{referenceId} {
+      allow read, write: if false;
+    }
 
     // Feedback e limites anti-abuso são exclusivamente server-side.
     // O proprietário consulta os registos através da API autenticada.
