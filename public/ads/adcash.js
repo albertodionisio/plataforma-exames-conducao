@@ -13,8 +13,8 @@
     "revisao-exame-superior": { zone: null, width: 300, height: 250, plans: ["free"] },
     "revisao-entre-perguntas": { zone: null, width: 300, height: 250, plans: ["free"] },
     "revisao-exame-inferior": { zone: null, width: 300, height: 250, plans: ["free"] },
-    "codigo-estrada-cabecalho": { zone: "roadCodeHeader", width: 728, height: 90, plans: ["free", "weekly_basic"] },
-    "sinais-transito-cabecalho": { zone: "trafficSignsHeader", width: 728, height: 90, plans: ["free"] },
+    "codigo-estrada-cabecalho": { zone: "roadCodeHeader", width: 468, height: 60, plans: ["free", "weekly_basic"] },
+    "sinais-transito-cabecalho": { zone: "trafficSignsHeader", width: 468, height: 60, plans: ["free"] },
     "quiz-configuracao-inferior": { zone: "quizConfig336", width: 336, height: 280, plans: ["free", "weekly_basic", "weekly_full"] },
     "quiz-resultado-inferior": { zone: "quizBottom250", width: 250, height: 250, plans: ["free", "weekly_basic", "weekly_full"] }
   };
