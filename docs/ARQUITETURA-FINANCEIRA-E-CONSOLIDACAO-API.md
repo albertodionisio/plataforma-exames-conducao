@@ -2,26 +2,18 @@
 
 - **Estado:** DECISÕES DE ARQUITECTURA DOCUMENTADAS — ainda não implementadas.
 - **Repositório de referência:** branch `main`.
-- **Objectivo:** manter o ESTRADA-JB no plano Vercel Hobby, consolidar as funções Serverless sem remover capacidades e preparar uma gestão financeira centralizada.
+- **Objectivo:** consolidar e manter a API no backend Node do Render (`estrada-jb-api`), preservando as rotas e funcionalidades e preparar uma gestão financeira centralizada. Render é a plataforma oficial e obrigatória deste projecto; Render não é destino de build, alojamento, API, preview, fallback ou backup.
 - **Regra de evidência:** uma decisão documentada não significa integração activa, API ligada, dados reais disponíveis ou deployment concluído.
 
 ## 1. Decisão principal
 
-Manter o plano Vercel Hobby nesta fase e reorganizar o backend para respeitar o limite de funções por deployment. A consolidação deve preservar os contratos HTTP, os caminhos públicos, os métodos, a autenticação, as permissões, as validações e os efeitos transaccionais existentes.
+Manter a API no Render. Não aplicar ao Render limites de funções Serverless específicos da Render. A auditoria histórica do erro Render fica apenas como contexto e não constitui objectivo de implementação. A consolidação deve preservar os contratos HTTP, os caminhos públicos, os métodos, a autenticação, as permissões, as validações e os efeitos transaccionais existentes.
 
-A meta preliminar é procurar uma arquitectura com cerca de **8–10 funções Serverless**, deixando margem abaixo do limite Hobby de 12 referido pelo erro de deployment observado. Esta meta só será confirmada depois de inspeccionar a configuração efectiva da Vercel e a forma como o projecto é detectado/compilado. Não remover endpoints nem funcionalidades apenas para reduzir a contagem.
+A arquitectura deve ser consolidada para o modelo de serviço Node persistente do Render, reduzindo duplicação interna e mantendo as 22 combinações método/rota e os contratos existentes. Não existe meta de contagem de funções Serverless para o backend Render.
 
-## 2. Situação do limite Vercel
+## 2. Contexto histórico Render (não operacional)
 
-O último erro de produção documentado no acompanhamento do projecto indica:
-
-`No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan.`
-
-O erro observado é um limite estrutural de funções por deployment; não é, por si só, prova de que o limite diário de deployments ou o limite horário de builds tenha sido atingido.
-
-O inventário preliminar comunicado durante a análise identificou **17 ficheiros JavaScript em `api/`**. Essa contagem de ficheiros não deve ser confundida automaticamente com a contagem final facturada/contabilizada pela Vercel: é necessário confirmar a configuração do projecto, o framework detectado, os rewrites e os artefactos de build.
-
-O último estado de produção conhecido neste acompanhamento foi um deployment rejeitado por exceder as 12 funções. Não considerar a arquitectura financeira descrita neste documento publicada ou disponível em produção.
+A mensagem antiga `No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan` pertenceu a uma tentativa de publicação Render. Essa plataforma deixou de ser destino operacional deste projecto por decisão do proprietário em 28/12/2026. Não executar consolidação com o objectivo de respeitar limites Render, nem fazer deploy Render. A contagem de 17 ficheiros em `api/` e o erro histórico permanecem apenas como evidência histórica. A arquitectura activa é o dispatcher Node `server.js` no Render.
 
 ## 3. Estratégia de consolidação das APIs
 
@@ -151,13 +143,13 @@ A consulta AdCash deve ser feita pelo servidor e não pelo browser. Os callbacks
 
 ## 7. Plano de execução e critérios de aceitação
 
-1. **Auditoria:** inventariar todas as rotas, chamadas do frontend, webhooks, métodos, autenticação, configuração Vercel e funções efectivamente geradas.
+1. **Auditoria:** inventariar todas as rotas, chamadas do frontend, webhooks, métodos, autenticação, configuração Render e funções efectivamente geradas.
 2. **Desenho:** produzir mapa URL → dispatcher → controlador e mapa de dependências; confirmar que a consolidação não altera contratos.
 3. **Consolidação:** agrupar rotas por domínio, mantendo módulos internos separados e todos os caminhos públicos.
 4. **Testes de regressão:** testar cada URL/método, autorização, CORS, payloads, webhooks assinados, idempotência, retries, concorrência e erros.
 5. **Financeiro:** especificar modelos de ledger, reconciliação e estados; integrar ePay já existente; só activar AdCash/PawaPay após acesso e credenciais autorizados.
 6. **CI:** executar todos os testes existentes e novos; não aceitar apenas testes estáticos se houver lógica transaccional.
-7. **Vercel:** confirmar a contagem de funções no artefacto de build e obter deployment Production `READY` no plano Hobby.
+7. **Render:** confirmar a contagem de funções no artefacto de build e obter deployment Production `READY` no plano Hobby.
 8. **Validação prática:** testar painel do proprietário, separação de contas comuns, relatórios, pagamentos e fluxos autorizados em telemóvel e computador.
 
 ### Critérios para considerar concluído
@@ -173,7 +165,7 @@ A consulta AdCash deve ser feita pelo servidor e não pelo browser. Os callbacks
 
 ## 8. Fora do âmbito / salvaguardas
 
-- Não contratar Vercel Pro como solução imediata.
+- Não contratar Render Pro como solução imediata.
 - Não alterar limites, plano, domínio ou configurações de produção sem autorização.
 - Não mover serviços para outro fornecedor sem decisão do proprietário.
 - Não apagar funcionalidades nem alterar preços/planos.
@@ -184,7 +176,7 @@ A consulta AdCash deve ser feita pelo servidor e não pelo browser. Os callbacks
 
 ## 9. Estado actual desta decisão
 
-Este documento regista o âmbito aprovado pelo proprietário para orientar a auditoria e implementação futuras. **Não representa implementação técnica, activação de fornecedores, publicação ou validação em produção.** A tarefa de consolidação de APIs e a Central Financeira devem ser abertas/geridas como trabalho pendente, com evidência em CI e Vercel antes de serem encerradas.
+Este documento regista o âmbito aprovado pelo proprietário para orientar a auditoria e implementação futuras. **Não representa implementação técnica, activação de fornecedores, publicação ou validação em produção.** A tarefa de consolidação de APIs e a Central Financeira devem ser abertas/geridas como trabalho pendente, com evidência em CI e Render antes de serem encerradas.
 
 
 ## 10. Dashboards próprios dos fornecedores e área financeira do proprietário
@@ -261,7 +253,7 @@ A visão geral mostra indicadores separados e atalhos para os dashboards de orig
 
 As tarefas abaixo ficam registadas como trabalho futuro e não como implementação concluída:
 
-1. **ARQ-001A — Auditoria e inventário Vercel:** confirmar todos os ficheiros de API, framework, configuração, rewrites, funções efectivamente geradas e chamadas de frontend/webhooks.
+1. **ARQ-001A — Auditoria e inventário Render:** confirmar todos os ficheiros de API, framework, configuração, rewrites, funções efectivamente geradas e chamadas de frontend/webhooks.
 2. **ARQ-001B — Arquitectura de consolidação:** mapa de rotas antigas para dispatchers/controladores internos; preservar URLs, métodos, payloads, cabeçalhos e códigos HTTP.
 3. **ARQ-001C — Consolidação e optimização:** implementar os dispatchers e módulos internos; procurar ficar em 8–10 funções, nunca exceder 12 no deployment Hobby. Avaliar alternativas compatíveis com o projecto (catch-all/dispatcher, rotas estáticas/rewrite, funções partilhadas e remoção apenas de duplicações comprovadas). Não migrar de plataforma nem contratar Pro sem decisão do proprietário.
 4. **FIN-001 — Modelo financeiro e ledger:** normalizar movimentos, referências, estados, moedas, taxas, reembolsos, reversões, reservas, idempotência e reconciliação, evitando dupla contagem.
@@ -276,11 +268,11 @@ As tarefas abaixo ficam registadas como trabalho futuro e não como implementaç
 
 ### Regra de limite e de custos
 
-- O limite Hobby observado é de **12 funções Serverless por deployment**. A meta de projecto é 8–10 para manter margem, sujeita à contagem real da Vercel após build.
+- O limite Hobby observado é de **12 funções Serverless por deployment**. A meta de projecto é 8–10 para manter margem, sujeita à contagem real da Render após build.
 - Os 17 ficheiros preliminarmente encontrados em `api/` são um inventário de ficheiros, não uma prova isolada da contagem final de funções.
 - O limite diário de deployments/builds é distinto do limite de funções; a consolidação não deve ser confundida com uma solução para rate limits diários.
 - Priorizar optimização de arquitectura e reutilização de código antes de qualquer upgrade pago.
-- Não assumir que um dispatcher único é automaticamente compatível: confirmar o framework e a semântica de roteamento Vercel no projecto antes de escolher a implementação.
+- Não assumir que um dispatcher único é automaticamente compatível: confirmar o framework e a semântica de roteamento Render no projecto antes de escolher a implementação.
 - Não remover APIs, páginas, segurança ou funcionalidades para caber no limite. Consolidar pontos de entrada, mantendo controladores e serviços modulares.
 - Não adicionar uma função Serverless por fornecedor/dashboard. Dashboards web podem partilhar o dispatcher administrativo; ePay, AdCash e PawaPay devem usar adaptadores internos próprios.
 - Só declarar uma integração activa quando existir acesso válido, implementação, testes e confirmação real de resposta do fornecedor.
@@ -289,12 +281,12 @@ As tarefas abaixo ficam registadas como trabalho futuro e não como implementaç
 
 ### Evidência consultada na main
 
-- O repositório contém **17 ficheiros JavaScript em `api/`**, distribuídos por administração, afiliados, autenticação, pagamentos e sincronização. São os pontos de entrada que a Vercel pode detectar como funções; a contagem exacta do artefacto de build não foi exposta pelo log disponível.
+- O repositório contém **17 ficheiros JavaScript em `api/`**, distribuídos por administração, afiliados, autenticação, pagamentos e sincronização. São os pontos de entrada que a Render pode detectar como funções; a contagem exacta do artefacto de build não foi exposta pelo log disponível.
 - O dispatcher `server.js` declara **22 combinações de método e rota**, encaminhadas para esses 17 módulos. O teste `scripts/testar-render-router.js` verifica as 22 combinações, a existência dos módulos, CORS, corpo bruto, limite de 32 KiB e `/healthz`.
-- `server.js` é o dispatcher do serviço Node/Render. A sua existência não consolida, por si só, os pontos de entrada detectados pela Vercel.
+- `server.js` é o dispatcher do serviço Node/Render. A sua existência não consolida, por si só, os pontos de entrada detectados pela Render.
 - `vercel.json` não declara uma rota/dispatcher específico para `/api`; contém os rewrites de Firebase, documentos e, no fim, o fallback geral para `/index.html`.
 - `package.json` executa `node scripts/build-api-config.js`. Esse script gera `public/api-config.js` com a origem da API e a configuração AdCash; não cria nem consolida funções Serverless.
-- A equipa Vercel ligada ao projecto é Hobby. O deployment Production `dpl_87ybhvFzgrRaQq1dS6GYXLxKdcm4`, do commit `951e40fe8f3c2722c58c7417dc199d4bfadb35a8`, terminou em ERROR com a mensagem oficial: `No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan.`
+- A equipa Render ligada ao projecto é Hobby. O deployment Production `dpl_87ybhvFzgrRaQq1dS6GYXLxKdcm4`, do commit `951e40fe8f3c2722c58c7417dc199d4bfadb35a8`, terminou em ERROR com a mensagem oficial: `No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan.`
 
 ### Inventário dos pontos de entrada API
 
@@ -319,10 +311,27 @@ As tarefas abaixo ficam registadas como trabalho futuro e não como implementaç
 ### Decisões antes da consolidação
 
 - Não remover nem alterar os contratos públicos das 22 combinações método/rota.
-- Manter os módulos de negócio como módulos internos fora da pasta de entrada Serverless; criar um único ponto de entrada Vercel catch-all apenas depois de mapear imports, exports, dependências e formatos de resposta.
+- Manter os módulos de negócio como módulos internos fora da pasta de entrada Serverless; criar um único ponto de entrada Render catch-all apenas depois de mapear imports, exports, dependências e formatos de resposta.
 - Preservar separadamente o dispatcher Render, CORS, health check, limite de corpo e leitura de corpo bruto em callback, webhook e sincronização.
 - Verificar que a leitura do corpo bruto e a validação de assinatura ePay continuam intactas após a mudança.
 - Não activar PawaPay, não alterar credenciais Live, não fazer pagamentos/transferências e não alterar planos ou preços.
 - A consolidação só será considerada válida após testes de regressão de todas as rotas/métodos e deployment Production READY no plano Hobby.
 
 **Estado:** auditoria estrutural inicial concluída; análise de dependências e desenho de dispatcher ainda por fazer. Não houve alteração de handlers nem activação de integrações externas nesta etapa.
+
+
+## Regra permanente de alojamento e operações — decisão do proprietário (28/12/2026)
+
+**Neste projecto ESTRADA-JB, Render é a plataforma oficial e obrigatória para alojamento, execução, configuração, publicação, deployments, logs, métricas, variáveis de ambiente, serviços e operações de infraestrutura.** Sempre que uma tarefa técnica exigir uma plataforma de alojamento/servidor, usar Render. Não escolher Vercel, Netlify, Railway, Heroku, OCI ou outro fornecedor como alternativa para este projecto.
+
+- Frontend: Render Static Site `estrada-jb` — `https://estrada-jb.onrender.com` — serviço `srv-dcj9geugekts7396us5g`.
+- Backend/API: Render Web Service `estrada-jb-api` — `https://estrada-jb-api.onrender.com` — serviço `srv-dcj9k26gekts7397af4g`.
+- Ambos estão ligados ao repositório `albertodionisio/plataforma-exames-conducao`, branch `main`, com auto-deploy por commit.
+- O backend Render é um serviço existente criado/gerido directamente no Render. Não criar um segundo serviço nem alterar o Blueprint para o adoptar sem auditoria e autorização explícita.
+- Configurar variáveis privadas, segredos, comandos, health checks, deploys, logs e estado dos serviços no Render. Nunca copiar segredos para GitHub, código cliente, logs ou chat.
+- O GitHub `main` continua a ser a fonte de verdade do código; Render é a plataforma de runtime e publicação. GitHub Actions continua a ser usado para CI/testes.
+- Vercel não é plataforma de alojamento, build, preview, API ou fallback deste projecto. Referências Vercel antigas são históricas e não autorizam novos deployments nem alterações. Não usar ferramentas Vercel para este projecto.
+- Se uma integração ou documentação ainda indicar Vercel como ambiente principal, backup, destino de API, cache, domínio de produção ou local para configurar segredos, corrigir essa referência para Render e confirmar o impacto técnico antes de editar configurações.
+- Excepções: apenas serviços externos que o proprietário escolheu para funções próprias, como GitHub Actions, Firebase, ePay e AdCash; isto não altera a regra de que o alojamento e a infraestrutura da aplicação são Render.
+
+Esta regra aplica-se a todas as sessões, instruções, documentação, código, workflows e decisões técnicas do repositório.
