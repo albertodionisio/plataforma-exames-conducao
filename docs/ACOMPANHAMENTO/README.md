@@ -19,7 +19,7 @@ Esta pasta é o ponto de continuidade entre conversas e sessões de trabalho.
 
 ## Branch e limites — decisão de 04/12/2026
 
-A única branch de trabalho é `main`. Não criar branches, PRs nem Preview; não fazer merges. As alterações aprovadas na `main` são publicadas automaticamente em produção Vercel. A branch antiga `feat/cache-dupla-estrada` fica preservada sem integração, por não conter código necessário. Não apagar branches sem autorização expressa. Activar ePay Live ou publicar regras Firebase reais continua a exigir autorização expressa.
+A única branch de trabalho é `main`. Não criar branches, PRs nem Preview; não fazer merges. As alterações aprovadas na `main` são publicadas automaticamente em produção Render. A branch antiga `feat/cache-dupla-estrada` fica preservada sem integração, por não conter código necessário. Não apagar branches sem autorização expressa. Activar ePay Live ou publicar regras Firebase reais continua a exigir autorização expressa.
 
 
 ## Verificação automática — GER-041
@@ -32,3 +32,6 @@ A verificação é deliberadamente não destrutiva: **não altera documentos, n�
 ## Índice automático das fases e tarefas
 
 O ficheiro `INDICE-TAREFAS.md` é gerado pelo script `scripts/gerar-indice-acompanhamento.js` em cada push à `main`. Resume as oito fases, lista as tarefas abertas de `PENDENTE.md` e `data/exames/PENDENTE.md`, mostra o estado e a origem de cada ID e é actualizado automaticamente pelo workflow. Não editar o índice à mão. Os ficheiros de pendências e o Plano Mestre continuam a ser as fontes oficiais; o índice não fecha nem altera reservas.
+
+
+**Decisão do proprietário (28/12/2026):** Render é a plataforma única de alojamento e publicação deste projecto. Frontend `estrada-jb` e backend `estrada-jb-api` estão ligados à `main`. Não usar Vercel.
