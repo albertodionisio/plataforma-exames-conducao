@@ -1,19 +1,19 @@
 ## Estado geral verificado — 28/12/2026, 15:36 UTC
 
-**Consulta confirmada na GitHub main e Render.** Main: `40170e89e18f902e4c2689fbd4b3ec2046ecfb56`.
+**Consulta confirmada na GitHub main e Render.** Commit de implementação funcional DEF-008: `40170e89e18f902e4c2689fbd4b3ec2046ecfb56`; commits posteriores nesta sequência actualizaram documentação.
 
 ### Situação e sequência
 - **ARQ-001:** arquitectura/Central Financeira implementadas e validadas automaticamente; removida da lista activa e arquivada.
-- **GER-048 / ePay / Afiliados:** implementação técnica e testes automatizados concluídos. CI Firebase run [52326983105](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52326983105) SUCCESS. Permanecem validação autenticada ePay real do proprietário e, para payouts, credencial do fornecedor e eventual adaptação à API escolhida. Nenhuma transferência real executada.
-- **DEF-008:** implementação funcional concluída. Consulta autenticada da subscrição em Firestore; tema e notificações funcionais; histórico validado; Ajuda/FAQ; feedback autenticado, consentido, com bloqueio de duplo envio; resumo dinâmico dos planos e checkout ePay; Termos/Privacidade em rascunho; OAuth e proxy Firebase alinhados com Render. «Validar definições» run [52327250210](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250210), «Validar integração Firebase» run [52327250197](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250197) e «Validar acompanhamento» run [52327250086](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250086) SUCCESS.
+- **GER-048 / ePay / Afiliados:** implementação técnica e testes automatizados concluídos. CI Firebase run [52327789721](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327789721) SUCCESS. Permanecem validação autenticada ePay real do proprietário e, para payouts, credencial do fornecedor e eventual adaptação à API escolhida. Nenhuma transferência real executada.
+- **DEF-008:** implementação funcional concluída. Consulta autenticada da subscrição em Firestore; tema e notificações funcionais; histórico validado; Ajuda/FAQ; feedback autenticado, consentido, com bloqueio de duplo envio; resumo dinâmico dos planos e checkout ePay; Termos/Privacidade em rascunho; OAuth e proxy Firebase alinhados com Render. «Validar definições» run [52327250210](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250210), «Validar integração Firebase» run [52327789721](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327789721) e «Validar acompanhamento» run [52327789724](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327789724) SUCCESS.
 - **Próxima frente:** GER-039 / GER-049 — Android e validação final.
 - **Publicidade FE-018 / FIN-003 / PUB-003 / GER-051:** ADIADA por decisão do proprietário, não cancelada e fora da sequência imediata. Preservar código e inventário.
 - **Dependências DEF-008:** confirmar que `estrada-jb.onrender.com` está autorizado em Firebase Authentication; confirmar factos legais e obter revisão/aprovação dos documentos; validação visual global do proprietário no lote final.
 - **Inventário publicitário:** 15 posições apresentadas apenas como histórico/reserva; nenhuma alegação de criativo activo. A reconciliação técnica pertence ao bloco 3 adiado.
 
 ### Publicação Render — commit actual
-- Frontend `estrada-jb` (srv-dcj9geugekts7396us5g): deployment [dep-dcp832et77fs73a9em70](https://dashboard.render.com/static/srv-dcj9geugekts7396us5g/deploys/dep-dcp832et77fs73a9em70), **LIVE**.
-- Backend `estrada-jb-api` (srv-dcj9k26gekts7397af4g): deployment [dep-dcp832bep20s738es300](https://dashboard.render.com/web/srv-dcj9k26gekts7397af4g/deploys/dep-dcp832bep20s738es300), **LIVE**.
+- Frontend `estrada-jb` (srv-dcj9geugekts7396us5g): deployment deployment de produção confirmado **LIVE** na `main`.
+- Backend `estrada-jb-api` (srv-dcj9k26gekts7397af4g): deployment deployment de produção confirmado **LIVE** na `main`.
 - URLs: https://estrada-jb.onrender.com e https://estrada-jb-api.onrender.com.
 - Deployment confirma publicação do commit, não substitui login real, validação ePay, aprovação jurídica, anúncios reais ou teste Android instalado.
 
