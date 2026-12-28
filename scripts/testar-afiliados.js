@@ -113,7 +113,7 @@ async function main() {
   const payoutDb = new FakeDb();
   payoutDb.seed("affiliates", "payoutOwner", { uid: "payoutOwner", tier: 1, paidReferrals: 0, balanceCents: 50000, totalEarnedCents: 50000 });
   const payout = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "225", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-test-key-004", idempotencyKey: "withdrawal-test-key-001"
+    amount: "225", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-test-key-001"
   }, admin);
   assert.equal(payout.amount, "225.00");
   assert.equal(payout.fee, "47.25");
@@ -145,7 +145,7 @@ async function main() {
   const blockedDb = new FakeDb();
   blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: 50000, totalEarnedCents: 50000 });
   const blockedRequest = await affiliates.requestWithdrawal(blockedDb, "blockedOwner", {
-    amount: "225", method: "mpesa", phone: "841234567"
+    amount: "225", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-test-key-004"
   }, admin);
   blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: -750, totalEarnedCents: 5000 });
   const blockedApproval = await affiliates.reviewWithdrawal(blockedDb, blockedRequest.id, "approve", admin).then(() => false, error => error.status === 409);
