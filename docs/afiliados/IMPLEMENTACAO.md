@@ -13,7 +13,8 @@ Implementação progressiva em curso. Esta documentação descreve o código int
 - Reembolso/cancelamento da primeira compra cria um movimento negativo idempotente no ledger.
 - Levantamento mínimo: 225 MT. Desconto de 21% sobre o valor pedido para cobrir a transferência para a carteira móvel do afiliado (M-Pesa ou e-Mola) e o processamento do valor; o líquido é calculado e apresentado antes da confirmação.
 - Carteiras aceites: M-Pesa e e-Mola.
-- Levantamentos são pedidos, revistos e transferidos manualmente pelo proprietário. O sistema não envia dinheiro automaticamente.
+- O pedido de levantamento exige uma chave de idempotência gerada pelo cliente e validada no servidor. O identificador do pedido é determinístico por UID + chave; repetir a mesma operação devolve o pedido original sem novo débito, e reutilizar a chave com valor/carteira diferentes é recusado com conflito. A reserva do saldo, o pedido e o movimento de ledger são gravados na mesma transacção Firestore.
+- Levantamentos continuam a ser pedidos, revistos e transferidos manualmente pelo proprietário. O sistema ainda não envia dinheiro automaticamente; o processamento instantâneo depende da integração de um fornecedor de payouts compatível e de credenciais/activação próprias. A ePay Checkout usada nas assinaturas não disponibiliza, nesta integração, uma operação de transferência para carteiras móveis.
 
 ## Atribuição
 - Cada afiliado activa o perfil e recebe um código único.
@@ -50,6 +51,6 @@ O pedido reserva o valor bruto no saldo do afiliado e cria o movimento de ledger
 ## Limitações e validações pendentes
 - Não foi implementado período de maturação de 7–14 dias, porque o PDF apresenta-o como recomendação ainda por confirmar. As comissões ficam disponíveis após o pagamento confirmado e podem ser revertidas por movimento compensatório.
 - A interface de afiliados e o campo de registo estão integrados em ficheiros próprios, sem tocar em `app.js`/`styles.css` reservados por GER-048. Falta a validação de interface em telemóvel/computador.
-- A revisão de levantamentos é manual; não há integração de pagamento em massa nem transferência automática.
+- A revisão de levantamentos é manual; não há integração de pagamento em massa nem transferência automática. A integração de payouts (PawaPay ou outro fornecedor elegível) continua dependente de decisão comercial, activação e credenciais do proprietário.
 - Não foi executado pagamento real, reembolso real, saque real, nem alteradas credenciais ou ambiente ePay Live.
-- A produção Vercel deve ser verificada separadamente; um commit na `main` não prova que o deployment correspondente esteja READY.
+- A publicação deve ser verificada no Render; um commit na `main` não prova que o deployment correspondente esteja LIVE.
