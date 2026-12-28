@@ -28,7 +28,7 @@ Uma especificação reduz ambiguidades, mas não substitui o repositório de có
 | Duração/pontuação | Regra do produto | 60 min; 0,8 valores por resposta certa; limiar interno 18/20, exigindo 23 certas. |
 | Modelo de receita | Definido | Cinco opções de acesso (secção 10): Free e quatro planos pagos. Substitui a proposta anterior de um único plano semanal. |
 | Identidade visual | Direcção definida | Exclusiva, clássica e discreta; nome/logótipo pendentes. |
-| Tecnologias | Implementação actual | Firebase Authentication/Firestore e endpoints backend Vercel na branch de migração; ver estado actual. |
+| Tecnologias | Implementação actual | Firebase Authentication/Firestore e endpoints backend no Render na branch de migração; ver estado actual. |
 | SMS/OTP | Não adoptado | Autenticação telefónica actual não usa SMS/OTP nem comprova titularidade do número. |
 | Pagamentos | Implementado e testado em Sandbox | ePay individual, confirmação e activação comprovadas em Sandbox; produção ainda não activada. |
 | Renovação, cancelamento, atendimento | Pendente | Ver secção 19. |
@@ -266,7 +266,7 @@ O backend calcula o resultado a partir das respostas guardadas; nunca aceita a n
 
 - **Fornecedor seleccionado para a primeira fase:** Firebase Authentication no projecto ESTRADA. A aplicação Web usa a configuração pública Firebase, persistência de sessão local e fornecedores Email/Password e Google.
 - Registo e login por email/palavra-passe, confirmação de email e recuperação de palavra-passe são tratados pelo Firebase Authentication. O início de qualquer exame exige utilizador autenticado; para contas Email/Password também exige email verificado. O catálogo continua público e o exame escolhido é preservado durante a autenticação.
-- O login Google usa Firebase Authentication com escolha explícita de conta. O domínio Vercel está preparado como authDomain através de proxy /__/auth; o funcionamento depende de validar o reverse proxy e actualizar os domínios/URIs autorizados no Firebase e Google Cloud.
+- O login Google usa Firebase Authentication com escolha explícita de conta. O domínio Render está preparado como authDomain através de proxy /__/auth; o funcionamento depende de validar o reverse proxy e actualizar os domínios/URIs autorizados no Firebase e Google Cloud.
 - O perfil mínimo fica em Cloud Firestore em users/{uid}. Subscrições, tentativas, resultados e pagamentos não podem ser escritos pelo cliente; dependem de backend confiável com Firebase Admin SDK.
 - Recuperação de conta por email. A resposta da interface deve evitar revelar se um endereço está registado.
 - **Não usar autenticação por SMS/OTP** nesta fase. O telefone, se recolhido, é apenas contacto.
@@ -696,3 +696,8 @@ O calendário depende da equipa, revisão do conteúdo e fornecedores. Não é r
 - Aplicação funciona em telemóvel; backups e monitorização testados.
 
 Este documento é uma especificação técnica de produção e plano de implementação. Não é código compilável, não configura serviços externos e não comprova que login Google, SMS, pagamentos ou publicidade estejam activos. Para um produto pronto a executar, é necessário implementar o repositório, configurar credenciais, produzir conteúdo e executar os testes.
+
+
+## Plataforma de execução e publicação
+
+A aplicação ESTRADA-JB é alojada e publicada exclusivamente no Render: Static Site `estrada-jb` para o frontend e Web Service `estrada-jb-api` para o backend Node/API. O repositório GitHub `main` é a fonte do código e o Render executa os deployments automáticos. Não usar Vercel neste projecto.
