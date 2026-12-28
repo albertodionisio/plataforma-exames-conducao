@@ -126,6 +126,10 @@ Os ficheiros `PENDENTE.md` e `HISTORICO.md` são a regra, mas o `git log` é a p
 
 `docs/MEMORIA-PROJETO.md` é o índice de continuidade consolidado do projecto. Todas as sessões devem lê-lo depois destas instruções e mantê-lo actualizado quando houver novas decisões do proprietário, alterações relevantes, testes, publicações ou bloqueios. O documento resume as regras e aponta para os registos especializados; não substitui `PENDENTE.md`, `HISTORICO.md`, `REGRAS.md`, o plano mestre nem as evidências. Nunca apagar entradas históricas para simplificar o resumo. Distinguir sempre pedido, implementação, teste, publicação e validação real.
 
+## Estado actual obrigatório em todas as sessões
+
+A memória central e o estado actual não podem ficar como resumo histórico parado. No início de cada sessão, depois de ler a memória, consultar a main, os ficheiros de pendências, o índice automático, os últimos workflows relevantes e os deployments Render; actualizar a fotografia do estado quando houver mudanças ou quando os dados anteriores estiverem desactualizados. No fim de cada sessão, registar o que foi feito, o que ficou por fazer, bloqueios, evidências, commit, CI e deployment. O estado deve dizer explicitamente: situação geral do projecto; fases activas/concluídas; lista e prioridade das pendências; o que está implementado/testado/publicado/validado; o que falta para terminar e lançar; dependências do proprietário/terceiros; estado de CI e Render; e data/hora da última verificação. Nunca apresentar um snapshot datado como estado em tempo real. Não marcar tarefa concluída por inferência.
+
 ## Protocolo (a regra anti-duplicação)
 
 1. **Atualizar.** Antes de qualquer coisa: `git pull --rebase`. Leia este ficheiro, `docs/ESTADO-ATUAL.md`, todos os `PENDENTE.md` (`find . -name PENDENTE.md -not -path "*/node_modules/*"`) e o fim do `HISTORICO.md`.
