@@ -29,7 +29,7 @@ assert.equal(counts.monthly_basic, 3);
 assert.equal(counts.monthly_full, undefined);
 
 ads.setPlanProvider(function () { return "free"; });
-assert.ok(ads.html("catalogo-superior").includes("estrada-ad-catalogo-superior"));
+assert.equal(ads.html("catalogo-superior"), "", "não criar posição superior sem zona AdCash confirmada");
 assert.ok(ads.html("catalogo-inferior").includes("336x280"));
 assert.ok(ads.html("catalogo-entre-exames").includes("300x100"), "o anúncio central do catálogo usa 300×100");
 assert.equal(ads.slots["catalogo-entre-exames"].zone, "catalogMiddle300x100");
@@ -53,7 +53,7 @@ ads.setPlanProvider(function () { return "monthly_full"; });
 assert.equal(ads.html("catalogo-superior"), "", "Mensal Completo não deve criar qualquer contentor publicitário");
 assert.equal(ads.html("quiz-configuracao-inferior"), "");
 ads.setPlanProvider(function () { return "monthly_basic"; });
-assert.ok(ads.html("catalogo-superior"), "Mensal Básico mantém apenas as posições autorizadas");
+assert.equal(ads.html("catalogo-superior"), "", "Mensal Básico não recebe posição sem zona confirmada");
 assert.equal(ads.html("catalogo-inferior"), "", "Mensal Básico não recebe a posição inferior do catálogo");
 assert.equal(ads.html("planos-superior"), "", "sem zona confirmada não deve existir contentor vazio");
 sandbox.window.ESTRADA_ADS_CONFIG.enabled = false;
