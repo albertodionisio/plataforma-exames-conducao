@@ -21,7 +21,9 @@ assert.ok(quiz.includes('window.ESTRADA_ADS.mount(app)'), "o Quiz conserva a mon
 
 const coordenador = app.slice(app.indexOf("function rota() {"), app.indexOf("function graficoLinhaAdmin"));
 assert.ok(coordenador.includes("renderizarRota();"), "o coordenador deve delegar o conteúdo à função de renderização");
-assert.ok(coordenador.includes("montarAnuncios(app);"), "o coordenador deve montar anúncios depois de renderizar a página");
+const finalizador = app.slice(app.indexOf("function finalizarRota(token, animar)"), app.indexOf("function rota() {"));
+assert.ok(finalizador.includes("montarAnuncios(app);"), "o finalizador deve montar anúncios depois de renderizar a página");
+assert.ok(coordenador.includes("finalizarRota(token, true)") && coordenador.includes("finalizarRota(token, false)"), "os dois caminhos de navegação devem finalizar pela mesma rotina");
 assert.ok(!coordenador.includes("await ") && !coordenador.includes(".then(function () { return window.ESTRADA_ADS"), "a navegação não pode aguardar pela resposta publicitária");
 
 console.log("testar-transicao-navegacao: OK — transição global, acessibilidade, montagem assíncrona e AdCash sem bloqueio.");
