@@ -2,7 +2,7 @@
 
 > **Objectivo:** servir de ponto único de continuidade para qualquer sessão que vá configurar, integrar, diagnosticar ou validar anúncios AdCash na ESTRADA-JB. Ler este documento antes de alterar publicidade. A fonte de código é a branch `main`; não criar branches nem PRs.
 
-**Estado geral em 27/12/2026:** cinco zonas Display e uma zona Video Slider estão identificadas no código. **A entrega de anúncios reais continua NÃO CONFIRMADA**: o proprietário reporta que os espaços continuam sem publicidade visível. Não confundir zona criada, código publicado, chamada executada, impressão registada e criativo visível — são estados diferentes.
+**Estado geral actualizado em 28/12/2026:** cinco zonas Display e uma zona Video Slider estão identificadas no código. **A entrega de anúncios reais continua NÃO CONFIRMADA**: o proprietário reporta que os espaços continuam sem publicidade visível. Não confundir zona criada, código publicado, chamada executada, impressão registada e criativo visível — são estados diferentes.
 
 ## 1. Conta, website e publicação
 
@@ -19,12 +19,12 @@
 
 ## 2. Zonas Display oficiais e etiquetas fornecidas pelo proprietário
 
-As cinco etiquetas Display abaixo foram copiadas dos códigos Standard gerados pelo painel AdCash e enviados pelo proprietário. Todas usam a mesma biblioteca: as cinco zonas Display executam `aclib.runBanner`, enquanto a sexta zona, Video Slider, executa `aclib.runVideoSlider`. O painel instrui carregar a biblioteca no `<head>`, tão alto quanto possível; se já estiver carregada, não a duplicar. O criativo Display é injectado no elemento pai do script que chama `runBanner`.
+As etiquetas Display abaixo foram copiadas dos códigos Standard gerados pelo painel AdCash e enviados pelo proprietário. As zonas de Sinais e Código substituem as antigas zonas 728×90; o painel confirmou a eliminação da zona `12605662` e a lista actualizada mostra apenas as novas zonas `12607682` e `12607690` para essas posições. Todas usam a mesma biblioteca: as cinco zonas Display executam `aclib.runBanner`, enquanto a sexta zona, Video Slider, executa `aclib.runVideoSlider`. O painel instrui carregar a biblioteca no `<head>`, tão alto quanto possível; se já estiver carregada, não a duplicar. O criativo Display é injectado no elemento pai do script que chama `runBanner`.
 
 | Posição funcional | Zone ID | Formato | Variável de ambiente no build |
 |---|---:|---:|---|
-| Sinais de Trânsito — cabeçalho | `12605654` | 728×90 | `VITE_ADCASH_ZONE_SINAIS_TRANSITO_728X90` |
-| Código da Estrada — cabeçalho | `12605662` | 728×90 | `VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90` |
+| Sinais de Trânsito — cabeçalho | `12607682` | 468×60 | `VITE_ADCASH_ZONE_SINAIS_TRANSITO_468X60` |
+| Código da Estrada — cabeçalho | `12607690` | 468×60 | `VITE_ADCASH_ZONE_CODIGO_ESTRADA_468X60` |
 | Quiz de Sinais — abaixo da configuração | `12605690` | 336×280 | `VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280` |
 | Catálogo de Exames — posição inferior | `12605718` | 336×280 | `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280` |
 | Catálogo de Exames — entre Exames 25 e 26 | `12606070` | 300×100 | `VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100` |
@@ -34,25 +34,25 @@ As cinco etiquetas Display abaixo foram copiadas dos códigos Standard gerados p
 
 O painel forneceu a estrutura seguinte para cada zona. Os IDs são os únicos elementos variáveis:
 
-**Sinais de Trânsito — 12605654**
+**Sinais de Trânsito — 12607682**
 ```html
 <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
 <div>
   <script type="text/javascript">
     aclib.runBanner({
-      zoneId: '12605654',
+      zoneId: '12607682',
     });
   </script>
 </div>
 ```
 
-**Código da Estrada — 12605662**
+**Código da Estrada — 12607690**
 ```html
 <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
 <div>
   <script type="text/javascript">
     aclib.runBanner({
-      zoneId: '12605662',
+      zoneId: '12607690',
     });
   </script>
 </div>
@@ -122,8 +122,8 @@ O inventário persistente completo está em [INVENTARIO-E-RESERVA-DOS-ESPACOS-PU
 | `revisao-exame-superior` | Revisão, antes das perguntas | 300×250 | Sem zona |
 | `revisao-entre-perguntas` | Revisão, depois da pergunta 12 | 300×250 | Sem zona |
 | `revisao-exame-inferior` | Revisão, depois das perguntas | 300×250 | Sem zona |
-| `codigo-estrada-cabecalho` | Código da Estrada, abaixo da barra de documento | 728×90 | `roadCodeHeader` — zona 12605662 |
-| `sinais-transito-cabecalho` | Sinais de Trânsito, abaixo da barra de documento | 728×90 | `trafficSignsHeader` — zona 12605654 |
+| `codigo-estrada-cabecalho` | Código da Estrada, abaixo da barra de documento | 468×60 | `roadCodeHeader` — zona 12607690 |
+| `sinais-transito-cabecalho` | Sinais de Trânsito, abaixo da barra de documento | 468×60 | `trafficSignsHeader` — zona 12607682 |
 | `quiz-configuracao-inferior` | Quiz de Sinais, abaixo da configuração | 336×280 | `quizConfig336` — zona 12605690 |
 | `quiz-resultado-inferior` | Quiz de Sinais, depois do resultado | 250×250 | `quizBottom250` — sem zona confirmada |
 
@@ -146,8 +146,8 @@ O inventário persistente completo está em [INVENTARIO-E-RESERVA-DOS-ESPACOS-PU
 ### Variáveis de ambiente necessárias
 
 - `VITE_ADS_ENABLED=true` — activa a criação de contentores.
-- `VITE_ADCASH_ZONE_SINAIS_TRANSITO_728X90=12605654`
-- `VITE_ADCASH_ZONE_CODIGO_ESTRADA_728X90=12605662`
+- `VITE_ADCASH_ZONE_SINAIS_TRANSITO_468X60=12607682`
+- `VITE_ADCASH_ZONE_CODIGO_ESTRADA_468X60=12607690`
 - `VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280=12605690`
 - `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280=12605718`
 - `VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100=12606070`
