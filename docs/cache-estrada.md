@@ -30,9 +30,9 @@ O Service Worker usa a Cache API para reutilizar recursos públicos da própria 
 - O número de entradas é limitado a 800.
 - A primeira visita necessita de ligação para descarregar os recursos.
 
-## 3. Cache CDN partilhada do Vercel
+## 3. Cache CDN do Render Static Site
 
-O Vercel aplica cache CDN aos ficheiros públicos, permitindo que recursos estáticos sejam reutilizados pela infraestrutura entre visitantes:
+O Render Static Site serve os recursos estáticos através da sua infraestrutura CDN aos ficheiros públicos, permitindo que recursos estáticos sejam reutilizados pela infraestrutura entre visitantes:
 
 - `/data/exames/*`: `s-maxage=2592000` (30 dias).
 - `/public/*`: `s-maxage=31536000` (365 dias), com cache do navegador limitada a 24 horas.
@@ -52,6 +52,6 @@ Executar:
 node scripts/testar-cache.js
 ```
 
-O teste verifica o isolamento por UID, a migração das chaves antigas, o registo do Service Worker, as exclusões de segurança, a remoção de versões antigas e as políticas CDN do Vercel. O workflow `Validar exames` executa este teste automaticamente.
+O teste verifica o isolamento por UID, a migração das chaves antigas, o registo do Service Worker, as exclusões de segurança, a remoção de versões antigas e as políticas de cache dos recursos estáticos no Render. O workflow `Validar exames` executa este teste automaticamente.
 
 A cache offline não substitui sincronização, cópia de segurança ou armazenamento permanente no servidor.
