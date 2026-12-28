@@ -57,7 +57,7 @@
 | FE-018 | Transversal / fase por mapear | transição global de navegação e inicialização coordenada das páginas | ADIADA POR DECISÃO DO PROPRIETÁRIO (28/12/2026) | PENDENTE.md | — |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | 2026-12-24. |
 | GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário | **EM CURSO | PENDENTE.md | — |
-| GER-049 | Transversal / fase por mapear | Resiliência do SDK Firebase no Android instalado | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
+| GER-049 | Transversal / fase por mapear | Resiliência do SDK Firebase no Android instalado | implementação na `main`; os bundles oficiais Firebase 13.3.0 são servidos pelo proxy same-origin definido no `render.yaml` e incluídos no shell/cache  | PENDENTE.md | — |
 | GER-050 | Transversal / fase por mapear | recuperação do cartão virtual ePay e evolução do dashboard de recebimentos | EM CURSO | PENDENTE.md | 2026-12-25 14:43 +02:00. |
 | GER-051 | Transversal / fase por mapear | banners promocionais, momento de apresentação e auditoria de valores inválidos | IMPLEMENTADO NA MAIN | PENDENTE.md | 2026-12-25 22:48 +02:00. |
 
