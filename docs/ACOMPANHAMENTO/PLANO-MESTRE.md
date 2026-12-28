@@ -23,6 +23,15 @@
 >
 # Plano mestre de execução — ESTRADA-JB
 
+> **ADENDA DE PRIORIDADES — decisão do proprietário (28/12/2026; prevalece sobre sequências antigas abaixo)**
+>
+> - ARQ-001 sai da lista de frentes activas: implementação da arquitectura/Central Financeira e validações automáticas concluídas; evidências preservadas no histórico. A validação operacional residual do proprietário fica no lote final.
+> - Ordem operacional actual: (1) GER-048 / ePay / Afiliados; (2) DEF-008 — execução técnica integral; (3) FE-018 / FIN-003 / PUB-003 / GER-051 — publicidade e navegação, temporariamente ADIADA; (4) GER-039 / GER-049 — Android e validação final.
+> - DEF-008 exige que cada botão, ligação, atalho, opção e formulário tenha comportamento real, validação, feedback e tratamento de falhas. Não deixar controlos decorativos ou sem função. Implementar e testar tudo o que não dependa de factos/aprovação jurídica do proprietário.
+> - Para levantamentos de afiliados, concluir toda a lógica, programação, segurança, estados, gestão, testes e configuração interna. Deixar em aberto apenas credencial do fornecedor e eventual adaptação à API/documentação real escolhida; não simular nem efectuar transferências reais.
+> - O bloco publicitário é adiado, não cancelado. Preservar código, zonas, regras, inventário e testes existentes; não o executar antes de concluir DEF-008.
+>
+
 > **ADENDA OPERACIONAL — 09/12/2026 (estado ePay Live e continuidade)**
 >
 > > - O preço normal do Semanal Básico foi reposto para 50 MT em `config.js` e `lib/epay.js`; os testes exigem 50 MT. Deployment Production do commit `99718bdb` ficou READY. O teste real de 1 MT está concluído e não deve ser repetido; a cobrança real de 50 MT não foi testada.
@@ -256,15 +265,14 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 ---
 
-## Próxima acção recomendada
+## Próxima acção recomendada — sequência actual
 
-**Próxima prioridade — validações técnicas e bloqueios pendentes da Fase 2.** A Tarefa 2.2 / GER-042 foi concluída e arquivada em 12/12/2026: as entradas antigas foram reconciliadas com a `main`, as instruções de integração superadas foram assinaladas como históricas e os estados EM VALIDAÇÃO mantêm bloqueios específicos. Não foi reaberta a revisão pedagógica geral nem antecipada a integração final de sinais/imagens. As tarefas DADOS-001 a DADOS-031 e DADOS-034/039 continuam abertas apenas pelos bloqueios individuais registados em `data/exames/PENDENTE.md`; DADOS-079/080/082 permanecem adiadas.
+1. Concluir GER-048 / ePay / Afiliados, incluindo toda a lógica interna de levantamentos; só credencial/fornecedor e adaptação da API ficam externos.
+2. Executar DEF-008 por completo: todos os botões, ligações, atalhos, opções e formulários funcionais, com testes e tratamento de erros; apenas factos/aprovação jurídica dependentes do proprietário ficam externos.
+3. Retomar FE-018 / FIN-003 / PUB-003 / GER-051, actualmente adiadas por decisão do proprietário.
+4. Executar GER-039 / GER-049 e a validação final Android.
 
-**Sequência operacional acordada pelo proprietário (12/12/2026): GER-035 → GER-023 → GER-037.** Continuar nesta ordem a implementação, correcção e validação automatizada que sejam possíveis; não parar para pedir autorização entre tarefas. As três permanecem em EM VALIDAÇÃO até aos testes reais definidos pelo proprietário, que ficam para depois de a aplicação estar completa e compilada: GER-035 (fim da leitura Firestore/acesso final e desempenho), GER-023 (alternar duas contas no mesmo navegador) e GER-037 (retomar o mesmo exame entre dois telemóveis). A implementação da sincronização já existe; não a reimplementar sem evidência de defeito.
-
-**Próxima etapa executável após a sequência:** Etapa 3.3 / ePay Sandbox. O retry idempotente está agora coberto por teste automatizado sem chamadas externas (`scripts/testar-epay-checkout.js`, CI run [49028767655](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49028767655) SUCCESS); continua pendente a prova manual no Sandbox, que exige autorização específica para o pagamento de teste. Não efectuar pagamentos reais nem repetir o teste Live de 1 MT; o preço normal de 50 MT está reposto.
-
-**Dependências posteriores:** a Etapa 5.2 / GER-039 aguarda o proprietário gerar o APK e enviar a SHA-256 para produzir `assetlinks.json`; não há acção segura que substitua esse passo. A Fase 6 só deve avançar após os bloqueios das Fases 2–5, sem antecipar auditorias globais nem mexer nas tarefas DADOS adiadas.
+ARQ-001 já não integra a sequência activa. A validação operacional que depende do proprietário será tratada no lote de validação final. Não recuperar a sequência histórica antiga desta secção enquanto esta adenda estiver em vigor.
 
 ## Regra de manutenção deste plano
 
