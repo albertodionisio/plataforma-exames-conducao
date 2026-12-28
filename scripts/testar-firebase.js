@@ -3,7 +3,7 @@ const fs = require("fs");
 const vm = require("vm");
 const assert = require("assert");
 const configSource = fs.readFileSync("config.js", "utf8");
-const context = { window: { location: { hostname: "plataforma-exames-conducao.vercel.app" } } };
+const context = { window: { location: { hostname: "estrada-jb.onrender.com" } } };
 vm.runInNewContext(configSource, context);
 const app = context.window.APP;
 assert(app && app.firebase, "Configuração Firebase em falta.");
@@ -11,15 +11,7 @@ assert(app && app.firebase, "Configuração Firebase em falta.");
   assert(typeof app.firebase[key] === "string" && app.firebase[key].length > 0, "Campo Firebase inválido: " + key);
 });
 assert.strictEqual(app.firebase.projectId, "plataforma-exames-conducao");
-assert.strictEqual(app.firebase.authDomain, "plataforma-exames-conducao.vercel.app");
-const previewHost = "plataforma-exames-conducao-git-feat-firebase-full-preview.vercel.app";
-const previewContext = { window: { location: { hostname: previewHost } } };
-vm.runInNewContext(configSource, previewContext);
-assert.strictEqual(previewContext.window.APP.firebase.authDomain, "plataforma-exames-conducao.firebaseapp.com", "Previews Vercel devem usar o domínio Firebase padrão para evitar callbacks OAuth únicos por deployment.");
-assert.strictEqual(previewContext.window.APP.googleOAuthCanonicalHost,
-  "plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app",
-  "Google OAuth nos Previews deve usar o alias estável da branch.");
-
+assert.strictEqual(app.firebase.authDomain, "plataforma-exames-conducao.firebaseapp.com", "Render deve usar o domínio Firebase padrão com proxy same-origin.");
 const localContext = { window: { location: { hostname: "localhost" } } };
 vm.runInNewContext(configSource, localContext);
 assert.strictEqual(localContext.window.APP.firebase.authDomain, "plataforma-exames-conducao.firebaseapp.com", "Ambiente local deve usar o domínio Firebase padrão.");
@@ -29,16 +21,13 @@ assert(html.includes('src="/vendor/firebase/firebase-app-compat.js"'), "SDK Fire
 assert(html.includes('src="/vendor/firebase/firebase-auth-compat.js"'), "SDK Firebase Auth deve ser servido pelo proxy same-origin.");
 assert(html.includes('src="/vendor/firebase/firebase-firestore-compat.js"'), "SDK Firestore deve ser servido pelo proxy same-origin.");
 assert(!/src="https:\/\/www\.gstatic\.com\/firebasejs\//.test(html), "O carregamento crítico do Firebase não deve depender directamente do CDN externo.");
-const vercelConfig = JSON.parse(fs.readFileSync("vercel.json", "utf8"));
-assert(vercelConfig.rewrites.some(rule => rule.source === "/vendor/firebase/:path*" && rule.destination === "https://cdn.jsdelivr.net/npm/firebase@13.3.0/:path*"), "Proxy same-origin do SDK Firebase em falta.");
+const renderConfig = fs.readFileSync("render.yaml", "utf8");
+assert(renderConfig.includes("source: /__/auth/*") && renderConfig.includes("https://plataforma-exames-conducao.firebaseapp.com/__/auth/*"), "Proxy Firebase Auth Render em falta.");
+assert(renderConfig.includes("source: /vendor/firebase/*") && renderConfig.includes("https://cdn.jsdelivr.net/npm/firebase@13.3.0/*"), "Proxy same-origin do SDK Firebase em falta.");
+assert(!/vercel/i.test(configSource), "Configuração Firebase não deve manter domínios ou aliases Vercel.");
 assert(!/supabase/i.test(html), "SDK Supabase ainda referenciado no HTML.");
 const appJs = fs.readFileSync("app.js", "utf8");
-assert(appJs.includes("redireccionarPreviewGoogleParaAliasEstavel"),
-  "Google Login deve encaminhar Preview efémero para o alias estável.");
-assert(appJs.includes("window.location.replace(destino)"),
-  "O encaminhamento OAuth deve navegar para o alias sem abrir uma nova janela.");
-assert(appJs.includes("window.location.search + window.location.hash"),
-  "O encaminhamento OAuth deve preservar query e rota/hash.");
+assert(!/vercel\.app|redireccionarPreviewGoogleParaAliasEstavel/i.test(appJs), "O login não deve redireccionar para previews Vercel desactivados.");
 assert(appJs.includes("window.location.hostname"),
   "A mensagem de domínio não autorizado deve identificar o hostname em uso.");
 
@@ -80,6 +69,5 @@ const rules = fs.readFileSync("firestore.rules", "utf8");
 assert(!rules.includes("verifiedEmail()"), "As regras não devem exigir email verificado para criar o próprio perfil.");
 assert(rules.includes("allow create: if ownsUser(uid) && validProfile(request.resource.data, uid);"), "O próprio utilizador autenticado deve poder criar o perfil sem verificação de email.");
 assert(rules.includes("allow create, update, delete: if false;"), "As colecções protegidas devem bloquear escrita do cliente.");
-const vercel = JSON.parse(fs.readFileSync("vercel.json", "utf8"));
-assert(vercel.rewrites.some((r) => r.source === "/__/auth/:path*"), "Proxy Firebase Auth Vercel em falta.");
-console.log("BE-002 Firebase: configuração, SDKs, autenticação, proxy e regras verificadas.");
+assert(renderConfig.includes("source: /__/auth/*"), "Proxy Firebase Auth Render em falta.");
+console.log("BE-002 Firebase: configuração Render, SDKs, autenticação, proxy e regras verificadas.");
