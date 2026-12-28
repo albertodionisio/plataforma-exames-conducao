@@ -82,7 +82,7 @@ assert.match(panel, /Pessoas convidadas/);
 assert.match(panel, /Total recebido em levantamentos/);
 assert.match(panel, /Falta para o mínimo de 225 MT/);
 assert.doesNotMatch(panel, /collection\(["']affiliate_/);
-assert.match(adminPage, /src="admin\.js"/);
+assert.match(adminPage, /src="admin\.js(?:\?[^"]*)?"/);
 assert.match(admin, /\/api\/admin\/affiliates\/withdrawal/);
 assert.match(admin, /Marcar como pago/);
 assert.match(admin, /admin\.js\?v=withdrawal-audit-20261228/, "o painel administrativo deve carregar a versão com referência obrigatória");
