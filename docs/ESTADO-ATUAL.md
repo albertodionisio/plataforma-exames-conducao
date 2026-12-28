@@ -478,3 +478,8 @@ A integração principal do Quiz está publicada em Vercel Production READY no c
 A auditoria inicial da consolidação do backend identificou 17 ficheiros JavaScript de entrada em `api/` e 22 combinações método/rota no dispatcher Render. O dispatcher Render não reduz automaticamente as funções Serverless detectadas pela Vercel. O build actual apenas gera `public/api-config.js`; não consolida funções. O deployment Production `dpl_87ybhvFzgrRaQq1dS6GYXLxKdcm4` (commit `951e40f`) falhou com o limite de 12 funções do plano Hobby.
 
 ARQ-001 permanece EM CURSO. A auditoria inicial foi documentada em `docs/ARQUITETURA-FINANCEIRA-E-CONSOLIDACAO-API.md`. Ainda não foram alterados handlers, rotas públicas, credenciais ou integrações externas. Próxima etapa: mapa de dependências/contratos e desenho do dispatcher único, seguido de testes de regressão.
+
+
+## Decisão permanente do proprietário — Render (28/12/2026)
+
+Render é a plataforma oficial e obrigatória para alojamento, build, runtime, configuração, publicação e operações de infraestrutura da ESTRADA-JB. Frontend `estrada-jb` (Static Site, `https://estrada-jb.onrender.com`, `srv-dcj9geugekts7396us5g`) e backend `estrada-jb-api` (Web Service, `https://estrada-jb-api.onrender.com`, `srv-dcj9k26gekts7397af4g`) estão ligados à `main` com auto-deploy. Vercel não deve ser usado como alojamento, backup, preview, build ou destino de API. Referências antigas são históricas. GitHub `main` é a fonte do código; Render é o runtime/publicação.
