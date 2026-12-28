@@ -2,6 +2,22 @@
 
 Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão lá.
 
+## Sequência executiva de encerramento — 5 frentes
+
+Esta é a lista geral de trabalho. **Os exames e o Quiz de Sinais deixam de constituir uma frente geral de pendências.** A maior parte do trabalho de conteúdo já foi executada e validada por CI. Os apontamentos residuais por exame permanecem apenas no registo especializado `data/exames/PENDENTE.md`; não devem ser contados como uma sexta frente nem impedir o avanço das cinco frentes abaixo. O Quiz de Sinais tem as 417 perguntas auditadas e a integração principal concluída; consultar o seu registo próprio apenas se surgir evidência concreta de erro.
+
+A sequência consolida tarefas já parcialmente implementadas: não significa recomeçar módulos nem repetir trabalho aprovado.
+
+1. **ARQ-001 — fechar arquitectura e Central Financeira.** Concluir a auditoria de rotas e funções, consolidar o backend sem perder endpoints, preservar ePay, preparar a integração de relatórios AdCash e estruturar a separação entre assinaturas, publicidade, comissões, levantamentos, taxas e reconciliação. Sem contratar plano, alterar credenciais Live ou activar PawaPay sem autorização.
+2. **GER-048 / FIN-002 / FIN-005 / GER-050 / BE-003 / FE-016 — fechar administração e operações financeiras.** Consolidar os módulos já implementados; validar acesso proprietário, sincronização ePay com dados reais, bruto/taxa/líquido, reconciliação, painel de afiliados, progressão, reversões e pedidos de levantamento. Não executar pagamentos ou levantamentos reais sem autorização.
+3. **FE-018 / FIN-003 / PUB-003 / GER-051 — fechar publicidade e experiência de navegação.** Confirmar CI final da navegação e montagem global dos slots; verificar as 15 posições e a elegibilidade por plano; confirmar configuração e dados reais da AdCash Reporting API e entrega de criativos reais. Manter métricas AdCash existentes. Publicação do código ou quadro identificador não equivale a anúncio real visível.
+4. **DEF-008 — fechar Definições, Ajuda, Planos e documentação legal.** Reconciliar as posições publicitárias apresentadas ao utilizador com o inventário real, testar botões/formulários/atalhos e terminar a revisão factual e jurídica de Termos e Privacidade. Não inventar factos nem declarar aprovação jurídica sem confirmação.
+5. **GER-039 / GER-049 e validação final Android — preparar lançamento.** O proprietário gera o APK TWA no PWABuilder e fornece apenas a impressão digital SHA-256 do certificado; depois publicar `assetlinks.json`, testar Firebase e funcionalidades no Android instalado e executar a revisão global final. As validações manuais agrupadas que dependem do APK são feitas nessa fase.
+
+**Regra de avanço:** executar cada frente por ordem, fechar primeiro tudo o que pode ser implementado/testado sem intervenção externa e deixar claramente identificadas apenas as acções que dependem do proprietário, de credenciais ou de serviços externos. Não reabrir tarefas concluídas só porque um documento especializado conserva notas históricas.
+
+---
+
 ## FE-018 — transição global de navegação e inicialização coordenada das páginas
 - Estado: EM CURSO — ChatGPT-1 — 2026-12-28 08:30 +02:00 — ficheiros: `app.js`, `public/quiz-sinais.js`, `scripts/testar-transicao-navegacao.js`, `scripts/testar-adcash-placements.js`, `scripts/testar-afiliados-ui.js`, `PENDENTE.md`, `HISTORICO.md`, `docs/ESTADO-ATUAL.md` — último sinal: 2026-12-28 16:02 +02:00 — renderização do destino agora é imediata; removidas a espera de saída, a redução de opacidade e a barra animada; transição limitada a fade discreto de 140 ms.
 - Autorização: o proprietário autorizou expressamente assumir e coordenar as reservas antigas que bloqueavam os ficheiros partilhados. As reservas GER-050 e FIN-003 foram ajustadas para libertar apenas `app.js` e `styles.css` para esta tarefa; os respectivos âmbitos e trabalho parcial permanecem intactos e pendentes.
