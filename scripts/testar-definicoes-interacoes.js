@@ -24,6 +24,19 @@ function verifyAnchors(html, label) {
 verifyAnchors(settingsHtml, "Definições");
 verifyAnchors(helpHtml, "Ajuda");
 
+function verifyLocalLinks(html, file, label) {
+  for (const match of html.matchAll(/href=["']([^"']+)["']/g)) {
+    const href = match[1];
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) continue;
+    const pathname = href.split("#")[0].split("?")[0];
+    if (!pathname) continue;
+    const target = path.resolve(path.dirname(path.join(root, file)), decodeURIComponent(pathname));
+    assert.ok(fs.existsSync(target), label + ": destino local inexistente: " + href);
+  }
+}
+verifyLocalLinks(settingsHtml, "public/definicoes/index.html", "Definições");
+verifyLocalLinks(helpHtml, "public/ajuda/index.html", "Ajuda");
+
 const settingsButtons = Array.from(settingsHtml.matchAll(/<button\b[^>]*>/g), match => match[0]);
 assert.ok(settingsButtons.length >= 5, "Os controlos de definições esperados devem existir.");
 assert.match(settingsJs, /botoesTema\.forEach\(function\(b\)\{b\.addEventListener\("click"/);
