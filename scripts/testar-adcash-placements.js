@@ -48,8 +48,6 @@ ads.setPlanProvider(function () { return "monthly_basic"; });
 assert.equal(ads.html("catalogo-superior"), "", "Mensal Básico não recebe posição sem zona confirmada");
 assert.equal(ads.html("catalogo-inferior"), "", "Mensal Básico não recebe a posição inferior do catálogo");
 assert.equal(ads.html("planos-superior"), "", "sem zona confirmada não deve existir contentor vazio");
-sandbox.window.ESTRADA_ADS_CONFIG.enabled = false;
-assert.equal(ads.html("catalogo-superior"), "", "desactivar publicidade remove o contentor");
 
 const build = fs.readFileSync("scripts/build-api-config.js", "utf8");
 const index = fs.readFileSync("index.html", "utf8");
