@@ -223,3 +223,11 @@ Só declarar concluído quando os exames e conteúdos obrigatórios estiverem fe
 ## Regra permanente Render — decisão do proprietário (28/12/2026)
 
 Render é a plataforma oficial e obrigatória de alojamento, runtime, build, configuração e publicação da ESTRADA-JB. Frontend Static Site `estrada-jb` (`https://estrada-jb.onrender.com`, `srv-dcj9geugekts7396us5g`) e backend Web Service `estrada-jb-api` (`https://estrada-jb-api.onrender.com`, `srv-dcj9k26gekts7397af4g`) estão ligados à `main` com auto-deploy por commit. GitHub `main` é a fonte de verdade do código; Render é a plataforma de execução e publicação. Não usar Vercel, nem como backup, preview, build ou destino API. Todos os documentos e instruções contraditórios devem ser alinhados com esta decisão. O backend é um serviço Render já existente, criado manualmente; não duplicar nem adoptar por Blueprint sem auditoria/autorização.
+
+
+## Actualização Android — 28/12/2026
+
+- GER-039: origem oficial de empacotamento corrigida para Render (`https://estrada-jb.onrender.com`), mantendo TWA, APK directo e Package ID aprovado `mz.estradajb.app`.
+- Foi identificado que a SHA-256 anteriormente registada pertence a um APK com Package ID diferente (`app.vercel.plataforma_exames_conducao.twa`) e URL Vercel. Não reutilizar essa impressão digital. `public/well-known/assetlinks.json` está temporariamente vazio até receber o certificado correcto.
+- GER-049: proxy same-origin Firebase no `render.yaml` e cache dos bundles no Service Worker; a validação automatizada não substitui a confirmação no Android instalado.
+- Dependência externa restante: proprietário gerar/assinar o APK com o Package ID aprovado, enviar apenas SHA-256 pública e efectuar instalação/testes físicos. Não partilhar keystore/password.
