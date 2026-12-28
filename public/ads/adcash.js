@@ -39,14 +39,12 @@
     if (window.aclib) return Promise.resolve(window.aclib);
     if (libraryPromise) return libraryPromise;
     libraryPromise = new Promise(function (resolve, reject) {
-      var script = document.getElementById("adcash-library");
-      if (!script) {
-        script = document.createElement("script");
-        script.id = "adcash-library";
-        script.src = "https://www.acscdn.com/script/aclib.js";
-        script.async = true;
-        document.head.appendChild(script);
-      }
+      var previous = document.getElementById("adcash-library");
+      if (previous && previous.parentNode) previous.parentNode.removeChild(previous);
+      var script = document.createElement("script");
+      script.id = "adcash-library";
+      script.src = "https://www.acscdn.com/script/aclib.js";
+      script.async = true;
       script.addEventListener("load", function () {
         if (window.aclib) resolve(window.aclib);
         else reject(new Error("A biblioteca AdCash carregou sem disponibilizar aclib."));
@@ -54,6 +52,7 @@
       script.addEventListener("error", function () {
         reject(new Error("Não foi possível carregar a biblioteca AdCash."));
       }, { once: true });
+      document.head.appendChild(script);
     }).catch(function (error) {
       libraryPromise = null;
       throw error;
