@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   var root = document.getElementById("affiliate-app");
-  var auth = null, user = null, dashboard = null, profile = null;
+  var auth = null, user = null, dashboard = null, profile = null, withdrawalIdempotencyKey = null;
   function esc(value) { return String(value == null ? "" : value).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]; }); }
   function api(path, method, body) {
     return user.getIdToken().then(function (token) {
@@ -107,23 +107,34 @@
   }
   function updateWithdrawalPreview() {
     var amount = Number(root.querySelector("#af-amount").value || 0);
-    var fee = Math.round(amount * 21) / 100;
-    var net = amount - fee;
+    var amountCents = Number.isFinite(amount) ? Math.round(amount * 100) : 0;
+    var feeCents = Math.round(amountCents * 21 / 100);
+    var fee = feeCents / 100;
+    var net = (amountCents - feeCents) / 100;
     root.querySelector("#af-fee").textContent = money(fee);
     root.querySelector("#af-net").textContent = money(net);
     var button = root.querySelector("#af-withdraw-submit");
-    button.disabled = amount < 21 || !profile || profile.balance == null || !Number.isFinite(Number(profile.balance)) || amount > Number(profile.balance);
+    button.disabled = amountCents < 22500 || !profile || profile.balance == null || !Number.isFinite(Number(profile.balance)) || amountCents > Math.round(Number(profile.balance) * 100);
   }
   async function submitWithdrawal(event) {
     event.preventDefault();
     var form = event.target, button = root.querySelector("#af-withdraw-submit");
     var data = new FormData(form);
+    if (!withdrawalIdempotencyKey) {
+      var random = window.crypto && window.crypto.getRandomValues
+        ? Array.from(window.crypto.getRandomValues(new Uint8Array(16))).map(function (v) { return v.toString(16).padStart(2, "0"); }).join("")
+        : String(Date.now()) + String(Math.random()).slice(2);
+      withdrawalIdempotencyKey = "withdrawal-" + random;
+    }
     button.disabled = true; button.textContent = "A enviar pedido…";
     try {
       var result = await api("/api/affiliates/withdrawal", "POST", {
-        amount: data.get("amount"), method: data.get("method"), phone: data.get("phone")
+        amount: data.get("amount"), method: data.get("method"), phone: data.get("phone"),
+        idempotencyKey: withdrawalIdempotencyKey
       });
-      notice("Pedido registado. Vais receber " + money(result.net) + " MT após aprovação e transferência manual.");
+      withdrawalIdempotencyKey = null;
+      notice(result.duplicate ? "Este pedido já tinha sido registado. O estado foi recuperado sem novo desconto." :
+        "Pedido registado. Vais receber " + money(result.net) + " MT após aprovação e transferência manual.");
       await loadDashboard();
     } catch (error) { notice(error.message, true); }
     finally { button.textContent = "Pedir levantamento"; updateWithdrawalPreview(); }
