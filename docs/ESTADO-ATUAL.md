@@ -472,3 +472,9 @@ A integração principal do Quiz está publicada em Vercel Production READY no c
 - Commits de implementação: `a6ec0918` (validador), `89f85c1e` (teste), `30f1b3e8` (JDK 25). A documentação de conclusão foi registada em `HISTORICO.md`.
 
 
+
+## Actualização ARQ-001A — 28/12/2026, 16:18 +02:00
+
+A auditoria inicial da consolidação do backend identificou 17 ficheiros JavaScript de entrada em `api/` e 22 combinações método/rota no dispatcher Render. O dispatcher Render não reduz automaticamente as funções Serverless detectadas pela Vercel. O build actual apenas gera `public/api-config.js`; não consolida funções. O deployment Production `dpl_87ybhvFzgrRaQq1dS6GYXLxKdcm4` (commit `951e40f`) falhou com o limite de 12 funções do plano Hobby.
+
+ARQ-001 permanece EM CURSO. A auditoria inicial foi documentada em `docs/ARQUITETURA-FINANCEIRA-E-CONSOLIDACAO-API.md`. Ainda não foram alterados handlers, rotas públicas, credenciais ou integrações externas. Próxima etapa: mapa de dependências/contratos e desenho do dispatcher único, seguido de testes de regressão.
