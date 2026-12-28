@@ -105,8 +105,8 @@
     var form = root.querySelector("#af-withdraw-form");
     if (form) {
       form.addEventListener("submit", submitWithdrawal);
-      form.addEventListener("input", function () { withdrawalIdempotencyKey = null; });
-      form.addEventListener("change", function () { withdrawalIdempotencyKey = null; });
+      form.addEventListener("input", function () { withdrawalIdempotencyKey = null; try { window.sessionStorage.removeItem("estrada.affiliate.withdrawal.v1"); } catch (_) {} });
+      form.addEventListener("change", function () { withdrawalIdempotencyKey = null; try { window.sessionStorage.removeItem("estrada.affiliate.withdrawal.v1"); } catch (_) {} });
     }
   }
   function updateWithdrawalPreview() {
@@ -124,11 +124,22 @@
     event.preventDefault();
     var form = event.target, button = root.querySelector("#af-withdraw-submit");
     var data = new FormData(form);
+    var rawFingerprint = [data.get("amount"), data.get("method"), data.get("phone")].join("|");
+    var fingerprint = 2166136261;
+    for (var i = 0; i < rawFingerprint.length; i++) fingerprint = Math.imul(fingerprint ^ rawFingerprint.charCodeAt(i), 16777619);
+    fingerprint = (fingerprint >>> 0).toString(16);
+    if (!withdrawalIdempotencyKey) {
+      try {
+        var saved = JSON.parse(window.sessionStorage.getItem("estrada.affiliate.withdrawal.v1") || "null");
+        if (saved && saved.fingerprint === fingerprint && typeof saved.key === "string") withdrawalIdempotencyKey = saved.key;
+      } catch (_) {}
+    }
     if (!withdrawalIdempotencyKey) {
       var random = window.crypto && window.crypto.getRandomValues
         ? Array.from(window.crypto.getRandomValues(new Uint8Array(16))).map(function (v) { return v.toString(16).padStart(2, "0"); }).join("")
         : String(Date.now()) + String(Math.random()).slice(2);
       withdrawalIdempotencyKey = "withdrawal-" + random;
+      try { window.sessionStorage.setItem("estrada.affiliate.withdrawal.v1", JSON.stringify({ fingerprint: fingerprint, key: withdrawalIdempotencyKey })); } catch (_) {}
     }
     button.disabled = true; button.textContent = "A enviar pedido…";
     try {
@@ -137,6 +148,7 @@
         idempotencyKey: withdrawalIdempotencyKey
       });
       withdrawalIdempotencyKey = null;
+      try { window.sessionStorage.removeItem("estrada.affiliate.withdrawal.v1"); } catch (_) {}
       notice(result.duplicate ? "Este pedido já tinha sido registado. O estado foi recuperado sem novo desconto." :
         "Pedido registado. Vais receber " + money(result.net) + " MT após aprovação e transferência manual.");
       await loadDashboard();
