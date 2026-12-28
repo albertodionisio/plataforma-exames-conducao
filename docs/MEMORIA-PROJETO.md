@@ -166,3 +166,45 @@ Esta memória não é um texto para escrever uma vez e esquecer. Cada sessão de
 - preservar o que já foi feito e explicar o que foi substituído;
 - nunca transformar uma intenção em implementação, nem implementação em validação;
 - terminar a sessão deixando o GitHub suficientemente actualizado para outra sessão continuar sem depender da conversa anterior.
+
+
+## Estado geral verificado — 28/12/2026, 14:06 UTC
+
+**Retrato datado da consulta.** Na próxima sessão, voltar a consultar GitHub, workflows e Render antes de apresentar o estado como actual.
+
+### Situação geral
+- O índice automático, gerado em 28/12/2026, contabiliza **38 tarefas nas pendências** e mostra as Fases 2, 3, 4, 5, 6 e 8 activas; Fases 1 e 7 concluídas.
+- A prioridade indicada pelo plano é resolver os bloqueios individuais da Fase 2. DADOS-001 a DADOS-031 e DADOS-034/039 aparecem EM VALIDAÇÃO; DADOS-079/080/082 têm estados específicos de adiamento/implementação no registo de exames. EM VALIDAÇÃO não significa falha nem conclusão.
+- O Quiz de Sinais: revisão semântica/visual das 417 perguntas e integração principal estão documentadas como concluídas; consultar o PENDENTE próprio para trabalho residual.
+- O projecto ainda **não está declarado concluído nem pronto para lançamento**. Permanecem tarefas de conteúdo, produto/infraestrutura, painel/financeiro, definições/publicidade, validações reais e preparação Android.
+
+### Pendências gerais visíveis
+- FE-018 — transição global e montagem AdCash: código e testes principais implementados; deployment Render LIVE no commit actual da documentação. Percepção visual final por confirmar; entrega de criativos AdCash é validação separada.
+- ARQ-001 — consolidação de backend/Central Financeira: em curso; auditoria e consolidação de rotas/arquitectura por fechar. Não activar PawaPay nem alterar credenciais sem autorização.
+- DEF-008 — Definições/Ajuda/feedback/publicidade: implementação parcial; faltam reconciliação das 15 posições Display, confirmação de factos legais e revisão/aprovação jurídica de Termos/Privacidade.
+- BE-003 / FE-016 — afiliados: motor, ledger, UI e integrações implementados/publicados em etapas; validação autenticada/comercial real permanece separada. Não efectuar levantamentos.
+- GER-039 — Android TWA: aguarda o proprietário gerar o APK e fornecer SHA-256 do certificado; depois pode ser gerado/publicado o assetlinks. Não partilhar keystore/password.
+- GER-048 / FIN-008 / GER-050 — painel administrativo ePay/receitas: implementação, dashboards e testes existentes; faltam validações autenticadas com dados ePay reais e etapas visuais/dados dependentes de fonte real.
+- FIN-003 — dashboard AdCash: implementação parcial documentada; confirmar token/configuração e respostas reais da Reporting API. Não assumir métricas/receita activas.
+- PUB-003 — quadros/identificação dos espaços publicitários: código e testes documentados; validação visual e criativos reais dependem da integração confirmada.
+- GER-049 — resiliência Firebase Android: implementação na main; falta prova no Android instalado.
+- FE-017 / GER-051 — banners: implementação na main e testes documentados; revisão visual final permanece no lote global.
+- DADOS-001… — tarefas de exames: ver data/exames/PENDENTE.md individualmente; não presumir que todos os 51 exames têm a mesma pendência.
+- Quiz: ver original/extraido/quizz/PENDENTE.md; não reabrir etapas marcadas concluídas sem evidência concreta.
+
+### Publicação Render — consulta efectuada
+- Frontend estrada-jb (srv-dcj9geugekts7396us5g): deployment dep-dcp6ou03o20c739t8dj0, commit 8757db886057f77c0fea24dd2b74fccaa47a42a8, **LIVE**.
+- Backend estrada-jb-api (srv-dcj9k26gekts7397af4g): deployment dep-dcp6ou14ejuc73c8ucag, mesmo commit 8757db886057f77c0fea24dd2b74fccaa47a42a8, **LIVE**.
+- URLs: https://estrada-jb.onrender.com e https://estrada-jb-api.onrender.com.
+- Isto confirma deployment, não valida login autenticado, ePay live, transferências, anúncios reais ou experiência visual.
+
+### GitHub Actions — consulta ao commit 8757db8
+- Validar acompanhamento run 52311102546: **SUCCESS**.
+- Validar integração Firebase run 52311102792: **IN_PROGRESS** no momento da consulta; não declarar CI integral concluído até confirmar resultado final.
+- Workflows históricos SUCCESS não substituem o resultado do commit actual.
+
+### Critério para declarar projecto terminado
+Só declarar concluído quando os exames e conteúdos obrigatórios estiverem fechados; funcionalidades acordadas implementadas e integradas; CI/regressão relevantes aprovados; autenticação, pagamentos, afiliados e relatórios externos validados de forma segura com dados reais quando autorizados; publicidade correctamente identificada; documentação legal aprovada; Android/TWA e associação digital prontos; auditoria global e testes em dispositivos concluídos; e proprietário confirmar o lançamento. Dependências externas devem ficar listadas, nunca escondidas ou simuladas.
+
+---
+
