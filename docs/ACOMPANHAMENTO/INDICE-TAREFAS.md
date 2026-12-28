@@ -54,7 +54,7 @@
 | DADOS-082 | Fase 2 | Auditoria transversal e integração de sinais oficiais nos 51 exames | IMPLEMENTAÇÃO E CI CONCLUÍDAS | data/exames/PENDENTE.md | — |
 | FE-016 | Transversal / fase por mapear | registo com código de convite e painel do afiliado | EM CURSO | PENDENTE.md | 2026-12-25 22:42 +02:00. |
 | FE-017 | Transversal / fase por mapear | refinamento visual do banner de adesão e diamante | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
-| FE-018 | Transversal / fase por mapear | transição global de navegação e inicialização coordenada das páginas | EM CURSO | PENDENTE.md | 2026-12-28 08:40 +02:00. |
+| FE-018 | Transversal / fase por mapear | transição global de navegação e inicialização coordenada das páginas | EM CURSO | PENDENTE.md | 2026-12-28 16:02 +02:00 — renderização do destino agora é imediata; removidas a espera de saída, a redução de opacidade e a barra animada; transição l |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | 2026-12-24. |
 | GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário | **EM CURSO | PENDENTE.md | — |
 | GER-049 | Transversal / fase por mapear | Resiliência do SDK Firebase no Android instalado | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
