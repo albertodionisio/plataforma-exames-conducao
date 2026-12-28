@@ -41,7 +41,7 @@
 >
 > **ADENDA OPERACIONAL — 04/12/2026 (prevalece sobre instruções antigas abaixo)**
 >
-> - **Única linha de trabalho: `main`.** Não criar branches, PRs ou Preview, não fazer merge e não apagar branches sem autorização expressa. A produção Vercel é actualizada a partir da `main`.
+> - **Única linha de trabalho: `main`.** Não criar branches, PRs ou Preview, não fazer merge e não apagar branches sem autorização expressa. A produção Render é actualizada a partir da `main`.
 > - A auditoria da lixeira foi complementada. A única branch antiga preservada é `feat/cache-dupla-estrada`; a comparação confirmou que a sua implementação é anterior e está superada pela GER-023/Vercel. Não há conteúdo necessário a integrar. PR #9 está fechada sem merge e não há PRs abertas.
 > - **GER-023:** cache individual por UID, cache estática local e cache CDN Vercel implementadas na `main`. Teste de fluxo/cache no run `47337849437` SUCCESS e integração Firebase no run `47337850454` SUCCESS. Falta apenas o teste prático no mesmo navegador, alternando duas contas de teste.
 > - **Conteúdo dos exames:** o proprietário confirmou em 04/12 que a ordem do catálogo está embaralhada como pretendido e que as situações dos Exames 31–51 já estão ilustradas correctamente. Não alterar a ordem nem reabrir essa validação.
@@ -339,3 +339,8 @@ GER-047 não consta com esse identificador nos documentos actuais da `main`; nã
 ## Adenda — prioridade única antes da validação no APK (13/12/2026)
 
 A decisão mais recente do proprietário clarifica a sequência: **a única acção imediata do proprietário é compilar/gerar o APK instalável e enviar a SHA-256 do certificado (GER-039)**. Depois da instalação, fará as verificações práticas de GER-035, GER-023, GER-037, FE-002, GER-012 e GER-043, além dos dois testes manuais ePay Sandbox (fluxo completo e retry/idempotência). Estas verificações ficam agrupadas para a fase pós-compilação e não são bloqueios a executar agora. Ao receber a SHA-256, a equipa gera/publica `assetlinks.json` e prossegue com a validação Android. Esta adenda substitui, quanto à sequência e ao momento de execução, as listas anteriores que apresentavam os testes manuais ePay como pendências imediatas.
+
+
+## Regra operacional actualizada — Render (28/12/2026)
+
+Alojamento, build, runtime, deploy, logs, métricas e variáveis de ambiente deste projecto são geridos exclusivamente no Render. Frontend `estrada-jb` e backend `estrada-jb-api`, ambos ligados à `main` com auto-deploy. Não usar Vercel como backup ou alternativa. Referências antigas são históricas.
