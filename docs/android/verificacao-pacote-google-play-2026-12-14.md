@@ -46,3 +46,10 @@ Impressão digital SHA-256 do certificado que assina o Pacote A (pública, igual
 - Leitura feita com `androguard` sobre os APK; os AAB só tiveram tamanho e SHA-256 registados, não foram abertos.
 - O conteúdo do `signing-key-info.txt` foi lido só para ver os rótulos. Os valores não foram copiados para lado nenhum.
 - Não se testou a instalação nem a abertura da aplicação num telemóvel.
+
+
+## Actualização operacional — 28/12/2026
+
+A auditoria de continuidade confirmou que o APK assinado do Pacote A usa `app.vercel.plataforma_exames_conducao.twa` e abre o antigo domínio Vercel. O pacote sem assinatura usa `mz.estradajb.app`, mas não fornece certificado de assinatura utilizável. Por isso, a SHA-256 registada acima **não deve ser aplicada** ao Package ID aprovado.
+
+A plataforma está agora alojada no Render. Para GER-039, gerar novo pacote assinado a partir de `https://estrada-jb.onrender.com`, com Package ID `mz.estradajb.app`, e fornecer apenas a SHA-256 do certificado que assina esse APK. Se houver futura publicação na Google Play com Play App Signing, confirmar também a impressão digital do certificado de assinatura da Google.
