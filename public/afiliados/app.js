@@ -103,7 +103,11 @@
     var amount = root.querySelector("#af-amount");
     if (amount) amount.addEventListener("input", updateWithdrawalPreview);
     var form = root.querySelector("#af-withdraw-form");
-    if (form) form.addEventListener("submit", submitWithdrawal);
+    if (form) {
+      form.addEventListener("submit", submitWithdrawal);
+      form.addEventListener("input", function () { withdrawalIdempotencyKey = null; });
+      form.addEventListener("change", function () { withdrawalIdempotencyKey = null; });
+    }
   }
   function updateWithdrawalPreview() {
     var amount = Number(root.querySelector("#af-amount").value || 0);
