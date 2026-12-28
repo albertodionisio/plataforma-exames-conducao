@@ -1729,7 +1729,10 @@ function pararRelogio() {
       var destino = pronto ? "#/exame/" + n : "#/exames";
       html += "<a class='sim " + (livre ? "livre" : "bloq") + "' href='" + destino +
         "'><b>Exame " + n + "</b><small>" + rotulo + "</small></a>";
-      if (n === 25) html += adSlotHTML("catalogo-entre-exames");
+      if (n === 25) {
+        var anuncioIntermedio = adSlotHTML("catalogo-entre-exames");
+        if (anuncioIntermedio) html += "</div><div class='catalogo-anuncio-intervalo'>" + anuncioIntermedio + "</div><div class='grelha'>";
+      }
     }
     app.innerHTML = html + "</div>" + adSlotHTML("catalogo-inferior");
     montarAnuncios();
