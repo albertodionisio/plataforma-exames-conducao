@@ -483,3 +483,15 @@ ARQ-001 permanece EM CURSO. A auditoria inicial foi documentada em `docs/ARQUITE
 ## Decisão permanente do proprietário — Render (28/12/2026)
 
 Render é a plataforma oficial e obrigatória para alojamento, build, runtime, configuração, publicação e operações de infraestrutura da ESTRADA-JB. Frontend `estrada-jb` (Static Site, `https://estrada-jb.onrender.com`, `srv-dcj9geugekts7396us5g`) e backend `estrada-jb-api` (Web Service, `https://estrada-jb-api.onrender.com`, `srv-dcj9k26gekts7397af4g`) estão ligados à `main` com auto-deploy. Vercel não deve ser usado como alojamento, backup, preview, build ou destino de API. Referências antigas são históricas. GitHub `main` é a fonte do código; Render é o runtime/publicação.
+
+## Correcção operacional Render — 28/12/2026, 17:08 +02:00
+
+Decisão do proprietário: Render é a única plataforma de alojamento, build, runtime, configuração e publicação da ESTRADA-JB. Frontend `estrada-jb` (`srv-dcj9geugekts7396us5g`) e backend `estrada-jb-api` (`srv-dcj9k26gekts7397af4g`) estão ligados à `main` com auto-deploy. Vercel não deve ser usado como backup, preview, build ou destino de API. Referências antigas ficam identificadas como históricas.
+
+Foi corrigida a documentação central e operacional (`README.md`, `REGRAS.md`, `INSTRUCOES.md`, `PENDENTE.md`, `docs/MEMORIA-PROJETO.md`, `docs/ACOMPANHAMENTO/*`, especificação técnica, arquitectura financeira, Firebase, cache, ePay e painel administrativo). A tarefa ARQ-001 foi reorientada para o dispatcher Node e serviços Render, sem meta de funções Serverless Hobby.
+
+Foi removida de `lib/epay.js` a dependência dos domínios/variáveis Vercel: `return_url` passa a apontar para o frontend Render e `callback_url` para o backend Render, com allowlist de origens. `scripts/testar-epay.js` foi actualizado para verificar estas origens e rejeitar domínios externos.
+
+**Estado de publicação na última consulta:** o backend Render tinha o commit `f3100be` em `update_in_progress` e o commit `4f468f6` em `queued`; o frontend tinha o commit `d2c0606` em `build_in_progress` e o commit `4f468f6` em `queued`. Os workflows GitHub Actions `Validar integração Firebase` (run 52314539758) e `Validar acompanhamento` (run 52314539927) estavam `queued` no HEAD `4f468f6633400724b25484763638487eaa32419a`. Não declarar estas alterações como LIVE nem os testes como aprovados até consultar os resultados finais.
+
+Não foram alterados segredos, variáveis privadas, credenciais ePay, Firebase, AdCash, planos ou dados financeiros. O backend Render existente não foi duplicado nem recriado.
