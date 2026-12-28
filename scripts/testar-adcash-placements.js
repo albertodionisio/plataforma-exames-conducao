@@ -77,7 +77,7 @@ assert.ok(build.includes("VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH"));
 assert.ok(build.includes("VITE_ADCASH_ZONE_PLANOS_VIDEO_SLIDER"));
 assert.ok(index.includes("public/ads/adcash.js") && index.includes("public/ads/adcash.css"));
 assert.ok(app.includes('adSlotHTML("catalogo-superior")') && app.includes('adSlotHTML("catalogo-inferior")'));
-assert.ok(app.includes("</div><div class='catalogo-anuncio-intervalo'>") && app.includes("anuncioIntermedio"), "o anúncio entre os Exames 25 e 26 fica fora da grelha de cartões");
+assert.ok(app.includes("</div><div class='catalogo-anuncio-intervalo'>") && app.includes("if (n === 24)") && app.includes("anuncioIntermedio"), "o anúncio entre os Exames 24 e 25 fica fora da grelha de cartões");
 assert.ok(globalCss.includes(".catalogo-anuncio-intervalo{display:flex") && globalCss.includes("justify-content:center"), "o anúncio intermédio fica centrado sem esticar as linhas da grelha");
 assert.ok(app.includes('adSlotHTML("planos-inferior")'), "o Video Slider deve ficar no último espaço da rota Planos");
 assert.ok(globalCss.includes("grid-template-columns:repeat(3,minmax(0,1fr))") && !globalCss.includes(".grelha{grid-template-columns:1fr}"), "o catálogo mantém pelo menos três colunas mesmo em ecrãs estreitos");
