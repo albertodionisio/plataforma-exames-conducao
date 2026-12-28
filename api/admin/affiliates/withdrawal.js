@@ -29,7 +29,7 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
         const d = doc.data();
         return { id: doc.id, affiliateUid: d.affiliateUid, amount: affiliates.money(Number(d.amountCents) || 0),
           fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
-          method: d.method, phone: d.phone, status: d.status, createdAt: iso(d.createdAt) };
+          method: d.method, phone: d.phone, status: d.status, paymentReference: d.paymentReference || null, paidAt: iso(d.paidAt), paidBy: d.paidBy || null, createdAt: iso(d.createdAt) };
       });
       const ledger = ledgerSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
       const withdrawals = withdrawalFinanceSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
