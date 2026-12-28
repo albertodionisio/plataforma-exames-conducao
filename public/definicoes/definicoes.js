@@ -88,27 +88,173 @@
   var estadoSubscricao = document.getElementById("estado-subscricao");
   var planoIndividual = document.getElementById("plano-individual");
 
-  function actualizarSubscricao() {
+  var utilizadorSubscricao = null;
+  var sequenciaConsultaSubscricao = 0;
+
+  function millisSubscricao(valor) {
+    if (valor && typeof valor.toMillis === "function") return valor.toMillis();
+    if (valor instanceof Date) return valor.getTime();
+    if (typeof valor === "number") return valor;
+    var convertido = Date.parse(valor);
+    return Number.isFinite(convertido) ? convertido : NaN;
+  }
+
+  function dataSubscricao(valor) {
+    var ms = millisSubscricao(valor);
+    return Number.isFinite(ms) ? new Date(ms).toLocaleDateString("pt-MZ", {
+      day: "2-digit", month: "long", year: "numeric"
+    }) : "data não disponível";
+  }
+
+  function mostrarEstadoSubscricao(titulo, mensagem, link) {
     if (!estadoSubscricao) return;
     estadoSubscricao.textContent = "";
-    var appConfig = window.APP;
-    if (!appConfig || typeof appConfig !== "object") {
-      estadoSubscricao.appendChild(elemento("strong", "", "Não foi possível ler a configuração de acesso."));
-      estadoSubscricao.appendChild(elemento("p", "", "Não apresentamos um plano ou uma validade sem uma fonte verificável."));
+    estadoSubscricao.appendChild(elemento("strong", "", titulo));
+    var paragrafo = elemento("p", "", mensagem);
+    if (link) {
+      paragrafo.appendChild(document.createTextNode(" "));
+      var ancora = elemento("a", "", link.texto);
+      ancora.href = link.href;
+      paragrafo.appendChild(ancora);
+    }
+    estadoSubscricao.appendChild(paragrafo);
+  }
+
+  function consultarSubscricao(utilizador) {
+    if (!utilizador || !estadoSubscricao) return;
+    var sequencia = ++sequenciaConsultaSubscricao;
+    mostrarEstadoSubscricao("A consultar a tua subscrição…", "A confirmar o plano e a validade associados à tua conta.");
+    if (!window.firebase || typeof window.firebase.firestore !== "function") {
+      mostrarEstadoSubscricao("Não foi possível consultar a subscrição", "O serviço de dados não está disponível neste momento. Actualiza a página para tentar novamente.");
       return;
     }
-    var modoTeste = appConfig.modoTesteAcessoPago === true;
-    var intervalo = Array.isArray(appConfig.examesAbertosTeste) && appConfig.examesAbertosTeste.length === 2
-      ? appConfig.examesAbertosTeste.map(Number) : null;
-    if (modoTeste && intervalo && intervalo.every(Number.isFinite)) {
-      estadoSubscricao.appendChild(elemento("strong", "", "Modo de testes activo"));
-      estadoSubscricao.appendChild(elemento("p", "", "A configuração abre temporariamente os exames " + intervalo[0] + " a " + intervalo[1] + " para testes. Este acesso não é uma subscrição individual e não tem validade pessoal."));
-    } else {
-      estadoSubscricao.appendChild(elemento("strong", "", "Acesso normal configurado"));
-      estadoSubscricao.appendChild(elemento("p", "", "A configuração indica " + Number(appConfig.gratuitos || 0) + " exames gratuitos. Esta indicação é apenas a configuração geral; o plano individual deve ser consultado depois de iniciares sessão."));
+    var db;
+    try { db = window.firebase.firestore(); }
+    catch (erro) {
+      mostrarEstadoSubscricao("Não foi possível consultar a subscrição", "O serviço de dados não está disponível neste momento. Actualiza a página para tentar novamente.");
+      return;
     }
-    if (planoIndividual) {
-      planoIndividual.textContent = "O plano individual, o estado da subscrição e as respectivas datas são apresentados na área autenticada da plataforma. Consulta os preços e condições na página de planos.";
+    db.collection("subscriptions").doc(utilizador.uid).get().then(function (snap) {
+      if (sequencia !== sequenciaConsultaSubscricao || !utilizadorSubscricao ||
+          utilizadorSubscricao.uid !== utilizador.uid) return;
+      if (!snap || !snap.exists) {
+        var gratuitos = Number(window.APP && window.APP.gratuitos || 0);
+        mostrarEstadoSubscricao("Sem subscrição paga activa",
+          "A tua conta utiliza actualmente o acesso gratuito a " + gratuitos + " exames. Podes consultar os planos disponíveis.",
+          { texto: "Ver planos", href: "../../#/planos" });
+        if (planoIndividual) planoIndividual.textContent = "Não existe uma subscrição paga activa associada à tua conta.";
+        return;
+      }
+      var assinatura = typeof snap.data === "function" ? snap.data() || {} : {};
+      var nomes = {
+        weekly_basic: "Semanal Básico",
+        weekly_full: "Semanal Completo",
+        monthly_basic: "Mensal Básico",
+        monthly_full: "Mensal Completo"
+      };
+      var limites = { weekly_basic: 25, monthly_basic: 25, weekly_full: 51, monthly_full: 51 };
+      var codigo = String(assinatura.planCode || "");
+      var nome = nomes[codigo];
+      var limite = limites[codigo];
+      var quantidade = Number(assinatura.exams);
+      var quantidadeValida = limite === 51 ? (quantidade === 50 || quantidade === 51) : quantidade === limite;
+      if (!nome || !quantidadeValida) {
+        mostrarEstadoSubscricao("Não foi possível validar o plano",
+          "Os dados da subscrição não correspondem a um pacote reconhecido. Não alterámos o acesso; contacta o suporte através do formulário de feedback.");
+        if (planoIndividual) planoIndividual.textContent = "Os dados do plano precisam de ser verificados pelo suporte.";
+        return;
+      }
+      var inicio = millisSubscricao(assinatura.startsAt);
+      var fim = millisSubscricao(assinatura.endsAt);
+      var carencia = millisSubscricao(assinatura.graceUntil);
+      var agora = Date.now();
+      var estado = String(assinatura.status || "");
+      if (estado !== "active") {
+        var estados = { pending: "Pagamento pendente", failed: "Pagamento não concluído", cancelled: "Subscrição cancelada", expired: "Subscrição expirada" };
+        var rotulo = estados[estado] || "Subscrição não activa";
+        mostrarEstadoSubscricao(rotulo, "Plano: " + nome + ". A subscrição não concede acesso pago enquanto não estiver activa.");
+        if (planoIndividual) planoIndividual.textContent = nome + " · " + rotulo + ".";
+        return;
+      }
+      if (!Number.isFinite(inicio) || !Number.isFinite(fim) || inicio > agora) {
+        mostrarEstadoSubscricao("Não foi possível validar a validade",
+          "O registo do plano " + nome + " não contém datas válidas. Não assumimos que o acesso pago esteja activo.");
+        if (planoIndividual) planoIndividual.textContent = nome + " · validade por confirmar.";
+        return;
+      }
+      if (fim > agora) {
+        mostrarEstadoSubscricao("Plano activo",
+          nome + " · acesso aos Exames 1–" + limite + " até " + dataSubscricao(assinatura.endsAt) + ".");
+        if (planoIndividual) planoIndividual.textContent = nome + " · activo até " + dataSubscricao(assinatura.endsAt) + ".";
+      } else if (Number.isFinite(carencia) && carencia > agora) {
+        mostrarEstadoSubscricao("Plano em período de tolerância",
+          nome + " · o período de tolerância termina em " + dataSubscricao(assinatura.graceUntil) + ".");
+        if (planoIndividual) planoIndividual.textContent = nome + " · em período de tolerância até " + dataSubscricao(assinatura.graceUntil) + ".";
+      } else {
+        mostrarEstadoSubscricao("Subscrição expirada",
+          nome + " · a validade terminou em " + dataSubscricao(assinatura.endsAt) + ". Consulta os planos para renovar o acesso.",
+          { texto: "Ver planos", href: "../../#/planos" });
+        if (planoIndividual) planoIndividual.textContent = nome + " · expirada em " + dataSubscricao(assinatura.endsAt) + ".";
+      }
+    }).catch(function () {
+      if (sequencia !== sequenciaConsultaSubscricao || !utilizadorSubscricao ||
+          utilizadorSubscricao.uid !== utilizador.uid) return;
+      mostrarEstadoSubscricao("Não foi possível consultar a subscrição",
+        "Não conseguimos obter o estado do teu plano. Actualiza a página para tentar novamente; não apresentamos uma validade presumida.");
+      if (planoIndividual) planoIndividual.textContent = "Estado da subscrição temporariamente indisponível.";
+    });
+  }
+
+  function actualizarSubscricao() {
+    if (!estadoSubscricao) return;
+    var appConfig = window.APP;
+    if (!appConfig || typeof appConfig !== "object" || !appConfig.firebase) {
+      mostrarEstadoSubscricao("Configuração de acesso indisponível",
+        "Não foi possível ler a configuração da aplicação.");
+      return;
+    }
+    if (appConfig.modoTesteAcessoPago === true) {
+      var intervalo = Array.isArray(appConfig.examesAbertosTeste) && appConfig.examesAbertosTeste.length === 2
+        ? appConfig.examesAbertosTeste.map(Number) : null;
+      if (intervalo && intervalo.every(Number.isFinite)) {
+        mostrarEstadoSubscricao("Modo de testes activo",
+          "A configuração abre temporariamente os exames " + intervalo[0] + " a " + intervalo[1] + ". Este acesso não é uma subscrição individual.");
+        if (planoIndividual) planoIndividual.textContent = "O modo de testes não representa uma subscrição individual nem tem validade pessoal.";
+        return;
+      }
+    }
+    if (!window.firebase || typeof window.firebase.auth !== "function") {
+      mostrarEstadoSubscricao("Consulta de subscrição indisponível",
+        "O serviço de autenticação não carregou. Actualiza a página para tentar novamente.");
+      if (planoIndividual) planoIndividual.textContent = "Não foi possível confirmar o plano individual.";
+      return;
+    }
+    try {
+      var app = window.firebase.apps.length ? window.firebase.app() : window.firebase.initializeApp(appConfig.firebase);
+      var auth = window.firebase.auth(app);
+      if (!auth || typeof auth.onAuthStateChanged !== "function") throw new Error("Observador de sessão indisponível.");
+      auth.onAuthStateChanged(function (utilizador) {
+        utilizadorSubscricao = utilizador || null;
+        if (!utilizador) {
+          sequenciaConsultaSubscricao++;
+          mostrarEstadoSubscricao("Inicia sessão para consultar o teu plano",
+            "O estado, a validade e os exames incluídos só podem ser confirmados depois de entrares na tua conta.",
+            { texto: "Iniciar sessão", href: "../../#/entrar" });
+          if (planoIndividual) planoIndividual.textContent = "Inicia sessão para consultar o teu plano individual.";
+          return;
+        }
+        consultarSubscricao(utilizador);
+      });
+      window.addEventListener("estrada:subscription-updated", function () {
+        if (utilizadorSubscricao) consultarSubscricao(utilizadorSubscricao);
+      });
+      window.addEventListener("focus", function () {
+        if (utilizadorSubscricao) consultarSubscricao(utilizadorSubscricao);
+      });
+    } catch (erro) {
+      mostrarEstadoSubscricao("Consulta de subscrição indisponível",
+        "Não foi possível iniciar a consulta autenticada. Actualiza a página para tentar novamente.");
+      if (planoIndividual) planoIndividual.textContent = "Não foi possível confirmar o plano individual.";
     }
   }
 
