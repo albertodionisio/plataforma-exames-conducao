@@ -38,7 +38,7 @@ Os testes automáticos de Auth/Firestore Emulator passaram no workflow Firebase.
 
 A integração individual ePay está implementada e os testes automatizados passaram. O proprietário comprovou o fluxo completo em Sandbox: selecção do plano, checkout, confirmação, activação da assinatura e desbloqueio dos exames. A assinatura é associada ao UID autenticado que iniciou o checkout, mesmo quando o meio de pagamento pertence a familiar/terceiro.
 
-**A ePay continua em Sandbox.** As credenciais actuais são de teste e não devem ser usadas para cobrança comercial. A publicação da `main` no Vercel não activa pagamentos live. Consultar [documentação ePay](epay/README.md).
+**A ePay continua em Sandbox.** As credenciais actuais são de teste e não devem ser usadas para cobrança comercial. A publicação da `main` no Render não activa pagamentos Live. Consultar [documentação ePay](epay/README.md).
 
 ## CI e Preview conhecidos
 
@@ -59,7 +59,7 @@ A integração individual ePay está implementada e os testes automatizados pass
 
 ## Cache e utilização offline
 
-A cache individual mantém tentativas, histórico e último resultado separados pelo UID Firebase no navegador; não sincroniza dados pessoais entre dispositivos. O Service Worker reutiliza recursos estáticos públicos e o Vercel aplica cache CDN partilhada. API, autenticação, Firebase/Firestore, pagamentos, callbacks, webhooks, pedidos autenticados e URLs com parâmetros ficam excluídos. A configuração HTTP está em `vercel.json`; ver [documentação da cache](docs/cache-estrada.md).
+A cache individual mantém tentativas, histórico e último resultado separados pelo UID Firebase no navegador; não sincroniza dados pessoais entre dispositivos. O Service Worker reutiliza recursos estáticos públicos e o Render Static Site serve os recursos através da sua CDN. API, autenticação, Firebase/Firestore, pagamentos, callbacks, webhooks, pedidos autenticados e URLs com parâmetros ficam excluídos. A configuração HTTP activa deve ser mantida no serviço Render e nos headers do servidor; `vercel.json` é configuração histórica, não usada para publicar. ver [documentação da cache](docs/cache-estrada.md).
 
 ## Documentação principal
 
@@ -70,7 +70,7 @@ A cache individual mantém tentativas, histórico e último resultado separados 
 5. [Firebase](docs/firebase/README.md) e [ePay](docs/epay/README.md).
 6. [Guia de nomenclatura oficial](docs/GUIA-NOMENCLATURA.md) — nomes da interface e regra «exame/exames».
 
-O GitHub é a fonte principal do projecto e `main` é a referência única. O alojamento e os deployments são geridos pelo Vercel; o Netlify foi abandonado. As actualizações normais passam a ser feitas directamente na `main`.
+O GitHub é a fonte principal do projecto e `main` é a referência única. O alojamento e os deployments são geridos exclusivamente pelo Render; Vercel e Netlify não são plataformas operacionais deste projecto. As actualizações normais passam a ser feitas directamente na `main`.
 
 ## Segurança
 
