@@ -40,7 +40,7 @@ A sequência consolida tarefas já parcialmente implementadas: não significa re
 - Não alterar AdCash, checkout, preços, credenciais, APIs financeiras ou estado de assinaturas.
 
 ## ARQ-001 — consolidação do backend Hobby e Central Financeira
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-26 08:00 +02:00 — ficheiros: `PENDENTE.md`, `api/`, `server.js`, `vercel.json`, `package.json`, `scripts/` — último sinal: 2026-12-26 08:00 +02:00.
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-28 16:18 +02:00 — ficheiros: `PENDENTE.md`, `api/`, `server.js`, `vercel.json`, `package.json`, `scripts/`, `docs/ARQUITETURA-FINANCEIRA-E-CONSOLIDACAO-API.md`, `docs/ESTADO-ATUAL.md` — último sinal: 2026-12-28 16:18 +02:00 — auditoria ARQ-001A actualizada com inventário de 17 pontos de entrada API, 22 combinações método/rota e prova do bloqueio Vercel Hobby.
 - Etapa activa: ARQ-001A — auditoria de rotas, framework, configuração e contagem real de funções; não editar ainda os handlers até fechar o inventário.
 - Documento: `docs/ARQUITETURA-FINANCEIRA-E-CONSOLIDACAO-API.md`.
 - Âmbito: reduzir e consolidar funções Serverless para respeitar o plano Vercel Hobby, preservando rotas e funcionalidades; manter ePay para recebimentos; preparar PawaPay para levantamentos móveis, sujeito a elegibilidade/contrato; preparar AdCash Reporting API; criar a Central Financeira no GER-048.
@@ -49,6 +49,7 @@ A sequência consolida tarefas já parcialmente implementadas: não significa re
 - Próximas etapas: auditar todas as rotas e configuração Vercel; mapear contratos; desenhar dispatcher; consolidar; testar segurança/idempotência/webhooks; executar CI; obter Production READY; validar visualmente.
 - Não contratar Pro, alterar configurações/credenciais Live, efectuar transferências ou declarar AdCash/PawaPay activos sem autorização e validação. A documentação não significa implementação.
 
+- Parcial (ARQ-001A): confirmados 17 ficheiros `.js` em `api/` e 22 combinações método/rota no dispatcher Render. `vercel.json` não define dispatcher único nem rewrite específico de `/api`; `package.json` executa apenas `scripts/build-api-config.js`, que gera configuração pública e não consolida funções. O deployment Production `dpl_87ybhvFzgrRaQq1dS6GYXLxKdcm4`, no commit `951e40f`, falhou com o limite de 12 funções do Hobby. A contagem exacta do artefacto Vercel não aparece no log consultado; os 17 ficheiros são os pontos de entrada identificados. Nenhum handler foi alterado nesta auditoria. Próximo passo: mapear dependências e contratos dos 17 handlers e definir dispatcher catch-all único, preservando o dispatcher Render e os corpos brutos de callback/webhook/sync.
 ## DEF-008 — conclusão e actualização de Definições, Ajuda, Publicidade e Planos
 - Estado: EM CURSO — implementação de Definições/Ajuda/feedback e inventário histórico de 15 posições na main; CI «Validar definições» run 51845616532 e «Validar integração Firebase» run 51845616452 SUCCESS no commit `8164f4cfa8725e04c58169131b8893dd43d79bf7`. Frontend Render LIVE no commit documental `62e662a7a57911c826ee29fff59b58ef58644fe8`; backend a concluir deployment do mesmo commit. Restam reconciliação de posições/scripts e revisão jurídica.
 - Detalhe e critérios: `docs/definicoes/PENDENTE.md` e `docs/definicoes/DEF-008.md`.
