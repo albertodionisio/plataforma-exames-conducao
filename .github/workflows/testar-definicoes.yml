@@ -8,6 +8,10 @@ on:
       - 'app.js'
       - 'public/definicoes/**'
       - 'public/ajuda/**'
+      - 'public/assinaturas/**'
+      - 'render.yaml'
+      - 'scripts/build-api-config.js'
+      - 'scripts/testar-definicoes-interacoes.js'
       - 'lib/feedback.js'
       - 'scripts/testar-feedback.js'
       - 'api/admin/overview.js'
@@ -42,6 +46,9 @@ jobs:
         run: |
           node --check public/definicoes/definicoes.js
           node --check public/ajuda/ajuda.js
+          node --check public/assinaturas/planos.js
+          node --check scripts/build-api-config.js
+          node --check scripts/testar-definicoes-interacoes.js
           node --check lib/feedback.js
           node --check scripts/testar-feedback.js
           node --check api/admin/overview.js
@@ -50,5 +57,7 @@ jobs:
         run: node scripts/testar-definicoes.js
       - name: Testar submissão e segurança do feedback
         run: node scripts/testar-feedback.js
-      - name: Validar configuração de alojamento Vercel
-        run: node -e "JSON.parse(require('fs').readFileSync('vercel.json', 'utf8'))"
+      - name: Testar interacções, formulários, navegação e planos
+        run: node scripts/testar-definicoes-interacoes.js
+      - name: Validar configuração de alojamento Render
+        run: node -e "const fs=require('fs'); const c=fs.readFileSync('render.yaml','utf8'); if(!c.includes('name: estrada-jb') || !c.includes('branch: main') || !c.includes('source: /__/auth/*')) process.exit(1)"
