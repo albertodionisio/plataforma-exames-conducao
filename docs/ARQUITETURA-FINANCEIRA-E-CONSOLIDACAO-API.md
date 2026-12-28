@@ -128,7 +128,7 @@ O sistema deve manter um ledger interno consistente e auditável. Cada movimento
 
 ## 6. Arquitectura lógica proposta
 
-A camada HTTP Serverless deve ser pequena e estável; os domínios internos permanecem modulares:
+A camada HTTP do serviço Node Render deve ser pequena e estável; os domínios internos permanecem modulares:
 
 - dispatcher de pagamentos: ePay + PawaPay;
 - dispatcher administrativo: GER-048 + relatórios AdCash + Central Financeira;
