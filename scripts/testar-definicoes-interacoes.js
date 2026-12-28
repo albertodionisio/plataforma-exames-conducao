@@ -55,6 +55,7 @@ assert.match(settingsHtml, /Ainda não existe uma função para guardar pergunta
 assert.match(helpHtml, /href="\.\.\/\.\.\/#\/entrar"/, "O formulário deve oferecer acesso directo ao login.");
 assert.match(helpHtml, /id="feedback-form"/);
 assert.match(helpHtml, /id="feedback-submit"/);
+assert.match(helpHtml, /href="#privacidade">Política de Privacidade/);
 assert.match(helpJs, /form\.addEventListener\("submit"/);
 assert.match(helpJs, /enviando/);
 assert.match(helpJs, /form\.setAttribute\("aria-busy", "true"\)/);
