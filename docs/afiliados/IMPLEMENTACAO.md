@@ -30,7 +30,8 @@ Implementação progressiva em curso. Esta documentação descreve o código int
 - `affiliate_codes/{code}`: UID proprietário do código.
 - `affiliate_attributions/{referredUid}`: atribuição fixa, primeira compra paga e estado da reversão.
 - `affiliate_ledger/{entryId}`: movimentos positivos/negativos append-only (comissão, reversão, pedido e libertação de levantamento).
-- `affiliate_withdrawals/{requestId}`: pedido, carteira, número, valor bruto, taxa, líquido e estado.
+- `affiliate_withdrawals/{requestId}`: pedido, carteira, número, valor bruto, taxa, líquido, estado e referência/operador/data da transferência.
+- `affiliate_payout_references/{referenceHash}`: índice server-only que impede reutilizar a mesma referência M-Pesa/e-Mola em dois levantamentos.
 - Todas estas colecções são inacessíveis directamente pelo browser nas regras Firestore; o acesso passa por APIs autenticadas.
 
 ## APIs
@@ -46,7 +47,7 @@ Implementação progressiva em curso. Esta documentação descreve o código int
 A confirmação de primeira compra é executada dentro da mesma transacção Firestore que confirma o pagamento e activa a subscrição. A chave do ledger é derivada do ID da transacção, impedindo crédito duplicado em callbacks/retries concorrentes. Os eventos assinados `payment.cancelled` e `payment.refunded` revertem a comissão da primeira compra; a sincronização ePay também reconhece estados `cancelled` e `refunded`. Uma transacção cancelada não pode ser reactivada por um aviso `paid` atrasado.
 
 ## Levantamentos
-O pedido reserva o valor bruto no saldo do afiliado e cria o movimento de ledger na mesma transacção. A chave de idempotência torna reenvios seguros e evita descontos duplicados. O ecrã apresenta taxa e líquido antes de enviar. O proprietário aprova, executa a transferência fora do sistema e só depois marca o pedido como pago, indicando a referência M-Pesa/e-Mola. A API regista o UID do operador, a referência e a data; não permite marcar como pago sem referência e uma repetição com a mesma referência é idempotente. Se uma reversão tornar o saldo negativo enquanto o pedido ainda está pendente, a aprovação é bloqueada; o pedido pode ser rejeitado/libertado ou aguardar saldo recuperado.
+O pedido reserva o valor bruto no saldo do afiliado e cria o movimento de ledger na mesma transacção. A chave de idempotência torna reenvios seguros e evita descontos duplicados. O ecrã apresenta taxa e líquido antes de enviar. O proprietário aprova, executa a transferência fora do sistema e só depois marca o pedido como pago, indicando a referência M-Pesa/e-Mola. A API regista o UID do operador, a referência e a data; não permite marcar como pago sem referência, impede a reutilização da referência noutro levantamento e torna idempotente a repetição da mesma confirmação. Se uma reversão tornar o saldo negativo enquanto o pedido ainda está pendente, a aprovação é bloqueada; o pedido pode ser rejeitado/libertado ou aguardar saldo recuperado.
 
 ## Limitações e validações pendentes
 - Não foi implementado período de maturação de 7–14 dias, porque o PDF apresenta-o como recomendação ainda por confirmar. As comissões ficam disponíveis após o pagamento confirmado e podem ser revertidas por movimento compensatório.
