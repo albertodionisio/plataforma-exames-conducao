@@ -1,40 +1,26 @@
-## Estado geral verificado — 28/12/2026, 14:06 UTC
+## Estado geral verificado — 28/12/2026, 15:36 UTC
 
-**Retrato datado da consulta.** Na próxima sessão, voltar a consultar GitHub, workflows e Render antes de apresentar o estado como actual.
+**Consulta confirmada na GitHub main e Render.** Main: `40170e89e18f902e4c2689fbd4b3ec2046ecfb56`.
 
-### Situação geral
-- O índice automático, gerado em 28/12/2026, contabiliza **38 tarefas nas pendências** e mostra as Fases 2, 3, 4, 5, 6 e 8 activas; Fases 1 e 7 concluídas.
-- A prioridade indicada pelo plano é resolver os bloqueios individuais da Fase 2. DADOS-001 a DADOS-031 e DADOS-034/039 aparecem EM VALIDAÇÃO; DADOS-079/080/082 têm estados específicos de adiamento/implementação no registo de exames. EM VALIDAÇÃO não significa falha nem conclusão.
-- O Quiz de Sinais: revisão semântica/visual das 417 perguntas e integração principal estão documentadas como concluídas; consultar o PENDENTE próprio para trabalho residual.
-- O projecto ainda **não está declarado concluído nem pronto para lançamento**. Permanecem tarefas de conteúdo, produto/infraestrutura, painel/financeiro, definições/publicidade, validações reais e preparação Android.
+### Situação e sequência
+- **ARQ-001:** arquitectura/Central Financeira implementadas e validadas automaticamente; removida da lista activa e arquivada.
+- **GER-048 / ePay / Afiliados:** implementação técnica e testes automatizados concluídos. CI Firebase run [52326983105](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52326983105) SUCCESS. Permanecem validação autenticada ePay real do proprietário e, para payouts, credencial do fornecedor e eventual adaptação à API escolhida. Nenhuma transferência real executada.
+- **DEF-008:** implementação funcional concluída. Consulta autenticada da subscrição em Firestore; tema e notificações funcionais; histórico validado; Ajuda/FAQ; feedback autenticado, consentido, com bloqueio de duplo envio; resumo dinâmico dos planos e checkout ePay; Termos/Privacidade em rascunho; OAuth e proxy Firebase alinhados com Render. «Validar definições» run [52327250210](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250210), «Validar integração Firebase» run [52327250197](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250197) e «Validar acompanhamento» run [52327250086](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250086) SUCCESS.
+- **Próxima frente:** GER-039 / GER-049 — Android e validação final.
+- **Publicidade FE-018 / FIN-003 / PUB-003 / GER-051:** ADIADA por decisão do proprietário, não cancelada e fora da sequência imediata. Preservar código e inventário.
+- **Dependências DEF-008:** confirmar que `estrada-jb.onrender.com` está autorizado em Firebase Authentication; confirmar factos legais e obter revisão/aprovação dos documentos; validação visual global do proprietário no lote final.
+- **Inventário publicitário:** 15 posições apresentadas apenas como histórico/reserva; nenhuma alegação de criativo activo. A reconciliação técnica pertence ao bloco 3 adiado.
 
-### Pendências gerais visíveis
-- FE-018 / FIN-003 / PUB-003 / GER-051 — publicidade e navegação: ADIADAS por decisão do proprietário até concluir DEF-008; preservar implementação e testes existentes.
-- ARQ-001 — arquitectura/Central Financeira: implementação e validações automáticas concluídas; retirada da sequência de frentes activas. A validação operacional do proprietário fica identificada no lote final. Não activar PawaPay nem alterar credenciais sem autorização.
-- DEF-008 — prioridade activa: auditoria funcional de Definições/Ajuda/Planos/Termos/Privacidade; a página Definições consulta agora a subscrição real do UID autenticado (plano, datas e carência); reforçados feedback com espera de autenticação, bloqueio de duplo envio e estado de carregamento, tema escuro dos campos e OAuth alinhado com Render. Nova suite de interacções criada; CI e deployment deste commit ainda por confirmar. Factos/aprovação jurídica ficam como dependências externas; inventário publicitário permanece documental.
-- BE-003 / FE-016 — afiliados: motor, ledger, UI e integrações implementados/publicados em etapas; validação autenticada/comercial real permanece separada. Não efectuar levantamentos.
-- GER-039 — Android TWA: aguarda o proprietário gerar o APK e fornecer SHA-256 do certificado; depois pode ser gerado/publicado o assetlinks. Não partilhar keystore/password.
-- GER-048 / FIN-008 / GER-050 — painel administrativo ePay/receitas: implementação, dashboards e testes existentes; faltam validações autenticadas com dados ePay reais e etapas visuais/dados dependentes de fonte real.
-- FIN-003 — dashboard AdCash: implementação parcial documentada; confirmar token/configuração e respostas reais da Reporting API. Não assumir métricas/receita activas.
-- PUB-003 — quadros/identificação dos espaços publicitários: código e testes documentados; validação visual e criativos reais dependem da integração confirmada.
-- GER-049 — resiliência Firebase Android: implementação na main; falta prova no Android instalado.
-- FE-017 / GER-051 — banners: implementação na main e testes documentados; revisão visual final permanece no lote global.
-- Exames e Quiz de Sinais — retirados da sequência geral de encerramento. O trabalho substancial de conteúdo, imagens, distribuição e integração já foi executado e tem validações automatizadas registadas. Eventuais verificações residuais ficam exclusivamente nos registos especializados; não constituem uma frente geral nem devem atrasar as cinco frentes executivas.
-- Quiz: ver original/extraido/quizz/PENDENTE.md; não reabrir etapas marcadas concluídas sem evidência concreta.
-
-### Publicação Render — consulta efectuada
-- Frontend estrada-jb (srv-dcj9geugekts7396us5g): deployment dep-dcp6ou03o20c739t8dj0, commit 8757db886057f77c0fea24dd2b74fccaa47a42a8, **LIVE**.
-- Backend estrada-jb-api (srv-dcj9k26gekts7397af4g): deployment dep-dcp6ou14ejuc73c8ucag, mesmo commit 8757db886057f77c0fea24dd2b74fccaa47a42a8, **LIVE**.
+### Publicação Render — commit actual
+- Frontend `estrada-jb` (srv-dcj9geugekts7396us5g): deployment [dep-dcp832et77fs73a9em70](https://dashboard.render.com/static/srv-dcj9geugekts7396us5g/deploys/dep-dcp832et77fs73a9em70), **LIVE**.
+- Backend `estrada-jb-api` (srv-dcj9k26gekts7397af4g): deployment [dep-dcp832bep20s738es300](https://dashboard.render.com/web/srv-dcj9k26gekts7397af4g/deploys/dep-dcp832bep20s738es300), **LIVE**.
 - URLs: https://estrada-jb.onrender.com e https://estrada-jb-api.onrender.com.
-- Isto confirma deployment, não valida login autenticado, ePay live, transferências, anúncios reais ou experiência visual.
+- Deployment confirma publicação do commit, não substitui login real, validação ePay, aprovação jurídica, anúncios reais ou teste Android instalado.
 
-### GitHub Actions — consulta ao commit 8757db8
-- Validar acompanhamento run 52311102546: **SUCCESS**.
-- Validar integração Firebase run 52311102792: **IN_PROGRESS** no momento da consulta; não declarar CI integral concluído até confirmar resultado final.
-- Workflows históricos SUCCESS não substituem o resultado do commit actual.
-
-### Critério para declarar projecto terminado
-Só declarar concluído quando os exames e conteúdos obrigatórios estiverem fechados; funcionalidades acordadas implementadas e integradas; CI/regressão relevantes aprovados; autenticação, pagamentos, afiliados e relatórios externos validados de forma segura com dados reais quando autorizados; publicidade correctamente identificada; documentação legal aprovada; Android/TWA e associação digital prontos; auditoria global e testes em dispositivos concluídos; e proprietário confirmar o lançamento. Dependências externas devem ficar listadas, nunca escondidas ou simuladas.
+### Próximas acções
+1. GER-039/GER-049: preparar APK/TWA e assetlinks; proprietário fornece APK assinado/impressão digital SHA-256 e valida instalação.
+2. Retomar publicidade apenas após nova decisão do proprietário.
+3. No lote final, validar domínio Render no Firebase Authentication, login Google, ePay real autorizado e visual global.
 
 ---
 
