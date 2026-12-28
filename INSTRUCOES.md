@@ -20,6 +20,14 @@ e para que cada sessão saiba **o que já foi feito, o que está em curso e o qu
 
 Esta regra aplica-se a todas as sessões, instruções, documentação, código, workflows e decisões técnicas do repositório.
 
+## DECISÃO OPERACIONAL DE SEQUÊNCIA — 28/12/2026
+
+- ARQ-001 saiu da lista de frentes activas: implementação e validações automáticas concluídas; preservar evidências e histórico.
+- Ordem actual: GER-048/ePay/Afiliados → DEF-008 integral → publicidade/navegação (adiada) → Android/validação final.
+- Em DEF-008, implementar e testar todos os botões, ligações, atalhos, opções e formulários com funções reais; não deixar controlos decorativos, destinos vazios ou submissões sem tratamento.
+- Nos levantamentos, concluir toda a lógica e configuração interna; deixar apenas credencial do fornecedor e eventual adaptação ao contrato/API real como pendências.
+- A publicidade/navegação fica adiada, não cancelada. Preservar o trabalho existente e não o retomar antes de concluir DEF-008.
+
 ## AUTORIZAÇÃO PERMANENTE DO PROPRIETÁRIO — execução autónoma de tarefas (11/12/2026)
 
 O proprietário autoriza antecipadamente as sessões ChatGPT que trabalhem neste repositório a executar, sem pedir uma nova autorização a cada passo, as tarefas necessárias à conclusão da ESTRADA-JB que estejam registadas no `PENDENTE.md`, no `data/exames/PENDENTE.md` ou no `docs/ACOMPANHAMENTO/PLANO-MESTRE.md`, bem como as correcções directamente necessárias para cumprir os critérios dessas tarefas.
