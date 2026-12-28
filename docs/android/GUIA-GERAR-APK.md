@@ -1,20 +1,23 @@
 # Guia — gerar o APK ESTRADA-JB (GER-039)
 
-Para o proprietário. Não precisa de instalar nada no computador: usa-se o serviço gratuito PWABuilder, com o endereço oficial do site.
+**Destino oficial:** `https://estrada-jb.onrender.com` (Render). Não usar endereços Vercel antigos.
 
-1. No computador ou no telemóvel, abrir **pwabuilder.com**.
-2. Colar o endereço `https://plataforma-exames-conducao.vercel.app` e carregar em **Start**. O manifesto já está preparado; os avisos que aparecerem sobre funções opcionais podem ser ignorados.
-3. Carregar em **Package for stores** → **Android** → **Generate package**.
-4. Preencher assim:
+A estratégia aprovada é TWA, distribuição inicial por APK directo, identificador `mz.estradajb.app` e orientação conforme o ecrã. O APK assinado tem de ser gerado a partir do endereço Render e com o identificador aprovado.
+
+1. Abrir [PWABuilder](https://www.pwabuilder.com/).
+2. Introduzir `https://estrada-jb.onrender.com` e iniciar a análise do site.
+3. Abrir a opção de empacotamento Android e gerar o pacote assinado.
+4. Confirmar os dados:
    - **Package ID:** `mz.estradajb.app`
    - **App name:** `ESTRADA-JB`
-   - **Version:** `1.0.0` (número de versão `1`)
-   - **Signing key:** escolher **New** (o serviço cria a chave).
-   - Deixar o resto como está.
-5. Descarregar o ficheiro `.zip`. Lá dentro vêm o APK (`.apk`), o pacote para loja (`.aab`), a chave de assinatura (`signing.keystore`) e um ficheiro de texto com os dados da chave.
-6. **Guardar a chave e a palavra-passe num sítio seguro e privado** (por exemplo, o teu email ou o telemóvel). **Nunca as enviar para o GitHub nem para o chat.** Sem a chave não é possível actualizar a app mais tarde.
-7. No ficheiro de texto procurar a linha **SHA-256 fingerprint** (32 pares de letras e números separados por «:»). **Esta linha é pública e é a única coisa que tens de me enviar.**
-8. Com ela, eu publico no site o ficheiro que liga a app ao site (`/.well-known/assetlinks.json`). Sem este passo a app abre com uma barra do navegador por cima.
-9. Instalar o `.apk` no telemóvel (o Android pede para permitir «instalar de origem desconhecida» desta vez) e testar: abrir a app, entrar com Google, abrir um exame, e um pagamento.
+   - **Versão:** manter a versão/código coerentes com qualquer APK anterior do mesmo Package ID; não reduzir o código de versão.
+   - **Signing key:** criar uma chave nova apenas se ainda não existir uma chave definitiva para este Package ID. Se já existir, reutilizar a mesma chave guardada pelo proprietário.
+   - **Orientação:** seguir o ecrã (`any`), conforme o manifesto.
+5. Descarregar o pacote. Guardar o APK e fazer uma cópia de segurança da keystore e das palavras-passe num gestor de palavras-passe ou suporte privado cifrado. **Nunca enviar keystore, passwords ou ficheiros de informação da chave para GitHub, chat ou email.** Perder a chave pode impedir actualizações da aplicação.
+6. No relatório do certificado de assinatura, localizar **SHA-256 fingerprint**. Enviar apenas essa impressão digital pública, com os 32 pares hexadecimais separados por dois-pontos.
+7. A equipa valida o Package ID e a impressão digital, gera `public/well-known/assetlinks.json` e confirma a publicação em `https://estrada-jb.onrender.com/.well-known/assetlinks.json`.
+8. Instalar o APK no Android e verificar abertura sem barra do navegador, carregamento do Firebase, início de sessão e início do Exame 1. A verificação de checkout deve parar antes de qualquer pagamento real; não efectuar transacções Live como parte deste teste.
 
-Se alguma tela for diferente do descrito, envia-me uma captura de ecrã.
+**Importante sobre pacotes antigos:** os pacotes gerados anteriormente usavam o domínio Vercel e um deles tinha o Package ID `app.vercel.plataforma_exames_conducao.twa`. Não usar esse APK nem a respectiva SHA-256 para a associação do pacote aprovado `mz.estradajb.app`. Se já existir um APK instalado com o mesmo Package ID, a actualização tem de ser assinada com a mesma chave original.
+
+Se os ecrãs do PWABuilder forem diferentes, enviar uma captura sem mostrar palavras-passe, códigos de recuperação ou dados da keystore.
