@@ -82,6 +82,9 @@ assert.match(css, /\.item-historico/);
 assert.match(css, /\.resumo-progresso/);
 
 assert.match(html, /src="\.\.\/\.\.\/config\.js"/);
+assert.match(html, /src="\.\.\/\.\.\/vendor\/firebase\/firebase-app-compat\.js"/);
+assert.match(html, /src="\.\.\/\.\.\/vendor\/firebase\/firebase-auth-compat\.js"/);
+assert.match(html, /src="\.\.\/\.\.\/vendor\/firebase\/firebase-firestore-compat\.js"/);
 assert.match(html, /id="estado-subscricao"/);
 assert.match(html, /id="plano-individual"/);
 assert.match(html, /Histórico de pagamentos/);
@@ -89,7 +92,11 @@ assert.match(html, /só é activada após confirmação do pagamento pela ePay/)
 assert.match(js, /modoTesteAcessoPago/);
 assert.match(js, /examesAbertosTeste/);
 assert.match(js, /Modo de testes activo/);
-assert.match(js, /plano individual deve ser consultado depois de iniciares sessão/);
+assert.match(js, /subscriptions/);
+assert.match(js, /auth\.onAuthStateChanged/);
+assert.match(js, /Plano activo/);
+assert.match(js, /Plano em período de tolerância/);
+assert.match(js, /Iniciar sessão/);
 assert.match(css, /\.estado-subscricao/);
 
 const ajuda = fs.readFileSync(path.join(root, "public", "ajuda", "index.html"), "utf8");
