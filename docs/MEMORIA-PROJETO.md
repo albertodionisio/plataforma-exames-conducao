@@ -157,7 +157,14 @@ Pendências operacionais conhecidas na última consolidação:
 | `docs/firebase/` | Autenticação, segurança, sincronização e integração Firebase |
 | `docs/anexos/` | Evidências visuais e anexos de decisões/integrações |
 
-## 10. Regra de actualização contínua
+## 10. Decisão de sequência operacional — 28/12/2026
+
+- ARQ-001: implementação e validações automáticas concluídas; retirada da sequência activa. A validação operacional residual do proprietário fica para o lote final.
+- Ordem acordada: GER-048/ePay/Afiliados → DEF-008 integral → FE-018/FIN-003/PUB-003/GER-051 (adiada) → GER-039/GER-049 e validação final Android.
+- DEF-008: todos os botões, ligações, atalhos, opções, controlos e formulários devem executar funções concretas, com validação, persistência quando aplicável, feedback e tratamento de erros. Não deixar elementos decorativos accionáveis.
+- Levantamentos: toda a lógica, programação, segurança, gestão e testes internos devem ficar concluídos; apenas credencial do fornecedor e adaptação à API escolhida ficam em aberto.
+
+## 11. Regra de actualização contínua
 
 Esta memória não é um texto para escrever uma vez e esquecer. Cada sessão deve:
 - adicionar decisões novas com data e origem («decisão do proprietário»);
