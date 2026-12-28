@@ -145,7 +145,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 - Backend, callback HMAC, associação ao UID e idempotência têm testes automatizados.
 - Reforço automatizado (12–13/12/2026): `scripts/testar-epay-checkout.js` testa criação, repetição da mesma chave, conflito de plano e retries seguros; `scripts/testar-epay-status.js` cobre consulta do estado, isolamento por UID e recuperação da activação; `scripts/testar-epay-estado-terminal.js` impede que eventos atrasados revertam pagamentos já confirmados. Os três testes estão integrados no workflow `Validar integração Firebase`; run [49073038293](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/49073038293) SUCCESS, incluindo Auth por telefone e emuladores Authentication/Firestore. Isto não substitui a prova manual de retry no Sandbox, que continua pendente e não foi executada nesta sessão.
-- **Actualização 06/12/2026:** o proprietário comprovou visualmente um pagamento de teste de ponta a ponta no Sandbox e o acesso ao plano Completo (51 exames). Falta apenas a prova de repetição/retry sem cobrança nem extensão duplicada, com logs sem segredos. As chaves de teste já estão colocadas em Production no Vercel; para o Live só se trocam os valores.
+- **Actualização 06/12/2026:** o proprietário comprovou visualmente um pagamento de teste de ponta a ponta no Sandbox e o acesso ao plano Completo (51 exames). Falta apenas a prova de repetição/retry sem cobrança nem extensão duplicada, com logs sem segredos. Registo histórico: as chaves de teste foram colocadas no ambiente Vercel em 06/12/2026. A configuração actual de produção é Render; confirmar os valores/ambiente no painel Render antes de qualquer troca para Live, sem presumir migração.
 - **Como executar:** com autorização para um pagamento de teste, repetir o checkout após falha/retry e confirmar que não cria cobrança nem extensão duplicada; verificar activação do plano correcto.
 - **Critério de saída:** prova manual Sandbox e logs sem exposição de segredos.
 
@@ -185,7 +185,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 - Cada commit aprovado na `main` desencadeia o deployment de produção Render.
 - Confirmar sempre que o deployment correspondente ao commit fica LIVE e que os domínios Firebase Authentication autorizados continuam correctos.
 - Testar os fluxos críticos no domínio de produção, sem criar Preview.
-- **Critério de saída:** a versão da `main` está READY em produção e os fluxos críticos foram validados pelo proprietário.
+- **Critério de saída:** a versão da `main` está LIVE em produção e os fluxos críticos foram validados pelo proprietário.
 
 ---
 
