@@ -23,7 +23,7 @@ Tarefas do módulo de definições. Protocolo geral em `INSTRUCOES.md`.
 ### Bloqueios e trabalho restante
 1. Concluir CI Firebase/emuladores no commit final e corrigir qualquer falha.
 2. Confirmar frontend e backend Render LIVE no mesmo commit final.
-3. Reconciliar as 15 posições Display com o código actual, a localização real, formato, elegibilidade e zona/provedor. A lista histórica não prova integração activa.
+3. Confirmar que as 15 posições aparecem apenas como inventário histórico/reservado, com estado explícito e sem alegação de criativo activo. A reconciliação técnica dos pontos de inserção, formatos, elegibilidade e zonas/provedor pertence ao bloco 3 (publicidade), actualmente adiado, e não bloqueia DEF-008.
 4. Confirmar dados factuais de conservação, localização/transferência de dados, responsável e contactos; obter revisão jurídica e aprovação dos Termos/Privacidade antes de os tratar como finais.
 5. A validação visual global em telemóvel/computador será feita pelo proprietário depois de concluirmos o lote de implementação. A revisão jurídica/aprovação e factos pessoais/legais que só o proprietário pode confirmar ficam como dependências externas; não devem impedir a conclusão dos restantes controlos e testes.
 
@@ -32,7 +32,7 @@ Tarefas do módulo de definições. Protocolo geral em `INSTRUCOES.md`.
 - Frontend e backend Render LIVE no commit final.
 - Nenhum botão ou ligação sem acção/destino real ou estado explícito.
 - Feedback submetido por utilizador autenticado, guardado com consentimento, limitado contra abuso e consultável apenas pelo proprietário.
-- As 15 posições publicitárias reconciliadas com o código, sem marcar anúncios como activos sem prova.
+- As 15 posições documentadas como inventário histórico/reservado, sem marcar anúncios como activos sem prova; a reconciliação técnica da publicidade fica para o bloco 3 adiado.
 - Termos e Privacidade com factos confirmados e revisão jurídica registada; até lá, permanecem projectos.
 - Preços, durações e benefícios dos cinco pacotes obtidos da configuração activa.
 
