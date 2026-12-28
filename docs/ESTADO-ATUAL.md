@@ -1,3 +1,14 @@
+## Adenda — FE-018: transição global e montagem coordenada de anúncios (28/12/2026)
+
+- `app.js` mantém o encaminhamento das rotas, agora separado entre `renderizarRota()` e o coordenador global `rota()`. As transições entre secções usam saída de 100 ms e entrada de 220 ms; a primeira renderização é imediata e `prefers-reduced-motion` elimina a animação.
+- O estado transitório é exposto por `aria-busy`; não há ecrã branco nem espera pela resposta publicitária. O conteúdo da página é renderizado primeiro e os anúncios são inicializados em paralelo.
+- A montagem AdCash é centralizada no final de cada rota. Um `MutationObserver` observa o conteúdo de `#app` e monta slots adicionados por componentes assíncronos. Mantêm-se o carregamento único da biblioteca (`libraryPromise`) e a guarda `data-adcashStarted` por elemento, sem alterar zonas, formatos ou elegibilidade.
+- Teste novo `scripts/testar-transicao-navegacao.js`, ligado a `scripts/testar-adcash-placements.js`. No workflow «Validar integração Firebase» run [52240990224](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52240990224), passaram a sintaxe de `app.js`, o teste de transição/montagem, as 15 posições AdCash, os testes financeiros/afiliados e os emuladores Authentication/Firestore. Resultado do workflow: SUCCESS.
+- Render Static Site `estrada-jb`: deployment `dep-dcp07i6u5ums7383qurg`, commit `c882f2b0dbf4638a85d232b5da47179392c13a27`, estado LIVE. O deployment confirma publicação do código, não a entrega de criativos reais; a visibilidade/impressões AdCash continuam por confirmar.
+- O workflow «Validar acompanhamento» run `52240990194` ainda estava pendente na última consulta.
+
+---
+
 ## Adenda — migração operacional para Render (25/12/2026)
 
 - Frontend Render `https://estrada-jb.onrender.com` e backend Render `https://estrada-jb-api.onrender.com` estão ligados ao repositório `albertodionisio/plataforma-exames-conducao`, branch `main`, com auto-deploy por commit.
