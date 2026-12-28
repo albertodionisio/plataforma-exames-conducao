@@ -1,3 +1,16 @@
+## 2026-12-28 — DEF-008 — Definições, Ajuda, Planos e documentação legal — IMPLEMENTAÇÃO TÉCNICA CONCLUÍDA
+
+- Definições: carregados Firebase App/Auth/Firestore; o utilizador autenticado consulta apenas `subscriptions/{uid}` e vê plano, exames, validade, período de tolerância e estados sem subscrição/erro. Não se assume acesso pago perante dados inválidos.
+- Preferências: tema claro/escuro persistido e notificações locais com suporte, autorização, activação/desactivação e teste; sem prometer push.
+- Aprendizagem: histórico local validado; estados vazios/erros explícitos; perguntas guardadas e controlos ainda não implementados permanecem identificados como indisponíveis, sem botões falsos.
+- Ajuda/feedback: FAQ e atalhos com destinos verificados; formulário exige sessão Firebase, consentimento com ligação à Política de Privacidade, validação, limite anti-abuso e bloqueio de submissões duplicadas; estado de envio/erro/sucesso explícito.
+- Planos: preservado resumo dinâmico dos cinco pacotes e checkout ePay com idempotência e validação de URL. Termos e Política de Privacidade ampliados e mantidos como projectos, não aprovados juridicamente.
+- Alojamento/auth: removida a configuração OAuth exclusiva de Vercel e o redireccionamento de previews; Firebase usa domínio padrão e proxy Render. O domínio `estrada-jb.onrender.com` deve ser confirmado em Firebase Authentication pelo proprietário.
+- Inventário publicitário mantido apenas como registo textual de 15 posições históricas/reservadas. Não foram criados placeholders de anúncios nem alterada a integração AdCash, pois o bloco 3 permanece adiado.
+- CI «Validar definições» run [52327250210](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250210) SUCCESS; «Validar integração Firebase» run [52327250197](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250197) SUCCESS, incluindo Authentication/Firestore nos emuladores; «Validar acompanhamento» run [52327250086](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250086) SUCCESS.
+- Frontend Render deployment [dep-dcp832et77fs73a9em70](https://dashboard.render.com/static/srv-dcj9geugekts7396us5g/deploys/dep-dcp832et77fs73a9em70) LIVE e backend [dep-dcp832bep20s738es300](https://dashboard.render.com/web/srv-dcj9k26gekts7397af4g/deploys/dep-dcp832bep20s738es300) LIVE no commit `40170e89e18f902e4c2689fbd4b3ec2046ecfb56`.
+- Pendências exclusivamente externas: confirmar domínio Render em Firebase Auth; confirmar factos/revisão jurídica dos documentos; validação visual global do proprietário. A publicidade continua adiada e não é bloqueio desta etapa.
+
 ## 2026-12-28 — ARQ-001 — Arquitectura e Central Financeira — IMPLEMENTAÇÃO E VALIDAÇÃO AUTOMÁTICA CONCLUÍDAS
 
 - Consolidado o backend Node no Render através do dispatcher `server.js`; os 17 módulos API estão ligados por 22 combinações método/rota, sem duplicação ou módulo ausente detectado na auditoria.
