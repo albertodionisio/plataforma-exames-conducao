@@ -47,7 +47,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Correcção da transição na `main`: `app.js` commit `19cd218e35931cbfda4f07799717edf6b3051e8e`; teste `cd4bd45dd61f17c6807b014e873c3f897539b6c1`. Workflow Firebase run `52311102792` estava IN_PROGRESS no commit `8757db8` na consulta de 28/12; acompanhamento run `52311102546` SUCCESS. A publicação não fecha a validação visual nem o CI que ainda decorria.
 ## FE-019 — corrigir o intervalo vertical no catálogo de exames
 - Estado: EM CURSO — ChatGPT-1 — 2026-12-28 19:26 UTC — ficheiros: `app.js`, `scripts/testar-adcash-placements.js`, `styles.css`, `PENDENTE.md`, `HISTORICO.md` — último sinal: 2026-12-28 19:26 UTC.
-- Pedido: eliminar o espaço vertical excessivo entre os Exames 25 e 26, mantendo o anúncio intermédio no local próprio e sem alterar a grelha, elegibilidade por plano ou outras posições publicitárias.
+- Pedido: eliminar o espaço vertical excessivo entre os Exames 24 e 25, mantendo o anúncio intermédio no local próprio e sem alterar a grelha, elegibilidade por plano ou outras posições publicitárias.
 - Pronto quando: o anúncio intermédio fica fora da grelha de cartões, os Exames 26–51 continuam numa grelha normal, os testes de posicionamento passam e o deployment Render fica LIVE.
 
 ## GER-051 — banners promocionais, momento de apresentação e auditoria de valores inválidos
