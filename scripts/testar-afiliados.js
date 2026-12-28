@@ -113,20 +113,31 @@ async function main() {
   const payoutDb = new FakeDb();
   payoutDb.seed("affiliates", "payoutOwner", { uid: "payoutOwner", tier: 1, paidReferrals: 0, balanceCents: 50000, totalEarnedCents: 50000 });
   const payout = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "225", method: "mpesa", phone: "841234567"
+    amount: "225", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-test-key-004", idempotencyKey: "withdrawal-test-key-001"
   }, admin);
   assert.equal(payout.amount, "225.00");
   assert.equal(payout.fee, "47.25");
   assert.equal(payout.net, "177.75");
   assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 27500);
+  const duplicatePayout = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
+    amount: "225", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-test-key-001"
+  }, admin);
+  assert.equal(duplicatePayout.id, payout.id);
+  assert.equal(duplicatePayout.duplicate, true);
+  assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 27500,
+    "repetir o mesmo pedido não pode descontar o saldo novamente");
+  const reusedKey = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
+    amount: "230", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-test-key-001"
+  }, admin).then(() => false, error => error.status === 409);
+  assert.equal(reusedKey, true, "uma chave não pode ser reutilizada com outro valor");
   await affiliates.reviewWithdrawal(payoutDb, payout.id, "reject", admin);
   assert.equal(payoutDb.read("affiliates", "payoutOwner").balanceCents, 50000);
   const belowMinimum = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "224.99", method: "emola", phone: "861234567"
+    amount: "224.99", method: "emola", phone: "861234567", idempotencyKey: "withdrawal-test-key-002"
   }, admin).then(() => false, () => true);
   assert.equal(belowMinimum, true);
   const approved = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
-    amount: "225", method: "emola", phone: "+258861234567"
+    amount: "225", method: "emola", phone: "+258861234567", idempotencyKey: "withdrawal-test-key-003"
   }, admin);
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "approve", admin)).status, "approved");
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin)).status, "paid");
