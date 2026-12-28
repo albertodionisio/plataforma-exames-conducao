@@ -3,7 +3,7 @@
 Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão lá.
 
 ## FE-018 — transição global de navegação e inicialização coordenada das páginas
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-28 08:30 +02:00 — ficheiros: `app.js`, `public/quiz-sinais.js`, `scripts/testar-transicao-navegacao.js`, `scripts/testar-adcash-placements.js`, `PENDENTE.md`, `HISTORICO.md`, `docs/ESTADO-ATUAL.md` — último sinal: 2026-12-28 08:30 +02:00.
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-28 08:30 +02:00 — ficheiros: `app.js`, `public/quiz-sinais.js`, `scripts/testar-transicao-navegacao.js`, `scripts/testar-adcash-placements.js`, `scripts/testar-afiliados-ui.js`, `PENDENTE.md`, `HISTORICO.md`, `docs/ESTADO-ATUAL.md` — último sinal: 2026-12-28 08:30 +02:00.
 - Autorização: o proprietário autorizou expressamente assumir e coordenar as reservas antigas que bloqueavam os ficheiros partilhados. As reservas GER-050 e FIN-003 foram ajustadas para libertar apenas `app.js` e `styles.css` para esta tarefa; os respectivos âmbitos e trabalho parcial permanecem intactos e pendentes.
 - Objectivo: aplicar transição global, curta e suave entre rotas, com respeito por `prefers-reduced-motion`, sem ecrã branco nem bloqueio da página; centralizar a montagem dos espaços AdCash em todas as rotas e em conteúdos inseridos de forma assíncrona, sem duplicar chamadas.
 - Regras: a página abre sem esperar pela AdCash; biblioteca reutilizada; cada elemento recebe no máximo uma chamada; estados de anúncio não são simulados nem confundidos com criativo visível; preservar a elegibilidade por plano, formatos, zonas, conteúdos e fluxos existentes.
@@ -166,7 +166,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 
 ## FE-016 — registo com código de convite e painel do afiliado
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-25 22:22 +02:00 — ficheiros: `index.html`, `public/afiliados/`, `scripts/testar-afiliados-ui.js`, `.github/workflows/validar-firebase.yml` e documentação — último sinal: 2026-12-25 22:42 +02:00.
+- Estado: EM CURSO — ChatGPT-1 — 2026-12-25 22:22 +02:00 — ficheiros: `index.html`, `public/afiliados/`, `.github/workflows/validar-firebase.yml` e documentação — último sinal: 2026-12-25 22:42 +02:00.
 - Pedido: integrar o programa de afiliados na experiência da plataforma, sem alterar áreas administrativas alheias ao âmbito; a integração do separador Feedback em `app.js` e o estilo da tabela em `styles.css` foram alterações pontuais autorizadas por DEF-008, sem modificar os restantes módulos de GER-048.
 - Inclui: guardar código do link por até 30 dias; campo opcional no formulário de criação de conta; atribuição apenas na sessão de criação e uma única vez; painel do afiliado com nível, progresso, saldo, link/código copiáveis, indicados, comissões, histórico e pedido de levantamento; pré-visualização clara do valor, taxa de 21% e líquido; histórico de saques; ligação de navegação; banner promocional para utilizadores ainda não afiliados, junto ao banner de planos, com CTA para adesão; layout coerente com a identidade ESTRADA-JB.
 - Segurança: todos os dados financeiros vêm das APIs autenticadas; não ler colecções privadas directamente no browser; não expor dados pessoais dos indicados; não automatizar pagamentos.
