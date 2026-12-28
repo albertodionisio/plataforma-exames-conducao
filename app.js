@@ -462,21 +462,8 @@
       telaAutenticacao();
     });
   }
-  function redireccionarPreviewGoogleParaAliasEstavel() {
-    var hostname = String(window.location && window.location.hostname || "").toLowerCase();
-    var alias = String(A.googleOAuthCanonicalHost || "").toLowerCase();
-    var sufixoEquipa = "-jjb18.vercel.app";
-    // Só encaminha URLs efémeras de deployment deste projecto. Não toca na produção, localhost ou URLs estáveis de branch.
-    var previewEfermero = hostname.indexOf("plataforma-exames-conducao-") === 0 &&
-      hostname.slice(-sufixoEquipa.length) === sufixoEquipa && hostname.indexOf("-git-") === -1;
-    if (!previewEfermero || !alias || hostname === alias) return false;
-    var destino = "https://" + alias + window.location.pathname + window.location.search + window.location.hash;
-    window.location.replace(destino);
-    return true;
-  }
   function entrarComGoogle() {
     if (!authAvailable || !firebaseAuth || A.googleOAuthEnabled !== true) return;
-    if (redireccionarPreviewGoogleParaAliasEstavel()) return;
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
     authFeedback = "A iniciar a autenticação com Google..."; authRedirectDiagnostic = "";
