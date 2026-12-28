@@ -31,8 +31,7 @@ const protectedRoutes = [
 
 async function verifyCors(baseUrl) {
   const trustedOrigins = [
-    "https://estrada-jb.onrender.com",
-    "https://plataforma-exames-conducao.vercel.app"
+    "https://estrada-jb.onrender.com"
   ];
 
   for (const origin of trustedOrigins) {
