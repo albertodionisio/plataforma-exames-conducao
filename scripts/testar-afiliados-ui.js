@@ -85,6 +85,7 @@ assert.doesNotMatch(panel, /collection\(["']affiliate_/);
 assert.match(adminPage, /src="admin\.js"/);
 assert.match(admin, /\/api\/admin\/affiliates\/withdrawal/);
 assert.match(admin, /Marcar como pago/);
+assert.match(admin, /Referência da transferência M-Pesa\/e-Mola já efectuada/, "o proprietário deve registar a referência antes de fechar o pagamento");
 assert.match(admin, /affiliateSummary/);
 assert.match(admin, /Perfis e progressão dos afiliados/);
 assert.match(admin, /A partir da 18\.ª primeira assinatura paga/);
