@@ -24,6 +24,14 @@ on:
       - 'index.html'
       - 'public/definicoes/**'
       - 'public/ajuda/**'
+      - 'public/assinaturas/**'
+      - 'render.yaml'
+      - 'scripts/build-api-config.js'
+      - 'scripts/testar-definicoes-interacoes.js'
+      - 'lib/feedback.js'
+      - 'scripts/testar-feedback.js'
+      - 'api/admin/overview.js'
+      - 'server.js'
       - 'docs/GUIA-NOMENCLATURA.md'
       - 'scripts/testar-definicoes.js'
       - '.github/workflows/testar-definicoes.yml'
@@ -60,4 +68,5 @@ jobs:
       - name: Testar interacções, formulários, navegação e planos
         run: node scripts/testar-definicoes-interacoes.js
       - name: Validar configuração de alojamento Render
-        run: node -e "const fs=require('fs'); const c=fs.readFileSync('render.yaml','utf8'); if(!c.includes('name: estrada-jb') || !c.includes('branch: main') || !c.includes('source: /__/auth/*')) process.exit(1)"
+        run: |
+          node -e 'const fs = require("fs"); const c = fs.readFileSync("render.yaml", "utf8"); if (!c.includes("name: estrada-jb") || !c.includes("branch: main") || !c.includes("source: /__/auth/*")) process.exit(1);'
