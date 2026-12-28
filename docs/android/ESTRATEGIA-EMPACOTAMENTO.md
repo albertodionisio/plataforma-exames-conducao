@@ -8,8 +8,8 @@
 3. Nome do pacote: `mz.estradajb.app` (**não é permanente enquanto não houver publicação em loja; confirmar antes de uma eventual Play Store**).
 4. Orientação: segue o ecrã do telemóvel (`orientation: any`). O selector Auto/Vertical/Horizontal fica por verificar na 5.2.
 
-## Ponto de partida (verificado no repositório em 2026-12-09)
-- O produto é um site estático em Vercel com funções (`api/`), já com `manifest.webmanifest` (nome, cores, ícones 192/512), `service-worker.js` e cache própria (GER-023).
+## Ponto de partida (registo histórico de 2026-12-09)
+- Na data da auditoria inicial, o produto era publicado em Vercel. Esta descrição é histórica e foi substituída pela decisão de 28/12/2026: Render é o único alojamento oficial. O manifesto, `service-worker.js` e cache própria (GER-023) permanecem no projecto.
 - Login Google com o botão oficial Google Identity Services; checkout ePay por redirecionamento para `checkout.epay.co.mz`; dados por conta no Firebase.
 - O manifesto ainda não tem `id`, `scope`, `orientation`, `lang`, ícone maskable nem atalhos. Existe apenas ícone 192 e 512.
 - Não há nenhum trabalho de empacotamento Android no GitHub: sem tarefa, branch, PR, ficheiros ou commits. As menções a «APK» nos `PENDENTE.md` referem-se à app original usada como fonte das perguntas dos exames 1–30.
@@ -44,3 +44,12 @@ O ambiente de trabalho não tem acesso à rede nem ao Android SDK: **não é pos
 
 ## Critério de saída da 5.1
 Decisões 1–4 aprovadas e registadas aqui. Só então se inicia a 5.2.
+
+
+## Estado operacional actualizado — 28/12/2026
+
+- Alojamento oficial e origem a empacotar: `https://estrada-jb.onrender.com`.
+- Identificador aprovado para o APK directo: `mz.estradajb.app`.
+- O pacote assinado analisado em 14/12/2026 usava outro Package ID e URL Vercel; não pode fornecer a associação digital do pacote aprovado.
+- A associação `assetlinks.json` fica sem declarações até receber a SHA-256 do certificado que assina o APK definitivo `mz.estradajb.app`. Não inventar nem reutilizar impressões digitais de outro pacote.
+- O ambiente de trabalho não assina nem instala APK. A compilação/assinatura e o envio da impressão digital pública continuam a depender do proprietário.
