@@ -115,3 +115,6 @@ jobs:
         run: node scripts/testar-auth-telefone.js
       - name: Testar Authentication e Firestore nos emuladores isolados
         run: npx firebase-tools emulators:exec --only auth,firestore --project demo-estrada --config firebase.emulator.json "node scripts/testar-auth-firebase.js && node scripts/testar-regras-firestore.js"
+
+      - name: Testar preparação Android TWA, Package ID e associação digital
+        run: node scripts/testar-android-preparacao.js
