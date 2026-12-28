@@ -20,13 +20,14 @@ e para que cada sessão saiba **o que já foi feito, o que está em curso e o qu
 
 Esta regra aplica-se a todas as sessões, instruções, documentação, código, workflows e decisões técnicas do repositório.
 
-## DECISÃO OPERACIONAL DE SEQUÊNCIA — 28/12/2026
+## DECISÃO OPERACIONAL DE SEQUÊNCIA — actualização de 28/12/2026
 
-- ARQ-001 saiu da lista de frentes activas: implementação e validações automáticas concluídas; preservar evidências e histórico.
-- Ordem actual: GER-048/ePay/Afiliados → DEF-008 integral → publicidade/navegação (adiada) → Android/validação final.
-- Em DEF-008, implementar e testar todos os botões, ligações, atalhos, opções e formulários com funções reais; não deixar controlos decorativos, destinos vazios ou submissões sem tratamento.
-- Nos levantamentos, concluir toda a lógica e configuração interna; deixar apenas credencial do fornecedor e eventual adaptação ao contrato/API real como pendências.
-- A publicidade/navegação fica adiada, não cancelada. Preservar o trabalho existente e não o retomar antes de concluir DEF-008.
+- ARQ-001 saiu da lista activa: implementação e validações automáticas concluídas; preservar evidências e histórico.
+- GER-048/ePay/Afiliados: implementação técnica e CI concluídos; ficam validação ePay real do proprietário e, para payouts, credencial do fornecedor e eventual adaptação à API escolhida.
+- DEF-008: implementação técnica concluída, todos os botões/atalhos/formulários funcionais ou explicitamente indisponíveis; CI e deployments Render LIVE. Restam factos/aprovação jurídica e validação visual global do proprietário.
+- Próxima frente: GER-039/GER-049 — Android e validação final.
+- FE-018/FIN-003/PUB-003/GER-051 — publicidade e navegação: ADIADA, não cancelada; não retomar automaticamente sem nova decisão do proprietário.
+- Não deixar controlos decorativos, destinos vazios ou submissões sem tratamento. Nos levantamentos, toda a lógica interna fica pronta; apenas credencial do fornecedor e adaptação à API real permanecem externas.
 
 ## AUTORIZAÇÃO PERMANENTE DO PROPRIETÁRIO — execução autónoma de tarefas (11/12/2026)
 
