@@ -51,6 +51,7 @@ assert.match(panel, /Mínimo: 225 MT/i);
 assert.match(panel, /min='225'/);
 assert.match(panel, /amountCents < 22500/, "o botão deve bloquear valores inferiores ao mínimo real");
 assert.match(panel, /idempotencyKey: withdrawalIdempotencyKey/, "o pedido deve reutilizar a chave idempotente durante retries");
+assert.match(panel, /estrada\.affiliate\.withdrawal\.v1/, "a chave deve sobreviver a recarregamentos durante a recuperação de um pedido");
 assert.match(panel, /form\.addEventListener\("input", function \(\) \{ withdrawalIdempotencyKey = null; \}\)/, "editar os dados deve iniciar uma nova intenção de levantamento");
 assert.match(panel, /af-level-card/);
 assert.match(panel, /Da 1\.ª à 7\.ª primeira assinatura paga/);
