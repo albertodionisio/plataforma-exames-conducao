@@ -26,7 +26,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 **4. DEF-008 — Definições, Ajuda, Planos e documentação legal — implementação técnica concluída.** Todos os controlos interactivos abrangidos têm acções/destinos reais ou estados explicitamente indisponíveis, com validação, feedback e testes. «Validar definições» run [52327250210](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250210) SUCCESS; «Validar integração Firebase» run [52327250197](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250197) SUCCESS; «Validar acompanhamento» run [52327250086](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250086) SUCCESS. Frontend e backend Render LIVE na `main`; a implementação funcional está no commit `40170e89e18f902e4c2689fbd4b3ec2046ecfb56`, seguido de actualizações documentais. Permanecem apenas confirmação factual e aprovação jurídica dos documentos, além da validação visual global do proprietário.
 
-**5. GER-039 / GER-049 — Android e validação final — próxima frente.** Preparar APK/TWA, associação digital e testes instalados. A SHA-256 do certificado e a geração/assinatura do APK dependem do proprietário; nunca partilhar keystore/password.
+**5. GER-039 / GER-049 — Android e validação final — em execução técnica.** O guia PWABuilder está corrigido para Render e `mz.estradajb.app`; o teste dedicado foi acrescentado ao CI. A associação antiga foi neutralizada porque o certificado existente pertence a outro Package ID. Falta ao proprietário gerar/assinar o APK definitivo e fornecer apenas a SHA-256 pública; depois a equipa publica `assetlinks.json` e continua os testes instalados. Nunca partilhar keystore/password.
 
 **3. FE-018 / FIN-003 / PUB-003 / GER-051 — publicidade e navegação — ADIADA.** Fica fora da sequência imediata por decisão do proprietário; não é cancelada. Preservar código, zonas, inventário, regras por plano e testes. Só retomar quando o proprietário o determinar; não criar quadros de anúncios vazios nem activar criativos sem integração confirmada.
 
@@ -82,11 +82,11 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 
 ## GER-049 — Resiliência do SDK Firebase no Android instalado
-- Estado: IMPLEMENTAÇÃO NA MAIN — deployment Production READY no commit `a8c254851e87c2afdc6e28487ffcbcfea7f909fe`; workflow Firebase run `50755503323` SUCCESS, incluindo autenticação por telefone e Authentication/Firestore nos emuladores; «Validar exames» run `50755265291` SUCCESS, incluindo cache. Falta o teste no Android instalado.
-- Evidência: as capturas de 20/12/2026 mostram a aplicação instalada num Android com sinal 3G, sem biblioteca Firebase disponível para a aplicação; o Exame 1 e a página Entrar falharam antes de apresentar o formulário de autenticação.
-- Auditoria do código: os três SDKs compatíveis eram carregados directamente de `www.gstatic.com`, fora da cache same-origin do Service Worker. Se o CDN externo falhasse ou demorasse no dispositivo, `window.firebase` ficava indisponível e o início do exame era bloqueado.
-- Correcção: servir os mesmos bundles oficiais Firebase 13.3.0 por proxy same-origin configurado no `render.yaml` (Render → jsDelivr), incluir os três ficheiros no shell da cache e permitir a sua cache sem abrir a cache a endpoints privados de autenticação/Firestore.
-- Critério de saída: workflows Firebase/cache/exames SUCCESS; deployment Production READY; confirmar no Android instalado que o SDK carrega, a sessão Firebase é reconhecida e o Exame 1 inicia. As fotografias identificam o sintoma, não provam por si só a causa de rede.
+- Estado: implementação na `main`; os bundles oficiais Firebase 13.3.0 são servidos pelo proxy same-origin definido no `render.yaml` e incluídos no shell/cache do Service Worker. O CI Firebase e os emuladores validam o código, mas não substituem o teste no APK instalado.
+- Evidência: as capturas de 20/12/2026 mostram a aplicação instalada num Android com sinal 3G, sem biblioteca Firebase disponível para a aplicação; o Exame 1 e a página Entrar falharam antes de apresentar o formulário de autenticação. As imagens identificam o sintoma, não provam por si só a causa de rede.
+- Correcção: proxy same-origin Render → jsDelivr para os três bundles Firebase; cache pública dos ficheiros estáticos, sem abrir a cache a endpoints privados de autenticação/Firestore.
+- Critério de saída: CI Firebase/cache/exames SUCCESS; deployment Render LIVE; confirmar no Android instalado que o SDK carrega, a sessão Firebase é reconhecida e o Exame 1 inicia.
+
 
 ## GER-039 — Fase 5.2: pacote Android (TWA) ESTRADA-JB
 - Estado: AGUARDA O PROPRIETÁRIO — guia corrigido para gerar o APK assinado a partir de `https://estrada-jb.onrender.com`, com Package ID `mz.estradajb.app`. O `assetlinks.json` está temporariamente vazio para não anunciar uma associação falsa; depois de receber a SHA-256 correcta, a equipa executa o gerador, publica a associação e valida o endpoint.
