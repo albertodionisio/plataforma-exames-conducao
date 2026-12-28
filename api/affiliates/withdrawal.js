@@ -28,6 +28,6 @@ module.exports = async function affiliateWithdrawal(req, res) {
     return epay.json(res, 405, { error: "Método não permitido." });
   } catch (error) {
     console.error("Falha no pedido de levantamento afiliado:", error && error.message);
-    return epay.json(res, epay.safeError(error), { error: error && [400,401,403,503].includes(error.status) ? error.message : "Não foi possível processar o levantamento." });
+    return epay.json(res, epay.safeError(error), { error: error && [400,401,403,409,503].includes(error.status) ? error.message : "Não foi possível processar o levantamento." });
   }
 };
