@@ -51,7 +51,8 @@ const lib = {
   serverTimestamp() { return new Date(); },
   epayEnvironment() { return "sandbox"; },
   commercialClassForTransaction(data) { return data.providerEnvironment === "sandbox" ? { commercialClass: "test", commercialClassificationReason: "sandbox_environment" } : { commercialClass: "commercial", commercialClassificationReason: "live_plan_and_amount_match" }; },
-  baseUrl() { return "https://plataforma-exames-conducao.vercel.app"; },
+  baseUrl() { return "https://estrada-jb.onrender.com"; },
+  epayCallbackUrl() { return "https://estrada-jb-api.onrender.com/api/payments/callback"; },
   async epayRequest(pathname, options) {
     providerCalls.push({ pathname, headers: { ...options.headers }, body: JSON.parse(options.body) });
     const result = providerResults.length ? providerResults.shift() : null;
