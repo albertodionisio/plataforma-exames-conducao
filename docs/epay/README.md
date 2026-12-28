@@ -57,11 +57,11 @@ A prova manual Sandbox anterior confirmou checkout, confirmação, activação e
 
 Os nomes de variáveis necessários no servidor incluem:
 - `FIREBASE_SERVICE_ACCOUNT_JSON`
-- `EPAY_SECRET_KEY` (chave Live configurada apenas nas variáveis de Production da Vercel)
+- `EPAY_SECRET_KEY` (chave Live configurada apenas nas variáveis privadas do backend Render `estrada-jb-api`)
 - `EPAY_WEBHOOK_SECRET` (apenas se o webhook geral for utilizado)
 - `PHONE_AUTH_PEPPER`
 
-Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagens. As credenciais Firebase/ePay são mantidas nas variáveis de ambiente da Vercel e nunca no repositório. A configuração Live foi confirmada em 09/12/2026. Não copiar segredos nem alterar ambientes sem autorização expressa.
+Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagens. As credenciais Firebase/ePay são mantidas nas variáveis de ambiente do backend Render `estrada-jb-api` e nunca no repositório. A configuração Live foi confirmada em 09/12/2026. Não copiar segredos nem alterar ambientes sem autorização expressa.
 
 ## Precauções
 
@@ -78,7 +78,7 @@ Nunca colocar valores destas variáveis no GitHub, frontend, commits ou mensagen
 - O proprietário confirmou uma compra ePay Live de **1 MT** via M-Pesa; o painel ePay registou uma venda com estado `Pago` e receita líquida de 0,92 MZN.
 - O proprietário confirmou que a subscrição Semanal Básica foi activada e que os Exames 1–25 ficaram acessíveis.
 - O preço temporário foi substituído pelo preço normal aprovado de **50 MT** em `config.js` (interface) e `lib/epay.js` (backend); os testes automatizados foram alinhados para exigir 50 MT. Mantêm-se 7 dias de validade, 0 dias de carência e acesso aos Exames 1–25.
-- A chave ePay Live e o segredo do webhook permanecem configurados em Production na Vercel; não foram alterados nesta reposição.
+- A chave ePay Live e o segredo do webhook permanecem configurados em Production no Render; não foram alterados nesta reposição.
 - Deployment Production `dpl_HiU92hUZ7JNC5yGHhZ76kgakH3yM`, commit `99718bdb6053ecd308cde46aa74b21558ff81735`, confirmado `READY`.
 - O primeiro CI do commit intermédio `fab9cb1` falhou porque o teste ainda esperava 1 MT. O script foi corrigido para exigir 50 MT no commit `ebe755a`; o workflow `Validar integração Firebase` no commit `99718bdb` terminou com **SUCCESS** (run `48254566881`).
 - **Confirmação visual concluída (09/12/2026):** o proprietário confirmou que o domínio oficial apresenta o Semanal Básico a 50 MT após a actualização. Não foi feita uma cobrança real de 50 MT; o teste real efectuado foi de 1 MT.
