@@ -25,6 +25,6 @@ const configured = Object.keys(zones).filter(key => Boolean(zones[key]));
 const content = "window.ESTRADA_API_BASE_URL = " + JSON.stringify(base) + ";\n" +
   "window.ESTRADA_ADS_CONFIG = " + JSON.stringify({ enabled: adsEnabled, zones }) + ";\n";
 fs.writeFileSync(path.join(__dirname, "..", "public", "api-config.js"), content, "utf8");
-console.log("Configuração API gerada: " + (base ? "backend externo configurado" : "API relativa (Vercel/local)") + ".");
+console.log("Configuração API gerada: " + (base ? "backend externo configurado" : "API relativa (desenvolvimento/local)") + ".");
 console.log("AdCash: " + (adsEnabled ? "activo" : "desactivado") +
   "; zonas configuradas: " + (configured.length ? configured.join(", ") : "nenhuma") + ".");
