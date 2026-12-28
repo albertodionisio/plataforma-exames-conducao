@@ -65,7 +65,7 @@ assert.match(affiliateCss, /\.af-level-card\.af-level-3\{background:#f6f1e4/);
 assert.match(affiliateCss, /\.af-level-card\.af-level-1\{background:#edf5ee;min-height:116px/);
 assert.match(affiliateCss, /\.af-level-card\.af-level-2\{background:#eaf2f9;min-height:126px/);
 assert.match(affiliateCss, /\.af-level-card\.af-level-3\{background:#f6f1e4;min-height:136px/);
-assert.match(affiliateCss, /\.af-level-card\.af-level-1,.af-level-card\.af-level-2,.af-level-card\.af-level-3\{min-height:0;padding:9px 11px/);
+assert.match(affiliateCss, /\.af-level-card\.af-level-1,.af-level-card\.af-level-2,.af-level-card\.af-level-3\{min-height:0;padding:8px 10px/);
 
 assert.match(affiliateCss, /@media\(max-width:600px\)\{\.af-levels\{grid-template-columns:1fr/);
 assert.match(panel, /renderInactive[\s\S]*Nível 1[\s\S]*15%[\s\S]*Nível 2[\s\S]*20%[\s\S]*Nível 3[\s\S]*25%/, "Os três cartões de comissão devem aparecer antes da adesão ao programa.");
