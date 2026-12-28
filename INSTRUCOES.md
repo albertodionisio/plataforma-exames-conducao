@@ -45,7 +45,8 @@ O endereço verdadeiro é o único que existe: cada alteração aprovada muda es
 
 | Ficheiro | O que tem | Quando ler |
 |---|---|---|
-| `INSTRUCOES.md` (este) | Protocolo de trabalho entre sessões | Sempre, primeiro |\n| `docs/ESTADO-ATUAL.md` | Estado consolidado do código, testes, Preview, validações e bloqueios | Sempre, logo depois deste ficheiro |
+| `INSTRUCOES.md` (este) | Protocolo de trabalho entre sessões | Sempre, primeiro |
+| `docs/MEMORIA-PROJETO.md` | Memória central: objectivo, decisões do proprietário, regras, estado consolidado, infra-estrutura e mapa de documentação | Sempre, imediatamente depois deste ficheiro |\n| `docs/ESTADO-ATUAL.md` | Estado consolidado do código, testes, Preview, validações e bloqueios | Sempre, logo depois deste ficheiro |
 | `docs/ACOMPANHAMENTO/README.md`, `docs/ACOMPANHAMENTO/PLANO-MESTRE.md` e `docs/ACOMPANHAMENTO/HISTORICO-DE-CONCLUSAO.md` | Roteiro vivo das oito fases e continuidade entre sessões; o plano contém só o que falta e o histórico preserva o que foi concluído | Sempre, depois de `docs/ESTADO-ATUAL.md` |
 | `PENDENTE.md` (raiz) e `data/exames/PENDENTE.md` | **O que falta** e **o que está em curso**, com ID | Sempre, antes de escolher trabalho |
 | `HISTORICO.md` | **O que já foi feito** (não é instrução) | Antes de criar uma tarefa nova, para ver se já existe |
@@ -120,6 +121,10 @@ Os ficheiros `PENDENTE.md` e `HISTORICO.md` são a regra, mas o `git log` é a p
 - **Antes de reservar uma tarefa:** `git log --oneline --all -- <ficheiros da tarefa>` e `grep` do ID nos commits. Se já há commits dessa tarefa, leia-os antes de decidir.
 - **Ao assumir uma tarefa `EM CURSO` parada** (com autorização do dono): veja no `git log` o que a sessão anterior chegou a enviar, compare com a linha `Parcial:` e continue só do que falta.
 - **Se o texto e os commits não coincidirem** (por exemplo, tarefa concluída nos commits mas ainda no `PENDENTE.md`, ou o contrário): não adivinhe. Diga ao dono o que encontrou, e só depois corrija os ficheiros.
+
+## Memória central obrigatória — continuidade sem depender da conversa
+
+`docs/MEMORIA-PROJETO.md` é o índice de continuidade consolidado do projecto. Todas as sessões devem lê-lo depois destas instruções e mantê-lo actualizado quando houver novas decisões do proprietário, alterações relevantes, testes, publicações ou bloqueios. O documento resume as regras e aponta para os registos especializados; não substitui `PENDENTE.md`, `HISTORICO.md`, `REGRAS.md`, o plano mestre nem as evidências. Nunca apagar entradas históricas para simplificar o resumo. Distinguir sempre pedido, implementação, teste, publicação e validação real.
 
 ## Protocolo (a regra anti-duplicação)
 
