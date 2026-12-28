@@ -93,4 +93,5 @@ assert.ok(!source.includes("runInterstitial"), "o Interstitial temporário não 
 assert.ok(!app.includes("12605082"), "a zona de teste não pode ser chamada pela aplicação");
 
 assert.ok(!source.includes("AdSense") && !source.includes("AdMob"));
+require("./testar-transicao-navegacao.js");
 console.log("testar-adcash-placements: OK — 15 posições, cinco zonas Display, Video Slider, dimensões, política por plano e sem Interstitial/placeholder.");
