@@ -49,6 +49,8 @@ assert.match(panel, /\/api\/affiliates\/dashboard/);
 assert.match(panel, /\/api\/affiliates\/withdrawal/);
 assert.match(panel, /Mínimo: 225 MT/i);
 assert.match(panel, /min='225'/);
+assert.match(panel, /amountCents < 22500/, "o botão deve bloquear valores inferiores ao mínimo real");
+assert.match(panel, /idempotencyKey: withdrawalIdempotencyKey/, "o pedido deve reutilizar a chave idempotente durante retries");
 assert.match(panel, /af-level-card/);
 assert.match(panel, /Da 1\.ª à 7\.ª primeira assinatura paga/);
 assert.match(panel, /Da 8\.ª à 17\.ª primeira assinatura paga/);
