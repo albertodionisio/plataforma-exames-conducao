@@ -133,29 +133,34 @@ O inventário persistente completo está em [INVENTARIO-E-RESERVA-DOS-ESPACOS-PU
 
 | Caminho | Responsabilidade |
 |---|---|
-| `public/ads/adcash.js` | Mapa das 15 posições, dimensões, elegibilidade por plano, carregamento único da biblioteca e execução dos formatos Display e Video Slider. |
+| Caminho | Responsabilidade |
+|---|---|
+| `public/ads/adcash.js` | Mapa das posições, IDs AdCash públicos, dimensões, elegibilidade por plano, carregamento e execução dos formatos. |
 | `public/ads/adcash.css` | Estilo e comportamento dos contentores publicitários. |
-| `scripts/build-api-config.js` | Lê variáveis `VITE_*` e gera `public/api-config.js` com `window.ESTRADA_ADS_CONFIG`. |
-| `public/api-config.js` | Ficheiro gerado no build; não editar manualmente como fonte de configuração. |
-| `index.html` | Carrega CSS AdCash, `public/api-config.js` e `public/ads/adcash.js`. |
+| `scripts/build-api-config.js` | Gera apenas a origem da API; não configura anúncios. |
+| `public/api-config.js` | Ficheiro gerado no build, apenas para a configuração da API. |
+| `index.html` | Carrega a biblioteca AdCash no `<head>`, CSS e o controlador de anúncios. |
 | `app.js` | Insere/monta posições do Catálogo e outros fluxos da aplicação. |
 | `public/quiz-sinais.js` | Insere/monta posições no Quiz de Sinais. |
-| `scripts/testar-adcash-placements.js` | Testes automatizados do mapa, planos, dimensões, etiquetas Display e slot Video Slider. |
+| `scripts/testar-adcash-placements.js` | Testes automatizados do mapa, IDs directos, dimensões, elegibilidade e etiquetas. |
 | `docs/publicidade/INVENTARIO-E-RESERVA-DOS-ESPACOS-PUBLICITARIOS.md` | Inventário persistente de todas as posições. |
 
-### Variáveis de ambiente necessárias
+### Configuração directa no código
 
-- `VITE_ADS_ENABLED=true` — activa a criação de contentores.
-- `VITE_ADCASH_ZONE_SINAIS_TRANSITO_468X60=12607682`
-- `VITE_ADCASH_ZONE_CODIGO_ESTRADA_468X60=12607690`
-- `VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280=12605690`
-- `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280=12605718`
-- `VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100=12606070`
-- `VITE_ADCASH_ZONE_PLANOS_VIDEO_SLIDER=12606110`
+Os IDs públicos das zonas confirmadas ficam directamente em `public/ads/adcash.js`; a integração não depende de `VITE_ADS_ENABLED` nem de variáveis `VITE_ADCASH_ZONE_*`.
 
-Também existem variáveis antigas/reservadas, como `VITE_ADCASH_ZONE_CATALOGO_728X90`, `VITE_ADCASH_ZONE_CATALOGO`, `VITE_ADCASH_ZONE_QUIZ_SINAIS`, `VITE_ADCASH_ZONE_QUIZ_INFERIOR_250X250` e `VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH`. Não lhes atribuir IDs por suposição. Confirmar a correspondência no painel e no inventário antes de as activar.
+| Posição | ID AdCash | Formato |
+|---|---:|---|
+| Catálogo, entre Exames 24 e 25 | 12606070 | 300×100 |
+| Catálogo, inferior | 12605718 | 336×280 |
+| Quiz, abaixo da configuração | 12605690 | 336×280 |
+| Sinais de Trânsito | 12607682 | 468×60 |
+| Código da Estrada | 12607690 | 468×60 |
+| Planos, Video Slider | 12606110 | Video Slider |
 
-**Bloqueio actual:** o código de `scripts/build-api-config.js` mostra que as quatro zonas só ficam disponíveis no browser se as variáveis correspondentes estiverem definidas no ambiente de build e `VITE_ADS_ENABLED` estiver activo. A listagem de nomes de variáveis no Render não revela os valores. Até à data deste dossier, os valores efectivos do ambiente Render não foram confirmados nesta sessão. Verificar no Render, sem copiar segredos para o GitHub.
+Os espaços sem ID confirmado continuam desactivados: topo do catálogo, topo do Quiz, resultado do Quiz e In-Page Push. Não inventar IDs nem etiquetas.
+
+A biblioteca comum `https://www.acscdn.com/script/aclib.js` é incluída uma única vez no `<head>` de `index.html`. O controlador reutiliza essa instância e aguarda o evento de carregamento se ainda não estiver disponível. O build continua a gerar `public/api-config.js` apenas para a origem da API.
 
 ## 5. Regras de apresentação por plano
 
@@ -175,9 +180,8 @@ A lista exacta de posições por plano deve ser consultada na propriedade `plans
 
 ### In-Page Push
 
-- Variável reservada: `VITE_ADCASH_ZONE_QUIZ_IN_PAGE_PUSH`.
 - Destino pretendido: Quiz de Sinais.
-- Não activar ainda: falta registar neste dossier a etiqueta oficial exacta gerada pelo painel para essa zona e validar o método de integração. Não adivinhar nomes de métodos.
+- Não activar ainda: falta o ID da zona e a etiqueta oficial exacta gerada no painel. Não adivinhar nomes de métodos.
 - In-Page Push é um formato diferente de Display e não substitui um banner 250×250.
 
 ### Interstitial — teste histórico, não usar no fluxo normal
@@ -193,11 +197,11 @@ O proprietário informou em 27/12/2026 que os espaços continuam sem anúncios v
 
 Executar esta sequência sem saltar etapas:
 
-1. **Confirmar configuração no Render:** serviço `estrada-jb`, ambiente de produção, `VITE_ADS_ENABLED` activo e os quatro valores de zona iguais aos IDs da tabela. Não revelar valores sensíveis (os IDs são públicos, mas não publicar quaisquer tokens).
-2. **Confirmar build:** consultar logs do build. `scripts/build-api-config.js` deve indicar publicidade activa e as quatro chaves correspondentes configuradas. O log indica nomes, não valores.
-3. **Confirmar ficheiro gerado em produção:** abrir `https://estrada-jb.onrender.com/public/api-config.js` e verificar `enabled: true` e os quatro IDs em `zones`. Este ficheiro contém apenas IDs de zona, não deve conter segredos.
+1. **Confirmar código publicado:** verificar se `public/ads/adcash.js` contém os seis IDs confirmados e `enabled: true`; o build já não depende de variáveis AdCash no Render.
+2. **Confirmar build:** consultar logs do build e confirmar que `public/api-config.js` é gerado para a origem da API, sem controlar a activação publicitária.
+3. **Confirmar biblioteca:** verificar o pedido a `https://www.acscdn.com/script/aclib.js`, resposta bem-sucedida e disponibilidade de `window.aclib.runBanner` e `window.aclib.runVideoSlider`.
 4. **Confirmar carregamento:** nas ferramentas de desenvolvimento do browser, verificar pedido a `https://www.acscdn.com/script/aclib.js`, resposta bem-sucedida, ausência de bloqueio por CSP/adblock/rede e existência de `window.aclib.runBanner`.
-5. **Confirmar posições:** entrar com utilizador/plano elegível, visitar cada página e verificar se os contentores `[data-adcash-slot]` são criados, têm o ID correcto e executam a chamada correspondente. Verificar consola e erros de JavaScript.
+5. **Confirmar posições:** entrar com utilizador/plano elegível, visitar cada página e verificar se os contentores `[data-adcash-slot]` são criados, têm o ID directo correcto e executam a chamada correspondente. Verificar consola e erros de JavaScript.
 6. **Confirmar resposta do fornecedor:** inspeccionar pedidos de rede posteriores à chamada `runBanner`, resposta do AdCash, iframe/criativo injectado e eventuais mensagens de zona sem campanha/sem preenchimento. Não concluir que é falta de campanha sem evidência.
 7. **Confirmar métricas:** verificar no painel AdCash se as zonas recebem impressões. Uma chamada sem criativo visível e uma impressão contabilizada não são necessariamente a mesma coisa.
 8. **Testar sem interferências:** repetir numa janela limpa, sem bloqueador de anúncios, sem cache antiga e com consentimento/configurações do browser que permitam scripts de terceiros. Não pedir ao proprietário para desactivar protecções globais sem explicar o teste temporário.
@@ -232,7 +236,7 @@ Começar por ler:
 5. `docs/publicidade/INVENTARIO-E-RESERVA-DOS-ESPACOS-PUBLICITARIOS.md`;
 6. os ficheiros técnicos listados na secção 4.
 
-Depois consultar o estado actual da `main`, os commits e os deployments. A tarefa imediata não é criar novas posições: é diagnosticar por que razão as quatro zonas Display ainda não mostram anúncios reais. Confirmar primeiro as variáveis de ambiente de produção e o ficheiro `public/api-config.js` gerado. Preservar a regra do proprietário: trabalhar directamente na `main`, sem branches nem PRs.
+Depois consultar o estado actual da `main`, os commits e os deployments. A integração passou a usar os IDs públicos directamente no código, sem variáveis AdCash no Render. Confirmar o CI, o build e a entrega real dos criativos; preservar a regra do proprietário de trabalhar directamente na `main`, sem branches nem PRs.
 
 **Estado a transportar para outra sessão:** quatro etiquetas oficiais e IDs documentados; integração Display presente no código; deployment Render anteriormente Live; entrega visual real ainda por confirmar e reportada como ausente pelo proprietário.
 
