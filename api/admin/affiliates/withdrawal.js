@@ -12,7 +12,7 @@ function iso(value) {
 module.exports = async function reviewAffiliateWithdrawal(req, res) {
   if (req.method !== "POST" && req.method !== "GET") { res.setHeader("Allow", "GET, POST"); return epay.json(res, 405, { error: "Método não permitido." }); }
   try {
-    await adminAuth.authenticatedOwner(req);
+    const owner = await adminAuth.authenticatedOwner(req);
     const db = epay.getDb();
     if (req.method === "GET") {
       const period = metrics.parsePeriod(req.query || {});
@@ -72,7 +72,7 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
     const body = req.body || {};
     const id = String(body.withdrawalId || "").trim();
     if (!id || id.length > 180) return epay.json(res, 400, { error: "Pedido de levantamento inválido." });
-    const result = await affiliates.reviewWithdrawal(db, id, String(body.action || ""), require("firebase-admin"));
+    const result = await affiliates.reviewWithdrawal(db, id, String(body.action || ""), require("firebase-admin"), { actorUid: owner.uid, paymentReference: body.paymentReference });
     return epay.json(res, 200, result);
   } catch (error) {
     console.error("Falha na revisão de levantamento afiliado:", error && error.message);
