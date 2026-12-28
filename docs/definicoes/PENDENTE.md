@@ -3,7 +3,7 @@
 Tarefas do módulo de definições. Protocolo geral em `INSTRUCOES.md`.
 
 ## DEF-008 — Integração, testes e auditoria final das definições
-- Estado: EM CURSO — implementação técnica actualizada na `main`; revisão jurídica e reconciliação final do inventário publicitário ainda pendentes.
+- Estado: PRIORIDADE ACTIVA — concluir integralmente a implementação funcional, auditoria de controlos e testes; revisão jurídica/factos externos ficam separados como dependências do proprietário.
 - Última actualização: 2026-12-25.
 - Ficheiros alterados: `public/definicoes/`, `public/ajuda/`, `public/afiliados/app.js`, `lib/feedback.js`, `api/admin/overview.js`, `server.js`, `app.js`, `firestore.rules`, `scripts/testar-definicoes.js`, `scripts/testar-feedback.js`, workflows e documentação.
 - Definições/Ajuda: corrigidas informações desactualizadas sobre autenticação, histórico, subscrições e pagamentos; o histórico local rejeita registos incompletos ou fora dos intervalos válidos, evitando notas/valores inválidos e `NaN`. Os atalhos para Ajuda, Planos, Termos, Privacidade e feedback têm destinos explícitos.
@@ -14,12 +14,18 @@ Tarefas do módulo de definições. Protocolo geral em `INSTRUCOES.md`.
 - Testes: «Validar definições» run 51845616532 SUCCESS, «Validar acompanhamento» run 51845616490 SUCCESS e «Validar integração Firebase» run 51845616452 SUCCESS no commit `8164f4cfa8725e04c58169131b8893dd43d79bf7`. Passaram sintaxe, navegação, inventário de 15 posições, feedback, configuração Vercel, UI/ledger/níveis/reversões/levantamentos de afiliados, finanças, scanner de valores inválidos e Authentication/Firestore nos emuladores.
 - Deploy Render: o frontend e backend estão a receber os commits mais recentes; confirmar ambos LIVE no commit final antes de marcar publicação concluída.
 
+### Trabalho técnico obrigatório — não deixar controlos sem função
+- Auditar todas as rotas e estados de Definições, Ajuda, Planos, Termos, Privacidade e feedback; enumerar cada botão, ligação, atalho, separador, select, toggle e formulário.
+- Confirmar que cada controlo executa uma acção concreta, tem destino válido, validação, feedback e tratamento de erro; remover ou desactivar com explicação os controlos que não possam funcionar, sem simular sucesso.
+- Verificar persistência de preferências, permissões, navegação de retorno, submissões reais ao backend, protecção contra duplo clique/replay e acessibilidade por teclado.
+- Criar/actualizar testes automatizados por fluxo e por controlo, incluindo sucesso, falha, sessão expirada, utilizador sem permissão e dados inválidos.
+
 ### Bloqueios e trabalho restante
 1. Concluir CI Firebase/emuladores no commit final e corrigir qualquer falha.
 2. Confirmar frontend e backend Render LIVE no mesmo commit final.
 3. Reconciliar as 15 posições Display com o código actual, a localização real, formato, elegibilidade e zona/provedor. A lista histórica não prova integração activa.
 4. Confirmar dados factuais de conservação, localização/transferência de dados, responsável e contactos; obter revisão jurídica e aprovação dos Termos/Privacidade antes de os tratar como finais.
-5. A validação visual global em telemóvel/computador será feita pelo proprietário depois de concluirmos o lote de implementação, conforme o método de trabalho acordado.
+5. A validação visual global em telemóvel/computador será feita pelo proprietário depois de concluirmos o lote de implementação. A revisão jurídica/aprovação e factos pessoais/legais que só o proprietário pode confirmar ficam como dependências externas; não devem impedir a conclusão dos restantes controlos e testes.
 
 ### Critérios de fecho
 - CI final aprovado, incluindo regras Firestore/emuladores e teste unitário do feedback.
