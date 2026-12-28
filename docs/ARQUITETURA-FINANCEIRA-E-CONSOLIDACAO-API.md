@@ -156,7 +156,7 @@ A consulta AdCash deve ser feita pelo servidor e não pelo browser. Os callbacks
 
 - Nenhuma funcionalidade ou URL existente foi perdida.
 - Todas as rotas antigas continuam a responder de forma compatível.
-- A contagem real de funções fica abaixo de 12, idealmente na meta 8–10, com margem para crescimento.
+- Não existe critério de contagem de funções Serverless para o backend Node do Render. A aceitação é baseada na preservação dos contratos HTTP, cobertura dos testes, segurança, idempotência, observabilidade e saúde do serviço.
 - CI final aprovado no commit exacto.
 - Deployment Production correspondente ao commit em estado `READY`.
 - Central Financeira apresenta dados reais identificados por origem, sem valores fictícios ou dupla contagem.
@@ -176,7 +176,7 @@ A consulta AdCash deve ser feita pelo servidor e não pelo browser. Os callbacks
 
 ## 9. Estado actual desta decisão
 
-Este documento regista o âmbito aprovado pelo proprietário para orientar a auditoria e implementação futuras. **Não representa implementação técnica, activação de fornecedores, publicação ou validação em produção.** A tarefa de consolidação de APIs e a Central Financeira devem ser abertas/geridas como trabalho pendente, com evidência em CI e Render antes de serem encerradas.
+Este documento regista o âmbito aprovado e a arquitectura-alvo. Parte da implementação já existe: dispatcher Node activo no Render, módulos API, integrações ePay e módulos/interfaces financeiras com testes automatizados. **Não representa, por si só, conclusão da auditoria integral, validação de todas as operações reais ou activação de fornecedores ainda não integrados.** As lacunas remanescentes devem ser fechadas com evidência de CI, Render e validação operacional.
 
 
 ## 10. Dashboards próprios dos fornecedores e área financeira do proprietário
@@ -286,7 +286,7 @@ As tarefas abaixo ficam registadas como trabalho futuro e não como implementaç
 - `server.js` é o dispatcher do serviço Node/Render. O dispatcher `server.js` é o ponto de entrada HTTP activo do backend Render e encaminha os módulos internos.
 - `vercel.json` não declara uma rota/dispatcher específico para `/api`; contém os rewrites de Firebase, documentos e, no fim, o fallback geral para `/index.html`.
 - `package.json` executa `node scripts/build-api-config.js`. Esse script gera `public/api-config.js` com a origem da API e a configuração AdCash; não cria nem consolida funções Serverless.
-- A equipa Render ligada ao projecto é Hobby. O deployment Production `dpl_87ybhvFzgrRaQq1dS6GYXLxKdcm4`, do commit `951e40fe8f3c2722c58c7417dc199d4bfadb35a8`, terminou em ERROR com a mensagem oficial: `No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan.`
+- A mensagem `No more than 12 Serverless Functions...` pertenceu a uma tentativa histórica de publicação na Vercel, não ao serviço Render. O backend Node actual está alojado no serviço Render `estrada-jb-api`; esse limite não se aplica ao runtime activo e não é critério de aceitação.
 
 ### Inventário dos pontos de entrada API
 
