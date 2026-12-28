@@ -13,7 +13,7 @@ const js = fs.readFileSync(path.join(base, "definicoes.js"), "utf8");
 const globalCss = fs.readFileSync(path.join(root, "styles.css"), "utf8");
 const appJs = fs.readFileSync(path.join(root, "app.js"), "utf8");
 
-const ids = ["personalizacao", "conta", "aprendizagem", "subscricao", "suporte", "sobre"];
+const ids = ["personalizacao", "conta", "aprendizagem", "subscricao", "publicidade", "suporte", "sobre"];
 for (const id of ids) {
   assert.match(html, new RegExp('id="' + id + '"'), "Falta a secção " + id);
   assert.match(html, new RegExp('href="#' + id + '"'), "Falta o atalho para " + id);
@@ -173,4 +173,4 @@ assert.ok(fs.existsSync(path.join(root, "public", "ajuda", "ajuda.js")));
 
 assert.match(css, /grid-template-columns:1fr/);
 
-console.log("DEF-001 a DEF-007 PASSOU: estrutura, temas, notificações, histórico, subscrição e destinos de ajuda.");
+console.log("DEF-001 a DEF-008 PASSOU: estrutura, temas, notificações, histórico, subscrição e destinos de ajuda.");
