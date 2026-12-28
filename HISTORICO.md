@@ -1320,3 +1320,7 @@
 - Neutralizado `public/well-known/assetlinks.json` para `[]` até receber a SHA-256 do certificado do APK definitivo. O Render já possui rewrite para publicar o caminho `/.well-known/assetlinks.json`.
 - Actualizados os registos GER-039/GER-049 e a estratégia Android para distinguir os dados históricos Vercel da configuração operacional actual.
 - Pendente do proprietário: gerar/assinar APK com Package ID `mz.estradajb.app`, fornecer apenas a SHA-256 pública e testar instalação no Android. A equipa poderá então gerar/publicar o assetlinks e validar o endpoint.
+
+## 2026-12-28 — GER-052 — AdCash sem bloquear o arranque
+- A etiqueta da biblioteca no `<head>` passou de `defer` para `async`; `adcash.js` aguarda a etiqueta pendente em vez de a remover e pedir outra vez.
+- Testes `testar-adcash-placements` e `testar-transicao-navegacao` OK. `testar-fluxo` já falhava antes desta alteração (`app.setAttribute` em falta no DOM simulado).

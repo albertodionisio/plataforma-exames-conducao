@@ -64,7 +64,7 @@ assert.ok(source.includes('trafficSignsHeader: "12607682"'));
 assert.ok(source.includes('roadCodeHeader: "12607690"'));
 assert.ok(source.includes('plansVideoSlider: "12606110"'));
 assert.ok(source.includes("enabled: true"), "as zonas confirmadas ficam activas directamente no código");
-assert.ok(index.includes('defer id="adcash-library"') && index.includes("https://www.acscdn.com/script/aclib.js"), "biblioteca carregada no head");
+assert.ok(index.includes('async id="adcash-library"') && index.includes("https://www.acscdn.com/script/aclib.js"), "biblioteca carregada no head");
 assert.ok(index.includes("public/ads/adcash.js") && index.includes("public/ads/adcash.css"));
 assert.ok(app.includes('adSlotHTML("catalogo-superior")') && app.includes('adSlotHTML("catalogo-inferior")'));
 assert.ok(app.includes("</div><div class='catalogo-anuncio-intervalo'>") && app.includes("if (n === 24)") && app.includes("anuncioIntermedio"), "o anúncio entre os Exames 24 e 25 fica fora da grelha de cartões");

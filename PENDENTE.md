@@ -238,4 +238,4 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Pronto quando: deployment Render final LIVE; CI final SUCCESS; validação visual autenticada em telemóvel e computador. A confirmação visual por captura real ainda não foi feita.
 
 ## GER-052 — AdCash: a biblioteca não pode bloquear o arranque
-- Estado: EM CURSO — Claude — 2026-12-28 22:20 +02:00 — ficheiros: `index.html`, `public/ads/adcash.js`, `scripts/testar-adcash-placements.js` — autorizado pelo proprietário nesta sessão (há reservas antigas sobre `index.html` e `scripts/`).
+- Estado: CONCLUÍDO no código — Claude — 2026-12-28 — ficheiros: `index.html`, `public/ads/adcash.js`, `scripts/testar-adcash-placements.js` — autorizado pelo proprietário nesta sessão (há reservas antigas sobre `index.html` e `scripts/`). Falta validar anúncios reais no telemóvel.

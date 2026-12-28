@@ -39,20 +39,31 @@
     if (window.aclib) return Promise.resolve(window.aclib);
     if (libraryPromise) return libraryPromise;
     libraryPromise = new Promise(function (resolve, reject) {
-      var previous = document.getElementById("adcash-library");
-      if (previous && previous.parentNode) previous.parentNode.removeChild(previous);
-      var script = document.createElement("script");
-      script.id = "adcash-library";
-      script.src = "https://www.acscdn.com/script/aclib.js";
-      script.async = true;
+      var script = document.getElementById("adcash-library");
+      // Uma etiqueta que já terminou sem disponibilizar aclib é substituída; a que ainda está a carregar é aguardada.
+      if (script && script.dataset && script.dataset.estado) {
+        script.parentNode.removeChild(script);
+        script = null;
+      }
+      var criar = !script;
+      if (criar) {
+        script = document.createElement("script");
+        script.id = "adcash-library";
+        script.src = "https://www.acscdn.com/script/aclib.js";
+        script.async = true;
+      }
+      function falhar(mensagem) {
+        if (script.parentNode) script.parentNode.removeChild(script);
+        reject(new Error(mensagem));
+      }
       script.addEventListener("load", function () {
         if (window.aclib) resolve(window.aclib);
-        else reject(new Error("A biblioteca AdCash carregou sem disponibilizar aclib."));
+        else falhar("A biblioteca AdCash carregou sem disponibilizar aclib.");
       }, { once: true });
       script.addEventListener("error", function () {
-        reject(new Error("Não foi possível carregar a biblioteca AdCash."));
+        falhar("Não foi possível carregar a biblioteca AdCash.");
       }, { once: true });
-      document.head.appendChild(script);
+      if (criar) document.head.appendChild(script);
     }).catch(function (error) {
       libraryPromise = null;
       throw error;
