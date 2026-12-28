@@ -348,9 +348,9 @@ O backend activo já utiliza um único processo Node no Render, iniciado por `np
 | Autenticação | 2 | Validações próprias e controlo de abuso |
 | Pagamentos ePay | 4 | Firebase ID token no checkout/estado; assinatura nos callbacks/webhooks |
 | Afiliados | 6 | Firebase ID token e isolamento por UID |
-| Administração/financeiro | 6 | Autorização administrativa no servidor |
+| Administração/financeiro (inclui operações administrativas de afiliados) | 7 | Autorização administrativa no servidor |
 | Sincronização | 2 | Firebase ID token, validação de payload e limites |
-| Administração/feedback | 2 | Autorização e validação específicas da operação |
+| Feedback (POST específico em overview) | 1 | Validação e autorização específicas da operação |
 | **Total** | **22** | **17 módulos internos** |
 
 A tabela agrupa as combinações por domínio funcional; a lista exacta método/URL e os destinos dos módulos permanecem definidos em `server.js` e verificados por `scripts/testar-render-router.js`.
