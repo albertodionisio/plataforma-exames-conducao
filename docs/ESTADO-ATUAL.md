@@ -1,3 +1,12 @@
+## Correcção de continuidade e publicação — 28/12/2026
+
+- A memória consolidada do projecto está agora em `docs/MEMORIA-PROJETO.md`; todas as sessões devem lê-la conforme a regra adicionada a `INSTRUCOES.md`.
+- Para FE-018, a confirmação Render mais recente disponível nesta consolidação é deployment `dep-dcp6mi02206s73bmlhsg`, commit `cb76ebfc77c19c9928f84a78cbb969f9cd1c5c62`, estado LIVE. Esta referência corrige a nota anterior desta secção que apontava para o deployment intermédio `dep-dcp07i6u5ums7383qurg` / commit `c882f2b`.
+- A publicação confirma que o código foi entregue ao frontend; não confirma a percepção visual final da transição, a autenticação real, pagamentos reais ou entrega de anúncios AdCash.
+- A memória central é um resumo navegável. As tarefas abertas/reservadas e os seus estados continuam a ser determinados pela versão actual dos ficheiros `PENDENTE.md`; não se deve copiar estados antigos da memória como se fossem actuais.
+
+---
+
 ## Adenda — FE-018: transição global e montagem coordenada de anúncios (28/12/2026)
 
 - `app.js` mantém o encaminhamento das rotas, agora separado entre `renderizarRota()` e o coordenador global `rota()`. A navegação renderiza imediatamente a rota de destino, sem temporizador de saída, barra de progresso ou estado de espera. Apenas após a renderização aplica um fade discreto de 140 ms; a primeira renderização é imediata e `prefers-reduced-motion` elimina a animação.
