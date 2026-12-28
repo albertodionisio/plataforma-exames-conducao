@@ -23,12 +23,12 @@ As etiquetas Display abaixo foram copiadas dos códigos Standard gerados pelo pa
 
 | Posição funcional | Zone ID | Formato | Variável de ambiente no build |
 |---|---:|---:|---|
-| Sinais de Trânsito — cabeçalho | `12607682` | 468×60 | `VITE_ADCASH_ZONE_SINAIS_TRANSITO_468X60` |
-| Código da Estrada — cabeçalho | `12607690` | 468×60 | `VITE_ADCASH_ZONE_CODIGO_ESTRADA_468X60` |
-| Quiz de Sinais — abaixo da configuração | `12605690` | 336×280 | `VITE_ADCASH_ZONE_QUIZ_CONFIGURACAO_336X280` |
-| Catálogo de Exames — posição inferior | `12605718` | 336×280 | `VITE_ADCASH_ZONE_CATALOGO_INFERIOR_336X280` |
-| Catálogo de Exames — entre Exames 25 e 26 | `12606070` | 300×100 | `VITE_ADCASH_ZONE_CATALOGO_MEIO_300X100` |
-| Planos — última posição abaixo de todos os cartões/conteúdos | `12606110` | Video Slider | `VITE_ADCASH_ZONE_PLANOS_VIDEO_SLIDER` |
+| Sinais de Trânsito — cabeçalho | `12607682` | 468×60 | ID directo em `public/ads/adcash.js` |
+| Código da Estrada — cabeçalho | `12607690` | 468×60 | ID directo em `public/ads/adcash.js` |
+| Quiz de Sinais — abaixo da configuração | `12605690` | 336×280 | ID directo em `public/ads/adcash.js` |
+| Catálogo de Exames — posição inferior | `12605718` | 336×280 | ID directo em `public/ads/adcash.js` |
+| Catálogo de Exames — entre Exames 25 e 26 | `12606070` | 300×100 | ID directo em `public/ads/adcash.js` |
+| Planos — última posição abaixo de todos os cartões/conteúdos | `12606110` | Video Slider | ID directo em `public/ads/adcash.js` |
 
 ### Etiquetas Standard exactas
 
