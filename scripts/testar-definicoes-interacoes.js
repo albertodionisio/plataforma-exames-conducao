@@ -45,6 +45,10 @@ assert.match(settingsJs, /desactivarNotificacoes\.addEventListener\("click"/);
 assert.match(settingsJs, /testarNotificacao\.addEventListener\("click"/);
 assert.match(settingsJs, /localStorage\.setItem\(CHAVE_TEMA/);
 assert.match(settingsJs, /localStorage\.setItem\(CHAVE_NOTIFICACOES/);
+assert.match(settingsJs, /auth\.onAuthStateChanged/);
+assert.match(settingsJs, /collection\("subscriptions"\)/);
+assert.match(settingsJs, /Plano activo/);
+assert.match(settingsJs, /Plano em período de tolerância/);
 assert.match(settingsHtml, /Perguntas guardadas/);
 assert.match(settingsHtml, /Ainda não existe uma função para guardar perguntas/);
 
@@ -80,6 +84,8 @@ assert.match(plansJs, /verificarRetornoPagamento/);
 assert.match(plansJs, /subscriptionActivated === true/);
 
 assert.match(helpHtml, /A aplicação e a API são alojadas no Render\./);
+assert.match(read("config.js"), /authDomain: "plataforma-exames-conducao\.firebaseapp\.com"/);
+assert.doesNotMatch(read("config.js") + app, /vercel\.app|vercel\.json/i);
 assert.doesNotMatch(helpHtml, /alojadas no Render e\/ou Vercel/i);
 assert.match(read("render.yaml"), /name: estrada-jb/);
 assert.match(read("render.yaml"), /source: \/__\/auth\/\*/);
