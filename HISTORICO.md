@@ -1272,3 +1272,12 @@
 - Publicação Render confirmada na verificação anterior: deployment `dep-dcp6mi02206s73bmlhsg`, commit `cb76ebfc77c19c9928f84a78cbb969f9cd1c5c62`, estado LIVE. Isto confirma publicação, não a validação visual final nem a entrega efectiva de anúncios AdCash.
 - Este registo é uma consolidação documental. Não declara concluídas as tarefas que permanecem em `PENDENTE.md`, nem substitui a verificação actual de CI/Render.
 - Commits desta consolidação: memória central `a0ea5519b6e509f8e50cdfe5c6b6afdd74c1e511`; instruções de continuidade `b1710e0a852a0077ac27e391043abac5e310b5fc`.
+
+
+## 2026-12-28 — Memória contínua — fotografia geral, pendências e critérios de conclusão
+
+- O proprietário determinou que a memória deve reflectir sempre o estado actual geral do projecto, o que falta para terminar e lançar, fases, dependências, testes e publicação — não apenas guardar decisões históricas.
+- Actualizados `docs/MEMORIA-PROJETO.md` e `docs/ESTADO-ATUAL.md` com fotografia datada de 28/12/2026: índice automático com 38 tarefas pendentes; fases activas/concluídas; áreas por terminar; critérios finais de conclusão; Render frontend e backend LIVE no commit `8757db8`; `Validar acompanhamento` SUCCESS e `Validar integração Firebase` ainda IN_PROGRESS na consulta.
+- Actualizado `INSTRUCOES.md` para obrigar todas as sessões a verificar o estado no início e no fim, com data/hora, pendências, evidências, CI e Render. Actualizado `PENDENTE.md` para alinhar FE-018 com os deployments Render verificados.
+- A fotografia é explicitamente datada e não deve ser apresentada como estado em tempo real. A próxima sessão deve consultar novamente as fontes oficiais e actualizar o snapshot se necessário.
+- Commits: memória `81e4174a0bab228cf6c77e6dbff85b32a56232fc`; estado actual `d1fb960b6c56c2e7e4982c65c54f87f1e17f85eb`; instruções `7a03f153987bed7dac53777194b03b27bc0bc1ae`; pendências `b6701e53d16a1ab2347411a3007b73decf8d2f69`.
