@@ -1,3 +1,13 @@
+## 2026-12-28 — ARQ-001 — Arquitectura e Central Financeira — IMPLEMENTAÇÃO E VALIDAÇÃO AUTOMÁTICA CONCLUÍDAS
+
+- Consolidado o backend Node no Render através do dispatcher `server.js`; os 17 módulos API estão ligados por 22 combinações método/rota, sem duplicação ou módulo ausente detectado na auditoria.
+- CI «Validar router Render» run [52315191544](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52315191544) SUCCESS: rotas, corpo bruto, CORS, limite JSON e `/healthz`; validação HTTP das rotas protegidas sem token confirmou respostas 401.
+- CI financeiro/ePay run [52315184475](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52315184475) SUCCESS: autorização administrativa, cálculos/ledger, dashboards, sincronização ePay, idempotência, estados terminais/reversões e emuladores.
+- Frontend e backend Render foram confirmados LIVE no commit `9a04518de89910f3215c9a5f6bc7fae688235e79`.
+- Os mocks dos testes foram alinhados com os endpoints Render; não foram alterados segredos/credenciais nem efectuadas compras, reembolsos ou transferências reais.
+- Limite residual: o proprietário ainda pode efectuar validação visual autenticada da Central Financeira e, se autorizar, uma transacção ePay real controlada para verificar callback/reconciliação. Esta validação não mantém ARQ-001 como frente de desenvolvimento activa.
+- PawaPay não foi activada; a arquitectura de payouts permanece desacoplada para futura credencial/fornecedor.
+
 ## 2026-12-25 — INF-001 — Integração do router e publicação no Render — CONCLUÍDA
 
 - O backend Node do Render passou a encaminhar as APIs já existentes no repositório: autenticação, pagamentos, sincronização, afiliados e administração. Os 17 módulos JavaScript em `api/` foram conferidos contra o mapa de rotas de `server.js`; as nove combinações de método/rota dos seis módulos de afiliados estão incluídas.
