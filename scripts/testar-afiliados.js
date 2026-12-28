@@ -145,6 +145,14 @@ async function main() {
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin, { actorUid: "owner", paymentReference: "MPESA-20261228-001" })).status, "paid");
   const paidAgain = await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin, { actorUid: "owner", paymentReference: "MPESA-20261228-001" });
   assert.equal(paidAgain.duplicate, true, "repetir a confirmação com a mesma referência deve ser idempotente");
+  const secondApproved = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
+    amount: "225", method: "emola", phone: "+258861234567", idempotencyKey: "withdrawal-test-key-005"
+  }, admin);
+  await affiliates.reviewWithdrawal(payoutDb, secondApproved.id, "approve", admin, { actorUid: "owner" });
+  const reusedPaymentReference = await affiliates.reviewWithdrawal(payoutDb, secondApproved.id, "paid", admin, {
+    actorUid: "owner", paymentReference: "MPESA-20261228-001"
+  }).then(() => false, error => error.status === 409);
+  assert.equal(reusedPaymentReference, true, "uma referência não pode liquidar dois levantamentos diferentes");
 
   const concurrentDb = new FakeDb();
   concurrentDb.seed("affiliates", "concurrentOwner", { uid: "concurrentOwner", tier: 1, paidReferrals: 0, balanceCents: 22500, totalEarnedCents: 22500 });
