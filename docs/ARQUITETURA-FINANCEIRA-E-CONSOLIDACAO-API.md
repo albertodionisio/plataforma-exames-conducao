@@ -335,3 +335,36 @@ As tarefas abaixo ficam registadas como trabalho futuro e não como implementaç
 - Excepções: apenas serviços externos que o proprietário escolheu para funções próprias, como GitHub Actions, Firebase, ePay e AdCash; isto não altera a regra de que o alojamento e a infraestrutura da aplicação são Render.
 
 Esta regra aplica-se a todas as sessões, instruções, documentação, código, workflows e decisões técnicas do repositório.
+
+
+## 13. Auditoria de rotas, testes e estado operacional — 28/12/2026
+
+### Resultado do inventário
+
+O backend activo já utiliza um único processo Node no Render, iniciado por `npm start` → `node server.js`. O dispatcher encaminha 22 combinações método/rota para 17 módulos internos em `api/`. A verificação estática confirma que não há módulos API sem entrada no dispatcher, nem entradas duplicadas ou ficheiros ausentes. Não foi necessário alterar a arquitectura de execução nem mover os controladores para outra estrutura.
+
+| Domínio | Combinações método/rota | Protecção principal |
+|---|---:|---|
+| Autenticação | 2 | Validações próprias e controlo de abuso |
+| Pagamentos ePay | 4 | Firebase ID token no checkout/estado; assinatura nos callbacks/webhooks |
+| Afiliados | 6 | Firebase ID token e isolamento por UID |
+| Administração/financeiro | 6 | Autorização administrativa no servidor |
+| Sincronização | 2 | Firebase ID token, validação de payload e limites |
+| Administração/feedback | 2 | Autorização e validação específicas da operação |
+| **Total** | **22** | **17 módulos internos** |
+
+A tabela agrupa as combinações por domínio funcional; a lista exacta método/URL e os destinos dos módulos permanecem definidos em `server.js` e verificados por `scripts/testar-render-router.js`.
+
+### Evidência automatizada
+
+- GitHub Actions `Validar router Render`, run 28 (`52315191544`), SUCCESS no commit `037be3759ea27f10c0cbd4e2b51c686195ba4969`: 22 combinações, 17 módulos, corpo bruto de callback/webhook/sincronização, CORS, limite JSON de 32 KiB e health check.
+- Smoke test HTTP do mesmo run: `/healthz` respondeu com serviço esperado; CORS aceitou a origem oficial Render e rejeitou origem não autorizada; as 18 rotas protegidas verificadas devolveram 401 sem token.
+- GitHub Actions `Validar integração Firebase`, run 4191 (`52315184475`), SUCCESS no commit `5fa8a2ac9d0df721e9c54d41f2b7330a5d5999ee`: testes financeiros, dashboards, ePay, idempotência/retries, estados de pagamento, reversões, sincronização, autenticação e regras Firestore/emuladores.
+- A auditoria das variáveis Render confirmou a presença dos nomes necessários à API, Firebase, ePay, AdCash Reporting, CORS e autorização do proprietário. Os valores secretos não foram consultados nem apresentados.
+- As alterações de código de teste foram publicadas na `main`; o deployment Render do commit de código `5fa8a2a` ficou LIVE nos dois serviços. O commit documental posterior segue o auto-deploy normal do Render.
+
+### Limites da validação
+
+Os testes de checkout e sincronização usam mocks/emuladores e não criam cobranças reais. O smoke test HTTP confirma que as rotas protegidas recusam pedidos sem autenticação, não substitui uma sessão de proprietário. A confirmação do callback e da reconciliação com uma transacção real, bem como a revisão visual autenticada da Central Financeira, ficam reservadas ao proprietário. Não activar PawaPay nem executar pagamentos/levantamentos reais como parte da auditoria estrutural.
+
+**Estado ARQ-001:** implementação estrutural e testes automáticos concluídos; validação operacional do proprietário pendente. Render permanece a única plataforma de alojamento e runtime.
