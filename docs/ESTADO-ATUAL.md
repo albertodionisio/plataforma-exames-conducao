@@ -6,7 +6,7 @@
 - **ARQ-001:** arquitectura/Central Financeira implementadas e validadas automaticamente; removida da lista activa e arquivada.
 - **GER-048 / ePay / Afiliados:** implementação técnica e testes automatizados concluídos. CI Firebase run [52327789721](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327789721) SUCCESS. Permanecem validação autenticada ePay real do proprietário e, para payouts, credencial do fornecedor e eventual adaptação à API escolhida. Nenhuma transferência real executada.
 - **DEF-008:** implementação funcional concluída. Consulta autenticada da subscrição em Firestore; tema e notificações funcionais; histórico validado; Ajuda/FAQ; feedback autenticado, consentido, com bloqueio de duplo envio; resumo dinâmico dos planos e checkout ePay; Termos/Privacidade em rascunho; OAuth e proxy Firebase alinhados com Render. «Validar definições» run [52327250210](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327250210), «Validar integração Firebase» run [52327789721](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327789721) e «Validar acompanhamento» run [52327789724](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52327789724) SUCCESS.
-- **Próxima frente:** GER-039 / GER-049 — Android e validação final.
+- **Próxima frente:** GER-039 / GER-049 — Android e validação final. O guia PWABuilder foi alinhado com Render e `mz.estradajb.app`; a associação digital antiga foi neutralizada por incompatibilidade de Package ID.
 - **Publicidade FE-018 / FIN-003 / PUB-003 / GER-051:** ADIADA por decisão do proprietário, não cancelada e fora da sequência imediata. Preservar código e inventário.
 - **Dependências DEF-008:** confirmar que `estrada-jb.onrender.com` está autorizado em Firebase Authentication; confirmar factos legais e obter revisão/aprovação dos documentos; validação visual global do proprietário no lote final.
 - **Inventário publicitário:** 15 posições apresentadas apenas como histórico/reserva; nenhuma alegação de criativo activo. A reconciliação técnica pertence ao bloco 3 adiado.
@@ -488,3 +488,11 @@ Não foram alterados segredos, variáveis privadas, credenciais ePay, Firebase, 
 - Sequência: GER-048/ePay/Afiliados → DEF-008 integral → publicidade/navegação (adiada) → Android/validação final.
 - Em DEF-008, nenhum controlo interactivo pode ficar sem função concreta; todos devem ter destino/acção, validação, feedback e teste. A revisão jurídica/factos externos não bloqueia o restante trabalho técnico.
 - Nos levantamentos, concluir a lógica interna e deixar apenas a credencial do fornecedor e a adaptação específica à API externa como dependências.
+
+
+## Adenda GER-039 / GER-049 — auditoria de continuidade Android (28/12/2026)
+
+- O guia de geração do APK usa agora exclusivamente `https://estrada-jb.onrender.com` e o Package ID aprovado `mz.estradajb.app`.
+- A impressão digital existente no relatório do pacote de 14/12 pertence ao Package ID antigo `app.vercel.plataforma_exames_conducao.twa`; não é válida para o Package ID aprovado. O ficheiro público `public/well-known/assetlinks.json` foi colocado em `[]` até existir o certificado correcto.
+- `render.yaml` já encaminha `/.well-known/assetlinks.json` para esse ficheiro. A confirmação final requer a SHA-256 do APK assinado e verificação HTTP do endpoint.
+- GER-049: os três SDKs Firebase são servidos pelo proxy same-origin definido no Render e incluídos no shell do Service Worker. Os testes automatizados confirmam código/emuladores, mas não substituem o teste do APK instalado.
