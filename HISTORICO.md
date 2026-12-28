@@ -1261,3 +1261,14 @@
 - Preços, duração, benefícios, permissões, checkout e regras de subscrição não foram alterados. Não foram feitas alterações ao dashboard AdCash.
 - O teste `scripts/testar-fluxo.js` recebeu um DOM simulado mínimo e verificações do novo CSS. A primeira execução revelou ausência de `document.createElement` no mock; o mock foi corrigido e a repetição confirmou o passo «Testar fluxo completo dos exames» como SUCCESS.
 - Estado na última verificação: deployment do commit de código `458ad57` em build; workflows gerais ainda em execução. A validação visual autenticada permanece pendente.
+
+
+## 2026-12-28 — FE-018 — transição de navegação discreta e memória central — REGISTO CONSOLIDADO
+
+- O proprietário pediu uma memória persistente no próprio GitHub que permita a qualquer sessão saber o que o projecto é, o que foi decidido, o que já foi feito, o que está em curso e o que falta, sem depender do histórico da conversa.
+- Criado `docs/MEMORIA-PROJETO.md` como memória central de continuidade. Reúne objectivo, regras de trabalho, decisões de produto, exames/Quiz, autenticação, ePay, afiliados, administração, banners, AdCash, Render, trabalho recente FE-018, limites de validação e mapa dos documentos especializados.
+- Actualizado `INSTRUCOES.md` para obrigar todas as sessões a ler e manter a memória central. A memória não substitui os registos detalhados: `PENDENTE.md` continua a indicar o que falta, `HISTORICO.md` o que foi feito, `REGRAS.md` as decisões de negócio e `docs/ESTADO-ATUAL.md` o estado técnico/operacional.
+- A transição FE-018 mantém a rota de destino imediata, sem atraso, barra de progresso ou estado de espera, com fade discreto de 140 ms após renderização e respeito por `prefers-reduced-motion`. Implementação: `19cd218e35931cbfda4f07799717edf6b3051e8e`; teste: `cd4bd45dd61f17c6807b014e873c3f897539b6c1`.
+- Publicação Render confirmada na verificação anterior: deployment `dep-dcp6mi02206s73bmlhsg`, commit `cb76ebfc77c19c9928f84a78cbb969f9cd1c5c62`, estado LIVE. Isto confirma publicação, não a validação visual final nem a entrega efectiva de anúncios AdCash.
+- Este registo é uma consolidação documental. Não declara concluídas as tarefas que permanecem em `PENDENTE.md`, nem substitui a verificação actual de CI/Render.
+- Commits desta consolidação: memória central `a0ea5519b6e509f8e50cdfe5c6b6afdd74c1e511`; instruções de continuidade `b1710e0a852a0077ac27e391043abac5e310b5fc`.
