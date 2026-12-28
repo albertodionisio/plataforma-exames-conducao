@@ -31,7 +31,7 @@ html[data-theme="dark"] .introducao,html[data-theme="dark"] footer{color:var(--c
 
 .feedback-form{display:grid;gap:12px;max-width:760px;margin-top:18px}
 .feedback-form label{font-weight:600}
-.feedback-form select,.feedback-form textarea{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--linha,#d9deea);border-radius:10px;background:var(--cartao,#fff);color:inherit;font:inherit}
+.feedback-form select,.feedback-form textarea{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--linha,#d9deea);border-radius:10px;background:var(--branco,#fff);color:inherit;font:inherit}
 .feedback-form textarea{resize:vertical;min-height:130px}
 .feedback-form .feedback-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400;line-height:1.5}
 .feedback-form .feedback-consent input{margin-top:4px}
