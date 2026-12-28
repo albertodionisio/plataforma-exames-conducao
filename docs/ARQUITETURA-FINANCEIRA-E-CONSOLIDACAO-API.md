@@ -284,3 +284,45 @@ As tarefas abaixo ficam registadas como trabalho futuro e não como implementaç
 - Não remover APIs, páginas, segurança ou funcionalidades para caber no limite. Consolidar pontos de entrada, mantendo controladores e serviços modulares.
 - Não adicionar uma função Serverless por fornecedor/dashboard. Dashboards web podem partilhar o dispatcher administrativo; ePay, AdCash e PawaPay devem usar adaptadores internos próprios.
 - Só declarar uma integração activa quando existir acesso válido, implementação, testes e confirmação real de resposta do fornecedor.
+
+## 12. Auditoria técnica inicial — ARQ-001A (28/12/2026)
+
+### Evidência consultada na main
+
+- O repositório contém **17 ficheiros JavaScript em `api/`**, distribuídos por administração, afiliados, autenticação, pagamentos e sincronização. São os pontos de entrada que a Vercel pode detectar como funções; a contagem exacta do artefacto de build não foi exposta pelo log disponível.
+- O dispatcher `server.js` declara **22 combinações de método e rota**, encaminhadas para esses 17 módulos. O teste `scripts/testar-render-router.js` verifica as 22 combinações, a existência dos módulos, CORS, corpo bruto, limite de 32 KiB e `/healthz`.
+- `server.js` é o dispatcher do serviço Node/Render. A sua existência não consolida, por si só, os pontos de entrada detectados pela Vercel.
+- `vercel.json` não declara uma rota/dispatcher específico para `/api`; contém os rewrites de Firebase, documentos e, no fim, o fallback geral para `/index.html`.
+- `package.json` executa `node scripts/build-api-config.js`. Esse script gera `public/api-config.js` com a origem da API e a configuração AdCash; não cria nem consolida funções Serverless.
+- A equipa Vercel ligada ao projecto é Hobby. O deployment Production `dpl_87ybhvFzgrRaQq1dS6GYXLxKdcm4`, do commit `951e40fe8f3c2722c58c7417dc199d4bfadb35a8`, terminou em ERROR com a mensagem oficial: `No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan.`
+
+### Inventário dos pontos de entrada API
+
+1. `api/admin/affiliates/reverse.js`
+2. `api/admin/affiliates/withdrawal.js`
+3. `api/admin/analytics.js`
+4. `api/admin/epay-sync.js`
+5. `api/admin/list.js`
+6. `api/admin/overview.js`
+7. `api/affiliates/attribute.js`
+8. `api/affiliates/dashboard.js`
+9. `api/affiliates/profile.js`
+10. `api/affiliates/withdrawal.js`
+11. `api/auth/email-check.js`
+12. `api/auth/phone.js`
+13. `api/payments/callback.js`
+14. `api/payments/create.js`
+15. `api/payments/status.js`
+16. `api/payments/webhook.js`
+17. `api/sync/state.js`
+
+### Decisões antes da consolidação
+
+- Não remover nem alterar os contratos públicos das 22 combinações método/rota.
+- Manter os módulos de negócio como módulos internos fora da pasta de entrada Serverless; criar um único ponto de entrada Vercel catch-all apenas depois de mapear imports, exports, dependências e formatos de resposta.
+- Preservar separadamente o dispatcher Render, CORS, health check, limite de corpo e leitura de corpo bruto em callback, webhook e sincronização.
+- Verificar que a leitura do corpo bruto e a validação de assinatura ePay continuam intactas após a mudança.
+- Não activar PawaPay, não alterar credenciais Live, não fazer pagamentos/transferências e não alterar planos ou preços.
+- A consolidação só será considerada válida após testes de regressão de todas as rotas/métodos e deployment Production READY no plano Hobby.
+
+**Estado:** auditoria estrutural inicial concluída; análise de dependências e desenho de dispatcher ainda por fazer. Não houve alteração de handlers nem activação de integrações externas nesta etapa.
