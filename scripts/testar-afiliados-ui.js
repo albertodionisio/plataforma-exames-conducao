@@ -85,6 +85,7 @@ assert.doesNotMatch(panel, /collection\(["']affiliate_/);
 assert.match(adminPage, /src="admin\.js"/);
 assert.match(admin, /\/api\/admin\/affiliates\/withdrawal/);
 assert.match(admin, /Marcar como pago/);
+assert.match(admin, /admin\.js\?v=withdrawal-proof-20261228/, "o painel administrativo deve carregar a versão com referência obrigatória");
 assert.match(admin, /Referência da transferência M-Pesa\/e-Mola já efectuada/, "o proprietário deve registar a referência antes de fechar o pagamento");
 assert.match(admin, /affiliateSummary/);
 assert.match(admin, /Perfis e progressão dos afiliados/);
