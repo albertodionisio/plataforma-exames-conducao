@@ -157,12 +157,15 @@ Pendências operacionais conhecidas na última consolidação:
 | `docs/firebase/` | Autenticação, segurança, sincronização e integração Firebase |
 | `docs/anexos/` | Evidências visuais e anexos de decisões/integrações |
 
-## 10. Decisão de sequência operacional — 28/12/2026
+## 10. Estado e sequência operacional — 28/12/2026
 
-- ARQ-001: implementação e validações automáticas concluídas; retirada da sequência activa. A validação operacional residual do proprietário fica para o lote final.
-- Ordem acordada: GER-048/ePay/Afiliados → DEF-008 integral → FE-018/FIN-003/PUB-003/GER-051 (adiada) → GER-039/GER-049 e validação final Android.
-- DEF-008: todos os botões, ligações, atalhos, opções, controlos e formulários devem executar funções concretas, com validação, persistência quando aplicável, feedback e tratamento de erros. Não deixar elementos decorativos accionáveis.
+- ARQ-001: implementação e validações automáticas concluídas; retirada da sequência activa.
+- GER-048/ePay/Afiliados: implementação técnica e testes automatizados concluídos; validação ePay real fica para o proprietário; payouts aguardam credencial do fornecedor e eventual adaptação à API escolhida.
+- DEF-008: implementação funcional concluída e publicada no Render; todos os botões, ligações, atalhos, formulários e estados têm acções/destinos reais ou indisponibilidade explícita. CI de definições, Firebase/emuladores e acompanhamento aprovados. Permanecem confirmação factual/aprovação jurídica, domínio Render autorizado em Firebase Auth e validação visual global do proprietário.
+- Próxima frente: GER-039/GER-049 — Android e validação final.
+- FE-018/FIN-003/PUB-003/GER-051 — publicidade e navegação adiadas, não canceladas; não retomar sem nova decisão do proprietário.
 - Levantamentos: toda a lógica, programação, segurança, gestão e testes internos devem ficar concluídos; apenas credencial do fornecedor e adaptação à API escolhida ficam em aberto.
+
 
 ## 11. Regra de actualização contínua
 
