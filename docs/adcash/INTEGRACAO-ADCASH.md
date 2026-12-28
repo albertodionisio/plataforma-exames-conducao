@@ -235,3 +235,8 @@ Começar por ler:
 Depois consultar o estado actual da `main`, os commits e os deployments. A tarefa imediata não é criar novas posições: é diagnosticar por que razão as quatro zonas Display ainda não mostram anúncios reais. Confirmar primeiro as variáveis de ambiente de produção e o ficheiro `public/api-config.js` gerado. Preservar a regra do proprietário: trabalhar directamente na `main`, sem branches nem PRs.
 
 **Estado a transportar para outra sessão:** quatro etiquetas oficiais e IDs documentados; integração Display presente no código; deployment Render anteriormente Live; entrega visual real ainda por confirmar e reportada como ausente pelo proprietário.
+
+
+## Regra de alojamento do projecto
+
+O frontend e o backend ESTRADA-JB são publicados exclusivamente no Render. O frontend está no Static Site `estrada-jb` e o backend no Web Service `estrada-jb-api`. Configurar variáveis `VITE_*` no ambiente de build do Static Site Render e o token privado `ADCASH_REPORTING_API_TOKEN` apenas no ambiente do backend Render. Não usar Vercel como backup, ambiente de build ou destino de API.
