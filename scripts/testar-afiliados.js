@@ -142,6 +142,20 @@ async function main() {
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "approve", admin)).status, "approved");
   assert.equal((await affiliates.reviewWithdrawal(payoutDb, approved.id, "paid", admin)).status, "paid");
 
+  const concurrentDb = new FakeDb();
+  concurrentDb.seed("affiliates", "concurrentOwner", { uid: "concurrentOwner", tier: 1, paidReferrals: 0, balanceCents: 22500, totalEarnedCents: 22500 });
+  const concurrent = await Promise.all([
+    affiliates.requestWithdrawal(concurrentDb, "concurrentOwner", {
+      amount: "225", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-concurrent-001"
+    }, admin),
+    affiliates.requestWithdrawal(concurrentDb, "concurrentOwner", {
+      amount: "225", method: "mpesa", phone: "841234567", idempotencyKey: "withdrawal-concurrent-001"
+    }, admin)
+  ]);
+  assert.equal(concurrent[0].id, concurrent[1].id, "pedidos simultâneos idênticos devem convergir para um único levantamento");
+  assert.equal(concurrentDb.read("affiliates", "concurrentOwner").balanceCents, 0,
+    "pedidos simultâneos não podem descontar o mesmo saldo duas vezes");
+
   const blockedDb = new FakeDb();
   blockedDb.seed("affiliates", "blockedOwner", { uid: "blockedOwner", tier: 1, paidReferrals: 1, balanceCents: 50000, totalEarnedCents: 50000 });
   const blockedRequest = await affiliates.requestWithdrawal(blockedDb, "blockedOwner", {
