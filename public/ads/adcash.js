@@ -1,6 +1,6 @@
 (function (window, document) {
   "use strict";
-  var config = window.ESTRADA_ADS_CONFIG || { enabled: false, zones: {} };
+  var config = { enabled: true, zones: { catalogTop: "", quizSigns: "", catalogBottom336: "12605718", catalogMiddle300x100: "12606070", quizConfig336: "12605690", trafficSignsHeader: "12607682", roadCodeHeader: "12607690", quizBottom250: "", quizInPagePush: "", plansVideoSlider: "12606110" } };
   var slots = {
     "catalogo-superior": { zone: "catalogTop", width: 728, height: 90, plans: ["free", "weekly_basic", "weekly_full", "monthly_basic"] },
     "quiz-sinais-superior": { zone: "quizSigns", width: 728, height: 90, plans: ["free", "weekly_basic", "weekly_full", "monthly_basic"] },
@@ -39,15 +39,21 @@
     if (window.aclib) return Promise.resolve(window.aclib);
     if (libraryPromise) return libraryPromise;
     libraryPromise = new Promise(function (resolve, reject) {
-      var script = document.createElement("script");
-      script.src = "https://www.acscdn.com/script/aclib.js";
-      script.async = true;
-      script.onload = function () {
+      var script = document.getElementById("adcash-library");
+      if (!script) {
+        script = document.createElement("script");
+        script.id = "adcash-library";
+        script.src = "https://www.acscdn.com/script/aclib.js";
+        script.async = true;
+        document.head.appendChild(script);
+      }
+      script.addEventListener("load", function () {
         if (window.aclib) resolve(window.aclib);
         else reject(new Error("A biblioteca AdCash carregou sem disponibilizar aclib."));
-      };
-      script.onerror = function () { reject(new Error("Não foi possível carregar a biblioteca AdCash.")); };
-      document.head.appendChild(script);
+      }, { once: true });
+      script.addEventListener("error", function () {
+        reject(new Error("Não foi possível carregar a biblioteca AdCash."));
+      }, { once: true });
     }).catch(function (error) {
       libraryPromise = null;
       throw error;
