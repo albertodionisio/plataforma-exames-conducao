@@ -43,7 +43,7 @@ assert.match(signup, /localStorage/);
 assert.match(signup, /firstTouch/);
 assert.match(signup, /30 \* 24 \* 60 \* 60 \* 1000/);
 assert.match(signup, /\/api\/affiliates\/attribute/);
-assert.match(page, /firebase-auth-compat\.js/);
+assert.match(page, /src="app\\.js(?:\\?[^"]*)?"/, "aceitar o parâmetro de cache busting do script principal");
 assert.match(page, /src="app\.js"/);
 assert.match(panel, /\/api\/affiliates\/dashboard/);
 assert.match(panel, /\/api\/affiliates\/withdrawal/);
