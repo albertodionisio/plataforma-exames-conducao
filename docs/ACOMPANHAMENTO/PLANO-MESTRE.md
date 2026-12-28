@@ -194,11 +194,11 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 **Objectivo:** empacotar a versão Web estabilizada como aplicação Android instalável e testável.
 
 ### Etapa 5.2 — Implementar a experiência Android
-**Estado: AGUARDA O PROPRIETÁRIO (GER-039) — falta apenas compilar/gerar o APK e fornecer a SHA-256; assetlinks será gerado pela equipa após receber a impressão digital**
+**Estado: preparação técnica actualizada; aguarda APK assinado e SHA-256 do proprietário (GER-039).** O guia e o destino estão alinhados com Render; o `assetlinks.json` permanece vazio até receber o certificado correspondente ao Package ID aprovado.
 
-- Criar pacote Android com identidade ESTRADA-JB, ícone, ecrã inicial e navegação adequados.
-- Implementar selector de orientação Automático/Vertical/Horizontal, guardando preferência, conforme melhoria futura já decidida.
-- Garantir abertura de documentos, imagens, autenticação e checkout compatíveis com Android.
+- Gerar pacote TWA assinado a partir de `https://estrada-jb.onrender.com`, com Package ID `mz.estradajb.app`, identidade ESTRADA-JB e ícones do manifesto.
+- Manter orientação `any`, para seguir a orientação do dispositivo, conforme decisão aprovada.
+- Garantir abertura de documentos, imagens e autenticação Firebase; testar a navegação para checkout sem executar pagamentos reais.
 - **Critério de saída:** APK instalável sem erros e com fluxos principais funcionais.
 
 ### Etapa 5.3 — Testar instalação, actualização e dispositivos
@@ -267,7 +267,7 @@ A autorização do proprietário de 03/12/2026 excluiu uma nova revisão pedagó
 
 ## Próxima acção recomendada — sequência actual
 
-1. **GER-039 / GER-049 — Android e validação final.** Auditar TWA/manifest, preparar APK e assetlinks, confirmar a impressão digital SHA-256 fornecida pelo proprietário e executar testes instalados. Não partilhar keystore/password.
+1. **GER-039 / GER-049 — Android e validação final.** Guia PWABuilder e preparação de assetlinks alinhados com Render; falta APK assinado com Package ID `mz.estradajb.app`, SHA-256 pública do certificado e teste físico no Android. Não partilhar keystore/password.
 2. **FE-018 / FIN-003 / PUB-003 / GER-051 — publicidade e navegação:** permanece adiada; só retomar por nova decisão do proprietário.
 
 GER-048/ePay/Afiliados e DEF-008 têm a implementação técnica e os testes automatizados concluídos. Para pagamentos e levantamentos, permanecem validações reais do proprietário e credencial/API do fornecedor de payouts. Para DEF-008, permanecem aprovação jurídica/factos externos e validação visual global do proprietário. ARQ-001 está arquivada. Não reintroduzir a publicidade na sequência imediata sem autorização.
