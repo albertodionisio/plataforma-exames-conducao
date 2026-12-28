@@ -57,7 +57,7 @@ Não estimar taxas por percentagem fixa nem assumir que todo o dinheiro recebido
 
 ### PawaPay — levantamentos para carteiras móveis
 
-Preparar a integração de pagamentos de saída para carteiras móveis, com M-Pesa e e-Mola/Movitel como destinos pretendidos, sujeitos à confirmação de cobertura, elegibilidade comercial, contrato, credenciais e condições efectivas do fornecedor.
+A documentação pública actual da PawaPay lista Moçambique com Vodacom M-Pesa e Movitel (e-Mola). Ambos os métodos de disbursement aparecem sujeitos a Enterprise e contacto comercial para lançamento. As taxas públicas indicadas para disbursement são 2,02% em M-Pesa e 1% em Movitel, além de eventuais condições comerciais/tributárias. A API v2 aceita `payoutId` UUID único e idempotente, mas é assíncrona: `ACCEPTED` significa apenas aceite para processamento; o resultado final chega por callback ou consulta de estado. Assim, a plataforma pode iniciar automaticamente o payout logo após validar o pedido, mas não deve prometer conclusão instantânea garantida. Fontes oficiais: https://www.pawapay.io/markets ; https://www.pawapay.io/fees ; https://docs.pawapay.io/v2/api-reference/payouts/initiate-payout.
 
 Fluxo planeado:
 1. Utilizador solicita levantamento no ESTRADA-JB e indica método/número de carteira.
