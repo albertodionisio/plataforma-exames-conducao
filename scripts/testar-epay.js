@@ -15,30 +15,26 @@ assert.equal(lib.verifyPaymentCallback(raw, sig, "wrong"), false);
 assert.equal(lib.verifyStoreWebhook(raw, whSig, whSecret), true);
 assert.equal(lib.verifyStoreWebhook(raw, whSig, "wrong"), false);
 assert.equal(lib.verifyStoreWebhook(raw, whSig, whSecret, Number(t)+301), false);
-// O retorno do checkout deve preservar o hostname que o browser utilizou,
- // e nunca confiar no hostname efémero VERCEL_URL quando existe Host estável.
+// O checkout deve devolver o utilizador ao frontend Render e enviar
+// callbacks exclusivamente para o backend Render.
 const envAnterior = {
   APP_BASE_URL: process.env.APP_BASE_URL,
-  VERCEL_ENV: process.env.VERCEL_ENV,
-  VERCEL_URL: process.env.VERCEL_URL,
-  VERCEL_PROJECT_PRODUCTION_URL: process.env.VERCEL_PROJECT_PRODUCTION_URL
+  EPAY_CALLBACK_BASE_URL: process.env.EPAY_CALLBACK_BASE_URL
 };
 delete process.env.APP_BASE_URL;
-process.env.VERCEL_ENV = "preview";
-process.env.VERCEL_URL = "plataforma-exames-conducao-q5fj96ik1-jjb18.vercel.app";
-assert.equal(lib.baseUrl({ headers: { host: "plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app" } }),
-  "https://plataforma-exames-conducao-git-feat-firebase-full-3be547-jjb18.vercel.app",
-  "o retorno deve usar o alias estável da sessão, não o deployment efémero");
-assert.equal(lib.baseUrl({ headers: { host: "plataforma-exames-conducao-q5fj96ik1-jjb18.vercel.app" } }),
-  "https://plataforma-exames-conducao-q5fj96ik1-jjb18.vercel.app",
-  "os hosts de Preview do próprio projecto continuam permitidos");
-assert.throws(() => lib.baseUrl({ headers: { host: "dominio-malicioso.example" } }), /não autorizado/,
-  "um Host externo não pode controlar o return_url");
-process.env.VERCEL_ENV = "production";
-process.env.VERCEL_PROJECT_PRODUCTION_URL = "plataforma-exames-conducao.vercel.app";
-assert.equal(lib.baseUrl({ headers: { host: "plataforma-exames-conducao-git-feature-jjb18.vercel.app" } }),
-  "https://plataforma-exames-conducao.vercel.app",
-  "produção deve continuar a usar o domínio oficial configurado");
+delete process.env.EPAY_CALLBACK_BASE_URL;
+assert.equal(lib.baseUrl({ headers: { host: "estrada-jb-api.onrender.com" } }),
+  "https://estrada-jb.onrender.com",
+  "o return_url deve apontar sempre para o frontend Render");
+assert.equal(lib.epayCallbackUrl(), "https://estrada-jb-api.onrender.com/api/payments/callback",
+  "o callback deve apontar para o backend Render");
+process.env.APP_BASE_URL = "https://dominio-malicioso.example";
+assert.throws(() => lib.baseUrl({ headers: { host: "estrada-jb-api.onrender.com" } }), /frontend Render/,
+  "um domínio externo não pode controlar o return_url");
+delete process.env.APP_BASE_URL;
+process.env.EPAY_CALLBACK_BASE_URL = "https://dominio-malicioso.example";
+assert.throws(() => lib.epayCallbackUrl(), /backend Render/,
+  "um domínio externo não pode controlar o callback_url");
 for (const [key, value] of Object.entries(envAnterior)) {
   if (value === undefined) delete process.env[key]; else process.env[key] = value;
 }
