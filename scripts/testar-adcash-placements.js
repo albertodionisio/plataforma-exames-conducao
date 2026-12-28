@@ -4,15 +4,7 @@ const fs = require("node:fs");
 const vm = require("node:vm");
 
 const source = fs.readFileSync("public/ads/adcash.js", "utf8");
-const sandbox = {
-  window: { ESTRADA_ADS_CONFIG: { enabled: true, zones: {
-    catalogTop: "zone-top", catalogBottom336: "zone-catalog-336", catalogMiddle300x100: "12606070",
-    quizConfig336: "zone-quiz-config-336", trafficSignsHeader: "zone-signs-header",
-    roadCodeHeader: "zone-road-header", quizBottom250: "zone-quiz-250", quizSigns: "zone-signs",
-    quizInPagePush: "zone-push", plansVideoSlider: "12606110"
-  } } },
-  document: {}
-};
+const sandbox = { window: {}, document: {} };
 vm.runInNewContext(source, sandbox);
 const ads = sandbox.window.ESTRADA_ADS;
 assert.ok(ads, "a API AdCash deve ser publicada");
