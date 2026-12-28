@@ -920,6 +920,24 @@ function pararRelogio() {
     if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.mount === "function")
       window.ESTRADA_ADS.mount(root || app);
   }
+  // Slots adicionados por páginas/componentes assíncronos também são montados,
+  // sem depender de uma nova navegação e sem bloquear a renderização do conteúdo.
+  var observadorAnuncios = null;
+  function observarAnunciosDinamicos() {
+    if (!app || !window.MutationObserver || observadorAnuncios) return;
+    observadorAnuncios = new window.MutationObserver(function (mutacoes) {
+      var encontrouSlot = mutacoes.some(function (mutacao) {
+        return Array.prototype.some.call(mutacao.addedNodes || [], function (no) {
+          return no && no.nodeType === 1 &&
+            ((no.matches && no.matches("[data-adcash-slot]")) ||
+             (no.querySelector && no.querySelector("[data-adcash-slot]")));
+        });
+      });
+      if (encontrouSlot) montarAnuncios(app);
+    });
+    observadorAnuncios.observe(app, { childList: true, subtree: true });
+  }
+  observarAnunciosDinamicos();
 
   function renderizarBannerUpgradeEstrada(hashRota) {
     var rotasPermitidas = ["/", "/exames", "/quiz-sinais", "/resultado", "/rever"];
@@ -1021,7 +1039,7 @@ function pararRelogio() {
     });
   }
 
-  function rota() {
+  function renderizarRota() {
     pararRelogio();
     if (window.destruirQuizSinais) window.destruirQuizSinais();
     var h = location.hash.replace("#", "") || "/";
@@ -1056,6 +1074,63 @@ function pararRelogio() {
     if (h === "/rever") return rever();
     if (h.indexOf("/exame/") === 0) return iniciar(parseInt(h.split("/")[2], 10));
     inicio();
+  }
+  var rotaInicializada = false, rotaActual = "", rotaTransicaoToken = 0;
+  function instalarTransicoesGlobais() {
+    if (document.getElementById("estrada-transicoes-globais")) return;
+    var estilos = document.createElement("style");
+    estilos.id = "estrada-transicoes-globais";
+    estilos.textContent =
+      "@media (prefers-reduced-motion:no-preference){" +
+        "#app{position:relative;}" +
+        "#app.estrada-page-exit{opacity:.42;transform:translateY(-3px);pointer-events:none;transition:opacity 100ms ease,transform 100ms ease;}" +
+        "#app.estrada-page-enter{animation:estradaPageEnter 220ms cubic-bezier(.2,.7,.25,1) both;}" +
+        "@keyframes estradaPageEnter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}" +
+        "#app[aria-busy='true']:before{content:'';position:absolute;z-index:20;top:0;left:0;width:28%;height:2px;border-radius:2px;background:currentColor;opacity:.55;animation:estradaPageProgress 700ms ease-in-out infinite alternate;pointer-events:none;}" +
+        "@keyframes estradaPageProgress{from{transform:translateX(0)}to{transform:translateX(250%)}}" +
+      "}" +
+      "@media (prefers-reduced-motion:reduce){#app.estrada-page-exit,#app.estrada-page-enter{animation:none!important;transition:none!important;transform:none!important;opacity:1!important;pointer-events:auto!important}#app[aria-busy='true']:before{display:none!important}}";
+    document.head.appendChild(estilos);
+  }
+  function finalizarRota(token, animar) {
+    if (token !== rotaTransicaoToken) return;
+    montarAnuncios(app);
+    app.setAttribute("aria-busy", "false");
+    app.classList.remove("estrada-page-exit");
+    if (!animar) {
+      app.classList.remove("estrada-page-enter");
+      return;
+    }
+    app.classList.remove("estrada-page-enter");
+    app.classList.add("estrada-page-enter");
+    window.setTimeout(function () {
+      if (token === rotaTransicaoToken) app.classList.remove("estrada-page-enter");
+    }, 260);
+  }
+  function rota() {
+    instalarTransicoesGlobais();
+    var destino = location.hash.replace("#", "") || "/";
+    var token = ++rotaTransicaoToken;
+    var primeiraRenderizacao = !rotaInicializada;
+    var mesmaRota = rotaInicializada && destino === rotaActual;
+    rotaInicializada = true;
+    rotaActual = destino;
+    var movimentoReduzido = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    if (primeiraRenderizacao || mesmaRota || movimentoReduzido) {
+      renderizarRota();
+      finalizarRota(token, false);
+      return;
+    }
+    pararRelogio();
+    if (window.destruirQuizSinais) window.destruirQuizSinais();
+    app.setAttribute("aria-busy", "true");
+    app.classList.remove("estrada-page-enter");
+    app.classList.add("estrada-page-exit");
+    window.setTimeout(function () {
+      if (token !== rotaTransicaoToken) return;
+      renderizarRota();
+      finalizarRota(token, true);
+    }, 100);
   }
   function graficoLinhaAdmin(titulo,dados,comparacao,unidade){
     if(!Array.isArray(dados)||!dados.length||(!dados.some(function(p){return Number(p.value)>0;})&&!(comparacao&&Number(comparacao.previous)>0)))return "";
