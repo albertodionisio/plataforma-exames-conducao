@@ -46,7 +46,7 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Publicação Render verificada em 28/12/2026: frontend `dep-dcp6ou03o20c739t8dj0` e backend `dep-dcp6ou14ejuc73c8ucag`, ambos LIVE no commit documental `8757db886057f77c0fea24dd2b74fccaa47a42a8`. A entrega de criativos reais AdCash continua por validar separadamente; não declarar anúncios visíveis apenas pela publicação.
 - Correcção da transição na `main`: `app.js` commit `19cd218e35931cbfda4f07799717edf6b3051e8e`; teste `cd4bd45dd61f17c6807b014e873c3f897539b6c1`. Workflow Firebase run `52311102792` estava IN_PROGRESS no commit `8757db8` na consulta de 28/12; acompanhamento run `52311102546` SUCCESS. A publicação não fecha a validação visual nem o CI que ainda decorria.
 ## GER-054 — página administrativa de fornecedores e integração PayTED/ePay
-- Estado: LIVRE
+- Estado: EM CURSO — ChatGPT-2 — 2026-12-29 07:25 UTC — ficheiros: `app.js`, `styles.css`, `server.js`, `api/admin/`, `lib/`, `scripts/`, `PENDENTE.md`, `HISTORICO.md`, `docs/admin/` — último sinal: 2026-12-29 07:25 UTC.
 - Pedido: criar uma página própria no painel do proprietário para gerir fornecedores de pagamento, com dois cartões/botões distintos — PayTED e ePay — que abram os respectivos portais oficiais e permitam acompanhar/configurar cada integração sem substituir a ePay existente.
 - Onde mexer: `app.js`, `styles.css`, `server.js`, `api/admin/`, `lib/`, testes administrativos/financeiros e documentação operacional.
 - Pronto quando:
