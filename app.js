@@ -1189,7 +1189,7 @@ function pararRelogio() {
       }
       var d=result.data, r=d.revenue||{}, p=d.payments||{}, sr=d.subscriptionRevenue||{};
       var html="<section class='admin-shell'><header class='admin-heading'><div class='admin-title-group'><p class='admin-kicker'><span class='admin-status-dot'></span> ESTRADA-JB <span class='admin-kicker-divider'>/</span> ÁREA DO PROPRIETÁRIO</p><h1>Painel de Administração</h1><p class='admin-subtitle'>Centro de controlo da plataforma · indicadores, actividade e gestão</p></div><a class='admin-exit' href='#/exames'><span aria-hidden='true'>←</span> Sair do painel</a></header>";
-      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["finance-center","Central Financeira","¤"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"],["feedback","Feedback","✉"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
+      html+="<nav class='admin-tabs' aria-label='Secções do painel'>"+[["overview","Visão geral","⌂"],["finance-center","Central Financeira","¤"],["users","Utilizadores","♙"],["subscriptions","Assinaturas","▤"],["subscription-finance","Receitas","¤"],["epay-receipts","ePay · Recebimentos","€"],["adcash","AdCash · Publicidade","◎"],["payments","Pagamentos","↗"],["reports","Relatórios","▥"],["payment-providers","Formas de pagamento","⇄"],["feedback","Feedback","✉"]].map(function(item){return "<button type='button' data-action='admin-module' data-module='"+item[0]+"' class='"+(adminModule===item[0]?"is-active":"")+"' "+(adminModule===item[0]?"aria-current='page'":"")+"><span class='admin-tab-icon' aria-hidden='true'>"+item[2]+"</span>"+item[1]+"</button>";}).join("")+"</nav>";
       html+="<div id='admin-overview-content' "+(adminModule==="overview"?"":"hidden")+">";
       html+="<div class='admin-toolbar'><div class='admin-toolbar-copy'><span class='admin-toolbar-label'>PERÍODO DE ANÁLISE</span><span class='admin-toolbar-hint'>Actualiza os indicadores apresentados</span></div><label class='admin-period-label'><span>Período</span><select id='admin-period'><option value='24h'>Últimas 24 horas</option><option value='7d'>Últimos 7 dias</option><option value='15d'>Últimos 15 dias</option><option value='30d'>Últimos 30 dias</option><option value='year'>Este ano</option><option value='all'>Todo o histórico</option><option value='lastYear'>Ano anterior</option><option value='custom'>Intervalo personalizado</option></select></label><button class='btn' id='admin-epay-sync' type='button'>Actualizar dados</button><span id='admin-overview-refresh-result' class='admin-note' role='status' aria-live='polite'>"+esc(adminEpaySyncNotice)+"</span></div>";
       if(adminPeriod==="custom") html+="<div class='admin-custom-period'><label>Desde <input id='admin-period-from' type='date' value='"+esc(adminPeriodFrom)+"'></label><label>Até <input id='admin-period-to' type='date' value='"+esc(adminPeriodTo)+"'></label><button class='btn' id='admin-period-apply' type='button'>Aplicar intervalo</button><p id='admin-period-error' role='alert'></p></div>";
@@ -1262,6 +1262,47 @@ function pararRelogio() {
   }
   function carregarModuloAdmin(token, resetar) {
     var destino=app.querySelector("#admin-module-content"); if(!destino)return;
+    if(adminModule==="payment-providers"){
+      destino.innerHTML="<h2>Formas de pagamento</h2><p class='admin-note'>A consultar a configuração privada dos fornecedores...</p>";
+      fetch(apiUrl("/api/admin/payment-providers"),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
+      .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+      .then(function(result){
+        if(!result.ok)throw new Error(result.data.error||"Não foi possível consultar os fornecedores.");
+        var providers=result.data.providers||{},p=providers.payted||{},e=providers.epay||{};
+        function envLabel(value){return value==="live"?"Live":value==="sandbox"?"Sandbox":"Não configurado";}
+        function stateLabel(value){return value?"Configurado":"Por configurar";}
+        var html="<section class='admin-provider-page'><p class='admin-note'>Escolhe o fornecedor que pretendes gerir. A ePay continua a processar os fluxos existentes; a PayTED fica em Sandbox até a ligação e as permissões serem verificadas.</p>";
+        html+="<div class='admin-provider-grid'>";
+        html+="<article class='admin-provider-card admin-provider-card--payted'><div class='admin-provider-card-head'><div><p class='admin-provider-kicker'>NOVO FORNECEDOR</p><h3>PayTED</h3></div><span class='admin-provider-environment'>"+envLabel(p.environment)+"</span></div>";
+        html+="<p class='admin-provider-description'>Recebimentos por M-Pesa/e-Mola e transferências B2C, sujeitos às permissões da conta.</p>";
+        html+="<dl class='admin-provider-facts'><div><dt>Chave API</dt><dd>"+stateLabel(p.configured)+"</dd></div><div><dt>App ID</dt><dd>"+stateLabel(p.appIdConfigured)+"</dd></div><div><dt>Webhook secret</dt><dd>"+stateLabel(p.webhookSecretConfigured)+"</dd></div><div><dt>Integração no checkout</dt><dd>"+(p.enabled?"Activada por configuração":"Ainda não activada")+"</dd></div><div><dt>Levantamentos B2C</dt><dd>"+(p.b2cApproved?"Aprovação declarada na configuração":"Aguardar aprovação da PayTED")+"</dd></div></dl>";
+        html+="<div class='admin-provider-actions'><a class='btn sec' href='"+result.data.portals.payted+"' target='_blank' rel='noopener noreferrer'>Abrir PayTED</a><button class='btn' id='admin-payted-test' type='button' "+(p.configured?"":"disabled")+">Testar ligação</button></div>";
+        html+="<p class='admin-provider-note'>O teste consulta apenas a API; não cria cobranças nem transfere dinheiro. A aprovação B2C deve ser confirmada directamente com a PayTED.</p></article>";
+        html+="<article class='admin-provider-card admin-provider-card--epay'><div class='admin-provider-card-head'><div><p class='admin-provider-kicker'>FORNECEDOR EXISTENTE</p><h3>ePay</h3></div><span class='admin-provider-environment'>"+envLabel(e.environment)+"</span></div>";
+        html+="<p class='admin-provider-description'>Integração actual de pagamentos de assinaturas, recebimentos e reconciliação financeira.</p>";
+        html+="<dl class='admin-provider-facts'><div><dt>Chave API no backend</dt><dd>"+stateLabel(e.configured)+"</dd></div><div><dt>Checkout e reconciliação</dt><dd>"+(e.existingIntegrationPreserved?"Integração existente preservada":"A verificar")+"</dd></div><div><dt>Estado</dt><dd>"+(e.enabled?"Configuração detectada":"Por configurar")+"</dd></div></dl>";
+        html+="<div class='admin-provider-actions'><a class='btn sec' href='"+result.data.portals.epay+"' target='_blank' rel='noopener noreferrer'>Abrir ePay</a><button class='btn' type='button' data-action='admin-module' data-module='epay-receipts'>Ver recebimentos ePay</button></div>";
+        html+="<p class='admin-provider-note'>Não alterámos credenciais, checkout, planos, preços ou reconciliação ePay.</p></article></div>";
+        html+="<section class='admin-provider-setup'><h3>Configuração segura da PayTED</h3><p>As credenciais são configuradas exclusivamente nas variáveis privadas do backend <strong>estrada-jb-api</strong> no Render. Não as introduzas nesta página nem no código.</p><ul><li><code>PAYTED_API_KEY</code> — chave privada Sandbox/Live.</li><li><code>PAYTED_APP_ID</code> — identificador da aplicação.</li><li><code>PAYTED_WEBHOOK_SECRET</code> — segredo de assinatura dos webhooks.</li><li><code>PAYTED_ENABLED</code> — manter <code>false</code> até concluir a validação.</li><li><code>PAYTED_B2C_APPROVED</code> — só definir <code>true</code> após aprovação B2C escrita da PayTED.</li></ul><p class='admin-note'>A chave privada nunca é devolvida pela API administrativa. O estado «configurado» não significa que o fornecedor aprovou a conta nem que os pagamentos estão activos.</p></section>";
+        html+="<p id='admin-payted-test-result' class='admin-provider-feedback' role='status' aria-live='polite'></p></section>";
+        destino.innerHTML=html;
+        var testButton=destino.querySelector("#admin-payted-test");
+        if(testButton)testButton.addEventListener("click",function(){
+          var output=destino.querySelector("#admin-payted-test-result");
+          testButton.disabled=true;testButton.textContent="A testar...";
+          if(output)output.textContent="A verificar a chave com uma consulta de leitura à PayTED...";
+          fetch(apiUrl("/api/admin/payment-providers"),{method:"POST",headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({action:"test-payted"})})
+          .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
+          .then(function(test){
+            if(!test.ok)throw new Error(test.data.error||"A PayTED não confirmou a ligação.");
+            if(output)output.textContent="Ligação confirmada pela PayTED ("+envLabel(test.data.environment)+"). Nenhuma transacção financeira foi criada.";
+          })
+          .catch(function(error){if(output)output.textContent="Teste não concluído: "+(error.message||"erro de comunicação");})
+          .finally(function(){testButton.disabled=false;testButton.textContent="Testar ligação";});
+        });
+      }).catch(function(error){destino.innerHTML="<h2>Formas de pagamento</h2><p class='admin-empty' role='alert'>"+esc(error.message||"Não foi possível consultar os fornecedores.")+"</p>";});
+      return;
+    }
     if(adminModule==="finance-center"){
       function readFinanceJson(url){
         return fetch(apiUrl(url),{headers:{Authorization:"Bearer "+token},credentials:"same-origin"})
@@ -2253,7 +2294,7 @@ function pararRelogio() {
     if (acao === "auth-google") { entrarComGoogle(); return; }
     if (acao === "admin-module") {
       var modulo = alvo.getAttribute("data-module");
-      if (["overview","finance-center","users","subscriptions","subscription-finance","epay-receipts","adcash","payments","reports","feedback"].indexOf(modulo) !== -1) {
+      if (["overview","finance-center","users","subscriptions","subscription-finance","epay-receipts","adcash","payments","reports","feedback","payment-providers"].indexOf(modulo) !== -1) {
         adminModule = modulo;
         adminListFilters = {search:"",status:"",plan:"",from:"",to:""};
         carregarPainelAdmin();
