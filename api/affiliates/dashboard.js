@@ -33,7 +33,7 @@ module.exports = async function affiliateDashboard(req, res) {
       const d = doc.data();
       return { id: doc.id, amount: affiliates.money(Number(d.amountCents) || 0),
         fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
-        method: d.method, status: d.status, createdAt: iso(d.createdAt), updatedAt: iso(d.updatedAt) };
+        method: d.method, status: ["submitted","unknown","submitting"].includes(d.paytedTransferState) ? "processing" : d.status, payoutState: d.paytedTransferState || null, createdAt: iso(d.createdAt), updatedAt: iso(d.updatedAt) };
     }).sort((a,b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
     const profile = affiliates.publicProfile(user.uid, profileSnap.data());
     profile.tierHistory = (profile.tierHistory || []).map(item => ({
