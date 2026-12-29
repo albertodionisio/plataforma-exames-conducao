@@ -120,7 +120,7 @@ const originalFetch = global.fetch;
       require(name) {
         if (name === "../../lib/admin") return { authenticatedOwner: async () => { if (!ownerAllowed) { const error = new Error("Acesso não autorizado."); error.status = 403; throw error; } return { uid: "owner" }; } };
         if (name === "../../lib/epay") return { json(res, status, body) { responseStatus = status; responseBody = body; } };
-        if (name === "../../lib/payted") return { configuration: () => ({ configured: true, environment: "sandbox", appIdConfigured: true, webhookSecretConfigured: true, enabled: false, b2cApproved: false }), testConnection: async () => ({ connected: true, providerStatus: 200, environment: "sandbox" }) };
+        if (name === "../../lib/payted") return { configuration: () => ({ configured: true, environment: "sandbox", appIdConfigured: true, webhookSecretConfigured: true, c2bEnabled: false, b2cEnabled: false, b2cApproved: false }), testConnection: async () => ({ configured: true, networkVerified: false, environment: "sandbox" }) };
         throw new Error("Dependência inesperada: " + name);
       },
       process: { env: { EPAY_SECRET_KEY: "sk_test_1234567890123456" } },
@@ -136,7 +136,8 @@ const originalFetch = global.fetch;
     assert.equal(JSON.stringify(responseBody).includes("sk_test_"), false, "as chaves nunca saem na resposta");
     await handler({ method: "POST", headers: {}, body: { action: "test-payted" } }, response);
     assert.equal(responseStatus, 200);
-    assert.equal(responseBody.connected, true);
+    assert.equal(responseBody.configured, true);
+    assert.equal(responseBody.networkVerified, false);
     ownerAllowed = false;
     await handler({ method: "GET", headers: {} }, response);
     assert.equal(responseStatus, 403, "o endpoint exige autorização do proprietário");
@@ -147,7 +148,6 @@ const originalFetch = global.fetch;
       PAYTED_API_KEY: originalEnv.key,
       PAYTED_APP_ID: originalEnv.appId,
       PAYTED_WEBHOOK_SECRET: originalEnv.webhook,
-      PAYTED_ENABLED: originalEnv.enabled,
       PAYTED_B2C_APPROVED: originalEnv.b2c,
       PAYTED_C2B_ENABLED: originalEnv.c2bEnabled,
       PAYTED_B2C_ENABLED: originalEnv.b2cEnabled,
