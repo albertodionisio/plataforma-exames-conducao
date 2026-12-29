@@ -4,6 +4,7 @@ const adminAuth = require("../../../lib/admin");
 const affiliates = require("../../../lib/affiliates");
 const metrics = require("../../../lib/admin-metrics");
 const affiliateFinance = require("../../../lib/admin-affiliate-finance");
+const payted = require("../../../lib/payted");
 function iso(value) {
   if (value && typeof value.toDate === "function") return value.toDate().toISOString();
   if (value instanceof Date) return value.toISOString();
@@ -29,7 +30,7 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
         const d = doc.data();
         return { id: doc.id, affiliateUid: d.affiliateUid, amount: affiliates.money(Number(d.amountCents) || 0),
           fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
-          method: d.method, phone: d.phone, status: d.status, paymentReference: d.paymentReference || null, paidAt: iso(d.paidAt), paidBy: d.paidBy || null, createdAt: iso(d.createdAt) };
+          method: d.method, phone: d.phone, status: d.status, paymentReference: d.paymentReference || null, paytedTransferState: d.paytedTransferState || null, paytedTransferId: d.paytedTransferId || null, paidAt: iso(d.paidAt), paidBy: d.paidBy || null, createdAt: iso(d.createdAt) };
       });
       const ledger = ledgerSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
       const withdrawals = withdrawalFinanceSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
@@ -65,6 +66,7 @@ module.exports = async function reviewAffiliateWithdrawal(req, res) {
       };
       return epay.json(res, 200, {
         items, finance, affiliates: affiliateProfiles.slice(0, 100), affiliateSummary,
+        paytedPayoutAvailable: (() => { const c = payted.configuration(); return c.configured && c.b2cEnabled && c.b2cApproved; })(),
         period: { from: start.toISOString(), to: end.toISOString(), timezone: "UTC" },
         syncedAt: new Date().toISOString()
       });
