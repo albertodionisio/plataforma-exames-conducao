@@ -11,8 +11,11 @@ module.exports = async function paymentStatus(req, res) {
     if (!snap.exists || lib.accountUidFromTransaction(snap.data()) !== user.uid) return lib.json(res, 404, { error: "Pagamento não encontrado." });
     let saved = snap.data();
     if (saved.subscriptionActivated !== true && saved.providerPaymentId) {
-      const current = await lib.epayRequest("/payments/" + encodeURIComponent(saved.providerPaymentId), { method: "GET" });
-      const result = await lib.applyProviderPayment(db, current);
+      const current = saved.provider === "payted"
+        ? require("../../lib/payted").getPayment(saved.providerPaymentId)
+        : lib.epayRequest("/payments/" + encodeURIComponent(saved.providerPaymentId), { method: "GET" });
+      const providerPayment = await current;
+      const result = await lib.applyProviderPayment(db, providerPayment);
       saved = (await ref.get()).data();
       if (!result.matched)
         return lib.json(res, 409, { error: "Os dados devolvidos pela ePay não correspondem ao pedido." });
