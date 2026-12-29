@@ -65,4 +65,24 @@ setTimeout(function () {
     : "A biblioteca AdCash NÃO carregou (bloqueio ou falha de rede).";
 }, 10000);
 </script>
+<script>
+/* Relatório: o que o AdCash colocou em cada caixa (não toca no anúncio). */
+setTimeout(function () {
+  document.querySelectorAll(".z").forEach(function (d) {
+    var linhas = [];
+    d.querySelectorAll("*:not(script)").forEach(function (e) {
+      var r = e.getBoundingClientRect(), t = e.tagName.toLowerCase();
+      var texto = t + " " + Math.round(r.width) + "x" + Math.round(r.height);
+      if (t === "img") texto += e.complete && e.naturalWidth ? " imagem carregada" : " imagem NÃO carregada";
+      try { if (e.src) texto += " de " + new URL(e.src, location.href).hostname; } catch (_) {}
+      linhas.push(texto);
+    });
+    if (!linhas.length) return;
+    var p = document.createElement("pre");
+    p.style.cssText = "white-space:pre-wrap;word-break:break-all;font-size:13px;max-width:92vw";
+    p.textContent = "Relatório:\n" + linhas.slice(0, 12).join("\n");
+    d.after(p);
+  });
+}, 20000);
+</script>
 </body></html>
