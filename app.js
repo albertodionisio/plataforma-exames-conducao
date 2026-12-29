@@ -1054,7 +1054,8 @@ function pararRelogio() {
       app.innerHTML = "<h1>Quiz de Sinais</h1><div class='aviso'>Não foi possível carregar esta funcionalidade.</div>";
       return;
     }
-    if (h === "/planos") return planos();
+    if (h === "/planos") return planos("epay");
+    if (h === "/planos-payted") return planos("payted");
     if (h === "/codigo") return codigoDaEstrada();
     if (h === "/sinais") return sinaisDeTransito();
     if (h === "/resultado") return resultado();
@@ -1778,12 +1779,13 @@ function pararRelogio() {
     app.innerHTML = html + "</div>" + adSlotHTML("catalogo-inferior");
     montarAnuncios();
   }
-  function planos() {
+  function planos(fornecedor) {
+    fornecedor = fornecedor === "payted" ? "payted" : "epay";
     app.innerHTML = adSlotHTML("planos-superior") +
       "<section id='assinaturas-app' class='assinaturas-pagina' aria-label='Planos de assinatura'></section>" +
       adSlotHTML("planos-inferior");
     if (typeof window.renderizarPlanosEstrada === "function") {
-      window.renderizarPlanosEstrada();
+      window.renderizarPlanosEstrada(fornecedor);
       montarAnuncios();
     } else app.innerHTML = "<h1>Planos</h1><div class='aviso'>Não foi possível carregar os planos.</div>";
   }
