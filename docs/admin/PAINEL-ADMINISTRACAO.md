@@ -429,3 +429,15 @@ A área administrativa tem uma nova secção «Formas de pagamento», com cartõ
 - O estado de chave configurada não equivale a aprovação comercial nem a integração activa de checkout.
 - Os levantamentos B2C PayTED continuam bloqueados até aprovação expressa do fornecedor e confirmação do contrato/API; não são executados pagamentos reais nesta etapa.
 - Especificação operacional, variáveis e limites: [PAYTED-INTEGRACAO.md](PAYTED-INTEGRACAO.md).
+
+## 11. GER-054 — Fornecedores C2B/B2C PayTED e ePay
+
+A página «Formas de pagamento» separa os dois papéis da PayTED:
+- C2B: receber pagamentos dos alunos para assinaturas, por checkout PayTED.
+- B2C: transferir o valor líquido de pedidos de levantamento aprovados para M-Pesa/e-Mola.
+
+O checkout PayTED é opcional e só é escolhido por `SUBSCRIPTION_PAYMENT_PROVIDER=payted`; por omissão, as assinaturas continuam na ePay. O webhook PayTED é `https://estrada-jb-api.onrender.com/api/payments/payted-webhook`. O painel valida localmente a presença de credenciais e App ID, mas não afirma teste de rede sem endpoint de health documentado.
+
+No painel de afiliados, o botão «Enviar PayTED» só aparece quando a chave privada está configurada e as flags B2C estão activadas/aprovadas. O pedido tem de estar previamente aprovado. Tentativas com resultado incerto ficam bloqueadas para evitar duplicações; o proprietário confirma a transferência no portal PayTED e regista a referência antes de fechar o pedido.
+
+A ePay permanece o fornecedor por omissão. Não alterar os seus fluxos, preços, planos ou reconciliação. Ver [PAYTED-INTEGRACAO.md](PAYTED-INTEGRACAO.md) para endpoints, variáveis, termos, taxas e limites.
