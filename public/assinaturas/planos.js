@@ -463,7 +463,7 @@
     if (window.ESTRADA_ADS) window.ESTRADA_ADS.mount(raiz);
   }
 
+  // A página de planos é inicializada exclusivamente pela rota explícita em app.js.
+  // Não renderizar automaticamente como ePay: isso podia sobrescrever a rota PayTED.
   window.renderizarPlanosEstrada = renderizar;
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderizar);
-  else renderizar();
 })();
