@@ -14,7 +14,8 @@ const originalEnv = {
   b2c: process.env.PAYTED_B2C_APPROVED,
   c2bEnabled: process.env.PAYTED_C2B_ENABLED,
   b2cEnabled: process.env.PAYTED_B2C_ENABLED,
-  subscriptionProvider: process.env.SUBSCRIPTION_PAYMENT_PROVIDER
+  subscriptionProvider: process.env.SUBSCRIPTION_PAYMENT_PROVIDER,
+  autoPayout: process.env.PAYTED_AUTO_PAYOUT_ENABLED
 };
 const originalFetch = global.fetch;
 
@@ -37,6 +38,7 @@ const originalFetch = global.fetch;
     assert.equal(sandbox.webhookSecretConfigured, true);
     assert.equal(sandbox.c2bEnabled, false);
     assert.equal(sandbox.b2cEnabled, false);
+    assert.equal(sandbox.autoPayoutEnabled, false);
     assert.equal(sandbox.b2cApproved, false);
 
     let requested = null;
@@ -159,7 +161,8 @@ const originalFetch = global.fetch;
       PAYTED_B2C_APPROVED: originalEnv.b2c,
       PAYTED_C2B_ENABLED: originalEnv.c2bEnabled,
       PAYTED_B2C_ENABLED: originalEnv.b2cEnabled,
-      SUBSCRIPTION_PAYMENT_PROVIDER: originalEnv.subscriptionProvider
+      SUBSCRIPTION_PAYMENT_PROVIDER: originalEnv.subscriptionProvider,
+      PAYTED_AUTO_PAYOUT_ENABLED: originalEnv.autoPayout
     })) {
       if (value === undefined) delete process.env[key]; else process.env[key] = value;
     }
