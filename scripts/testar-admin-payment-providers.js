@@ -75,6 +75,8 @@ const originalFetch = global.fetch;
     assert.equal(transfer.transfer_id, "TRF123");
     assert.equal(requested.url, "https://pay.ted.co.mz/api/v1/transfers");
     assert.equal(JSON.parse(requested.options.body).to_phone, "258841234567");
+    await payted.transfer({ amount: 177.75, method: "emola", phone: "861234567", reason: "Comissão" });
+    assert.equal(JSON.parse(requested.options.body).to_phone, "258861234567", "números nacionais devem ser normalizados para o formato internacional");
     await assert.rejects(() => payted.transfer({ amount: 177.75, method: "emola", phone: "258841234567" }), error => error.status === 400);
 
     const crypto = require("node:crypto");
