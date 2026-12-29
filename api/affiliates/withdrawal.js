@@ -28,7 +28,7 @@ module.exports = async function affiliateWithdrawal(req, res) {
         const d = doc.data();
         return { id: doc.id, amount: affiliates.money(Number(d.amountCents) || 0),
           fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
-          method: d.method, status: d.paytedTransferState === "submitted" ? "processing" : d.status, payoutState: d.paytedTransferState || null, createdAt: iso(d.createdAt) };
+          method: d.method, status: ["submitted","unknown","submitting"].includes(d.paytedTransferState) ? "processing" : d.status, payoutState: d.paytedTransferState || null, createdAt: iso(d.createdAt) };
       });
       return epay.json(res, 200, { items });
     }
