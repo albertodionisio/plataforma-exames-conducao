@@ -38,6 +38,9 @@ jobs:
           node --check scripts/testar-definicoes.js
           node --check lib/epay.js
           node --check lib/payted.js
+          node --check api/payments/payted-create.js
+          node --check api/payments/payted-webhook.js
+          node --check api/admin/affiliates/payted-payout.js
           node --check api/admin/payment-providers.js
           node --check scripts/testar-admin-payment-providers.js
           node --check lib/affiliates.js
