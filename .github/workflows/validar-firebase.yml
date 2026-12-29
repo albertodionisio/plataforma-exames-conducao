@@ -37,6 +37,9 @@ jobs:
           node --check app.js
           node --check scripts/testar-definicoes.js
           node --check lib/epay.js
+          node --check lib/payted.js
+          node --check api/admin/payment-providers.js
+          node --check scripts/testar-admin-payment-providers.js
           node --check lib/affiliates.js
           node --check api/affiliates/profile.js
           node --check api/affiliates/attribute.js
@@ -77,6 +80,8 @@ jobs:
         run: node scripts/testar-admin-subscription-ui.js
       - name: Testar integração da interface do dashboard ePay
         run: node scripts/testar-admin-epay-dashboard.js
+      - name: Testar gestão de fornecedores de pagamento PayTED/ePay
+        run: node scripts/testar-admin-payment-providers.js
       - name: Testar cliente da Publisher Reporting API AdCash
         run: node scripts/testar-adcash-reporting.js
       - name: Testar integração da interface do dashboard AdCash
