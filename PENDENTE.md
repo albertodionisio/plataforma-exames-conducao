@@ -1,5 +1,15 @@
 # PENDENTE — geral e interface
 
+## GER-055 — Página de planos PayTED independente da ePay
+- Estado: IMPLEMENTAÇÃO EM CURSO — ChatGPT — 2026-12-29.
+- Decisão do proprietário: acrescentar a PayTED sem alterar, substituir ou redireccionar o checkout ePay existente.
+- Criada rota própria `#/planos-payted` e entrada de navegação «Planos PayTED»; a rota `#/planos` continua explicitamente ligada à ePay.
+- A página PayTED reutiliza a mesma fonte de dados dos cinco planos da ESTRADA-JB e chama exclusivamente `/api/payments/payted-create`; a página ePay continua a chamar exclusivamente `/api/payments/create`.
+- Prefixos de idempotência separados por fornecedor; checkout valida os domínios oficiais correspondentes; retorno PayTED volta à página PayTED. O estado e a activação continuam no motor comum de pagamentos por UID.
+- Não foram alteradas credenciais, variáveis de ambiente, configuração ePay, preços, regras de assinatura ou fornecedor por omissão. PayTED permanece sujeita à configuração Sandbox no backend.
+- Validação automatizada e publicação ainda por executar.
+
+
 ## Regra permanente de alojamento e operações — decisão do proprietário (28/12/2026)
 
 **Neste projecto ESTRADA-JB, Render é a plataforma oficial e obrigatória para alojamento, execução, configuração, publicação, deployments, logs, métricas, variáveis de ambiente, serviços e operações de infraestrutura.** Sempre que uma tarefa técnica exigir uma plataforma de alojamento/servidor, usar Render. Não escolher Vercel, Netlify, Railway, Heroku, OCI ou outro fornecedor como alternativa para este projecto.
