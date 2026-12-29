@@ -55,3 +55,14 @@ O pedido reserva o valor bruto no saldo do afiliado e cria o movimento de ledger
 - A revisão de levantamentos é manual; não há integração de pagamento em massa nem transferência automática. A integração de payouts (PawaPay ou outro fornecedor elegível) continua dependente de decisão comercial, activação e credenciais do proprietário.
 - Não foi executado pagamento real, reembolso real, saque real, nem alteradas credenciais ou ambiente ePay Live.
 - A publicação deve ser verificada no Render; um commit na `main` não prova que o deployment correspondente esteja LIVE.
+
+## GER-054 — adaptador PayTED para C2B/B2C (implementação opcional, ainda desactivada)
+
+A integração PayTED foi acrescentada sem alterar o fornecedor ePay por omissão:
+- C2B de assinaturas: checkout hospedado, referência idempotente, webhook HMAC-SHA256 e consulta de estado por ID; só é escolhido quando `SUBSCRIPTION_PAYMENT_PROVIDER=payted` e `PAYTED_C2B_ENABLED=true`.
+- B2C de afiliados: envio do valor líquido por M-Pesa/e-Mola após aprovação do pedido; a API só é chamada com `PAYTED_B2C_ENABLED=true` e `PAYTED_B2C_APPROVED=true`.
+- Modo automático após pedido do afiliado existe, mas requer ainda `PAYTED_AUTO_PAYOUT_ENABLED=true`; está desligado por omissão. O modo assistido permanece disponível no painel do proprietário.
+- Uma tentativa com timeout ou resposta ambígua fica bloqueada, sem repetição automática, para evitar pagamentos duplicados. O estado final tem de ser reconciliado no portal PayTED e a referência registada pelo proprietário.
+- A taxa interna de 21%, o mínimo de 225 MT, os níveis e as comissões aprovadas não foram alterados.
+- As credenciais da captura inicial devem ser regeneradas; a auditoria Render não encontrou variáveis PayTED configuradas. O App ID numérico e a aprovação B2C ainda têm de ser confirmados pelo proprietário/PayTED.
+- Documentação técnica e fontes: [PAYTED-INTEGRACAO.md](../admin/PAYTED-INTEGRACAO.md).
