@@ -62,7 +62,7 @@
 | GER-051 | Transversal / fase por mapear | banners promocionais, momento de apresentação e auditoria de valores inválidos | IMPLEMENTADO NA MAIN | PENDENTE.md | 2026-12-25 22:48 +02:00. |
 | GER-052 | Transversal / fase por mapear | AdCash: a biblioteca não pode bloquear o arranque | CONCLUÍDO no código | PENDENTE.md | — |
 | GER-053 | Transversal / fase por mapear | Remover o AdCash das páginas, manter os espaços reservados | CONCLUÍDO no código | PENDENTE.md | — |
-| GER-054 | Transversal / fase por mapear | página administrativa de fornecedores e integração PayTED/ePay | EM CURSO | PENDENTE.md | 2026-12-29 07:25 UTC. |
+| GER-054 | Transversal / fase por mapear | página administrativa de fornecedores e integração PayTED/ePay | IMPLEMENTAÇÃO TÉCNICA EM CURSO | PENDENTE.md | — |
 
 ## Próxima acção indicada no plano
 
