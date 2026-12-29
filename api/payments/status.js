@@ -18,7 +18,7 @@ module.exports = async function paymentStatus(req, res) {
       const result = await lib.applyProviderPayment(db, providerPayment);
       saved = (await ref.get()).data();
       if (!result.matched)
-        return lib.json(res, 409, { error: "Os dados devolvidos pela ePay não correspondem ao pedido." });
+        return lib.json(res, 409, { error: "Os dados devolvidos pelo fornecedor de pagamento não correspondem ao pedido." });
     }
     return lib.json(res, 200, { transactionId: id, status: saved.status, planName: saved.planName,
       subscriptionActivated: saved.subscriptionActivated === true, activationPending: saved.status === "paid" && saved.subscriptionActivated !== true });
