@@ -55,7 +55,6 @@
 | FE-016 | Transversal / fase por mapear | registo com código de convite e painel do afiliado | EM CURSO | PENDENTE.md | 2026-12-25 22:42 +02:00. |
 | FE-017 | Transversal / fase por mapear | refinamento visual do banner de adesão e diamante | IMPLEMENTAÇÃO NA MAIN | PENDENTE.md | — |
 | FE-018 | Transversal / fase por mapear | transição global de navegação e inicialização coordenada das páginas | ADIADA POR DECISÃO DO PROPRIETÁRIO (28/12/2026) | PENDENTE.md | — |
-| FE-019 | Transversal / fase por mapear | corrigir o intervalo vertical no catálogo de exames | EM CURSO | PENDENTE.md | 2026-12-29 06:00 UTC. |
 | GER-039 | Fase 5 | Fase 5.2: pacote Android (TWA) ESTRADA-JB | AGUARDA O PROPRIETÁRIO | PENDENTE.md | 2026-12-24. |
 | GER-048 | Transversal / fase por mapear | Painel de Administração do proprietário | **EM CURSO | PENDENTE.md | — |
 | GER-049 | Transversal / fase por mapear | Resiliência do SDK Firebase no Android instalado | implementação na `main`; os bundles oficiais Firebase 13.3.0 são servidos pelo proxy same-origin definido no `render.yaml` e incluídos no shell/cache  | PENDENTE.md | — |
@@ -63,6 +62,7 @@
 | GER-051 | Transversal / fase por mapear | banners promocionais, momento de apresentação e auditoria de valores inválidos | IMPLEMENTADO NA MAIN | PENDENTE.md | 2026-12-25 22:48 +02:00. |
 | GER-052 | Transversal / fase por mapear | AdCash: a biblioteca não pode bloquear o arranque | CONCLUÍDO no código | PENDENTE.md | — |
 | GER-053 | Transversal / fase por mapear | Remover o AdCash das páginas, manter os espaços reservados | CONCLUÍDO no código | PENDENTE.md | — |
+| GER-054 | Transversal / fase por mapear | página administrativa de fornecedores e integração PayTED/ePay | EM CURSO | PENDENTE.md | 2026-12-29 07:25 UTC. |
 
 ## Próxima acção indicada no plano
 
