@@ -53,7 +53,7 @@ const server = http.createServer(async (req, res) => {
     res.setHeader("Access-Control-Allow-Origin", origin);
     res.setHeader("Vary", "Origin");
     res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
-    res.setHeader("Access-Control-Allow-Headers", "Authorization, Content-Type, Idempotency-Key, X-EducavelPay-Signature, X-Epay-Signature, X-Epay-Event");
+    res.setHeader("Access-Control-Allow-Headers", "Authorization, Content-Type, Idempotency-Key, X-EducavelPay-Signature, X-Epay-Signature, X-Epay-Event, X-Payted-Signature");
   }
   if (req.method === "OPTIONS") { res.statusCode = 204; return res.end(); }
   const key = req.method + " " + url.pathname;
