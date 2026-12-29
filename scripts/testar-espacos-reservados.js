@@ -3,6 +3,12 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
 const source = fs.readFileSync("public/ads/espacos.js", "utf8");
+const app = fs.readFileSync("app.js", "utf8");
+const styles = fs.readFileSync("styles.css", "utf8");
+assert.ok(app.includes("if (n === 24)"), "o anúncio intermédio é inserido depois do Exame 24");
+assert.ok(app.includes("</div><div class='catalogo-anuncio-intervalo'>") && app.includes("anuncioIntermedio"), "o anúncio fica fora da grelha e entre os Exames 24 e 25");
+assert.ok(styles.includes(".catalogo-anuncio-intervalo{display:flex") && styles.includes("justify-content:center"), "o anúncio intermédio fica centrado sem deformar a grelha");
+
 const sandbox = { window: {} };
 vm.runInNewContext(source, sandbox);
 const api = sandbox.window.ESTRADA_ADS;
