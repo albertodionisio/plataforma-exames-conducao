@@ -3,7 +3,7 @@
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
 **Gerado em:** 2026-12-29
-**Tarefas registadas nas pendências:** 41
+**Tarefas registadas nas pendências:** 42
 
 ## Estado das oito fases
 
@@ -63,6 +63,7 @@
 | GER-052 | Transversal / fase por mapear | AdCash: a biblioteca não pode bloquear o arranque | CONCLUÍDO no código | PENDENTE.md | — |
 | GER-053 | Transversal / fase por mapear | Remover o AdCash das páginas, manter os espaços reservados | CONCLUÍDO no código | PENDENTE.md | — |
 | GER-054 | Transversal / fase por mapear | página administrativa de fornecedores e integração PayTED/ePay | IMPLEMENTAÇÃO TÉCNICA CONCLUÍDA | PENDENTE.md | — |
+| GER-055 | Transversal / fase por mapear | Página de planos PayTED independente da ePay | IMPLEMENTAÇÃO EM CURSO | PENDENTE.md | — |
 
 ## Próxima acção indicada no plano
 
