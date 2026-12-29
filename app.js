@@ -1754,7 +1754,8 @@ function pararRelogio() {
       "<p>Acede a " + esc(A.totalExames) + " exames, cada um com " +
       esc(A.perguntasPorExame) + " perguntas.</p>" +
       "<p><a class='btn' href='#/exames'>Ver exames</a> " +
-      "<a class='btn sec' href='#/planos'>Planos</a></p>" + ult;
+      "<a class='btn sec' href='#/planos'>Planos</a> " +
+      "<a class='btn sec' href='#/planos-payted'>Ver planos</a></p>" + ult;
 
   }
   function catalogo() {
