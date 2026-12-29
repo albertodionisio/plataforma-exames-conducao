@@ -31,7 +31,10 @@ module.exports = async function createPaytedPayment(req, res) {
           tx.update(paymentRef, { status: "creating", updatedAt: lib.serverTimestamp() });
           return { existing: false, retry: true };
         }
-        if (expired) return { existing: true, data: { ...old, status: "creation_unknown" } };
+        if (expired) {
+          tx.update(paymentRef, { status: "creation_unknown", updatedAt: lib.serverTimestamp() });
+          return { existing: true, data: { ...old, status: "creation_unknown" } };
+        }
         return { existing: true, data: old };
       }
       const classification = lib.commercialClassForTransaction({
