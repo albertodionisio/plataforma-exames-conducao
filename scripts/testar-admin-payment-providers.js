@@ -11,7 +11,10 @@ const originalEnv = {
   appId: process.env.PAYTED_APP_ID,
   webhook: process.env.PAYTED_WEBHOOK_SECRET,
   enabled: process.env.PAYTED_ENABLED,
-  b2c: process.env.PAYTED_B2C_APPROVED
+  b2c: process.env.PAYTED_B2C_APPROVED,
+  c2bEnabled: process.env.PAYTED_C2B_ENABLED,
+  b2cEnabled: process.env.PAYTED_B2C_ENABLED,
+  subscriptionProvider: process.env.SUBSCRIPTION_PAYMENT_PROVIDER
 };
 const originalFetch = global.fetch;
 
@@ -25,29 +28,66 @@ const originalFetch = global.fetch;
     process.env.PAYTED_API_KEY = "sk_sandbox_1234567890123456";
     process.env.PAYTED_APP_ID = "12345";
     process.env.PAYTED_WEBHOOK_SECRET = "webhook-secret-test";
-    process.env.PAYTED_ENABLED = "false";
+    process.env.PAYTED_C2B_ENABLED = "false";
+    process.env.PAYTED_B2C_ENABLED = "false";
     delete process.env.PAYTED_B2C_APPROVED;
     const sandbox = payted.configuration();
     assert.equal(sandbox.environment, "sandbox");
     assert.equal(sandbox.appIdConfigured, true);
     assert.equal(sandbox.webhookSecretConfigured, true);
-    assert.equal(sandbox.enabled, false);
+    assert.equal(sandbox.c2bEnabled, false);
+    assert.equal(sandbox.b2cEnabled, false);
     assert.equal(sandbox.b2cApproved, false);
 
     let requested = null;
     global.fetch = async (url, options) => {
       requested = { url, options };
-      return { ok: true, status: 200, json: async () => ({ data: [] }) };
+      return { ok: true, status: 201, json: async () => ({
+        success: true, pagamento_id: "TED123456", checkout_url: "https://pay.ted.co.mz/checkout/TED123456"
+      }) };
     };
-    const connected = await payted.testConnection();
-    assert.equal(connected.connected, true);
-    assert.equal(connected.environment, "sandbox");
-    assert.equal(requested.url, "https://pay.ted.co.mz/api/v1/payments?limit=1");
-    assert.equal(requested.options.method, "GET");
-    assert.equal(requested.options.headers.Authorization, "Bearer " + process.env.PAYTED_API_KEY);
+    const validation = await payted.testConnection();
+    assert.equal(validation.configured, true);
+    assert.equal(validation.networkVerified, false);
+    assert.equal(requested, null, "a validação local não deve criar pedidos nem fazer chamadas não documentadas");
 
-    global.fetch = async () => ({ ok: false, status: 403, json: async () => ({}) });
-    await assert.rejects(() => payted.testConnection(), error => error.providerStatus === 403);
+    process.env.PAYTED_C2B_ENABLED = "true";
+    const checkout = await payted.createCheckout({
+      amount: 80, externalReference: "estrada_12345678-1234-4234-8234-123456789012",
+      transactionId: "12345678-1234-4234-8234-123456789012", planCode: "monthly_basic",
+      returnUrl: "https://estrada-jb.onrender.com/return", cancelUrl: "https://estrada-jb.onrender.com/cancel"
+    });
+    assert.equal(checkout.paymentId, "TED123456");
+    assert.equal(requested.url, "https://pay.ted.co.mz/api/checkout");
+    const checkoutBody = JSON.parse(requested.options.body);
+    assert.equal(checkoutBody.app_id, 12345);
+    assert.equal(checkoutBody.percentagem_app, 100);
+    assert.equal(checkoutBody.percentagem_parceiro, 0);
+    assert.equal(checkoutBody.referencia_externa, "estrada_12345678-1234-4234-8234-123456789012");
+
+    process.env.PAYTED_B2C_ENABLED = "true";
+    process.env.PAYTED_B2C_APPROVED = "true";
+    global.fetch = async (url, options) => {
+      requested = { url, options };
+      return { ok: true, status: 200, json: async () => ({ success: true, transfer_id: "TRF123", status: "processing" }) };
+    };
+    const transfer = await payted.transfer({ amount: 177.75, method: "mpesa", phone: "258841234567", reason: "Comissão" });
+    assert.equal(transfer.transfer_id, "TRF123");
+    assert.equal(requested.url, "https://pay.ted.co.mz/api/v1/transfers");
+    assert.equal(JSON.parse(requested.options.body).to_phone, "258841234567");
+    await assert.rejects(() => payted.transfer({ amount: 177.75, method: "emola", phone: "258841234567" }), error => error.status === 400);
+
+    const crypto = require("node:crypto");
+    process.env.PAYTED_WEBHOOK_SECRET = "webhook-secret-test";
+    const rawWebhook = Buffer.from(JSON.stringify({ event: "payment.completed", data: {
+      id: "TED123456", amount: 80, currency: "MZN", status: "completed", reference: "estrada_12345678-1234-4234-8234-123456789012"
+    } }));
+    const signature = crypto.createHmac("sha256", process.env.PAYTED_WEBHOOK_SECRET).update(rawWebhook).digest("hex");
+    assert.equal(payted.verifyWebhook(rawWebhook, signature), true);
+    assert.equal(payted.verifyWebhook(rawWebhook, "0".repeat(64)), false);
+    const normalized = payted.normalisePayment(JSON.parse(rawWebhook.toString()));
+    assert.equal(normalized.status, "paid");
+    assert.equal(normalized.external_reference, "estrada_12345678-1234-4234-8234-123456789012");
 
     process.env.PAYTED_API_KEY = "sk_live_1234567890123456";
     process.env.PAYTED_B2C_APPROVED = "true";
@@ -58,12 +98,18 @@ const originalFetch = global.fetch;
     const styles = fs.readFileSync(path.join(__dirname, "..", "styles.css"), "utf8");
     const server = fs.readFileSync(path.join(__dirname, "..", "server.js"), "utf8");
     const api = fs.readFileSync(path.join(__dirname, "..", "api", "admin", "payment-providers.js"), "utf8");
+    const payoutApi = fs.readFileSync(path.join(__dirname, "..", "api", "admin", "affiliates", "payted-payout.js"), "utf8");
+    const paytedCreate = fs.readFileSync(path.join(__dirname, "..", "api", "payments", "payted-create.js"), "utf8");
+    const paytedWebhook = fs.readFileSync(path.join(__dirname, "..", "api", "payments", "payted-webhook.js"), "utf8");
     assert.ok(app.includes('["payment-providers","Formas de pagamento"'), "separador administrativo de fornecedores");
     assert.ok(app.includes('if(adminModule==="payment-providers")'), "vista dos fornecedores");
     assert.ok(app.includes("test-payted") && app.includes("Abrir PayTED") && app.includes("Abrir ePay"), "acções reais de fornecedores");
     assert.ok(styles.includes(".admin-provider-grid") && styles.includes(".admin-provider-card"), "estilos dos cartões de fornecedores");
     assert.ok(server.includes('GET /api/admin/payment-providers') && server.includes('POST /api/admin/payment-providers'), "rotas GET/POST registadas");
     assert.ok(api.includes("authenticatedOwner") && api.includes("test-payted"), "endpoint protegido pelo proprietário");
+    assert.ok(paytedCreate.includes("createCheckout") && paytedCreate.includes("checkoutTransactionId"), "checkout C2B idempotente");
+    assert.ok(paytedWebhook.includes("verifyWebhook") && paytedWebhook.includes("applyProviderPayment"), "webhook PayTED assinado e reconciliado");
+    assert.ok(payoutApi.includes("authenticatedOwner") && payoutApi.includes("paytedTransferState") && payoutApi.includes("PAYTED B2C"), "payout B2C protegido contra repetição");
     assert.doesNotMatch(api, /PAYTED_API_KEY|PAYTED_WEBHOOK_SECRET/);
 
     const vm = require("node:vm");
@@ -102,7 +148,10 @@ const originalFetch = global.fetch;
       PAYTED_APP_ID: originalEnv.appId,
       PAYTED_WEBHOOK_SECRET: originalEnv.webhook,
       PAYTED_ENABLED: originalEnv.enabled,
-      PAYTED_B2C_APPROVED: originalEnv.b2c
+      PAYTED_B2C_APPROVED: originalEnv.b2c,
+      PAYTED_C2B_ENABLED: originalEnv.c2bEnabled,
+      PAYTED_B2C_ENABLED: originalEnv.b2cEnabled,
+      SUBSCRIPTION_PAYMENT_PROVIDER: originalEnv.subscriptionProvider
     })) {
       if (value === undefined) delete process.env[key]; else process.env[key] = value;
     }
