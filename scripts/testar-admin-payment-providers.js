@@ -88,6 +88,8 @@ const originalFetch = global.fetch;
     const normalized = payted.normalisePayment(JSON.parse(rawWebhook.toString()));
     assert.equal(normalized.status, "paid");
     assert.equal(normalized.external_reference, "estrada_12345678-1234-4234-8234-123456789012");
+    const metadataFallback = payted.normalisePayment({ event: "payment.completed", data: { id: "TED123456", amount: 80, currency: "MZN", status: "completed", reference: "OP-789", metadata: { transaction_id: "12345678-1234-4234-8234-123456789012" } } });
+    assert.equal(metadataFallback.external_reference, "estrada_12345678-1234-4234-8234-123456789012");
 
     process.env.PAYTED_API_KEY = "sk_live_1234567890123456";
     process.env.PAYTED_B2C_APPROVED = "true";
