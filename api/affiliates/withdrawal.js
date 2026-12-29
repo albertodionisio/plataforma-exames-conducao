@@ -1,6 +1,8 @@
 "use strict";
 const epay = require("../../lib/epay");
 const affiliates = require("../../lib/affiliates");
+const payted = require("../../lib/payted");
+const paytedPayout = require("../../lib/payted-payout");
 function iso(value) {
   if (value && typeof value.toDate === "function") return value.toDate().toISOString();
   if (value instanceof Date) return value.toISOString();
@@ -12,7 +14,13 @@ module.exports = async function affiliateWithdrawal(req, res) {
     const db = epay.getDb();
     if (req.method === "POST") {
       const result = await affiliates.requestWithdrawal(db, user.uid, req.body || {}, require("firebase-admin"));
-      return epay.json(res, 201, result);
+      const providerConfig = payted.configuration();
+      if (!result.duplicate && result.status === "pending" && providerConfig.autoPayoutEnabled &&
+          providerConfig.configured && providerConfig.b2cEnabled && providerConfig.b2cApproved) {
+        const payout = await paytedPayout.submit(db, result.id, require("firebase-admin"), "payted_auto", { automatic: true });
+        return epay.json(res, 201, { ...result, payoutStatus: payout.status, payoutNote: payout.note || payout.error || null });
+      }
+      return epay.json(res, 201, { ...result, payoutStatus: null });
     }
     if (req.method === "GET") {
       const snap = await db.collection("affiliate_withdrawals").where("affiliateUid", "==", user.uid).limit(100).get();
@@ -20,7 +28,7 @@ module.exports = async function affiliateWithdrawal(req, res) {
         const d = doc.data();
         return { id: doc.id, amount: affiliates.money(Number(d.amountCents) || 0),
           fee: affiliates.money(Number(d.feeCents) || 0), net: affiliates.money(Number(d.netCents) || 0),
-          method: d.method, status: d.status, createdAt: iso(d.createdAt) };
+          method: d.method, status: d.paytedTransferState === "submitted" ? "processing" : d.status, payoutState: d.paytedTransferState || null, createdAt: iso(d.createdAt) };
       });
       return epay.json(res, 200, { items });
     }
