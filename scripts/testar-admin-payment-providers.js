@@ -105,6 +105,8 @@ const originalFetch = global.fetch;
     const payoutApi = fs.readFileSync(path.join(__dirname, "..", "api", "admin", "affiliates", "payted-payout.js"), "utf8");
     const paytedCreate = fs.readFileSync(path.join(__dirname, "..", "api", "payments", "payted-create.js"), "utf8");
     const paytedWebhook = fs.readFileSync(path.join(__dirname, "..", "api", "payments", "payted-webhook.js"), "utf8");
+    const affiliateWithdrawal = fs.readFileSync(path.join(__dirname, "..", "api", "affiliates", "withdrawal.js"), "utf8");
+    const payoutService = fs.readFileSync(path.join(__dirname, "..", "lib", "payted-payout.js"), "utf8");
     assert.ok(app.includes('["payment-providers","Formas de pagamento"'), "separador administrativo de fornecedores");
     assert.ok(app.includes('if(adminModule==="payment-providers")'), "vista dos fornecedores");
     assert.ok(app.includes("test-payted") && app.includes("Abrir PayTED") && app.includes("Abrir ePay"), "acções reais de fornecedores");
@@ -114,6 +116,8 @@ const originalFetch = global.fetch;
     assert.ok(paytedCreate.includes("createCheckout") && paytedCreate.includes("checkoutTransactionId"), "checkout C2B idempotente");
     assert.ok(paytedWebhook.includes("verifyWebhook") && paytedWebhook.includes("applyProviderPayment"), "webhook PayTED assinado e reconciliado");
     assert.ok(payoutApi.includes("authenticatedOwner") && payoutApi.includes("paytedTransferState") && payoutApi.includes("PayTED B2C"), "payout B2C protegido contra repetição");
+    assert.ok(affiliateWithdrawal.includes("autoPayoutEnabled") && affiliateWithdrawal.includes("automatic: true"), "o envio automático depende de flag explícita");
+    assert.ok(payoutService.includes("paytedTransferState") && payoutService.includes("automatic") && payoutService.includes("unknown"), "serviço de payout com bloqueio anti-duplicação");
     assert.doesNotMatch(api, /PAYTED_API_KEY|PAYTED_WEBHOOK_SECRET/);
 
     const vm = require("node:vm");
