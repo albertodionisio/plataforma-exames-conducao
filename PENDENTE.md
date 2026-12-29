@@ -46,7 +46,8 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Publicação Render verificada em 28/12/2026: frontend `dep-dcp6ou03o20c739t8dj0` e backend `dep-dcp6ou14ejuc73c8ucag`, ambos LIVE no commit documental `8757db886057f77c0fea24dd2b74fccaa47a42a8`. A entrega de criativos reais AdCash continua por validar separadamente; não declarar anúncios visíveis apenas pela publicação.
 - Correcção da transição na `main`: `app.js` commit `19cd218e35931cbfda4f07799717edf6b3051e8e`; teste `cd4bd45dd61f17c6807b014e873c3f897539b6c1`. Workflow Firebase run `52311102792` estava IN_PROGRESS no commit `8757db8` na consulta de 28/12; acompanhamento run `52311102546` SUCCESS. A publicação não fecha a validação visual nem o CI que ainda decorria.
 ## FE-019 — corrigir o intervalo vertical no catálogo de exames
-- Estado: EM CURSO — ChatGPT-1 — 2026-12-28 19:26 UTC — ficheiros: `app.js`, `scripts/testar-adcash-placements.js`, `styles.css`, `PENDENTE.md`, `HISTORICO.md` — último sinal: 2026-12-28 19:26 UTC.
+- Estado: EM CURSO — ChatGPT-2 — 2026-12-29 06:00 UTC — ficheiros: `app.js`, `scripts/testar-espacos-reservados.js`, `styles.css`, `PENDENTE.md`, `HISTORICO.md` — último sinal: 2026-12-29 06:00 UTC.
+- Assunção autorizada expressamente pelo proprietário em 29/12/2026; preservar as alterações GER-053 que substituíram o teste AdCash por teste dos espaços reservados.
 - Pedido: eliminar o espaço vertical excessivo entre os Exames 24 e 25, mantendo o anúncio intermédio no local próprio e sem alterar a grelha, elegibilidade por plano ou outras posições publicitárias.
 - Pronto quando: o anúncio intermédio fica fora da grelha de cartões, os Exames 26–51 continuam numa grelha normal, os testes de posicionamento passam e o deployment Render fica LIVE.
 
