@@ -419,3 +419,13 @@ A auditoria do código da `main` identificou o seguinte contrato de dados. Os ca
 - «Actualizar dados» inicia a sincronização administrativa paginada ePay (`POST /api/admin/epay-sync`), percorre os cursores, actualiza o snapshot de saldo e volta a consultar o resumo. O estado visual deve distinguir a sincronização em curso, conclusão e erro.
 - O painel geral não deve voltar a incluir contagens de utilizadores, exames ou actividade operacional como indicadores principais de receita. Os gráficos gerais ficam limitados a pagamentos e receita.
 - Esta decisão substitui, para a visão geral ePay/Receitas, a lista genérica de indicadores operacionais descrita na secção 5 anterior. Não altera os módulos de gestão de utilizadores, assinaturas e pagamentos, nem o dashboard AdCash.
+
+## 10. GER-054 — Formas de pagamento: PayTED e ePay
+
+A área administrativa tem uma nova secção «Formas de pagamento», com cartões separados para PayTED e ePay, links para os portais oficiais e estados de configuração consultados no backend.
+
+- PayTED: teste de conectividade de leitura, sem criar cobrança ou transferência. A chave privada, App ID e webhook secret são configurados apenas nas variáveis privadas do backend Render.
+- ePay: mantém-se como fornecedor existente para checkout, recebimentos e reconciliação. A nova página não altera nem substitui o fluxo ePay.
+- O estado de chave configurada não equivale a aprovação comercial nem a integração activa de checkout.
+- Os levantamentos B2C PayTED continuam bloqueados até aprovação expressa do fornecedor e confirmação do contrato/API; não são executados pagamentos reais nesta etapa.
+- Especificação operacional, variáveis e limites: [PAYTED-INTEGRACAO.md](PAYTED-INTEGRACAO.md).
