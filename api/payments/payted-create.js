@@ -25,12 +25,13 @@ module.exports = async function createPaytedPayment(req, res) {
           return { conflict: true, existing: true, data: old };
         const updatedAtMs = old.updatedAt && typeof old.updatedAt.toMillis === "function" ? old.updatedAt.toMillis() : 0;
         const expired = old.status === "creating" && (!updatedAtMs || Date.now() - updatedAtMs > 120000);
-        if (old.paymentUrl || ["pending","paid","cancelled","refunded"].includes(old.status) || (old.status === "creating" && !expired))
+        if (old.paymentUrl || ["pending","paid","cancelled","refunded","creation_unknown"].includes(old.status) || (old.status === "creating" && !expired))
           return { existing: true, data: old };
-        if (old.status === "failed" || expired) {
+        if (old.status === "failed") {
           tx.update(paymentRef, { status: "creating", updatedAt: lib.serverTimestamp() });
           return { existing: false, retry: true };
         }
+        if (expired) return { existing: true, data: { ...old, status: "creation_unknown" } };
         return { existing: true, data: old };
       }
       const classification = lib.commercialClassForTransaction({
@@ -52,7 +53,7 @@ module.exports = async function createPaytedPayment(req, res) {
       if (created.data.paymentUrl) return lib.json(res, 200, {
         transactionId: requestId, payment_url: created.data.paymentUrl, status: created.data.status, provider: "payted"
       });
-      return lib.json(res, 409, { error: "O pagamento está a ser preparado ou já foi processado. Consulta o estado antes de repetir." });
+      return lib.json(res, 409, { error: created.data.status === "creation_unknown" ? "O resultado da criação PayTED é incerto. Verifica o dashboard do fornecedor antes de tentar novamente para evitar checkouts duplicados." : "O pagamento está a ser preparado ou já foi processado. Consulta o estado antes de repetir." });
     }
     const origin = lib.baseUrl(req);
     const checkout = await payted.createCheckout({
@@ -69,7 +70,7 @@ module.exports = async function createPaytedPayment(req, res) {
     });
   } catch (error) {
     if (paymentRef && createdNew) {
-      try { await paymentRef.update({ status: "failed", updatedAt: lib.serverTimestamp() }); } catch (_) {}
+      try { await paymentRef.update({ status: Number.isFinite(error.providerStatus) && error.providerStatus < 500 ? "failed" : "creation_unknown", updatedAt: lib.serverTimestamp() }); } catch (_) {}
     }
     console.error("Falha ao criar checkout PayTED:", error && error.message);
     return lib.json(res, lib.safeError(error), { error: error && [400,401,403,409].includes(error.status)
