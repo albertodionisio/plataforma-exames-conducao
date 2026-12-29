@@ -89,6 +89,8 @@ assert.match(admin, /Marcar como pago/);
 assert.match(admin, /Enviar PayTED/);
 assert.match(admin, /paytedPayout\(withdrawalId\)/);
 assert.match(admin, /payted-payout/);
+assert.match(panel, /payoutState/);
+assert.match(panel, /PayTED/);
 assert.match(adminPage, /admin\.js\?v=withdrawal-audit-20261228/, "o painel administrativo deve carregar a versão com referência obrigatória");
 assert.match(admin, /referência da transferência M-Pesa\/e-Mola já efectuada/i, "o proprietário deve registar a referência antes de fechar o pagamento");
 assert.match(admin, /Referência da transferência/, "o histórico administrativo deve apresentar a referência registada");
