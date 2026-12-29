@@ -100,6 +100,8 @@ assert.match(admin, /Perfis e progressão dos afiliados/);
 assert.match(admin, /A partir da 18\.ª primeira assinatura paga/);
 assert.match(app, /affiliateSummary/);
 assert.match(app, /Abrir gestão completa de afiliados/);
+const affiliateDashboardApi = fs.readFileSync("api/affiliates/dashboard.js", "utf8");
+assert.match(affiliateDashboardApi, /payoutState/);
 const adminApi = fs.readFileSync("api/admin/affiliates/withdrawal.js", "utf8");
 assert.match(adminApi, /paytedPayoutAvailable/);
 assert.match(adminApi, /affiliateSummary/);
