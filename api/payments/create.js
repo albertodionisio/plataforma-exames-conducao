@@ -4,6 +4,8 @@ module.exports = async function createPayment(req, res) {
   let paymentRef = null;
   let createdNew = false;
   if (req.method !== "POST") { res.setHeader("Allow", "POST"); return lib.json(res, 405, { error: "Método não permitido." }); }
+  if (String(process.env.SUBSCRIPTION_PAYMENT_PROVIDER || "epay").trim().toLowerCase() === "payted")
+    return require("./payted-create")(req, res);
   try {
     const user = await lib.authenticatedUser(req);
     const body = req.body && typeof req.body === "object" ? req.body : {};
