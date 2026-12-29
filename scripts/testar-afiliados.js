@@ -136,6 +136,10 @@ async function main() {
     amount: "224.99", method: "emola", phone: "861234567", idempotencyKey: "withdrawal-test-key-002"
   }, admin).then(() => false, () => true);
   assert.equal(belowMinimum, true);
+  const wrongNetworkPrefix = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
+    amount: "225", method: "mpesa", phone: "861234567", idempotencyKey: "withdrawal-test-key-006"
+  }, admin).then(() => false, error => error.status === 400);
+  assert.equal(wrongNetworkPrefix, true, "o prefixo deve corresponder à carteira escolhida");
   const approved = await affiliates.requestWithdrawal(payoutDb, "payoutOwner", {
     amount: "225", method: "emola", phone: "+258861234567", idempotencyKey: "withdrawal-test-key-003"
   }, admin);
