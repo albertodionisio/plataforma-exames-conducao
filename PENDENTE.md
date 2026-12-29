@@ -45,12 +45,18 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 - Validação: `node --check app.js` SUCCESS; `testar-transicao-navegacao` e `testar-adcash-placements` SUCCESS no workflow Firebase run `52240990224` (run 4140), que terminou SUCCESS incluindo emuladores Authentication/Firestore.
 - Publicação Render verificada em 28/12/2026: frontend `dep-dcp6ou03o20c739t8dj0` e backend `dep-dcp6ou14ejuc73c8ucag`, ambos LIVE no commit documental `8757db886057f77c0fea24dd2b74fccaa47a42a8`. A entrega de criativos reais AdCash continua por validar separadamente; não declarar anúncios visíveis apenas pela publicação.
 - Correcção da transição na `main`: `app.js` commit `19cd218e35931cbfda4f07799717edf6b3051e8e`; teste `cd4bd45dd61f17c6807b014e873c3f897539b6c1`. Workflow Firebase run `52311102792` estava IN_PROGRESS no commit `8757db8` na consulta de 28/12; acompanhamento run `52311102546` SUCCESS. A publicação não fecha a validação visual nem o CI que ainda decorria.
-## FE-019 — corrigir o intervalo vertical no catálogo de exames
-- Estado: EM CURSO — ChatGPT-2 — 2026-12-29 06:00 UTC — ficheiros: `app.js`, `scripts/testar-espacos-reservados.js`, `styles.css`, `PENDENTE.md`, `HISTORICO.md` — último sinal: 2026-12-29 06:00 UTC.
-- Assunção autorizada expressamente pelo proprietário em 29/12/2026; preservar as alterações GER-053 que substituíram o teste AdCash por teste dos espaços reservados.
-- Pedido: eliminar o espaço vertical excessivo entre os Exames 24 e 25, mantendo o anúncio intermédio no local próprio e sem alterar a grelha, elegibilidade por plano ou outras posições publicitárias.
-- Pronto quando: o anúncio intermédio fica fora da grelha de cartões, os Exames 26–51 continuam numa grelha normal, os testes de posicionamento passam e o deployment Render fica LIVE.
-
+## GER-054 — página administrativa de fornecedores e integração PayTED/ePay
+- Estado: LIVRE
+- Pedido: criar uma página própria no painel do proprietário para gerir fornecedores de pagamento, com dois cartões/botões distintos — PayTED e ePay — que abram os respectivos portais oficiais e permitam acompanhar/configurar cada integração sem substituir a ePay existente.
+- Onde mexer: `app.js`, `styles.css`, `server.js`, `api/admin/`, `lib/`, testes administrativos/financeiros e documentação operacional.
+- Pronto quando:
+  - O painel administrativo apresenta uma nova secção «Formas de pagamento» com dois cartões e acções reais para abrir os portais PayTED e ePay.
+  - A página distingue claramente estado de configuração, ambiente Sandbox/Live, recebimentos C2B, transferências B2C e métodos M-Pesa/e-Mola; não mostra ligação activa sem prova de credenciais e resposta real.
+  - A integração PayTED é preparada no backend, com segredos apenas em variáveis privadas do serviço Render, teste de conectividade sem transacções financeiras e webhooks autenticados/idempotentes quando o contrato estiver confirmado.
+  - A ePay existente permanece intacta e continua a ser a integração activa para os fluxos já existentes; nenhum checkout, preço, saldo, comissão ou levantamento é redireccionado automaticamente.
+  - Os levantamentos de afiliados só podem usar PayTED depois de aprovação B2C, validação das credenciais e autorização expressa do proprietário para testes reais. Não executar transferências reais nem activar Live durante esta tarefa.
+  - Os testes cobrem autorização exclusiva do proprietário, estados sem credenciais, configuração Sandbox/Live, ausência de segredos no cliente/logs, erros de fornecedor e prevenção de chamadas duplicadas.
+- Cuidados: não colocar API keys ou webhook secrets no GitHub, Firestore, frontend, chat ou logs. O utilizador deve regenerar a Secret Key Sandbox que apareceu integralmente na captura e configurar a nova chave directamente no Render. A PayTED documenta B2C com aprovação prévia e possível confirmação manual em valores altos; elegibilidade individual e tarifas exactas de levantamento continuam dependentes de confirmação escrita do fornecedor. Não inventar endpoints, taxas, limites nem estado de aprovação.
 ## GER-051 — banners promocionais, momento de apresentação e auditoria de valores inválidos
 - Estado: IMPLEMENTADO NA MAIN — CI aprovado no commit `8164f4cfa8725e04c58169131b8893dd43d79bf7` (run 51845616452); frontend Render LIVE no commit `62e662a7a57911c826ee29fff59b58ef58644fe8`; backend a concluir o deployment documental. Validação visual global fica para a revisão final do proprietário.
 - Objectivo: manter um único espaço promocional no fim do conteúdo principal, alternando entre (1) recomendação do próximo plano e (2) convite para o Centro de Afiliados.
