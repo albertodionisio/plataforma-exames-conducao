@@ -105,6 +105,10 @@
       var chamada = document.createElement("script");
       chamada.text = "aclib.runBanner({ zoneId: '12608622' });";
       caixa.appendChild(chamada);
+      // In-Page Push 12608614: flutuante, só nesta página.
+      var push = document.createElement("script");
+      push.text = "aclib.runInPagePush({ zoneId: '12608614', maxAds: 2 });";
+      document.body.appendChild(push);
     };
     document.head.appendChild(biblioteca);
   }
