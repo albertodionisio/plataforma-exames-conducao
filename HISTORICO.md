@@ -1,3 +1,18 @@
+## 2026-12-29 — GER-054 — PayTED C2B/B2C e gestão de fornecedores — IMPLEMENTAÇÃO TÉCNICA CONCLUÍDA
+
+- Pesquisa da documentação oficial PayTED confirmou a separação C2B (checkout/recebimentos de assinaturas) e B2C (transferências para M-Pesa/e-Mola), incluindo os endpoints documentados, webhook HMAC, exigência de aprovação B2C, limites publicados e modelo de taxas.
+- Criada a página administrativa «Formas de pagamento», com cartões e links oficiais PayTED/ePay, estados C2B/B2C, ambiente e configuração; a ePay permanece activa por omissão.
+- Integrado checkout PayTED opcional para assinaturas com idempotência, webhook assinado, consulta por ID e reconciliação no motor de pagamentos existente. A selecção depende de `SUBSCRIPTION_PAYMENT_PROVIDER=payted` e `PAYTED_C2B_ENABLED=true`.
+- Integrado adaptador B2C para transferências individuais e painel administrativo «Enviar PayTED» após aprovação do pedido. Adicionado modo automático opcional após pedido do afiliado, controlado por `PAYTED_AUTO_PAYOUT_ENABLED`, desligado por omissão e dependente das flags B2C e aprovação escrita do fornecedor.
+- Tentativas de transferência com timeout/resposta ambígua ficam bloqueadas para evitar pagamentos duplicados; a confirmação final é reconciliada no portal PayTED, porque a documentação pública consultada não descreve endpoint B2C de consulta de estado nem contrato batch API.
+- Preservados os níveis de comissão, o desconto interno de 21%, o mínimo de 225 MT, o ledger e os fluxos ePay existentes.
+- A validação local do painel não faz chamadas financeiras nem afirma conectividade de rede sem endpoint de health documentado.
+- CI Firebase run [52474215505](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52474215505) SUCCESS, incluindo os testes PayTED/afiliados e Firebase Emulator. CI router Render run [52474037718](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52474037718) SUCCESS.
+- Frontend e backend Render confirmados LIVE no commit `c26b21be90f32cc242670761daa29509cb5370bf`.
+- Nenhuma credencial foi copiada para o código ou configurada no Render; auditoria confirmou ausência de variáveis PAYTED. A Secret Key Sandbox visível na captura deve ser regenerada; o App ID numérico, webhook secret, elegibilidade individual, taxas exactas e aprovação B2C dependem de acções/confirmações do proprietário e PayTED.
+- Não foram executados pagamentos, transferências reais, testes Live ou alterações à configuração ePay.
+- Documentação: `docs/admin/PAYTED-INTEGRACAO.md` e `docs/afiliados/IMPLEMENTACAO.md`.
+
 ## 2026-12-28 — DEF-008 — Definições, Ajuda, Planos e documentação legal — IMPLEMENTAÇÃO TÉCNICA CONCLUÍDA
 
 - Definições: carregados Firebase App/Auth/Firestore; o utilizador autenticado consulta apenas `subscriptions/{uid}` e vê plano, exames, validade, período de tolerância e estados sem subscrição/erro. Não se assume acesso pago perante dados inválidos.
