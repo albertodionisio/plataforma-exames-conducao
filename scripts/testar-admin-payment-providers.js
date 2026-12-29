@@ -65,6 +65,35 @@ const originalFetch = global.fetch;
     assert.ok(server.includes('GET /api/admin/payment-providers') && server.includes('POST /api/admin/payment-providers'), "rotas GET/POST registadas");
     assert.ok(api.includes("authenticatedOwner") && api.includes("test-payted"), "endpoint protegido pelo proprietário");
     assert.doesNotMatch(api, /PAYTED_API_KEY|PAYTED_WEBHOOK_SECRET/);
+
+    const vm = require("node:vm");
+    const apiSource = fs.readFileSync(path.join(__dirname, "..", "api", "admin", "payment-providers.js"), "utf8");
+    let responseBody = null, responseStatus = 200, ownerAllowed = true;
+    const apiContext = {
+      module: { exports: {} },
+      require(name) {
+        if (name === "../../lib/admin") return { authenticatedOwner: async () => { if (!ownerAllowed) { const error = new Error("Acesso não autorizado."); error.status = 403; throw error; } return { uid: "owner" }; } };
+        if (name === "../../lib/epay") return { json(res, status, body) { responseStatus = status; responseBody = body; } };
+        if (name === "../../lib/payted") return { configuration: () => ({ configured: true, environment: "sandbox", appIdConfigured: true, webhookSecretConfigured: true, enabled: false, b2cApproved: false }), testConnection: async () => ({ connected: true, providerStatus: 200, environment: "sandbox" }) };
+        throw new Error("Dependência inesperada: " + name);
+      },
+      process: { env: { EPAY_SECRET_KEY: "sk_test_1234567890123456" } },
+      Date
+    };
+    vm.runInNewContext(apiSource, apiContext);
+    const handler = apiContext.module.exports;
+    const response = { setHeader() {} };
+    await handler({ method: "GET", headers: {} }, response);
+    assert.equal(responseStatus, 200);
+    assert.equal(responseBody.providers.payted.environment, "sandbox");
+    assert.equal(responseBody.providers.epay.existingIntegrationPreserved, true);
+    assert.equal(JSON.stringify(responseBody).includes("sk_test_"), false, "as chaves nunca saem na resposta");
+    await handler({ method: "POST", headers: {}, body: { action: "test-payted" } }, response);
+    assert.equal(responseStatus, 200);
+    assert.equal(responseBody.connected, true);
+    ownerAllowed = false;
+    await handler({ method: "GET", headers: {} }, response);
+    assert.equal(responseStatus, 403, "o endpoint exige autorização do proprietário");
     console.log("testar-admin-payment-providers: OK");
   } finally {
     global.fetch = originalFetch;
