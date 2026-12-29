@@ -3,7 +3,7 @@
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
 **Gerado em:** 2026-12-29
-**Tarefas registadas nas pendências:** 40
+**Tarefas registadas nas pendências:** 41
 
 ## Estado das oito fases
 
@@ -62,6 +62,7 @@
 | GER-050 | Transversal / fase por mapear | recuperação do cartão virtual ePay e evolução do dashboard de recebimentos | EM CURSO | PENDENTE.md | 2026-12-25 14:43 +02:00. |
 | GER-051 | Transversal / fase por mapear | banners promocionais, momento de apresentação e auditoria de valores inválidos | IMPLEMENTADO NA MAIN | PENDENTE.md | 2026-12-25 22:48 +02:00. |
 | GER-052 | Transversal / fase por mapear | AdCash: a biblioteca não pode bloquear o arranque | CONCLUÍDO no código | PENDENTE.md | — |
+| GER-053 | Transversal / fase por mapear | Remover o AdCash das páginas, manter os espaços reservados | CONCLUÍDO no código | PENDENTE.md | — |
 
 ## Próxima acção indicada no plano
 
