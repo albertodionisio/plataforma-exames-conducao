@@ -1,3 +1,5 @@
+> **REMOVIDO (2026-12-29, GER-053):** a pedido do proprietário, o AdCash saiu das páginas públicas. Ficam só os espaços reservados. O texto abaixo é histórico.
+
 # Dossier de integração AdCash — ESTRADA-JB
 
 > **Objectivo:** servir de ponto único de continuidade para qualquer sessão que vá configurar, integrar, diagnosticar ou validar anúncios AdCash na ESTRADA-JB. Ler este documento antes de alterar publicidade. A fonte de código é a branch `main`; não criar branches nem PRs.

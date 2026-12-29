@@ -1,0 +1,15 @@
+.espaco-reservado {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 100%;
+  min-height: 1px;
+  margin: 18px auto;
+  overflow: hidden;
+  grid-column: 1 / -1;
+}
+.espaco-reservado--300x100 { max-width: min(300px, 100%); min-height: 100px; }
+.espaco-reservado--336x280 { max-width: min(336px, 100%); min-height: 280px; }
+.espaco-reservado--468x60 { max-width: min(468px, 100%); min-height: 60px; }
+.espaco-reservado--300x250 { max-width: min(300px, 100%); min-height: 250px; }

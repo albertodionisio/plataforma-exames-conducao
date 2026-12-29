@@ -91,28 +91,6 @@
   var utilizadorSubscricao = null;
   var sequenciaConsultaSubscricao = 0;
 
-  // Zona AdCash 12608622 (300×250) no fundo das Definições. O Mensal Completo não recebe publicidade.
-  var anuncioPedido = false;
-  function mostrarAnuncio() {
-    var caixa = document.getElementById("anuncio-definicoes");
-    if (!caixa || anuncioPedido) return;
-    anuncioPedido = true;
-    caixa.hidden = false;
-    var biblioteca = document.createElement("script");
-    biblioteca.id = "aclib";
-    biblioteca.src = "https://www.acscdn.com/script/aclib.js";
-    biblioteca.onload = function () {
-      var chamada = document.createElement("script");
-      chamada.text = "aclib.runBanner({ zoneId: '12608622' });";
-      caixa.appendChild(chamada);
-      // In-Page Push 12608614: flutuante, só nesta página.
-      var push = document.createElement("script");
-      push.text = "aclib.runInPagePush({ zoneId: '12608614', maxAds: 2 });";
-      document.body.appendChild(push);
-    };
-    document.head.appendChild(biblioteca);
-  }
-
   function millisSubscricao(valor) {
     if (valor && typeof valor.toMillis === "function") return valor.toMillis();
     if (valor instanceof Date) return valor.getTime();
@@ -160,7 +138,6 @@
       if (sequencia !== sequenciaConsultaSubscricao || !utilizadorSubscricao ||
           utilizadorSubscricao.uid !== utilizador.uid) return;
       if (!snap || !snap.exists) {
-        mostrarAnuncio();
         var gratuitos = Number(window.APP && window.APP.gratuitos || 0);
         mostrarEstadoSubscricao("Sem subscrição paga activa",
           "A tua conta utiliza actualmente o acesso gratuito a " + gratuitos + " exames. Podes consultar os planos disponíveis.",
@@ -177,8 +154,6 @@
       };
       var limites = { weekly_basic: 25, monthly_basic: 25, weekly_full: 51, monthly_full: 51 };
       var codigo = String(assinatura.planCode || "");
-      var validoAte = Math.max(millisSubscricao(assinatura.endsAt) || 0, millisSubscricao(assinatura.graceUntil) || 0);
-      if (!(codigo === "monthly_full" && assinatura.status === "active" && validoAte > Date.now())) mostrarAnuncio();
       var nome = nomes[codigo];
       var limite = limites[codigo];
       var quantidade = Number(assinatura.exams);
@@ -244,7 +219,6 @@
       if (intervalo && intervalo.every(Number.isFinite)) {
         mostrarEstadoSubscricao("Modo de testes activo",
           "A configuração abre temporariamente os exames " + intervalo[0] + " a " + intervalo[1] + ". Este acesso não é uma subscrição individual.");
-        mostrarAnuncio();
         if (planoIndividual) planoIndividual.textContent = "O modo de testes não representa uma subscrição individual nem tem validade pessoal.";
         return;
       }
@@ -262,7 +236,6 @@
       auth.onAuthStateChanged(function (utilizador) {
         utilizadorSubscricao = utilizador || null;
         if (!utilizador) {
-          mostrarAnuncio();
           sequenciaConsultaSubscricao++;
           mostrarEstadoSubscricao("Inicia sessão para consultar o teu plano",
             "O estado, a validade e os exames incluídos só podem ser confirmados depois de entrares na tua conta.",

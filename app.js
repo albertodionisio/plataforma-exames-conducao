@@ -916,8 +916,8 @@ function pararRelogio() {
       var encontrouSlot = mutacoes.some(function (mutacao) {
         return Array.prototype.some.call(mutacao.addedNodes || [], function (no) {
           return no && no.nodeType === 1 &&
-            ((no.matches && no.matches("[data-adcash-slot]")) ||
-             (no.querySelector && no.querySelector("[data-adcash-slot]")));
+            ((no.matches && no.matches("[data-espaco-reservado]")) ||
+             (no.querySelector && no.querySelector("[data-espaco-reservado]")));
         });
       });
       if (encontrouSlot) montarAnuncios(app);

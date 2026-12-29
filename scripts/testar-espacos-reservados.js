@@ -1,0 +1,16 @@
+"use strict";
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+const source = fs.readFileSync("public/ads/espacos.js", "utf8");
+const sandbox = { window: {} };
+vm.runInNewContext(source, sandbox);
+const api = sandbox.window.ESTRADA_ADS;
+assert.equal(Object.keys(api.slots).length, 5);
+Object.keys(api.slots).forEach(id => assert.ok(api.html(id).includes("espaco-reservado")));
+api.setPlanProvider(() => "monthly_full");
+Object.keys(api.slots).forEach(id => assert.equal(api.html(id), ""));
+const publicos = source + fs.readFileSync("index.html", "utf8") + fs.readFileSync("public/definicoes/definicoes.js", "utf8");
+assert.ok(!/aclib|acscdn|zoneId/i.test(publicos), "sem código da rede de anúncios");
+require("./testar-transicao-navegacao.js");
+console.log("testar-espacos-reservados: OK");

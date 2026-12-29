@@ -239,3 +239,6 @@ Leia `INSTRUCOES.md` antes de reservar uma tarefa. Formato e protocolo estão l�
 
 ## GER-052 — AdCash: a biblioteca não pode bloquear o arranque
 - Estado: CONCLUÍDO no código — Claude — 2026-12-28 — ficheiros: `index.html`, `public/ads/adcash.js`, `scripts/testar-adcash-placements.js` — autorizado pelo proprietário nesta sessão (há reservas antigas sobre `index.html` e `scripts/`). Falta validar anúncios reais no telemóvel.
+
+## GER-053 — Remover o AdCash das páginas, manter os espaços reservados
+- Estado: CONCLUÍDO no código — Claude — 2026-12-29 — ordem directa do proprietário. O painel administrativo de relatórios AdCash não foi alterado (a confirmar).

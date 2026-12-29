@@ -1324,3 +1324,6 @@
 ## 2026-12-28 — GER-052 — AdCash sem bloquear o arranque
 - A etiqueta da biblioteca no `<head>` passou de `defer` para `async`; `adcash.js` aguarda a etiqueta pendente em vez de a remover e pedir outra vez.
 - Testes `testar-adcash-placements` e `testar-transicao-navegacao` OK. `testar-fluxo` já falhava antes desta alteração (`app.setAttribute` em falta no DOM simulado).
+
+## 2026-12-29 — GER-053 — AdCash removido das páginas públicas
+- Retirados biblioteca, zonas, anúncios das Definições e página de teste. `public/ads/espacos.js` mantém cinco espaços vazios e as Definições um de 300×250.
