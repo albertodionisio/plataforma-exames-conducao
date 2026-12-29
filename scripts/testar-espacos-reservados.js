@@ -17,6 +17,6 @@ Object.keys(api.slots).forEach(id => assert.ok(api.html(id).includes("espaco-res
 api.setPlanProvider(() => "monthly_full");
 Object.keys(api.slots).forEach(id => assert.equal(api.html(id), ""));
 const publicos = source + fs.readFileSync("index.html", "utf8") + fs.readFileSync("public/definicoes/definicoes.js", "utf8");
-assert.deepEqual(publicos.match(/zoneId: '\d+'/g), ["zoneId: '12608622'"], "só o fundo do Catálogo está ligado");
+assert.deepEqual(publicos.match(/zoneId: '\d+'/g), ["zoneId: '12608622'", "zoneId: '12608614'"], "só as duas zonas do Catálogo estão ligadas");
 require("./testar-transicao-navegacao.js");
 console.log("testar-espacos-reservados: OK");

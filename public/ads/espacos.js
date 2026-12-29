@@ -1,4 +1,4 @@
-/* Espaços reservados. Só o fundo do Catálogo está ligado (AdCash 12608622, 300×250). */
+/* Espaços reservados. Ligados no Catálogo: AdCash 12608622 (300×250, fundo) e 12608614 (In-Page Push). */
 (function (window) {
   "use strict";
   var slots = {
@@ -17,6 +17,7 @@
       "' data-espaco-reservado='" + id + "' aria-hidden='true'></div>";
   }
   var biblioteca = null;
+  var pushPedido = false;
   function carregarBiblioteca() {
     if (biblioteca) return biblioteca;
     biblioteca = new Promise(function (resolve, reject) {
@@ -41,6 +42,13 @@
         var chamada = document.createElement("script");
         chamada.text = "aclib.runBanner({ zoneId: '12608622' });";
         caixa.appendChild(chamada);
+        // O push é flutuante: pede-se uma única vez por visita, a partir do Catálogo.
+        if (!pushPedido) {
+          pushPedido = true;
+          var push = document.createElement("script");
+          push.text = "aclib.runInPagePush({ zoneId: '12608614', maxAds: 2 });";
+          document.head.appendChild(push);
+        }
       }, function () { delete caixa.dataset.anuncioPedido; });
     });
   }
