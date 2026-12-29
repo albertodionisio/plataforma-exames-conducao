@@ -1,64 +1,94 @@
-# GER-054 — Fornecedores de pagamento PayTED e ePay
+# GER-054 — Integração PayTED C2B/B2C e fornecedores ePay
 
-## Objectivo e estado da implementação
+## Resultado da pesquisa oficial
 
-A página administrativa «Formas de pagamento» permite abrir os portais PayTED/ePay, consultar apenas metadados de configuração e testar a conectividade PayTED através de uma consulta GET de leitura. A ePay existente mantém o checkout, reconciliação e dashboard actuais.
+A documentação da PayTED confirma dois fluxos distintos:
 
-**A página não activa o checkout PayTED, não cria pagamentos, não transfere dinheiro e não aprova B2C.** O estado «chave configurada» significa apenas que existe uma variável privada com formato reconhecido; «ligação confirmada» só aparece após a consulta de leitura responder com sucesso.
+1. **C2B — recebimento:** o cliente paga à ESTRADA-JB via M-Pesa/e-Mola. O checkout hospedado está documentado em `POST https://pay.ted.co.mz/api/checkout`, com `app_id`, `valor_total`, `referencia_externa`, `percentagem_app`, `percentagem_parceiro`, itens/metadados e URLs de retorno. A documentação apresenta também `POST /api/debit` para débito directo.
+2. **B2C — envio/levantamento:** a ESTRADA-JB envia dinheiro da carteira/saldo PayTED para o número móvel do afiliado. O endpoint documentado é `POST https://pay.ted.co.mz/api/v1/transfers`, com `amount`, `currency`, `method`, `to_phone` e `reason`. Requer aprovação prévia da equipa de conformidade PayTED; transferências de valor elevado podem exigir confirmação manual.
 
-## Portais oficiais
+A documentação e o portal também anunciam payouts em lote, mas não foi encontrado um contrato público de endpoint batch/API. A implementação desta tarefa usa a rota individual B2C documentada por pedido aprovado; não simula uma API batch.
 
-- PayTED: https://pay.ted.co.mz/
-- Documentação API: https://pay.ted.co.mz/docs
-- Autenticação: https://pay.ted.co.mz/docs/autenticacao
-- ePay: https://painel.epay.co.mz/
-- A integração ePay existente usa `https://checkout.epay.co.mz/api/v1`; não alterar esse contrato nesta tarefa.
+## O que as capturas de credenciais demonstram
+
+- A aplicação «Aprenda e ganha» foi criada e as capturas mostram uma **Secret Key Sandbox** e uma **Publishable Key Sandbox**.
+- A chave privada `sk_...` é usada apenas no backend; a chave pública `pk_...` não autentica transferências B2C nem deve ser usada como segredo.
+- A captura expôs a Secret Key completa. O proprietário deve regenerá-la antes de qualquer chamada real e guardar a nova chave directamente no Render.
+- As capturas fornecidas não mostram o `app_id` numérico nem a aprovação B2C. O `PAYTED_APP_ID` tem de ser copiado do detalhe da aplicação no dashboard.
+- O prefixo observado nas capturas (`sk_sandbox_`) não coincide com os exemplos de prefixo publicados em toda a documentação (`sk_test_` / `sk_prod_`). O cliente aceita ambos os formatos Sandbox e Live, mas a PayTED deve confirmar qual o formato definitivo emitido para esta aplicação.
+
+## Regras de conta individual e taxas
+
+- Os Termos publicados dizem que o utilizador deve ter pelo menos 18 anos e ser residente em Moçambique **ou** ter uma empresa registada no país. Portanto, os termos aparentam permitir pessoa singular residente em Moçambique, sem obrigar em todos os casos a uma empresa registada. Isto não dispensa KYC, aprovação da aplicação ou confirmação directa da PayTED.
+- O portal anuncia 0% de taxa nas vendas/recebimentos C2B e taxa no levantamento.
+- Os Termos dizem que a taxa de levantamento combina a taxa PayTED e a taxa da operadora; os valores exactos são acordados na activação. Não existe taxa numérica pública confirmada para fixar no código.
+- Os Termos publicados indicam mínimo de levantamento 100 MZN e máximo de 500.000 MZN, com disponibilidade anunciada 24/7. O endpoint B2C da aplicação valida esses limites para cada transferência.
+- A taxa interna de 21% já definida no programa de afiliados permanece intacta. Não foi recalculada nem substituída por uma taxa PayTED desconhecida.
+
+## Integração implementada na ESTRADA-JB
+
+### Página administrativa
+
+A secção «Formas de pagamento» apresenta PayTED e ePay em cartões separados, com links oficiais e estado de configuração C2B/B2C. A ePay continua a ser o fornecedor por omissão; não se altera o checkout actual enquanto `SUBSCRIPTION_PAYMENT_PROVIDER` não for explicitamente configurado como `payted`.
+
+### C2B — assinaturas PayTED
+
+- Novo endpoint autenticado `POST /api/payments/payted-create`, com idempotência por UID + chave do pedido.
+- Checkout hospedado usa o contrato documentado `POST /api/checkout`.
+- O endpoint existente `POST /api/payments/create` pode delegar para PayTED apenas quando `SUBSCRIPTION_PAYMENT_PROVIDER=payted`; por omissão continua ePay.
+- O estado pode ser reconciliado pela consulta documentada `GET /api/v1/payments/{id}`.
+- Novo webhook `POST /api/payments/payted-webhook`, valida assinatura HMAC-SHA256 no header `X-Payted-Signature`, preserva o corpo bruto no router Render e passa eventos normalizados pelo mesmo motor idempotente de activação de subscrição e comissão.
+- A activação fica bloqueada enquanto `PAYTED_C2B_ENABLED` não for `true`.
+
+### B2C — levantamentos de afiliados
+
+- Novo adaptador `lib/payted.js` para `POST /api/v1/transfers`, com validação da carteira/prefixo e limites publicados.
+- O painel administrativo de afiliados mostra «Enviar PayTED» apenas quando existem chave privada e flags B2C activada/aprovada.
+- O proprietário aprova o pedido e inicia o envio. O endpoint protegido `POST /api/admin/affiliates/payted-payout` envia o valor líquido já calculado pelo sistema, sem alterar as regras, níveis ou taxa interna de 21%.
+- Cada pedido só admite uma tentativa PayTED. Se a resposta for ambígua ou houver timeout, o estado fica bloqueado para evitar duplicação; o proprietário deve verificar o dashboard PayTED. O sistema não repete automaticamente uma transferência de resultado desconhecido.
+- Depois de confirmar a transferência no dashboard PayTED, o proprietário regista a referência e marca o pedido como pago. O envio é automatizado via API, mas a reconciliação final permanece manual porque a documentação pública consultada não descreve endpoint B2C de consulta/estado.
+- A integração B2C não é activada sem aprovação prévia escrita PayTED e configuração explícita das flags privadas.
 
 ## Variáveis privadas no backend Render
 
-Configurar apenas no serviço existente `estrada-jb-api` (`srv-dcj9k26gekts7397af4g`), em Environment. Nunca colocar valores destas variáveis no GitHub, Firestore, frontend, logs ou conversas.
+Serviço existente: `estrada-jb-api` (`srv-dcj9k26gekts7397af4g`). As variáveis devem ser definidas no Render, nunca no GitHub, frontend, Firestore, logs ou chat.
 
 | Variável | Finalidade |
 |---|---|
-| `PAYTED_API_KEY` | Chave privada Sandbox/Live. O código reconhece os prefixos documentados/observados `sk_sandbox_`, `sk_test_`, `sk_live_` e `sk_prod_`. |
-| `PAYTED_APP_ID` | ID numérico da aplicação criada no painel PayTED. |
-| `PAYTED_WEBHOOK_SECRET` | Segredo para validar `X-Payted-Signature` quando o webhook for implementado/activado. |
-| `PAYTED_ENABLED` | Flag operacional, manter `false` até existir integração de checkout validada. Não activa pagamentos por si só. |
-| `PAYTED_B2C_APPROVED` | Manter `false` até receber aprovação B2C escrita da PayTED. A flag não substitui a aprovação do fornecedor. |
+| `PAYTED_API_KEY` | Secret Key privada Sandbox/Live regenerada. Prefixos aceites pelo código: `sk_sandbox_`, `sk_test_`, `sk_live_`, `sk_prod_`. |
+| `PAYTED_APP_ID` | ID numérico da aplicação «Aprenda e ganha». |
+| `PAYTED_WEBHOOK_SECRET` | Segredo HMAC para validar `X-Payted-Signature`. |
+| `PAYTED_C2B_ENABLED` | Manter `false` até validar checkout/webhook em Sandbox. |
+| `SUBSCRIPTION_PAYMENT_PROVIDER` | Manter `epay`; só mudar para `payted` após teste e decisão do proprietário. |
+| `PAYTED_B2C_ENABLED` | Manter `false` até a PayTED aprovar formalmente transferências. |
+| `PAYTED_B2C_APPROVED` | Manter `false` até aprovação escrita da PayTED; a flag não substitui a aprovação do fornecedor. |
 
-A chave Sandbox completa foi exposta numa captura enviada na conversa. Antes de qualquer teste, o proprietário deve regenerá-la no painel PayTED e configurar a nova chave directamente no Render. Não copiar a chave antiga nem a nova para mensagens ou ficheiros.
+Nenhuma destas variáveis está actualmente configurada no serviço Render (auditoria de nomes de variáveis de 29/12/2026). Não foram criadas variáveis nem alterados segredos.
 
-## Teste de conectividade implementado
+## Limites conhecidos / confirmação necessária à PayTED
 
-- Endpoint administrativo protegido: `GET /api/admin/payment-providers` devolve estado sem credenciais.
-- Teste de leitura: `POST /api/admin/payment-providers` com `{"action":"test-payted"}`.
-- A chamada server-side consulta `GET https://pay.ted.co.mz/api/v1/payments?limit=1` com Bearer token e timeout de 12 segundos.
-- O resultado devolve apenas sucesso/erro, ambiente e código HTTP do fornecedor; não devolve a chave nem registos de clientes.
-- Ambos os endpoints exigem autenticação Firebase e autorização exclusiva `ADMIN_OWNER_UID`.
+- Confirmar por escrito que a conta «Aprenda e ganha» pode operar como pessoa singular residente em Moçambique, com KYC aplicável.
+- Confirmar o `app_id` exacto e o contrato de checkout aplicável à aplicação.
+- Confirmar prefixos oficiais da chave Sandbox/Live, URL/campos do callback e se `reference` no webhook corresponde sempre a `referencia_externa`.
+- Confirmar taxas exactas C2B/B2C, limites operacionais específicos da conta, saldo mínimo/necessidade de pré-financiamento e se existe API batch pública.
+- Solicitar activação/aprovação B2C antes de enviar qualquer comissão.
 
-## Capacidades PayTED documentadas e limites
+## Segurança e validação
 
-- A documentação apresenta API REST com autenticação Bearer, M-Pesa/e-Mola e webhooks.
-- O portal anuncia 0% nas vendas e cobra no levantamento; os termos dizem que os valores exactos da taxa PayTED + operadora são acordados na activação. Não fixar taxa de levantamento sem proposta comercial escrita.
-- Os termos publicados referem elegibilidade de maiores de 18 anos residentes em Moçambique ou empresas registadas; isso não dispensa KYC nem garante aprovação individual da aplicação.
-- M-Pesa B2C usa `POST /v1/transfers` e requer aprovação prévia de conformidade. e-Mola documenta `POST /v1/transfers` com `method: "emola"`. Operações de valor elevado podem exigir confirmação manual.
-- O checkout C2B aparece em documentação com contratos/rotas diferentes (`/api/checkout`, `/api/debit` e API REST `/payments`). Antes de integrar pagamentos de assinaturas, confirmar com PayTED qual contrato corresponde à aplicação «Aprenda e ganha», o formato do `app_id`, callback, webhook e estados finais.
-- A integração B2C não está ligada ao motor de levantamentos de afiliados nesta fase. Não marcar pedidos como pagos, não debitar saldo de afiliados e não executar transferências reais até haver aprovação, contrato confirmado, testes Sandbox e autorização específica do proprietário.
-
-## Segurança e sequência de activação
-
-1. Regenerar a chave Sandbox exposta e guardá-la no Render.
-2. Configurar `PAYTED_API_KEY`, `PAYTED_APP_ID` e `PAYTED_WEBHOOK_SECRET` no backend Render.
-3. Manter `PAYTED_ENABLED=false` e `PAYTED_B2C_APPROVED=false`.
-4. Abrir a nova página administrativa e executar «Testar ligação»; confirmar resposta real Sandbox.
-5. Pedir à PayTED confirmação escrita de elegibilidade como pessoa singular, tarifas C2B/B2C, limites, saldo pré-financiado, autorização B2C e necessidade de confirmação manual.
-6. Só depois de confirmação do contrato, implementar checkout/webhook C2B e adaptador B2C idempotente, com reconciliação e reversão segura. Testes financeiros reais exigem autorização específica do proprietário.
+- A chave privada não é enviada ao browser nem devolvida pela API administrativa.
+- O botão «Validar configuração» apenas verifica presença/formato da chave e App ID. A documentação pública consultada não fornece endpoint health seguro; o botão não afirma que a ligação de rede foi testada e não cria pagamentos.
+- Webhook autenticado por HMAC; processamento C2B reutiliza idempotência e valida referência, valor, moeda e ID do pagamento.
+- B2C exige autenticação exclusiva do proprietário, pedido previamente aprovado, saldo líquido reservado, flags B2C e tentativa única. Timeout/resposta ambígua bloqueia novas tentativas.
+- Testes automatizados usam mocks; não criam pagamentos, não transferem dinheiro e não alteram ambiente Live.
 
 ## Fontes oficiais consultadas
 
 - https://pay.ted.co.mz/docs
 - https://pay.ted.co.mz/docs/autenticacao
+- https://pay.ted.co.mz/docs/pagamentos/criar
+- https://pay.ted.co.mz/docs/pagamentos/consultar
+- https://pay.ted.co.mz/docs/pagamentos/webhook
 - https://pay.ted.co.mz/docs/mpesa/b2c
 - https://pay.ted.co.mz/docs/emola/transferencia
-- https://pay.ted.co.mz/docs/pagamentos/webhook
 - https://pay.ted.co.mz/terms
+- https://pay.ted.co.mz/
