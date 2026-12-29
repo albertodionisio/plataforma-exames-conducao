@@ -24,7 +24,9 @@ const routes = {
   "POST /api/admin/overview": "./api/admin/overview",
   "GET /api/admin/analytics": "./api/admin/analytics",
   "GET /api/admin/list": "./api/admin/list",
-  "POST /api/admin/epay-sync": "./api/admin/epay-sync"
+  "POST /api/admin/epay-sync": "./api/admin/epay-sync",
+  "GET /api/admin/payment-providers": "./api/admin/payment-providers",
+  "POST /api/admin/payment-providers": "./api/admin/payment-providers"
 };
 const allowed = String(process.env.ALLOWED_ORIGINS || "").split(",").map(x => x.trim()).filter(Boolean);
 function send(res, status, body) {
