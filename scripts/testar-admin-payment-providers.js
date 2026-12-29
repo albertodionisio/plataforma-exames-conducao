@@ -115,7 +115,7 @@ const originalFetch = global.fetch;
     assert.ok(api.includes("authenticatedOwner") && api.includes("test-payted"), "endpoint protegido pelo proprietário");
     assert.ok(paytedCreate.includes("createCheckout") && paytedCreate.includes("checkoutTransactionId"), "checkout C2B idempotente");
     assert.ok(paytedWebhook.includes("verifyWebhook") && paytedWebhook.includes("applyProviderPayment"), "webhook PayTED assinado e reconciliado");
-    assert.ok(payoutApi.includes("authenticatedOwner") && payoutApi.includes("paytedTransferState") && payoutApi.includes("PayTED B2C"), "payout B2C protegido contra repetição");
+    assert.ok(payoutApi.includes("authenticatedOwner") && payoutApi.includes("paytedPayout.submit"), "payout B2C protegido contra repetição");
     assert.ok(affiliateWithdrawal.includes("autoPayoutEnabled") && affiliateWithdrawal.includes("automatic: true"), "o envio automático depende de flag explícita");
     assert.ok(payoutService.includes("paytedTransferState") && payoutService.includes("automatic") && payoutService.includes("unknown"), "serviço de payout com bloqueio anti-duplicação");
     assert.doesNotMatch(api, /PAYTED_API_KEY|PAYTED_WEBHOOK_SECRET/);
