@@ -1327,3 +1327,10 @@
 
 ## 2026-12-29 — GER-053 — AdCash removido das páginas públicas
 - Retirados biblioteca, zonas, anúncios das Definições e página de teste. `public/ads/espacos.js` mantém cinco espaços vazios e as Definições um de 300×250.
+
+## 2026-12-29 — FE-019 — separar anúncio intermédio da grelha do catálogo — CONCLUÍDA
+- Confirmado que `app.js` fecha a grelha após o Exame 24, apresenta o espaço intermédio fora da grelha e abre uma nova grelha para os Exames 25–51; a regra de acesso aos exames não foi alterada.
+- Mantida a classe responsiva `.catalogo-anuncio-intervalo` já existente em `styles.css`.
+- O teste `scripts/testar-espacos-reservados.js` passou a verificar a posição depois do Exame 24, a separação da grelha e o alinhamento CSS; o passo «Testar espaços reservados» no workflow Firebase run [52471705277](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52471705277) terminou SUCCESS.
+- Frontend Render publicou o commit de teste `0eda7d27225e85d738cb6d874a8e6f386b6ebf8b` no deployment `dep-dcpltpqlj4ac73e0js6g`, estado LIVE.
+- O workflow Firebase global ainda estava em execução na consulta; a conclusão do teste específico e a publicação Render foram confirmadas separadamente. Não foram efectuados testes financeiros nem alterações a fornecedores.
