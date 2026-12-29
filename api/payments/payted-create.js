@@ -61,8 +61,8 @@ module.exports = async function createPaytedPayment(req, res) {
     const origin = lib.baseUrl(req);
     const checkout = await payted.createCheckout({
       amount: plan.amount, externalReference, transactionId: requestId, planCode: body.planCode,
-      returnUrl: origin + "/?payment=" + encodeURIComponent(requestId) + "#/planos",
-      cancelUrl: origin + "/?payment=" + encodeURIComponent(requestId) + "#/planos"
+      returnUrl: origin + "/?payment=" + encodeURIComponent(requestId) + "#/planos-payted",
+      cancelUrl: origin + "/?payment=" + encodeURIComponent(requestId) + "#/planos-payted"
     });
     await paymentRef.update({
       providerPaymentId: checkout.paymentId, paymentUrl: checkout.checkoutUrl,
