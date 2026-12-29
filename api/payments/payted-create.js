@@ -73,7 +73,9 @@ module.exports = async function createPaytedPayment(req, res) {
     });
   } catch (error) {
     if (paymentRef && createdNew) {
-      try { await paymentRef.update({ status: Number.isFinite(error.providerStatus) && error.providerStatus < 500 ? "failed" : "creation_unknown", updatedAt: lib.serverTimestamp() }); } catch (_) {}
+      const definitiveFailure = [400,401,403,404,409,422].includes(Number(error.status)) ||
+        (Number.isFinite(error.providerStatus) && error.providerStatus < 500);
+      try { await paymentRef.update({ status: definitiveFailure ? "failed" : "creation_unknown", updatedAt: lib.serverTimestamp() }); } catch (_) {}
     }
     console.error("Falha ao criar checkout PayTED:", error && error.message);
     return lib.json(res, lib.safeError(error), { error: error && [400,401,403,409].includes(error.status)
