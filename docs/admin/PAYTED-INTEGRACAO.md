@@ -44,9 +44,9 @@ A secção «Formas de pagamento» apresenta PayTED e ePay em cartões separados
 
 - Novo adaptador `lib/payted.js` para `POST /api/v1/transfers`, com validação da carteira/prefixo e limites publicados.
 - O painel administrativo de afiliados mostra «Enviar PayTED» apenas quando existem chave privada e flags B2C activada/aprovada.
-- O proprietário aprova o pedido e inicia o envio. O endpoint protegido `POST /api/admin/affiliates/payted-payout` envia o valor líquido já calculado pelo sistema, sem alterar as regras, níveis ou taxa interna de 21%.
+- O modo assistido permite ao proprietário aprovar o pedido e iniciar o envio pelo endpoint protegido `POST /api/admin/affiliates/payted-payout`. Existe também modo automático opcional: depois do pedido do afiliado, o backend pode aprovar e enviar o valor líquido através da mesma rotina, apenas quando `PAYTED_AUTO_PAYOUT_ENABLED=true`, B2C estiver activado e a aprovação formal estiver registada. O valor líquido já calculado pelo sistema é enviado sem alterar as regras, níveis ou taxa interna de 21%.
 - Cada pedido só admite uma tentativa PayTED. Se a resposta for ambígua ou houver timeout, o estado fica bloqueado para evitar duplicação; o proprietário deve verificar o dashboard PayTED. O sistema não repete automaticamente uma transferência de resultado desconhecido.
-- Depois de confirmar a transferência no dashboard PayTED, o proprietário regista a referência e marca o pedido como pago. O envio é automatizado via API, mas a reconciliação final permanece manual porque a documentação pública consultada não descreve endpoint B2C de consulta/estado.
+- Depois de confirmar a transferência no dashboard PayTED, o proprietário regista a referência e marca o pedido como pago. O envio é automatizado via API quando o modo assistido é accionado ou o modo automático está expressamente activado. A reconciliação final permanece manual porque a documentação pública consultada não descreve endpoint B2C de consulta/estado.
 - A integração B2C não é activada sem aprovação prévia escrita PayTED e configuração explícita das flags privadas.
 
 ## Variáveis privadas no backend Render
@@ -62,6 +62,7 @@ Serviço existente: `estrada-jb-api` (`srv-dcj9k26gekts7397af4g`). As variáveis
 | `SUBSCRIPTION_PAYMENT_PROVIDER` | Manter `epay`; só mudar para `payted` após teste e decisão do proprietário. |
 | `PAYTED_B2C_ENABLED` | Manter `false` até a PayTED aprovar formalmente transferências. |
 | `PAYTED_B2C_APPROVED` | Manter `false` até aprovação escrita da PayTED; a flag não substitui a aprovação do fornecedor. |
+| `PAYTED_AUTO_PAYOUT_ENABLED` | Manter `false` até testar Sandbox, regras anti-fraude e obter autorização específica do proprietário para envio automático após pedido. |
 
 Nenhuma destas variáveis está actualmente configurada no serviço Render (auditoria de nomes de variáveis de 29/12/2026). Não foram criadas variáveis nem alterados segredos.
 
