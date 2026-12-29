@@ -133,7 +133,10 @@
   }
 
   var chavesCheckoutMemoria = {};
-  var PREFIXO_CHAVE_CHECKOUT = "estrada.epay.idempotency.";
+  var fornecedorCheckout = "epay";
+  function prefixoChaveCheckout() {
+    return fornecedorCheckout === "payted" ? "estrada.payted.idempotency." : "estrada.epay.idempotency.";
+  }
 
   function novaChaveCheckout() {
     if (window.crypto && typeof window.crypto.randomUUID === "function") return window.crypto.randomUUID();
@@ -144,7 +147,7 @@
   }
 
   function obterChaveCheckout(codigo) {
-    var storageKey = PREFIXO_CHAVE_CHECKOUT + codigo;
+    var storageKey = prefixoChaveCheckout() + codigo;
     try {
       if (window.sessionStorage) {
         var guardada = window.sessionStorage.getItem(storageKey);
@@ -165,7 +168,7 @@
       if (!storage) return;
       for (var i = storage.length - 1; i >= 0; i--) {
         var key = storage.key(i);
-        if (key && key.indexOf(PREFIXO_CHAVE_CHECKOUT) === 0) storage.removeItem(key);
+        if (key && key.indexOf(prefixoChaveCheckout()) === 0) storage.removeItem(key);
       }
     } catch (_) {}
   }
@@ -181,7 +184,7 @@
     botao.textContent = "A preparar pagamento...";
     var chaveIdempotencia = obterChaveCheckout(codigo);
     utilizador.getIdToken().then(function (token) {
-      return fetch(apiUrl("/api/payments/create"), {
+      return fetch(apiUrl(fornecedorCheckout === "payted" ? "/api/payments/payted-create" : "/api/payments/create"), {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -197,8 +200,10 @@
       });
     }).then(function (dados) {
       var destino = new URL(dados.payment_url);
-      if (destino.protocol !== "https:" || destino.hostname !== "checkout.epay.co.mz") {
-        throw new Error("A ePay devolveu um endereço de pagamento inválido.");
+      var hostsPermitidos = fornecedorCheckout === "payted" ?
+        ["pay.ted.co.mz", "payted.co.mz"] : ["checkout.epay.co.mz"];
+      if (destino.protocol !== "https:" || hostsPermitidos.indexOf(destino.hostname) === -1) {
+        throw new Error("O fornecedor devolveu um endereço de pagamento inválido.");
       }
       window.location.assign(destino.toString());
     }).catch(function (erro) {
@@ -258,7 +263,7 @@
             limparChavesCheckout();
             aviso.textContent = "O pagamento não foi concluído. Podes tentar novamente quando quiseres.";
           } else if (tentativas < 24) {
-            aviso.textContent = "Estamos a confirmar o pagamento com a ePay. Aguarda, por favor...";
+            aviso.textContent = "Estamos a confirmar o pagamento com " + (fornecedorCheckout === "payted" ? "PayTED" : "ePay") + ". Aguarda, por favor...";
             window.setTimeout(consultar, 5000);
           } else {
             aviso.textContent = "O pagamento ainda está pendente. Não precisas de pagar novamente; actualiza esta página mais tarde para consultar o estado.";
@@ -278,7 +283,8 @@
     }
   }
 
-  function renderizar() {
+  function renderizar(fornecedor) {
+    fornecedorCheckout = fornecedor === "payted" ? "payted" : "epay";
     var raiz = document.getElementById("assinaturas-app");
     if (!raiz) return;
     raiz.replaceChildren();
@@ -290,9 +296,10 @@
     }
 
     var cabecalho = elemento("header", "assinaturas-cabecalho");
-    cabecalho.appendChild(elemento("p", "assinaturas-sobretitulo", "ASSINATURAS E ACESSO"));
-    cabecalho.appendChild(elemento("h1", "", "Escolhe o plano certo para ti"));
-    cabecalho.appendChild(elemento("p", "assinaturas-intro", "Compara os períodos de acesso e os benefícios de cada opção."));
+    cabecalho.appendChild(elemento("p", "assinaturas-sobretitulo", fornecedorCheckout === "payted" ? "PAGAMENTOS PAYTED" : "PAGAMENTOS EPAY"));
+    cabecalho.appendChild(elemento("h1", "", fornecedorCheckout === "payted" ? "Planos PayTED" : "Planos ePay"));
+    cabecalho.appendChild(elemento("p", "assinaturas-intro", "Compara os períodos de acesso e os benefícios de cada opção. " +
+      (fornecedorCheckout === "payted" ? "O pagamento será processado pela PayTED." : "O pagamento será processado pela ePay.")));
     raiz.appendChild(cabecalho);
 
     // Documentação dos pacotes recolhida: começa fechada e só abre por escolha do utilizador.
