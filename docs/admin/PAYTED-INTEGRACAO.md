@@ -93,3 +93,10 @@ Nenhuma destas variáveis está actualmente configurada no serviço Render (audi
 - https://pay.ted.co.mz/docs/emola/transferencia
 - https://pay.ted.co.mz/terms
 - https://pay.ted.co.mz/
+
+## Evidência de publicação e CI — 29/12/2026
+
+- CI Firebase: [run 52474215505 — SUCCESS](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52474215505).
+- CI router Render: [run 52474037718 — SUCCESS](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52474037718).
+- Frontend e backend Render LIVE no commit `c26b21be90f32cc242670761daa29509cb5370bf`.
+- As variáveis PAYTED ainda não estão configuradas; a activação comercial permanece pendente do proprietário/fornecedor.
