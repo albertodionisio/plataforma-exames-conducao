@@ -109,7 +109,7 @@ const originalFetch = global.fetch;
     assert.ok(api.includes("authenticatedOwner") && api.includes("test-payted"), "endpoint protegido pelo proprietário");
     assert.ok(paytedCreate.includes("createCheckout") && paytedCreate.includes("checkoutTransactionId"), "checkout C2B idempotente");
     assert.ok(paytedWebhook.includes("verifyWebhook") && paytedWebhook.includes("applyProviderPayment"), "webhook PayTED assinado e reconciliado");
-    assert.ok(payoutApi.includes("authenticatedOwner") && payoutApi.includes("paytedTransferState") && payoutApi.includes("PAYTED B2C"), "payout B2C protegido contra repetição");
+    assert.ok(payoutApi.includes("authenticatedOwner") && payoutApi.includes("paytedTransferState") && payoutApi.includes("PayTED B2C"), "payout B2C protegido contra repetição");
     assert.doesNotMatch(api, /PAYTED_API_KEY|PAYTED_WEBHOOK_SECRET/);
 
     const vm = require("node:vm");
