@@ -49,6 +49,7 @@ jobs:
           node --check api/affiliates/dashboard.js
           node --check api/affiliates/withdrawal.js
           node --check api/admin/affiliates/withdrawal.js
+          node --check public/afiliados/admin.js
           node --check scripts/testar-admin-affiliate-finance.js
           node --check scripts/testar-espacos-reservados.js
           node --check api/admin/affiliates/reverse.js
