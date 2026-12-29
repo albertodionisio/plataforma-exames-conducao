@@ -67,7 +67,7 @@ assert.match(feedback, /authenticatedUser/);
 assert.match(feedback, /count >= 5/);
 assert.match(feedback, /message.length > 2000/);
 assert.match(feedback, /body\.privacyAccepted !== true/);
-assert.match(app, /"reports","feedback"\]\.indexOf\(modulo\)/, "O proprietário deve ter acesso ao módulo de feedback.");
+assert.match(app, /"reports","feedback","payment-providers"\]\.indexOf\(modulo\)/, "O proprietário deve ter acesso ao módulo de feedback.");
 
 assert.match(plansJs, /assinaturas-resumo-toggle/);
 assert.match(plansJs, /abrirResumo\.addEventListener\("click"/);
