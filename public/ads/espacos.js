@@ -1,4 +1,4 @@
-/* Espaços reservados: caixas vazias, sem rede de anúncios nem scripts de terceiros. */
+/* Espaços reservados. Só o fundo do Catálogo está ligado (AdCash 12608622, 300×250). */
 (function (window) {
   "use strict";
   var slots = {
@@ -16,10 +16,39 @@
     return "<div class='espaco-reservado espaco-reservado--" + slot.size +
       "' data-espaco-reservado='" + id + "' aria-hidden='true'></div>";
   }
+  var biblioteca = null;
+  function carregarBiblioteca() {
+    if (biblioteca) return biblioteca;
+    biblioteca = new Promise(function (resolve, reject) {
+      var script = document.createElement("script");
+      script.id = "aclib";
+      script.async = true;
+      script.src = "https://www.acscdn.com/script/aclib.js";
+      script.onload = resolve;
+      script.onerror = function () { biblioteca = null; script.remove(); reject(); };
+      document.head.appendChild(script);
+    });
+    return biblioteca;
+  }
+
+  function mount(root) {
+    if (!root || !root.querySelectorAll) return;
+    root.querySelectorAll("[data-espaco-reservado='catalogo-inferior']").forEach(function (caixa) {
+      if (caixa.dataset.anuncioPedido) return;
+      caixa.dataset.anuncioPedido = "1";
+      carregarBiblioteca().then(function () {
+        if (!caixa.isConnected) return;
+        var chamada = document.createElement("script");
+        chamada.text = "aclib.runBanner({ zoneId: '12608622' });";
+        caixa.appendChild(chamada);
+      }, function () { delete caixa.dataset.anuncioPedido; });
+    });
+  }
+
   window.ESTRADA_ADS = {
     slots: slots,
     html: html,
-    mount: function () {},
+    mount: mount,
     setPlanProvider: function (provider) {
       if (typeof provider === "function") planProvider = provider;
     }
