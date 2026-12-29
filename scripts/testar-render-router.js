@@ -76,8 +76,9 @@ for (const file of mappedModules) {
   assert.ok(allApiFiles.includes(file), "O dispatcher aponta para um módulo que não existe na árvore API: " + path.relative(root, file));
 }
 
-assert.match(source, /const rawRoutes = new Set\(\["\/api\/payments\/callback", "\/api\/payments\/webhook", "\/api\/sync\/state"\]\)/,
+assert.match(source, /const rawRoutes = new Set\(\["\/api\/payments\/callback", "\/api\/payments\/webhook", "\/api\/payments\/payted-webhook", "\/api\/sync\/state"\]\)/,
   "O tratamento de corpo bruto dos callbacks/webhooks foi alterado.");
+assert.match(source, /X-Payted-Signature/, "O preflight CORS deve aceitar a assinatura do webhook PayTED.");
 assert.match(source, /if \(req\.method === "OPTIONS"\)/, "O preflight CORS deve continuar activo.");
 assert.match(source, /originAllowed\(origin\)/, "A validação de origens CORS deve continuar activa.");
 assert.match(source, /size > 32768/, "O limite de 32 KiB para JSON deve continuar activo.");
