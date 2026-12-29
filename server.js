@@ -8,6 +8,7 @@ const routes = {
   "POST /api/payments/create": "./api/payments/create",
   "POST /api/payments/payted-create": "./api/payments/payted-create",
   "POST /api/payments/payted-webhook": "./api/payments/payted-webhook",
+  "POST /api/admin/affiliates/payted-payout": "./api/admin/affiliates/payted-payout",
   "GET /api/payments/status": "./api/payments/status",
   "POST /api/payments/callback": "./api/payments/callback",
   "POST /api/payments/webhook": "./api/payments/webhook",
