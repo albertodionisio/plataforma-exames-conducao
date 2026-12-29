@@ -11,6 +11,9 @@ module.exports = async function paytedAffiliatePayout(req, res) {
     const body = req.body || {};
     const id = String(body.withdrawalId || "").trim();
     if (!id || id.length > 180) return epay.json(res, 400, { error: "Pedido de levantamento inválido." });
+    const providerConfig = payted.configuration();
+    if (!providerConfig.configured || !providerConfig.b2cEnabled || !providerConfig.b2cApproved)
+      return epay.json(res, 409, { error: "PayTED B2C ainda não está configurado e aprovado. O pedido permanece aprovado, sem tentativa de transferência." });
     const db = epay.getDb();
     withdrawalRef = db.collection("affiliate_withdrawals").doc(id);
     attemptId = crypto.randomUUID();
