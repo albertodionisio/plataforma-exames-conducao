@@ -1275,9 +1275,9 @@ function pararRelogio() {
         html+="<div class='admin-provider-grid'>";
         html+="<article class='admin-provider-card admin-provider-card--payted'><div class='admin-provider-card-head'><div><p class='admin-provider-kicker'>NOVO FORNECEDOR</p><h3>PayTED</h3></div><span class='admin-provider-environment'>"+envLabel(p.environment)+"</span></div>";
         html+="<p class='admin-provider-description'>Recebimentos por M-Pesa/e-Mola e transferências B2C, sujeitos às permissões da conta.</p>";
-        html+="<dl class='admin-provider-facts'><div><dt>Chave API</dt><dd>"+stateLabel(p.configured)+"</dd></div><div><dt>App ID</dt><dd>"+stateLabel(p.appIdConfigured)+"</dd></div><div><dt>Webhook secret</dt><dd>"+stateLabel(p.webhookSecretConfigured)+"</dd></div><div><dt>Recebimento C2B</dt><dd>API documentada · checkout por integrar</dd></div><div><dt>Flag PAYTED_ENABLED</dt><dd>"+(p.enabled?"Activa no ambiente":"Desactivada")+"</dd></div><div><dt>Levantamentos B2C</dt><dd>"+(p.b2cApproved?"Aprovação declarada na configuração":"Aguardar aprovação da PayTED")+"</dd></div></dl>";
-        html+="<div class='admin-provider-actions'><a class='btn sec' href='"+result.data.portals.payted+"' target='_blank' rel='noopener noreferrer'>Abrir PayTED</a><button class='btn' id='admin-payted-test' type='button' "+(p.configured?"":"disabled")+">Testar ligação</button></div>";
-        html+="<p class='admin-provider-note'>O teste consulta apenas a API; não cria cobranças nem transfere dinheiro. A aprovação B2C deve ser confirmada directamente com a PayTED.</p></article>";
+        html+="<dl class='admin-provider-facts'><div><dt>Chave API</dt><dd>"+stateLabel(p.configured)+"</dd></div><div><dt>App ID</dt><dd>"+stateLabel(p.appIdConfigured)+"</dd></div><div><dt>Webhook secret</dt><dd>"+stateLabel(p.webhookSecretConfigured)+"</dd></div><div><dt>Recebimento C2B</dt><dd>API documentada · checkout por integrar</dd></div><div><dt>Flag PAYTED_ENABLED</dt><dd>"+(p.c2bEnabled?"Activa no ambiente":"Desactivada")+"</dd></div><div><dt>Levantamentos B2C</dt><dd>"+(p.b2cApproved && p.b2cEnabled?"Aprovado e activado":p.b2cApproved?"Aprovação declarada; falta activar":"Aguardar aprovação da PayTED")+"</dd></div></dl>";
+        html+="<div class='admin-provider-actions'><a class='btn sec' href='"+result.data.portals.payted+"' target='_blank' rel='noopener noreferrer'>Abrir PayTED</a><button class='btn' id='admin-payted-test' type='button' "+(p.configured?"":"disabled")+">Validar configuração</button></div>";
+        html+="<p class='admin-provider-note'>Esta validação verifica apenas as credenciais e o App ID configurados; a documentação não publica um endpoint de health seguro. Não cria cobranças nem transfere dinheiro. O C2B e o B2C têm activaçōes separadas.</p></article>";
         html+="<article class='admin-provider-card admin-provider-card--epay'><div class='admin-provider-card-head'><div><p class='admin-provider-kicker'>FORNECEDOR EXISTENTE</p><h3>ePay</h3></div><span class='admin-provider-environment'>"+envLabel(e.environment)+"</span></div>";
         html+="<p class='admin-provider-description'>Integração actual de pagamentos de assinaturas, recebimentos e reconciliação financeira.</p>";
         html+="<dl class='admin-provider-facts'><div><dt>Chave API no backend</dt><dd>"+stateLabel(e.configured)+"</dd></div><div><dt>Checkout e reconciliação</dt><dd>"+(e.existingIntegrationPreserved?"Integração existente preservada":"A verificar")+"</dd></div><div><dt>Estado</dt><dd>"+(e.enabled?"Configuração detectada":"Por configurar")+"</dd></div></dl>";
@@ -1290,12 +1290,12 @@ function pararRelogio() {
         if(testButton)testButton.addEventListener("click",function(){
           var output=destino.querySelector("#admin-payted-test-result");
           testButton.disabled=true;testButton.textContent="A testar...";
-          if(output)output.textContent="A verificar a chave com uma consulta de leitura à PayTED...";
+          if(output)output.textContent="A validar o formato da chave privada e o App ID. Não será criada qualquer transacção.";
           fetch(apiUrl("/api/admin/payment-providers"),{method:"POST",headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({action:"test-payted"})})
           .then(function(response){return response.json().then(function(data){return {ok:response.ok,data:data};});})
           .then(function(test){
             if(!test.ok)throw new Error(test.data.error||"A PayTED não confirmou a ligação.");
-            if(output)output.textContent="Ligação confirmada pela PayTED ("+envLabel(test.data.environment)+"). Nenhuma transacção financeira foi criada.";
+            if(output)output.textContent=test.data.networkVerified?"Ligação confirmada pela PayTED.":"Configuração local válida ("+envLabel(test.data.environment)+"). A ligação de rede ainda não foi verificada; nenhuma transacção financeira foi criada.";
           })
           .catch(function(error){if(output)output.textContent="Teste não concluído: "+(error.message||"erro de comunicação");})
           .finally(function(){testButton.disabled=false;testButton.textContent="Testar ligação";});
