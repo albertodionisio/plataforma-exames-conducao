@@ -6,6 +6,8 @@ const routes = {
   "POST /api/auth/phone": "./api/auth/phone",
   "POST /api/auth/email-check": "./api/auth/email-check",
   "POST /api/payments/create": "./api/payments/create",
+  "POST /api/payments/payted-create": "./api/payments/payted-create",
+  "POST /api/payments/payted-webhook": "./api/payments/payted-webhook",
   "GET /api/payments/status": "./api/payments/status",
   "POST /api/payments/callback": "./api/payments/callback",
   "POST /api/payments/webhook": "./api/payments/webhook",
@@ -57,7 +59,7 @@ const server = http.createServer(async (req, res) => {
   const target = routes[key];
   if (!target) return send(res, 404, { error: "Rota não encontrada." });
   req.query = Object.fromEntries(url.searchParams.entries());
-  const rawRoutes = new Set(["/api/payments/callback", "/api/payments/webhook", "/api/sync/state"]);
+  const rawRoutes = new Set(["/api/payments/callback", "/api/payments/webhook", "/api/payments/payted-webhook", "/api/sync/state"]);
   if (!rawRoutes.has(url.pathname)) {
     try {
       const chunks = []; let size = 0;
