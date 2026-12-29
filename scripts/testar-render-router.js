@@ -30,7 +30,9 @@ const expected = [
   ["POST", "/api/admin/overview", "./api/admin/overview"],
   ["GET", "/api/admin/analytics", "./api/admin/analytics"],
   ["GET", "/api/admin/list", "./api/admin/list"],
-  ["POST", "/api/admin/epay-sync", "./api/admin/epay-sync"]
+  ["POST", "/api/admin/epay-sync", "./api/admin/epay-sync"],
+  ["GET", "/api/admin/payment-providers", "./api/admin/payment-providers"],
+  ["POST", "/api/admin/payment-providers", "./api/admin/payment-providers"]
 ];
 
 const actual = [];
@@ -39,7 +41,7 @@ let match;
 while ((match = routePattern.exec(routeBlock[1]))) actual.push([match[1], match[2], match[3]]);
 
 assert.equal(actual.length, expected.length,
-  "O dispatcher deve declarar exactamente as 22 combinações método/rota esperadas.");
+  "O dispatcher deve declarar exactamente as 24 combinações método/rota esperadas.");
 const actualKeys = new Set();
 for (const [method, route, modulePath] of actual) {
   const key = method + " " + route;
