@@ -12,8 +12,16 @@ function status() {
       payted: {
         name: "PayTED",
         ...paytedConfig,
-        receiving: "api_documented_not_activated",
-        payouts: paytedConfig.b2cApproved ? "approved_by_owner_configuration" : "awaiting_provider_approval",
+        receiving: {
+          documented: true,
+          enabled: paytedConfig.c2bEnabled,
+          selectedForSubscriptions: String(process.env.SUBSCRIPTION_PAYMENT_PROVIDER || "epay").trim().toLowerCase() === "payted"
+        },
+        payouts: {
+          enabled: paytedConfig.b2cEnabled,
+          approved: paytedConfig.b2cApproved,
+          methods: ["mpesa", "emola"]
+        },
         methods: ["mpesa", "emola"]
       },
       epay: {
