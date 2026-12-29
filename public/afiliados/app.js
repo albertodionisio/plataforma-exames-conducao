@@ -150,7 +150,8 @@
       withdrawalIdempotencyKey = null;
       try { window.sessionStorage.removeItem("estrada.affiliate.withdrawal.v1"); } catch (_) {}
       notice(result.duplicate ? "Este pedido já tinha sido registado. O estado foi recuperado sem novo desconto." :
-        "Pedido registado. Vais receber " + money(result.net) + " MT após aprovação e transferência manual.");
+        result.payoutStatus ? (result.payoutNote || "Pedido enviado para processamento PayTED. Consulta o estado no histórico.") :
+        "Pedido registado. Vais receber " + money(result.net) + " MT após aprovação e processamento do levantamento.");
       await loadDashboard();
     } catch (error) { notice(error.message, true); }
     finally { button.textContent = "Pedir levantamento"; updateWithdrawalPreview(); }
