@@ -13,3 +13,26 @@
 .espaco-reservado--336x280 { max-width: min(336px, 100%); min-height: 280px; }
 .espaco-reservado--468x60 { max-width: min(468px, 100%); min-height: 60px; }
 .espaco-reservado--300x250 { max-width: min(300px, 100%); min-height: 250px; }
+
+/* Banners de referência HilltopAds — dimensões originais 728×90, adaptáveis ao ecrã. */
+.hilltop-referral {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  margin: 18px auto;
+  overflow: hidden;
+}
+.hilltop-referral a {
+  display: block;
+  width: min(728px, 100%);
+  line-height: 0;
+}
+.hilltop-referral img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 728 / 90;
+  object-fit: contain;
+  border: 0;
+}
