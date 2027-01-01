@@ -1349,3 +1349,11 @@
 - O teste `scripts/testar-espacos-reservados.js` passou a verificar a posição depois do Exame 24, a separação da grelha e o alinhamento CSS; o passo «Testar espaços reservados» no workflow Firebase run [52471705277](https://github.com/albertodionisio/plataforma-exames-conducao/actions/runs/52471705277) terminou SUCCESS.
 - Frontend Render publicou o commit de teste `0eda7d27225e85d738cb6d874a8e6f386b6ebf8b` no deployment `dep-dcpltpqlj4ac73e0js6g`, estado LIVE.
 - O workflow Firebase global ainda estava em execução na consulta; a conclusão do teste específico e a publicação Render foram confirmadas separadamente. Não foram efectuados testes financeiros nem alterações a fornecedores.
+
+## 2027-01-01 — GER-056 — HilltopAds como segunda rede publicitária
+- Por decisão explícita do proprietário, iniciada a integração da HilltopAds sem substituir a AdCash.
+- Criada a posição dedicada `catalogo-hilltop-300x250` no final do Catálogo, com as mesmas regras de elegibilidade da posição inferior existente; o conteúdo AdCash permanece separado.
+- A etiqueta MultiTag Banner 300×250 fornecida pelo proprietário foi isolada em `public/ads/hilltopads.js`, montada pela coordenação SPA e carregada uma vez por contentor.
+- Commits: `e0e0111a8ac5d29cb487158cf4e087c12043e11a`, `48e4dfc9ebcd70dab43111e1aa95cf242824dc88`, `06e1e83782876589aa40241d3ec129ee123d5c7e`, `6d8f4700bafd858604d248117ab69dad9921e2b7`.
+- Estado honesto: integração em código; deployment Render, criativo visível, impressões e receita ainda não confirmados.
+
