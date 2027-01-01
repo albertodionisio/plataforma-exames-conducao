@@ -151,7 +151,6 @@
       app.innerHTML =
         "<section class='quiz-sinais'>" +
           (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-sinais-superior") : "") +
-          (window.ESTRADA_ADS && window.ESTRADA_ADS.referralHTML ? window.ESTRADA_ADS.referralHTML("quiz-referencia") : "") +
           "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>TREINO DE SINALIZAÇÃO</p><div class='quiz-cabecalho-topo'><h1>Quiz de Sinais</h1>" + controloSomHTML() + "</div>" +
           "<p>Escolhe uma categoria e identifica o significado dos sinais. Podes treinar com ou sem limite de tempo.</p></header>" +
           "<div class='quiz-cartao quiz-configuracao'>" +
@@ -162,6 +161,7 @@
             "<select id='quiz-temporizador' class='quiz-select'><option value='0'>Sem limite de tempo</option><option value='30'>30 segundos</option></select>" +
             "<button type='button' class='btn quiz-iniciar' data-quiz-acao='iniciar'>Iniciar quiz</button>" +
             (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-configuracao-inferior") : "") +
+            (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-hilltop-terceiro") : "") +
           "</div>" +
           (mensagem ? "<p class='quiz-erro' role='alert'>" + escapar(mensagem) + "</p>" : "") +
         "</section>";
