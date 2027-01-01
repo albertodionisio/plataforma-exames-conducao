@@ -3,6 +3,7 @@
   "use strict";
   var firstSelector = "[data-espaco-reservado='catalogo-hilltop-300x250']";
   var secondSelector = "[data-espaco-reservado='catalogo-hilltop-300x250-segundo']";
+  var quizSelector = "[data-espaco-reservado='quiz-hilltop-terceiro']";
   var firstBootstrap = [
     "(function(nvk){",
     "var d = document,",
@@ -37,10 +38,24 @@
       slot.appendChild(script);
     });
   }
+  var quizBootstrap = [
+    "(function(tcgkuh){",
+    "var d = document,",
+    "    s = d.createElement('script'),",
+    "    l = d.currentScript || d.scripts[d.scripts.length - 1];",
+    "s.settings = tcgkuh || {};",
+    "s.src = \"//agonizingenthusiasm.com/bPXBVjs/d.GTlK0QY/WYca/xe/mJ9vu-ZpULlpk/PMTdcl4xM/TfEL5/M/zrMgtaNBzQgtxRMKTykizJNGww\";",
+    "s.async = true;",
+    "s.referrerPolicy = 'no-referrer-when-downgrade';",
+    "l.parentNode.insertBefore(s, l);",
+    "})({})"
+  ].join("\n");
+
   function mount(root) {
     if (!root || !root.querySelectorAll) return;
     mountSelector(root, firstSelector, firstBootstrap);
     mountSelector(root, secondSelector, secondBootstrap);
+    mountSelector(root, quizSelector, quizBootstrap);
   }
   window.ESTRADA_HILLTOPADS = { mount: mount };
 })(window);
