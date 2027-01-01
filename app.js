@@ -1779,7 +1779,7 @@ function pararRelogio() {
         if (anuncioIntermedio) html += "</div><div class='catalogo-anuncio-intervalo'>" + anuncioIntermedio + "</div><div class='grelha'>";
       }
     }
-    app.innerHTML = html + "</div>" + adSlotHTML("catalogo-inferior") + adSlotHTML("catalogo-hilltop-300x250");
+    app.innerHTML = html + "</div>" + adSlotHTML("catalogo-inferior") + adSlotHTML("catalogo-hilltop-300x250") + adSlotHTML("catalogo-hilltop-300x250-segundo");
     montarAnuncios();
   }
   function planos(fornecedor) {
