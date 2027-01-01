@@ -8,7 +8,8 @@
     "catalogo-hilltop-300x250-segundo": { size: "300x250", plans: ["free", "weekly_basic", "weekly_full"] },
     "codigo-estrada-cabecalho": { size: "468x60", plans: ["free", "weekly_basic"] },
     "sinais-transito-cabecalho": { size: "468x60", plans: ["free"] },
-    "quiz-configuracao-inferior": { size: "336x280", plans: ["free", "weekly_basic", "weekly_full"] }
+    "quiz-configuracao-inferior": { size: "336x280", plans: ["free", "weekly_basic", "weekly_full"] },
+    "quiz-hilltop-terceiro": { size: "300x250", plans: ["free", "weekly_basic", "weekly_full"] }
   };
   var planProvider = function () { return "free"; };
   function html(id) {
@@ -56,24 +57,9 @@
   }
 
 
-  var referralBanners = {
-    "sinais-referencia": "https://static.hilltopads.com/other/banners/pub/huge_income/728x90.gif",
-    "codigo-referencia": "https://static.hilltopads.com/other/banners/pub/get_high_ecpm/728x90.gif",
-    "quiz-referencia": "https://static.hilltopads.com/other/banners/pub/make_big_money/728x90.gif"
-  };
-  function referralHTML(id) {
-    var src = referralBanners[id];
-    if (!src) return "";
-    return "<aside class='hilltop-referral hilltop-referral--" + id + "' aria-label='Publicidade e indicação HilltopAds'>" +
-      "<a href='https://hilltopads.com/?ref=421829' target='_blank' rel='sponsored noopener noreferrer' aria-label='Conhecer a HilltopAds através do link de indicação'>" +
-      "<img src='" + src + "' width='728' height='90' loading='lazy' decoding='async' alt='HilltopAds — conheça a plataforma de publicidade'>" +
-      "</a></aside>";
-  }
-
   window.ESTRADA_ADS = {
     slots: slots,
     html: html,
-    referralHTML: referralHTML,
     mount: mount,
     setPlanProvider: function (provider) {
       if (typeof provider === "function") planProvider = provider;
