@@ -1,8 +1,9 @@
-/* HilltopAds — zona MultiTag Banner 300x250 fornecida pelo proprietário. */
+/* HilltopAds — duas zonas MultiTag Banner fornecidas pelo proprietário. */
 (function (window) {
   "use strict";
-  var selector = "[data-espaco-reservado='catalogo-hilltop-300x250']";
-  var bootstrap = [
+  var firstSelector = "[data-espaco-reservado='catalogo-hilltop-300x250']";
+  var secondSelector = "[data-espaco-reservado='catalogo-hilltop-300x250-segundo']";
+  var firstBootstrap = [
     "(function(nvk){",
     "var d = document,",
     "    s = d.createElement('script'),",
@@ -14,9 +15,20 @@
     "l.parentNode.insertBefore(s, l);",
     "})({})"
   ].join("\n");
+  var secondBootstrap = [
+    "(function(zwid){",
+    "var d = document,",
+    "    s = d.createElement('script'),",
+    "    l = d.currentScript || d.scripts[d.scripts.length - 1];",
+    "s.settings = zwid || {};",
+    "s.src = \"//agonizingenthusiasm.com/bEX.VBsfdwGvlp0fY/WAce/ledmM9-uWZtUKlZkiP/TLcD4dMJTDEr2jMuD/ExtQNlzfgox_MyTzYzwSNoQR\";",
+    "s.async = true;",
+    "s.referrerPolicy = 'no-referrer-when-downgrade';",
+    "l.parentNode.insertBefore(s, l);",
+    "})({})"
+  ].join("\n");
 
-  function mount(root) {
-    if (!root || !root.querySelectorAll) return;
+  function mountSelector(root, selector, bootstrap) {
     root.querySelectorAll(selector).forEach(function (slot) {
       if (slot.dataset.hilltopadsStarted) return;
       slot.dataset.hilltopadsStarted = "1";
@@ -25,6 +37,10 @@
       slot.appendChild(script);
     });
   }
-
+  function mount(root) {
+    if (!root || !root.querySelectorAll) return;
+    mountSelector(root, firstSelector, firstBootstrap);
+    mountSelector(root, secondSelector, secondBootstrap);
+  }
   window.ESTRADA_HILLTOPADS = { mount: mount };
 })(window);
