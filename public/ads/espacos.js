@@ -69,9 +69,11 @@
       "<img src='" + src + "' width='728' height='90' loading='lazy' decoding='async' alt='HilltopAds — conheça a plataforma de publicidade'>" +
       "</a></aside>";
   }
-\n  window.ESTRADA_ADS = {
+
+  window.ESTRADA_ADS = {
     slots: slots,
-    html: html,\n    referralHTML: referralHTML,
+    html: html,
+    referralHTML: referralHTML,
     mount: mount,
     setPlanProvider: function (provider) {
       if (typeof provider === "function") planProvider = provider;
