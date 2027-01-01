@@ -105,6 +105,14 @@ Regras permanentes:
 - Anti-Adblock: instalador oficial analisado, mas não executar nem integrar sem autorização explícita. Render Static Site não fornece cron/shell persistente convencional; não fingir compatibilidade.
 - Dossier detalhado: `docs/adcash/INTEGRACAO-ADCASH.md`.
 
+
+
+### Adenda posterior — HilltopAds (01/01/2027)
+- O proprietário actualizou a decisão de publicidade: HilltopAds passa a ser a segunda rede, mantendo AdCash; a regra anterior «AdCash exclusivamente» deixa de impedir esta integração.
+- Primeira etiqueta recebida: MultiTag Banner 300×250, isolada em `public/ads/hilltopads.js` e associada apenas à posição dedicada no final do Catálogo. Não espalhar a etiqueta por outras páginas/posições.
+- Elegibilidade da nova posição igual à do espaço inferior do Catálogo já existente. Sem alteração a preços, planos, AdCash ou pagamentos.
+- Estado de integração: código publicado na main; deploy e validação real de anúncios/impressões ainda pendentes de confirmação.
+
 ## 6. Infraestrutura e publicação
 
 - Render é o destino operacional confirmado pelo proprietário.
