@@ -4,6 +4,7 @@
   var slots = {
     "catalogo-entre-exames": { size: "300x100", plans: ["free"] },
     "catalogo-inferior": { size: "336x280", plans: ["free", "weekly_basic", "weekly_full"] },
+    "catalogo-hilltop-300x250": { size: "300x250", plans: ["free", "weekly_basic", "weekly_full"] },
     "codigo-estrada-cabecalho": { size: "468x60", plans: ["free", "weekly_basic"] },
     "sinais-transito-cabecalho": { size: "468x60", plans: ["free"] },
     "quiz-configuracao-inferior": { size: "336x280", plans: ["free", "weekly_basic", "weekly_full"] }
