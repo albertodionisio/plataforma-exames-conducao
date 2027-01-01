@@ -2,7 +2,7 @@
 
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
-**Gerado em:** 2026-12-29
+**Gerado em:** 2027-01-01
 **Tarefas registadas nas pendências:** 42
 
 ## Estado das oito fases
