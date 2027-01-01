@@ -55,3 +55,16 @@ A elegibilidade é explícita por posição no registo `public/ads/adcash.js`; n
 ## Verificação de produção
 
 A implementação de Display está no código. A confirmação final exige que o build Render indique publicidade activa e zonas preenchidas e que, com sessão real e plano elegível, o painel AdCash registe impressões/cliques nas zonas correspondentes. Uma zona configurada não garante, por si só, que exista campanha/peça disponível para cada impressão.
+
+
+## Banners de indicação HilltopAds — 2027-01-01
+
+Foram adicionados três banners de referência 728×90, todos com o link de indicação do proprietário `https://hilltopads.com/?ref=421829`. São materiais de referência (referral), distintos dos anúncios remunerados por impressões das zonas MultiTag.
+
+| ID | Localização | Criativo |
+|---|---|---|
+| sinais-referencia | Sinais de Trânsito, abaixo do espaço publicitário/cabeçalho do documento | `huge_income/728x90.gif` |
+| codigo-referencia | Código da Estrada, abaixo do espaço publicitário/cabeçalho do documento | `get_high_ecpm/728x90.gif` |
+| quiz-referencia | Ecrã inicial do Quiz de Sinais, antes do cabeçalho e da configuração | `make_big_money/728x90.gif` |
+
+Os banners mantêm a proporção 728×90 e reduzem proporcionalmente em ecrãs estreitos. Abrem o link de referência numa nova aba. Não substituem nem removem as zonas AdCash ou HilltopAds MultiTag existentes.
