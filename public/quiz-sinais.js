@@ -150,7 +150,8 @@
       }).join("");
       app.innerHTML =
         "<section class='quiz-sinais'>" +
-          (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-sinais-superior") : "") +\n          (window.ESTRADA_ADS && window.ESTRADA_ADS.referralHTML ? window.ESTRADA_ADS.referralHTML("quiz-referencia") : "") +
+          (window.ESTRADA_ADS ? window.ESTRADA_ADS.html("quiz-sinais-superior") : "") +
+          (window.ESTRADA_ADS && window.ESTRADA_ADS.referralHTML ? window.ESTRADA_ADS.referralHTML("quiz-referencia") : "") +
           "<header class='quiz-cabecalho'><p class='quiz-etiqueta'>TREINO DE SINALIZAÇÃO</p><div class='quiz-cabecalho-topo'><h1>Quiz de Sinais</h1>" + controloSomHTML() + "</div>" +
           "<p>Escolhe uma categoria e identifica o significado dos sinais. Podes treinar com ou sem limite de tempo.</p></header>" +
           "<div class='quiz-cartao quiz-configuracao'>" +
