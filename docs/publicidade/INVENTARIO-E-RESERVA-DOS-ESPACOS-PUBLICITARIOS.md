@@ -68,3 +68,10 @@ Foram adicionados três banners de referência 728×90, todos com o link de indi
 | quiz-referencia | Ecrã inicial do Quiz de Sinais, antes do cabeçalho e da configuração | `make_big_money/728x90.gif` |
 
 Os banners mantêm a proporção 728×90 e reduzem proporcionalmente em ecrãs estreitos. Abrem o link de referência numa nova aba. Não substituem nem removem as zonas AdCash ou HilltopAds MultiTag existentes.
+
+
+## Terceira zona HilltopAds — Quiz de Sinais
+
+Em 2027-01-01 foi adicionada uma terceira etiqueta MultiTag fornecida pelo proprietário. A zona fica no ecrã inicial do Quiz de Sinais, imediatamente abaixo do bloco de configuração e do espaço AdCash já existente, em posição própria 300×250. O controlador está em `public/ads/hilltopads.js`, com o contentor `quiz-hilltop-terceiro` registado em `public/ads/espacos.js`.
+
+Os três banners estáticos de referência (programa de indicação) foram removidos de Sinais de Trânsito, Código da Estrada e Quiz. Permanecem as zonas publicitárias remuneráveis e os espaços reservados existentes; nenhum espaço AdCash foi removido.
