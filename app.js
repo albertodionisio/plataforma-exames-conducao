@@ -1861,7 +1861,6 @@ function pararRelogio() {
           "</button>" +
         "</header>" +
         adSlotHTML(ficheiro === "sinais.pdf" ? "sinais-transito-cabecalho" : "codigo-estrada-cabecalho") +
-        (window.ESTRADA_ADS && window.ESTRADA_ADS.referralHTML ? window.ESTRADA_ADS.referralHTML(ficheiro === "sinais.pdf" ? "sinais-referencia" : "codigo-referencia") : "") +
         "<div class='pdf-estado' role='status' aria-live='polite'>A preparar o documento...</div>" +
         
         "<div class='pdf-paginas' aria-label='Páginas do documento'></div>" +
