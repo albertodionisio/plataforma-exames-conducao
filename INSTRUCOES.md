@@ -20,6 +20,10 @@ e para que cada sessão saiba **o que já foi feito, o que está em curso e o qu
 
 Esta regra aplica-se a todas as sessões, instruções, documentação, código, workflows e decisões técnicas do repositório.
 
+## ADENDA PUBLICITÁRIA — decisão posterior do proprietário (01/01/2027)
+
+A decisão anterior de usar exclusivamente AdCash foi actualizada pelo proprietário: a ESTRADA-JB passa a integrar também a HilltopAds como segunda rede, sem substituir a AdCash. A primeira etiqueta HilltopAds fornecida é MultiTag Banner 300×250 e está limitada à posição dedicada `catalogo-hilltop-300x250` no final do Catálogo. Não reutilizar essa etiqueta noutras posições nem activar outros formatos HilltopAds sem nova etiqueta e decisão. Manter separação entre fornecedores, posições e diagnósticos; deployment LIVE não prova criativo visível, impressões ou receita.
+
 ## DECISÃO OPERACIONAL DE SEQUÊNCIA — actualização de 28/12/2026
 
 - ARQ-001 saiu da lista activa: implementação e validações automáticas concluídas; preservar evidências e histórico.
