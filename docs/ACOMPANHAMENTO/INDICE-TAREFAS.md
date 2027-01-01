@@ -3,7 +3,7 @@
 > Ficheiro gerado automaticamente em cada actualização da main. Não editar manualmente. As fontes oficiais continuam a ser PENDENTE.md, data/exames/PENDENTE.md, HISTORICO.md e docs/ACOMPANHAMENTO/PLANO-MESTRE.md.
 
 **Gerado em:** 2027-01-01
-**Tarefas registadas nas pendências:** 42
+**Tarefas registadas nas pendências:** 43
 
 ## Estado das oito fases
 
@@ -64,6 +64,7 @@
 | GER-053 | Transversal / fase por mapear | Remover o AdCash das páginas, manter os espaços reservados | CONCLUÍDO no código | PENDENTE.md | — |
 | GER-054 | Transversal / fase por mapear | página administrativa de fornecedores e integração PayTED/ePay | IMPLEMENTAÇÃO TÉCNICA CONCLUÍDA | PENDENTE.md | — |
 | GER-055 | Transversal / fase por mapear | Página de planos PayTED independente da ePay | IMPLEMENTAÇÃO EM CURSO | PENDENTE.md | — |
+| GER-056 | Transversal / fase por mapear | Integração HilltopAds como segunda rede publicitária | IMPLEMENTAÇÃO NO CÓDIGO PUBLICADA NA MAIN; deployment Render e validação real ainda por confirmar. | PENDENTE.md | — |
 
 ## Próxima acção indicada no plano
 
