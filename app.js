@@ -906,6 +906,8 @@ function pararRelogio() {
   function montarAnuncios(root) {
     if (window.ESTRADA_ADS && typeof window.ESTRADA_ADS.mount === "function")
       window.ESTRADA_ADS.mount(root || app);
+    if (window.ESTRADA_HILLTOPADS && typeof window.ESTRADA_HILLTOPADS.mount === "function")
+      window.ESTRADA_HILLTOPADS.mount(root || app);
   }
   // Slots adicionados por páginas/componentes assíncronos também são montados,
   // sem depender de uma nova navegação e sem bloquear a renderização do conteúdo.
@@ -1777,7 +1779,7 @@ function pararRelogio() {
         if (anuncioIntermedio) html += "</div><div class='catalogo-anuncio-intervalo'>" + anuncioIntermedio + "</div><div class='grelha'>";
       }
     }
-    app.innerHTML = html + "</div>" + adSlotHTML("catalogo-inferior");
+    app.innerHTML = html + "</div>" + adSlotHTML("catalogo-inferior") + adSlotHTML("catalogo-hilltop-300x250");
     montarAnuncios();
   }
   function planos(fornecedor) {
