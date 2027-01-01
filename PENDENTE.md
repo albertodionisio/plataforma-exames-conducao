@@ -1,5 +1,14 @@
 # PENDENTE — geral e interface
 
+## GER-056 — Integração HilltopAds como segunda rede publicitária
+- Estado: IMPLEMENTAÇÃO NO CÓDIGO PUBLICADA NA MAIN; deployment Render e validação real ainda por confirmar.
+- Decisão explícita do proprietário em 01/01/2027: acrescentar HilltopAds à ESTRADA-JB como segunda rede, mantendo a AdCash e sem substituir nem duplicar a posição já existente.
+- Etiqueta fornecida pelo proprietário para a zona MultiTag Banner 300×250 guardada em `public/ads/hilltopads.js`; o controlador monta-a apenas no contentor dedicado `catalogo-hilltop-300x250`, no final do Catálogo.
+- A nova posição usa as mesmas regras de elegibilidade do espaço inferior existente do Catálogo: Free, Semanal Básico e Semanal Completo. Não altera pagamentos, planos, AdCash nem outras posições.
+- Commits de implementação: `e0e0111a8ac5d29cb487158cf4e087c12043e11a` (slot), `48e4dfc9ebcd70dab43111e1aa95cf242824dc88` (montagem SPA), `06e1e83782876589aa40241d3ec129ee123d5c7e` (carregamento do controlador) e `6d8f4700bafd858604d248117ab69dad9921e2b7` (etiqueta HilltopAds).
+- Falta confirmar deployment LIVE, verificar que o fornecedor devolve um criativo real em telemóvel e desktop, verificar ausência de chamadas duplicadas e confirmar métricas no painel HilltopAds. Código publicado não prova preenchimento, impressões nem receita.
+- Não activar outras zonas, formatos, Popunder, In-Page Push ou Video Slider com esta etiqueta; não espalhar a mesma etiqueta por várias posições.
+
 ## GER-055 — Página de planos PayTED independente da ePay
 - Estado: IMPLEMENTAÇÃO EM CURSO — ChatGPT — 2026-12-29.
 - Decisão do proprietário: acrescentar a PayTED sem alterar, substituir ou redireccionar o checkout ePay existente.
